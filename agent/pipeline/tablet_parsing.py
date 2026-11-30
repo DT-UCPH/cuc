@@ -7,6 +7,7 @@ from typing import Dict, List, Optional, Sequence
 import scripts.bootstrap_tablet_labeling as bootstrap
 import scripts.refine_results_mentions as refine
 from lint_reports.generator import LintReportGenerator
+from numeric_tokens import HeldNumericRow, hold_out_numeric_rows, restore_numeric_rows
 from pipeline.config.surface_option_allowlist import SURFACE_OPTION_PROPAGATION_ALLOWLIST
 from pipeline.dulat_attestation_index import DulatAttestationIndex
 from pipeline.dulat_attestation_translation_index import DulatAttestationTranslationIndex
@@ -493,6 +494,30 @@ class TabletParsingPipeline:
             "instruction_refine_changed": result.changed,
         }
 
+    def hold_out_numeric_rows(self, targets: Sequence[Path]) -> Dict[Path, List[HeldNumericRow]]:
+        """Take rows for tokens written in figures out of the target outputs.
+
+        A number in figures is not a Ugaritic word, so no refinement step may
+        reinterpret it or read it as linguistic context. It returns, in its
+        canonical shape, through ``restore_numeric_rows``.
+        """
+        held: Dict[Path, List[HeldNumericRow]] = {}
+        for src in targets:
+            path = self.config.out_dir / src.name
+            if not path.exists():
+                continue
+            kept, rows = hold_out_numeric_rows(path.read_text(encoding="utf-8").splitlines())
+            if rows:
+                path.write_text("\n".join(kept) + "\n", encoding="utf-8")
+                held[path] = rows
+        return held
+
+    @staticmethod
+    def restore_numeric_rows(held: Dict[Path, List[HeldNumericRow]]) -> None:
+        for path, rows in held.items():
+            lines = path.read_text(encoding="utf-8").splitlines()
+            path.write_text("\n".join(restore_numeric_rows(lines, rows)) + "\n", encoding="utf-8")
+
     def regenerate_reports(self) -> int:
         generator = LintReportGenerator(
             out_dir=self.config.out_dir,
@@ -570,21 +595,26 @@ class TabletParsingPipeline:
                 }
             )
 
-        # When include_existing is enabled, preserved outputs must still pass through
-        # DULAT-backed refinement so stale rows (e.g., legacy gloss payloads) are
-        # regenerated from authoritative lexical data.
-        refine_targets = targets if self.config.include_existing else bootstrap_targets
-        if refine_targets:
-            summary.update(self.refine_targets(refine_targets))
-        else:
-            summary.update(
-                {
-                    "refine_rows": 0,
-                    "refine_changed": 0,
-                }
-            )
-        summary.update(self.instruction_refine_targets(targets))
-        summary.update(self.apply_refinement_steps(targets))
+        held_numeric_rows = self.hold_out_numeric_rows(targets)
+        summary["numeric_tokens_held_out"] = sum(len(rows) for rows in held_numeric_rows.values())
+        try:
+            # When include_existing is enabled, preserved outputs must still pass through
+            # DULAT-backed refinement so stale rows (e.g., legacy gloss payloads) are
+            # regenerated from authoritative lexical data.
+            refine_targets = targets if self.config.include_existing else bootstrap_targets
+            if refine_targets:
+                summary.update(self.refine_targets(refine_targets))
+            else:
+                summary.update(
+                    {
+                        "refine_rows": 0,
+                        "refine_changed": 0,
+                    }
+                )
+            summary.update(self.instruction_refine_targets(targets))
+            summary.update(self.apply_refinement_steps(targets))
+        finally:
+            self.restore_numeric_rows(held_numeric_rows)
         if self.config.refresh_reports:
             summary["report_exit_code"] = self.regenerate_reports()
 

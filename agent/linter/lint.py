@@ -40,6 +40,7 @@ from pipeline.config.l_preposition_bigram_rules import (
     L_PN_FAMILY_FORCE_I_SURFACES,
     L_PN_PREP_CANONICAL_PAYLOADS,
 )
+from numeric_tokens import NUMERIC_POS, is_numeric_surface, numeric_row_error
 from project_paths import get_project_paths
 from reviewed_schema import reviewed_record_error
 from text_fabric.editorial_lookup import (
@@ -2775,6 +2776,33 @@ def lint_file(
                     f"Expected exactly 7 columns in out/*.tsv row, got {len(parts)}",
                 )
             )
+
+        if (
+            len(parts) >= 6
+            and (parts[0] or "").strip().isdigit()
+            and (is_numeric_surface(parts[1]) or (parts[4] or "").strip() == NUMERIC_POS)
+        ):
+            # A token written in figures is not a Ugaritic word: check its one
+            # fixed shape, keep the token order bookkeeping, and skip every
+            # lexical check.
+            line_id, surface, analysis = parts[0], parts[1], parts[2]
+            problem = numeric_row_error(surface, analysis, parts[3], parts[4], parts[5])
+            if problem:
+                issues.append(Issue("error", str(path), i, line_id, surface, analysis, problem))
+            token_id = line_id.strip()
+            if not data_token_sequence or data_token_sequence[-1][1] != token_id:
+                data_token_sequence.append((i, token_id, surface))
+            if prev_id is not None and int(token_id) < prev_id:
+                issues.append(Issue(
+                    "warning", str(path), i, line_id, surface, analysis,
+                    "Line numbers not increasing",
+                ))
+            prev_id = int(token_id)
+            note_text = "\t".join(parts[6:]).strip() if len(parts) > 6 else ""
+            annotation_text = " ".join(x for x in (note_text, comment) if x).strip()
+            for problem in comment_marker_problems(annotation_text):
+                issues.append(Issue("error", str(path), i, line_id, surface, analysis, problem))
+            continue
 
         if len(parts) >= 5 and rejected_messenger_participle(
             current_separator_ref, parts[1], parts[2], parts[4]

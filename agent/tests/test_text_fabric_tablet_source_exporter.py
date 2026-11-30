@@ -266,6 +266,50 @@ class TextFabricTabletSourceExporterTest(unittest.TestCase):
                 "158593\t\t\t  \n",
             )
 
+    def _numeric_export(self, word_type: dict[int, str] | None) -> str:
+        """Export a synthetic `pls . 16` line (cf. KTU 9.463 in CUC 0.3.0)."""
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            root = Path(tmp_dir)
+            tf_root = root / "tf"
+            (tf_root / "0.3.0").mkdir(parents=True)
+            api = _FakeApi(
+                words=[300001, 300002, 300003],
+                g_cons={300001: "pls", 300002: "", 300003: ""},
+                sections={node: ("KTU 9.463", "I", 9) for node in (300001, 300002, 300003)},
+            )
+            api.F.sign = _FakeValueFeature(
+                {1: "p", 2: "l", 3: "s", 4: " ", 5: "1", 6: "6", 7: " "}
+            )
+            api.F.emen = _FakeValueFeature({slot: "" for slot in range(1, 8)})
+            if word_type is not None:
+                api.F.type = _FakeValueFeature(word_type)
+            api.L = _FakeL({300001: [1, 2, 3, 4], 300002: [5, 6], 300003: [7]})
+            api.T._sign_spans.update({300001: "pls . ", 300002: "16", 300003: " "})
+            exporter = TextFabricTabletSourceExporter(
+                repo_root=root,
+                tf_root=tf_root,
+                generated_root=root / "generated",
+                loader=lambda _repo_root, _version: api,
+            )
+            summary = exporter.export_latest()
+            return (summary.output_dir / "KTU 9.463.tsv").read_text(encoding="utf-8")
+
+    def test_export_writes_figures_as_the_surface_of_a_numeric_word(self) -> None:
+        expected = (
+            "#---------------------------- KTU 9.463 9\n"
+            "300001\tpls\tpls\tpls . \n"
+            "300002\t16\t16\t16\n"
+            "300003\t\t\t \n"
+        )
+        typed = {300001: "lexical", 300002: "numeric", 300003: "gap"}
+        self.assertEqual(self._numeric_export(typed), expected)
+        # Before CUC 0.3.0 there is no word `type`; the sign layer decides.
+        self.assertEqual(self._numeric_export(None), expected)
+
+    def test_export_trusts_a_non_numeric_word_type(self) -> None:
+        typed = {300001: "lexical", 300002: "logogram", 300003: "gap"}
+        self.assertIn("300002\t\t\t16\n", self._numeric_export(typed))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -6,6 +6,8 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable
 
+from numeric_tokens import is_numeric_surface
+
 EMENDATION_MARKERS = {
     "restored": ("[", "]"),
     "remark": ("(", ")"),
@@ -97,7 +99,32 @@ class TextFabricTabletSourceExporter:
         from tf.fabric import Fabric
 
         tf = Fabric(locations=str(repo_root), modules=f"tf/{version}")
-        return tf.load("g_cons tablet column line sign emen")
+        features = "g_cons tablet column line sign emen"
+        # `type` (word: numeric, lexical, ...) exists from CUC 0.3.0 on.
+        if (repo_root / "tf" / version / "type.tf").is_file():
+            features += " type"
+        return tf.load(features)
+
+    @staticmethod
+    def _numeric_surface(api: object, word: int) -> str:
+        """The figures of a word written in figures, or '' for any other word.
+
+        From CUC 0.3.0 a number is its own word: figure slots (sign type
+        ``number``) and no letters, so its ``g_cons`` is empty. The surface
+        is those figures as the sign layer has them; the word's ``type`` is
+        honoured where the corpus has it.
+        """
+        F = api.F
+        sign = getattr(F, "sign", None)
+        L = getattr(api, "L", None)
+        if sign is None or L is None:
+            return ""
+        word_type = getattr(F, "type", None)
+        if word_type is not None and word_type.v(word) not in (None, "", "numeric"):
+            return ""
+        values = [str(sign.v(slot) or "").strip() for slot in L.d(word, "sign")]
+        figures = "".join(value for value in values if is_numeric_surface(value))
+        return figures
 
     @staticmethod
     def _sign_span(api: object, word: int, surface: str) -> str:
@@ -162,7 +189,7 @@ class TextFabricTabletSourceExporter:
             if not section or len(section) < 3:
                 continue
             tablet_name, column, line = section[:3]
-            surface = str(F.g_cons.v(word) or "")
+            surface = str(F.g_cons.v(word) or "") or self._numeric_surface(api, word)
             sign_span = self._sign_span(api, word, surface)
             column_text = str(column).strip() if column is not None else ""
             line_text = str(line).strip() if line is not None else ""

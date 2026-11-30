@@ -563,6 +563,102 @@ class TabletParsingPipelineTest(unittest.TestCase):
                 names.index("spacy-l-context"),
             )
 
+    # Synthetic tablet: a personal name followed by a number in figures, the
+    # shape of KTU 9.463 `pls . 7` in CUC 0.3.0 (tf/0.2.8 has no figures).
+    NUMERIC_TABLET = (
+        "#---------------------------- KTU 9.1 1\n"
+        "10\tpls\tpls/\tpls\tPN\tpls\t\n"
+        "11\t7\t?\t?\t?\t?\t\n"
+        "#---------------------------- KTU 9.1 2\n"
+        "12\tbn\tbn(I)/\tbn (I)\tn. m.\tson\t\n"
+    )
+
+    def _numeric_pipeline(self, root: Path) -> TabletParsingPipeline:
+        src = root / "cuc_tablets_tsv"
+        out = root / "out"
+        src.mkdir(parents=True)
+        out.mkdir(parents=True)
+        (src / "KTU 9.1.tsv").write_text("", encoding="utf-8")
+        (out / "KTU 9.1.tsv").write_text(self.NUMERIC_TABLET, encoding="utf-8")
+        return TabletParsingPipeline(
+            config=PipelineConfig(
+                source_dir=src,
+                out_dir=out,
+                dulat_db=root / "missing.sqlite",
+                udb_db=root / "missing.sqlite",
+                include_existing=True,
+                refresh_reports=False,
+            )
+        )
+
+    def test_run_keeps_numeric_tokens_out_of_every_refinement_stage(self):
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            root = Path(tmp_dir)
+            pipeline = self._numeric_pipeline(root)
+            out_file = root / "out" / "KTU 9.1.tsv"
+            seen_by_stage = {}
+
+            def stage(name, summary):
+                def run_stage(targets):
+                    text = out_file.read_text(encoding="utf-8")
+                    seen_by_stage[name] = text
+                    # Refinement respells separators; numeric rows must still find their line.
+                    out_file.write_text(
+                        text.replace("#---------------------------- ", "# "), encoding="utf-8"
+                    )
+                    return summary
+
+                return run_stage
+
+            with (
+                patch.object(
+                    pipeline, "refine_targets", side_effect=stage("refine", {"refine_rows": 0})
+                ),
+                patch.object(
+                    pipeline,
+                    "instruction_refine_targets",
+                    side_effect=stage("instruction", {"instruction_refine_rows": 0}),
+                ),
+                patch.object(
+                    pipeline,
+                    "apply_refinement_steps",
+                    side_effect=stage("steps", {"refinement_steps_total_changed": 0}),
+                ),
+            ):
+                summary = pipeline.run(dry_run=False)
+
+            self.assertEqual(summary["numeric_tokens_held_out"], 1)
+            for name, text in seen_by_stage.items():
+                with self.subTest(stage=name):
+                    self.assertNotIn("11\t7", text)
+            self.assertEqual(
+                out_file.read_text(encoding="utf-8"),
+                "# KTU 9.1 1\n"
+                "10\tpls\tpls/\tpls\tPN\tpls\t\n"
+                "11\t7\t7\t\tnumeric\t\t\n"
+                "# KTU 9.1 2\n"
+                "12\tbn\tbn(I)/\tbn (I)\tn. m.\tson\t\n",
+            )
+
+    def test_run_restores_numeric_tokens_when_a_stage_fails(self):
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            root = Path(tmp_dir)
+            pipeline = self._numeric_pipeline(root)
+            with (
+                patch.object(pipeline, "refine_targets", return_value={}),
+                patch.object(pipeline, "instruction_refine_targets", return_value={}),
+                patch.object(
+                    pipeline, "apply_refinement_steps", side_effect=RuntimeError("safeguard")
+                ),
+            ):
+                with self.assertRaises(RuntimeError):
+                    pipeline.run(dry_run=False)
+
+            self.assertIn(
+                "11\t7\t7\t\tnumeric\t\t\n",
+                (root / "out" / "KTU 9.1.tsv").read_text(encoding="utf-8"),
+            )
+
 
 if __name__ == "__main__":
     unittest.main()

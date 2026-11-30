@@ -363,6 +363,22 @@ class BootstrapTabletLabelingTest(unittest.TestCase):
 
             self.assertEqual(files, [target.resolve()])
 
+    def test_process_file_gives_figures_the_numeric_row_without_dulat_lookup(self) -> None:
+        # `16` is a synthetic figure token; a DULAT form keyed on it must not leak in.
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            root = Path(tmp_dir)
+            src = root / "KTU 9.1.tsv"
+            out = root / "out.tsv"
+            src.write_text("# KTU 9.1 1\n300002\t16\t16\t16\n", encoding="utf-8")
+            forms_map = {"16": [object()]}
+
+            process_file(src, out, forms_map)
+
+            self.assertEqual(
+                out.read_text(encoding="utf-8"),
+                "# KTU 9.1 1\n300002\t16\t16\t\tnumeric\t\t\n",
+            )
+
 
 if __name__ == "__main__":
     unittest.main()
