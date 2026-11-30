@@ -17,6 +17,12 @@ EMENDATION_MARKERS = {
 }
 
 
+
+def tablet_filename(tablet_name: str) -> str:
+    """The TSV filename for a tablet. RIH numbers contain '/' (RIH 83/20C),
+    which cannot appear in a filename; the line headers keep the real name."""
+    return tablet_name.replace("/", "_") + ".tsv"
+
 @dataclass(frozen=True)
 class ExportSummary:
     """Summary for a raw tablet source export run."""
@@ -84,7 +90,7 @@ class TextFabricTabletSourceExporter:
         file_count = 0
         token_count = 0
         for tablet_name, rows in tablet_rows.items():
-            (output_dir / f"{tablet_name}.tsv").write_text("".join(rows), encoding="utf-8")
+            (output_dir / tablet_filename(tablet_name)).write_text("".join(rows), encoding="utf-8")
             file_count += 1
             token_count += sum(1 for row in rows if not row.startswith("#"))
 

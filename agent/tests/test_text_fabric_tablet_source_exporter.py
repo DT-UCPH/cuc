@@ -135,6 +135,31 @@ class TextFabricTabletSourceExporterTest(unittest.TestCase):
                 "#---------------------------- KTU 1.4 II:3\n200001\tilm\tilm\tilm\n",
             )
 
+    def test_export_names_a_rih_text_with_a_slash_safely(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            root = Path(tmp_dir)
+            tf_root = root / "tf"
+            (tf_root / "0.4.0").mkdir(parents=True)
+            api = _FakeApi(
+                words=[300001],
+                g_cons={300001: "ṯlṯ"},
+                sections={300001: ("RIH 83/20C", "I", 1)},
+            )
+
+            exporter = TextFabricTabletSourceExporter(
+                repo_root=root,
+                tf_root=tf_root,
+                generated_root=root / "generated",
+                loader=lambda _repo_root, _version: api,
+            )
+
+            summary = exporter.export_latest()
+
+            self.assertEqual(
+                (summary.output_dir / "RIH 83_20C.tsv").read_text(encoding="utf-8"),
+                "#---------------------------- RIH 83/20C 1\n300001\tṯlṯ\tṯlṯ\tṯlṯ\n",
+            )
+
     def test_export_omits_column_i_for_single_column_tablet(self) -> None:
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
