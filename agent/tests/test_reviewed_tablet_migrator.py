@@ -412,5 +412,61 @@ class ReviewedTabletMigratorTest(unittest.TestCase):
             self.assertIn("13\trgm\t!!rgm[\t", output)
 
 
+    HEADER_10 = (
+        "id\tsurface form\tsign span\tmorphological parsing\tDULAT\tPOS\tgloss\tcomments"
+        "\tGlOS\tparallels\n"
+    )
+    AUTO_HEADER = "id\tsurface form\tmorphological parsing\tDULAT\tPOS\tgloss\tcomments\n"
+
+    def migrate(self, reviewed_text: str, raw_text: str, auto_text: str) -> str:
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            root = Path(tmp_dir)
+            paths = [root / name for name in ("reviewed.tsv", "raw.tsv", "auto.tsv")]
+            for path, text in zip(paths, (reviewed_text, raw_text, auto_text)):
+                path.write_text(text, encoding="utf-8")
+            return ReviewedTabletMigrator().migrate(*paths)
+
+    def test_keeps_glos_and_parallels_columns_on_an_aligned_token(self) -> None:
+        output = self.migrate(
+            self.HEADER_10 + "# KTU 1.5 I:1\t\t\t\t\t\t\t\t\t\n"
+            "1\tšlyṭ\tšlyṭ\tšlyṭ/\tšlyṭ\tn. m.\ttyrant\tnote\t|s¹-l-ṭ| → s¹lyṭ\t// 1.3 III:42\n",
+            "#---------------------------- KTU 1.5 I:1\n9\tšlyṭ\tšlyṭ\tšlyṭ\n",
+            self.AUTO_HEADER + "# KTU 1.5 I:1\t\t\t\t\t\t\n9\tšlyṭ\tšlyṭ/\tšlyṭ\tn. m.\ttyrant\t\n",
+        )
+
+        self.assertTrue(output.startswith(self.HEADER_10))
+        self.assertIn("9\tšlyṭ\tšlyṭ\tšlyṭ/\tšlyṭ\tn. m.\ttyrant\tnote\t|s¹-l-ṭ| → s¹lyṭ\t// 1.3 III:42", output)
+
+    def test_changed_surface_keeps_only_the_references_as_notes(self) -> None:
+        output = self.migrate(
+            self.HEADER_10 + "# KTU 1.3 V:31\t\t\t\t\t\t\t\t\t\n"
+            "1\thkm\thkm\thkm/\thkm\tn. m.\twise one\tlegacy\t|ḥ-k-m| → ḥkm\t// 1.4 IV:41\n",
+            "#---------------------------- KTU 1.3 V:30\n137913\tḥkm\tḥkm\tḥkm\n",
+            self.AUTO_HEADER + "# KTU 1.3 V:30\t\t\t\t\t\t\n137913\tḥkm\tḥkm/\tḥkm\tn. m.\twise person\t\n",
+        )
+
+        self.assertIn(
+            "137913\tḥkm\tḥkm\tḥkm/\tḥkm\tn. m.\twise person\t"
+            "Legacy GlOS: |ḥ-k-m| → ḥkm | Legacy parallels: // 1.4 IV:41 | "
+            "Migrated from legacy reviewed tokenization.\t\t",
+            output,
+        )
+        self.assertNotIn("legacy |", output)
+
+    def test_split_token_keeps_glos_on_the_matching_lexeme_or_as_a_note(self) -> None:
+        raw = "#---------------------------- KTU 1.2 III:3\n10\tw\tw\tw\n11\tḫss\tḫss\tḫss\n"
+        auto = (
+            self.AUTO_HEADER + "# KTU 1.2 III:3\t\t\t\t\t\t\n"
+            "10\tw\tw\tw\tconj.\tand\t\n11\tḫss\tḫss/\tḫss\tDN\tKhasis\t\n"
+        )
+        noted = self.migrate(
+            self.HEADER_10 + "# KTU 1.2 III:3\t\t\t\t\t\t\t\t\t\n"
+            "1\twḫss\twḫss\tw ḫss/\tw; ḫss\tconj.; DN\tand; Khasis\tnote\t|ḫ-s-s| → ḫss\t// 1.4 I:23\n",
+            raw, auto,
+        )
+        self.assertIn("10\tw\tw\tw\tw\tconj.\tand\tnote | Legacy GlOS: |ḫ-s-s| → ḫss | Migrated", noted)
+        self.assertIn("11\tḫss\tḫss\tḫss/\tḫss\tDN\tKhasis\tnote | Migrated from legacy reviewed tokenization."
+                      "\t\t// 1.4 I:23", noted)
+
 if __name__ == "__main__":
     unittest.main()

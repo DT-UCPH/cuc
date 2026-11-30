@@ -21,6 +21,8 @@ class TokenRow:
     gloss: str
     comment: str
     sign_span: str = ""
+    glos: str = ""
+    parallels: str = ""
 
 
 @dataclass(frozen=True)
@@ -40,6 +42,11 @@ class ReviewedTabletMigrator:
 
     def migrate(self, reviewed_path: Path, raw_path: Path, auto_path: Path) -> str:
         include_sign_span = self._has_sign_span_column(reviewed_path)
+        include_references = any(
+            line.startswith("id\t")
+            and [cell.strip().lower() for cell in line.split("\t")[-2:]] == ["glos", "parallels"]
+            for line in reviewed_path.read_text(encoding="utf-8").splitlines()
+        )
         reviewed_groups = self._parse_reviewed_groups(reviewed_path)
         raw_groups = self._parse_raw_groups(raw_path)
         raw_groups = self._limit_raw_groups_to_reviewed_refs(reviewed_groups, raw_groups)
@@ -50,6 +57,8 @@ class ReviewedTabletMigrator:
         if include_sign_span:
             header_columns.append("sign span")
         header_columns.extend(["morphological parsing", "DULAT", "POS", "gloss", "comments"])
+        if include_references:
+            header_columns.extend(["GlOS", "parallels"])
         output_lines = ["\t".join(header_columns)]
         current_ref: str | None = None
 
@@ -73,7 +82,12 @@ class ReviewedTabletMigrator:
                                 extra_comment=self._EDITORIAL_CHANGE_COMMENT,
                             )
                         else:
-                            emitted = self._fallback_group(raw_group, auto_group)
+                            # The old analysis no longer fits the new surface, and
+                            # neither does its comment; keep only its references.
+                            emitted = self._fallback_group(
+                                raw_group, auto_group,
+                                extra_comments=self._reference_notes([reviewed_group]),
+                            )
                     else:
                         emitted = self._migrate_aligned_group(reviewed_group, raw_group)
                     current_ref = self._append_group(
@@ -81,7 +95,7 @@ class ReviewedTabletMigrator:
                         current_ref,
                         raw_group.ref,
                         emitted,
-                        include_sign_span=include_sign_span,
+                        include_sign_span=include_sign_span, include_references=include_references,
                     )
                 continue
 
@@ -98,7 +112,7 @@ class ReviewedTabletMigrator:
                     current_ref,
                     raw_group.ref,
                     emitted,
-                    include_sign_span=include_sign_span,
+                    include_sign_span=include_sign_span, include_references=include_references,
                 )
                 continue
 
@@ -114,7 +128,7 @@ class ReviewedTabletMigrator:
                         current_ref,
                         raw_group.ref,
                         emitted,
-                        include_sign_span=include_sign_span,
+                        include_sign_span=include_sign_span, include_references=include_references,
                     )
                 continue
 
@@ -126,7 +140,7 @@ class ReviewedTabletMigrator:
                     current_ref,
                     raw_group.ref,
                     emitted,
-                    include_sign_span=include_sign_span,
+                    include_sign_span=include_sign_span, include_references=include_references,
                 )
 
         return "\n".join(output_lines) + "\n"
@@ -168,10 +182,26 @@ class ReviewedTabletMigrator:
                 reviewed_row.gloss, len(meaningful_indices)
             )
 
+            part_dulats = [
+                dulat_parts[part_index]
+                if dulat_parts is not None
+                else self._first_source_row(
+                    raw_groups[raw_index], auto_by_id.get(raw_groups[raw_index].token_id)
+                ).dulat
+                for part_index, raw_index in enumerate(meaningful_indices)
+            ]
+            # GlOS names one lexeme: keep it on the part with that DULAT entry,
+            # or as a note on the first part when no part has it.
+            glos_parts = [part == reviewed_row.dulat for part in part_dulats]
             for part_index, raw_index in enumerate(meaningful_indices):
                 raw_group = raw_groups[raw_index]
                 auto_row = self._first_source_row(
                     raw_group, auto_by_id.get(raw_group.token_id)
+                )
+                glos_note = (
+                    f"Legacy GlOS: {reviewed_row.glos}"
+                    if reviewed_row.glos and part_index == 0 and not any(glos_parts)
+                    else ""
                 )
                 migrated_by_index.setdefault(raw_index, []).append(
                     TokenRow(
@@ -179,9 +209,7 @@ class ReviewedTabletMigrator:
                         surface=raw_group.surface,
                         ref=raw_group.ref,
                         analysis=analysis_parts[part_index],
-                        dulat=dulat_parts[part_index]
-                        if dulat_parts is not None
-                        else auto_row.dulat,
+                        dulat=part_dulats[part_index],
                         pos=pos_parts[part_index]
                         if pos_parts is not None
                         else auto_row.pos,
@@ -190,8 +218,11 @@ class ReviewedTabletMigrator:
                         else auto_row.gloss,
                         comment=self._merge_comments(
                             reviewed_row.comment,
+                            glos_note,
                             self._LEGACY_TOKENIZATION_COMMENT,
                         ),
+                        glos=reviewed_row.glos if glos_parts[part_index] else "",
+                        parallels=reviewed_row.parallels,
                         sign_span=raw_group.sign_span,
                     )
                 )
@@ -249,6 +280,7 @@ class ReviewedTabletMigrator:
                     source.comment,
                     self._LEGACY_TOKENIZATION_COMMENT,
                 ),
+                glos=source.glos if dulat == source.dulat else "", parallels=source.parallels,
                 sign_span=raw_group.sign_span,
             )
             migrated_groups.append(
@@ -294,13 +326,24 @@ class ReviewedTabletMigrator:
         return (auto_group.rows if auto_group is not None else raw_group.rows)[0]
 
     @staticmethod
-    def _group_comments(groups: list[TokenGroup]) -> tuple[str, ...]:
-        return tuple(
-            row.comment
+    def _reference_notes(groups: list[TokenGroup]) -> tuple[str, ...]:
+        # A fallback to automatic rows cannot assign GlOS or parallels to a new
+        # analysis, so it keeps them as notes for the reviewer.
+        return tuple(dict.fromkeys(
+            text
             for group in groups
             for row in group.rows
-            if row.comment
-        )
+            for text in (f"Legacy GlOS: {row.glos}" if row.glos else "",
+                         f"Legacy parallels: {row.parallels}" if row.parallels else "")
+            if text
+        ))
+
+    @classmethod
+    def _group_comments(cls, groups: list[TokenGroup]) -> tuple[str, ...]:
+        # An ambiguous tokenization fallback retains the source comments and
+        # references as notes even when it cannot assign them to an analysis.
+        comments = tuple(row.comment for group in groups for row in group.rows if row.comment)
+        return tuple(dict.fromkeys(comments + cls._reference_notes(groups)))
 
     def _migrate_aligned_group(
         self,
@@ -308,7 +351,7 @@ class ReviewedTabletMigrator:
         raw_group: TokenGroup,
     ) -> TokenGroup:
         refreshed_rows: list[TokenRow] = []
-        seen: set[tuple[str, str, str, str, str]] = set()
+        seen: set[tuple[str, ...]] = set()
 
         for row in reviewed_group.rows:
             refreshed = TokenRow(
@@ -320,6 +363,7 @@ class ReviewedTabletMigrator:
                 pos=row.pos,
                 gloss=row.gloss,
                 comment=row.comment,
+                glos=row.glos, parallels=row.parallels,
                 sign_span=raw_group.sign_span,
             )
             marker = (
@@ -327,7 +371,7 @@ class ReviewedTabletMigrator:
                 refreshed.dulat,
                 refreshed.pos,
                 refreshed.gloss,
-                refreshed.comment,
+                refreshed.comment, refreshed.glos, refreshed.parallels,
             )
             if marker in seen:
                 continue
@@ -381,6 +425,7 @@ class ReviewedTabletMigrator:
                     comment=self._append_comment(row.comment, extra_comment)
                     if extra_comment
                     else row.comment,
+                    glos=row.glos, parallels=row.parallels,
                     sign_span=raw_group.sign_span,
                 )
                 for row in reviewed_group.rows
@@ -413,6 +458,7 @@ class ReviewedTabletMigrator:
                     pos=row.pos,
                     gloss=row.gloss,
                     comment=comment,
+                    glos=row.glos, parallels=row.parallels,
                     sign_span=raw_group.sign_span,
                 )
             )
@@ -432,14 +478,17 @@ class ReviewedTabletMigrator:
         group: TokenGroup,
         *,
         include_sign_span: bool,
+        include_references: bool = False,
     ) -> str:
         if ref != current_ref:
-            output_lines.append(f"# {ref}" + "\t" * (7 if include_sign_span else 6))
+            output_lines.append(f"# {ref}" + "\t" * ((7 if include_sign_span else 6) + (2 if include_references else 0)))
         for row in group.rows:
             fields = [row.token_id, row.surface]
             if include_sign_span:
                 fields.append(row.sign_span)
             fields.extend([row.analysis, row.dulat, row.pos, row.gloss, row.comment])
+            if include_references:
+                fields.extend([row.glos, row.parallels])
             output_lines.append("\t".join(fields))
         return ref
 
@@ -540,6 +589,9 @@ class ReviewedTabletMigrator:
             if not line.strip() or line.startswith("id\t"):
                 continue
             parts = line.split("\t")
+            glos, parallels = parts[8:10] if has_sign_span and len(parts) == 10 else ("", "")
+            if has_sign_span and len(parts) == 10:
+                parts = parts[:8]
             expected_columns = 8 if has_sign_span else 7
             if len(parts) < expected_columns:
                 parts += [""] * (expected_columns - len(parts))
@@ -579,7 +631,7 @@ class ReviewedTabletMigrator:
                     dulat=dulat,
                     pos=pos,
                     gloss=gloss,
-                    comment=comment,
+                    comment=comment, glos=glos, parallels=parallels,
                     sign_span=sign_span,
                 )
             )
