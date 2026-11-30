@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from difflib import SequenceMatcher
 from pathlib import Path
 
@@ -66,30 +66,18 @@ class ReviewedTabletMigrator:
         raw_seq = [self._normalize_surface(group.surface) for group in raw_groups]
         matcher = SequenceMatcher(a=reviewed_seq, b=raw_seq, autojunk=False)
 
+        # Notes of old tokens that have no target token wait for the next one.
+        pending: tuple[str, ...] = ()
+
         for tag, i1, i2, j1, j2 in matcher.get_opcodes():
-            if tag == "equal":
+            if tag == "equal" or (tag == "replace" and i2 - i1 == j2 - j1):
                 for offset in range(i2 - i1):
                     reviewed_group = reviewed_groups[i1 + offset]
                     raw_group = raw_groups[j1 + offset]
-                    auto_group = auto_by_id.get(raw_group.token_id)
-                    if reviewed_group.surface != raw_group.surface:
-                        if self._is_editorial_surface_change_only(
-                            reviewed_group.surface, raw_group.surface
-                        ):
-                            emitted = self._preserve_reviewed_group(
-                                reviewed_group,
-                                raw_group,
-                                extra_comment=self._EDITORIAL_CHANGE_COMMENT,
-                            )
-                        else:
-                            # The old analysis no longer fits the new surface, and
-                            # neither does its comment; keep only its references.
-                            emitted = self._fallback_group(
-                                raw_group, auto_group,
-                                extra_comments=self._reference_notes([reviewed_group]),
-                            )
-                    else:
-                        emitted = self._migrate_aligned_group(reviewed_group, raw_group)
+                    emitted = self._migrate_pair(
+                        reviewed_group, raw_group, auto_by_id.get(raw_group.token_id)
+                    )
+                    emitted, pending = self._with_notes(emitted, pending), ()
                     current_ref = self._append_group(
                         output_lines,
                         current_ref,
@@ -101,12 +89,22 @@ class ReviewedTabletMigrator:
 
             if self._is_simple_concatenation(reviewed_groups[i1:i2], raw_groups[j1:j2]):
                 raw_group = raw_groups[j1]
-                reviewed_comments = self._group_comments(reviewed_groups[i1:i2])
-                emitted = self._fallback_group(
-                    raw_group,
-                    auto_by_id.get(raw_group.token_id),
-                    extra_comments=reviewed_comments,
-                )
+                joined = self._joined_merge_group(reviewed_groups[i1:i2], raw_group)
+                if joined is not None:
+                    emitted = self._with_notes(joined, pending)
+                else:
+                    reviewed_comments = tuple(
+                        stripped for stripped in (
+                            _MERGE_MARKER_RE.sub("", comment).strip(" |")
+                            for comment in self._group_comments(reviewed_groups[i1:i2])
+                        ) if stripped
+                    )
+                    emitted = self._fallback_group(
+                        raw_group,
+                        auto_by_id.get(raw_group.token_id),
+                        extra_comments=pending + reviewed_comments,
+                    )
+                pending = ()
                 current_ref = self._append_group(
                     output_lines,
                     current_ref,
@@ -122,6 +120,7 @@ class ReviewedTabletMigrator:
                     raw_groups[j1:j2],
                     auto_by_id,
                 )
+                split_groups[0], pending = self._with_notes(split_groups[0], pending), ()
                 for raw_group, emitted in zip(raw_groups[j1:j2], split_groups, strict=True):
                     current_ref = self._append_group(
                         output_lines,
@@ -132,9 +131,47 @@ class ReviewedTabletMigrator:
                     )
                 continue
 
-            for raw_group in raw_groups[j1:j2]:
+            # Old and new tokens do not correspond one to one. Keep each old
+            # token's comments on the new token of the same line, else on the
+            # first new token of the block, else on the next token emitted.
+            raw_block = raw_groups[j1:j2]
+            # Within the block, a token on the same line with the same surface
+            # is still the same word: migrate it as aligned.
+            matched: dict[int, TokenGroup] = {}
+            unmatched: list[TokenGroup] = []
+            for reviewed_group in reviewed_groups[i1:i2]:
+                target = next(
+                    (k for k, group in enumerate(raw_block) if k not in matched
+                     and group.ref == reviewed_group.ref
+                     and self._normalize_surface(group.surface)
+                     == self._normalize_surface(reviewed_group.surface)),
+                    None,
+                )
+                if target is None:
+                    unmatched.append(reviewed_group)
+                else:
+                    matched[target] = reviewed_group
+            notes: dict[int, tuple[str, ...]] = {}
+            for reviewed_group in unmatched:
+                comments = self._group_comments([reviewed_group])
+                if not raw_block:
+                    pending += comments
+                    continue
+                target = next(
+                    (k for k, group in enumerate(raw_block) if group.ref == reviewed_group.ref), 0
+                )
+                notes[target] = notes.get(target, ()) + comments
+            for k, raw_group in enumerate(raw_block):
                 auto_group = auto_by_id.get(raw_group.token_id)
-                emitted = self._fallback_group(raw_group, auto_group)
+                extra = notes.get(k, ())
+                if k == 0:
+                    extra, pending = pending + extra, ()
+                if k in matched:
+                    emitted = self._with_notes(
+                        self._migrate_pair(matched[k], raw_group, auto_group), extra
+                    )
+                else:
+                    emitted = self._fallback_group(raw_group, auto_group, extra_comments=extra)
                 current_ref = self._append_group(
                     output_lines,
                     current_ref,
@@ -144,6 +181,107 @@ class ReviewedTabletMigrator:
                 )
 
         return "\n".join(output_lines) + "\n"
+
+    def _migrate_pair(
+        self, reviewed_group: TokenGroup, raw_group: TokenGroup, auto_group: TokenGroup | None
+    ) -> TokenGroup:
+        if reviewed_group.surface == raw_group.surface:
+            return self._migrate_aligned_group(reviewed_group, raw_group)
+        if self._is_editorial_surface_change_only(reviewed_group.surface, raw_group.surface):
+            return self._preserve_reviewed_group(
+                reviewed_group, raw_group, extra_comment=self._EDITORIAL_CHANGE_COMMENT
+            )
+        respelled = self._respelled_group(reviewed_group, raw_group, auto_group)
+        if respelled is not None:
+            return respelled
+        # The old analysis no longer fits the new surface. Its comments and
+        # references stay as notes for the reviewer.
+        return self._fallback_group(
+            raw_group, auto_group, extra_comments=self._group_comments([reviewed_group])
+        )
+
+    def _respelled_group(
+        self, reviewed_group: TokenGroup, raw_group: TokenGroup, auto_group: TokenGroup | None
+    ) -> TokenGroup | None:
+        """Keep reviewed rows when the new reading only resolves a marked letter.
+
+        The old analysis marked a substitution (``l(ṭ&ṯpn/``) or a restored letter
+        (``!y!ˤn(y(I)[``); the new TF reading writes that letter. When the analysis
+        without those marks equals an automatic analysis of the same DULAT entry,
+        the reviewed interpretation still holds: take the automatic analysis and
+        keep the reviewed DULAT, POS, gloss and comment.
+        """
+        if auto_group is None:
+            return None
+        rows = []
+        for row in reviewed_group.rows:
+            candidates = {
+                auto.analysis for auto in auto_group.rows
+                if auto.dulat == row.dulat and auto.analysis in self._resolved_spellings(row.analysis)
+            }
+            if len(candidates) != 1:
+                return None
+            rows.append(replace(
+                row, token_id=raw_group.token_id, surface=raw_group.surface, ref=raw_group.ref,
+                analysis=candidates.pop(), sign_span=raw_group.sign_span,
+                comment=self._append_comment(row.comment, self._EDITORIAL_CHANGE_COMMENT)
+                if row.comment else self._EDITORIAL_CHANGE_COMMENT,
+            ))
+        return replace(raw_group, rows=tuple(rows))
+
+    @staticmethod
+    def _resolved_spellings(analysis: str) -> set[str]:
+        """The analysis with its substitution and restoration marks resolved."""
+        collapsed = re.sub(r"\((\w)&\w", r"\1", analysis)
+        variants = {collapsed}
+        restored = [match.start() for match in re.finditer(r"\((?=\w)", collapsed)]
+        for position in restored:
+            variants.add(collapsed[:position] + collapsed[position + 1:])
+        if restored:
+            variants.add(re.sub(r"\((?=\w)", "", collapsed))
+        return variants
+
+    def _joined_merge_group(
+        self, reviewed_groups: list[TokenGroup], raw_group: TokenGroup
+    ) -> TokenGroup | None:
+        """One word that was split across tokens (a MERGE pair) and is now one token."""
+        def fields(group: TokenGroup) -> list[tuple[str, ...]]:
+            return [(row.analysis, row.dulat, row.pos, row.gloss) for row in group.rows]
+        first = fields(reviewed_groups[0])
+        if any(fields(group) != first for group in reviewed_groups[1:]):
+            return None
+        rows = []
+        for index, row in enumerate(reviewed_groups[0].rows):
+            comments = [
+                _MERGE_MARKER_RE.sub("", group.rows[index].comment).strip(" |")
+                for group in reviewed_groups
+            ]
+            rows.append(replace(
+                row, token_id=raw_group.token_id, surface=raw_group.surface, ref=raw_group.ref,
+                sign_span=raw_group.sign_span,
+                comment=self._merge_comments(*dict.fromkeys(comments), self._EDITORIAL_CHANGE_COMMENT),
+            ))
+        return replace(raw_group, rows=tuple(rows))
+
+    def _merge_identical_rows(self, rows: list[TokenRow]) -> list[TokenRow]:
+        """Alternatives of a split token can agree on one part; keep that part once."""
+        merged: dict[tuple[str, ...], TokenRow] = {}
+        for row in rows:
+            key = (row.analysis, row.dulat, row.pos, row.gloss, row.glos, row.parallels)
+            if key in merged:
+                merged[key] = replace(
+                    merged[key], comment=self._merge_comments(merged[key].comment, row.comment)
+                )
+            else:
+                merged[key] = row
+        return list(merged.values())
+
+    def _with_notes(self, group: TokenGroup, notes: tuple[str, ...]) -> TokenGroup:
+        if not notes:
+            return group
+        return replace(group, rows=tuple(
+            replace(row, comment=self._merge_comments(*notes, row.comment)) for row in group.rows
+        ))
 
     def _migrate_split_group(
         self,
@@ -229,7 +367,7 @@ class ReviewedTabletMigrator:
 
         migrated_groups: list[TokenGroup] = []
         for raw_index, raw_group in enumerate(raw_groups):
-            migrated_rows = migrated_by_index.get(raw_index)
+            migrated_rows = self._merge_identical_rows(migrated_by_index.get(raw_index, []))
             if migrated_rows:
                 migrated_groups.append(
                     TokenGroup(
@@ -305,7 +443,9 @@ class ReviewedTabletMigrator:
     def _split_semicolon_field(value: str, count: int) -> list[str] | None:
         if count <= 0:
             return []
-        parts = [part.strip() for part in value.split(";")]
+        # Components are separated with '|' (current convention) or ';' (older files).
+        separator = "|" if "|" in value else ";"
+        parts = [part.strip() for part in value.split(separator)]
         return parts if len(parts) == count else None
 
     @staticmethod
@@ -714,4 +854,6 @@ class ReviewedTabletMigrator:
         return groups
 
 
+# The pairing markers lose their meaning once the word is a single token.
+_MERGE_MARKER_RE = re.compile(r"MERGE WITH THE (?:PREVIOUS|NEXT)[:.]?\s*")
 _INLINE_ANALYSIS_COMMENT_RE = re.compile(r"^(?P<analysis>.+?)\s+#\s*(?P<comment>.+)$")

@@ -313,7 +313,7 @@ class ReviewedTabletMigratorTest(unittest.TestCase):
 
             self.assertIn(
                 "137913\tḥkm\tḥkm/\tḥkm\tn. m.\twise person\t"
-                "Migrated from legacy reviewed tokenization.",
+                "legacy | Migrated from legacy reviewed tokenization.",
                 output,
             )
             self.assertNotIn("\thkm/\thkm\tn. m.\twise one\tlegacy", output)
@@ -437,7 +437,7 @@ class ReviewedTabletMigratorTest(unittest.TestCase):
         self.assertTrue(output.startswith(self.HEADER_10))
         self.assertIn("9\tšlyṭ\tšlyṭ\tšlyṭ/\tšlyṭ\tn. m.\ttyrant\tnote\t|s¹-l-ṭ| → s¹lyṭ\t// 1.3 III:42", output)
 
-    def test_changed_surface_keeps_only_the_references_as_notes(self) -> None:
+    def test_changed_surface_keeps_comments_and_references_as_notes(self) -> None:
         output = self.migrate(
             self.HEADER_10 + "# KTU 1.3 V:31\t\t\t\t\t\t\t\t\t\n"
             "1\thkm\thkm\thkm/\thkm\tn. m.\twise one\tlegacy\t|ḥ-k-m| → ḥkm\t// 1.4 IV:41\n",
@@ -447,11 +447,10 @@ class ReviewedTabletMigratorTest(unittest.TestCase):
 
         self.assertIn(
             "137913\tḥkm\tḥkm\tḥkm/\tḥkm\tn. m.\twise person\t"
-            "Legacy GlOS: |ḥ-k-m| → ḥkm | Legacy parallels: // 1.4 IV:41 | "
+            "legacy | Legacy GlOS: |ḥ-k-m| → ḥkm | Legacy parallels: // 1.4 IV:41 | "
             "Migrated from legacy reviewed tokenization.\t\t",
             output,
         )
-        self.assertNotIn("legacy |", output)
 
     def test_split_token_keeps_glos_on_the_matching_lexeme_or_as_a_note(self) -> None:
         raw = "#---------------------------- KTU 1.2 III:3\n10\tw\tw\tw\n11\tḫss\tḫss\tḫss\n"
