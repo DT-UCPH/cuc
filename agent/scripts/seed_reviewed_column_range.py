@@ -2,9 +2,8 @@
 """Append auto-parse seed rows to an existing reviewed tablet, from a given
 column onward, preserving the hand-curated rows already in the file.
 
-Unlike build_reviewed_from_auto.py (which rewrites a whole tablet in the older
-7-column layout) this emits the current 8-column reviewed layout including the
-Text-Fabric `sign span`, and never touches rows already present.
+It emits the current 8-column reviewed layout including the Text-Fabric
+`sign span`, and never touches rows already present.
 
 Every appended row is marked `SEEDED` in the comments column so seeded content
 never masquerades as reviewed. Curation removes the marker. The marker sits

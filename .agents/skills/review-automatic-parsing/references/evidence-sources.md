@@ -5,9 +5,10 @@ No source here is sufficient alone, and they are not interchangeable. Recording
 `comment-conventions.md`.
 
 The worked precedent is `docs/KTU_1.5_agent_review_notes.md` (and
-`docs/KTU_1.3_1.4_agent_review_notes.md`), which show these sources being
+`docs/KTU_1.3_1.4_agent_review_notes.md`) on the
+`archive/claude-fable-5-review-material` branch, which show these sources being
 weighed row by row on the most heavily reviewed tablet in the corpus. Read the
-1.5 notes before a first review pass; they are shorter than this file.
+1.5 notes there before a first review pass; they are shorter than this file.
 
 ## The sources
 
