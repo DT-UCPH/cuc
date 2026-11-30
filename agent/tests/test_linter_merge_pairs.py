@@ -51,7 +51,7 @@ class LinterMergePairsTest(unittest.TestCase):
                     "/s:ś-b-b/",
                     "vb G suffc. 1 c. du.",
                     "to go around",
-                    "MERGE WITH THE NEXT: sbn+y = sbny, split across lines VI:3/4.",
+                    "MERGE WITH THE NEX: sbn+y = sbny, split across lines VI:3/4.",
                 ),
                 (
                     "2",

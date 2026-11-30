@@ -102,6 +102,27 @@ class LinterFeatureValidationTest(unittest.TestCase):
         messages = self._lint_messages("1\tipdk\tipd/+k\tỉpd\tn. m.\ttunic\t\n")
         self.assertIn("Nominal POS is missing explicit morphology from analysis: cstr.", messages)
 
+    def test_suffix_on_following_preposition_does_not_make_noun_construct(self) -> None:
+        messages = self._lint_messages(
+            "1\tibˤltn\tib(I)/ ˤl(I)~t+n\tỉb (I) | ʕl (I)\t"
+            "n. m. sg. abs. | prep. + encl. -t + 1 c. pl. suff.\tenemy | against us\t\n"
+        )
+        self.assertNotIn("Nominal POS is missing explicit morphology from analysis: cstr.", messages)
+
+    def test_multiword_analysis_still_checks_each_nominal_suffix(self) -> None:
+        messages = self._lint_messages(
+            "1\tibˤbdn\tib(I)/ ˤbd(I)/+n\tỉb (I) | ʕbd (I)\t"
+            "n. m. sg. abs. | n. m. sg. abs. + 1 c. pl. suff.\tenemy | our servant\t\n"
+        )
+        self.assertIn("Nominal POS is missing explicit morphology from analysis: cstr.", messages)
+
+    def test_other_component_cannot_supply_missing_verbal_features(self) -> None:
+        messages = self._lint_messages(
+            "1\tyqḥhn\t!y!(lqḥ[ hn\t/l-q-ḥ/ | hn\t"
+            "vb G prefc. | functor 3 m. sg.\ttake | behold\t\n"
+        )
+        self.assertIn("Verb POS is missing explicit morphology from analysis: 3 m. sg.", messages)
+
     def test_errors_when_feminine_plural_markers_are_omitted(self) -> None:
         messages = self._lint_messages("1\tggt\tgg/t=\tgg\tn.\troofs\t\n")
         self.assertIn("Nominal POS is missing explicit morphology from analysis: f. pl.", messages)

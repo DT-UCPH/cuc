@@ -1,13 +1,28 @@
 """Scoped demotions for generic parsing override lexemes."""
 
+import csv
 import tempfile
 import unittest
 from pathlib import Path
 
 from linter.lint import DulatEntry, lint_file, normalize_surface, normalize_udb
+from morph_features.analysis_decoder import decode_analysis, explicit_prefix_features
 
 
 class LinterGenericOverrideDemotionsTest(unittest.TestCase):
+    def test_worry_override_encodes_its_second_feminine_addressee(self) -> None:
+        path = Path(__file__).resolve().parents[1] / "data_sources/generic_parsing_overrides.tsv"
+        with path.open(encoding="utf-8", newline="") as handle:
+            row = next(
+                row for row in csv.DictReader(handle, delimiter="\t")
+                if row["surface form"] == "twḥln"
+            )
+        for analysis in row["morphological parsing"].split(";"):
+            self.assertEqual(
+                explicit_prefix_features(decode_analysis(analysis.strip())),
+                ("2", "f.", "sg."),
+            )
+
     def _lint_messages(
         self,
         *,

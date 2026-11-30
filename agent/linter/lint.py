@@ -1472,6 +1472,7 @@ class Issue:
     surface: str
     analysis: str
     message: str
+    field: str | None = None
 
 
 # -----------------------------
@@ -2064,6 +2065,8 @@ def is_out_tsv_header_row(parts: List[str]) -> bool:
 
 def is_labeled_tsv_header_row(parts: List[str]) -> bool:
     lowered = [part.strip().lower() for part in parts]
+    if len(lowered) == 10 and lowered[-2:] == ["glos", "parallels"]:
+        lowered = lowered[:-2]
     if lowered == OUT_TSV_HEADER_COLUMNS:
         return True
     return (
@@ -2089,6 +2092,9 @@ def file_has_reviewed_sign_span_column(path: Path, lines: List[str]) -> bool:
 
 def drop_reviewed_sign_span_column(parts: List[str], has_sign_span_column: bool) -> List[str]:
     if has_sign_span_column and len(parts) >= 3 and (parts[0] or "").strip().isdigit():
+        # Reference columns do not become part of the morphology/comment payload.
+        if len(parts) == 10:
+            parts = parts[:8]
         return parts[:2] + parts[3:]
     return parts
 
@@ -2427,7 +2433,7 @@ def pos_grammar_problems(pos_value: str) -> List[str]:
     return problems
 
 
-MERGE_NEXT_RE = re.compile(r"\bMERGE WITH THE NEXT\b", re.IGNORECASE)
+MERGE_NEXT_RE = re.compile(r"\bMERGE WITH THE NEXT?\b", re.IGNORECASE)
 MERGE_PREVIOUS_RE = re.compile(r"\bMERGE WITH THE PREVIOUS\b", re.IGNORECASE)
 
 
@@ -2912,6 +2918,8 @@ def lint_file(
         # For clitic ambiguity resolution: map declared col4 token -> selected col5 POS
         selected_pos_by_declared: Dict[Tuple[str, str], str] = {}
         unresolved_declared_variant_indexes = set()
+        # A reviewed analysis can have a POS and gloss without a DULAT entry.
+        no_dulat_reference = has_reviewed_sign_span_column and len(parts) >= 6 and not parts[3].strip()
 
         # Structured 6-column format:
         # 1=id, 2=surface, 3=analysis variants, 4=DULAT entries, 5=POS tags, 6=glosses
@@ -3025,6 +3033,7 @@ def lint_file(
                         surface,
                         analysis,
                         "Column 4 count must match analysis variant count",
+                        field="dulat",
                     )
                 )
             if analysis_variants and pos_variants and len(pos_variants) != len(analysis_variants):
@@ -3037,6 +3046,7 @@ def lint_file(
                         surface,
                         analysis,
                         "Column 5 count must match analysis variant count",
+                        field="pos",
                     )
                 )
             if (
@@ -3053,6 +3063,7 @@ def lint_file(
                         surface,
                         analysis,
                         "Column 6 count should match analysis variant count",
+                        field="gloss",
                     )
                 )
 
@@ -3079,7 +3090,7 @@ def lint_file(
                             p.strip() for p in g_field.rsplit(",", len(d_tokens) - 1) if p.strip()
                         ]
 
-                    if not d_tokens:
+                    if not d_tokens and not no_dulat_reference:
                         is_generic_override = variant_uses_generic_override_lexeme(
                             surface=surface,
                             analysis_variant=a_var,
@@ -3095,13 +3106,14 @@ def lint_file(
                                 surface,
                                 a_var,
                                 "Missing DULAT entry token(s) in column 4",
+                                field="dulat",
                             )
                         )
                         continue
                     unresolved_analysis = is_unresolved_placeholder(a_var)
-                    unresolved_declared = all(is_unresolved_placeholder(x) for x in d_tokens)
+                    unresolved_declared = bool(d_tokens) and all(is_unresolved_placeholder(x) for x in d_tokens)
                     if unresolved_analysis:
-                        if not unresolved_declared:
+                        if d_tokens and not unresolved_declared:
                             issues.append(
                                 Issue(
                                     "warning",
@@ -3222,7 +3234,7 @@ def lint_file(
                                 feature_message,
                             )
                         )
-                    if len(p_tokens) > len(d_tokens):
+                    if d_tokens and len(p_tokens) > len(d_tokens):
                         issues.append(
                             Issue(
                                 "error",
@@ -3232,9 +3244,10 @@ def lint_file(
                                 surface,
                                 a_var,
                                 "POS tokens must map to existing DULAT tokens in column 4",
+                                field="pos",
                             )
                         )
-                    if len(g_tokens) > len(d_tokens):
+                    if d_tokens and len(g_tokens) > len(d_tokens):
                         issues.append(
                             Issue(
                                 "error",
@@ -3244,6 +3257,7 @@ def lint_file(
                                 surface,
                                 a_var,
                                 "Gloss tokens must map to existing DULAT tokens in column 4",
+                                field="gloss",
                             )
                         )
 
@@ -3259,6 +3273,7 @@ def lint_file(
                                     surface,
                                     a_var,
                                     "Empty DULAT token in column 4",
+                                    field="dulat",
                                 )
                             )
                             continue
@@ -3310,6 +3325,7 @@ def lint_file(
                                     surface,
                                     a_var,
                                     f"Unknown DULAT token in column 4: {dtok}",
+                                    field="dulat",
                                 )
                             )
                             continue
@@ -3912,6 +3928,7 @@ def lint_file(
                                 surface,
                                 analysis,
                                 f"POS grammar: {problem}",
+                                field="pos",
                             )
                         )
 
@@ -3986,7 +4003,7 @@ def lint_file(
                     )
                 )
 
-        if db_checks and not is_structured_multiword_analysis(
+        if db_checks and not no_dulat_reference and not is_structured_multiword_analysis(
             analysis,
             parts[3] if len(parts) >= 4 else "",
         ):

@@ -23,6 +23,23 @@ def inferable_feature_issues(
     surface: str = "",
     dulat: str = "",
 ) -> list[str]:
+    # A physical token can contain several lexical words. Each POS belongs
+    # to its corresponding analysis: a suffix on a later preposition must
+    # not make an earlier noun construct (e.g. ib(I)/ ˤl(I)~t+n).
+    components = analysis.split()
+    positions = [part.strip() for part in pos_field.split("|")]
+    lemmas = [part.strip() for part in dulat.split("|")]
+    if len(components) > 1 and len(components) == len(positions):
+        issues: list[str] = []
+        for index, (component, position) in enumerate(zip(components, positions)):
+            issues.extend(
+                inferable_feature_issues(
+                    component,
+                    position,
+                    dulat=lemmas[index] if len(lemmas) == len(components) else "",
+                )
+            )
+        return list(dict.fromkeys(issues))
     return verbal_feature_issues(
         analysis,
         pos_field,

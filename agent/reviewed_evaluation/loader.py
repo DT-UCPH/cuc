@@ -76,6 +76,8 @@ class MorphologyTsvLoader:
     @staticmethod
     def _normalize_parts(line: str, *, has_sign_span: bool = False) -> list[str]:
         parts = line.split("\t")
+        if has_sign_span and len(parts) == 10:
+            parts = parts[:8]  # GlOS/parallels are references, not morphology.
         expected_columns = 8 if has_sign_span else 7
         if len(parts) < expected_columns:
             parts += [""] * (expected_columns - len(parts))
