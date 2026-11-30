@@ -33,6 +33,7 @@ from linter.lint import (  # noqa: E402
     reconstruct_surface_from_analysis as RC,
 )
 from project_paths import get_project_paths  # noqa: E402
+from text_fabric import ensure_generated_cuc_tablet_sources  # noqa: E402
 
 SEED_MARK = "## SEEDED from auto-parse; not yet hand-reviewed."
 ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"]
@@ -71,6 +72,9 @@ def main() -> int:
         paths.generated_sources_dir / "cuc_tablets_tsv" / args.version / f"KTU {args.tablet}.tsv"
     )
     rev_path = repo / "reviewed" / f"KTU {args.tablet}.tsv"
+    # The raw TF tablet sources are gitignored; build them from tf/ when absent.
+    if not gen_path.exists():
+        ensure_generated_cuc_tablet_sources(paths, gen_path.parent)
     for p in (auto_path, gen_path, rev_path):
         if not p.exists():
             raise SystemExit(f"missing: {p}")
