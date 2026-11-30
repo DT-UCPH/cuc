@@ -1,0 +1,1181 @@
+@node
+@dataset=cuc
+@datasetName=Copenhagen Ugarit Corpus
+@description=True for invisible source-position anchors
+@licence=Creative Commons Attribution-NonCommercial 4.0 International License
+@licenceUrl=http://creativecommons.org/licenses/by-nc/4.0/
+@valueType=str
+@version=0.3.0
+@writtenBy=Text-Fabric
+@dateWritten=2026-11-18T16:58:02+00:00Z
+
+True
+True
+True
+703	True
+True
+1674	True
+True
+2988	True
+True
+4245	True
+True
+True
+True
+6254	True
+True
+6689	True
+True
+7918	True
+True
+9521	True
+True
+9945	True
+True
+11446	True
+12927	True
+13126	True
+14186	True
+14946	True
+True
+15592	True
+True
+16623	True
+17626	True
+19528	True
+19555	True
+19929	True
+21051	True
+22107	True
+22676	True
+22687	True
+23339	True
+True
+23924	True
+True
+24658	True
+True
+25254	True
+True
+25742	True
+True
+26344	True
+27621	True
+28340	True
+True
+28784	True
+30785	True
+31330	True
+31997	True
+32315	True
+32322	True
+32574	True
+True
+32933	True
+33405	True
+True
+34142	True
+35216	True
+True
+35706	True
+True
+36910	True
+36916	True
+36935	True
+36960	True
+36982	True
+37004	True
+37025	True
+37044	True
+37063	True
+37083	True
+37103	True
+37128	True
+37151	True
+37175	True
+37218	True
+37243	True
+37350	True
+37401	True
+37420	True
+37444	True
+37465	True
+37485	True
+37507	True
+37530	True
+37553	True
+37579	True
+37601	True
+37622	True
+37646	True
+37669	True
+37687	True
+37694	True
+39320	True
+41721	True
+42303	True
+42421	True
+True
+42914	True
+True
+43368	True
+True
+43785	True
+44220	True
+44386	True
+True
+45403	True
+46288	True
+46553	True
+True
+46840	True
+47729	True
+48730	True
+49821	True
+True
+50769	True
+True
+True
+True
+True
+True
+51536	True
+True
+52995	True
+53848	True
+True
+True
+True
+True
+True
+60314	True
+True
+60653	True
+True
+True
+True
+True
+True
+60684	True
+True
+True
+61364	True
+62014	True
+True
+True
+True
+62089	True
+62258	True
+62354	True
+62388	True
+62500	True
+62566	True
+62607	True
+62641	True
+62760	True
+62794	True
+65234	True
+65601	True
+True
+65797	True
+True
+65883	True
+True
+65901	True
+65951	True
+True
+True
+65978	True
+65991	True
+True
+66277	True
+True
+66339	True
+True
+66403	True
+True
+66452	True
+66502	True
+66525	True
+True
+66554	True
+True
+66584	True
+True
+67183	True
+True
+67323	True
+67440	True
+67819	True
+68180	True
+68603	True
+68984	True
+69031	True
+70303	True
+70594	True
+70680	True
+70799	True
+70855	True
+70966	True
+71048	True
+71131	True
+71208	True
+71268	True
+71346	True
+71409	True
+71480	True
+71541	True
+71610	True
+71682	True
+71826	True
+72112	True
+72276	True
+72294	True
+72313	True
+72335	True
+72354	True
+72369	True
+72388	True
+72408	True
+72706	True
+73313	True
+73720	True
+73989	True
+74234	True
+True
+74277	True
+True
+74575	True
+74592	True
+74602	True
+74635	True
+74644	True
+74652	True
+True
+74665	True
+74680	True
+74695	True
+74708	True
+74720	True
+74741	True
+74849	True
+74868	True
+75092	True
+75158	True
+True
+75210	True
+True
+75441	True
+True
+75517	True
+75563	True
+75592	True
+True
+75892	True
+76132	True
+76299	True
+76456	True
+77019	True
+77045	True
+77092	True
+77397	True
+77505	True
+77716	True
+78329	True
+True
+78413	True
+78467	True
+78513	True
+78675	True
+78874	True
+78937	True
+78950	True
+79044	True
+79098	True
+79151	True
+79226	True
+79417	True
+79577	True
+79662	True
+79830	True
+80032	True
+80042	True
+80100	True
+True
+80129	True
+80146	True
+80234	True
+True
+80294	True
+80343	True
+80576	True
+80886	True
+80963	True
+81181	True
+81229	True
+81249	True
+81270	True
+81289	True
+81305	True
+81314	True
+81596	True
+81836	True
+82010	True
+82427	True
+True
+True
+82595	True
+82708	True
+82925	True
+True
+83076	True
+True
+83125	True
+83166	True
+83499	True
+83710	True
+True
+84078	True
+True
+True
+84177	True
+84327	True
+84407	True
+True
+84478	True
+84945	True
+84960	True
+85042	True
+85099	True
+85157	True
+85239	True
+85319	True
+85401	True
+85449	True
+85523	True
+85694	True
+85768	True
+85817	True
+85872	True
+85955	True
+86074	True
+86202	True
+True
+86356	True
+86388	True
+86484	True
+86513	True
+86563	True
+86618	True
+86718	True
+88047	True
+88127	True
+88239	True
+88280	True
+88424	True
+88483	True
+88654	True
+True
+88837	True
+88892	True
+89105	True
+89439	True
+90010	True
+90639	True
+91280	True
+91360	True
+91614	True
+91630	True
+91709	True
+91746	True
+91776	True
+True
+91802	True
+91967	True
+True
+92092	True
+True
+92175	True
+True
+92390	True
+92548	True
+92703	True
+92864	True
+93017	True
+93173	True
+93334	True
+93487	True
+93647	True
+93801	True
+93908	True
+94150	True
+94378	True
+94408	True
+94434	True
+94461	True
+94486	True
+94510	True
+94538	True
+94570	True
+94595	True
+94617	True
+True
+True
+94636	True
+94656	True
+94676	True
+94699	True
+94729	True
+94758	True
+94787	True
+94815	True
+94981	True
+95023	True
+95054	True
+95078	True
+95101	True
+95130	True
+95172	True
+95218	True
+95250	True
+95280	True
+95314	True
+95356	True
+95410	True
+95442	True
+95482	True
+95513	True
+95551	True
+95585	True
+95623	True
+95645	True
+95665	True
+95683	True
+95725	True
+True
+95763	True
+95799	True
+95835	True
+95872	True
+95910	True
+95947	True
+95984	True
+96013	True
+96068	True
+96112	True
+96159	True
+96205	True
+96263	True
+96304	True
+96343	True
+96373	True
+96413	True
+96456	True
+96488	True
+96522	True
+96544	True
+96580	True
+96615	True
+96642	True
+96674	True
+96704	True
+96787	True
+96867	True
+96940	True
+96992	True
+97062	True
+97090	True
+97131	True
+97202	True
+97263	True
+97306	True
+True
+True
+97325	True
+97340	True
+97354	True
+97377	True
+97415	True
+97445	True
+97525	True
+97547	True
+97569	True
+97598	True
+97618	True
+97651	True
+97691	True
+97710	True
+97725	True
+97742	True
+98261	True
+98701	True
+99046	True
+True
+99095	True
+99939	True
+99970	True
+100001	True
+100032	True
+100063	True
+100091	True
+100122	True
+100147	True
+100179	True
+100208	True
+100233	True
+100258	True
+100285	True
+100306	True
+100325	True
+100343	True
+True
+100361	True
+100376	True
+100396	True
+100417	True
+100443	True
+100469	True
+100497	True
+100523	True
+100546	True
+100568	True
+100594	True
+101011	True
+101272	True
+101294	True
+101313	True
+101345	True
+101364	True
+101384	True
+101402	True
+101421	True
+101438	True
+101454	True
+101460	True
+101473	True
+101485	True
+101500	True
+101586	True
+101620	True
+101637	True
+102155	True
+102251	True
+102287	True
+102336	True
+102370	True
+102386	True
+102401	True
+True
+102866	True
+103441	True
+True
+103515	True
+103665	True
+103692	True
+103734	True
+103859	True
+104086	True
+104154	True
+True
+104179	True
+104206	True
+104238	True
+104268	True
+104302	True
+104334	True
+104365	True
+104398	True
+104430	True
+104463	True
+104495	True
+104518	True
+104542	True
+104585	True
+104596	True
+104717	True
+104745	True
+104773	True
+104800	True
+104820	True
+104847	True
+104873	True
+104895	True
+104916	True
+104938	True
+104965	True
+104987	True
+105009	True
+105034	True
+105063	True
+105094	True
+105127	True
+True
+105149	True
+105168	True
+105194	True
+105220	True
+105243	True
+105262	True
+105285	True
+105307	True
+105579	True
+105647	True
+True
+105764	True
+True
+105858	True
+True
+105915	True
+106099	True
+106306	True
+106316	True
+106570	True
+106597	True
+True
+106661	True
+106834	True
+106869	True
+106912	True
+106932	True
+106948	True
+106967	True
+107017	True
+107079	True
+107102	True
+107115	True
+107142	True
+107171	True
+True
+107301	True
+107412	True
+107587	True
+107654	True
+107704	True
+107752	True
+107854	True
+107898	True
+107942	True
+107994	True
+108137	True
+108346	True
+True
+108507	True
+108519	True
+108531	True
+108544	True
+108549	True
+108560	True
+108569	True
+108577	True
+108603	True
+108621	True
+108641	True
+108652	True
+108666	True
+108680	True
+108695	True
+108805	True
+True
+108935	True
+True
+109125	True
+109236	True
+True
+109459	True
+109556	True
+True
+109598	True
+109639	True
+109716	True
+109774	True
+109815	True
+109835	True
+110062	True
+110075	True
+110306	True
+True
+110540	True
+110896	True
+111005	True
+111226	True
+112016	True
+112047	True
+112080	True
+112106	True
+112133	True
+112160	True
+112190	True
+112220	True
+112251	True
+112280	True
+112334	True
+True
+112637	True
+True
+112661	True
+112680	True
+112706	True
+112728	True
+112749	True
+112771	True
+112795	True
+True
+112806	True
+112819	True
+112832	True
+112844	True
+True
+112905	True
+True
+112953	True
+True
+113054	True
+113090	True
+113122	True
+True
+113136	True
+113146	True
+113158	True
+113170	True
+True
+113298	True
+True
+113371	True
+113984	True
+113996	True
+114029	True
+114179	True
+114217	True
+114262	True
+114304	True
+114355	True
+114398	True
+114445	True
+114495	True
+114532	True
+114570	True
+114629	True
+True
+114670	True
+114792	True
+114851	True
+114914	True
+114960	True
+115020	True
+True
+115346	True
+True
+115511	True
+115840	True
+115969	True
+116715	True
+116805	True
+116829	True
+116912	True
+117135	True
+True
+117293	True
+True
+117487	True
+117684	True
+True
+117824	True
+117908	True
+True
+117974	True
+118047	True
+118083	True
+118120	True
+118155	True
+118183	True
+118196	True
+118324	True
+118673	True
+True
+119020	True
+119033	True
+119075	True
+119121	True
+True
+119170	True
+119871	True
+119902	True
+119969	True
+True
+120720	True
+120866	True
+120952	True
+120982	True
+121066	True
+121402	True
+True
+121548	True
+121665	True
+121737	True
+True
+True
+121838	True
+121854	True
+121918	True
+122017	True
+122091	True
+122269	True
+122432	True
+122566	True
+122712	True
+True
+122814	True
+124159	True
+124274	True
+124321	True
+124380	True
+124922	True
+126038	True
+True
+126210	True
+126448	True
+129900	True
+130079	True
+130115	True
+130154	True
+130433	True
+131932	True
+True
+132137	True
+133027	True
+133713	True
+133778	True
+133818	True
+133843	True
+134002	True
+134452	True
+134600	True
+134716	True
+134871	True
+True
+135183	True
+True
+135257	True
+True
+135309	True
+True
+135354	True
+True
+135490	True
+True
+135568	True
+True
+135988	True
+True
+136135	True
+True
+136223	True
+True
+136385	True
+136498	True
+136782	True
+136939	True
+137142	True
+True
+137189	True
+True
+137283	True
+137378	True
+138922	True
+140125	True
+True
+140209	True
+140779	True
+140938	True
+141265	True
+141421	True
+141611	True
+141813	True
+144301	True
+144422	True
+144466	True
+True
+144578	True
+True
+144683	True
+True
+144774	True
+True
+144796	True
+147067	True
+148020	True
+148048	True
+148117	True
+148357	True
+True
+148389	True
+149212	True
+149600	True
+149773	True
+149794	True
+True
+149835	True
+149928	True
+150077	True
+150151	True
+150191	True
+150232	True
+150271	True
+150356	True
+150403	True
+150422	True
+150438	True
+150633	True
+150779	True
+150829	True
+151248	True
+151279	True
+151329	True
+151340	True
+151365	True
+151541	True
+True
+151688	True
+151792	True
+151853	True
+151858	True
+151875	True
+152046	True
+152069	True
+152094	True
+152120	True
+152149	True
+152179	True
+152203	True
+152228	True
+152266	True
+152295	True
+152324	True
+152353	True
+152382	True
+152413	True
+152467	True
+152685	True
+152831	True
+152863	True
+153242	True
+153389	True
+True
+153414	True
+153648	True
+True
+153746	True
+153775	True
+153803	True
+153831	True
+153860	True
+153889	True
+154135	True
+154236	True
+154391	True
+154567	True
+True
+154712	True
+True
+154744	True
+154776	True
+154799	True
+154820	True
+154848	True
+154927	True
+155124	True
+155149	True
+155174	True
+155209	True
+155235	True
+155288	True
+155347	True
+155413	True
+155454	True
+155487	True
+True
+155583	True
+155628	True
+155669	True
+155707	True
+155751	True
+155805	True
+True
+155893	True
+155984	True
+True
+156058	True
+156112	True
+156164	True
+156207	True
+156484	True
+True
+156660	True
+156703	True
+156738	True
+156775	True
+156815	True
+156854	True
+156906	True
+156952	True
+156984	True
+157017	True
+157051	True
+157088	True
+157134	True
+157161	True
+157174	True
+157191	True
+157226	True
+157255	True
+157282	True
+157309	True
+157339	True
+157382	True
+157408	True
+157446	True
+157470	True
+157493	True
+157518	True
+157550	True
+157592	True
+157679	True
+157737	True
+157810	True
+158035	True
+158070	True
+158118	True
+158226	True
+158333	True
+158407	True
+True
+158499	True
+True
+158635	True
+158804	True
+158817	True
+158830	True
+158843	True
+True
+158901	True
+159352	True
+True
+159434	True
+True
+159495	True
+True
+159585	True
+True
+159624	True
+159673	True
+True
+159769	True
+159864	True
+True
+159907	True
+159957	True
+159963	True
+159976	True
+159990	True
+160014	True
+160030	True
+160046	True
+160064	True
+160072	True
+160081	True
+160089	True
+160096	True
+160105	True
+160112	True
+160939	True
+161078	True
+161470	True
+161484	True
+161499	True
+161556	True
+161581	True
+161637	True
+True
+161692	True
+161740	True
+161863	True
+161909	True
+True
+162095	True
+True
+162119	True
+162146	True
+162159	True
+162173	True
+162200	True
+162215	True
+162230	True
+162245	True
+162259	True
+162274	True
+162289	True
+162307	True
+162318	True
+162329	True
+162342	True
+162352	True
+162361	True
+162376	True
+162384	True
+162395	True
+162405	True
+162563	True
+162585	True
+162608	True
+162646	True
+162685	True
+162755	True
+162815	True
+162832	True
+162850	True
+162867	True
+162883	True
+162900	True
+162913	True
+162924	True
+162941	True
+162974	True
+162993	True
+True
+163042	True
+163073	True
+163099	True
+163120	True
+163622	True
+163668	True
+163839	True
+163955	True
+163959	True
+164001	True
+164011	True
+164095	True
+True
+164114	True
+164119	True
+164156	True
+164165	True
+164188	True
+164334	True
+164458	True
+164504	True
+164986	True
+165019	True
+165050	True
+165080	True
+165148	True
+165183	True
+165459	True
+True
+165489	True
+True
+165588	True
+165695	True
+165702	True
+165752	True
+True
+165790	True
