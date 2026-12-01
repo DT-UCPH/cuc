@@ -13,7 +13,7 @@ _NORMALIZE_MAP = str.maketrans(
     }
 )
 
-_LETTER_RE = re.compile(r"[A-Za-zˤʔḫṣṯẓġḏḥṭšʕʿảỉủ]")
+_LETTER_RE = re.compile(r"[A-Za-zˤʔḫṣṯẓġḏḥṭšśʕʿảỉủ]")
 
 
 def normalize_surface(text: str) -> str:

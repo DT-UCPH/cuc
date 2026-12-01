@@ -1036,7 +1036,13 @@ class VerbStemSuffixMarkerFixerTest(unittest.TestCase):
     def test_adds_passive_marker_for_passive_stem(self) -> None:
         row = TabletRow("1", "qtl", "qtl[", "/q-t-l/", "vb Dpass", "to be killed", "")
         result = self.fixer.refine_row(row)
-        self.assertEqual(result.analysis, "qtl[:pass")
+        self.assertEqual(result.analysis, "qtl[:d:pass")
+
+    def test_keeps_g_passive_distinct_from_d_and_l_passive(self) -> None:
+        for stem, expected in [("Gpass", ":pass"), ("Dpass", ":d:pass"), ("Lpass", ":l:pass")]:
+            with self.subTest(stem=stem):
+                row = TabletRow("1", "qtl", "qtl[", "/q-t-l/", f"vb {stem}", "", "")
+                self.assertEqual(self.fixer.refine_row(row).analysis, f"qtl[{expected}")
 
     def test_keeps_nonverbal_row_unchanged(self) -> None:
         row = TabletRow("1", "kbd", "kbd/", "kbd (I)", "n. f.", "liver", "")
