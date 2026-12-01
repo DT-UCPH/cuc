@@ -216,7 +216,7 @@ class TabletParsingPipeline:
             # Curated overrides are final readings, but the verb and POS steps
             # above rewrite them (ˤryt lost its D notation and person). Apply
             # them again and expand their variants.
-            GenericParsingOverrideFixer(),
+            GenericParsingOverrideFixer(restore_rewritten_only=True),
             VariantRowUnwrapper(),
             UnwrappedDuplicatePruner(),
             # After every repair step has run, tokens that still cannot
