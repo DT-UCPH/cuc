@@ -740,6 +740,10 @@ def _force_case(candidate: Candidate, case: str) -> Candidate:
     if not (_candidate_accepts_construct_chain(candidate) or _candidate_is_modifier(candidate)):
         return candidate
     pos = candidate.pos
+    # A noun with a pronominal suffix is in construct state; forcing only the
+    # case must not lose that state (e.g. l pnh 'before him': pn(m/+h).
+    if "+" in candidate.analysis and not re.search(r"(?<!\w)(abs\.|cstr\.)(?!\w)", pos):
+        pos = f"{_CASE_RE.sub('', pos).strip()} cstr.".strip()
     if _CASE_RE.search(pos):
         pos = _CASE_RE.sub(case, pos)
     else:

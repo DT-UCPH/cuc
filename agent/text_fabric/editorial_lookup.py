@@ -139,7 +139,12 @@ def load_edited_reading_overrides(path: Path) -> dict[str, str]:
         line_id = (parts[0] or "").strip()
         if not line_id:
             continue
-        edited = edited_reading_surface(parts[1] or "", parts[3] or "")
+        span = parts[3] or ""
+        # Parenthetical remarks and internal word dividers are heterogeneous;
+        # no single edited word can be inferred from them automatically.
+        if "(" in span or ")" in span or "." in span:
+            continue
+        edited = edited_reading_surface(parts[1] or "", span)
         if edited is None:
             continue
         previous = overrides.get(line_id)

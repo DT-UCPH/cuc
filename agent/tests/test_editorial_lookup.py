@@ -62,6 +62,14 @@ class EditorialLookupTest(unittest.TestCase):
         )
         self.assertIsNone(corrected_editorial_lookup_surface("gmpn", "x[[m]]pn"))
 
+    def test_edited_readings_skip_dividers_and_remarks(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            source = Path(tmp_dir) / "KTU 3.9.tsv"
+            source.write_text(
+                "1\tlwkmwkm\tlwkmwkm\tl[[w]]km .[[w]]km\n2\txk\txk\t[[x]]k\n", encoding="utf-8"
+            )
+            self.assertEqual(load_edited_reading_overrides(source), {"2": "k"})
+
     def test_loads_alias_by_token_id(self) -> None:
         with tempfile.TemporaryDirectory() as tmp_dir:
             source = Path(tmp_dir) / "KTU 1.5.tsv"
@@ -105,6 +113,24 @@ class EditorialLookupTest(unittest.TestCase):
                 row,
             )
             self.assertTrue(analysis_matches_surface("gmpn", "g&mpn(III)/"))
+
+    def test_one_letter_edited_reading_is_not_looked_up(self) -> None:
+        # [[x]]k leaves only k: too little to choose among k (I)-(III).
+        entry = Entry(entry_id=2000, lemma="k", hom="III", pos="functor", gloss="when", wiki_tr="")
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            output = Path(tmp_dir) / "KTU 1.6.tsv"
+            output.write_text(
+                "#---------------------------- KTU 1.6 I:1\n"
+                "193000\txk\t?\t?\t?\t?\tDULAT: NOT FOUND\n",
+                encoding="utf-8",
+            )
+            refine_file(
+                path=output, out_path=output, forms_map={"k": [entry]}, lemma_map={"k": [entry]},
+                suffix_map={}, forms_morph={}, reverse_mentions={}, entry_ref_count={},
+                entry_tablets={}, entry_family_count={}, editorial_lookup_overrides={"193000": "k"},
+            )
+            row = output.read_text(encoding="utf-8").splitlines()[1]
+            self.assertNotIn("k (III)", row)
 
     def test_editorial_lookup_preserves_exact_lemma_homonyms_missing_from_forms(self) -> None:
         common = Entry(1590, "gpn", "I", "n. m.", "vine", "")

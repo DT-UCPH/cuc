@@ -231,6 +231,18 @@ class SpacyMorphContextTest(unittest.TestCase):
             ["n. m. sg. cstr. gen."],
         )
 
+    def test_suffix_bearing_nominal_without_state_after_preposition_becomes_construct(self) -> None:
+        # KTU 1.161 l pnh: the candidate arrives without a state, and forcing
+        # the genitive must not leave the suffixed noun stateless.
+        doc = self._doc_from_lines(
+            "1\tl\tl(I)\tl (I)\tprep.\tto\t",
+            "2\tpnh\tpn(m/+h\tpnm\tn. m. pl. tant.\tin front\t",
+        )
+        self.assertEqual(
+            [candidate.pos for candidate in doc[1]._.resolved_candidates],
+            ["n. m. pl. tant. cstr. gen."],
+        )
+
     def test_preposition_with_suffix_does_not_force_next_nominal_genitive(self) -> None:
         doc = self._doc_from_lines(
             "1\tˤmy\tˤm(I)+y\tʕm (I)\tprep.\tto\t",

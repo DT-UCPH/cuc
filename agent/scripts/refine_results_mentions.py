@@ -2228,6 +2228,13 @@ def refine_file(
         has_edited_reading = line_id in (editorial_lookup_overrides or {})
         editorial_lookup_surface = (editorial_lookup_overrides or {}).get(line_id)
         analysis_surface = editorial_lookup_surface if has_edited_reading else surface
+        # The edited reading is always the analysis target, but a one-letter
+        # remainder ([[x]]k -> k) is too little evidence for a DULAT lookup.
+        lexical_lookup_surface = (
+            editorial_lookup_surface
+            if editorial_lookup_surface and len(normalize_lookup(editorial_lookup_surface)) >= 2
+            else None
+        )
 
         # preserve empty and fully broken rows
         if not surface:
@@ -2267,7 +2274,7 @@ def refine_file(
             entry_family_count,
             direct_reference_index=direct_reference_index,
             max_variants=AUTOMATIC_MAX_VARIANTS,
-            editorial_lookup_surface=editorial_lookup_surface,
+            editorial_lookup_surface=lexical_lookup_surface,
         )
 
         if not variants:
