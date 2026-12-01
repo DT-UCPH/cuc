@@ -31,6 +31,31 @@ class TabletParsingPipelineTest(unittest.TestCase):
             self.assertNotIn("formula-trigram", [step.name for step in pipeline._refinement_steps])
             self.assertNotIn("formula-bigram", [step.name for step in pipeline._refinement_steps])
 
+    def test_overrides_and_reconstruction_pruning_follow_the_rewriting_steps(self):
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            root = Path(tmp_dir)
+            (root / "src").mkdir()
+            (root / "out").mkdir()
+            config = PipelineConfig(
+                source_dir=root / "src",
+                out_dir=root / "out",
+                dulat_db=root / "dulat.sqlite",
+                udb_db=root / "udb.sqlite",
+                include_existing=False,
+            )
+            names = [step.name for step in TabletParsingPipeline(config=config)._refinement_steps]
+
+            def last(name):
+                return len(names) - 1 - names[::-1].index(name)
+
+            # Curated overrides have the final word over verb and POS rewriting.
+            self.assertGreater(last("generic-parsing-override"), last("verbal-feature-completion"))
+            self.assertGreater(last("generic-parsing-override"), last("verb-stem-suffix-marker"))
+            # Pruning sees analyses only after erased signs are removed.
+            self.assertGreater(
+                last("variant-reconstruction-pruner"), last("editorial-morphology-normalizer")
+            )
+
     def test_pipeline_uses_integrated_spacy_offering_context_step(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)

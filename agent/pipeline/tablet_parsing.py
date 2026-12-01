@@ -213,9 +213,18 @@ class TabletParsingPipeline:
             PostVerbVariantReconstructionPruner(),
             # Run after candidate expansion; preserve both sourced finite readings.
             YtbMessengerReadingPruner(),
+            # Curated overrides are final readings, but the verb and POS steps
+            # above rewrite them (ˤryt lost its D notation and person). Apply
+            # them again and expand their variants.
+            GenericParsingOverrideFixer(),
+            VariantRowUnwrapper(),
+            UnwrappedDuplicatePruner(),
             # After every repair step has run, tokens that still cannot
             # reconstruct fall back to '?' with a DULAT candidate hint.
             EditorialMorphologyNormalizer(),
+            # Only after the erased signs are removed can a variant (btk:
+            # b(t(I)/t) shadow a sibling that keeps an erased sign as a suffix.
+            VariantReconstructionPruner(),
             UnresolvableTokenFallback(),
             DulatSourceProvenanceAnnotator(dulat_db=self.config.dulat_db),
             # Keep schema pass last so any content-changing steps still end in
