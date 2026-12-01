@@ -13,6 +13,7 @@ _ISSUE_RE = re.compile(
 _FIRST_SEEN_LINE_RE = re.compile(r"(?<=first seen on line) \d+")
 _IDS_RE = re.compile(r"(?<=ids:) [^;)]+")
 _LINES_RE = re.compile(r"(?<=lines:) [^;)]+")
+_VERSION_DIR_RE = re.compile(r"^auto_parsing/[^/]+/")
 
 
 @dataclass(frozen=True)
@@ -94,15 +95,36 @@ def read_lint_issues(path: Path, *, level: str = "ERROR") -> list[RegressionIssu
     return parse_lint_issues(path.read_text(encoding="utf-8"), level=level)
 
 
+def cross_version_signature(issue: RegressionIssue) -> tuple[str, str, str, str]:
+    """The signature of an issue with the TF version directory left out.
+
+    Used when a new automatic version is compared with the same tablet in an
+    earlier version; ordinary comparisons keep versions apart.
+    """
+    level, filename, surface, message = issue.signature
+    return level, _VERSION_DIR_RE.sub("auto_parsing/", filename), surface, message
+
+
 def find_new_issues(
-    baseline: list[RegressionIssue], candidate: list[RegressionIssue]
+    baseline: list[RegressionIssue],
+    candidate: list[RegressionIssue],
+    *,
+    across_versions: bool = False,
+    known_surfaces: set[str] | None = None,
 ) -> list[RegressionIssue]:
-    """Return candidate occurrences not covered by the baseline multiset."""
-    remaining = Counter(issue.signature for issue in baseline)
+    """Return candidate occurrences not covered by the baseline multiset.
+
+    With ``known_surfaces``, issues on a surface the baseline text does not
+    contain are left out: a word the earlier text did not have cannot regress.
+    """
+    key = cross_version_signature if across_versions else (lambda issue: issue.signature)
+    remaining = Counter(key(issue) for issue in baseline)
     new_issues: list[RegressionIssue] = []
     for issue in candidate:
-        if remaining[issue.signature] > 0:
-            remaining[issue.signature] -= 1
+        if known_surfaces is not None and issue.surface and issue.surface not in known_surfaces:
+            continue
+        if remaining[key(issue)] > 0:
+            remaining[key(issue)] -= 1
         else:
             new_issues.append(issue)
     return new_issues
