@@ -40,11 +40,11 @@ class LateOverrideRestorationTest(unittest.TestCase):
 
 
 class StandaloneNunOverrideTest(unittest.TestCase):
-    def test_only_emits_variants_with_morphological_encodings(self) -> None:
+    def test_preserves_the_encoded_contracted_suffix_variant(self) -> None:
         row = GenericParsingOverrideFixer().refine_row(TabletRow("1", "n", "?", "?", "?", "?", ""))
         analyses = [analysis.strip() for analysis in row.analysis.split(";")]
-        self.assertEqual(analyses, ["~n", "[n, [n=", "+n, +n="])
-        self.assertEqual(row.dulat.split("; "), ["-n (I)", "-n (II)", "-n (III)"])
+        self.assertEqual(analyses, ["~n", "[n, [n=", "+n, +n=", "+n"])
+        self.assertEqual(row.dulat.split("; "), ["-n (I)", "-n (II)", "-n (III)", "-n (IV)"])
 
 
 if __name__ == "__main__":
