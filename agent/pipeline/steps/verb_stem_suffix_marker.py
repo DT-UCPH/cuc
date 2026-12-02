@@ -29,9 +29,9 @@ def _required_markers_from_pos(pos_text: str) -> tuple[str, ...]:
 
     stems = set(_POS_STEM_RE.findall(pos))
     markers: list[str] = []
-    if stems & {"D", "Dt", "tD"}:
+    if stems & {"D", "Dt", "tD", "Dpass"}:
         markers.append(":d")
-    if stems & {"L", "Lt", "tL"}:
+    if stems & {"L", "Lt", "tL", "Lpass"}:
         markers.append(":l")
     if "R" in stems:
         markers.append(":r")

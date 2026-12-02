@@ -1,0 +1,156 @@
+"""Coordinate space derived from the published TF tablet export."""
+
+from __future__ import annotations
+
+from collections import Counter
+from dataclasses import dataclass
+import hashlib
+import json
+from pathlib import Path
+
+
+@dataclass(frozen=True)
+class Word:
+    token: int
+    line: str
+    occurrence: int
+    offset: int
+    text: str
+    surface: str
+    sign_span: str
+
+    def point(self, offset: int) -> dict:
+        if type(offset) is not int or not 0 <= offset <= len(self.text):
+            raise ValueError(f"Invalid offset in TF word {self.token}")
+        return {"line": self.line, "occurrence": self.occurrence, "offset": self.offset + offset}
+
+    def reference(self) -> dict:
+        return {"tokenId": self.token, "surface": self.surface, "signSpan": self.sign_span}
+
+
+def normalized_surface(surface: str) -> str:
+    return surface.translate(str.maketrans("ˤʿ", "ʕʕ")).strip()
+
+
+class TabletSource:
+    """Immutable text and lookup tables for one exported tablet.
+
+    Offsets count code points within a printed line, with an occurrence index
+    for repeated line labels. A span crossing lines includes an LF.
+    """
+
+    def __init__(
+        self, tablet: str, version: str, tsv: str, readings: dict | None = None, boundaries=(),
+    ):
+        self.tablet = tablet
+        self.words: dict[int, Word] = {}
+        self.lines: dict[tuple[str, int], tuple[int, int]] = {}
+        occurrences: Counter[str] = Counter()
+        line_texts: list[str] = []
+        fingerprint = []
+        line = ""
+        text = ""
+        absolute_offset = 0
+
+        def finish_line():
+            if not line:
+                return 0
+            self.lines[line, occurrences[line]] = (absolute_offset, len(text))
+            line_texts.append(text)
+            return len(text) + 1
+
+        for raw in tsv.split("\n"):
+            if not raw.strip():
+                continue
+            if raw.startswith("#"):
+                absolute_offset += finish_line()
+                line = raw.split("\t", 1)[0].partition(" ")[2]
+                if line != tablet and not line.startswith(tablet + " "):
+                    raise ValueError(f"Unexpected source line {line!r} for {tablet}")
+                occurrences[line] += 1
+                fingerprint.append(line)
+                text = ""
+                continue
+            fields = raw.split("\t")
+            if len(fields) != 4 or not fields[0].isdigit() or not line:
+                raise ValueError(f"Invalid TF export row for {tablet}")
+            token, surface, _, signs = fields
+            runs = readings.get(token) if readings is not None else None
+            if readings is not None and runs is None:
+                raise ValueError(f"Missing reading for TF word {token}")
+            # Match the Reviewer range editor, including its separator rule.
+            word_text = "".join(run[0] for run in runs) if runs else signs.strip() or surface or "∅"
+            if text and not text[-1].isspace():
+                text += " "
+            word_id = int(token)
+            if word_id in self.words:
+                raise ValueError(f"Repeated TF word ID {token} in {tablet}")
+            self.words[word_id] = Word(
+                word_id, line, occurrences[line], len(text), word_text, surface, signs,
+            )
+            fingerprint.append([word_id, surface, signs, runs])
+            text += word_text
+
+        finish_line()
+        if not self.words:
+            raise ValueError(f"No TF words in {tablet}")
+        self.text = "\n".join(line_texts)
+        self.order = {token: index for index, token in enumerate(self.words)}
+        self.tokens = tuple(self.words)
+        serialized = json.dumps([fingerprint, boundaries], ensure_ascii=False, sort_keys=True)
+        self.corpus = {
+            "tfVersion": version,
+            "transcription": "cuc-reviewer-reading-v1" if readings is not None else "cuc-sign-span-v1",
+            "sha256": hashlib.sha256(serialized.encode("utf-8")).hexdigest(),
+        }
+
+    def absolute(self, point: dict) -> int:
+        key = (point["line"], point["occurrence"])
+        if key not in self.lines:
+            raise ValueError(f"Source line not found: {key[0]} (occurrence {key[1]})")
+        start, length = self.lines[key]
+        if not 0 <= point["offset"] <= length:
+            raise ValueError(f"Offset outside source line {key[0]}")
+        return start + point["offset"]
+
+    def target(self, start: dict, end: dict) -> dict:
+        left, right = self.absolute(start), self.absolute(end)
+        if left >= right:
+            raise ValueError("Select a nonempty source range in reading order")
+        return {
+            "start": start,
+            "end": end,
+            "exact": self.text[left:right],
+            "prefix": self.text[max(0, left - 24):left],
+            "suffix": self.text[right:right + 24],
+        }
+
+    def sort_key(self, annotation: dict) -> tuple:
+        target = annotation["target"]
+        return self.absolute(target["start"]), self.absolute(target["end"]), annotation["id"]
+
+
+class SourceExport:
+    """Read the existing raw TF export or the Reviewer's rich export."""
+
+    def __init__(self, directory: Path, version: str):
+        self.directory = directory
+        self.version = version
+        manifest = directory.parent / "navigation.json"
+        if manifest.is_file() and self._read(manifest)["version"] != version:
+            raise ValueError("Navigation export was generated from another TF version")
+        readings_path = directory / "readings.json"
+        self.readings = self._read(readings_path) if readings_path.is_file() else None
+        boundaries_path = directory / "boundaries.json"
+        self.boundaries = self._read(boundaries_path) if boundaries_path.is_file() else {}
+
+    @staticmethod
+    def _read(path: Path) -> dict:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(data, dict):
+            raise ValueError(f"Expected a JSON object in {path}")
+        return data
+
+    def tablet(self, tablet: str) -> TabletSource:
+        tsv = (self.directory / f"{tablet}.tsv").read_text(encoding="utf-8")
+        return TabletSource(tablet, self.version, tsv, self.readings, self.boundaries.get(tablet, []))

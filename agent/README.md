@@ -20,13 +20,11 @@ This repository now generates morphology lint reports locally and commits them u
 
 ### Pre-commit behavior
 
-On every commit attempt, the pre-commit hook:
-
-1. Runs `ruff format` and `ruff check --fix` on staged Python files
-2. Runs `ruff check` on staged Python files and fails commit on any warning/error
-3. Runs the full test suite (`python -m unittest discover -s tests -v`) and fails commit if tests fail
-4. For lint-relevant staged changes (`out/*.tsv`, `linter/**`, report tooling), runs `scripts/generate_lint_reports.py` with local DB access (`local_sources/dulat_cache.sqlite`, `local_sources/udb_cache.sqlite`)
-5. Regenerates `reports/*` and stages updated Python/report files automatically
+For staged `auto_parsing/**/*.tsv` files, the pre-commit hook lints both the
+staged file and its `HEAD` version. It blocks only newly introduced `ERROR`
+occurrences. The comparison deliberately ignores Text-Fabric token IDs and TSV
+row numbers, while retaining the surface, full diagnostic message, and number
+of occurrences.
 
 Generated files include:
 
@@ -58,6 +56,8 @@ Pipeline stages are:
 5. Run conservative normalization (`pipeline/instruction_refiner.py`): clean character/POS formatting, convert unresolved rows to `?` in cols 3-6, and add noun/adjective gender where DULAT gives a unique value.
 6. Apply ordered linguistic heuristics with safeguards (`pipeline/tablet_parsing.py`): formula disambiguation, plural/suffix/feminine and weak-verb normalization, KTU1-specific pruning, controlled ambiguity expansion, onomastic/generic overrides, and schema formatting (first and last).
 7. Regenerate lint reports in `reports/`.
+
+Numbers written in figures (CUC ≥ 0.3.0 word `type=numeric`, e.g. `16`, `½`) are not Ugaritic words. The exporter takes their figures from the sign layer (their `g_cons` is empty), bootstrap gives them the one fixed row `id  16  16  (empty DULAT)  numeric  (empty gloss)`, and `run()` holds them out of stages 3–6 so no step reinterprets them or reads them as context; they return in place afterwards. They get no DULAT lexeme, no morphology and no language. The linter accepts exactly that row and rejects any other analysis of figures, or the `numeric` POS on a word (`numeric_tokens.py`).
 
 ## Reviewed Agreement Evaluation
 

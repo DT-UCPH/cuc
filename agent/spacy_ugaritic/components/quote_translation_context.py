@@ -71,8 +71,13 @@ def _translation_words(text: str) -> frozenset[str]:
 
 
 def _candidate_cues(candidate: Candidate) -> tuple[str, ...]:
+    # Iterate in a stable (sorted) order: `_translation_words` returns a
+    # frozenset whose iteration order is hash-seed-dependent, and the chosen
+    # cue (`cues[0]`) surfaces in the DULAT-quote comment. Sorting keeps the
+    # note reproducible across runs. The sibling k-/l-context resolvers sort
+    # too. Order does not affect which candidate wins.
     cues: list[str] = []
-    for word in _translation_words(candidate.gloss):
+    for word in sorted(_translation_words(candidate.gloss)):
         if word in _GENERIC_STOPWORDS:
             continue
         if len(word) >= 4 or word in _ALLOWED_SHORT_CUES:
@@ -142,14 +147,10 @@ class QuoteTranslationResolver:
             if len(winners) != 1:
                 continue
 
-            winner, cues, article = winners[0]
-            note = (
-                f"DULAT quote in {article} (cue: {cues[0]})"
-                if article
-                else f"DULAT quote (cue: {cues[0]})"
-            )
-            resolved = (_with_comment(winner, note),)
-            self._replace(token, resolved, "translation-last-resort", doc)
+            # Resolution provenance ("DULAT quote in ... (cue: ...)") is not
+            # emitted: it is internal mechanics and pure noise for the reader.
+            winner, _cues, _article = winners[0]
+            self._replace(token, (winner,), "translation-last-resort", doc)
         return doc
 
     def _replace(

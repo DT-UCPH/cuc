@@ -7,6 +7,7 @@ from typing import Dict, List, Optional, Sequence
 import scripts.bootstrap_tablet_labeling as bootstrap
 import scripts.refine_results_mentions as refine
 from lint_reports.generator import LintReportGenerator
+from numeric_tokens import HeldNumericRow, hold_out_numeric_rows, restore_numeric_rows
 from pipeline.config.surface_option_allowlist import SURFACE_OPTION_PROPAGATION_ALLOWLIST
 from pipeline.dulat_attestation_index import DulatAttestationIndex
 from pipeline.dulat_attestation_translation_index import DulatAttestationTranslationIndex
@@ -31,6 +32,8 @@ from pipeline.steps.base import RefinementStep
 from pipeline.steps.deictic_functor_enclitic_m import DeicticFunctorEncliticMFixer
 from pipeline.steps.dulat_enclitic_m import DulatEncliticMFixer
 from pipeline.steps.dulat_gate import DulatMorphGate
+from pipeline.steps.dulat_source_provenance import DulatSourceProvenanceAnnotator
+from pipeline.steps.editorial_morphology_normalizer import EditorialMorphologyNormalizer
 from pipeline.steps.feminine_t_singular_split import FeminineTSingularSplitFixer
 from pipeline.steps.function_word_clitic_notation import FunctionWordCliticNotationFixer
 from pipeline.steps.function_word_clitic_pruner import FunctionWordCliticPruner
@@ -47,6 +50,7 @@ from pipeline.steps.plural_split import PluralSplitFixer
 from pipeline.steps.plurale_tantum_m import PluraleTantumMFixer
 from pipeline.steps.post_verb_variant_unwrapper import (
     PostVerbUnwrappedDuplicatePruner,
+    PostVerbVariantReconstructionPruner,
     PostVerbVariantRowUnwrapper,
 )
 from pipeline.steps.prefixed_iii_aleph_verb import PrefixedIIIAlephVerbFixer
@@ -66,6 +70,7 @@ from pipeline.steps.variant_reconstruction_pruner import VariantReconstructionPr
 from pipeline.steps.variant_row_unwrapper import VariantRowUnwrapper
 from pipeline.steps.verb_form_encoding_split import VerbFormEncodingSplitFixer
 from pipeline.steps.verb_form_morph_pos import VerbFormMorphPosFixer
+from pipeline.steps.verb_gt_infix import VerbGtInfixFixer
 from pipeline.steps.verb_l_stem_gemination import VerbLStemGeminationFixer
 from pipeline.steps.verb_mixed_stem_split import VerbMixedStemSplitFixer
 from pipeline.steps.verb_n_stem_assimilation import VerbNStemAssimilationFixer
@@ -75,6 +80,8 @@ from pipeline.steps.verb_stem_suffix_marker import VerbStemSuffixMarkerFixer
 from pipeline.steps.verbal_feature_completion import VerbalFeatureCompletionFixer
 from pipeline.steps.weak_final_sc import WeakFinalSuffixConjugationFixer
 from pipeline.steps.weak_verb import WeakVerbFixer
+from pipeline.steps.ytb_messenger_readings import YtbMessengerReadingPruner
+from text_fabric.editorial_lookup import load_edited_reading_overrides
 
 
 @dataclass(frozen=True)
@@ -89,6 +96,7 @@ class PipelineConfig:
     source_glob: str = "KTU *.tsv"
     max_step_change_ratio: float = 0.25
     allow_large_step_changes: bool = False
+    refresh_reports: bool = True
 
 
 class TabletParsingPipeline:
@@ -190,13 +198,35 @@ class TabletParsingPipeline:
             VerbNStemAssimilationFixer(),
             PostVerbVariantRowUnwrapper(),
             PostVerbUnwrappedDuplicatePruner(),
+            VerbGtInfixFixer(dulat_db=self.config.dulat_db),
             VerbalFeatureCompletionFixer(dulat_db=self.config.dulat_db),
+            # Exact-form completion can distinguish suffix conjugations only
+            # after the first generic marker pass. Re-run the idempotent stem
+            # renderers against the completed POS payload.
+            VerbStemSuffixMarkerFixer(),
+            VerbNStemAssimilationFixer(),
             *build_spacy_morph_context_steps(),
             BaalGlossFixer(),
             *build_spacy_quote_translation_steps(dulat_db=self.config.dulat_db),
+            # Late verbal completion can introduce a non-reconstructable
+            # sibling after the first reconstruction-pruning pass.
+            PostVerbVariantReconstructionPruner(),
+            # Run after candidate expansion; preserve both sourced finite readings.
+            YtbMessengerReadingPruner(),
+            # Curated overrides are final readings, but the verb and POS steps
+            # above rewrite them (ˤryt lost its D notation and person). Apply
+            # them again and expand their variants.
+            GenericParsingOverrideFixer(restore_rewritten_only=True),
+            VariantRowUnwrapper(),
+            UnwrappedDuplicatePruner(),
             # After every repair step has run, tokens that still cannot
             # reconstruct fall back to '?' with a DULAT candidate hint.
+            EditorialMorphologyNormalizer(),
+            # Only after the erased signs are removed can a variant (btk:
+            # b(t(I)/t) shadow a sibling that keeps an erased sign as a suffix.
+            VariantReconstructionPruner(),
             UnresolvableTokenFallback(),
+            DulatSourceProvenanceAnnotator(dulat_db=self.config.dulat_db),
             # Keep schema pass last so any content-changing steps still end in
             # strict 7-column/quote-safe TSV for GitHub rendering.
             TsvSchemaFormatter(),
@@ -440,6 +470,7 @@ class TabletParsingPipeline:
         changed_total = 0
         for src in targets:
             out_file = self.config.out_dir / src.name
+            editorial_lookup_overrides = load_edited_reading_overrides(src)
             rows, changed = refine.refine_file(
                 out_file,
                 out_file,
@@ -453,6 +484,7 @@ class TabletParsingPipeline:
                 entry_family_count,
                 direct_reference_index=self.attestation_index,
                 translation_index=translation_index,
+                editorial_lookup_overrides=editorial_lookup_overrides,
             )
             rows_total += rows
             changed_total += changed
@@ -470,6 +502,30 @@ class TabletParsingPipeline:
             "instruction_refine_rows": result.rows,
             "instruction_refine_changed": result.changed,
         }
+
+    def hold_out_numeric_rows(self, targets: Sequence[Path]) -> Dict[Path, List[HeldNumericRow]]:
+        """Take rows for tokens written in figures out of the target outputs.
+
+        A number in figures is not a Ugaritic word, so no refinement step may
+        reinterpret it or read it as linguistic context. It returns, in its
+        canonical shape, through ``restore_numeric_rows``.
+        """
+        held: Dict[Path, List[HeldNumericRow]] = {}
+        for src in targets:
+            path = self.config.out_dir / src.name
+            if not path.exists():
+                continue
+            kept, rows = hold_out_numeric_rows(path.read_text(encoding="utf-8").splitlines())
+            if rows:
+                path.write_text("\n".join(kept) + "\n", encoding="utf-8")
+                held[path] = rows
+        return held
+
+    @staticmethod
+    def restore_numeric_rows(held: Dict[Path, List[HeldNumericRow]]) -> None:
+        for path, rows in held.items():
+            lines = path.read_text(encoding="utf-8").splitlines()
+            path.write_text("\n".join(restore_numeric_rows(lines, rows)) + "\n", encoding="utf-8")
 
     def regenerate_reports(self) -> int:
         generator = LintReportGenerator(
@@ -494,10 +550,15 @@ class TabletParsingPipeline:
                 step_changed += result.rows_changed
                 step_rows += result.rows_processed
 
+            step_limit = getattr(step, "max_change_ratio", None)
+            if step_limit is None:
+                step_limit = self.config.max_step_change_ratio
+
             if (
                 step_rows > 0
+                and getattr(step, "enforce_change_ratio", True)
                 and not self.config.allow_large_step_changes
-                and (float(step_changed) / float(step_rows)) > self.config.max_step_change_ratio
+                and (float(step_changed) / float(step_rows)) > step_limit
             ):
                 ratio = float(step_changed) / float(step_rows)
                 raise RuntimeError(
@@ -508,7 +569,7 @@ class TabletParsingPipeline:
                         step_changed,
                         step_rows,
                         ratio * 100.0,
-                        self.config.max_step_change_ratio * 100.0,
+                        step_limit * 100.0,
                     )
                 )
             step_details[f"step_{step.name}_changed"] = step_changed
@@ -543,21 +604,27 @@ class TabletParsingPipeline:
                 }
             )
 
-        # When include_existing is enabled, preserved outputs must still pass through
-        # DULAT-backed refinement so stale rows (e.g., legacy gloss payloads) are
-        # regenerated from authoritative lexical data.
-        refine_targets = targets if self.config.include_existing else bootstrap_targets
-        if refine_targets:
-            summary.update(self.refine_targets(refine_targets))
-        else:
-            summary.update(
-                {
-                    "refine_rows": 0,
-                    "refine_changed": 0,
-                }
-            )
-        summary.update(self.instruction_refine_targets(targets))
-        summary.update(self.apply_refinement_steps(targets))
-        summary["report_exit_code"] = self.regenerate_reports()
+        held_numeric_rows = self.hold_out_numeric_rows(targets)
+        summary["numeric_tokens_held_out"] = sum(len(rows) for rows in held_numeric_rows.values())
+        try:
+            # When include_existing is enabled, preserved outputs must still pass through
+            # DULAT-backed refinement so stale rows (e.g., legacy gloss payloads) are
+            # regenerated from authoritative lexical data.
+            refine_targets = targets if self.config.include_existing else bootstrap_targets
+            if refine_targets:
+                summary.update(self.refine_targets(refine_targets))
+            else:
+                summary.update(
+                    {
+                        "refine_rows": 0,
+                        "refine_changed": 0,
+                    }
+                )
+            summary.update(self.instruction_refine_targets(targets))
+            summary.update(self.apply_refinement_steps(targets))
+        finally:
+            self.restore_numeric_rows(held_numeric_rows)
+        if self.config.refresh_reports:
+            summary["report_exit_code"] = self.regenerate_reports()
 
         return summary

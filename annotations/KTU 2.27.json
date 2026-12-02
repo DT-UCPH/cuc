@@ -1,0 +1,295 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤšt/",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT cites this line under ʕšt(y), and Tropper §62.21 treats ʕšt as gender-indifferent."
+            }
+          ],
+          "dulat": {
+            "label": "ʕšt(y)"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "one",
+          "id": "12040d24-0e1b-5aed-a1cb-33403b1085b5",
+          "parallels": [],
+          "pos": "num. c."
+        }
+      ],
+      "id": "356c2a72-0f3c-5043-b4ce-aa66a552b058",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.27 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ʿšt . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 2.27 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ʿšr       ]\nkst[       "
+      },
+      "words": [
+        {
+          "signSpan": "ʿšt . ",
+          "surface": "ˤšt",
+          "tokenId": 211997
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤšr(I)/",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Tropper §62.21 reads the compound numeral “eleven.”"
+            }
+          ],
+          "dulat": {
+            "label": "ʕšr (I)"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "ten",
+          "id": "16ce88cd-fe79-58dd-b7d7-2c8517e1f555",
+          "parallels": [],
+          "pos": "num. m. sg."
+        }
+      ],
+      "id": "88911510-8cf7-54d5-a060-657ca40168a8",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.27 1",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "[ʿšr       ]",
+        "prefix": "ʿšt . ",
+        "start": {
+          "line": "KTU 2.27 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\nkst[              ]\nw ."
+      },
+      "words": [
+        {
+          "signSpan": "[ʿšr       ]       ",
+          "surface": "ˤšr",
+          "tokenId": 211998
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ks(t/t=",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "“Eleven cloaks”; DULAT lists consonantally identical singular and plural forms."
+            }
+          ],
+          "dulat": {
+            "label": "kst"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "a type of robe or cloak",
+          "id": "9e134041-3999-5eab-a785-96a86bc5c74d",
+          "parallels": [],
+          "pos": "n. f. pl. abs."
+        }
+      ],
+      "id": "8cb4d0c2-e050-557a-b547-5de97dcc5ea6",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.27 2",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "kst[              ]",
+        "prefix": "ʿšt . [ʿšr       ]\n",
+        "start": {
+          "line": "KTU 2.27 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nw . g[          ]\nrx[  "
+      },
+      "words": [
+        {
+          "signSpan": "kst[              ]              ",
+          "surface": "kst",
+          "tokenId": 211999
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comment": [],
+          "dulat": {
+            "label": "w"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "and",
+          "id": "9fcdee64-94c6-5f47-a5e5-ab77e9602675",
+          "parallels": [],
+          "pos": "conj."
+        }
+      ],
+      "id": "2d6f1b5b-58f7-5100-814e-2bfa654f69da",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.27 3",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "w . ",
+        "prefix": "  ]\nkst[              ]\n",
+        "start": {
+          "line": "KTU 2.27 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "g[          ]\nrx[       "
+      },
+      "words": [
+        {
+          "signSpan": "w . ",
+          "surface": "w",
+          "tokenId": 212000
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "?",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT does not attest g here, and its noun “voice” does not fit the garment list."
+            }
+          ],
+          "dulat": {
+            "label": "?"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "?",
+          "id": "329c42f0-b67b-584a-8fd6-ddfe5a6e01f3",
+          "parallels": [],
+          "pos": "?"
+        }
+      ],
+      "id": "a68e9021-5f2b-5e30-bd1b-406ddb333a48",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.27 3",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "g[          ]",
+        "prefix": "kst[              ]\nw . ",
+        "start": {
+          "line": "KTU 2.27 3",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "\nrx[               ]"
+      },
+      "words": [
+        {
+          "signSpan": "g[          ]          ",
+          "surface": "g",
+          "tokenId": 212001
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "?",
+          "comment": [],
+          "dulat": {
+            "label": "?"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "?",
+          "id": "466f49c8-a8ba-533d-8569-97498d9fe27f",
+          "parallels": [],
+          "pos": "?"
+        }
+      ],
+      "id": "ec171b02-bc5c-5236-8287-6774f419aef7",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.27 4",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "rx[               ]",
+        "prefix": "    ]\nw . g[          ]\n",
+        "start": {
+          "line": "KTU 2.27 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "rx[               ]               ",
+          "surface": "rx",
+          "tokenId": 212002
+        }
+      ],
+      "writingSystem": "alphabetic"
+    }
+  ],
+  "corpus": {
+    "sha256": "c2ae593c606772ff31c49858bcc2d885f172189198a89c1d1394f3c9e0fdf2b4",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 1,
+  "tablet": "KTU 2.27"
+}

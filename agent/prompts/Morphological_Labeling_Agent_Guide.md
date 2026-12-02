@@ -1,5 +1,29 @@
 # Ugaritic Morphological Labeling Guide for LLM Agents
 
+## Expert feedback and final TSVs
+
+Reviewed files have eight fields: ID, surface, sign span, analysis, DULAT, POS,
+gloss, comments. Final automatic files have seven, without sign span. Both use
+one alternative per row. Packed semicolon/comma examples below describe legacy
+pipeline intermediates, not the final file contract. Multiple lexemes within
+one token use spaces between analyses and ` | ` in DULAT, POS and gloss fields;
+commas and semicolons inside one lexical gloss retain their ordinary meanings.
+
+For expert reconciliation, follow
+`.agents/skills/review-automatic-parsing/references/expert-feedback.md`.
+Preserve original feedback, IDs, line references and sign spans before structural
+repair. Follow the user's requested expert ordering and preserve independently
+supported dissent with attribution. Questions, rejections and notation proposals
+do not specify accepted replacements. KTU 1.5 is revisable, not self-validating.
+
+Check every alternative in its clause. An etymology is not a participle,
+construct state does not establish nominative case, and adjacent nouns do not
+necessarily form a construct chain. Inspect warnings as well as errors; the
+missing infinitive `[/` in KTU 1.5 I:26 was already a warning. Record dispositions.
+Proposals to remove cases or change imperative, enclitic or editorial-sign
+notation remain pending until explicitly settled.
+
+
 This guide defines how to produce morphological labeling for a new unlabeled Ugaritic file, using:
 
 - `agent/Tagging conventions.md` (authoritative tagging policy),
@@ -38,8 +62,14 @@ When working directly in generated `cuc_tablets_tsv`:
 Output line must preserve `col1` and `col2` exactly and use this structured schema:
 
 3. `col3`: semicolon-separated morphological parsing variants.
+   - when one Text-Fabric token contains multiple independent words, separate
+     their complete analyses with a single space inside the variant; do not use
+     `;`, which means alternative analyses, or `,`, which is reserved for
+     structured morpheme slots in `col4`-`col6`.
 4. `col4`: semicolon-separated DULAT entry sets aligned to `col3` variants.
    - if a variant contains multiple lexemes (word + suffix/clitic), separate those lexeme entries by comma.
+   - the same comma alignment applies to independent words joined inside one
+     Text-Fabric token; their analyses are space-separated in `col3`.
 5. `col5`: semicolon-separated POS sets aligned to `col3` variants.
    - for multi-lexeme variants, separate POS morpheme slots by comma in the same order as `col4`.
    - if one morpheme still has multiple POS options, separate those options by `/` inside that morpheme slot.
@@ -162,7 +192,7 @@ Markers do not have to appear immediately after `[`. They can appear after tense
 ### 3.5 Weak-final SC `-t` forms
 
 - For finite non-prefix verbs from weak-final roots (`/...-...-y/`, `/...-...-w/`) where surface ends with `t`, encode suffix-conjugation ending as `[t` (not `t[`).
-- Preferred pattern: `nš(y[t:n` for `/n-š-y/` (SC 1c), rather than substitution-style `nš(y&t[:n`.
+- In an N-stem form whose formative coincides with root-initial `/n/`, mark the written formative and reconstruct the lexical radical separately: `]n](nš(y[t` for `/n-š-y/` (N SC 1c).
 - This rule does not apply to deverbal nominal forms marked `[/...` (for example participles).
 
 ### 3.6 Feminine `-t` handling in nouns/adjectives

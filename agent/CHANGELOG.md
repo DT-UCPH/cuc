@@ -1,3 +1,90 @@
+## 2026-08-13
+
+- Added the source-backed KTU 2.18:5 Š-stem analysis of `yššil`
+  (/š-ʔ-l/, Tropper §§74.622.1, 74.622.3) and the DULAT/Burns divine-name
+  classification of `šḥr` to the parser's reviewed override sources.
+- Expanded DULAT's initial-consonant alternation notation during lemma lookup,
+  so an entry such as `s:śkn (I)` is indexed under both `skn` and `śkn`.
+  This lets the ordinary surface-faithful analysis `skn(I)/` resolve to the
+  attested “prefect” homonym instead of falling back to unrelated `skn`
+  homonyms.
+- Made generic parsing overrides exact-surface-and-analysis scoped for DULAT
+  stem-inventory discrepancies, matching the existing reconstruction override
+  behavior. This preserves source-backed alternatives such as Tropper's D and
+  Dpass readings of KTU 2.16:12 `twḥln` without hiding related, unlisted stem
+  errors.
+- Added focused regressions proving that an exact override is informational
+  while a second analysis of the same surface remains an error unless it is
+  independently listed.
+- Extended that exact-pair scope to DULAT comment/analysis discrepancies, so
+  documented grammatical segmentations (`hnn~y`, `ṯmn~y`) do not broadly
+  whitelist other analyses of the same lexeme.
+- Personal-pronoun person/gender/number enrichment now normalizes to DULAT's
+  coarse `pers. pn.` head during POS validation, while remaining present in
+  the reviewed feature bundle.
+
+## 2026-08-05
+
+- The linter now reports an analysis whose lexical skeleton contradicts the
+  DULAT entry declared in column 4. Both columns could be individually valid
+  while naming different entries, so neither the DULAT lookup nor the surface
+  reconstruction noticed: `!y!mṣḫ[` resolves to the real entry `mṣḫ` while its
+  own column 4 declares `/m-ṣ-ḥ/`, and the row linted clean.
+- Restricted to skeletons of equal length, because a shorter or longer analysis
+  base is normally correct — DULAT lemmatises plurale tantum whole (`ddy`
+  against declared `ddym`), keeps deverbal nouns as their own entries (`nṣṣ`
+  against `mšṣṣ`), and carries both biconsonantal and triconsonantal roots for
+  one verb (`bn` against `/b-n-y/`). Aleph and ayin spellings are folded so
+  `sʔd` against `sỉd` does not read as a radical difference.
+- Measured before landing: 46 occurrences over `reviewed/` without the length
+  restriction, 1 with it (`ištmdh`, an unmarked Gt sibilant assimilation against
+  declared `/ṣ-m-d/`); 28 over `auto_parsing/0.2.8/KTU 1.*`, where the parser
+  writes `ṯt`, `ṣat` and `im` bare against declared `ṯn (I)`, `/y-ṣ-ʔ/` and
+  `hm (II)` — reviewed data marks the same words `ṯ(n(t(II)/t` and
+  `!!(yṣ(ʔ&a[(t/t`.
+- Added regressions in:
+  - `tests/test_linter_lexeme_radical_mismatch.py`
+- Verified with:
+  - `./.venv/bin/python -m unittest discover -s tests -t tests` (983 tests)
+
+## 2026-07-22
+
+- Operationalized Notarius, Chapter 6 on the Gt-stem as the project skill
+  `parse-ugaritic-gt-stems`, including a conservative TSV audit and an
+  evidence guide that separates explicit morphology from semantic typology.
+- Extended verbal candidate generation for secure Gt patterns with elided
+  root-initial `/n/` or `/h/`, I-aleph vowel spellings, and the Gt 1cs `i-`
+  preformative; firm `vb Gt` POS labels now require the written `]t]` marker,
+  while `Gt?` remains exempt.
+- Corrected six reviewed Gt analyses (`yitmr`, `its`, `ttpl`, and three
+  `/h-l-k/` forms) without promoting the debated assimilated `yṯṯbn` reading.
+- Regenerated the 12 firm Gt rows missing `]t]` in automatic parsing 0.2.8;
+  the scoped pass removes 12 lint errors without changing unrelated rows.
+
+- Added sign-span-aware lexical lookup for safely interpreted KTU editorial
+  notation. Content inside `[[...]]` and `{...}` can now be removed for DULAT
+  candidate lookup after the full sign span is validated against the normalized
+  physical surface; rendering still uses that physical surface and therefore
+  marks excluded signs with `&` (for example `g[[m]]pn` -> `g&mpn(III)/`).
+- Missing `<...>` and restored `[...]` signs remain part of the normalized
+  reading. Parenthetical remarks, internal dividers, mismatching sign spans,
+  and empty or one-letter corrected forms do not create automatic aliases.
+- Added DULAT-gated suffix N-stem realization for restored initial nun and
+  final aleph vocalization: `<n>ḫtu` now parses end to end as
+  `]n]ḫt(ʔ[&u`, `vb N suffc. 3 m. sg.`.
+- The direct-attestation index now unions exact references from
+  `dulat_reverse_refs` with the narrower `attestations` table, allowing a
+  corrected editorial lookup to retain all homonyms and then prune by exact
+  textual evidence (for example `KTU 1.5 I:12` selects `gpn (III)`).
+
+- Corrected suffix-conjugation N-stem encoding when the formative nun coincides
+  with root-initial `/n/`: the written nun is now marked as `]n]` and the
+  lexical radical as reconstructed `(n` (for example `/n-š-y/` `nšt` is
+  `]n](nš(y[t`).
+- Extended verbal candidate generation and the N-stem normalization step to
+  emit this encoding, and taught the linter that `]n]` satisfies the explicit
+  non-G stem-marker requirement.
+
 ## 2026-03-11
 
 - Reference-specific DULAT sense definitions are now used for non-verbal entries during TSV rendering, not only for verbs.

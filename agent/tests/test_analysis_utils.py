@@ -9,6 +9,13 @@ from pipeline.steps.analysis_utils import (
 
 
 class AnalysisUtilsTest(unittest.TestCase):
+    def test_reconstruction_preserves_acute_sibilant(self) -> None:
+        self.assertEqual(reconstruct_surface_from_analysis("śśw/m"), "śśwm")
+        self.assertTrue(analysis_matches_surface("śśwm", "śśw/m"))
+        self.assertTrue(analysis_matches_surface("śśwm", "(s&śśw/m"))
+        self.assertFalse(analysis_matches_surface("śśwm", "św/m"))
+        self.assertFalse(analysis_matches_surface("śśwm", "ssw/m"))
+
     def test_reconstruction_keeps_suffix_t_after_stem_marker(self) -> None:
         self.assertEqual(reconstruct_surface_from_analysis("šlm[:dt==="), "šlmt")
         self.assertEqual(reconstruct_surface_from_analysis("šlm[:dt="), "šlmt")

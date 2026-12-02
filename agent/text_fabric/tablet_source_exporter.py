@@ -6,6 +6,22 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable
 
+from numeric_tokens import is_numeric_surface
+
+EMENDATION_MARKERS = {
+    "restored": ("[", "]"),
+    "remark": ("(", ")"),
+    "redundant": ("{", "}"),
+    "missing": ("<", ">"),
+    "excised": ("[[", "]]"),
+}
+
+
+
+def tablet_filename(tablet_name: str) -> str:
+    """The TSV filename for a tablet. RIH numbers contain '/' (RIH 83/20C),
+    which cannot appear in a filename; the line headers keep the real name."""
+    return tablet_name.replace("/", "_") + ".tsv"
 
 @dataclass(frozen=True)
 class ExportSummary:
@@ -74,7 +90,7 @@ class TextFabricTabletSourceExporter:
         file_count = 0
         token_count = 0
         for tablet_name, rows in tablet_rows.items():
-            (output_dir / f"{tablet_name}.tsv").write_text("".join(rows), encoding="utf-8")
+            (output_dir / tablet_filename(tablet_name)).write_text("".join(rows), encoding="utf-8")
             file_count += 1
             token_count += sum(1 for row in rows if not row.startswith("#"))
 
@@ -89,7 +105,84 @@ class TextFabricTabletSourceExporter:
         from tf.fabric import Fabric
 
         tf = Fabric(locations=str(repo_root), modules=f"tf/{version}")
-        return tf.load("g_cons tablet column line")
+        features = "g_cons tablet column line sign emen"
+        # `type` (word: numeric, lexical, ...) exists from CUC 0.3.0 on.
+        if (repo_root / "tf" / version / "type.tf").is_file():
+            features += " type"
+        return tf.load(features)
+
+    @staticmethod
+    def _numeric_surface(api: object, word: int) -> str:
+        """The figures of a word written in figures, or '' for any other word.
+
+        From CUC 0.3.0 a number is its own word: figure slots (sign type
+        ``number``) and no letters, so its ``g_cons`` is empty. The surface
+        is those figures as the sign layer has them; the word's ``type`` is
+        honoured where the corpus has it.
+        """
+        F = api.F
+        sign = getattr(F, "sign", None)
+        L = getattr(api, "L", None)
+        if sign is None or L is None:
+            return ""
+        word_type = getattr(F, "type", None)
+        if word_type is not None and word_type.v(word) not in (None, "", "numeric"):
+            return ""
+        values = [str(sign.v(slot) or "").strip() for slot in L.d(word, "sign")]
+        figures = "".join(value for value in values if is_numeric_surface(value))
+        return figures
+
+    @staticmethod
+    def _sign_span(api: object, word: int, surface: str) -> str:
+        """Render safely recoverable KTU markup from CUC sign features."""
+        F = api.F
+        T = api.T
+        L = getattr(api, "L", None)
+        emen = getattr(F, "emen", None)
+        sign = getattr(F, "sign", None)
+        fallback = str(T.text(word, fmt="text-orig-full") or surface)
+        if L is None or emen is None or sign is None:
+            return fallback
+
+        slot_values = [(slot, str(sign.v(slot) or "")) for slot in L.d(word, "sign")]
+        original_slot_count = len(slot_values)
+        substantive_positions = [
+            index
+            for index, (_, value) in enumerate(slot_values)
+            if value.strip() and value.strip() != "."
+        ]
+        if substantive_positions:
+            first_substantive = substantive_positions[0]
+            last_substantive = substantive_positions[-1]
+            slot_values = [
+                (slot, value)
+                for index, (slot, value) in enumerate(slot_values)
+                if value.strip() != "." or first_substantive < index < last_substantive
+            ]
+        else:
+            slot_values = [(slot, value) for slot, value in slot_values if value.strip() != "."]
+        removed_boundary_divider = len(slot_values) != original_slot_count
+        has_markup = any(emen.v(slot) in EMENDATION_MARKERS for slot, _ in slot_values)
+        if not has_markup and not removed_boundary_divider:
+            return fallback
+
+        rendered: list[str] = []
+        open_emendation = ""
+        for slot, value in slot_values:
+            slot_emendation = str(emen.v(slot) or "")
+            if slot_emendation not in EMENDATION_MARKERS:
+                slot_emendation = ""
+            if slot_emendation != open_emendation:
+                if open_emendation:
+                    rendered.append(EMENDATION_MARKERS[open_emendation][1])
+                if slot_emendation:
+                    rendered.append(EMENDATION_MARKERS[slot_emendation][0])
+                open_emendation = slot_emendation
+            rendered.append(value)
+        if open_emendation:
+            rendered.append(EMENDATION_MARKERS[open_emendation][1])
+        trailing_whitespace = fallback[len(fallback.rstrip()) :]
+        return "".join(rendered) + trailing_whitespace
 
     def _collect_tablet_rows(self, api: object) -> dict[str, list[str]]:
         F = api.F
@@ -102,12 +195,13 @@ class TextFabricTabletSourceExporter:
             if not section or len(section) < 3:
                 continue
             tablet_name, column, line = section[:3]
-            surface = str(F.g_cons.v(word) or "")
+            surface = str(F.g_cons.v(word) or "") or self._numeric_surface(api, word)
+            sign_span = self._sign_span(api, word, surface)
             column_text = str(column).strip() if column is not None else ""
             line_text = str(line).strip() if line is not None else ""
 
             token_records_by_tablet.setdefault(tablet_name, []).append(
-                (column_text, line_text, f"{word}\t{surface}\t{surface}\n")
+                (column_text, line_text, f"{word}\t{surface}\t{surface}\t{sign_span}\n")
             )
             if column_text:
                 tablet_columns.setdefault(tablet_name, set()).add(column_text)

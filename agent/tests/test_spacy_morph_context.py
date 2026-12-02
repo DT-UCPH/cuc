@@ -85,7 +85,7 @@ class SpacyMorphContextTest(unittest.TestCase):
         )
         self.assertEqual(
             [candidate.pos for candidate in doc[1]._.resolved_candidates],
-            ["TN/DN m. sg. abs. gen."],
+            ["TN/DN m. sg. abs. gen.", "TN/DN m. sg. cstr. gen."],
         )
 
     def test_forces_genitive_on_adjective_noun_phrase_after_preposition(self) -> None:
@@ -116,8 +116,8 @@ class SpacyMorphContextTest(unittest.TestCase):
     def test_forces_construct_chain_after_preposition(self) -> None:
         doc = self._doc_from_lines(
             "1\tb\tb\tb\tprep.\tin\t",
-            "2\tnpš\tnpš(I)/\tnpš (I)\tn. f. sg. abs. nom.\tthroat\t",
-            "3\tbn\tbn(I)/\tbn (I)\tn. m. sg. abs. nom.\tson\t",
+            "2\tnpš\tnpš(I)/\tnpš (I)\tn. f. sg. cstr. nom.\tthroat\t",
+            "3\tbn\tbn(I)/\tbn (I)\tn. m. sg. cstr. nom.\tson\t",
             "4\tilm\til(I)/m\tỉl (I)\tn. m. pl. abs. nom.\tgod\t",
         )
         self.assertEqual(
@@ -135,7 +135,7 @@ class SpacyMorphContextTest(unittest.TestCase):
 
     def test_forces_construct_chain_without_preposition(self) -> None:
         doc = self._doc_from_lines(
-            "1\tbn\tbn(I)/\tbn (I)\tn. m. sg. abs. nom.\tson\t",
+            "1\tbn\tbn(I)/\tbn (I)\tn. m. sg. cstr. nom.\tson\t",
             "2\tilm\til(I)/m\tỉl (I)\tn. m. pl. abs. nom.\tgod\t",
         )
         self.assertEqual(
@@ -145,6 +145,66 @@ class SpacyMorphContextTest(unittest.TestCase):
         self.assertEqual(
             [candidate.pos for candidate in doc[1]._.resolved_candidates],
             ["n. m. pl. abs. gen."],
+        )
+
+    def test_adjacent_absolute_nominals_do_not_establish_a_construct_chain(self) -> None:
+        doc = self._doc_from_lines(
+            "1\tltn\tltn(I)/\tltn (I)\tDN m. sg. abs. acc.\tLotan\t",
+            "2\tbṯn\tbṯn/\tbṯn\tn. m. sg. abs. acc.\tserpent\t",
+        )
+        self.assertEqual(doc[0]._.resolved_candidates[0].pos, "DN m. sg. abs. acc.")
+        self.assertEqual(doc[1]._.resolved_candidates[0].pos, "n. m. sg. abs. acc.")
+
+    def test_construct_head_preserves_accusative_or_unknown_case(self) -> None:
+        for case in (" acc.", ""):
+            with self.subTest(case=case):
+                doc = self._doc_from_lines(
+                    f"1\tbn\tbn(I)/\tbn (I)\tn. m. sg. cstr.{case}\tson\t",
+                    "2\til\til(I)/\tỉl (I)\tDN m. sg. abs. nom.\tEl\t",
+                )
+                self.assertEqual(doc[0]._.resolved_candidates[0].pos, f"n. m. sg. cstr.{case}")
+                self.assertEqual(doc[1]._.resolved_candidates[0].pos, "DN m. sg. abs. gen.")
+
+    def test_ambiguous_absolute_construct_head_does_not_force_its_neighbor(self) -> None:
+        doc = self._doc_from_lines(
+            "1\tbn\tbn(I)/\tbn (I)\tn. m. sg. abs. nom.\tson\t",
+            "1\tbn\tbn(I)/\tbn (I)\tn. m. sg. cstr. nom.\tson\t",
+            "2\til\til(I)/\tỉl (I)\tDN m. sg. abs. nom.\tEl\t",
+        )
+        self.assertEqual(len(doc[0]._.resolved_candidates), 2)
+        self.assertEqual(doc[1]._.resolved_candidates[0].pos, "DN m. sg. abs. nom.")
+
+    def test_does_not_infer_construct_chain_from_number_noun_ambiguity(self) -> None:
+        doc = self._doc_from_lines(
+            "1\tṯlṯ\tṯlṯ(I)/\tṯlṯ (I)\tnum.\tthree\t",
+            "1\tṯlṯ\tṯlṯ(II)/\tṯlṯ (II)\tnum./adj.\tthird\t",
+            "1\tṯlṯ\tṯlṯ(V)/\tṯlṯ (V)\tn. m. sg. abs. nom.\tcopper\t",
+            "2\tymm\tym(I)/m\tym (I)\tn. m. pl. abs. nom.\tdays\t",
+        )
+
+        self.assertEqual(
+            [candidate.dulat for candidate in doc[0]._.resolved_candidates],
+            ["ṯlṯ (I)", "ṯlṯ (II)", "ṯlṯ (V)"],
+        )
+        self.assertEqual(
+            [candidate.pos for candidate in doc[0]._.resolved_candidates],
+            ["num.", "num./adj.", "n. m. sg. abs. nom."],
+        )
+        self.assertEqual(
+            [candidate.pos for candidate in doc[1]._.resolved_candidates],
+            ["n. m. pl. abs. nom."],
+        )
+
+    def test_preposition_does_not_force_mixed_noun_verb_bundle(self) -> None:
+        doc = self._doc_from_lines(
+            "1\tb\tb\tb\tprep.\tin\t",
+            "2\tspr\tspr(I)/\tspr (I)\tn. m. sg. abs. nom.\tscribe\t",
+            "2\tspr\tspr[/\t/s-p-r/\tvb G impv. 2\tto count\t",
+        )
+
+        self.assertEqual(
+            [candidate.pos for candidate in doc[1]._.resolved_candidates],
+            ["n. m. sg. abs. nom.", "vb G impv. 2"],
         )
 
     def test_suffix_bearing_nominals_do_not_form_construct_chain_heads(self) -> None:
@@ -169,6 +229,18 @@ class SpacyMorphContextTest(unittest.TestCase):
         self.assertEqual(
             [candidate.pos for candidate in doc[1]._.resolved_candidates],
             ["n. m. sg. cstr. gen."],
+        )
+
+    def test_suffix_bearing_nominal_without_state_after_preposition_becomes_construct(self) -> None:
+        # KTU 1.161 l pnh: the candidate arrives without a state, and forcing
+        # the genitive must not leave the suffixed noun stateless.
+        doc = self._doc_from_lines(
+            "1\tl\tl(I)\tl (I)\tprep.\tto\t",
+            "2\tpnh\tpn(m/+h\tpnm\tn. m. pl. tant.\tin front\t",
+        )
+        self.assertEqual(
+            [candidate.pos for candidate in doc[1]._.resolved_candidates],
+            ["n. m. pl. tant. cstr. gen."],
         )
 
     def test_preposition_with_suffix_does_not_force_next_nominal_genitive(self) -> None:

@@ -33,7 +33,13 @@ class GenericParsingOverrideFixer(RefinementStep):
         self,
         overrides_path: Path | None = None,
         overrides: Mapping[str, GenericOverride] | None = None,
+        *,
+        restore_rewritten_only: bool = False,
     ) -> None:
+        # Late in the pipeline, restore an override only for tokens whose rows
+        # are no longer among its variants. Context steps may still have
+        # narrowed a multi-reading override (l: I, II or III) to one variant.
+        self._restore_rewritten_only = restore_rewritten_only
         self._overrides_path = overrides_path or (
             get_project_paths(Path(__file__).resolve()).data_sources_dir
             / "generic_parsing_overrides.tsv"
@@ -63,9 +69,34 @@ class GenericParsingOverrideFixer(RefinementStep):
             comment=entry.comment or row.comment,
         )
 
+    @staticmethod
+    def _variants(entry: GenericOverride) -> set[tuple[str, str, str]]:
+        def split(value: str) -> list[str]:
+            return [part.strip() for part in value.split(";")]
+        analyses, dulats, poses = split(entry.analysis), split(entry.dulat), split(entry.pos)
+        if not len(analyses) == len(dulats) == len(poses):
+            return set()
+        return set(zip(analyses, dulats, poses))
+
+    def _rewritten_tokens(self, lines: list[str]) -> set[str]:
+        """Token IDs whose rows left the variants of their override."""
+        rewritten: set[str] = set()
+        for raw in lines:
+            if not raw.strip() or is_separator_line(raw):
+                continue
+            row = parse_tsv_line(raw)
+            entry = row and self._overrides.get(row.surface.strip())
+            if not entry:
+                continue
+            key = (row.analysis.strip(), row.dulat.strip(), row.pos.strip())
+            if key not in self._variants(entry):
+                rewritten.add(row.line_id)
+        return rewritten
+
     def refine_file(self, path: Path) -> StepResult:
         """Apply overrides to all parsable data rows, including unresolved rows."""
         lines = path.read_text(encoding="utf-8").splitlines()
+        restore = self._rewritten_tokens(lines) if self._restore_rewritten_only else None
         out_lines: list[str] = []
         rows_processed = 0
         rows_changed = 0
@@ -84,6 +115,9 @@ class GenericParsingOverrideFixer(RefinementStep):
                 continue
 
             rows_processed += 1
+            if restore is not None and row.line_id not in restore:
+                out_lines.append(raw)
+                continue
             refined = self.refine_row(row)
             new_line = refined.to_tsv()
             if new_line != raw:

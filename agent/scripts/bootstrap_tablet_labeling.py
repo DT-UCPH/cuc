@@ -22,6 +22,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
+from numeric_tokens import is_numeric_surface, numeric_row  # noqa: E402
 from project_paths import ProjectPaths, get_project_paths  # noqa: E402
 from text_fabric import ensure_generated_cuc_tablet_sources  # noqa: E402
 from pipeline.config.dulat_entry_forms_fallback import extract_forms_from_entry_text  # noqa: E402
@@ -268,6 +269,10 @@ def build_row(line_id: str, surface: str, entries: List[Entry], max_variants: in
 
     if re.fullmatch(r"[xX]+", surface):
         return "\t".join([line_id, surface, surface, "", "", "", ""])
+
+    # Figures are not a Ugaritic word: no DULAT lookup, no language.
+    if is_numeric_surface(surface):
+        return numeric_row(line_id, surface)
 
     if not entries:
         return "\t".join(

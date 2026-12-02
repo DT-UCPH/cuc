@@ -9,7 +9,11 @@ from dataclasses import dataclass
 from functools import lru_cache
 
 from linter import morphology as ug_morphology
-from pipeline.steps.analysis_utils import analysis_matches_surface
+from pipeline.steps.analysis_utils import (
+    analysis_matches_surface,
+    normalize_surface,
+    reconstruct_surface_from_analysis,
+)
 
 
 @dataclass(frozen=True)
@@ -116,6 +120,14 @@ def generate_verbal_candidates(
         return []
     root = _prefer_surface_allographs(root, surface=surface)
     candidates: list[VerbalCandidate] = []
+    candidates.extend(
+        _n_suffix_iii_aleph_candidates(
+            surface=surface,
+            root=root,
+            stem=stem,
+            conjugation=conjugation,
+        )
+    )
     for form in _candidate_forms(stem=stem, conjugation=conjugation):
         features = _decode_form(form)
         if features is None:
@@ -128,7 +140,16 @@ def generate_verbal_candidates(
         ):
             if not analysis:
                 continue
-            if not analysis_matches_surface(surface, analysis):
+            # Require exact surface reconstruction here. The `:w`-tolerant
+            # fallback in analysis_matches_surface (reconstructed == surface +
+            # "w") spuriously accepts a III-w root whose third radical is
+            # *written* (e.g. `ˤnw[:w` for surface `tˤn`) as a duplicate of the
+            # correct reconstructed form `ˤn(w[:w`. The `(w` third-radical
+            # variant already covers the elided case with an exact match, so
+            # the fallback only ever adds the malformed twin.
+            if normalize_surface(reconstruct_surface_from_analysis(analysis)) != normalize_surface(
+                surface
+            ):
                 continue
             person, gender, number = features
             candidates.append(
@@ -150,6 +171,39 @@ def generate_verbal_candidates(
         seen.add(key)
         deduped.append(candidate)
     return deduped
+
+
+def _n_suffix_iii_aleph_candidates(
+    *,
+    surface: str,
+    root: tuple[str, ...],
+    stem: str,
+    conjugation: str,
+) -> list[VerbalCandidate]:
+    """Realize written N + III-aleph vowel as a 3 m. sg. suffix form."""
+    if stem != "N" or conjugation != "suffc." or len(root) != 3 or root[2] != "ʔ":
+        return []
+    normalized_surface = normalize_surface(surface)
+    if (
+        len(normalized_surface) != 4
+        or normalized_surface[0] != "n"
+        or tuple(normalized_surface[1:3]) != root[:2]
+        or normalized_surface[3] not in {"a", "i", "u"}
+    ):
+        return []
+    analysis = f"]n]{root[0]}{root[1]}(ʔ[&{normalized_surface[3]}"
+    if not analysis_matches_surface(surface, analysis):
+        return []
+    return [
+        VerbalCandidate(
+            analysis=analysis,
+            person="3",
+            gender="m.",
+            number="sg.",
+            stem=stem,
+            conjugation=conjugation,
+        )
+    ]
 
 
 def _candidate_forms(*, stem: str, conjugation: str) -> tuple[str, ...]:
@@ -209,7 +263,12 @@ def _build_analyses(
     for body in _build_body_variants(root=root, stem=stem, conjugation=conjugation):
         if not body:
             continue
-        analysis = _build_analysis_from_body(body=body, conjugation=conjugation, form=form)
+        analysis = _build_analysis_from_body(
+            body=body,
+            stem=stem,
+            conjugation=conjugation,
+            form=form,
+        )
         if analysis and analysis not in analyses:
             analyses.append(analysis)
     return tuple(analyses)
@@ -218,11 +277,12 @@ def _build_analyses(
 def _build_analysis_from_body(
     *,
     body: str,
+    stem: str,
     conjugation: str,
     form: str,
 ) -> str:
     if conjugation == "prefc.":
-        return _build_prefixed_analysis(body=body, form=form)
+        return _build_prefixed_analysis(body=body, form=form, stem=stem)
     if conjugation == "suffc.":
         return _build_suffix_analysis(body=body, form=form)
     if conjugation == "impv.":
@@ -242,7 +302,7 @@ def _build_body_variants(
 ) -> tuple[str, ...]:
     r2 = root[1]
     out: list[str] = []
-    for r1 in _first_radical_variants(root[0], conjugation):
+    for r1 in _first_radical_variants(root[0], conjugation, stem=stem):
         for r3 in _third_radical_variants(root[2]):
             if stem == "G":
                 body = f"{r1}{r2}{r3}["
@@ -255,8 +315,13 @@ def _build_body_variants(
             elif stem == "Š":
                 body = f"]š]{r1}{r2}{r3}["
             elif stem == "N":
-                marker = "(]n]"
-                body = f"{marker}{r1}{r2}{r3}["
+                if conjugation == "suffc." and r1 == "n":
+                    # When the N-stem formative and a root-initial /n/
+                    # coincide, attribute the written nun to the formative
+                    # and reconstruct the lexical radical separately.
+                    body = f"]n](n{r2}{r3}["
+                else:
+                    body = f"(]n]{r1}{r2}{r3}["
             else:
                 body = ""
             if body and body not in out:
@@ -264,10 +329,23 @@ def _build_body_variants(
     return tuple(out)
 
 
-def _first_radical_variants(first: str, conjugation: str) -> tuple[str, ...]:
-    if first not in {"y", "w"} or conjugation != "prefc.":
-        return (first,)
-    return (first, f"({first}")
+def _first_radical_variants(
+    first: str,
+    conjugation: str,
+    *,
+    stem: str,
+) -> tuple[str, ...]:
+    out = [first]
+    if conjugation == "prefc." and first in {"y", "w"}:
+        out.append(f"({first}")
+    if stem == "Gt" and first in {"n", "h"}:
+        # Secure I-n Gt forms and h-l-k place the written infix after an
+        # unexpressed first radical: tt-pl < /n-p-l/, yt-lk < /h-l-k/.
+        out.append(f"({first}")
+    if stem == "Gt" and first == "ʔ":
+        # Aleph spelling exposes the vowel before the Gt infix (y-i-t-mr).
+        out.append("(ʔ&i")
+    return tuple(out)
 
 
 def _third_radical_variants(third: str) -> tuple[str, ...]:
@@ -276,7 +354,7 @@ def _third_radical_variants(third: str) -> tuple[str, ...]:
     return (third, f"({third}")
 
 
-def _build_prefixed_analysis(*, body: str, form: str) -> str:
+def _build_prefixed_analysis(*, body: str, form: str, stem: str) -> str:
     if form == "3ms":
         return f"!y!{body}"
     if form == "3fs":
@@ -286,7 +364,8 @@ def _build_prefixed_analysis(*, body: str, form: str) -> str:
     if form == "2fs":
         return f"!t==!{body}"
     if form == "1cs":
-        return f"!(ʔ&a!{body}"
+        vowel = "i" if stem == "Gt" else "a"
+        return f"!(ʔ&{vowel}!{body}"
     if form == "3md":
         return f"!t!{body}"
     if form == "3mp":

@@ -26,6 +26,23 @@ class VerbMixedStemSplitFixerTest(unittest.TestCase):
         self.assertEqual(result.pos, "vb G prefc.; vb D prefc.")
         self.assertEqual(result.gloss, "to be well; to be well")
 
+    def test_preserves_d_passive_marker_in_reviewed_override(self) -> None:
+        row = TabletRow(
+            "176326", "twḥln", "!t==!wḥl[:d:pass~n", "/y/w-ḥ-l/",
+            "vb Dpass prefc. 2 f. sg.", "to be worried", "",
+        )
+        self.assertEqual(self.fixer.refine_row(row).analysis, row.analysis)
+
+    def test_distinguishes_g_d_and_l_passive_variants(self) -> None:
+        row = TabletRow(
+            "1", "yqtl", "!y!qtl[:d:l:pass", "/q-t-l/",
+            "vb Gpass prefc. / vb Dpass prefc. / vb Lpass prefc.", "", "",
+        )
+        self.assertEqual(
+            self.fixer.refine_row(row).analysis,
+            "!y!qtl[:pass; !y!qtl[:d:pass; !y!qtl[:l:pass",
+        )
+
     def test_splits_g_n_and_gpass_rows_and_strips_union_markers(self) -> None:
         row = TabletRow(
             "1",

@@ -1,0 +1,2391 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "tḥm/",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Epistolary heading: “message of Talmiyanu” (DULAT formula)."
+            }
+          ],
+          "dulat": {
+            "label": "tḥm"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "message",
+          "id": "b7a493e8-0f50-5880-95bd-1fce70f00e46",
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom."
+        }
+      ],
+      "id": "58df8ef8-4184-5a7e-8238-8983465363a6",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "tḥm . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 2.16 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "tlmyn\nl ṯryl . umy\nrgm\ny"
+      },
+      "words": [
+        {
+          "signSpan": "tḥm . ",
+          "surface": "tḥm",
+          "tokenId": 211568
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "tlmyn/",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT identifies the sender as the same PN as in KTU 2.11–2.12."
+            }
+          ],
+          "dulat": {
+            "label": "tlmyn"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "Talmiyanu",
+          "id": "10d67d4b-1125-5d3d-88f3-c5dd6925bbf9",
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen."
+        }
+      ],
+      "id": "680db88b-2304-5c9a-8b7f-5c8520c17c91",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 1",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "tlmyn",
+        "prefix": "tḥm . ",
+        "start": {
+          "line": "KTU 2.16 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\nl ṯryl . umy\nrgm\nyšlm ."
+      },
+      "words": [
+        {
+          "signSpan": "tlmyn",
+          "surface": "tlmyn",
+          "tokenId": 211569
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comment": [],
+          "dulat": {
+            "label": "l (I)"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "to",
+          "id": "6c49a831-3aff-5759-ac1c-e404399bc232",
+          "parallels": [],
+          "pos": "prep."
+        }
+      ],
+      "id": "f418e61b-f2db-5c22-9a64-1d9d94e4f048",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 2",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "l ",
+        "prefix": "tḥm . tlmyn\n",
+        "start": {
+          "line": "KTU 2.16 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ṯryl . umy\nrgm\nyšlm . lk"
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 211570
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯryl/",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Recipient after l, the queen/mother also addressed in KTU 2.14."
+            }
+          ],
+          "dulat": {
+            "label": "ṯryl"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "Ṯaryelli",
+          "id": "5188f5d6-8c59-5d24-a573-eeb76152f6cc",
+          "parallels": [],
+          "pos": "PN f. sg. abs. gen."
+        }
+      ],
+      "id": "36390a1a-4639-5daa-a9e1-9f6b6af6ca89",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 2",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "ṯryl . ",
+        "prefix": "tḥm . tlmyn\nl ",
+        "start": {
+          "line": "KTU 2.16 2",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "umy\nrgm\nyšlm . lk . ily\n"
+      },
+      "words": [
+        {
+          "signSpan": "ṯryl . ",
+          "surface": "ṯryl",
+          "tokenId": 211571
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "um/+y",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "“To Ṯaryelli, my mother.”"
+            }
+          ],
+          "dulat": {
+            "label": "ủm"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "mother",
+          "id": "9e0635cd-1b68-5def-afa6-35d9ba4ea6ba",
+          "parallels": [],
+          "pos": "n. f. sg. cstr. gen. + 1 c. sg. suff."
+        }
+      ],
+      "id": "b0881e3d-fa47-5916-9a98-86432916bd5e",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 2",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "umy",
+        "prefix": "tḥm . tlmyn\nl ṯryl . ",
+        "start": {
+          "line": "KTU 2.16 2",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\nrgm\nyšlm . lk . ily\nugr"
+      },
+      "words": [
+        {
+          "signSpan": "umy",
+          "surface": "umy",
+          "tokenId": 211572
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!!rgm[",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Epistolary imperative in tḥm PN l PN rgm. Feminine recipient ṯryl umy, consistently with lk and the blessing suffixes."
+            }
+          ],
+          "dulat": {
+            "label": "/r-g-m/"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "to say, tell, announce, communicate, inform",
+          "id": "9bb06da3-09a6-51b0-978a-36a5e9ad130e",
+          "parallels": [],
+          "pos": "vb G impv. 2 f. sg."
+        }
+      ],
+      "id": "a4845419-4a16-53ab-8246-625486506ab5",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 3",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "rgm",
+        "prefix": "ḥm . tlmyn\nl ṯryl . umy\n",
+        "start": {
+          "line": "KTU 2.16 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nyšlm . lk . ily\nugrt . "
+      },
+      "words": [
+        {
+          "signSpan": "rgm",
+          "surface": "rgm",
+          "tokenId": 211573
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!šlm[",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT and Tropper read the epistolary wish yšlm lk, “may it go well with you.”"
+            }
+          ],
+          "dulat": {
+            "label": "/š-l-m/"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "to be well, do well, be in peace",
+          "id": "450ef31d-335f-5f86-8d77-d07d3a4ff9ca",
+          "parallels": [],
+          "pos": "vb G prefc. 3 m. sg. juss."
+        }
+      ],
+      "id": "5eb90c5a-fe97-558f-8995-adbd6adc5a57",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 4",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "yšlm . ",
+        "prefix": " tlmyn\nl ṯryl . umy\nrgm\n",
+        "start": {
+          "line": "KTU 2.16 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "lk . ily\nugrt . tġrk .\nt"
+      },
+      "words": [
+        {
+          "signSpan": "yšlm . ",
+          "surface": "yšlm",
+          "tokenId": 211574
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)+k=",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "The addressee is Ṯaryelli, hence feminine singular."
+            }
+          ],
+          "dulat": {
+            "label": "l (I)"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "to you",
+          "id": "a3a492c5-18a1-5924-80b4-99b4422c2fd3",
+          "parallels": [],
+          "pos": "prep. + 2 f. sg. suff."
+        }
+      ],
+      "id": "a0727566-fef5-53bf-a8bd-f08234f265f6",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 4",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "lk . ",
+        "prefix": "l ṯryl . umy\nrgm\nyšlm . ",
+        "start": {
+          "line": "KTU 2.16 4",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "ily\nugrt . tġrk .\ntšlmk "
+      },
+      "words": [
+        {
+          "signSpan": "lk . ",
+          "surface": "lk",
+          "tokenId": 211575
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "il(I)/y",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Primary Tropper §§21.341.21b, 54.121.2 reading: construct plural “the gods of Ugarit,” with y as mater lectionis for the oblique-form ending used syntactically as nominative."
+            }
+          ],
+          "dulat": {
+            "label": "ỉl (I)"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "god",
+          "id": "d78b864c-2526-5866-b77f-78ac79ea8d06",
+          "parallels": [],
+          "pos": "n. m. pl. cstr. nom."
+        },
+        {
+          "analysis": "il(I)/~y",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Tropper §89.35 and Tania preserve the alternative il-y, with sentence-opening speech particle -y."
+            }
+          ],
+          "dulat": {
+            "label": "ỉl (I)"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "god",
+          "id": "9ea12512-ec86-539f-9eef-83b23a1c7137",
+          "parallels": [],
+          "pos": "n. m. pl. abs. nom. + encl. -y"
+        }
+      ],
+      "id": "ab31cedb-5063-52ce-98e7-4dfca9ac11b8",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 4",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "ily",
+        "prefix": "l . umy\nrgm\nyšlm . lk . ",
+        "start": {
+          "line": "KTU 2.16 4",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "\nugrt . tġrk .\ntšlmk . u"
+      },
+      "words": [
+        {
+          "signSpan": "ily",
+          "surface": "ily",
+          "tokenId": 211576
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ugrt/",
+          "comment": [],
+          "dulat": {
+            "label": "ủgrt"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "Ugarit",
+          "id": "5233f205-de2b-5b7c-a898-ec233f602475",
+          "parallels": [],
+          "pos": "TN f. sg. abs. gen."
+        }
+      ],
+      "id": "9c480a57-3a06-58cf-965d-4aeb6726688e",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 5",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ugrt . ",
+        "prefix": "umy\nrgm\nyšlm . lk . ily\n",
+        "start": {
+          "line": "KTU 2.16 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "tġrk .\ntšlmk . umy\ntdʿ ."
+      },
+      "words": [
+        {
+          "signSpan": "ugrt . ",
+          "surface": "ugrt",
+          "tokenId": 211577
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t!(nġr[:w+k=",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Compare the identical blessing in KTU 2.11 and Tropper §§54.121.2, 75.42."
+            }
+          ],
+          "dulat": {
+            "label": "/n-ġ-r/"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "to protect, guard",
+          "id": "96d1a6a4-97bf-52d5-a81f-0672482edd74",
+          "parallels": [],
+          "pos": "vb G prefc. 3 m. pl. + 2 f. sg. suff."
+        }
+      ],
+      "id": "c8d93ee9-d531-57b3-989b-5d1459cd24eb",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 5",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "tġrk .",
+        "prefix": "\nyšlm . lk . ily\nugrt . ",
+        "start": {
+          "line": "KTU 2.16 5",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\ntšlmk . umy\ntdʿ . ky . "
+      },
+      "words": [
+        {
+          "signSpan": "tġrk .",
+          "surface": "tġrk",
+          "tokenId": 211578
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t!šlm[:d:w+k=",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT and Tropper p. 555 analyse the epistolary formula with plural gods and a feminine recipient."
+            }
+          ],
+          "dulat": {
+            "label": "/š-l-m/"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "to restore / preserve health",
+          "id": "555d1ac8-dfd7-5949-a0af-2602a22836c0",
+          "parallels": [],
+          "pos": "vb D prefc. 3 m. pl. + 2 f. sg. suff."
+        }
+      ],
+      "id": "6396fef0-fa43-538e-9cbf-9dd077eb973a",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 6",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "tšlmk . ",
+        "prefix": " lk . ily\nugrt . tġrk .\n",
+        "start": {
+          "line": "KTU 2.16 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "umy\ntdʿ . ky . ʿrbt\nl pn"
+      },
+      "words": [
+        {
+          "signSpan": "tšlmk . ",
+          "surface": "tšlmk",
+          "tokenId": 211579
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "um/+y",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT and Tropper translate “my mother should know.”"
+            }
+          ],
+          "dulat": {
+            "label": "ủm"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "mother",
+          "id": "88e364ee-27f1-5ae6-8a3a-e32883c624c0",
+          "parallels": [],
+          "pos": "n. f. sg. cstr. nom. + 1 c. sg. suff."
+        }
+      ],
+      "id": "9d078ba4-2e13-548f-ada1-370a8dd16c68",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 6",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "umy",
+        "prefix": "y\nugrt . tġrk .\ntšlmk . ",
+        "start": {
+          "line": "KTU 2.16 6",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\ntdʿ . ky . ʿrbt\nl pn . "
+      },
+      "words": [
+        {
+          "signSpan": "umy",
+          "surface": "umy",
+          "tokenId": 211580
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t!(ydˤ[",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Primary DULAT/Tropper reading with subject “my mother”: “my mother should know.”"
+            }
+          ],
+          "dulat": {
+            "label": "/y-d-ʕ/ (I)"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "to know, recognise",
+          "id": "ce404c1e-97b0-514d-8b74-76da8b98eee0",
+          "parallels": [],
+          "pos": "vb G prefc. 3 f. sg. juss."
+        },
+        {
+          "analysis": "!t==!(ydˤ[",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Tania's blank-slate review and DULAT's alternate second-person translation support direct address, “you should know.”"
+            }
+          ],
+          "dulat": {
+            "label": "/y-d-ʕ/ (I)"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "to know, recognise",
+          "id": "5c372ec5-01fa-5beb-ac04-cd59f2bdc344",
+          "parallels": [],
+          "pos": "vb G prefc. 2 f. sg. juss."
+        }
+      ],
+      "id": "ba89c3b8-7a26-561c-a4b7-4d1a9a40c867",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 7",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "tdʿ . ",
+        "prefix": "rt . tġrk .\ntšlmk . umy\n",
+        "start": {
+          "line": "KTU 2.16 7",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ky . ʿrbt\nl pn . špš\nw p"
+      },
+      "words": [
+        {
+          "signSpan": "tdʿ . ",
+          "surface": "tdˤ",
+          "tokenId": 211581
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "k(III)~y",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Primary DULAT reading in tdʕ ky ʕrbt, “know that I entered”; y is treated as a speech particle."
+            }
+          ],
+          "dulat": {
+            "label": "k (III)"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "that",
+          "id": "c5a4e278-94d4-558b-ab3a-b304c71068dc",
+          "parallels": [],
+          "pos": "Subordinating or completive functor + encl. -y"
+        },
+        {
+          "analysis": "k(IV)~y",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Tania's independent alternative “thus”; context and DULAT favour completive k(III)."
+            }
+          ],
+          "dulat": {
+            "label": "k (IV)"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "thus",
+          "id": "04a224d6-352a-58df-aacc-c2b5332584c8",
+          "parallels": [],
+          "pos": "adv. + encl. -y"
+        }
+      ],
+      "id": "26fea354-b2e2-5c4c-b8dd-f255a87faf9c",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 7",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "ky . ",
+        "prefix": "ġrk .\ntšlmk . umy\ntdʿ . ",
+        "start": {
+          "line": "KTU 2.16 7",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "ʿrbt\nl pn . špš\nw pn . š"
+      },
+      "words": [
+        {
+          "signSpan": "ky . ",
+          "surface": "ky",
+          "tokenId": 211582
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤrb(I)[t",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT cites the exact first-person clause, “I entered into the presence of the Sun.”"
+            }
+          ],
+          "dulat": {
+            "label": "/ʕ-r-b/ (I)"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "to enter",
+          "id": "77254f56-00e1-5bee-855c-8b3ecea072f0",
+          "parallels": [],
+          "pos": "vb G suffc. 1 c. sg."
+        }
+      ],
+      "id": "e9eb66a4-90f2-5119-ae90-b1d7c3690895",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 7",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "ʿrbt",
+        "prefix": "\ntšlmk . umy\ntdʿ . ky . ",
+        "start": {
+          "line": "KTU 2.16 7",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "\nl pn . špš\nw pn . špš ."
+      },
+      "words": [
+        {
+          "signSpan": "ʿrbt",
+          "surface": "ˤrbt",
+          "tokenId": 211583
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "First element of lexicalized l pn “before, into the presence of.”"
+            }
+          ],
+          "dulat": {
+            "label": "l (I)"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "to",
+          "id": "37eb6025-4ed7-51ef-9832-0e58da58fa36",
+          "parallels": [],
+          "pos": "prep."
+        }
+      ],
+      "id": "3c099ad3-09d1-525c-8826-9efc33144c63",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 8",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "l ",
+        "prefix": "k . umy\ntdʿ . ky . ʿrbt\n",
+        "start": {
+          "line": "KTU 2.16 8",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "pn . špš\nw pn . špš . nr"
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 211584
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "pn(m/",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT directly cites ʕrbt l pn špš, “I entered into the presence of the Sun.”"
+            }
+          ],
+          "dulat": {
+            "label": "pnm"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "in front",
+          "id": "d2aea8f8-f32a-580d-ac6a-d57863519e29",
+          "parallels": [],
+          "pos": "n. m. pl. tant."
+        }
+      ],
+      "id": "8c1a8ee0-d317-5406-8c5d-6c3d5d7f3ca5",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 8",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "pn . ",
+        "prefix": ". umy\ntdʿ . ky . ʿrbt\nl ",
+        "start": {
+          "line": "KTU 2.16 8",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "špš\nw pn . špš . nr\nby ."
+      },
+      "words": [
+        {
+          "signSpan": "pn . ",
+          "surface": "pn",
+          "tokenId": 211585
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "špš/",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Genitive after l pn; DULAT sense “the king of Hatti,” an honorific common-noun use rather than a divine-name reading."
+            }
+          ],
+          "dulat": {
+            "label": "špš"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "Sun (king of Hatti)",
+          "id": "fab68600-4779-522c-8705-c9f43b0ba5c1",
+          "parallels": [],
+          "pos": "n. f. sg. abs. gen."
+        }
+      ],
+      "id": "debff228-4f45-5dad-a044-c290b06bd404",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 8",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "špš",
+        "prefix": "\ntdʿ . ky . ʿrbt\nl pn . ",
+        "start": {
+          "line": "KTU 2.16 8",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\nw pn . špš . nr\nby . mi"
+      },
+      "words": [
+        {
+          "signSpan": "špš",
+          "surface": "špš",
+          "tokenId": 211586
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comment": [],
+          "dulat": {
+            "label": "w"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "and",
+          "id": "14af83c8-3485-51a5-a7b0-c8290e32f532",
+          "parallels": [],
+          "pos": "conj."
+        }
+      ],
+      "id": "d9c0ebe8-e05c-5727-b182-d307850e0ed2",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 9",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "w ",
+        "prefix": " . ky . ʿrbt\nl pn . špš\n",
+        "start": {
+          "line": "KTU 2.16 9",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "pn . špš . nr\nby . mid ."
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 211587
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "pn(m/",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Subject and construct head in pn špš nr, “the face of the Sun shone” (DULAT)."
+            }
+          ],
+          "dulat": {
+            "label": "pnm"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "face",
+          "id": "04fcda99-d578-5a7b-8880-bd5d9085b03c",
+          "parallels": [],
+          "pos": "n. m. pl. tant. cstr. nom."
+        }
+      ],
+      "id": "61537570-1e8b-56e9-88d1-9987fff9b737",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 9",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "pn . ",
+        "prefix": " ky . ʿrbt\nl pn . špš\nw ",
+        "start": {
+          "line": "KTU 2.16 9",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "špš . nr\nby . mid . w um"
+      },
+      "words": [
+        {
+          "signSpan": "pn . ",
+          "surface": "pn",
+          "tokenId": 211588
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "špš/",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "The Hittite king's honorific."
+            }
+          ],
+          "dulat": {
+            "label": "špš"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "Sun (king of Hatti)",
+          "id": "2e86da30-2192-5d04-a3b6-3a4fb44d2718",
+          "parallels": [],
+          "pos": "n. f. sg. abs. gen."
+        }
+      ],
+      "id": "9bb4c41c-6f2f-5376-a215-d88fae3065bb",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 9",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "špš . ",
+        "prefix": " ʿrbt\nl pn . špš\nw pn . ",
+        "start": {
+          "line": "KTU 2.16 9",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "nr\nby . mid . w um\ntšmḫ "
+      },
+      "words": [
+        {
+          "signSpan": "špš . ",
+          "surface": "špš",
+          "tokenId": 211589
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nr[",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT directly cites pn špš nr by; Tania independently agrees on the verb."
+            }
+          ],
+          "dulat": {
+            "label": "/n-r/"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "to shine",
+          "id": "be61db50-d1ec-52b9-992b-a28cf65798c6",
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. sg."
+        }
+      ],
+      "id": "48fd6c02-8df5-5cf5-928f-76a5473d4575",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 9",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "nr",
+        "prefix": "l pn . špš\nw pn . špš . ",
+        "start": {
+          "line": "KTU 2.16 9",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "\nby . mid . w um\ntšmḫ . "
+      },
+      "words": [
+        {
+          "signSpan": "nr",
+          "surface": "nr",
+          "tokenId": 211590
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b+y",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT/Tropper: pn špš nr by, “the Sun's face shone upon me.”"
+            }
+          ],
+          "dulat": {
+            "label": "b"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "upon me",
+          "id": "f1bdc85c-7fa0-5f06-bd16-61d4d10d3a91",
+          "parallels": [],
+          "pos": "prep. + 1 c. sg. suff."
+        }
+      ],
+      "id": "79d59d78-9e19-54c9-be0b-6b26dc9da60a",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 10",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "by . ",
+        "prefix": "n . špš\nw pn . špš . nr\n",
+        "start": {
+          "line": "KTU 2.16 10",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "mid . w um\ntšmḫ . mab \nw"
+      },
+      "words": [
+        {
+          "signSpan": "by . ",
+          "surface": "by",
+          "tokenId": 211591
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mid/",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT and Tropper translate “shone abundantly upon me.”"
+            }
+          ],
+          "dulat": {
+            "label": "mỉ/ủd"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "2) abundantly, very much",
+          "id": "fc8dfaea-fb83-5fc4-86ae-2855dac75b9f",
+          "parallels": [],
+          "pos": "n. m. sg. abs. acc."
+        }
+      ],
+      "id": "ca33b30b-5f27-52f4-9113-85d000deca41",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 10",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "mid . ",
+        "prefix": "pš\nw pn . špš . nr\nby . ",
+        "start": {
+          "line": "KTU 2.16 10",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "w um\ntšmḫ . mab \nw al . "
+      },
+      "words": [
+        {
+          "signSpan": "mid . ",
+          "surface": "mid",
+          "tokenId": 211592
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comment": [],
+          "dulat": {
+            "label": "w"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "and",
+          "id": "7645a785-129d-5bcf-a2fa-9ff7d144daf1",
+          "parallels": [],
+          "pos": "conj."
+        }
+      ],
+      "id": "1bb1c2af-4fb0-5aff-a0eb-1b9d4bf6b911",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 10",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "w ",
+        "prefix": "n . špš . nr\nby . mid . ",
+        "start": {
+          "line": "KTU 2.16 10",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "um\ntšmḫ . mab \nw al . tw"
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 211593
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "um/",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Tropper notes that this letter can express “my mother” without written -y."
+            }
+          ],
+          "dulat": {
+            "label": "ủm"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "mother",
+          "id": "a239a2af-774b-5b9b-8cde-21c5799bdddc",
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom."
+        }
+      ],
+      "id": "76727f4d-8c3f-5535-951f-9f0df0a795f4",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 10",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "um",
+        "prefix": ". špš . nr\nby . mid . w ",
+        "start": {
+          "line": "KTU 2.16 10",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "\ntšmḫ . mab \nw al . twḥl"
+      },
+      "words": [
+        {
+          "signSpan": "um",
+          "surface": "um",
+          "tokenId": 211594
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t!šmḫ[:d",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT's primary syntactic reading pairs this D stem with ảb: “(my) mother pleased (my) father.”"
+            }
+          ],
+          "dulat": {
+            "label": "/š-m-ḫ/"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "to please, make happy",
+          "id": "71bda137-eb74-58be-8a86-618e1e95be17",
+          "parallels": [],
+          "pos": "vb D prefc. 3 f. sg."
+        },
+        {
+          "analysis": "!t!šmḫ[",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Tropper's preferred reading pairs G with emended mad: “may my mother rejoice greatly”; Elijah selects G and Tania retains it independently."
+            }
+          ],
+          "dulat": {
+            "label": "/š-m-ḫ/"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "to be glad, rejoice",
+          "id": "6a355b00-28b6-546f-b3cc-1abaaa2c0271",
+          "parallels": [],
+          "pos": "vb G prefc. 3 f. sg. juss."
+        }
+      ],
+      "id": "96adf2b5-9173-5d76-a947-299dcd8414c0",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 11",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "tšmḫ . ",
+        "prefix": "pš . nr\nby . mid . w um\n",
+        "start": {
+          "line": "KTU 2.16 11",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "mab \nw al . twḥln\nʿtn . "
+      },
+      "words": [
+        {
+          "signSpan": "tšmḫ . ",
+          "surface": "tšmḫ",
+          "tokenId": 211595
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "&mab/",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT reads extraneous m plus ảb, “mother pleased father.” The source CSV labels mảb PN; DULAT s.v. mảb is a cross-reference to ảb, not a personal-name entry."
+            }
+          ],
+          "dulat": {
+            "label": "ảb"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "father",
+          "id": "889e34b9-a054-57f5-8d44-29574dd35c94",
+          "parallels": [],
+          "pos": "n. m. sg. abs. acc."
+        },
+        {
+          "analysis": "m(i&a)(d&b)/",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Tropper §§21.352, 81.3f emends mab to mad “very,” yielding G tšmḫ “rejoice greatly.”"
+            }
+          ],
+          "dulat": {
+            "label": "mỉ/ủd"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "2) abundantly, very much",
+          "id": "44e7225e-e51f-5332-979c-4b6d28c3a591",
+          "parallels": [],
+          "pos": "n. m. sg. abs. acc."
+        }
+      ],
+      "id": "ce246609-b03d-52eb-8a8a-84ec0e525f77",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 11",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "mab ",
+        "prefix": "\nby . mid . w um\ntšmḫ . ",
+        "start": {
+          "line": "KTU 2.16 11",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\nw al . twḥln\nʿtn . ḫrd "
+      },
+      "words": [
+        {
+          "signSpan": "mab ",
+          "surface": "mab",
+          "tokenId": 211596
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comment": [],
+          "dulat": {
+            "label": "w"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "and",
+          "id": "34dbdbbe-c2f4-5b30-a210-e6bdc15a1731",
+          "parallels": [],
+          "pos": "conj."
+        }
+      ],
+      "id": "b2e63bbd-0d31-5c4a-ae70-8f83a0e12045",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 12",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "w ",
+        "prefix": " mid . w um\ntšmḫ . mab \n",
+        "start": {
+          "line": "KTU 2.16 12",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "al . twḥln\nʿtn . ḫrd . a"
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 211597
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "al(I)",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT and Tropper read “do not be worried.”"
+            }
+          ],
+          "dulat": {
+            "label": "ảl (I)"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "no, not",
+          "id": "4cb6a4b8-1c7a-5767-a0bf-663d31d2a767",
+          "parallels": [],
+          "pos": "neg. functor"
+        }
+      ],
+      "id": "c9fc4788-0a8f-5d63-bcb0-3f3ac0d01700",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 12",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "al . ",
+        "prefix": "id . w um\ntšmḫ . mab \nw ",
+        "start": {
+          "line": "KTU 2.16 12",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "twḥln\nʿtn . ḫrd . ank\nʿm"
+      },
+      "words": [
+        {
+          "signSpan": "al . ",
+          "surface": "al",
+          "tokenId": 211598
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t==!wḥl[:d~n",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Primary Tropper §74.412.14/24 analysis: D prefix conjugation 2 f. sg. plus energic/enclitic -n; direct address to the mother. The source CSV also proposes N, but the cited DULAT/Tropper evidence supports G, D or Dpass; that unconfirmed proposal is retained in the source archive."
+            }
+          ],
+          "dulat": {
+            "label": "/y/w-ḥ-l/"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "to be worried, despair, lose hope",
+          "id": "995b09f8-eff4-56e0-b9e2-ff71c2eec735",
+          "parallels": [],
+          "pos": "vb D prefc. 2 f. sg. + encl. -n"
+        },
+        {
+          "analysis": "!t==!wḥl[:d:pass~n",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Tropper explicitly allows Dpass as the second stem possibility; its intransitive semantics are compatible with the prohibition. The source CSV also proposes N, but the cited DULAT/Tropper evidence supports G, D or Dpass; that unconfirmed proposal is retained in the source archive."
+            }
+          ],
+          "dulat": {
+            "label": "/y/w-ḥ-l/"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "to be worried, despair, lose hope",
+          "id": "b9cb34e6-65eb-5b0c-a023-1f96ae22b1bd",
+          "parallels": [],
+          "pos": "vb Dpass prefc. 2 f. sg. + encl. -n"
+        },
+        {
+          "analysis": "!t==!wḥl[~n",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT classifies the exact attestation as G; Tropper instead allows only D or Dpass. The source CSV also proposes N, but the cited DULAT/Tropper evidence supports G, D or Dpass; that unconfirmed proposal is retained in the source archive."
+            }
+          ],
+          "dulat": {
+            "label": "/y/w-ḥ-l/"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "to be worried, despair, lose hope",
+          "id": "bd00ddd2-6898-543a-8ee7-f2f7d711bdd6",
+          "parallels": [],
+          "pos": "vb G prefc. 2 f. sg. + encl. -n"
+        }
+      ],
+      "id": "f7f2823d-3c00-5ef3-bc10-4c4e090f99a2",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 12",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "twḥln",
+        "prefix": "w um\ntšmḫ . mab \nw al . ",
+        "start": {
+          "line": "KTU 2.16 12",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\nʿtn . ḫrd . ank\nʿmny . "
+      },
+      "words": [
+        {
+          "signSpan": "twḥln",
+          "surface": "twḥln",
+          "tokenId": 211599
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤ(nt(II)~n",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT's primary reading ʕ(n)t + -n: “now I am a soldier of the guard”; the internal n is unexpressed separately."
+            }
+          ],
+          "dulat": {
+            "label": "ʕnt (II)"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "now",
+          "id": "7aabc7dc-e6a9-5e94-bc0a-1699744fb1c7",
+          "parallels": [],
+          "pos": "adv. + encl. -n"
+        },
+        {
+          "analysis": "ˤtn/",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Tropper §81.21d doubts the adverb and proposes a construct noun, “commander of the guard troop”; no matching DULAT lexeme is known."
+            }
+          ],
+          "dulat": {
+            "label": "?"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "commander",
+          "id": "799ee63f-99ee-50e9-84da-79b9238c80a8",
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom."
+        }
+      ],
+      "id": "e207e242-95ab-5321-9692-2ef7425ca91d",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 13",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ʿtn . ",
+        "prefix": "šmḫ . mab \nw al . twḥln\n",
+        "start": {
+          "line": "KTU 2.16 13",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ḫrd . ank\nʿmny . šlm\nkll"
+      },
+      "words": [
+        {
+          "signSpan": "ʿtn . ",
+          "surface": "ˤtn",
+          "tokenId": 211600
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḫrd/",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT reads “I am now a recruit of the guard.”"
+            }
+          ],
+          "dulat": {
+            "label": "ḫrd"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "2) soldier of the guard",
+          "id": "062d8027-b8f4-56a0-8dcc-4150aba3d995",
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom."
+        },
+        {
+          "analysis": "ḫrd/",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Tropper alternatively reads “commander of the guard troop.”"
+            }
+          ],
+          "dulat": {
+            "label": "ḫrd"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "2) soldier of the guard",
+          "id": "6bb7aeca-95f1-5a77-89de-663c6c0a1c40",
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen."
+        }
+      ],
+      "id": "0c818c33-304f-5b95-9b70-8f5eba3046e7",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 13",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "ḫrd . ",
+        "prefix": "mab \nw al . twḥln\nʿtn . ",
+        "start": {
+          "line": "KTU 2.16 13",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "ank\nʿmny . šlm\nkll\nw mnm"
+      },
+      "words": [
+        {
+          "signSpan": "ḫrd . ",
+          "surface": "ḫrd",
+          "tokenId": 211601
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ank",
+          "comment": [],
+          "dulat": {
+            "label": "ảnk"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "I",
+          "id": "5a210c74-eca9-57a4-870f-bfc8d0b75519",
+          "parallels": [],
+          "pos": "pers. pn."
+        }
+      ],
+      "id": "01461012-437b-5291-88d9-77cda912234b",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 13",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "ank",
+        "prefix": " al . twḥln\nʿtn . ḫrd . ",
+        "start": {
+          "line": "KTU 2.16 13",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "\nʿmny . šlm\nkll\nw mnm .\n"
+      },
+      "words": [
+        {
+          "signSpan": "ank",
+          "surface": "ank",
+          "tokenId": 211602
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤm(I)~n+y",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Expanded suffixed preposition in the epistolary well-being formula; Tropper §41.221.17d."
+            }
+          ],
+          "dulat": {
+            "label": "ʕm (I)"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "with me",
+          "id": "53b40c72-e9cb-5929-8b8f-69b1032f18e6",
+          "parallels": [],
+          "pos": "prep. + encl. -n + 1 c. sg. suff."
+        }
+      ],
+      "id": "3e347401-b859-5a65-ab7c-cd321df63044",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 14",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ʿmny . ",
+        "prefix": ". twḥln\nʿtn . ḫrd . ank\n",
+        "start": {
+          "line": "KTU 2.16 14",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "šlm\nkll\nw mnm .\nšlm . ʿm"
+      },
+      "words": [
+        {
+          "signSpan": "ʿmny . ",
+          "surface": "ˤmny",
+          "tokenId": 211603
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šlm(I)/",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Nominal clause ʕmny šlm kll, “with me all is well”; Tania independently selects the noun."
+            }
+          ],
+          "dulat": {
+            "label": "šlm (I)"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "peace, well-being",
+          "id": "52721a02-316c-5429-a1ce-50ae81eed419",
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom."
+        }
+      ],
+      "id": "ae33ff95-7845-59b5-92d3-c709cb9d9ff0",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 14",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "šlm",
+        "prefix": "\nʿtn . ḫrd . ank\nʿmny . ",
+        "start": {
+          "line": "KTU 2.16 14",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\nkll\nw mnm .\nšlm . ʿm\num"
+      },
+      "words": [
+        {
+          "signSpan": "šlm",
+          "surface": "šlm",
+          "tokenId": 211604
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "kll/",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Tropper §45.23 and DULAT read “well-being in complete measure.”"
+            }
+          ],
+          "dulat": {
+            "label": "kll"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "totality, completely",
+          "id": "5aa007a5-00f4-5483-8bc6-f933f8768393",
+          "parallels": [],
+          "pos": "n. m. sg. abs. acc."
+        }
+      ],
+      "id": "9555faa0-ea4f-5fe9-a556-09ac01ebbe15",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 15",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "kll",
+        "prefix": " . ḫrd . ank\nʿmny . šlm\n",
+        "start": {
+          "line": "KTU 2.16 15",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nw mnm .\nšlm . ʿm\numy\nʿm"
+      },
+      "words": [
+        {
+          "signSpan": "kll",
+          "surface": "kll",
+          "tokenId": 211605
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comment": [],
+          "dulat": {
+            "label": "w"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "and",
+          "id": "d8bdbc60-7623-5a5d-a2bd-58b140614df2",
+          "parallels": [],
+          "pos": "conj."
+        }
+      ],
+      "id": "4bb18389-8850-5673-a6a7-caa1c66bebb6",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 16",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "w ",
+        "prefix": "rd . ank\nʿmny . šlm\nkll\n",
+        "start": {
+          "line": "KTU 2.16 16",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "mnm .\nšlm . ʿm\numy\nʿmy ."
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 211606
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mnm",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Heads the epistolary free-relative formula “whatever well-being there is…” (Tropper §81.12d)."
+            }
+          ],
+          "dulat": {
+            "label": "mnm"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "any(thing), whatever",
+          "id": "1f04f247-c88f-5201-b884-e0bf84191794",
+          "parallels": [],
+          "pos": "indef. pn."
+        }
+      ],
+      "id": "62207464-5806-550e-b6a7-021f717f4940",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 16",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "mnm .",
+        "prefix": " . ank\nʿmny . šlm\nkll\nw ",
+        "start": {
+          "line": "KTU 2.16 16",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "\nšlm . ʿm\numy\nʿmy . tṯṯb"
+      },
+      "words": [
+        {
+          "signSpan": "mnm .",
+          "surface": "mnm",
+          "tokenId": 211607
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šlm(I)/",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Nominal predicate in mnm šlm ʕm umy, “whatever well-being there is with my mother”; Tania independently selects the noun."
+            }
+          ],
+          "dulat": {
+            "label": "šlm (I)"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "peace, well-being",
+          "id": "de295fd6-35ea-5e28-af1f-a426ae79d428",
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom."
+        }
+      ],
+      "id": "6fe62023-ab71-5636-8414-5534041b83ee",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 17",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "šlm . ",
+        "prefix": "\nʿmny . šlm\nkll\nw mnm .\n",
+        "start": {
+          "line": "KTU 2.16 17",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ʿm\numy\nʿmy . tṯṯb\nrgm"
+      },
+      "words": [
+        {
+          "signSpan": "šlm . ",
+          "surface": "šlm",
+          "tokenId": 211608
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤm(I)",
+          "comment": [],
+          "dulat": {
+            "label": "ʕm (I)"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "with",
+          "id": "40291726-f943-54c4-9333-e0125b66109f",
+          "parallels": [],
+          "pos": "prep."
+        }
+      ],
+      "id": "d02c9246-5862-53e2-9359-628b4618ea2a",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 17",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ʿm",
+        "prefix": ". šlm\nkll\nw mnm .\nšlm . ",
+        "start": {
+          "line": "KTU 2.16 17",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\numy\nʿmy . tṯṯb\nrgm"
+      },
+      "words": [
+        {
+          "signSpan": "ʿm",
+          "surface": "ˤm",
+          "tokenId": 211609
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "um/+y",
+          "comment": [],
+          "dulat": {
+            "label": "ủm"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "mother",
+          "id": "4e080ff1-740b-5549-8330-feed9f6c1a11",
+          "parallels": [],
+          "pos": "n. f. sg. cstr. gen. + 1 c. sg. suff."
+        }
+      ],
+      "id": "64e84557-dfb1-56d5-84d7-ee6532d1f043",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 18",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "umy",
+        "prefix": "lm\nkll\nw mnm .\nšlm . ʿm\n",
+        "start": {
+          "line": "KTU 2.16 18",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nʿmy . tṯṯb\nrgm"
+      },
+      "words": [
+        {
+          "signSpan": "umy",
+          "surface": "umy",
+          "tokenId": 211610
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤm(I)+y",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "Directional ʕm with first-person suffix in DULAT's ʕmy tṯṯb rgm."
+            }
+          ],
+          "dulat": {
+            "label": "ʕm (I)"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "to me",
+          "id": "676f32f4-7829-5ab8-bdbf-4d40ba668662",
+          "parallels": [],
+          "pos": "prep. + 1 c. sg. suff."
+        }
+      ],
+      "id": "12740e67-f5fb-5a5c-9ca1-48c84f4ff7ec",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 19",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ʿmy . ",
+        "prefix": "ll\nw mnm .\nšlm . ʿm\numy\n",
+        "start": {
+          "line": "KTU 2.16 19",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "tṯṯb\nrgm"
+      },
+      "words": [
+        {
+          "signSpan": "ʿmy . ",
+          "surface": "ˤmy",
+          "tokenId": 211611
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t!](š&ṯ]ṯb[",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "The subject is umy: “may my mother send me a reply.” Tropper §74.622 and DULAT identify the Š prefix form; written ṯ realizes the assimilated Š formative."
+            }
+          ],
+          "dulat": {
+            "label": "/ṯ-b/"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "to send back",
+          "id": "f3ddefdb-8b15-50d2-9fe9-0411e2bc5ab0",
+          "parallels": [],
+          "pos": "vb Š prefc. 3 f. sg. juss."
+        }
+      ],
+      "id": "bf652baa-0caf-5e17-85b2-77af8db3a6ed",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 19",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "tṯṯb",
+        "prefix": "nm .\nšlm . ʿm\numy\nʿmy . ",
+        "start": {
+          "line": "KTU 2.16 19",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\nrgm"
+      },
+      "words": [
+        {
+          "signSpan": "tṯṯb",
+          "surface": "tṯṯb",
+          "tokenId": 211612
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "rgm/",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT cites this exact epistolary sense."
+            }
+          ],
+          "dulat": {
+            "label": "rgm"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "d) answer (in letters)",
+          "id": "fb288a78-f9d0-5385-bc93-a8fb89d32b81",
+          "parallels": [],
+          "pos": "n. m. sg. abs. acc."
+        }
+      ],
+      "id": "6d363164-5ad8-5d21-bb9f-c0f2676126f3",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.16 20",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "rgm",
+        "prefix": "šlm . ʿm\numy\nʿmy . tṯṯb\n",
+        "start": {
+          "line": "KTU 2.16 20",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "rgm",
+          "surface": "rgm",
+          "tokenId": 211613
+        }
+      ],
+      "writingSystem": "alphabetic"
+    }
+  ],
+  "corpus": {
+    "sha256": "533e9a0575f8aba081a517579f96703b4f7d0beea678d747e761b5616bcd0efa",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 1,
+  "tablet": "KTU 2.16"
+}

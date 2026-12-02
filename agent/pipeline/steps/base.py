@@ -6,6 +6,8 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import List, Optional
 
+from text_fabric.editorial_lookup import analysis_target_surface
+
 _SEPARATOR_RE = re.compile(r"^\s*#\s*(?:-+\s*)?(KTU\s+.+?)\s*$")
 
 
@@ -20,6 +22,11 @@ class TabletRow:
     pos: str
     gloss: str
     comment: str
+
+    @property
+    def analysis_surface(self) -> str:
+        """Edited linguistic word targeted by the morphology column."""
+        return analysis_target_surface(self.surface, annotation=self.comment)
 
     def to_tsv(self) -> str:
         parts = [
@@ -91,6 +98,16 @@ def is_unresolved(row: TabletRow) -> bool:
 
 class RefinementStep(abc.ABC):
     """Abstract base for a single pipeline refinement step."""
+
+    #: Whether the step-change-ratio safeguard applies to this step. The
+    #: safeguard exists to catch *linguistic* steps that change an unexpectedly
+    #: large fraction of rows. A deterministic structural formatter legitimately
+    #: rewrites almost every row (final schema normalization) without touching
+    #: the linguistic payload, so it opts out. Default: enforced.
+    enforce_change_ratio: bool = True
+    #: Optional step-specific ceiling for normal high-coverage linguistic
+    #: steps. When unset, the pipeline-wide ceiling applies.
+    max_change_ratio: Optional[float] = None
 
     @property
     @abc.abstractmethod

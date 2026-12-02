@@ -53,9 +53,9 @@ def _extract_stems(pos_text: str) -> set[str]:
 
 def _required_markers(stems: set[str]) -> tuple[str, ...]:
     markers: list[str] = []
-    if stems & {"D", "Dt", "tD"}:
+    if stems & {"D", "Dt", "tD", "Dpass"}:
         markers.append(":d")
-    if stems & {"L", "Lt", "tL"}:
+    if stems & {"L", "Lt", "tL", "Lpass"}:
         markers.append(":l")
     if "R" in stems:
         markers.append(":r")

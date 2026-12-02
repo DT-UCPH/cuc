@@ -1,0 +1,129 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+repo_root="$(git rev-parse --show-toplevel)"
+cd "$repo_root"
+
+staged_tsvs=()
+while IFS= read -r path; do
+  [[ -n "$path" ]] && staged_tsvs+=("$path")
+done < <(
+  git diff --cached --name-only --diff-filter=ACMR -- \
+    | grep -E '^auto_parsing/.+\.tsv$' || true
+)
+
+if [[ ${#staged_tsvs[@]} -eq 0 ]]; then
+  exit 0
+fi
+
+python="$repo_root/agent/.venv/bin/python"
+if [[ ! -x "$python" ]]; then
+  # A git worktree has no agent/.venv of its own; it lives in the main checkout,
+  # which --git-common-dir points at (absolute from a worktree, ".git" from the
+  # main checkout itself).
+  common_dir="$(git rev-parse --git-common-dir)"
+  [[ "$common_dir" != /* ]] && common_dir="$repo_root/$common_dir"
+  python="$(dirname "$common_dir")/agent/.venv/bin/python"
+fi
+if [[ ! -x "$python" ]]; then
+  echo "pre-commit: missing agent/.venv/bin/python (looked in $repo_root and the main checkout)" >&2
+  exit 1
+fi
+
+tmpdir="$(mktemp -d)"
+trap 'rm -rf "$tmpdir"' EXIT
+
+lint_variant() {
+  local input_file="$1"
+  local output_file="$2"
+  (
+    cd "$repo_root/agent"
+    "$python" linter/lint.py \
+      --input-format auto \
+      --dulat local_sources/dulat_cache.sqlite \
+      --udb "$tmpdir/no-udb.sqlite" \
+      "$input_file"
+  ) >"$output_file" 2>&1
+}
+
+# The same tablet in the newest committed auto_parsing version older than
+# the one in the given path, or nothing.
+previous_version_path() {
+  local rel_path="$1" version name
+  version="${rel_path#auto_parsing/}"; version="${version%%/*}"
+  name="${rel_path#auto_parsing/$version/}"
+  git ls-tree --name-only HEAD auto_parsing/ | sed 's|^auto_parsing/||' \
+    | "$python" -c '
+import sys
+key = lambda v: tuple(int(p) if p.isdigit() else -1 for p in v.split("."))
+target = key(sys.argv[1])
+print("\n".join(sorted((v for v in sys.stdin.read().split() if key(v) < target), key=key, reverse=True)))
+' "$version" \
+    | while IFS= read -r candidate; do
+        if git cat-file -e "HEAD:auto_parsing/$candidate/$name" 2>/dev/null; then
+          printf '%s\n' "auto_parsing/$candidate/$name"
+          break
+        fi
+      done
+}
+
+failed=0
+stage_root="$tmpdir/stage"
+head_root="$tmpdir/head"
+
+for rel_path in "${staged_tsvs[@]}"; do
+  stage_file="$stage_root/$rel_path"
+  head_file="$head_root/$rel_path"
+  stage_lint="$tmpdir/stage-$RANDOM.lint"
+  head_lint="$tmpdir/head-$RANDOM.lint"
+  new_errors="$tmpdir/new-$RANDOM.lint"
+
+  mkdir -p "$(dirname "$stage_file")" "$(dirname "$head_file")"
+  git show ":$rel_path" >"$stage_file"
+
+  if ! lint_variant "$stage_file" "$stage_lint"; then
+    echo "pre-commit: failed to lint staged file $rel_path" >&2
+    sed -n '1,120p' "$stage_lint" >&2 || true
+    failed=1
+    continue
+  fi
+
+  # The baseline is the committed file, or for a new TF version the same
+  # tablet in the newest earlier version committed. A tablet with neither
+  # is new to the corpus and cannot regress.
+  baseline_path="$rel_path"
+  compare_options=()
+  if ! git cat-file -e "HEAD:$rel_path" 2>/dev/null; then
+    baseline_path="$(previous_version_path "$rel_path")"
+    if [[ -z "$baseline_path" ]]; then
+      echo "pre-commit: $rel_path is a new tablet; no earlier version to compare with" >&2
+      continue
+    fi
+  fi
+  head_file="$head_root/$baseline_path"
+  mkdir -p "$(dirname "$head_file")"
+  git show "HEAD:$baseline_path" >"$head_file"
+  if [[ "$baseline_path" != "$rel_path" ]]; then
+    compare_options=(--previous-version "$head_file")
+  fi
+  if ! lint_variant "$head_file" "$head_lint"; then
+    echo "pre-commit: failed to lint baseline HEAD file $baseline_path" >&2
+    sed -n '1,120p' "$head_lint" >&2 || true
+    failed=1
+    continue
+  fi
+
+  if ! "$python" "$repo_root/agent/scripts/compare_lint_errors.py" \
+    ${compare_options[@]+"${compare_options[@]}"} "$head_lint" "$stage_lint" >"$new_errors"; then
+    echo "pre-commit: new critical parsing errors in $rel_path" >&2
+    sed -n '1,120p' "$new_errors" >&2
+    failed=1
+  fi
+done
+
+if [[ $failed -ne 0 ]]; then
+  echo "pre-commit: blocked commit due to newly introduced lint ERRORs in staged parsing files." >&2
+  exit 1
+fi
+
+exit 0

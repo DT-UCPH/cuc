@@ -15,10 +15,16 @@ if __package__ in {None, ""}:
     if str(_repo_root) not in sys.path:
         sys.path.insert(0, str(_repo_root))
 
+from dulat_patches import load_dulat_entry_patches
 from linter.feature_validation import inferable_feature_issues
 from pipeline.config.dulat_entry_forms_fallback import extract_forms_from_entry_text
 from pipeline.config.dulat_form_morph_overrides import override_dulat_form_morphology
 from pipeline.config.dulat_form_text_overrides import expand_dulat_form_texts
+from pipeline.config.reviewed_source_disagreements import reviewed_disagreement_source
+from pipeline.config.ytb_messenger_readings import (
+    YTB_PARTICIPLE_WARNING,
+    rejected_messenger_participle,
+)
 from pipeline.config.k_functor_bigram_surfaces import K_FUNCTOR_VERB_BIGRAM_SURFACES
 from pipeline.config.l_body_compound_prep_rules import L_BODY_COMPOUND_PREP_RULES
 from pipeline.config.l_functor_vocative_refs import expected_l_homonym_for_ref
@@ -34,7 +40,13 @@ from pipeline.config.l_preposition_bigram_rules import (
     L_PN_FAMILY_FORCE_I_SURFACES,
     L_PN_PREP_CANONICAL_PAYLOADS,
 )
+from numeric_tokens import NUMERIC_POS, is_numeric_surface, numeric_row_error
 from project_paths import get_project_paths
+from reviewed_schema import reviewed_record_error
+from text_fabric.editorial_lookup import (
+    analysis_target_surface,
+    edited_reading_from_annotation,
+)
 
 # -----------------------------
 # Utilities
@@ -226,6 +238,20 @@ def analysis_is_standalone_clitic_or_suffix(analysis_variant: str) -> bool:
     return all(part and part[0] in {"+", "~", "/", "["} for part in parts)
 
 
+def is_structured_multiword_analysis(analysis_variant: str, dulat_variant: str) -> bool:
+    """Return whether one TF token contains multiple independently tagged words.
+
+    Multiword analyses separate word parses with whitespace and declare the
+    corresponding DULAT entries as comma-aligned slots.  Per-slot structured
+    validation remains authoritative; whole-surface DULAT lookup is not
+    meaningful for the concatenated TF token.
+    """
+
+    analysis_words = (analysis_variant or "").split()
+    dulat_tokens = split_csv_field(dulat_variant or "")
+    return len(analysis_words) > 1 and len(dulat_tokens) > 1
+
+
 def lemma_aliases(lemma: str) -> List[str]:
     """
     Generate additional lookup aliases for lemmas with optional/alternative segments.
@@ -233,14 +259,21 @@ def lemma_aliases(lemma: str) -> List[str]:
     DULAT conventions include:
     - /ʔ-ḫ-d(/ḏ)/ : alternative reading of the last segment (d vs ḏ)
     - /ʕ-d(-d)/   : optional added segment
+    - s:śkn       : alternative initial consonant (s vs ś)
 
     Expected aliases include:
     - /ʔ-ḫ-d/ and /ʔ-ḫ-ḏ/
     - /ʕ-d/ and /ʕ-d-d/
+    - skn and śkn
     """
     if not lemma:
         return []
     out = {lemma}
+    dulat_letter = r"[A-Za-zˤʔḫṣṯẓġḏḥṭšśʕʿảỉủ]"
+    initial_alternation = re.match(rf"^({dulat_letter}):({dulat_letter})(.+)$", lemma)
+    if initial_alternation:
+        first, second, tail = initial_alternation.groups()
+        out.update({first + tail, second + tail})
     queue = [lemma]
     seen = set()
 
@@ -318,6 +351,11 @@ def strip_missing(s: str) -> str:
     return re.sub(r"[xX]", "", s)
 
 
+def strip_unmarked_missing(s: str) -> str:
+    """Remove broken-sign x placeholders but preserve explicit ``&x`` signs."""
+    return re.sub(r"(?<!&)[xX]", "", s or "")
+
+
 def strip_markers_simple(s: str) -> str:
     # Remove prefix/stem markers and common morphology markers
     s = re.sub(r"!.*?!", "", s)
@@ -371,6 +409,58 @@ PRONOMINAL_SUFFIX_INVENTORY = frozenset(_PRONOMINAL_SUFFIX_SEGMENTS)
 ENCLITIC_INVENTORY = frozenset({"n", "nn", "m", "h", "y", "k", "t"})
 
 
+_INLINE_COMMENT_HASH_RE = re.compile(r"(?<!#)#(?!#)")
+
+
+def split_inline_comment(raw: str) -> Tuple[str, str]:
+    """Split a raw row on its legacy inline-comment '#'.
+
+    A doubled '##' is ours: it opens the part of the comment column addressed to
+    the project, which is stripped before release. It must not be read as an
+    inline-comment delimiter, or the row's fields are truncated at that point and
+    the internal note is torn out of the column it belongs to.
+    """
+    match = _INLINE_COMMENT_HASH_RE.search(raw or "")
+    if not match:
+        return raw, ""
+    return raw[: match.start()].rstrip(), raw[match.start() + 1 :].strip()
+
+
+def comment_marker_problems(annotation_text: str) -> List[str]:
+    """Validate the published/internal split of the comment column.
+
+    Everything before a '##' is published to users of the corpus; everything
+    after it is addressed to the project and is stripped before release. A
+    comment may therefore be wholly internal ('## ...'), but it must never open
+    with a single '#', which is the retired legacy form and would be published
+    verbatim.
+    """
+    text = (annotation_text or "").strip()
+    if not text:
+        return []
+    problems: List[str] = []
+    if text.startswith("#") and not text.startswith("##"):
+        problems.append(
+            "Comment starts with '#'; the published column must not, and notes "
+            "addressed to the project go after a '##' at the end"
+        )
+    if text.count("##") > 1:
+        problems.append(
+            "Comment has more than one '##'; the first ends the published text, "
+            "so a later one cannot be recovered"
+        )
+    if text.rstrip().endswith("##"):
+        problems.append("Comment ends with an empty '##' section")
+    return problems
+
+
+def todo_markers_in_comment(annotation_text: str) -> List[str]:
+    """Return explicit review-task markers, without matching word fragments."""
+    markers = ("merge", "???", "todo", "fix", "repair")
+    value = (annotation_text or "").lower()
+    return [marker for marker in markers if re.search(rf"(?<!\w){re.escape(marker)}(?!\w)", value)]
+
+
 def invalid_affix_segments(analysis_variant: str) -> List[Tuple[str, str]]:
     """Return (marker, segment) pairs for affixes outside the inventories.
 
@@ -388,6 +478,9 @@ def invalid_affix_segments(analysis_variant: str) -> List[Tuple[str, str]]:
         if len(chunk) < 2 or chunk[0] not in "+~":
             continue
         marker, payload = chunk[0], chunk[1:]
+        # A following whitespace-delimited analysis belongs to the next word
+        # in a structured multiword TF token, not to this suffix payload.
+        payload = payload.split(None, 1)[0] if payload.split() else payload
         payload = _AFFIX_HOMONYM_TAG_RE.sub("", payload)
         if any(ch in payload for ch in "(&[]!+~"):
             continue
@@ -433,6 +526,7 @@ OUT_TSV_HEADER_COLUMNS = [
     "gloss",
     "comments",
 ]
+SIGN_SPAN_HEADER = "sign span"
 
 
 PL_TANT_RE = re.compile(
@@ -611,6 +705,14 @@ def reconstruct_surface_from_analysis(analysis: str) -> str:
         i += 1
 
     return "".join(out)
+
+
+_KTU_CORRECTED_SURFACE_RE = re.compile(r"(?:^|\|)\s*KTU corrected:\s*([^|;\t]+)")
+
+
+def ktu_corrected_surface_from_annotation(annotation: str) -> str | None:
+    """Backward-compatible extractor for an automatic edited-reading note."""
+    return edited_reading_from_annotation(annotation)
 
 
 def detect_suffix_segment(surface: str) -> Optional[str]:
@@ -1229,6 +1331,14 @@ def required_verb_stem_markers_from_pos(pos_field: str) -> set[str]:
         required.add(":pass")
     if "tD" in stems:
         required.add("]t]")
+    # A firm Gt label in the current secure inventory entails the normally
+    # explicit infixed formative.
+    # Keep uncertain `Gt?` and slash alternatives out of this hard check.
+    if any(
+        re.search(r"^\s*vb\.?\s+Gt(?![?/\w])", token or "", flags=re.IGNORECASE)
+        for token in split_csv_field(pos_field or "")
+    ):
+        required.add("]t]")
     return required
 
 
@@ -1284,6 +1394,65 @@ def analysis_has_n_assimilation_marker_without_n_stem(analysis: str, pos_field: 
     return "N" not in stems
 
 
+# In a III-ʔ (III-aleph) noun, adjective, participle, or bound infinitive the
+# word-final aleph grapheme spells the case vowel: u→nominative, i→genitive,
+# a→accusative.  See lexicon_and_grammar/tagging_conventions_cuc.md ("In III-ˀ
+# nouns aleph letters show case endings … ks(u/&u nominative, ks(u/&i genitive,
+# ks(u/&a accusative") and Notarius, *The Ugaritic passive participle*, §2.2.2
+# criterion (4), which uses the same contrast (ptcpl. nom. mrủ vs. G-passive SC
+# pršả) as a diagnostic.  The realized case aleph is encoded right after the
+# nominal/participial boundary as `/&u`, `/&i`, or `/&a` (optionally after `[`
+# for a deverbal `[/`), so the labelled case must agree with that vowel.
+_III_ALEPH_CASE = {"u": "nom.", "i": "gen.", "a": "acc."}
+_III_ALEPH_CASE_ENDING_RE = re.compile(r"\[?/&([uia])(?=$|[+~=(;#\s])")
+
+
+# A passive-stem verb (Gpass/Dpass/Lpass/Špass) is marked in the encoding by
+# the `:pass` stem marker after the root and endings (e.g. `prš[&a:pass`,
+# `!t!(ʔ&usp[:pass`).  The stem token is contiguous (`Gpass`), distinct from
+# the participle voice `G pass. ptcpl.` (a space, and no `:pass`).
+_PASSIVE_STEM_RE = re.compile(r"\b(?:G|D|L|Š)pass\b")
+
+
+def analysis_missing_pass_marker(analysis: str, pos_field: str) -> bool:
+    """True when the POS names a passive stem but the encoding lacks `:pass`."""
+    if not _PASSIVE_STEM_RE.search(pos_field or ""):
+        return False
+    return ":pass" not in (analysis or "")
+
+
+# `[/` closes a deverbal form (participle/infinitive) on a *verb root*.  A noun,
+# adjective, or lexicalised patient-noun attaches to its own noun lemma and
+# closes with `/`, never `[/`.  So `[/` on a purely nominal POS is an error.
+_VERBAL_POS_RE = re.compile(r"\bvb\b|ptcpl|\binf\.")
+
+
+def deverbal_marker_on_nonverbal_pos(analysis: str, pos_field: str) -> bool:
+    """True when `[/` appears on a non-verbal (noun/adjective) POS."""
+    if "[/" not in (analysis or ""):
+        return False
+    return not _VERBAL_POS_RE.search(pos_field or "")
+
+
+def iii_aleph_case_mismatch(analysis: str, pos_field: str):
+    """Return (expected_case, stated_cases) when a III-ʔ realized case-ending
+    aleph contradicts the labelled case; otherwise None.
+
+    A `nom.` label on a `/&i` encoding is an internal inconsistency: either the
+    case or the realized vowel is wrong.  Oblique `gen., acc.` accepts both `i`
+    and `a`.  Fires only when the boundary aleph is present and the POS states
+    an explicit case, so it never guesses a case that is not written.
+    """
+    match = _III_ALEPH_CASE_ENDING_RE.search(analysis or "")
+    if not match:
+        return None
+    expected = _III_ALEPH_CASE[match.group(1)]
+    stated = {c + "." for c in re.findall(r"\b(nom|gen|acc)\.", pos_field or "")}
+    if not stated or expected in stated:
+        return None
+    return expected, ", ".join(sorted(stated))
+
+
 @dataclass
 class DulatEntry:
     entry_id: int
@@ -1304,6 +1473,7 @@ class Issue:
     surface: str
     analysis: str
     message: str
+    field: str | None = None
 
 
 # -----------------------------
@@ -1333,12 +1503,18 @@ def load_dulat(dulat_db: Path):
     entry_stems: Dict[int, set] = {}
     entry_gender: Dict[int, str] = {}
     entry_text_by_id: Dict[int, str] = {}
+    entry_patches = load_dulat_entry_patches(
+        get_project_paths(Path(__file__).resolve().parents[1]).data_sources_dir
+        / "dulat_entry_patches.tsv"
+    )
     for row in cur.fetchall():
         entry_id, lemma, homonym, pos, data_json = row[:5]
         if has_text and len(row) >= 6 and row[5]:
             entry_text_by_id[int(entry_id)] = row[5]
-        lemma = (lemma or "").strip()
-        homonym = (homonym or "").strip()
+        patch = entry_patches.get(int(entry_id), {})
+        lemma = (patch.get("lemma", lemma) or "").strip()
+        homonym = (patch.get("homonym", homonym) or "").strip()
+        pos = patch.get("pos", pos)
         if lemma and not homonym:
             m = re.match(r"^(.*)\s*\(([IV]+)\)\s*$", lemma)
             if m:
@@ -1565,7 +1741,7 @@ def extract_lexeme_from_analysis(analysis: str) -> Tuple[str, bool, str]:
             i += 2
             continue
         # skip marker characters
-        if ch in {"!", "]", "[", "/", "+"}:
+        if ch in {"!", "]", "[", "/", "+", ")"}:
             i += 1
             continue
         res.append(ch)
@@ -1659,20 +1835,35 @@ def split_semicolon_field(value: str) -> List[str]:
 
 
 def split_csv_field(value: str) -> List[str]:
+    """Split a structured column into its per-lexeme items.
+
+    '|' is the lexeme separator, because ',' and ';' both occur inside DULAT's
+    own glosses -- a comma between synonyms, a semicolon between non-synonyms --
+    so neither can delimit anything of ours. DULAT's gloss for ḏd (III) is
+    'flock, herd'; on a two-lexeme row that has to read as one item, not two.
+
+    Rows written before the '|' convention still separate with a comma, so a
+    value without '|' falls back to the old behaviour.
+    """
     if value is None:
         return []
-    out = [x.strip() for x in value.split(",")]
+    sep = "|" if "|" in value else ","
+    out = [x.strip() for x in value.split(sep)]
     return [x for x in out if x != ""]
 
 
 def has_semicolon_packed_variants(parts: List[str]) -> bool:
     """
     Packed variant payloads are legacy format for out/*.tsv:
-    col3-col6 store multiple options delimited by ';' in one row.
+    col3-col5 store multiple options delimited by ';' in one row.
+
+    The gloss column is excluded: DULAT separates non-synonymous senses with a
+    semicolon of its own, so 'behold!; look!; thus' is one gloss, not three
+    packed variants. Lexemes are separated with '|' (see split_csv_field).
     """
     if len(parts) < 6:
         return False
-    for idx in (2, 3, 4, 5):
+    for idx in (2, 3, 4):
         if len(split_semicolon_field(parts[idx])) > 1:
             return True
     return False
@@ -1784,8 +1975,15 @@ NOUN_BASE_POS_RE = re.compile(r"\bn\.\s*", re.IGNORECASE)
 ADJ_GENDER_POS_RE = re.compile(r"adj\.\s*(m|f)\.?(?=\s|$|[,;/])", re.IGNORECASE)
 POS_NUMBER_RE = re.compile(r"\b(?:sg|du|pl)\.?(?=\s|$|[,;/])", re.IGNORECASE)
 POS_GENDER_RE = re.compile(r"\b(?:m|f|c)\.?(?=\s|$|[,;/])", re.IGNORECASE)
+POS_PERSON_RE = re.compile(r"\b(?:1|2|3)(?=\s|$|[,;/])", re.IGNORECASE)
 POS_STATE_CASE_RE = re.compile(
-    r"\b(?:abs|cstr|nom|gen|acc)\.?(?=\s|$|[,;/])",
+    r"\b(?:abs|cstr|nom|gen|acc|voc)\.?(?=\s|$|[,;/])",
+    re.IGNORECASE,
+)
+# Trailing affix morphology appended to a POS head with `+`, e.g.
+# `n. m. sg. cstr. gen. + 3 m. sg. suff.` or `prep. + encl. -n`.
+POS_AFFIX_TAIL_RE = re.compile(
+    r"\s*\+\s*(?:encl\.|dir\.|\d\s*[a-z]\.|.*?\bsuff\.).*$",
     re.IGNORECASE,
 )
 
@@ -1798,12 +1996,30 @@ def normalize_pos_option_for_validation(value: str) -> str:
     """
     tok = normalize_pos_label((value or "").strip())
     tok = strip_plurale_tantum_marker(tok)
+    # Attached pronominal suffixes and enclitics (`+ 3 m. sg. suff.`,
+    # `+ encl. -m`) are affix morphology tracked by the affix-inventory lint,
+    # not POS-head information. DULAT labels never carry them, so drop the tail
+    # before comparing heads — otherwise every clitic-bearing row fails.
+    tok = POS_AFFIX_TAIL_RE.sub("", tok)
+    # Number ambiguity is internal morphology, not a POS-head alternative.
+    # Collapse it before removing number features so `n. pl. or du.` still
+    # validates against DULAT's coarse `n.` label.
+    tok = re.sub(
+        r"\b(?:sg|du|pl)\.?\s+or\s+(?:sg|du|pl)\.?",
+        "pl.",
+        tok,
+        flags=re.IGNORECASE,
+    )
     tok = NOUN_GENDER_POS_RE.sub("n ", tok)
     tok = NOUN_BASE_POS_RE.sub("n ", tok)
     tok = ADJ_GENDER_POS_RE.sub("adj.", tok)
+    tok = POS_PERSON_RE.sub("", tok)
     tok = POS_GENDER_RE.sub("", tok)
     tok = POS_NUMBER_RE.sub("", tok)
     tok = POS_STATE_CASE_RE.sub("", tok)
+    # DULAT source labels are inconsistent about the terminal period in the
+    # personal-pronoun abbreviation; CUC consistently writes `pers. pn.`.
+    tok = re.sub(r"\bpers\.\s*pn\.?", "pers. pn", tok, flags=re.IGNORECASE)
     # Project-side role qualifiers like `prep. functor` should validate
     # against DULAT coarse POS heads (e.g. `prep.`).
     tok = re.sub(r"\bfunctor\b\.?", "", tok, flags=re.IGNORECASE)
@@ -1848,6 +2064,42 @@ def is_out_tsv_header_row(parts: List[str]) -> bool:
     return lowered == OUT_TSV_HEADER_COLUMNS
 
 
+def is_labeled_tsv_header_row(parts: List[str]) -> bool:
+    lowered = [part.strip().lower() for part in parts]
+    if len(lowered) == 10 and lowered[-2:] == ["glos", "parallels"]:
+        lowered = lowered[:-2]
+    if lowered == OUT_TSV_HEADER_COLUMNS:
+        return True
+    return (
+        len(lowered) == len(OUT_TSV_HEADER_COLUMNS) + 1
+        and lowered[:2] == OUT_TSV_HEADER_COLUMNS[:2]
+        and lowered[2] == SIGN_SPAN_HEADER
+        and lowered[3:] == OUT_TSV_HEADER_COLUMNS[2:]
+    )
+
+
+def file_has_reviewed_sign_span_column(path: Path, lines: List[str]) -> bool:
+    for raw in lines:
+        if not raw.strip() or is_cuc_separator_line(raw):
+            continue
+        parts = raw.split("\t")
+        if is_labeled_tsv_header_row(parts):
+            return len(parts) >= 3 and parts[2].strip().lower() == SIGN_SPAN_HEADER
+        first = (parts[0] if parts else "").strip()
+        if first.isdigit():
+            return path.parent.name == "reviewed" and len(parts) >= 8
+    return False
+
+
+def drop_reviewed_sign_span_column(parts: List[str], has_sign_span_column: bool) -> List[str]:
+    if has_sign_span_column and len(parts) >= 3 and (parts[0] or "").strip().isdigit():
+        # Reference columns do not become part of the morphology/comment payload.
+        if len(parts) == 10:
+            parts = parts[:8]
+        return parts[:2] + parts[3:]
+    return parts
+
+
 def is_cuc_placeholder_row(parts: List[str]) -> bool:
     """
     Raw cuc_tablets_tsv token rows are typically:
@@ -1862,6 +2114,23 @@ def is_cuc_placeholder_row(parts: List[str]) -> bool:
     if not line_id.isdigit():
         return False
     return analysis == surface
+
+
+_ALEPH_FAMILY_RE = re.compile(r"[ʔảỉủʼʾaiu]")
+_AYIN_FAMILY_RE = re.compile(r"[ʕˤʿ]")
+
+
+def lexeme_skeleton(value: str) -> str:
+    """Bare consonant skeleton for comparing an analysis base to a DULAT lemma.
+
+    Roots arrive as '/m-ṣ-ḥ/' and analysis bases as 'mṣḫ', and the two sides
+    spell aleph differently: DULAT writes 'ʔ' or 'ỉ', the project writes the
+    vowel letter it is realised by.  Folding both families keeps an aleph
+    spelling difference (sʔd against sỉd) from reading as a radical difference.
+    """
+    text = normalize_surface(value or "").strip("/").replace("-", "")
+    text = _ALEPH_FAMILY_RE.sub("ʔ", text)
+    return _AYIN_FAMILY_RE.sub("ʕ", text)
 
 
 def parse_declared_dulat_token(token: str) -> Tuple[str, str]:
@@ -2165,7 +2434,7 @@ def pos_grammar_problems(pos_value: str) -> List[str]:
     return problems
 
 
-MERGE_NEXT_RE = re.compile(r"\bMERGE WITH THE NEXT\b", re.IGNORECASE)
+MERGE_NEXT_RE = re.compile(r"\bMERGE WITH THE NEXT?\b", re.IGNORECASE)
 MERGE_PREVIOUS_RE = re.compile(r"\bMERGE WITH THE PREVIOUS\b", re.IGNORECASE)
 
 
@@ -2326,6 +2595,23 @@ def lint_file(
 
     lines = path.read_text(encoding="utf-8").splitlines()
     is_out_tsv_file = path.parent.name == "out"
+    has_reviewed_sign_span_column = file_has_reviewed_sign_span_column(path, lines)
+
+    invalid_reviewed_lines: set[int] = set()
+    if has_reviewed_sign_span_column:
+        for line_no, raw in enumerate(lines, 1):
+            if not raw.strip() or is_cuc_separator_line(raw):
+                continue
+            parts = raw.split("\t")
+            if is_labeled_tsv_header_row(parts):
+                continue
+            error = reviewed_record_error(parts)
+            if error:
+                invalid_reviewed_lines.add(line_no)
+                issues.append(Issue(
+                    "error", str(path), line_no, parts[0],
+                    parts[1] if len(parts) > 1 else "", "", error,
+                ))
 
     # Baseline map for CUC comparison
     baseline_map = {}
@@ -2362,15 +2648,17 @@ def lint_file(
     data_parts_by_line: Dict[int, List[str]] = {}
     data_line_numbers: List[int] = []
     for line_no, raw in enumerate(lines, 1):
-        if not raw.strip() or is_cuc_separator_line(raw):
+        if line_no in invalid_reviewed_lines or not raw.strip() or is_cuc_separator_line(raw):
             continue
         core = raw
-        if (not is_out_tsv_file) and "#" in raw:
-            core, _comment = raw.split("#", 1)
-            core = core.rstrip()
+        if not is_out_tsv_file:
+            core, _comment = split_inline_comment(raw)
         parts = core.split("\t")
         if is_out_tsv_header_row(parts):
             continue
+        if (not is_out_tsv_file) and is_labeled_tsv_header_row(parts):
+            continue
+        parts = drop_reviewed_sign_span_column(parts, has_reviewed_sign_span_column)
         if len(parts) >= 3:
             data_parts_by_line[line_no] = parts
             data_line_numbers.append(line_no)
@@ -2444,10 +2732,11 @@ def lint_file(
             entry_plurale_tantum_m[_entry_id] = True
 
     current_separator_ref = ""
+    reviewed_context_by_line: Dict[int, Tuple[str, List[str]]] = {}
     merge_annotations: List[MergeAnnotation] = []
     data_token_sequence: List[Tuple[int, str, str]] = []
     for i, raw in enumerate(lines, 1):
-        if not raw.strip():
+        if i in invalid_reviewed_lines or not raw.strip():
             continue
         if is_cuc_separator_line(raw):
             section_ref = extract_separator_ref(raw)
@@ -2456,13 +2745,24 @@ def lint_file(
             continue
         comment = ""
         core = raw
-        if (not is_out_tsv_file) and "#" in raw:
-            core, comment = raw.split("#", 1)
-            core = core.rstrip()
-            comment = comment.strip()
+        if not is_out_tsv_file:
+            core, comment = split_inline_comment(raw)
         parts = core.split("\t")
         if is_out_tsv_header_row(parts):
             continue
+        if (not is_out_tsv_file) and is_labeled_tsv_header_row(parts):
+            continue
+        reviewed_sign_span = (
+            parts[2]
+            if has_reviewed_sign_span_column
+            and len(parts) >= 3
+            and (parts[0] or "").strip().isdigit()
+            else ""
+        )
+        parts = drop_reviewed_sign_span_column(parts, has_reviewed_sign_span_column)
+
+        if has_reviewed_sign_span_column:
+            reviewed_context_by_line[i] = (current_separator_ref, parts)
 
         if is_out_tsv_file and len(parts) != 7:
             issues.append(
@@ -2476,6 +2776,41 @@ def lint_file(
                     f"Expected exactly 7 columns in out/*.tsv row, got {len(parts)}",
                 )
             )
+
+        if (
+            len(parts) >= 6
+            and (parts[0] or "").strip().isdigit()
+            and (is_numeric_surface(parts[1]) or (parts[4] or "").strip() == NUMERIC_POS)
+        ):
+            # A token written in figures is not a Ugaritic word: check its one
+            # fixed shape, keep the token order bookkeeping, and skip every
+            # lexical check.
+            line_id, surface, analysis = parts[0], parts[1], parts[2]
+            problem = numeric_row_error(surface, analysis, parts[3], parts[4], parts[5])
+            if problem:
+                issues.append(Issue("error", str(path), i, line_id, surface, analysis, problem))
+            token_id = line_id.strip()
+            if not data_token_sequence or data_token_sequence[-1][1] != token_id:
+                data_token_sequence.append((i, token_id, surface))
+            if prev_id is not None and int(token_id) < prev_id:
+                issues.append(Issue(
+                    "warning", str(path), i, line_id, surface, analysis,
+                    "Line numbers not increasing",
+                ))
+            prev_id = int(token_id)
+            note_text = "\t".join(parts[6:]).strip() if len(parts) > 6 else ""
+            annotation_text = " ".join(x for x in (note_text, comment) if x).strip()
+            for problem in comment_marker_problems(annotation_text):
+                issues.append(Issue("error", str(path), i, line_id, surface, analysis, problem))
+            continue
+
+        if len(parts) >= 5 and rejected_messenger_participle(
+            current_separator_ref, parts[1], parts[2], parts[4]
+        ):
+            issues.append(Issue(
+                "warning", str(path), i, parts[0], parts[1], parts[2],
+                YTB_PARTICIPLE_WARNING,
+            ))
 
         if len(parts) < 3:
             issues.append(
@@ -2611,6 +2946,8 @@ def lint_file(
         # For clitic ambiguity resolution: map declared col4 token -> selected col5 POS
         selected_pos_by_declared: Dict[Tuple[str, str], str] = {}
         unresolved_declared_variant_indexes = set()
+        # A reviewed analysis can have a POS and gloss without a DULAT entry.
+        no_dulat_reference = has_reviewed_sign_span_column and len(parts) >= 6 and not parts[3].strip()
 
         # Structured 6-column format:
         # 1=id, 2=surface, 3=analysis variants, 4=DULAT entries, 5=POS tags, 6=glosses
@@ -2724,6 +3061,7 @@ def lint_file(
                         surface,
                         analysis,
                         "Column 4 count must match analysis variant count",
+                        field="dulat",
                     )
                 )
             if analysis_variants and pos_variants and len(pos_variants) != len(analysis_variants):
@@ -2736,6 +3074,7 @@ def lint_file(
                         surface,
                         analysis,
                         "Column 5 count must match analysis variant count",
+                        field="pos",
                     )
                 )
             if (
@@ -2752,6 +3091,7 @@ def lint_file(
                         surface,
                         analysis,
                         "Column 6 count should match analysis variant count",
+                        field="gloss",
                     )
                 )
 
@@ -2778,7 +3118,7 @@ def lint_file(
                             p.strip() for p in g_field.rsplit(",", len(d_tokens) - 1) if p.strip()
                         ]
 
-                    if not d_tokens:
+                    if not d_tokens and not no_dulat_reference:
                         is_generic_override = variant_uses_generic_override_lexeme(
                             surface=surface,
                             analysis_variant=a_var,
@@ -2794,13 +3134,14 @@ def lint_file(
                                 surface,
                                 a_var,
                                 "Missing DULAT entry token(s) in column 4",
+                                field="dulat",
                             )
                         )
                         continue
                     unresolved_analysis = is_unresolved_placeholder(a_var)
-                    unresolved_declared = all(is_unresolved_placeholder(x) for x in d_tokens)
+                    unresolved_declared = bool(d_tokens) and all(is_unresolved_placeholder(x) for x in d_tokens)
                     if unresolved_analysis:
-                        if not unresolved_declared:
+                        if d_tokens and not unresolved_declared:
                             issues.append(
                                 Issue(
                                     "warning",
@@ -2921,7 +3262,7 @@ def lint_file(
                                 feature_message,
                             )
                         )
-                    if len(p_tokens) > len(d_tokens):
+                    if d_tokens and len(p_tokens) > len(d_tokens):
                         issues.append(
                             Issue(
                                 "error",
@@ -2931,9 +3272,10 @@ def lint_file(
                                 surface,
                                 a_var,
                                 "POS tokens must map to existing DULAT tokens in column 4",
+                                field="pos",
                             )
                         )
-                    if len(g_tokens) > len(d_tokens):
+                    if d_tokens and len(g_tokens) > len(d_tokens):
                         issues.append(
                             Issue(
                                 "error",
@@ -2943,6 +3285,7 @@ def lint_file(
                                 surface,
                                 a_var,
                                 "Gloss tokens must map to existing DULAT tokens in column 4",
+                                field="gloss",
                             )
                         )
 
@@ -2958,6 +3301,7 @@ def lint_file(
                                     surface,
                                     a_var,
                                     "Empty DULAT token in column 4",
+                                    field="dulat",
                                 )
                             )
                             continue
@@ -3009,6 +3353,7 @@ def lint_file(
                                     surface,
                                     a_var,
                                     f"Unknown DULAT token in column 4: {dtok}",
+                                    field="dulat",
                                 )
                             )
                             continue
@@ -3105,17 +3450,28 @@ def lint_file(
                                         )
                                     )
                                 elif adj_gender != expected_gender:
-                                    issues.append(
-                                        Issue(
-                                            "error",
-                                            str(path),
-                                            i,
-                                            line_id,
-                                            surface,
-                                            a_var,
-                                            f"Adjective POS gender mismatch for {dtok}: expected adj. {expected_gender}, got adj. {adj_gender}",
+                                    feminine_surface_override = (
+                                        expected_gender == "m."
+                                        and adj_gender == "f."
+                                        and surface_form_has_feminine_morph(
+                                            dulat_forms=dulat_forms,
+                                            surface=strip_missing(surface).strip(),
+                                            lemma_tok=lemma_tok,
+                                            hom_tok=hom_tok,
                                         )
                                     )
+                                    if not feminine_surface_override:
+                                        issues.append(
+                                            Issue(
+                                                "error",
+                                                str(path),
+                                                i,
+                                                line_id,
+                                                surface,
+                                                a_var,
+                                                f"Adjective POS gender mismatch for {dtok}: expected adj. {expected_gender}, got adj. {adj_gender}",
+                                            )
+                                        )
                             selected_pos_by_declared[
                                 (normalize_surface(lemma_tok), hom_tok or "")
                             ] = pos_tok
@@ -3375,6 +3731,49 @@ def lint_file(
                         "Markers `(]n]`/`]n]` are only valid in N-stem verb analyses",
                     )
                 )
+            iii_case = iii_aleph_case_mismatch(a_txt, p_field)
+            if iii_case is not None:
+                expected_case, stated_cases = iii_case
+                issues.append(
+                    Issue(
+                        "error",
+                        str(path),
+                        i,
+                        line_id,
+                        surface,
+                        a_txt,
+                        (
+                            "III-ʔ case-ending aleph encodes {exp} but analysis states "
+                            "{got}; align the case or the realized vowel".format(
+                                exp=expected_case, got=stated_cases
+                            )
+                        ),
+                    )
+                )
+            if analysis_missing_pass_marker(a_txt, p_field):
+                issues.append(
+                    Issue(
+                        "error",
+                        str(path),
+                        i,
+                        line_id,
+                        surface,
+                        a_txt,
+                        "Passive-stem POS requires the `:pass` marker in the encoding",
+                    )
+                )
+            if deverbal_marker_on_nonverbal_pos(a_txt, p_field):
+                issues.append(
+                    Issue(
+                        "error",
+                        str(path),
+                        i,
+                        line_id,
+                        surface,
+                        a_txt,
+                        "Deverbal `[/` is only valid on a verbal POS; encode a noun with `/` on its noun lemma",
+                    )
+                )
             if analysis_has_homonym_marked_n_clitic(a_txt):
                 issues.append(
                     Issue(
@@ -3503,15 +3902,20 @@ def lint_file(
                     MergeAnnotation(i, token_id, surface, (analysis or "").strip(), merge_direction)
                 )
 
+        # The comment column is published to corpus users. Everything before a
+        # '##' reaches them; everything after it is addressed to us and is
+        # stripped before release. A single leading '#' is the retired legacy
+        # form and would survive into the published text.
+        for problem in comment_marker_problems(annotation_text):
+            issues.append(Issue("error", str(path), i, line_id, surface, analysis, problem))
+
         # Comments TODO markers. Structured MERGE annotations are a recognized
         # convention for words split across physical lines, not an uncertainty
         # marker, so they do not count as a 'merge' TODO hit.
-        todo_markers = ("merge", "???", "todo", "fix", "repair")
-        annotation_lower = annotation_text.lower()
         hit_markers = [
-            t
-            for t in todo_markers
-            if t in annotation_lower and not (t == "merge" and merge_direction)
+            marker
+            for marker in todo_markers_in_comment(annotation_text)
+            if not (marker == "merge" and merge_direction)
         ]
         if hit_markers:
             issues.append(
@@ -3527,22 +3931,34 @@ def lint_file(
             )
 
         surface_clean = strip_missing(surface).strip()
+        analysis_surface = analysis_target_surface(
+            surface,
+            annotation=annotation_text,
+            sign_span=reviewed_sign_span,
+        )
+        editorial_lookup_surface = (
+            analysis_surface if normalize_surface(analysis_surface) != normalize_surface(surface) else None
+        )
+        lexical_surface_clean = strip_missing(analysis_surface).strip()
 
         # POS strings must keep the paradigm shape (person digit + gender,
         # no repeated number tokens).
         if is_labeled_parsed_row and len(parts) > 4:
-            for problem in pos_grammar_problems(parts[4]):
-                issues.append(
-                    Issue(
-                        "warning",
-                        str(path),
-                        i,
-                        line_id,
-                        surface,
-                        analysis,
-                        f"POS grammar: {problem}",
-                    )
-                )
+            for pos_variant in split_semicolon_field(parts[4]) or [parts[4]]:
+                for pos_slot in split_csv_field(pos_variant) or [pos_variant]:
+                    for problem in pos_grammar_problems(pos_slot):
+                        issues.append(
+                            Issue(
+                                "warning",
+                                str(path),
+                                i,
+                                line_id,
+                                surface,
+                                analysis,
+                                f"POS grammar: {problem}",
+                                field="pos",
+                            )
+                        )
 
         # Pronominal suffixes and enclitics must come from the paradigm
         # inventories (catches plural/enclitic -m mis-marked as '+m').
@@ -3561,16 +3977,17 @@ def lint_file(
                     )
                 )
 
-        # Column 3 must be sufficient to reconstruct the original surface form.
+        # Column 3 reconstructs the edited linguistic reading: erased and
+        # redundant signs are already removed by the sign-level apparatus.
         # Rows annotated as MERGE halves are validated jointly against the
         # concatenated surfaces by validate_merge_pairs instead.
-        if surface_clean and "x" not in surface.lower() and merge_direction is None:
+        if lexical_surface_clean and "x" not in lexical_surface_clean.lower() and merge_direction is None:
             expected_letters = "".join(
-                ch for ch in surface_clean if ANALYSIS_SURFACE_LETTER_RE.match(ch)
+                ch for ch in lexical_surface_clean if ANALYSIS_SURFACE_LETTER_RE.match(ch)
             )
             expected_norm = normalize_surface(expected_letters)
             if not expected_norm:
-                expected_norm = normalize_surface(surface_clean)
+                expected_norm = normalize_surface(lexical_surface_clean)
             variant_rows = analysis_variants or [analysis]
             for idx, a_var in enumerate(variant_rows):
                 a_txt = (a_var or "").strip()
@@ -3593,7 +4010,8 @@ def lint_file(
                             line_id,
                             surface,
                             a_txt,
-                            f"Analysis does not reconstruct to surface (reconstructs as: {reconstructed})",
+                            "Analysis does not reconstruct to surface/edited reading "
+                            f"(reconstructs as: {reconstructed}, expected: {expected_norm})",
                         )
                     )
 
@@ -3613,9 +4031,22 @@ def lint_file(
                     )
                 )
 
-        if db_checks:
+        if db_checks and not no_dulat_reference and not is_structured_multiword_analysis(
+            analysis,
+            parts[3] if len(parts) >= 4 else "",
+        ):
             # Handle clitic splits (e.g., b+h=, hl~m). Base lexeme is checked normally.
             analysis_for_lexeme, clitic_parts = split_analysis_for_lexeme_and_clitics(analysis)
+            lexical_surface_lookup = normalize_surface(lexical_surface_clean)
+            clitic_surface = normalize_surface(
+                "".join(reconstruct_surface_from_analysis(part) for part in clitic_parts)
+            )
+            if (
+                analysis_for_lexeme.strip()
+                and clitic_surface
+                and lexical_surface_lookup.endswith(clitic_surface)
+            ):
+                lexical_surface_lookup = lexical_surface_lookup[: -len(clitic_surface)]
 
             seen_clitics = set()
             for part in clitic_parts:
@@ -3710,7 +4141,7 @@ def lint_file(
                             )
 
             # DULAT candidates (prefer lexeme from base analysis)
-            analysis_for_lexeme = strip_missing(analysis_for_lexeme).strip()
+            analysis_for_lexeme = strip_unmarked_missing(analysis_for_lexeme).strip()
             is_verb_global = "[" in analysis
             lexeme, is_verb, lex_hom = extract_lexeme_from_analysis(analysis_for_lexeme)
             if is_verb_global:
@@ -3721,8 +4152,9 @@ def lint_file(
             is_deverbal = is_verb_global and ("/" in analysis)
             has_sh_stem = "]š]" in analysis
             has_t_stem = "]t]" in analysis
+            has_n_stem = "]n]" in analysis
             has_colon_stem = re.search(r":[A-Za-z]+", analysis) is not None
-            analysis_has_stem = has_sh_stem or has_t_stem or has_colon_stem
+            analysis_has_stem = has_sh_stem or has_t_stem or has_n_stem or has_colon_stem
 
             base_candidates: List[DulatEntry] = []
             root_candidates: List[DulatEntry] = []
@@ -3819,7 +4251,10 @@ def lint_file(
                 and "~" not in analysis_plain
             )
             skip_dulat = (
-                (not lexeme and (not surface_clean or surface_clean in {"ˤ", "ʕ", "ʿ"}))
+                (
+                    not lexeme
+                    and (not lexical_surface_clean or lexical_surface_clean in {"ˤ", "ʕ", "ʿ"})
+                )
                 or (lexeme in {"ˤ", "ʕ", "ʿ"})
                 or is_surface_only_excised
                 or is_unresolved_placeholder(analysis_plain)
@@ -3829,17 +4264,36 @@ def lint_file(
             if skip_dulat:
                 d_candidates = []
             else:
-                surface_candidates = dulat_forms.get(normalize_surface(surface_clean), [])
+                surface_candidates = dulat_forms.get(lexical_surface_lookup, [])
                 d_candidates, lookup_mode = choose_lookup_candidates(
                     lexeme=lexeme,
                     lexeme_candidates=lexeme_candidates,
                     surface_candidates=surface_candidates,
                 )
+                # Editorially corrected tokens are deliberately parsed against
+                # the corrected reading rather than the physical signs.  Some
+                # DULAT entries lack that corrected form in their form table,
+                # so accept the explicitly declared entry by lemma in this
+                # narrowly annotated case (the structured-column validation
+                # above has already verified that the entry itself exists).
+                if editorial_lookup_surface is not None and declared_head:
+                    editorial_declared_candidates = list(
+                        lemma_map.get(normalize_surface(declared_head), [])
+                    )
+                    if declared_hom:
+                        editorial_declared_candidates = [
+                            candidate
+                            for candidate in editorial_declared_candidates
+                            if candidate.homonym == declared_hom
+                        ]
+                    if editorial_declared_candidates:
+                        d_candidates = dedupe_entries(editorial_declared_candidates)
+                        lookup_mode = "editorial-declared"
                 if (
                     d_candidates
                     and declared_head
                     and declared_head.endswith("t")
-                    and surface_clean.endswith("t")
+                    and lexical_surface_clean.endswith("t")
                     and "/t" in analysis
                 ):
                     declared_homonym = declared_hom or ""
@@ -3898,15 +4352,65 @@ def lint_file(
                                 "Lexeme parse did not match DULAT; matched by surface form",
                             )
                         )
+                    # The analysis resolved on its own, but to a different DULAT
+                    # entry than column 4 declares.  Both columns are individually
+                    # valid, so nothing else notices that they contradict each
+                    # other -- which is how an unmarked consonant substitution
+                    # (mṣḫ against declared /m-ṣ-ḥ/) stays silent.
+                    #
+                    # Restricted to skeletons of equal length.  A shorter or
+                    # longer analysis base is normally correct: DULAT lemmatises
+                    # plurale tantum whole (ddy against declared ddym), keeps
+                    # deverbal nouns as their own entries (nṣṣ against mšṣṣ), and
+                    # carries both biconsonantal and triconsonantal roots for one
+                    # verb (bn against /b-n-y/).  Only a same-length difference
+                    # means the analysis spells a radical the lexeme does not.
+                    if lookup_mode == "lexeme" and declared_head:
+                        declared_entries = lemma_map.get(normalize_surface(declared_head), [])
+                        if declared_hom:
+                            declared_entries = [
+                                c for c in declared_entries if c.homonym == declared_hom
+                            ]
+                        declared_ids = {c.entry_id for c in declared_entries}
+                        found_ids = {c.entry_id for c in d_candidates}
+                        analysis_skeleton = lexeme_skeleton(lexeme)
+                        declared_skeleton = lexeme_skeleton(declared_head)
+                        if (
+                            declared_ids
+                            and found_ids
+                            and not (declared_ids & found_ids)
+                            and analysis_skeleton
+                            and len(analysis_skeleton) == len(declared_skeleton)
+                            and analysis_skeleton != declared_skeleton
+                        ):
+                            issues.append(
+                                Issue(
+                                    "error",
+                                    str(path),
+                                    i,
+                                    line_id,
+                                    surface,
+                                    analysis,
+                                    "Analysis lexeme '%s' spells a radical the declared %s does "
+                                    "not have; mark it with '(' and '&' (lexical letter first) "
+                                    "or correct a column" % (lexeme, first_d[0].strip()),
+                                )
+                            )
                     # Stem presence: if DULAT has no G-stem for this verb, require a :stem marker
                     if (is_verb_global or is_deverbal) and verb_candidates_for_stem:
                         stems = set()
                         for c in verb_candidates_for_stem:
                             stems.update(entry_stems.get(c.entry_id, set()))
+                        has_exact_stem_override = reconstruction_demotion_applies(
+                            surface=surface,
+                            analysis_variant=analysis,
+                            generic_override_analyses=generic_override_analyses,
+                        )
+                        stem_issue_level = "info" if has_exact_stem_override else "error"
                         if stems and "G" not in stems and not analysis_has_stem:
                             issues.append(
                                 Issue(
-                                    "error",
+                                    stem_issue_level,
                                     str(path),
                                     i,
                                     line_id,
@@ -3918,7 +4422,7 @@ def lint_file(
                         if has_sh_stem and not ({"Š", "Št", "Špass"} & stems):
                             issues.append(
                                 Issue(
-                                    "error",
+                                    stem_issue_level,
                                     str(path),
                                     i,
                                     line_id,
@@ -3930,7 +4434,7 @@ def lint_file(
                         if has_t_stem and not ({"Gt", "Št", "Dt", "Lt", "Nt", "tD", "tL"} & stems):
                             issues.append(
                                 Issue(
-                                    "error",
+                                    stem_issue_level,
                                     str(path),
                                     i,
                                     line_id,
@@ -3942,7 +4446,7 @@ def lint_file(
                         if ":d" in analysis and not ({"D", "Dt", "tD"} & stems):
                             issues.append(
                                 Issue(
-                                    "error",
+                                    stem_issue_level,
                                     str(path),
                                     i,
                                     line_id,
@@ -3954,7 +4458,7 @@ def lint_file(
                         if ":l" in analysis and not ({"L", "Lt", "tL"} & stems):
                             issues.append(
                                 Issue(
-                                    "error",
+                                    stem_issue_level,
                                     str(path),
                                     i,
                                     line_id,
@@ -3966,7 +4470,7 @@ def lint_file(
                         if ":r" in analysis and "R" not in stems:
                             issues.append(
                                 Issue(
-                                    "error",
+                                    stem_issue_level,
                                     str(path),
                                     i,
                                     line_id,
@@ -3980,7 +4484,7 @@ def lint_file(
                         ):
                             issues.append(
                                 Issue(
-                                    "error",
+                                    stem_issue_level,
                                     str(path),
                                     i,
                                     line_id,
@@ -4019,12 +4523,19 @@ def lint_file(
                     # Unambiguous DULAT entry
                     if len(d_candidates) > 1 and head:
                         if not any(c.lemma == head and c.homonym == hom for c in d_candidates):
-                            is_generic_override = variant_uses_generic_override_lexeme(
+                            is_generic_override = reconstruction_demotion_applies(
                                 surface=surface,
                                 analysis_variant=analysis,
-                                dulat_variant=parts[3] if len(parts) >= 4 else "",
-                                generic_override_lexemes=generic_override_lexemes,
-                            ) and analysis_is_standalone_clitic_or_suffix(analysis)
+                                generic_override_analyses=generic_override_analyses,
+                            ) or (
+                                variant_uses_generic_override_lexeme(
+                                    surface=surface,
+                                    analysis_variant=analysis,
+                                    dulat_variant=parts[3] if len(parts) >= 4 else "",
+                                    generic_override_lexemes=generic_override_lexemes,
+                                )
+                                and analysis_is_standalone_clitic_or_suffix(analysis)
+                            )
                             declared = f"{head} ({hom})" if hom else head
                             cand_list = ", ".join(
                                 sorted(
@@ -4067,7 +4578,7 @@ def lint_file(
                         matched_entry_ids = {m.entry_id for m in matched}
                         surface_form_morphs_raw = {
                             (f.morph or "").strip()
-                            for f in dulat_forms.get(normalize_surface(surface_clean), [])
+                            for f in dulat_forms.get(normalize_surface(lexical_surface_clean), [])
                             if f.entry_id in matched_entry_ids and (f.morph or "").strip()
                         }
                         surface_form_morphs = {morph.lower() for morph in surface_form_morphs_raw}
@@ -4191,7 +4702,7 @@ def lint_file(
                             and has_plurale_tantum_m_entry
                             and analysis_has_missing_lexeme_m_before_plural_split(
                                 analysis=analysis,
-                                surface=surface_clean,
+                                surface=lexical_surface_clean,
                                 declared_lemma=head_lemma,
                             )
                         ):
@@ -4208,7 +4719,7 @@ def lint_file(
                             )
                         if noun_like and analysis_has_missing_iii_aleph_case_encoding(
                             analysis=analysis,
-                            surface=surface_clean,
+                            surface=lexical_surface_clean,
                             declared_lemma=head_lemma,
                         ):
                             issues.append(
@@ -4233,11 +4744,11 @@ def lint_file(
                             and not has_t_split
                             and analysis_has_missing_feminine_singular_split(
                                 analysis=analysis,
-                                surface=surface_clean,
+                                surface=lexical_surface_clean,
                             )
                             and not analysis_has_missing_plural_split(
                                 analysis=analysis,
-                                surface=surface_clean,
+                                surface=lexical_surface_clean,
                             )
                         ):
                             issues.append(
@@ -4393,12 +4904,14 @@ def lint_file(
                         morph_values.update(surface_form_morphs)
                         morph = " ; ".join(sorted(morph_values))
                         if (
-                            "suff" in morph and ("pn" in morph or "pers." in morph)
-                        ) and "+" not in analysis:
+                            ("suff" in morph and ("pn" in morph or "pers." in morph))
+                            and "+" not in analysis
+                            and "~" not in analysis
+                        ):
                             lemma_letters = re.sub(
                                 r"[^A-Za-zˤʔḫṣṯẓġḏḥṭšʕʿảỉủ]", "", head_lemma or ""
                             )
-                            if len(normalize_surface(surface_clean)) > len(
+                            if len(normalize_surface(lexical_surface_clean)) > len(
                                 normalize_surface(lemma_letters)
                             ):
                                 issues.append(
@@ -4421,7 +4934,7 @@ def lint_file(
                             and not is_plurale_tantum_marked
                             and analysis_has_missing_suffix_plus(
                                 analysis=analysis,
-                                surface=surface_clean,
+                                surface=lexical_surface_clean,
                             )
                         ):
                             issues.append(
@@ -4443,7 +4956,7 @@ def lint_file(
                             and not is_plurale_tantum_marked
                             and analysis_has_missing_plural_split(
                                 analysis=analysis,
-                                surface=surface_clean,
+                                surface=lexical_surface_clean,
                             )
                         ):
                             issues.append(
@@ -5118,6 +5631,15 @@ def lint_file(
             )
 
     issues.extend(validate_merge_pairs(merge_annotations, data_token_sequence, str(path)))
+
+    for issue in issues:
+        context = reviewed_context_by_line.get(issue.line_no)
+        if issue.level != "error" or context is None:
+            continue
+        source = reviewed_disagreement_source(context[0], context[1], issue.message)
+        if source:
+            issue.level = "info"
+            issue.message += f" (documented source disagreement: {source})"
 
     return issues
 

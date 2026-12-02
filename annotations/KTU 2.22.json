@@ -1,0 +1,926 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "?",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "The older UDB/KTU edition reads the sign m/t; neither reading yields a supported lexeme."
+            }
+          ],
+          "dulat": {
+            "label": "?"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "?",
+          "id": "7177d2c3-6667-5919-b3ed-b735b6a375e1",
+          "parallels": [],
+          "pos": "?"
+        }
+      ],
+      "id": "d2d2481a-1573-5745-ae3a-eec8c5c9cdaf",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.22 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "[    ]m",
+        "prefix": "",
+        "start": {
+          "line": "KTU 2.22 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[    ]w . ʿrš\n[    ]dš "
+      },
+      "words": [
+        {
+          "signSpan": "[    ]m",
+          "surface": "m",
+          "tokenId": 211773
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comment": [],
+          "dulat": {
+            "label": "w"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "and",
+          "id": "7af8465b-b2d9-59ff-8581-4973ef5a201c",
+          "parallels": [],
+          "pos": "conj."
+        }
+      ],
+      "id": "e5d0ca8a-11ff-501f-9bbf-4b21e4f24a10",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.22 2",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "[    ]w . ",
+        "prefix": "[    ]m\n",
+        "start": {
+          "line": "KTU 2.22 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ʿrš\n[    ]dš gzl\n[    ]i"
+      },
+      "words": [
+        {
+          "signSpan": "[    ]w   ",
+          "surface": "w",
+          "tokenId": 211774
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤrš/",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT directly cites ʕrš at KTU 2.22:2."
+            }
+          ],
+          "dulat": {
+            "label": "ʕrš"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "bed, stretcher",
+          "id": "82949229-0418-592e-8371-cce1dc7af862",
+          "parallels": [],
+          "pos": "n. f. sg."
+        }
+      ],
+      "id": "d6b78772-4f24-578a-8870-23320295a98b",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.22 2",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "ʿrš",
+        "prefix": "[    ]m\n[    ]w . ",
+        "start": {
+          "line": "KTU 2.22 2",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "\n[    ]dš gzl\n[    ]iršt"
+      },
+      "words": [
+        {
+          "signSpan": "ʿrš",
+          "surface": "ˤrš",
+          "tokenId": 211775
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "?",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "The current transcription reads dš, while the older UDB/KTU edition reads bn; no lexeme accounts securely for dš."
+            }
+          ],
+          "dulat": {
+            "label": "?"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "?",
+          "id": "8fb018de-b348-55b3-965e-8032e4ed75b0",
+          "parallels": [],
+          "pos": "?"
+        }
+      ],
+      "id": "f430b7df-9381-5a71-bd7e-d15d2628bab5",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.22 3",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "[    ]dš ",
+        "prefix": "[    ]m\n[    ]w . ʿrš\n",
+        "start": {
+          "line": "KTU 2.22 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "gzl\n[    ]iršt adty\n[   "
+      },
+      "words": [
+        {
+          "signSpan": "[    ]dš  ",
+          "surface": "dš",
+          "tokenId": 211776
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "gzl/",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT identifies PN Gzl in the older reading bn gzl."
+            }
+          ],
+          "dulat": {
+            "label": "gzl"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "Gzl",
+          "id": "2764e717-3c06-5c03-8b89-23a21ea2d80a",
+          "parallels": [],
+          "pos": "PN sg. abs. gen."
+        }
+      ],
+      "id": "475e14d3-7243-541b-8a6e-217a70a74425",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.22 3",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "gzl",
+        "prefix": "\n[    ]w . ʿrš\n[    ]dš ",
+        "start": {
+          "line": "KTU 2.22 3",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\n[    ]iršt adty\n[    ]x"
+      },
+      "words": [
+        {
+          "signSpan": "gzl",
+          "surface": "gzl",
+          "tokenId": 211777
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "irš(t/t",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT translates ỉršt ảdty as “the request of my Lady.”"
+            }
+          ],
+          "dulat": {
+            "label": "ỉršt"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "request, wish",
+          "id": "30a12622-370f-5043-8bc5-60edd5673ed9",
+          "parallels": [],
+          "pos": "n. f. sg. cstr."
+        }
+      ],
+      "id": "ed087a99-d3ac-501f-80ab-443db276e66d",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.22 4",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "[    ]iršt ",
+        "prefix": "  ]w . ʿrš\n[    ]dš gzl\n",
+        "start": {
+          "line": "KTU 2.22 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "adty\n[    ]x\n[    ]x[xxx"
+      },
+      "words": [
+        {
+          "signSpan": "[    ]iršt  ",
+          "surface": "iršt",
+          "tokenId": 211778
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ad(t/t+y",
+          "comment": [],
+          "dulat": {
+            "label": "ảdt"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "my lady",
+          "id": "12d3cdde-72d1-5706-95a6-5c31dc52aeae",
+          "parallels": [],
+          "pos": "n. f. sg. cstr. gen. + 1 c. sg. suff."
+        }
+      ],
+      "id": "ceffbd35-2739-5ed7-9f8a-60a9a017ac05",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.22 4",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "adty",
+        "prefix": "[    ]dš gzl\n[    ]iršt ",
+        "start": {
+          "line": "KTU 2.22 4",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "\n[    ]x\n[    ]x[xxx]pln"
+      },
+      "words": [
+        {
+          "signSpan": "adty",
+          "surface": "adty",
+          "tokenId": 211779
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "?",
+          "comment": [],
+          "dulat": {
+            "label": "?"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "?",
+          "id": "672a8a4f-ff7e-522f-9a86-4dad83ed5419",
+          "parallels": [],
+          "pos": "?"
+        }
+      ],
+      "id": "49ea176b-2cd0-5d48-aaae-90591f57128c",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.22 5",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "[    ]x",
+        "prefix": "]dš gzl\n[    ]iršt adty\n",
+        "start": {
+          "line": "KTU 2.22 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[    ]x[xxx]pln . dt b["
+      },
+      "words": [
+        {
+          "signSpan": "[    ]x",
+          "surface": "x",
+          "tokenId": 211780
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "?",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT reads PN Pln here, but it does not account for the complete written sequence."
+            }
+          ],
+          "dulat": {
+            "label": "?"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "?",
+          "id": "4d417de2-ef89-5a3f-840c-c6104882989e",
+          "parallels": [],
+          "pos": "?"
+        }
+      ],
+      "id": "fa0147be-9383-5cad-a03e-36a57447db51",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.22 6",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "[    ]x[xxx]pln . ",
+        "prefix": "[    ]iršt adty\n[    ]x\n",
+        "start": {
+          "line": "KTU 2.22 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "dt b[   ]\n[    ]mpx[  ]\n"
+      },
+      "words": [
+        {
+          "signSpan": "[    ]x[xxx]pln   ",
+          "surface": "xxxxpln",
+          "tokenId": 211781
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d/t",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "DULAT identifies dt as the feminine singular or plural form of relative/determinative d."
+            }
+          ],
+          "dulat": {
+            "label": "d"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "which, that",
+          "id": "1c5f212f-2317-5acf-960a-21d8b1647017",
+          "parallels": [],
+          "pos": "det. or rel. functor"
+        }
+      ],
+      "id": "827c7ded-469d-59c5-aa19-0b0d159df078",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.22 6",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "exact": "dt ",
+        "prefix": "   ]x\n[    ]x[xxx]pln . ",
+        "start": {
+          "line": "KTU 2.22 6",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "suffix": "b[   ]\n[    ]mpx[  ]\n[  "
+      },
+      "words": [
+        {
+          "signSpan": "dt ",
+          "surface": "dt",
+          "tokenId": 211782
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comment": [],
+          "dulat": {
+            "label": "b"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "in",
+          "id": "2bc2d1e5-d4e5-586a-b2a7-a654c9589667",
+          "parallels": [],
+          "pos": "prep."
+        }
+      ],
+      "id": "553cfc0e-5df3-5c1e-b9e2-c11ee139a515",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.22 6",
+          "occurrence": 1,
+          "offset": 27
+        },
+        "exact": "b[   ]",
+        "prefix": "]x\n[    ]x[xxx]pln . dt ",
+        "start": {
+          "line": "KTU 2.22 6",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "suffix": "\n[    ]mpx[  ]\n[    ]d ʿ"
+      },
+      "words": [
+        {
+          "signSpan": "b[   ]   ",
+          "surface": "b",
+          "tokenId": 211783
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "?",
+          "comment": [],
+          "dulat": {
+            "label": "?"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "?",
+          "id": "921831de-a6c1-5745-886a-f1b8ef24e60e",
+          "parallels": [],
+          "pos": "?"
+        }
+      ],
+      "id": "f4799f6e-b7e7-5727-b48c-1f35a0ab37a2",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.22 7",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "[    ]mpx[  ]",
+        "prefix": " ]x[xxx]pln . dt b[   ]\n",
+        "start": {
+          "line": "KTU 2.22 7",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[    ]d ʿly .[         "
+      },
+      "words": [
+        {
+          "signSpan": "[    ]mpx[  ]  ",
+          "surface": "mpx",
+          "tokenId": 211784
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comment": [],
+          "dulat": {
+            "label": "d"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "who, which",
+          "id": "46084d54-20f6-5344-bf3d-a3e5b717ba7e",
+          "parallels": [],
+          "pos": "rel. functor"
+        }
+      ],
+      "id": "b768a7b0-2a6c-5411-9eec-57a280e2c5e1",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.22 8",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "[    ]d ",
+        "prefix": "dt b[   ]\n[    ]mpx[  ]\n",
+        "start": {
+          "line": "KTU 2.22 8",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ʿly .[            ]\n[   "
+      },
+      "words": [
+        {
+          "signSpan": "[    ]d  ",
+          "surface": "d",
+          "tokenId": 211785
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤly[",
+          "comment": [],
+          "dulat": {
+            "label": "/ʕ-l-y/"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "to go up",
+          "id": "fe1d8e16-0b0b-56e6-89b7-b87f6903d419",
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. sg."
+        }
+      ],
+      "id": "088bcfac-da58-5675-ade1-c86403e0fd69",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.22 8",
+          "occurrence": 1,
+          "offset": 27
+        },
+        "exact": "ʿly .[            ]",
+        "prefix": "]\n[    ]mpx[  ]\n[    ]d ",
+        "start": {
+          "line": "KTU 2.22 8",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\n[   ]\n[    ]x\n[   ]\n[  "
+      },
+      "words": [
+        {
+          "signSpan": "ʿly [            ]            ",
+          "surface": "ˤly",
+          "tokenId": 211786
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "?",
+          "comment": [],
+          "dulat": {
+            "label": "?"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "?",
+          "id": "41f8d4c5-30d7-5b4a-823a-fc804a731761",
+          "parallels": [],
+          "pos": "?"
+        }
+      ],
+      "id": "2e5cc9c0-fb56-51e7-9871-81b6e92830b8",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.22 9",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "[   ]",
+        "prefix": " ]d ʿly .[            ]\n",
+        "start": {
+          "line": "KTU 2.22 9",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[    ]x\n[   ]\n[   ]\n[  "
+      },
+      "words": [
+        {
+          "signSpan": "[   ]   ",
+          "surface": "",
+          "tokenId": 211787
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "?",
+          "comment": [],
+          "dulat": {
+            "label": "?"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "?",
+          "id": "4f13115c-f4b1-5e86-ade1-7e1240d97ab7",
+          "parallels": [],
+          "pos": "?"
+        }
+      ],
+      "id": "c3133a2c-6068-5d9d-b682-4bbc7015b63a",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.22 10",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "[    ]x",
+        "prefix": "y .[            ]\n[   ]\n",
+        "start": {
+          "line": "KTU 2.22 10",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[   ]\n[   ]\n[    ]xt\n[ "
+      },
+      "words": [
+        {
+          "signSpan": "[    ]x",
+          "surface": "x",
+          "tokenId": 211788
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "?",
+          "comment": [],
+          "dulat": {
+            "label": "?"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "?",
+          "id": "63956aec-b6ed-5e21-a4ae-98788927089d",
+          "parallels": [],
+          "pos": "?"
+        }
+      ],
+      "id": "6eea7ecf-4152-5b7e-a5c8-3956ff0296c4",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.22 11",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "[   ]",
+        "prefix": "        ]\n[   ]\n[    ]x\n",
+        "start": {
+          "line": "KTU 2.22 11",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[   ]\n[    ]xt\n[    ]d"
+      },
+      "words": [
+        {
+          "signSpan": "[   ]   ",
+          "surface": "",
+          "tokenId": 211789
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "?",
+          "comment": [],
+          "dulat": {
+            "label": "?"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "?",
+          "id": "e3b36174-1d65-5ce1-9066-dfa3b8dd9bd4",
+          "parallels": [],
+          "pos": "?"
+        }
+      ],
+      "id": "355e81e2-fe3a-543d-b9b2-dc63bfd69b6a",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.22 12",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "[   ]",
+        "prefix": "  ]\n[   ]\n[    ]x\n[   ]\n",
+        "start": {
+          "line": "KTU 2.22 12",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[    ]xt\n[    ]d"
+      },
+      "words": [
+        {
+          "signSpan": "[   ]   ",
+          "surface": "",
+          "tokenId": 211790
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "?",
+          "comment": [],
+          "dulat": {
+            "label": "?"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "?",
+          "id": "5bf3830e-855e-500b-a29c-8aeaacd8cf58",
+          "parallels": [],
+          "pos": "?"
+        }
+      ],
+      "id": "d2181317-1241-5418-9211-6532fc193038",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.22 13",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "[    ]xt",
+        "prefix": "  ]\n[    ]x\n[   ]\n[   ]\n",
+        "start": {
+          "line": "KTU 2.22 13",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[    ]d"
+      },
+      "words": [
+        {
+          "signSpan": "[    ]xt",
+          "surface": "xt",
+          "tokenId": 211791
+        }
+      ],
+      "writingSystem": "alphabetic"
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comment": [],
+          "dulat": {
+            "label": "d"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "the one(s) of, who, which",
+          "id": "644b12a5-d301-54da-9ac6-29934eb87400",
+          "parallels": [],
+          "pos": "det. or rel. functor"
+        }
+      ],
+      "id": "d3814ae7-86bf-54ce-a56e-bf6c04f504ac",
+      "language": "ugaritic",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.22 14",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "[    ]d",
+        "prefix": "]x\n[   ]\n[   ]\n[    ]xt\n",
+        "start": {
+          "line": "KTU 2.22 14",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[    ]d",
+          "surface": "d",
+          "tokenId": 211792
+        }
+      ],
+      "writingSystem": "alphabetic"
+    }
+  ],
+  "corpus": {
+    "sha256": "817b3206600eb4358958dd6a3159bc44187bb83a5ec86956a7bb09a30b326c0b",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 1,
+  "tablet": "KTU 2.22"
+}

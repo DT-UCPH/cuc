@@ -1036,7 +1036,13 @@ class VerbStemSuffixMarkerFixerTest(unittest.TestCase):
     def test_adds_passive_marker_for_passive_stem(self) -> None:
         row = TabletRow("1", "qtl", "qtl[", "/q-t-l/", "vb Dpass", "to be killed", "")
         result = self.fixer.refine_row(row)
-        self.assertEqual(result.analysis, "qtl[:pass")
+        self.assertEqual(result.analysis, "qtl[:d:pass")
+
+    def test_keeps_g_passive_distinct_from_d_and_l_passive(self) -> None:
+        for stem, expected in [("Gpass", ":pass"), ("Dpass", ":d:pass"), ("Lpass", ":l:pass")]:
+            with self.subTest(stem=stem):
+                row = TabletRow("1", "qtl", "qtl[", "/q-t-l/", f"vb {stem}", "", "")
+                self.assertEqual(self.fixer.refine_row(row).analysis, f"qtl[{expected}")
 
     def test_keeps_nonverbal_row_unchanged(self) -> None:
         row = TabletRow("1", "kbd", "kbd/", "kbd (I)", "n. f.", "liver", "")
@@ -1072,6 +1078,58 @@ class VerbNStemAssimilationFixerTest(unittest.TestCase):
         row = TabletRow("1", "nṯbr", "nṯbr[", "/ṯ-b-r/", "vb N", "to break", "")
         result = self.fixer.refine_row(row)
         self.assertEqual(result.analysis, "nṯbr[")
+
+    def test_marks_suffix_n_stem_with_root_initial_n(self) -> None:
+        row = TabletRow(
+            "158704",
+            "nšt",
+            "nš(y[t",
+            "/n-š-y/",
+            "vb N suffc. 1 c. sg.",
+            "to be forgotten",
+            "",
+        )
+        result = self.fixer.refine_row(row)
+        self.assertEqual(result.analysis, "]n](nš(y[t")
+
+    def test_marks_written_suffix_n_formative_as_visible(self) -> None:
+        row = TabletRow(
+            "159664",
+            "nḫtu",
+            "ḫt(ʔ[&u",
+            "/ḫ-t-ʔ/",
+            "vb N suffc. 3 m. sg.",
+            "to be crushed",
+            "",
+        )
+        result = self.fixer.refine_row(row)
+        self.assertEqual(result.analysis, "]n]ḫt(ʔ[&u")
+
+    def test_rewrites_transient_prefixed_shape_after_suffix_completion(self) -> None:
+        row = TabletRow(
+            "172310",
+            "nˤr",
+            "]n]!n!ˤr[",
+            "/ʕ-r/",
+            "vb N suffc. 3 m. sg.",
+            "to become agitated",
+            "",
+        )
+        result = self.fixer.refine_row(row)
+        self.assertEqual(result.analysis, "]n]ˤr[")
+
+    def test_rewrites_prefixed_assimilation_after_suffix_completion(self) -> None:
+        row = TabletRow(
+            "172310",
+            "nˤr",
+            "!n!(]n]ˤr[",
+            "/ʕ-r/",
+            "vb N suffc. 3 m. sg.",
+            "to become agitated",
+            "",
+        )
+        result = self.fixer.refine_row(row)
+        self.assertEqual(result.analysis, "]n]ˤr[")
 
     def test_collapses_repeated_assimilated_n_insertions(self) -> None:
         row = TabletRow(
