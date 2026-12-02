@@ -3,10 +3,13 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from hashlib import sha256
+import json
 from pathlib import Path
 from typing import Callable
 
 from numeric_tokens import is_numeric_surface
+from word_languages import WORD_LANGUAGES_FILENAME
 
 EMENDATION_MARKERS = {
     "restored": ("[", "]"),
@@ -87,29 +90,44 @@ class TextFabricTabletSourceExporter:
             for existing in output_dir.glob("*.tsv"):
                 existing.unlink()
 
-        file_count = 0
+        language = getattr(api.F, "language", None)
+        language_manifest = {}
         token_count = 0
         for tablet_name, rows in tablet_rows.items():
-            (output_dir / tablet_filename(tablet_name)).write_text("".join(rows), encoding="utf-8")
-            file_count += 1
-            token_count += sum(1 for row in rows if not row.startswith("#"))
+            filename = tablet_filename(tablet_name)
+            content = "".join(rows).encode("utf-8")
+            (output_dir / filename).write_bytes(content)
+            tokens = [row.split("\t", 1)[0] for row in rows if not row.startswith("#")]
+            token_count += len(tokens)
+            if language is not None:
+                language_manifest[filename] = {
+                    "sha256": sha256(content).hexdigest(),
+                    "skipped": {
+                        token: value for token in tokens
+                        if (value := language.v(int(token))) != "Ugaritic"
+                    },
+                }
+        metadata = output_dir / WORD_LANGUAGES_FILENAME
+        if language is not None:
+            metadata.write_text(json.dumps(language_manifest, indent=2) + "\n", encoding="utf-8")
+        else:
+            metadata.unlink(missing_ok=True)
 
         return ExportSummary(
             tf_version=tf_version,
             output_dir=output_dir,
-            file_count=file_count,
+            file_count=len(tablet_rows),
             token_count=token_count,
         )
 
-    def _default_loader(self, repo_root: Path, version: str) -> object:
+    def _default_loader(self, _repo_root: Path, version: str) -> object:
         from tf.fabric import Fabric
 
-        tf = Fabric(locations=str(repo_root), modules=f"tf/{version}")
-        features = "g_cons tablet column line sign emen"
-        # `type` (word: numeric, lexical, ...) exists from CUC 0.3.0 on.
-        if (repo_root / "tf" / version / "type.tf").is_file():
-            features += " type"
-        return tf.load(features)
+        tf_dir = self.tf_root / version
+        tf = Fabric(locations=str(tf_dir))
+        features = ["g_cons", "tablet", "column", "line", "sign", "emen"]
+        features.extend(name for name in ("type", "language") if (tf_dir / f"{name}.tf").is_file())
+        return tf.load(" ".join(features))
 
     @staticmethod
     def _numeric_surface(api: object, word: int) -> str:
