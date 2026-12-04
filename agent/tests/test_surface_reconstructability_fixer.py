@@ -139,7 +139,12 @@ class SurfaceReconstructabilityFixerTest(unittest.TestCase):
     def test_restores_surface_host_before_m_suffix(self) -> None:
         row = TabletRow("19", "bhtm", "bt(II)/", "bt (II)", "n. m. pl.", "house", "")
         result = self.fixer.refine_row(row)
-        self.assertEqual(result.analysis, "bht(II)/m")
+        self.assertEqual(result.analysis, "b&ht(II)/m")
+
+    def test_does_not_encode_an_unread_sign_as_a_nominal_allograph(self) -> None:
+        row = TabletRow("19b", "llxm", "ll(I)/", "ll (I)", "n. m. pl.", "", "")
+        result = self.fixer.refine_row(row)
+        self.assertEqual(result.analysis, "llx(I)/m")
 
     def test_restores_hidden_weak_y_before_enclitic_m(self) -> None:
         row = TabletRow("20", "ṯnm", "ṯny[~m", "/ṯ-n-y/", "vb G impv. 2", "to repeat", "")

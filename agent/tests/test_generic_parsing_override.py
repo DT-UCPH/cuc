@@ -2,6 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from pipeline.steps.base import TabletRow
 from pipeline.steps.generic_parsing_override import GenericOverride, GenericParsingOverrideFixer
 
 OVERRIDES = {
@@ -36,6 +37,14 @@ class LateOverrideRestorationTest(unittest.TestCase):
     def test_keeps_a_variant_that_context_selected(self) -> None:
         text = "# KTU 1.1 IV:1\n2\tl\tl(III)\tl (III)\tfunctor\tcertainly\t\n"
         self.assertEqual(self.run_step(text), text)
+
+
+class StandaloneNunOverrideTest(unittest.TestCase):
+    def test_preserves_the_encoded_contracted_suffix_variant(self) -> None:
+        row = GenericParsingOverrideFixer().refine_row(TabletRow("1", "n", "?", "?", "?", "?", ""))
+        analyses = [analysis.strip() for analysis in row.analysis.split(";")]
+        self.assertEqual(analyses, ["~n", "[n, [n=", "+n, +n=", "+n"])
+        self.assertEqual(row.dulat.split("; "), ["-n (I)", "-n (II)", "-n (III)", "-n (IV)"])
 
 
 if __name__ == "__main__":

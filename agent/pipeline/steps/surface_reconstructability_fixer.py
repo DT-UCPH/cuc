@@ -6,6 +6,7 @@ import re
 
 from pipeline.steps.analysis_utils import normalize_surface, reconstruct_surface_from_analysis
 from pipeline.steps.base import RefinementStep, TabletRow
+from scripts.refine_results_mentions import build_aligned_nominal_analysis
 
 _ANALYSIS_LETTER_RE = re.compile(r"[A-Za-zˤʔḫṣṯẓġḏḥṭšʕʿảỉủ]")
 _RESTORABLE_TAIL_RE = re.compile(r"[mnhtywkaiu]")
@@ -359,9 +360,16 @@ def _restore_missing_nominal_suffix_from_surface(
             ):
                 return candidate
 
-    # Cases like bt(II)/ -> bht(II)/m where host allograph is visible on surface.
-    if surface_norm.endswith("m") and len(surface_norm) > 1 and surface_norm[:-1] != reconstructed:
-        candidate = f"{surface_norm[:-1]}{homonym}/m"
+    # Mark a single additional readable host sign without assigning its spelling a new homonym.
+    surface_host = surface_norm[:-1]
+    if surface_norm.endswith("m") and surface_host and surface_host != reconstructed:
+        candidate = f"{surface_host}{homonym}/m"
+        if len(surface_host) == len(reconstructed) + 1:
+            aligned = build_aligned_nominal_analysis(
+                surface_plain=surface_host, lex_plain=reconstructed, hom=homonym,
+            )
+            if aligned and aligned.endswith("/") and aligned.count("&") == 1 and "&x" not in aligned:
+                candidate = f"{aligned}m"
         if normalize_surface(reconstruct_surface_from_analysis(candidate)).lower() == surface_norm:
             return candidate
 
