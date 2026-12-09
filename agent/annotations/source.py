@@ -162,8 +162,26 @@ class SourceExport:
         self.readings = self._read(readings_path) if readings_path.is_file() else None
         boundaries_path = directory / "boundaries.json"
         self.boundaries = self._read(boundaries_path) if boundaries_path.is_file() else {}
-        languages_path = directory / "languages.json"
-        self.languages = self._read(languages_path)["tablets"] if languages_path.is_file() else None
+        self.languages = self._languages(directory)
+
+    @classmethod
+    def _languages(cls, directory: Path) -> dict | None:
+        """Word languages by tablet: the Reviewer's export or the toolkit's own."""
+        reviewer = directory / "languages.json"
+        if reviewer.is_file():
+            return cls._read(reviewer)["tablets"]
+        toolkit = directory / "word_languages.json"
+        if not toolkit.is_file():
+            return None
+        names = {"Ugaritic": "ugaritic", "Hurrian": "hurrian", "Akkadian": "akkadian", None: "unassigned"}
+        result = {}
+        for filename, entry in cls._read(toolkit).items():
+            unknown = set(entry["skipped"].values()) - names.keys()
+            if unknown:
+                raise ValueError(f"Unknown TF language {sorted(map(str, unknown))[0]!r} in {toolkit}")
+            result[filename.removesuffix(".tsv")] = {
+                token: names[value] for token, value in entry["skipped"].items() if names[value] != "ugaritic"}
+        return result
 
     @staticmethod
     def _read(path: Path) -> dict:

@@ -402,3 +402,19 @@ def test_source_export_reads_word_languages(tmp_path):
     (tmp_path / "readings.json").write_text(json.dumps(READINGS), encoding="utf-8")
     (tmp_path / "languages.json").write_text(json.dumps({"version": 1, "tablets": {"KTU 1.1": LANGUAGES}}), encoding="utf-8")
     assert SourceExport(tmp_path, "0.4.0").tablet("KTU 1.1").word_metadata(11)["language"] == "unassigned"
+
+
+def test_source_export_reads_the_toolkit_word_language_manifest(tmp_path):
+    from agent.annotations.source import SourceExport
+    (tmp_path / "KTU 1.1.tsv").write_text(RAW, encoding="utf-8")
+    (tmp_path / "word_languages.json").write_text(json.dumps({
+        "KTU 1.1.tsv": {"sha256": "0" * 64, "skipped": {"10": "Hurrian", "11": None}},
+    }), encoding="utf-8")
+    source = SourceExport(tmp_path, "0.4.0").tablet("KTU 1.1")
+    assert [source.word_metadata(token)["language"] for token in (10, 11, 12)] == ["hurrian", "unassigned", "ugaritic"]
+
+
+def test_tsv_export_reports_that_it_drops_a_tf_language():
+    source = TabletSource(TABLET, "0.4.0", RAW, READINGS, languages=LANGUAGES)
+    document, _ = import_tablet("# KTU 1.1 II:14\n" + row(10, "in", "[   ]in", "in/"), source)
+    assert any("omits the annotation's language" in issue["message"] for issue in export_tablet(document, source)[1])
