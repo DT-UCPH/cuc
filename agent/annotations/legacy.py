@@ -215,7 +215,8 @@ def legacy_range(source: TabletSource, record: dict) -> dict:
         if not all(char.isalpha() or char.isspace() for char in quote):
             raise ValueError("Partial range with editorial marks needs an explicit edited reading")
         value["editedSurface"] = "".join(quote.split())
-    return value
+    covered = source.tokens[source.order[first.token]:source.order[last.token] + 1]
+    return {**source.words_metadata(covered), **value}
 
 
 def import_tablet(text: str, source: TabletSource) -> tuple[dict, list[dict]]:
@@ -309,9 +310,11 @@ def import_tablet(text: str, source: TabletSource) -> tuple[dict, list[dict]]:
             })
         except ValueError as exc:
             error(remaining[0].line, str(exc))
-    defaults = annotation_metadata()
+    # Each word keeps the language TF gives it; ranges already carry theirs.
     document["annotations"] = [
-        {**defaults, **item} for item in sorted(document["annotations"], key=source.sort_key)
+        {**source.words_metadata([word["tokenId"] for word in item["words"]]), **item}
+        if "words" in item else {**annotation_metadata(), **item}
+        for item in sorted(document["annotations"], key=source.sort_key)
     ]
     problems.sort(key=lambda entry: entry["line"])
     return document, problems

@@ -41,8 +41,13 @@ class TabletSource:
 
     def __init__(
         self, tablet: str, version: str, tsv: str, readings: dict | None = None, boundaries=(),
+        languages: dict | None = None,
     ):
         self.tablet = tablet
+        # Word languages from TF, keyed by token. Words TF labels Ugaritic are
+        # omitted; None means the export predates word languages. They are
+        # kept out of the corpus fingerprint so existing files stay valid.
+        self.languages = None if languages is None else {int(token): value for token, value in languages.items()}
         self.words: dict[int, Word] = {}
         self.lines: dict[tuple[str, int], tuple[int, int]] = {}
         occurrences: Counter[str] = Counter()
@@ -104,6 +109,20 @@ class TabletSource:
             "sha256": hashlib.sha256(serialized.encode("utf-8")).hexdigest(),
         }
 
+    def word_metadata(self, token: int) -> dict:
+        """The language and writing system TF gives one word."""
+        from .validation import annotation_metadata
+
+        if self.languages is None:
+            return annotation_metadata()
+        return annotation_metadata(overrides={"language": self.languages.get(int(token), "ugaritic")})
+
+    def words_metadata(self, tokens) -> dict:
+        """Shared TF classification of several words; unassigned where they differ."""
+        values = [self.word_metadata(token) for token in tokens]
+        return {key: values[0][key] if all(item[key] == values[0][key] for item in values) else "unassigned"
+                for key in values[0]}
+
     def absolute(self, point: dict) -> int:
         key = (point["line"], point["occurrence"])
         if key not in self.lines:
@@ -143,6 +162,8 @@ class SourceExport:
         self.readings = self._read(readings_path) if readings_path.is_file() else None
         boundaries_path = directory / "boundaries.json"
         self.boundaries = self._read(boundaries_path) if boundaries_path.is_file() else {}
+        languages_path = directory / "languages.json"
+        self.languages = self._read(languages_path)["tablets"] if languages_path.is_file() else None
 
     @staticmethod
     def _read(path: Path) -> dict:
@@ -153,4 +174,5 @@ class SourceExport:
 
     def tablet(self, tablet: str) -> TabletSource:
         tsv = (self.directory / f"{tablet}.tsv").read_text(encoding="utf-8")
-        return TabletSource(tablet, self.version, tsv, self.readings, self.boundaries.get(tablet, []))
+        languages = None if self.languages is None else self.languages.get(tablet, {})
+        return TabletSource(tablet, self.version, tsv, self.readings, self.boundaries.get(tablet, []), languages)
