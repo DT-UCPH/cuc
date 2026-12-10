@@ -63,7 +63,8 @@ def comment_parts(text: str) -> list[dict]:
 
 def without_language_comment(parts: list[dict]) -> list[dict]:
     """Drop the parser's language comment, but nothing a reviewer wrote."""
-    return [] if LANGUAGE_COMMENT.fullmatch("".join(part["text"] for part in parts).strip()) else parts
+    plain = all(part["kind"] == "text" for part in parts)
+    return [] if plain and LANGUAGE_COMMENT.fullmatch("".join(part["text"] for part in parts).strip()) else parts
 
 
 def read_links(text: str) -> tuple[str, dict]:

@@ -386,6 +386,13 @@ def test_the_generated_language_comment_is_not_kept(reason):
     assert document["annotations"][0]["language"] == "hurrian"
 
 
+def test_a_linked_citation_is_never_taken_for_the_generated_comment():
+    source = TabletSource(TABLET, "0.4.0", RAW, READINGS)
+    comment = "No Ugaritic analysis ([Hurrian](cuc-source:to?page=3))."
+    document, _ = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "?", comment), source)
+    assert [part["kind"] for part in document["annotations"][0]["alternatives"][0]["comment"]] == ["text", "citation", "text"]
+
+
 def test_editing_a_word_imported_earlier_drops_the_generated_language_comment():
     source = TabletSource(TABLET, "0.4.0", RAW, READINGS)
     document, _ = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "?"), source)
