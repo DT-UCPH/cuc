@@ -6,9 +6,9 @@ from typing import Dict, List, Optional, Sequence
 
 import scripts.bootstrap_tablet_labeling as bootstrap
 import scripts.refine_results_mentions as refine
-from held_token_rows import HeldTokenRow, hold_out_token_rows, restore_token_rows
 from lint_reports.generator import LintReportGenerator
-from numeric_tokens import NUMERIC_POS, is_numeric_surface, numeric_row
+from held_token_rows import HeldTokenRow
+from numeric_tokens import hold_out_numeric_rows, restore_numeric_rows
 from pipeline.config.surface_option_allowlist import SURFACE_OPTION_PROPAGATION_ALLOWLIST
 from pipeline.dulat_attestation_index import DulatAttestationIndex
 from pipeline.dulat_attestation_translation_index import DulatAttestationTranslationIndex
@@ -83,7 +83,6 @@ from pipeline.steps.weak_final_sc import WeakFinalSuffixConjugationFixer
 from pipeline.steps.weak_verb import WeakVerbFixer
 from pipeline.steps.ytb_messenger_readings import YtbMessengerReadingPruner
 from text_fabric.editorial_lookup import load_edited_reading_overrides
-from word_languages import load_word_languages, skipped_word_languages, unparsed_word_row
 
 
 @dataclass(frozen=True)
@@ -99,8 +98,6 @@ class PipelineConfig:
     max_step_change_ratio: float = 0.25
     allow_large_step_changes: bool = False
     refresh_reports: bool = True
-    # Parse every word as Ugaritic, whatever its language. Only for export_held_out_words.py.
-    analyse_skipped_languages: bool = False
 
 
 class TabletParsingPipeline:
@@ -449,14 +446,14 @@ class TabletParsingPipeline:
         out_names = {item.name for item in self.discover_out_files()}
         return [item for item in source_files if item.name not in out_names]
 
-    def bootstrap_targets(
-        self, targets: Sequence[Path], excluded_by_tablet: dict[Path, dict[str, str | None]],
-    ) -> Dict[str, int]:
+    def bootstrap_targets(self, targets: Sequence[Path]) -> Dict[str, int]:
         forms_map = bootstrap.load_dulat_forms(self.config.dulat_db)
+        written = 0
         for src in targets:
             dst = self.config.out_dir / src.name
-            bootstrap.process_file(src, dst, forms_map, excluded_languages=excluded_by_tablet[src])
-        return {"bootstrap_written": len(targets)}
+            bootstrap.process_file(src, dst, forms_map)
+            written += 1
+        return {"bootstrap_written": written}
 
     def refine_targets(self, targets: Sequence[Path]) -> Dict[str, int]:
         _entries_by_id, forms_map, lemma_map, suffix_map, forms_morph = refine.load_entries(
@@ -507,33 +504,29 @@ class TabletParsingPipeline:
             "instruction_refine_changed": result.changed,
         }
 
-    def hold_out_unparsed_rows(
-        self, excluded_by_tablet: dict[Path, dict[str, str | None]],
-    ) -> dict[Path, list[HeldTokenRow]]:
-        """Keep figures and words with no Ugaritic language label out of refinement."""
-        held = {}
-        for src, languages in excluded_by_tablet.items():
+    def hold_out_numeric_rows(self, targets: Sequence[Path]) -> Dict[Path, List[HeldTokenRow]]:
+        """Take rows for tokens written in figures out of the target outputs.
+
+        A number in figures is not a Ugaritic word, so no refinement step may
+        reinterpret it or read it as linguistic context. It returns, in its
+        canonical shape, through ``restore_numeric_rows``.
+        """
+        held: Dict[Path, List[HeldTokenRow]] = {}
+        for src in targets:
             path = self.config.out_dir / src.name
-
-            def canonical_row(token, surface):
-                if is_numeric_surface(surface):
-                    return numeric_row(token, surface)
-                if token in languages:
-                    surface = refine.normalize_analysis(surface)
-                    return unparsed_word_row(token, surface)
-                return None
-
-            kept, rows = hold_out_token_rows(path.read_text(encoding="utf-8").splitlines(), canonical_row)
+            if not path.exists():
+                continue
+            kept, rows = hold_out_numeric_rows(path.read_text(encoding="utf-8").splitlines())
             if rows:
                 path.write_text("\n".join(kept) + "\n", encoding="utf-8")
                 held[path] = rows
         return held
 
     @staticmethod
-    def restore_unparsed_rows(held: dict[Path, list[HeldTokenRow]]) -> None:
+    def restore_numeric_rows(held: Dict[Path, List[HeldTokenRow]]) -> None:
         for path, rows in held.items():
             lines = path.read_text(encoding="utf-8").splitlines()
-            path.write_text("\n".join(restore_token_rows(lines, rows)) + "\n", encoding="utf-8")
+            path.write_text("\n".join(restore_numeric_rows(lines, rows)) + "\n", encoding="utf-8")
 
     def regenerate_reports(self) -> int:
         generator = LintReportGenerator(
@@ -601,14 +594,10 @@ class TabletParsingPipeline:
         if dry_run or not targets:
             return summary
 
-        manifest = load_word_languages(self.config.source_dir, version=self.config.out_dir.name)
-        excluded_by_tablet = {src: skipped_word_languages(src, manifest) for src in targets}
-        if self.config.analyse_skipped_languages:
-            excluded_by_tablet = {src: {} for src in targets}
         self.config.out_dir.mkdir(parents=True, exist_ok=True)
 
         if bootstrap_targets:
-            summary.update(self.bootstrap_targets(bootstrap_targets, excluded_by_tablet))
+            summary.update(self.bootstrap_targets(bootstrap_targets))
         else:
             summary.update(
                 {
@@ -616,10 +605,8 @@ class TabletParsingPipeline:
                 }
             )
 
-        held_rows = self.hold_out_unparsed_rows(excluded_by_tablet)
-        numeric_count = sum(row.raw.split("\t", 5)[4] == NUMERIC_POS for rows in held_rows.values() for row in rows)
-        summary["numeric_tokens_held_out"] = numeric_count
-        summary["words_skipped_for_language"] = sum(len(rows) for rows in held_rows.values()) - numeric_count
+        held_numeric_rows = self.hold_out_numeric_rows(targets)
+        summary["numeric_tokens_held_out"] = sum(len(rows) for rows in held_numeric_rows.values())
         try:
             # When include_existing is enabled, preserved outputs must still pass through
             # DULAT-backed refinement so stale rows (e.g., legacy gloss payloads) are
@@ -637,7 +624,7 @@ class TabletParsingPipeline:
             summary.update(self.instruction_refine_targets(targets))
             summary.update(self.apply_refinement_steps(targets))
         finally:
-            self.restore_unparsed_rows(held_rows)
+            self.restore_numeric_rows(held_numeric_rows)
         if self.config.refresh_reports:
             summary["report_exit_code"] = self.regenerate_reports()
 

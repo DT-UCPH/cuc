@@ -46,33 +46,22 @@ def test_automatic_tables_cover_the_released_tokens(source_export):
         assert seen == source.words.keys(), path.name
 
 
-def test_other_or_unassigned_languages_keep_their_words_without_ugaritic_analysis(source_export):
+def test_words_of_every_language_are_analysed_alike(source_export):
+    """The language is in TF. A user of the tables decides by it whether a Ugaritic analysis applies."""
     api = Fabric(locations=str(ROOT / 'tf' / VERSION), silent='deep').load('language type', silent='deep')
-    covered_languages = set()
-    for path in sorted((ROOT / 'auto_parsing' / VERSION).glob('KTU *.tsv')):
-        source = source_export.tablet(path.stem)
-        seen = set()
-        reference = None
+    words, analysed = {}, {}
+    for path in (ROOT / 'auto_parsing' / VERSION).glob('KTU *.tsv'):
         for line in path.read_text(encoding='utf-8').splitlines():
             fields = line.split('\t')
-            if line.startswith('# '):
-                reference = fields[0][2:]
-            if not fields[0].isdigit():
+            if not fields[0].isdigit() or api.F.type.v(int(fields[0])) == 'numeric':
                 continue
-            token = int(fields[0])
-            language = api.F.language.v(token)
-            if language == 'Ugaritic' or api.F.type.v(token) == 'numeric':
-                continue
-            assert token not in seen, (path.name, token)
-            seen.add(token)
-            assert source.words[token].line == reference, (path.name, token)
-            assert normalized_surface(fields[1]) == normalized_surface(source.words[token].surface), (
-                path.name, token
-            )
-            assert fields[2:6] == ['?'] * 4, (path.name, token)
-            assert fields[6] == '', (path.name, token)  # The language is in TF, not in a comment.
-            covered_languages.add(language)
-    assert covered_languages == {'Hurrian', 'Akkadian', None}
+            language = api.F.language.v(int(fields[0]))
+            assert 'No Ugaritic analysis' not in fields[6], (path.name, fields[0])
+            words.setdefault(language, set()).add(fields[0])
+            if fields[2] != '?':
+                analysed.setdefault(language, set()).add(fields[0])
+    assert words.keys() == analysed.keys() == {'Ugaritic', 'Hurrian', 'Akkadian', None}
+    assert not (ROOT / 'auto_parsing' / VERSION / 'held_out_words.json').exists()
 
 
 def test_annotations_point_to_words_in_the_released_text(source_export):
@@ -90,19 +79,3 @@ def test_annotations_point_to_words_in_the_released_text(source_export):
                     path.name, token
                 )
                 assert reference['signSpan'] == word.sign_span, (path.name, token)
-
-
-def test_held_out_words_have_proposals_outside_the_automatic_tables(source_export):
-    path = ROOT / 'auto_parsing' / VERSION / 'held_out_words.json'
-    api = Fabric(locations=str(ROOT / 'tf' / VERSION), silent='deep').load('language type', silent='deep')
-    words = {}
-    for tablet in source_export.directory.glob('KTU *.tsv'):
-        words.update(source_export.tablet(tablet.stem).words)
-    proposals = json.loads(path.read_text(encoding='utf-8'))
-    assert proposals
-    for token, rows in proposals.items():
-        assert api.F.language.v(int(token)) != 'Ugaritic' and api.F.type.v(int(token)) != 'numeric', token
-        for surface, analysis, *rest in rows:
-            assert len(rest) == 4, token
-            assert normalized_surface(surface) == normalized_surface(words[int(token)].surface), token
-            assert analysis not in ('', '?'), token

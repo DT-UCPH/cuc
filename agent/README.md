@@ -49,7 +49,7 @@ Use the reusable pipeline from inside `agent/`. It auto-detects local DBs under 
 
 Pipeline stages are:
 
-1. Export canonical raw TSV inputs from the latest available Text-Fabric release in `../tf/<version>/` into `generated_sources/cuc_tablets_tsv/<version>/` (or run `python scripts/export_text_fabric_tablet_sources.py` directly). These generated files keep the legacy `cuc_tablets_tsv` shape: token IDs plus `# ... KTU ...` line references. Keep `word_languages.json` with the exported TSVs. It lets the parser retain words labelled Hurrian or Akkadian and words whose language is unassigned without adding Ugaritic morphology.
+1. Export canonical raw TSV inputs from the latest available Text-Fabric release in `../tf/<version>/` into `generated_sources/cuc_tablets_tsv/<version>/` (or run `python scripts/export_text_fabric_tablet_sources.py` directly). These generated files keep the legacy `cuc_tablets_tsv` shape: token IDs plus `# ... KTU ...` line references. `word_languages.json` beside them lists the words that TF does not label Ugaritic; the annotation toolkit reads it.
 2. Build first-pass analyses from DULAT (`scripts/bootstrap_tablet_labeling.py`): for each surface form, fill columns 3-6 from DULAT form matches; keep unresolved rows explicit as `DULAT: NOT FOUND`.
 3. Re-rank and refine candidates with context (`scripts/refine_results_mentions.py`): combine direct form matches with conservative suffix splitting, then score using local context, reverse references (`dulat_reverse_refs`, `ktu_to_dulat`), and attestation/tablet-family signals.
 4. Keep the best aligned options per token: up to 3 analysis/DULAT/POS/gloss options per row (or 1 when evidence is clearly stronger), while preserving meaningful human comments.
@@ -57,12 +57,7 @@ Pipeline stages are:
 6. Apply ordered linguistic heuristics with safeguards (`pipeline/tablet_parsing.py`): formula disambiguation, plural/suffix/feminine and weak-verb normalization, KTU1-specific pruning, controlled ambiguity expansion, onomastic/generic overrides, and schema formatting (first and last).
 7. Regenerate lint reports in `reports/`.
 
-`scripts/export_held_out_words.py` answers a different question: what would the parser say if a held-out word were Ugaritic? It parses the whole corpus without the language filter in a temporary directory and writes the analyses of only the held-out words to `../auto_parsing/<version>/held_out_words.json`. CUC Reviewer offers them when a reviewer changes such a word to Ugaritic. Run it after every regeneration of the same version:
-
-```bash
-python scripts/export_held_out_words.py \
-  --source-dir generated_sources/cuc_tablets_tsv/0.4.0 --out-dir ../auto_parsing/0.4.0
-```
+The parser analyses every word as if it were Ugaritic, also words that TF labels Hurrian or Akkadian or leaves without a language. The tables do not repeat the language. Anyone who uses them has to look at the word's `language` in TF (or in its annotation) first: an analysis of a word that is not Ugaritic is only a proposal for the case that the label is wrong. `word_languages.words_outside_ugaritic` gives these words. The linter skips them, `scripts/seed_reviewed_column_range.py` seeds them with `?`, and CUC Reviewer shows the analysis only once a reviewer changes the word to Ugaritic.
 
 Numbers written in figures (CUC ≥ 0.3.0 word `type=numeric`, e.g. `16`, `½`) are not Ugaritic words. The exporter takes their figures from the sign layer (their `g_cons` is empty), bootstrap gives them the one fixed row `id  16  16  (empty DULAT)  numeric  (empty gloss)`, and `run()` holds them out of stages 3–6 so no step reinterprets them or reads them as context; they return in place afterwards. They get no DULAT lexeme, no morphology and no language. The linter accepts exactly that row and rejects any other analysis of figures, or the `numeric` POS on a word (`numeric_tokens.py`).
 

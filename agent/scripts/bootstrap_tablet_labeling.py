@@ -25,7 +25,6 @@ if str(REPO_ROOT) not in sys.path:
 from numeric_tokens import is_numeric_surface, numeric_row  # noqa: E402
 from project_paths import ProjectPaths, get_project_paths  # noqa: E402
 from text_fabric import ensure_generated_cuc_tablet_sources  # noqa: E402
-from word_languages import load_word_languages, skipped_word_languages, unparsed_word_row  # noqa: E402
 from pipeline.config.dulat_entry_forms_fallback import extract_forms_from_entry_text  # noqa: E402
 from pipeline.config.dulat_form_text_overrides import expand_dulat_form_texts  # noqa: E402
 
@@ -331,15 +330,7 @@ def discover_input_files(
     return sorted(path.resolve() for path in resolved_source_dir.glob(source_glob))
 
 
-def process_file(
-    in_path: Path,
-    out_path: Path,
-    forms_map: Dict[str, List[Entry]],
-    *,
-    excluded_languages: dict[str, str | None] | None = None,
-) -> None:
-    if excluded_languages is None:
-        excluded_languages = skipped_word_languages(in_path, load_word_languages(in_path.parent))
+def process_file(in_path: Path, out_path: Path, forms_map: Dict[str, List[Entry]]) -> None:
     out_lines: List[str] = []
     for raw in in_path.read_text(encoding="utf-8").splitlines():
         if raw.startswith("#"):
@@ -355,9 +346,6 @@ def process_file(
             continue
         line_id = (parts[0] or "").strip()
         surface = parts[1] or ""
-        if line_id in excluded_languages and not is_numeric_surface(surface):
-            out_lines.append(unparsed_word_row(line_id, surface))
-            continue
         key = normalize_lookup(surface)
         entries = forms_map.get(key, [])
         out_lines.append(build_row(line_id, surface, entries))

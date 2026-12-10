@@ -1,9 +1,13 @@
-"""Word-language metadata for exported Text-Fabric sources."""
+"""The language Text-Fabric gives each word.
+
+The automatic tables analyse every word as Ugaritic, whatever its language. Whoever uses them
+asks here which words are not Ugaritic, so that their analyses are only taken as a proposal.
+"""
 
 from __future__ import annotations
 
-from hashlib import sha256
-import json
+from collections.abc import Iterable
+from functools import lru_cache
 from pathlib import Path
 
 from project_paths import get_project_paths
@@ -12,26 +16,35 @@ from project_paths import get_project_paths
 WORD_LANGUAGES_FILENAME = "word_languages.json"
 
 
-def load_word_languages(directory: Path, version: str | None = None) -> dict | None:
-    path = directory / WORD_LANGUAGES_FILENAME
-    if path.is_file():
-        return json.loads(path.read_text(encoding="utf-8"))
-    paths = get_project_paths()
-    versions = (paths.generated_source_version(directory), directory.name, version)
-    if any((paths.tf_root_dir / item / "tablet_language.tf").is_file() for item in versions if item):
-        raise ValueError(f"Export {directory} again with its word-language metadata.")
-    return None
+@lru_cache(maxsize=4)
+def _ugaritic_words(path: Path) -> frozenset[int]:
+    """Nodes with the value "Ugaritic" in a TF node feature.
+
+    A line is "value" for the node after the previous one, or "nodes<TAB>value",
+    where nodes are numbers and ranges such as "13-14,16".
+    """
+    _metadata, _, data = path.read_text(encoding="utf-8").partition("\n\n")
+    words = set()
+    last = 0
+    for line in data.splitlines():
+        nodes, tab, value = line.partition("\t")
+        if not tab:
+            nodes, value = str(last + 1), line
+        for part in nodes.split(","):
+            first, _, end = part.partition("-")
+            last = int(end or first)
+            if value == "Ugaritic":
+                words.update(range(int(first), last + 1))
+    return frozenset(words)
 
 
-def skipped_word_languages(path: Path, manifest: dict | None) -> dict[str, str | None]:
-    if manifest is None:
-        return {}
-    entry = manifest.get(path.name)
-    if entry is None or entry["sha256"] != sha256(path.read_bytes()).hexdigest():
-        raise ValueError(f"Word-language metadata does not match {path}. Export it again.")
-    return entry["skipped"]
+def words_outside_ugaritic(tokens: Iterable[str], version: str, tf_root: Path | None = None) -> set[str]:
+    """Words that this TF version labels with another language or leaves without one.
 
-
-def unparsed_word_row(token: str, surface: str) -> str:
-    """A word kept out of Ugaritic analysis. Its language stays in TF and word_languages.json."""
-    return "\t".join((token, surface, "?", "?", "?", "?", ""))
+    Empty for a version that has no word languages.
+    """
+    path = (tf_root or get_project_paths().tf_root_dir) / version / "language.tf"
+    if not path.is_file():
+        return set()
+    ugaritic = _ugaritic_words(path)
+    return {token for token in tokens if int(token) not in ugaritic}

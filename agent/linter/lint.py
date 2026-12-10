@@ -43,6 +43,7 @@ from pipeline.config.l_preposition_bigram_rules import (
 from numeric_tokens import NUMERIC_POS, is_numeric_surface, numeric_row_error
 from project_paths import get_project_paths
 from reviewed_schema import reviewed_record_error
+from word_languages import words_outside_ugaritic
 from text_fabric.editorial_lookup import (
     analysis_target_surface,
     edited_reading_from_annotation,
@@ -2587,13 +2588,19 @@ def lint_file(
     generic_override_lexemes: Optional[set[str]] = None,
     onomastic_override_pos: Optional[Dict[Tuple[str, str], set[str]]] = None,
     generic_override_analyses: Optional[Dict[str, set[str]]] = None,
+    skipped_words: Iterable[str] = (),
 ):
+    """Check one file. Rows of `skipped_words` are not Ugaritic, so its rules do not apply to them."""
     issues: List[Issue] = []
     generic_override_lexemes = generic_override_lexemes or set()
     onomastic_override_pos = onomastic_override_pos or {}
     generic_override_analyses = generic_override_analyses or {}
 
-    lines = path.read_text(encoding="utf-8").splitlines()
+    skipped_words = set(skipped_words)
+    lines = [
+        "" if raw.split("\t", 1)[0] in skipped_words else raw
+        for raw in path.read_text(encoding="utf-8").splitlines()
+    ]
     is_out_tsv_file = path.parent.name == "out"
     has_reviewed_sign_span_column = file_has_reviewed_sign_span_column(path, lines)
 
@@ -5761,6 +5768,13 @@ tr.info {{ background: #e8f4ff; }}
 # -----------------------------
 
 
+def other_language_words(path: Path) -> set[str]:
+    """Words, but not figures, of an automatic table (<TF version>/KTU *.tsv) that TF does not label Ugaritic."""
+    rows = (line.split("\t") for line in path.read_text(encoding="utf-8").splitlines())
+    tokens = (row[0] for row in rows if row[0].isdigit() and len(row) > 1 and not is_numeric_surface(row[1]))
+    return words_outside_ugaritic(tokens, path.parent.name)
+
+
 def main():
     parser = argparse.ArgumentParser(description="Morphology linter")
     parser.add_argument(
@@ -5837,6 +5851,7 @@ def main():
             generic_override_lexemes=generic_override_lexemes,
             onomastic_override_pos=onomastic_override_pos,
             generic_override_analyses=generic_override_analyses,
+            skipped_words=other_language_words(fpath),
         )
         all_issues.extend(issues)
 

@@ -32,8 +32,10 @@ from linter.lint import (  # noqa: E402
 from linter.lint import (  # noqa: E402
     reconstruct_surface_from_analysis as RC,
 )
+from numeric_tokens import is_numeric_surface  # noqa: E402
 from project_paths import get_project_paths  # noqa: E402
 from text_fabric import ensure_generated_cuc_tablet_sources  # noqa: E402
+from word_languages import words_outside_ugaritic  # noqa: E402
 
 SEED_MARK = "## SEEDED from auto-parse; not yet hand-reviewed."
 ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"]
@@ -52,6 +54,16 @@ def reconstructs(ana: str, surf: str) -> bool:
         return N(RC(ana)) == N(surf)
     except Exception:  # noqa: BLE001
         return False
+
+
+def keep_ugaritic(variants: dict, version: str, tf_root: Path | None = None) -> dict:
+    """Seed a word of another or no stated language without the parser's Ugaritic analysis."""
+    other = words_outside_ugaritic(variants, version, tf_root)
+    return {
+        token: [(rows[0][0], "?", "?", "?", "?")]
+        if token in other and not is_numeric_surface(rows[0][0]) else rows
+        for token, rows in variants.items()
+    }
 
 
 def main() -> int:
@@ -117,6 +129,8 @@ def main() -> int:
         if tid not in seen:
             seen.add(tid)
             order.append(("T", tid))
+
+    variants = keep_ugaritic(variants, args.version, paths.tf_root_dir)
 
     def choose(tid):
         vs = variants[tid]
