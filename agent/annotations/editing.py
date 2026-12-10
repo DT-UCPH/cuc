@@ -5,13 +5,18 @@ from __future__ import annotations
 from uuid import UUID, uuid5
 
 from .export import comment_text
-from .legacy import FIELDS, analysis, comment_parts, legacy_id, legacy_range, read_links
+from .legacy import FIELDS, analysis, comment_parts, legacy_id, legacy_range, read_links, without_language_comment
 from .linguistics import projected_comment
 from .source import TabletSource
 from .validation import annotation_metadata, format_document
 
 
+def cleaned(alternative: dict) -> dict:
+    return {**alternative, "comment": without_language_comment(alternative["comment"])}
+
+
 def editor_fields(alternative: dict) -> dict:
+    alternative = cleaned(alternative)
     fields = {key: alternative[key] for key in ("analysis", "pos", "gloss")}
     fields.update(
         comment=projected_comment(alternative, comment_text),
@@ -96,7 +101,7 @@ def updated_alternatives(item: dict, original: dict | None, forms: list[dict], i
                          reviewer: str | None, inherited_comments: tuple[str, ...] = ()) -> list[dict]:
     if len(forms) != len(identifiers):
         raise ValueError("The analysis list changed. Reopen the edit.")
-    before = {alt["id"]: alt for alt in original["alternatives"]} if original else {}
+    before = {alt["id"]: cleaned(alt) for alt in original["alternatives"]} if original else {}
     allocated = set(before)
     used = set()
     rows = []

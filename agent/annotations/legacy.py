@@ -21,6 +21,8 @@ CITATION = re.compile(
     r"|(?P<url>https://[^\s()<>]+))\)"
 )
 MERGE = re.compile(r"^MERGE WITH THE (NEXT?|PREVIOUS)\b", re.IGNORECASE)
+# Automatic parsing through 0.4.0 wrote the word language here; it is now metadata.
+LANGUAGE_COMMENT = re.compile(r"No Ugaritic analysis \((?:Hurrian|Akkadian|language unassigned)\)\.")
 FIELDS = ("analysis", "dulat", "pos", "gloss", "comment", "glos", "parallels")
 
 
@@ -59,6 +61,11 @@ def comment_parts(text: str) -> list[dict]:
     return parts
 
 
+def without_language_comment(parts: list[dict]) -> list[dict]:
+    """Drop the parser's language comment, but nothing a reviewer wrote."""
+    return [] if LANGUAGE_COMMENT.fullmatch("".join(part["text"] for part in parts).strip()) else parts
+
+
 def read_links(text: str) -> tuple[str, dict]:
     markers = list(LINK_SUFFIX.finditer(text))
     if not markers:
@@ -94,7 +101,7 @@ def analysis(fields: dict, links: dict) -> dict:
         else:
             record[source] = label
     published, separator, internal = fields["comment"].partition("##")
-    record["comment"] = comment_parts(published)
+    record["comment"] = without_language_comment(comment_parts(published))
     if separator:
         record["reviewNotes"] = [comment_parts(internal)]
     record["parallels"] = [fields["parallels"]] if fields["parallels"] else []

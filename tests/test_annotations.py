@@ -373,6 +373,32 @@ def test_import_records_the_tf_language_of_each_word():
     assert validate_document(document, source) == []
 
 
+@pytest.mark.parametrize("reason", ["language unassigned", "Hurrian", "Akkadian"])
+def test_the_generated_language_comment_is_not_kept(reason):
+    generated = f"No Ugaritic analysis ({reason})."
+    source = TabletSource(TABLET, "0.4.0", RAW, READINGS, languages=LANGUAGES)
+    document, issues = import_tablet("# KTU 1.1 II:14\n" + "\n".join((
+        row(10, "in", "[   ]in", "?", generated), row(11, "bb", "bb", "?", generated + " Maybe a name."),
+        row(12, "b", "b", "b/", "No Ugaritic analysis (see TO)."))), source)
+    assert not issues
+    comments = [comment_text(item["alternatives"][0]["comment"]) for item in document["annotations"]]
+    assert comments == ["", generated + " Maybe a name.", "No Ugaritic analysis (see TO)."]
+    assert document["annotations"][0]["language"] == "hurrian"
+
+
+def test_editing_a_word_imported_earlier_drops_the_generated_language_comment():
+    source = TabletSource(TABLET, "0.4.0", RAW, READINGS)
+    document, _ = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "?"), source)
+    original = document["annotations"][0]
+    alternative = original["alternatives"][0]
+    alternative["comment"] = [{"kind": "text", "text": "No Ugaritic analysis (language unassigned).", "reviewer": "Alex"}]
+    form = editor_fields(alternative)
+    assert form["comment"] == ""
+    for identifier in (alternative["id"], None):
+        edited = edit_word(source, 12, original, [form], [identifier], {"reviewer": "Alex"})
+        assert edited["alternatives"][0]["comment"] == []
+
+
 @pytest.mark.parametrize("value", ["unassigned", "non-linguistic"])
 def test_unassigned_and_non_linguistic_are_valid_for_both_fields(value):
     source = TabletSource(TABLET, "0.4.0", RAW, READINGS)

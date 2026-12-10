@@ -518,7 +518,7 @@ class TabletParsingPipeline:
                     return numeric_row(token, surface)
                 if token in languages:
                     surface = refine.normalize_analysis(surface)
-                    return unparsed_word_row(token, surface, languages[token])
+                    return unparsed_word_row(token, surface)
                 return None
 
             kept, rows = hold_out_token_rows(path.read_text(encoding="utf-8").splitlines(), canonical_row)
