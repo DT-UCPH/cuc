@@ -25,9 +25,12 @@ class Word:
         return {"line": self.line, "occurrence": self.occurrence, "offset": self.offset + offset}
 
     def reference(self) -> dict:
-        # Reviewed surfaces spell ayin ˤ; TF and the sign span print ʿ.
-        surface = self.surface.translate(str.maketrans("ʿʕ", "ˤˤ"))
-        return {"tokenId": self.token, "surface": surface, "signSpan": self.sign_span}
+        return {"tokenId": self.token, "surface": reviewed_surface(self.surface), "signSpan": self.sign_span}
+
+
+def reviewed_surface(surface: str) -> str:
+    """Spell ayin ˤ, as reviewed surfaces do; TF and the sign span print ʿ."""
+    return surface.translate(str.maketrans("ʿʕ", "ˤˤ"))
 
 
 def normalized_surface(surface: str) -> str:

@@ -365,6 +365,25 @@ def test_a_parser_comment_taken_over_into_an_existing_analysis_is_not_credited_t
     assert credit([], "LUPT lemma") == [("LUPT lemma", None)]
     assert credit(tania, "Unclear. LUPT lemma") == [("Unclear.", "Tania"), (" LUPT lemma", None)]
     assert credit([], "My remark") == [("My remark", "Alex")]
+    # A remark added after the parser's comment is the reviewer's; the comment itself is not.
+    assert credit([], "LUPT lemma My remark") == [("LUPT lemma", None), (" My remark", "Alex")]
+    assert credit(tania, "Unclear. LUPT lemma My remark") == [
+        ("Unclear.", "Tania"), (" LUPT lemma", None), (" My remark", "Alex")]
+    assert credit([], "LUPT lemmata") == [("LUPT lemmata", "Alex")]
+
+
+def test_a_remark_after_a_parser_comment_is_credited_in_a_first_annotation():
+    source = TabletSource(TABLET, "0.4.0", RAW, READINGS)
+    form = {"analysis": "b/", "dulat": "?", "glos": "", "pos": "n. m. sg.", "gloss": "b", "parallels": "", "links": {}}
+
+    def credit(comment):
+        word = edit_word(source, 12, None, [{**form, "comment": comment}], [None], {"reviewer": "Alex"},
+                         inherited_comments=("LUPT lemma ",))
+        return [(part["text"], part.get("reviewer")) for part in word["alternatives"][0]["comment"]]
+
+    assert credit("LUPT lemma") == [("LUPT lemma", None)]
+    assert credit("LUPT lemma My remark") == [("LUPT lemma", None), (" My remark", "Alex")]
+    assert credit("My remark") == [("My remark", "Alex")]
 
 
 LANGUAGES = {"10": "hurrian", "11": "unassigned"}
@@ -513,3 +532,25 @@ def test_a_first_annotation_spells_ayin_as_the_reviewed_files_do():
     document = {"schemaVersion": 1, "tablet": TABLET, "corpus": source.corpus, "annotations": [word]}
     assert validate_document(document, source) == []
     assert [issue for issue in lint_morphology(document) if issue["severity"] == "error"] == []
+
+
+def test_part_of_a_word_spells_ayin_as_the_reviewed_files_do():
+    raw = "#---------------------------- KTU 1.1 1\n10\tiṭʿnk\tiṭʿnk\tiṭʿnk\n"
+    source = TabletSource(TABLET, "0.4.0", raw)
+    form = {"analysis": "?", "dulat": "?", "glos": "", "pos": "?", "gloss": "?", "parallels": "", "comment": "", "links": {}}
+    record = {"id": "00000000-0000-4000-8000-000000000001", "tf_version": "0.4.0", "reference": source.words[10].line,
+              "start": {"token": 10, "offset": 1}, "end": {"token": 10, "offset": 4}, "text": "ṭʿn",
+              "reviewer": "Alex", "updated": "2026-01-01T00:00:00+00:00", "analyses": [form], "alternative_ids": [None]}
+
+    def check(item):
+        assert item["editedSurface"] == "ṭˤn"
+        assert item["target"]["exact"] == "ṭʿn"
+        document = {"schemaVersion": 1, "tablet": TABLET, "corpus": source.corpus, "annotations": [item]}
+        assert validate_document(document, source) == []
+        assert [issue for issue in lint_morphology(document) if issue["severity"] == "error"] == []
+
+    new = edit_range(source, record, None)
+    check(new)
+    for typed in ("ṭʿn", "ṭʕn"):
+        check(edit_range(source, {**record, "edited_surface": typed}, None))
+        check(edit_range(source, {**record, "edited_surface": typed, "alternative_ids": [new["alternatives"][0]["id"]]}, new))

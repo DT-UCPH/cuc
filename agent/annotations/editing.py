@@ -7,7 +7,7 @@ from uuid import UUID, uuid5
 from .export import comment_text
 from .legacy import FIELDS, analysis, comment_parts, legacy_id, legacy_range, read_links, without_language_comment
 from .linguistics import projected_comment
-from .source import TabletSource
+from .source import TabletSource, reviewed_surface
 from .validation import annotation_metadata, format_document
 
 
@@ -89,8 +89,17 @@ def editor_word_fields(values: list[str]) -> dict:
 
 def edited_comment(parts, previous, reviewer, inherited=()):
     """Credit the reviewer with new text, except a comment taken over from the parser."""
+    known = sorted({comment.strip() for comment in inherited} - {""}, key=len, reverse=True)
+
     def credited(new):
-        return new if comment_text(new).strip() in inherited else [{**part, "reviewer": reviewer} for part in new]
+        text = comment_text(new)
+        start = len(text) - len(text.lstrip())
+        for comment in known:
+            end = start + len(comment)
+            if text.startswith(comment, start) and not text[end:end + 1].strip():
+                own = comment_parts(text[end:]) if text[end:].strip() else []
+                return comment_parts(text[:end]) + [{**part, "reviewer": reviewer} for part in own]
+        return [{**part, "reviewer": reviewer} for part in new]
 
     if not reviewer:
         return parts
@@ -134,8 +143,8 @@ def updated_alternatives(item: dict, original: dict | None, forms: list[dict], i
             matches = [key for key, old in previous_fields.items() if old == form]
             if len(matches) == 1:
                 proposed = {key: value for key, value in before[matches[0]].items() if key != "id"}
-            elif comment_text(proposed["comment"]) not in inherited_comments:
-                proposed["comment"] = edited_comment(proposed["comment"], [], reviewer)
+            else:
+                proposed["comment"] = edited_comment(proposed["comment"], [], reviewer, inherited_comments)
             name = f"edit/{index}/{format_document(proposed)}"
             identifier = str(uuid5(namespace, name))
             while identifier in allocated:
@@ -180,7 +189,7 @@ def edit_range(source, record, original) -> dict:
         # The inline range editor edits analyses on the stored selection.
         candidate = {**original, "attribution": {"reviewer": record["reviewer"], "updated": record["updated"]}}
         if "edited_surface" in input:
-            candidate["editedSurface"] = input["edited_surface"]
+            candidate["editedSurface"] = reviewed_surface(input["edited_surface"])
     else:
         candidate = legacy_range(source, input)
     candidate.update(annotation_metadata(original or candidate, overrides=record.get("annotation_metadata")))

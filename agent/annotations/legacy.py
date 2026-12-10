@@ -9,7 +9,7 @@ from urllib.parse import parse_qsl, urlsplit
 from uuid import NAMESPACE_URL, UUID, uuid5
 
 from ..reviewed_schema import reviewed_record_error
-from .source import TabletSource, normalized_surface
+from .source import TabletSource, normalized_surface, reviewed_surface
 from .validation import annotation_metadata, strict_json
 
 
@@ -212,7 +212,7 @@ def legacy_range(source: TabletSource, record: dict) -> dict:
             raise ValueError("Range replacement does not cover the declared words")
         value.update(role="primary", words=[source.words[token].reference() for token in replaces])
     elif "edited_surface" in record:
-        value["editedSurface"] = record["edited_surface"]
+        value["editedSurface"] = reviewed_surface(record["edited_surface"])
     elif start["offset"] == 0 and end["offset"] == len(last.text):
         tokens = source.tokens[source.order[first.token]:source.order[last.token] + 1]
         value["words"] = [source.words[token].reference() for token in tokens]
@@ -221,7 +221,7 @@ def legacy_range(source: TabletSource, record: dict) -> dict:
         quote = target["exact"]
         if not all(char.isalpha() or char.isspace() for char in quote):
             raise ValueError("Partial range with editorial marks needs an explicit edited reading")
-        value["editedSurface"] = "".join(quote.split())
+        value["editedSurface"] = reviewed_surface("".join(quote.split()))
     covered = source.tokens[source.order[first.token]:source.order[last.token] + 1]
     return {**source.words_metadata(covered), **value}
 
