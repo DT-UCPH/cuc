@@ -43,6 +43,11 @@ the annotation and alternative IDs. Existing linguistic errors can therefore
 be tracked through the format conversion. Without a source export, lint
 checks the schema, unique IDs and formatting.
 
+An alternative can carry a `richter` link to an entry in Th. Richter's
+*Bibliographisches Glossar des Hurritischen* (label, key and page). It is
+meant for Hurrian words. The TSV has no column for it, so a TSV export
+reports the loss.
+
 Imported `MERGE WITH` pairs record the legacy reconstruction convention,
 which checks the combined TF surface. Newly entered ranges use the
 edited-reading rules. The import puts project-only remarks after the old

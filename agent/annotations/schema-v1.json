@@ -71,6 +71,16 @@
         "locator": {"type": "string", "minLength": 1}
       }
     },
+    "dictionaryLink": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "key", "locator"],
+      "properties": {
+        "label": {"$ref": "#/$defs/field", "minLength": 1},
+        "key": {"type": "string", "minLength": 1},
+        "locator": {"type": "string", "minLength": 1}
+      }
+    },
     "commentPart": {
       "oneOf": [
         {
@@ -118,6 +128,10 @@
           "items": {"type": "array", "items": {"$ref": "#/$defs/commentPart"}}
         },
         "glos": {"$ref": "#/$defs/dictionaryReference"},
+        "richter": {
+          "description": "Entry in Th. Richter, Bibliographisches Glossar des Hurritischen (2012). Has no TSV column.",
+          "$ref": "#/$defs/dictionaryLink"
+        },
         "parallels": {"type": "array", "items": {"$ref": "#/$defs/field", "minLength": 1}}
       }
     },

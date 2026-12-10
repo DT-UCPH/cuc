@@ -83,24 +83,23 @@ def analysis(fields: dict, links: dict) -> dict:
         set(fields) != set(FIELDS)
         or any(not isinstance(value, str) for value in fields.values())
         or not isinstance(links, dict)
-        or links.keys() - {"dulat", "glos"}
+        or links.keys() - {"dulat", "glos", "richter"}
     ):
         raise ValueError("Invalid analysis fields or dictionary references")
     record = dict(fields)
+    for source, link in links.items():
+        if (
+            not isinstance(link, dict)
+            or set(link) != {"label", "key", "locator"}
+            or any(not isinstance(value, str) or not value for value in link.values())
+            or link["label"] != fields.get(source, link["label"])
+        ):
+            raise ValueError(f"{source} link does not match its label")
     for source in ("dulat", "glos"):
-        label = {"label": fields[source]}
-        if source in links:
-            link = links[source]
-            if (
-                not isinstance(link, dict)
-                or set(link) != {"label", "key", "locator"}
-                or link["label"] != fields[source]
-                or any(not isinstance(value, str) or not value for value in link.values())
-            ):
-                raise ValueError(f"{source} link does not match its label")
-            record[source] = dict(link)
-        else:
-            record[source] = label
+        record[source] = dict(links.get(source) or {"label": fields[source]})
+    # Richter's Hurrian glossary has no TSV column, only an explicit link.
+    if "richter" in links:
+        record["richter"] = dict(links["richter"])
     published, separator, internal = fields["comment"].partition("##")
     record["comment"] = without_language_comment(comment_parts(published))
     if separator:
@@ -134,14 +133,14 @@ class LegacyRow:
 def join_alternatives(first: list[dict], second: list[dict]) -> list[dict]:
     """Pair copied analyses and keep distinct whole-word variants on the range."""
     remaining = list(second)
-    lexical_keys = set(FIELDS) - {"comment"}
-    identity_keys = ("analysis", "dulat", "glos")
+    lexical_keys = {*FIELDS, "richter"} - {"comment"}
+    identity_keys = ("analysis", "dulat", "glos", "richter")
     pairs = {}
     for keys in (lexical_keys, identity_keys):
         for index, preferred in enumerate(first):
             if index in pairs:
                 continue
-            matches = [row for row in remaining if all(row[key] == preferred[key] for key in keys)]
+            matches = [row for row in remaining if all(row.get(key) == preferred.get(key) for key in keys)]
             if len(matches) == 1:
                 pairs[index] = (matches[0], keys is lexical_keys)
                 remaining.remove(matches[0])
