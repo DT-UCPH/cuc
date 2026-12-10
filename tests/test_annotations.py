@@ -346,3 +346,75 @@ def test_native_edit_records_comment_author_and_keeps_prior_authors_on_append():
     inherited = edit_word(source, 12, None, [form], [None], {"reviewer": "Tania"},
                           inherited_comments=(form["comment"],))
     assert [part.get("reviewer") for part in inherited["alternatives"][0]["comment"]] == [None, None, None]
+
+
+LANGUAGES = {"10": "hurrian", "11": "unassigned"}
+
+
+def test_word_language_comes_from_tf_and_does_not_change_the_corpus_hash():
+    plain = TabletSource(TABLET, "0.4.0", RAW, READINGS)
+    labelled = TabletSource(TABLET, "0.4.0", RAW, READINGS, languages=LANGUAGES)
+    assert labelled.corpus == plain.corpus
+    assert labelled.word_metadata(10) == {"language": "hurrian", "writingSystem": "alphabetic"}
+    assert labelled.word_metadata(11) == {"language": "unassigned", "writingSystem": "alphabetic"}
+    # Words TF labels Ugaritic are left out of the export.
+    assert labelled.word_metadata(12) == {"language": "ugaritic", "writingSystem": "alphabetic"}
+    # Older exports carry no word languages: keep the historical default.
+    assert plain.word_metadata(11) == {"language": "ugaritic", "writingSystem": "alphabetic"}
+
+
+def test_import_records_the_tf_language_of_each_word():
+    source = TabletSource(TABLET, "0.4.0", RAW, READINGS, languages=LANGUAGES)
+    legacy = "# KTU 1.1 II:14\n" + "\n".join(
+        (row(10, "in", "[   ]in", "in/"), row(11, "bb", "bb", "bb/"), row(12, "b", "b", "b/")))
+    document, issues = import_tablet(legacy, source)
+    assert not issues
+    assert [item["language"] for item in document["annotations"]] == ["hurrian", "unassigned", "ugaritic"]
+    assert validate_document(document, source) == []
+
+
+@pytest.mark.parametrize("value", ["unassigned", "non-linguistic"])
+def test_unassigned_and_non_linguistic_are_valid_for_both_fields(value):
+    source = TabletSource(TABLET, "0.4.0", RAW, READINGS)
+    document, _ = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "b/"), source)
+    original = document["annotations"][0]
+    alternative = original["alternatives"][0]
+    edited = edit_word(source, 12, original, [editor_fields(alternative)], [alternative["id"]],
+                       {"reviewer": "Alex"}, metadata={"language": value, "writingSystem": value})
+    assert (edited["language"], edited["writingSystem"]) == (value, value)
+    document["annotations"] = [edited]
+    assert validate_document(document, source) == []
+
+
+def test_a_new_word_annotation_starts_from_its_tf_language():
+    source = TabletSource(TABLET, "0.4.0", RAW, READINGS, languages=LANGUAGES)
+    fields = {"analysis": "in/", "dulat": "", "pos": "", "gloss": "", "comment": "",
+              "glos": "", "parallels": "", "links": {}}
+    created = edit_word(source, 10, None, [fields], [None], {"reviewer": "Alex"})
+    assert created["language"] == "hurrian"
+    chosen = edit_word(source, 10, None, [fields], [None], {"reviewer": "Alex"}, metadata={"language": "ugaritic"})
+    assert chosen["language"] == "ugaritic"
+
+
+def test_source_export_reads_word_languages(tmp_path):
+    from agent.annotations.source import SourceExport
+    (tmp_path / "KTU 1.1.tsv").write_text(RAW, encoding="utf-8")
+    (tmp_path / "readings.json").write_text(json.dumps(READINGS), encoding="utf-8")
+    (tmp_path / "languages.json").write_text(json.dumps({"version": 1, "tablets": {"KTU 1.1": LANGUAGES}}), encoding="utf-8")
+    assert SourceExport(tmp_path, "0.4.0").tablet("KTU 1.1").word_metadata(11)["language"] == "unassigned"
+
+
+def test_source_export_reads_the_toolkit_word_language_manifest(tmp_path):
+    from agent.annotations.source import SourceExport
+    (tmp_path / "KTU 1.1.tsv").write_text(RAW, encoding="utf-8")
+    (tmp_path / "word_languages.json").write_text(json.dumps({
+        "KTU 1.1.tsv": {"sha256": "0" * 64, "skipped": {"10": "Hurrian", "11": None}},
+    }), encoding="utf-8")
+    source = SourceExport(tmp_path, "0.4.0").tablet("KTU 1.1")
+    assert [source.word_metadata(token)["language"] for token in (10, 11, 12)] == ["hurrian", "unassigned", "ugaritic"]
+
+
+def test_tsv_export_reports_that_it_drops_a_tf_language():
+    source = TabletSource(TABLET, "0.4.0", RAW, READINGS, languages=LANGUAGES)
+    document, _ = import_tablet("# KTU 1.1 II:14\n" + row(10, "in", "[   ]in", "in/"), source)
+    assert any("omits the annotation's language" in issue["message"] for issue in export_tablet(document, source)[1])

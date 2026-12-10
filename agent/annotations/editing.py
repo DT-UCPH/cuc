@@ -146,8 +146,10 @@ def edit_word(source, token, original, forms, identifiers, attribution, *, inher
         }
     else:
         original_fields = original
+    # A word annotated for the first time starts from its TF language.
+    resolved = annotation_metadata(original or source.word_metadata(token), overrides=metadata)
     return {
-        **original_fields, **annotation_metadata(original, overrides=metadata), "attribution": attribution,
+        **original_fields, **resolved, "attribution": attribution,
         "alternatives": updated_alternatives(
             original_fields, original, forms, identifiers, attribution.get("reviewer"), inherited_comments,
         ),
@@ -170,6 +172,6 @@ def edit_range(source, record, original) -> dict:
             candidate["editedSurface"] = input["edited_surface"]
     else:
         candidate = legacy_range(source, input)
-    candidate.update(annotation_metadata(original, overrides=record.get("annotation_metadata")))
+    candidate.update(annotation_metadata(original or candidate, overrides=record.get("annotation_metadata")))
     candidate["alternatives"] = updated_alternatives(candidate, original, forms, identifiers, record["reviewer"])
     return candidate
