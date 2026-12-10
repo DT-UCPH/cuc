@@ -85,7 +85,11 @@ def editor_word_fields(values: list[str]) -> dict:
                 glos=glos, parallels=parallels, links=links)
 
 
-def edited_comment(parts, previous, reviewer):
+def edited_comment(parts, previous, reviewer, inherited=()):
+    """Credit the reviewer with new text, except a comment taken over from the parser."""
+    def credited(new):
+        return new if comment_text(new).strip() in inherited else [{**part, "reviewer": reviewer} for part in new]
+
     if not reviewer:
         return parts
     text = comment_text(parts)
@@ -93,8 +97,8 @@ def edited_comment(parts, previous, reviewer):
     if text == baseline:
         return previous
     if baseline and text.startswith(baseline) and text[len(baseline)].isspace():
-        return previous + [{**part, "reviewer": reviewer} for part in comment_parts(text[len(baseline):])]
-    return [{**part, "reviewer": reviewer} for part in parts]
+        return previous + credited(comment_parts(text[len(baseline):]))
+    return credited(parts)
 
 
 def updated_alternatives(item: dict, original: dict | None, forms: list[dict], identifiers: list,
@@ -120,7 +124,7 @@ def updated_alternatives(item: dict, original: dict | None, forms: list[dict], i
             if form["comment"].partition("##")[0] == old["comment"].partition("##")[0]:
                 proposed["comment"] = previous["comment"]
             else:
-                proposed["comment"] = edited_comment(proposed["comment"], previous["comment"], reviewer)
+                proposed["comment"] = edited_comment(proposed["comment"], previous["comment"], reviewer, inherited_comments)
             if form["comment"].partition("##")[1:] == old["comment"].partition("##")[1:]:
                 if "reviewNotes" in previous:
                     proposed["reviewNotes"] = previous["reviewNotes"]
