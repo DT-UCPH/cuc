@@ -6,6 +6,7 @@ from unittest.mock import patch
 import pytest
 
 from pipeline.tablet_parsing import PipelineConfig, TabletParsingPipeline
+from scripts.export_held_out_words import held_out_analyses
 from word_languages import WORD_LANGUAGES_FILENAME, load_word_languages, skipped_word_languages
 
 
@@ -100,3 +101,53 @@ def test_parser_rejects_language_metadata_from_a_different_export(tmp_path):
     source.write_text(RAW.replace("13\tṯlṯ", "13\tṯlṯm"), encoding="utf-8")
     with pytest.raises(ValueError, match="metadata does not match"):
         skipped_word_languages(source, load_word_languages(source.parent))
+
+
+def test_held_out_words_can_be_analysed_as_ugaritic(tmp_path):
+    source = export_fixture(tmp_path)
+    pipeline = TabletParsingPipeline(PipelineConfig(
+        source_dir=source.parent,
+        out_dir=tmp_path / "staging",
+        dulat_db=tmp_path / "dulat.sqlite",
+        udb_db=tmp_path / "udb.sqlite",
+        refresh_reports=False,
+        analyse_skipped_languages=True,
+    ))
+    seen = []
+
+    def refine(_targets):
+        path = tmp_path / "staging" / TABLET
+        text = path.read_text(encoding="utf-8")
+        seen.append([token for token in range(10, 15) if f"\n{token}\t" in text])
+        return {}
+
+    with (
+        patch("pipeline.tablet_parsing.bootstrap.load_dulat_forms", return_value={}),
+        patch.object(pipeline, "refine_targets", side_effect=refine),
+        patch.object(pipeline, "instruction_refine_targets", return_value={}),
+        patch.object(pipeline, "apply_refinement_steps", return_value={}),
+    ):
+        summary = pipeline.run()
+    assert seen == [[10, 11, 12, 13]]
+    assert summary["words_skipped_for_language"] == 0
+    assert summary["numeric_tokens_held_out"] == 1
+
+
+def test_only_held_out_words_with_an_analysis_are_exported(tmp_path):
+    source = export_fixture(tmp_path)
+    (tmp_path / TABLET).write_text(
+        "id\tsurface form\tmorphological parsing\tDULAT\tPOS\tgloss\tcomments\n"
+        "# KTU 1.53 1\n"
+        "10\tbn\tbn/\tbn\tn.\tson\t\n"
+        "11\tˤil\til/\til\tn.\tgod\t\n"
+        "11\tˤil\til/\til\tDN\tEl\tnote\n"
+        "# KTU 1.53 2\n"
+        "12\tmlk\t?\t?\t?\t?\tDULAT: NOT FOUND\n"
+        "13\tṯlṯ\tṯlṯ/\tṯlṯ\tnum.\tthree\t\n"
+        "14\t16\t16\t\tnumeric\t\t\n",
+        encoding="utf-8",
+    )
+    assert held_out_analyses(source.parent, tmp_path) == {
+        "11": [["ˤil", "il/", "il", "n.", "god", ""], ["ˤil", "il/", "il", "DN", "El", "note"]],
+        "13": [["ṯlṯ", "ṯlṯ/", "ṯlṯ", "num.", "three", ""]],
+    }

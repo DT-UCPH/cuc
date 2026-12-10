@@ -90,3 +90,19 @@ def test_annotations_point_to_words_in_the_released_text(source_export):
                     path.name, token
                 )
                 assert reference['signSpan'] == word.sign_span, (path.name, token)
+
+
+def test_held_out_words_have_proposals_outside_the_automatic_tables(source_export):
+    path = ROOT / 'auto_parsing' / VERSION / 'held_out_words.json'
+    api = Fabric(locations=str(ROOT / 'tf' / VERSION), silent='deep').load('language type', silent='deep')
+    words = {}
+    for tablet in source_export.directory.glob('KTU *.tsv'):
+        words.update(source_export.tablet(tablet.stem).words)
+    proposals = json.loads(path.read_text(encoding='utf-8'))
+    assert proposals
+    for token, rows in proposals.items():
+        assert api.F.language.v(int(token)) != 'Ugaritic' and api.F.type.v(int(token)) != 'numeric', token
+        for surface, analysis, *rest in rows:
+            assert len(rest) == 4, token
+            assert normalized_surface(surface) == normalized_surface(words[int(token)].surface), token
+            assert analysis not in ('', '?'), token

@@ -99,6 +99,8 @@ class PipelineConfig:
     max_step_change_ratio: float = 0.25
     allow_large_step_changes: bool = False
     refresh_reports: bool = True
+    # Parse every word as Ugaritic, whatever its language. Only for export_held_out_words.py.
+    analyse_skipped_languages: bool = False
 
 
 class TabletParsingPipeline:
@@ -601,6 +603,8 @@ class TabletParsingPipeline:
 
         manifest = load_word_languages(self.config.source_dir, version=self.config.out_dir.name)
         excluded_by_tablet = {src: skipped_word_languages(src, manifest) for src in targets}
+        if self.config.analyse_skipped_languages:
+            excluded_by_tablet = {src: {} for src in targets}
         self.config.out_dir.mkdir(parents=True, exist_ok=True)
 
         if bootstrap_targets:

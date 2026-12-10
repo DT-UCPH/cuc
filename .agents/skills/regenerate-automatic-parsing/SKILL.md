@@ -68,6 +68,15 @@ Repeat separately for every requested version. `--skip-source-refresh` is essent
 without it, automatic latest-version detection can replace the intended historical source.
 Do not add `--include-existing` during a clean historical rebuild.
 
+When the source has `word_languages.json`, also rebuild the proposals for held-out words
+in the staged version directory:
+
+```bash
+./.venv/bin/python scripts/export_held_out_words.py \
+  --source-dir generated_sources/cuc_tablets_tsv/VERSION \
+  --out-dir "$REGEN_STAGE/auto/VERSION"
+```
+
 ## Validate and Review
 
 1. Check pipeline summaries for source version, file count, token count, rows processed, rows changed, and steps near the change-ratio limit.

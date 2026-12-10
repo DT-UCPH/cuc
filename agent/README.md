@@ -57,6 +57,13 @@ Pipeline stages are:
 6. Apply ordered linguistic heuristics with safeguards (`pipeline/tablet_parsing.py`): formula disambiguation, plural/suffix/feminine and weak-verb normalization, KTU1-specific pruning, controlled ambiguity expansion, onomastic/generic overrides, and schema formatting (first and last).
 7. Regenerate lint reports in `reports/`.
 
+`scripts/export_held_out_words.py` answers a different question: what would the parser say if a held-out word were Ugaritic? It parses the whole corpus without the language filter in a temporary directory and writes the analyses of only the held-out words to `../auto_parsing/<version>/held_out_words.json`. CUC Reviewer offers them when a reviewer changes such a word to Ugaritic. Run it after every regeneration of the same version:
+
+```bash
+python scripts/export_held_out_words.py \
+  --source-dir generated_sources/cuc_tablets_tsv/0.4.0 --out-dir ../auto_parsing/0.4.0
+```
+
 Numbers written in figures (CUC ≥ 0.3.0 word `type=numeric`, e.g. `16`, `½`) are not Ugaritic words. The exporter takes their figures from the sign layer (their `g_cons` is empty), bootstrap gives them the one fixed row `id  16  16  (empty DULAT)  numeric  (empty gloss)`, and `run()` holds them out of stages 3–6 so no step reinterprets them or reads them as context; they return in place afterwards. They get no DULAT lexeme, no morphology and no language. The linter accepts exactly that row and rejects any other analysis of figures, or the `numeric` POS on a word (`numeric_tokens.py`).
 
 ## Reviewed Agreement Evaluation
