@@ -348,6 +348,25 @@ def test_native_edit_records_comment_author_and_keeps_prior_authors_on_append():
     assert [part.get("reviewer") for part in inherited["alternatives"][0]["comment"]] == [None, None, None]
 
 
+def test_a_parser_comment_taken_over_into_an_existing_analysis_is_not_credited_to_the_reviewer():
+    source = TabletSource(TABLET, "0.4.0", RAW, READINGS)
+    document, _ = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "?"), source)
+    original = document["annotations"][0]
+    identifier = original["alternatives"][0]["id"]
+
+    def credit(previous, comment):
+        original["alternatives"][0]["comment"] = previous
+        form = {**editor_fields(original["alternatives"][0]), "analysis": "b/", "comment": comment}
+        edited = edit_word(source, 12, original, [form], [identifier], {"reviewer": "Alex"},
+                           inherited_comments=("", "LUPT lemma"))
+        return [(part["text"], part.get("reviewer")) for part in edited["alternatives"][0]["comment"]]
+
+    tania = [{"kind": "text", "text": "Unclear.", "reviewer": "Tania"}]
+    assert credit([], "LUPT lemma") == [("LUPT lemma", None)]
+    assert credit(tania, "Unclear. LUPT lemma") == [("Unclear.", "Tania"), (" LUPT lemma", None)]
+    assert credit([], "My remark") == [("My remark", "Alex")]
+
+
 LANGUAGES = {"10": "hurrian", "11": "unassigned"}
 
 
