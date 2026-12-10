@@ -470,3 +470,35 @@ def test_tsv_export_reports_that_it_drops_a_tf_language():
     source = TabletSource(TABLET, "0.4.0", RAW, READINGS, languages=LANGUAGES)
     document, _ = import_tablet("# KTU 1.1 II:14\n" + row(10, "in", "[   ]in", "in/"), source)
     assert any("omits the annotation's language" in issue["message"] for issue in export_tablet(document, source)[1])
+
+
+RICHTER = {"key": "84a-374", "label": "eman=am-", "locator": "p. 84"}
+
+
+def test_a_word_can_be_linked_to_richters_hurrian_glossary():
+    source = TabletSource(TABLET, "0.4.0", RAW, READINGS)
+    suffix = " ## CUC-LINKS " + json.dumps({"v": 1, "refs": {"richter": RICHTER}})
+    document, issues = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "?", "Hurrian." + suffix), source)
+    assert issues == validate_document(document, source) == []
+    original = document["annotations"][0]
+    alternative = original["alternatives"][0]
+    assert alternative["richter"] == RICHTER
+    form = editor_fields(alternative)
+    assert form["links"] == {"richter": RICHTER}
+    edited = edit_word(source, 12, original, [form], [alternative["id"]], {"reviewer": "Alex"})
+    assert edited["alternatives"][0]["richter"] == RICHTER
+    unlinked = edit_word(source, 12, original, [{**form, "links": {}}], [alternative["id"]], {"reviewer": "Alex"})
+    assert "richter" not in unlinked["alternatives"][0]
+    _, losses = export_tablet(document, source)
+    assert any("Hurrian glossary" in loss["message"] for loss in losses)
+
+
+@pytest.mark.parametrize("link", [{"label": "eman"}, {**RICHTER, "label": ""}, {**RICHTER, "extra": "x"}])
+def test_an_incomplete_richter_link_is_rejected(link):
+    source = TabletSource(TABLET, "0.4.0", RAW, READINGS)
+    suffix = " ## CUC-LINKS " + json.dumps({"v": 1, "refs": {"richter": link}})
+    _, issues = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "?", suffix), source)
+    assert "richter link does not match" in issues[0]["message"]
+    document, _ = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "?"), source)
+    document["annotations"][0]["alternatives"][0]["richter"] = link
+    assert validate_document(document, source)

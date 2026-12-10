@@ -55,6 +55,8 @@ def export_tablet(document: dict, source: TabletSource) -> tuple[str, list[dict]
         for alt in annotation["alternatives"]:
             if any("key" in alt[name] for name in ("dulat", "glos")):
                 loss(f"Alternative {alt['id']} retains dictionary labels but omits entry keys")
+            if "richter" in alt:
+                loss(f"Alternative {alt['id']} loses its link to the Hurrian glossary")
             comment = projected_comment(alt, comment_text)
             if re.search(r"[\x00-\x1f\x7f\x85\u2028\u2029]", comment):
                 loss(f"Omitted alternative {alt['id']} with a multiline or tabbed comment")

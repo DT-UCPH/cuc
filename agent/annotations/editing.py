@@ -28,6 +28,8 @@ def editor_fields(alternative: dict) -> dict:
         fields[key] = reference["label"]
         if "key" in reference:
             fields["links"][key] = reference
+    if "richter" in alternative:
+        fields["links"]["richter"] = alternative["richter"]
     return fields
 
 
