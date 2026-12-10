@@ -418,3 +418,15 @@ def test_tsv_export_reports_that_it_drops_a_tf_language():
     source = TabletSource(TABLET, "0.4.0", RAW, READINGS, languages=LANGUAGES)
     document, _ = import_tablet("# KTU 1.1 II:14\n" + row(10, "in", "[   ]in", "in/"), source)
     assert any("omits the annotation's language" in issue["message"] for issue in export_tablet(document, source)[1])
+
+
+def test_a_first_annotation_spells_ayin_as_the_reviewed_files_do():
+    # TF prints ʿ. Reviewed words have ˤ, and the linter refuses any other ayin in the surface.
+    raw = "#---------------------------- KTU 1.1 1\n10\tʿṣrm\tʿṣrm\tʿṣrm\n11\tyʿrb\tyʿrb\tyʿrb\n"
+    source = TabletSource(TABLET, "0.4.0", raw)
+    form = {"analysis": "?", "dulat": "?", "glos": "", "pos": "?", "gloss": "?", "parallels": "", "comment": "", "links": {}}
+    word = edit_word(source, 10, None, [form], [None], {"reviewer": "Alex", "updated": "2026-01-01T00:00:00+00:00"})
+    assert word["words"] == [{"tokenId": 10, "surface": "ˤṣrm", "signSpan": "ʿṣrm"}]
+    document = {"schemaVersion": 1, "tablet": TABLET, "corpus": source.corpus, "annotations": [word]}
+    assert validate_document(document, source) == []
+    assert [issue for issue in lint_morphology(document) if issue["severity"] == "error"] == []
