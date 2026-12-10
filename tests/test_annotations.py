@@ -370,6 +370,11 @@ def test_a_parser_comment_taken_over_into_an_existing_analysis_is_not_credited_t
     assert credit(tania, "Unclear. LUPT lemma My remark") == [
         ("Unclear.", "Tania"), (" LUPT lemma", None), (" My remark", "Alex")]
     assert credit([], "LUPT lemmata") == [("LUPT lemmata", "Alex")]
+    # A "##" note leaves a space at the end of the stored comment.
+    noted = [{"kind": "text", "text": "Unclear. ", "reviewer": "Tania"}]
+    assert credit(noted, "Unclear. Agreed. ##note") == [("Unclear.", "Tania"), (" Agreed. ", "Alex")]
+    assert credit(noted, "Unclear.") == [("Unclear.", "Tania")]
+    assert credit([], "LUPT lemma ##note") == [("LUPT lemma ", None)]
 
 
 def test_a_remark_after_a_parser_comment_is_credited_in_a_first_annotation():

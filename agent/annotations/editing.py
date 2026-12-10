@@ -97,8 +97,9 @@ def edited_comment(parts, previous, reviewer, inherited=()):
         for comment in known:
             end = start + len(comment)
             if text.startswith(comment, start) and not text[end:end + 1].strip():
-                own = comment_parts(text[end:]) if text[end:].strip() else []
-                return comment_parts(text[:end]) + [{**part, "reviewer": reviewer} for part in own]
+                if not text[end:].strip():
+                    return new
+                return comment_parts(text[:end]) + [{**part, "reviewer": reviewer} for part in comment_parts(text[end:])]
         return [{**part, "reviewer": reviewer} for part in new]
 
     if not reviewer:
@@ -107,8 +108,17 @@ def edited_comment(parts, previous, reviewer, inherited=()):
     baseline = comment_text(previous)
     if text == baseline:
         return previous
-    if baseline and text.startswith(baseline) and text[len(baseline)].isspace():
-        return previous + credited(comment_parts(text[len(baseline):]))
+    # The stored comment can end in a space, which a "##" note leaves behind.
+    baseline = baseline.rstrip()
+    added = text[len(baseline):]
+    if baseline and text.startswith(baseline) and not added[:1].strip():
+        *kept, last = previous
+        if last["kind"] == "text":
+            last = {**last, "text": last["text"].rstrip()}
+            kept += [last] if last["text"] else []
+        else:
+            kept.append(last)
+        return kept + (credited(comment_parts(added)) if added.strip() else comment_parts(added))
     return credited(parts)
 
 
