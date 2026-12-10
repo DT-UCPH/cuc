@@ -87,10 +87,10 @@ def test_pipeline_holds_words_out_and_keeps_their_positions(tmp_path, include_ex
     assert lines[0] == "# KTU 1.53 1"
     assert lines[1].startswith("10\tbn\t")
     assert lines[2:] == [
-        "11\tˤil\t?\t?\t?\t?\tNo Ugaritic analysis (Hurrian).",
+        "11\tˤil\t?\t?\t?\t?\t",
         "# KTU 1.53 2",
-        "12\tmlk\t?\t?\t?\t?\tNo Ugaritic analysis (Akkadian).",
-        "13\tṯlṯ\t?\t?\t?\t?\tNo Ugaritic analysis (language unassigned).",
+        "12\tmlk\t?\t?\t?\t?\t",
+        "13\tṯlṯ\t?\t?\t?\t?\t",
         "14\t16\t16\t\tnumeric\t\t",
     ]
 

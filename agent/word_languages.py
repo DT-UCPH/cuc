@@ -32,6 +32,6 @@ def skipped_word_languages(path: Path, manifest: dict | None) -> dict[str, str |
     return entry["skipped"]
 
 
-def unparsed_word_row(token: str, surface: str, language: str | None) -> str:
-    reason = language or "language unassigned"
-    return "\t".join((token, surface, "?", "?", "?", "?", f"No Ugaritic analysis ({reason})."))
+def unparsed_word_row(token: str, surface: str) -> str:
+    """A word kept out of Ugaritic analysis. Its language stays in TF and word_languages.json."""
+    return "\t".join((token, surface, "?", "?", "?", "?", ""))

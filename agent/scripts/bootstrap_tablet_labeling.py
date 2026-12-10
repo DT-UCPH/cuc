@@ -356,7 +356,7 @@ def process_file(
         line_id = (parts[0] or "").strip()
         surface = parts[1] or ""
         if line_id in excluded_languages and not is_numeric_surface(surface):
-            out_lines.append(unparsed_word_row(line_id, surface, excluded_languages[line_id]))
+            out_lines.append(unparsed_word_row(line_id, surface))
             continue
         key = normalize_lookup(surface)
         entries = forms_map.get(key, [])

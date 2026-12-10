@@ -70,7 +70,7 @@ def test_other_or_unassigned_languages_keep_their_words_without_ugaritic_analysi
                 path.name, token
             )
             assert fields[2:6] == ['?'] * 4, (path.name, token)
-            assert fields[6] == f"No Ugaritic analysis ({language or 'language unassigned'})."
+            assert fields[6] == '', (path.name, token)  # The language is in TF, not in a comment.
             covered_languages.add(language)
     assert covered_languages == {'Hurrian', 'Akkadian', None}
 
