@@ -12,6 +12,7 @@ import tempfile
 from .legacy import import_tablet
 from .linguistics import lint_morphology
 from .source import SourceExport
+from .upgrade import upgrade_document
 from .validation import format_document, strict_json, validate_document
 
 
@@ -76,6 +77,26 @@ def lint(args) -> int:
                    for result in results for issue in result["issues"]))
 
 
+def upgrade(args) -> int:
+    """Rewrite files of an earlier schema version in place. One bad file leaves all of them as they were."""
+    files = {}
+    for path in args.files:
+        raw = path.read_bytes().decode("utf-8")
+        document = strict_json(raw)
+        if not isinstance(document, dict) or type(document.get("schemaVersion")) is not int:
+            raise ValueError(f"{path} is not a CUC annotation document")
+        document = upgrade_document(document)
+        problems = validate_document(document)
+        if problems:
+            raise ValueError(f"{path}: {problems[0]['message']}")
+        if (text := format_document(document)) != raw:
+            files[path] = text
+    for path, text in files.items():
+        path.write_bytes(text.encode("utf-8"))
+    print(f"Converted {len(files)} of {len(args.files)} files.")
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(required=True)
@@ -91,6 +112,9 @@ def main() -> int:
     linter.add_argument("--morphology", action="store_true", help="Run the corpus morphology linter")
     linter.add_argument("files", type=Path, nargs="+")
     linter.set_defaults(run=lint)
+    upgrader = commands.add_parser("upgrade", help="Convert files of an earlier schema version in place")
+    upgrader.add_argument("files", type=Path, nargs="+")
+    upgrader.set_defaults(run=upgrade, source_dir=None, tf_version=None)
     args = parser.parse_args()
     if bool(args.source_dir) != bool(args.tf_version):
         parser.error("--source-dir and --tf-version must be used together")

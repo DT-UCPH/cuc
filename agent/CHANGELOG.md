@@ -8,6 +8,17 @@
   and the scripts that wrote them are gone.
 - The linter applies the Ugaritic rules only to words whose `language` is
   `ugaritic`, in annotation files too.
+- Annotation files have schema version 2. Each alternative has a list of
+  `comments`, each with its own author, in place of `comment` and `reviewNotes`.
+  All files in `annotations/` were converted with `python -m agent.annotations
+  upgrade`. Their texts and lint results are unchanged.
+- The language of a word is recorded only in its `language` field. The editing
+  code no longer looks for "No Ugaritic analysis (...)." comments.
+- `language` also accepts `sumerian`, `hittite` and `egyptian`, and
+  `writingSystem` accepts `alphabetic-short` and `hieroglyphic`.
+- The parser stops if the output directory belongs to another TF version than
+  the source. A table is replaced as a whole, never left half written.
+- The release test checks how many words of each language have an analysis.
 
 ## 2026-08-13
 

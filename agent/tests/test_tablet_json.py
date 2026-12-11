@@ -56,6 +56,23 @@ def test_the_file_keeps_one_analysis_per_line_and_reads_back_unchanged(tmp_path)
             assert json.dumps(row.split("\t")[2], ensure_ascii=False) in line
 
 
+def test_an_interrupted_write_leaves_the_previous_table(tmp_path, monkeypatch):
+    path = tmp_path / "KTU 1.53.json"
+    table = build_table(ROWS, "KTU 1.53", "0.4.0", LANGUAGES)
+    write_table(path, table)
+    before = path.read_bytes()
+
+    def full_disk(self, text, **options):
+        with self.open("w", encoding="utf-8") as stream:
+            stream.write(text[:20])
+        raise OSError("No space left on device")
+    monkeypatch.setattr(Path, "write_text", full_disk)
+    with pytest.raises(OSError):
+        write_table(path, {**table, "lines": []})
+    assert path.read_bytes() == before
+    assert [item.name for item in tmp_path.iterdir()] == [path.name]
+
+
 def test_a_word_split_by_another_word_is_refused():
     with pytest.raises(ValueError, match="10"):
         build_table([*ROWS, ROWS[2]], "KTU 1.53", "0.4.0", LANGUAGES)
@@ -66,14 +83,14 @@ def annotation(analyses, words, **extra):
             "target": {"start": {"line": "KTU 1.1 II:1", "occurrence": 1, "offset": 0}},
             "words": [{"tokenId": token, "surface": surface, "signSpan": span} for token, surface, span in words],
             "alternatives": [{"id": "x", "analysis": value, "dulat": {"label": "bn (I)"}, "pos": "n.", "gloss": "son",
-                              "comment": [{"kind": "text", "text": "One\nnote."}], "glos": {"label": ""},
+                              "comments": [{"content": [{"kind": "text", "text": "One\nnote."}]}], "glos": {"label": ""},
                               "parallels": []} for value in analyses], **extra}
 
 
 def test_annotations_read_as_rows_with_the_sign_span(tmp_path):
     path = tmp_path / "annotations" / "KTU 1.1.json"
     path.parent.mkdir()
-    document = {"schemaVersion": 1, "tablet": "KTU 1.1", "corpus": {"tfVersion": "0.4.0"}, "annotations": [
+    document = {"schemaVersion": 2, "tablet": "KTU 1.1", "corpus": {"tfVersion": "0.4.0"}, "annotations": [
         annotation(["bn(I)/", "bn(II)/"], [(10, "bn", "[b]n")]),
         annotation(["ybl[m"], [(11, "y", "y "), (12, "blm", "blm")]),
     ]}

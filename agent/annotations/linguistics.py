@@ -9,14 +9,14 @@ import sys
 HEADER = "id\tsurface form\tsign span\tmorphological parsing\tDULAT\tPOS\tgloss\tcomments"
 
 
-def projected_comment(alternative: dict, render) -> str:
-    published = render(alternative["comment"])
-    notes = alternative.get("reviewNotes")
-    return published + ("##" + " ".join(map(render, notes)) if notes else "")
+def projected_comment(alternative: dict) -> str:
+    """The comments as the linter reads them: the published ones, then the internal ones after ``##``."""
+    def text(internal):
+        return " ".join("".join(part["text"] for part in comment["content"])
+                        for comment in alternative["comments"] if comment.get("internal", False) is internal)
 
-
-def comment_labels(parts: list[dict]) -> str:
-    return "".join(part["text"] for part in parts)
+    notes = text(True)
+    return text(False) + ("##" + notes if notes else "")
 
 
 def annotation_fields(annotation: dict, alternative: dict) -> list[str]:
@@ -32,7 +32,7 @@ def annotation_fields(annotation: dict, alternative: dict) -> list[str]:
     # Citation metadata is immaterial to linguistic checks. Retain its
     # printed label where it occurs in the prose.
     return [surface, sign_span, alternative["analysis"], alternative["dulat"]["label"],
-            alternative["pos"], alternative["gloss"], projected_comment(alternative, comment_labels)]
+            alternative["pos"], alternative["gloss"], projected_comment(alternative)]
 
 
 def row_text(fields: list[str]) -> str:

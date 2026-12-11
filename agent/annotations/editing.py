@@ -2,44 +2,18 @@
 
 from __future__ import annotations
 
-from urllib.parse import urlencode
 from uuid import UUID, uuid5
 
-from .legacy import (
-    FIELDS, analysis, comment_parts, is_web_citation, legacy_id, legacy_range, read_links, without_language_comment,
-)
-from .linguistics import projected_comment
+from .comments import comment_form, edited_comments
+from .legacy import FIELDS, analysis, legacy_id, legacy_range
 from .source import TabletSource, reviewed_surface
 from .validation import annotation_metadata, format_document
 
 
-def comment_text(parts: list[dict]) -> str:
-    """The comment as text for the edit field, with citations as Markdown links."""
-    output = []
-    for part in parts:
-        if part["kind"] == "text":
-            output.append(part["text"])
-        else:
-            label = part["text"].replace("\\", "\\\\").replace("[", "\\[").replace("]", "\\]")
-            locator = part["locator"]
-            if part["source"] == "web" and set(locator) == {"url"} and is_web_citation(locator["url"]):
-                href = locator["url"]
-            else:
-                query = urlencode(sorted(locator.items()))
-                href = "cuc-source:" + part["source"] + ("?" + query if query else "")
-            output.append(f"[{label}]({href})")
-    return "".join(output)
-
-
-def cleaned(alternative: dict) -> dict:
-    return {**alternative, "comment": without_language_comment(alternative["comment"])}
-
-
 def editor_fields(alternative: dict) -> dict:
-    alternative = cleaned(alternative)
     fields = {key: alternative[key] for key in ("analysis", "pos", "gloss")}
     fields.update(
-        comment=projected_comment(alternative, comment_text),
+        comments=[comment_form(comment) for comment in alternative["comments"]],
         parallels="; ".join(alternative["parallels"]),
         links={},
     )
@@ -100,81 +74,32 @@ def editor_range(source: TabletSource, item: dict) -> dict:
     return value
 
 
-def editor_word_fields(values: list[str]) -> dict:
-    comment, links = read_links(values[7])
-    _, _, _, analysis_value, dulat, pos, gloss, _, glos, parallels = values
-    return dict(analysis=analysis_value, dulat=dulat, pos=pos, gloss=gloss, comment=comment,
-                glos=glos, parallels=parallels, links=links)
-
-
-def edited_comment(parts, previous, reviewer, inherited=()):
-    """Credit the reviewer with new text, except a comment taken over from the parser."""
-    known = sorted({comment.strip() for comment in inherited} - {""}, key=len, reverse=True)
-
-    def credited(new):
-        text = comment_text(new)
-        start = len(text) - len(text.lstrip())
-        for comment in known:
-            end = start + len(comment)
-            if text.startswith(comment, start) and not text[end:end + 1].strip():
-                if not text[end:].strip():
-                    return new
-                return comment_parts(text[:end]) + [{**part, "reviewer": reviewer} for part in comment_parts(text[end:])]
-        return [{**part, "reviewer": reviewer} for part in new]
-
-    if not reviewer:
-        return parts
-    text = comment_text(parts)
-    baseline = comment_text(previous)
-    if text == baseline:
-        return previous
-    # The stored comment can end in a space, which a "##" note leaves behind.
-    baseline = baseline.rstrip()
-    added = text[len(baseline):]
-    if baseline and text.startswith(baseline) and not added[:1].strip():
-        *kept, last = previous
-        if last["kind"] == "text":
-            last = {**last, "text": last["text"].rstrip()}
-            kept += [last] if last["text"] else []
-        else:
-            kept.append(last)
-        return kept + (credited(comment_parts(added)) if added.strip() else comment_parts(added))
-    return credited(parts)
-
-
 def updated_alternatives(item: dict, original: dict | None, forms: list[dict], identifiers: list,
-                         reviewer: str | None, inherited_comments: tuple[str, ...] = ()) -> list[dict]:
+                         attribution: dict, offered_comments: list[dict] = ()) -> list[dict]:
+    """The edited analyses. Comments on any analysis of the item, and offered ones, can be kept on any other."""
     if len(forms) != len(identifiers):
         raise ValueError("The analysis list changed. Reopen the edit.")
-    before = {alt["id"]: cleaned(alt) for alt in original["alternatives"]} if original else {}
+    before = {alt["id"]: alt for alt in original["alternatives"]} if original else {}
+    known = [*(comment for alt in before.values() for comment in alt["comments"]), *offered_comments]
     allocated = set(before)
     used = set()
     rows = []
     namespace = UUID(item["id"])
     previous_fields = {key: editor_fields(row) for key, row in before.items()}
     for index, (form, identifier) in enumerate(zip(forms, identifiers)):
-        proposed = analysis({key: form[key] for key in FIELDS}, form.get("links", {}))
+        comments = edited_comments(form["comments"], known, attribution.get("reviewer"), attribution.get("updated"))
+        fields = {key: "" if key == "comment" else form[key] for key in FIELDS}
+        proposed = analysis(fields, form.get("links", {}), comments)
         if identifier is not None:
             if not isinstance(identifier, str) or identifier not in before or identifier in used:
                 raise ValueError("An analysis identifier changed. Reopen the edit.")
             used.add(identifier)
-            previous = before[identifier]
-            old = previous_fields[identifier]
-            if form["parallels"] == old["parallels"]:
-                proposed["parallels"] = previous["parallels"]
-            if form["comment"].partition("##")[0] == old["comment"].partition("##")[0]:
-                proposed["comment"] = previous["comment"]
-            else:
-                proposed["comment"] = edited_comment(proposed["comment"], previous["comment"], reviewer, inherited_comments)
-            if form["comment"].partition("##")[1:] == old["comment"].partition("##")[1:]:
-                if "reviewNotes" in previous:
-                    proposed["reviewNotes"] = previous["reviewNotes"]
+            if form["parallels"] == previous_fields[identifier]["parallels"]:
+                proposed["parallels"] = before[identifier]["parallels"]
         else:
             matches = [key for key, old in previous_fields.items() if old == form]
             if len(matches) == 1:
                 proposed = {key: value for key, value in before[matches[0]].items() if key != "id"}
-            else:
-                proposed["comment"] = edited_comment(proposed["comment"], [], reviewer, inherited_comments)
             name = f"edit/{index}/{format_document(proposed)}"
             identifier = str(uuid5(namespace, name))
             while identifier in allocated:
@@ -184,7 +109,7 @@ def updated_alternatives(item: dict, original: dict | None, forms: list[dict], i
     return rows
 
 
-def edit_word(source, token, original, forms, identifiers, attribution, *, inherited_comments=(),
+def edit_word(source, token, original, forms, identifiers, attribution, *, offered_comments=(),
               metadata=None) -> dict:
     word = source.words[token]
     if original is None:
@@ -201,7 +126,7 @@ def edit_word(source, token, original, forms, identifiers, attribution, *, inher
     return {
         **original_fields, **resolved, "attribution": attribution,
         "alternatives": updated_alternatives(
-            original_fields, original, forms, identifiers, attribution.get("reviewer"), inherited_comments,
+            original_fields, original, forms, identifiers, attribution, offered_comments,
         ),
     }
 
@@ -210,7 +135,7 @@ def edit_range(source, record, original) -> dict:
     forms = record["analyses"]
     identifiers = record["alternative_ids"]
     input = {key: record[key] for key in
-             ("id", "tf_version", "start", "end", "reference", "text", "reviewer", "updated", "analyses")}
+             ("id", "tf_version", "start", "end", "reference", "text", "reviewer", "updated")}
     if record.get("replaces"):
         input["replaces"] = record["replaces"]
     elif "edited_surface" in record:
@@ -221,7 +146,7 @@ def edit_range(source, record, original) -> dict:
         if "edited_surface" in input:
             candidate["editedSurface"] = reviewed_surface(input["edited_surface"])
     else:
-        candidate = legacy_range(source, input)
+        candidate = legacy_range(source, {**input, "analyses": []})
     candidate.update(annotation_metadata(original or candidate, overrides=record.get("annotation_metadata")))
-    candidate["alternatives"] = updated_alternatives(candidate, original, forms, identifiers, record["reviewer"])
+    candidate["alternatives"] = updated_alternatives(candidate, original, forms, identifiers, candidate["attribution"])
     return candidate
