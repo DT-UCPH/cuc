@@ -89,6 +89,11 @@ def comment_form(comment: dict) -> dict:
     return {**{key: comment[key] for key in ATTRIBUTES if key in comment}, "text": comment_text(comment["content"])}
 
 
+def identity(form: dict) -> dict:
+    """A comment as an editor may return it: the same citation can be written in more than one way."""
+    return {**form, "text": comment_text(comment_parts(form["text"]))}
+
+
 def edited_comments(forms: list[dict], known: list[dict], reviewer: str | None, created: str | None) -> list[dict]:
     """The comments an editor returns: those it was given, without the removed ones, and new ones by the reviewer."""
     result = []
@@ -96,7 +101,7 @@ def edited_comments(forms: list[dict], known: list[dict], reviewer: str | None, 
         if form.get("new"):
             result += make_comments(form["text"], reviewer, created, bool(form.get("internal")))
             continue
-        comment = next((item for item in known if comment_form(item) == form), None)
+        comment = next((item for item in known if identity(comment_form(item)) == identity(form)), None)
         if comment is None:
             raise ValueError("A comment changed. Reopen the edit.")
         result.append(comment)

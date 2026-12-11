@@ -87,6 +87,12 @@ def test_an_unknown_stored_comment_is_refused():
         edit(original, [{"author": "Tania", "created": TANIA["created"], "text": "Quite clear."}])
 
 
+def test_a_kept_comment_may_come_back_with_its_citation_written_differently():
+    citation = {"kind": "citation", "text": "p. 3", "source": "tropper", "locator": {"book": "tropper", "page": "3"}}
+    comment = {"content": [citation]}
+    assert edit(stored([comment]), [{"text": "[p. 3](cuc-source:tropper?page=3&book=tropper)"}]) == [comment]
+
+
 def test_a_copied_analysis_keeps_the_authors_of_its_comments():
     original = stored([TANIA])
     form = editor_fields(original["alternatives"][0])
@@ -163,6 +169,13 @@ def test_a_current_document_is_not_changed_by_the_upgrade():
     document["annotations"][0]["alternatives"][0]["comments"].append({"content": text("No Ugaritic analysis (Hurrian).")})
     before = format_document(document)
     assert format_document(upgrade_document(document)) == before
+
+
+@pytest.mark.parametrize("annotations", [None, [3], [{"alternatives": [{"comment": ["text"]}]}]])
+def test_a_broken_old_file_is_reported(annotations):
+    with pytest.raises(ValueError, match="schema version 1"):
+        upgrade_document({"schemaVersion": 1, "annotations": annotations})
+    assert upgrade_document([]) == []
 
 
 def test_the_upgrade_command_rewrites_old_files_only(tmp_path):

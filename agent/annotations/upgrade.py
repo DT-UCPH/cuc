@@ -36,10 +36,13 @@ def upgrade_alternative(alternative: dict) -> dict:
 
 
 def upgrade_document(document: dict) -> dict:
-    """The document in the current schema version. A current document is returned as it is."""
-    if document["schemaVersion"] not in (1, 2):
+    """The document in the current schema version. The result still has to be validated."""
+    if not isinstance(document, dict) or document.get("schemaVersion") not in (1, 2):
         return document
-    return {**document, "schemaVersion": 2, "annotations": [
-        {**item, "alternatives": [upgrade_alternative(row) for row in item["alternatives"]]}
-        for item in document["annotations"]
-    ]}
+    try:
+        return {**document, "schemaVersion": 2, "annotations": [
+            {**item, "alternatives": [upgrade_alternative(row) for row in item["alternatives"]]}
+            for item in document["annotations"]
+        ]}
+    except (AttributeError, KeyError, TypeError) as exc:
+        raise ValueError(f"Not a valid annotation document of schema version {document['schemaVersion']}") from exc

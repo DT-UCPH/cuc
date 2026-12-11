@@ -82,10 +82,7 @@ def upgrade(args) -> int:
     files = {}
     for path in args.files:
         raw = path.read_bytes().decode("utf-8")
-        document = strict_json(raw)
-        if not isinstance(document, dict) or type(document.get("schemaVersion")) is not int:
-            raise ValueError(f"{path} is not a CUC annotation document")
-        document = upgrade_document(document)
+        document = upgrade_document(strict_json(raw))
         problems = validate_document(document)
         if problems:
             raise ValueError(f"{path}: {problems[0]['message']}")
