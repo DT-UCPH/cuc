@@ -82,24 +82,34 @@ def write_table(path: Path, table: dict) -> None:
     path.write_text(format_table(table), encoding="utf-8")
 
 
-def _document_rows(document: dict) -> Iterator[str]:
+def is_checked(language: str, surface: str) -> bool:
+    """Ugaritic rules hold for words marked Ugaritic. Figures have their own rule in any language."""
+    return language == "ugaritic" or is_numeric_surface(surface)
+
+
+def _document_rows(document: dict) -> Iterator[tuple[str, bool]]:
+    """Each row, and whether the linter checks it. A file without languages is Ugaritic."""
     if "annotations" in document:
         for annotation in document["annotations"]:
-            yield "# " + annotation["target"]["start"]["line"]
+            yield "# " + annotation["target"]["start"]["line"], True
             words = annotation.get("words") or [{"tokenId": ""}]
             for alternative in annotation["alternatives"]:
-                yield row_text([str(words[0]["tokenId"]), *annotation_fields(annotation, alternative)])
+                fields = annotation_fields(annotation, alternative)
+                yield (row_text([str(words[0]["tokenId"]), *fields]),
+                       is_checked(annotation.get("language", "ugaritic"), fields[0]))
     else:
         for line in document["lines"]:
-            yield "# " + line["line"]
+            yield "# " + line["line"], True
             for word in line["words"]:
                 for alternative in word["alternatives"]:
-                    yield row_text([str(word["tokenId"]), word["surface"], *(alternative[key] for key in FIELDS)])
+                    yield (row_text([str(word["tokenId"]), word["surface"], *(alternative[key] for key in FIELDS)]),
+                           is_checked(word.get("language", "ugaritic"), word["surface"]))
 
 
-def table_lines(path: Path) -> list[str]:
+def table_lines(path: Path, ugaritic_only: bool = False) -> list[str]:
     """The rows of a tablet file, each at the line of its analysis in the JSON; other lines are blank.
 
+    With ``ugaritic_only`` the line of a word in another language is blank too.
     A file that is not JSON is taken to hold rows already (the parser's working tables).
     """
     text = path.read_text(encoding="utf-8-sig")
@@ -111,7 +121,7 @@ def table_lines(path: Path) -> list[str]:
     output[0] = ANNOTATION_HEADER if "annotations" in document else TABLE_HEADER
     positions = (number for number, line in enumerate(printed) if _ANALYSIS_LINE_RE.match(line))
     reference = None
-    for row in _document_rows(document):
+    for row, checked in _document_rows(document):
         if row.startswith("# "):
             if row != reference:
                 reference = pending = row
@@ -119,17 +129,9 @@ def table_lines(path: Path) -> list[str]:
         position = next(positions)
         if pending:
             output[position - 1], pending = pending, None
-        output[position] = row
+        if checked or not ugaritic_only:
+            output[position] = row
     return output
-
-
-def other_language_words(path: Path) -> set[str]:
-    """Words, but not figures, that an automatic table does not give the language Ugaritic."""
-    document = json.loads(path.read_text(encoding="utf-8")) if path.suffix == ".json" else {}
-    return {
-        str(word["tokenId"]) for line in document.get("lines", []) for word in line["words"]
-        if word.get("language", "ugaritic") != "ugaritic" and not is_numeric_surface(word["surface"])
-    }
 
 
 def labelled_rows(path: Path) -> Iterator[tuple[int, dict[str, str]]]:

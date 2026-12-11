@@ -89,6 +89,25 @@ def test_annotations_read_as_rows_with_the_sign_span(tmp_path):
     assert all(row["morphological parsing"] in printed[number - 1] for number, row in rows)
 
 
+def test_the_linter_gets_no_row_for_a_word_of_another_language(tmp_path):
+    table = tmp_path / "0.4.0" / "KTU 1.53.json"
+    write_table(table, build_table(ROWS, "KTU 1.53", "0.4.0", LANGUAGES))
+    everything, checked = table_lines(table), table_lines(table, ugaritic_only=True)
+    # The Hurrian word has no row. Figures have their own fixed row in any language.
+    assert [(old, new) for old, new in zip(everything, checked) if old != new] == [(ROWS[4], "")]
+
+    annotations = tmp_path / "KTU 1.1.json"
+    other = annotation(["b/"], [(11, "b", "b")], language="hurrian")
+    numeral = annotation(["16"], [(12, "16", "16")], language="non-linguistic")
+    document = {"annotations": [annotation(["bn(I)/"], [(10, "bn", "bn")]), other, numeral,
+                                # An extra annotation on the Hurrian word is judged by its own language.
+                                annotation(["bn(II)/"], [(11, "bn", "bn")], role="secondary")]}
+    annotations.write_text(json.dumps(document, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    everything, checked = table_lines(annotations), table_lines(annotations, ugaritic_only=True)
+    assert len(everything) == len(checked)
+    assert [line.split("\t")[3] for line in checked if line[:1].isdigit()] == ["bn(I)/", "16", "bn(II)/"]
+
+
 def test_tablet_files_takes_files_and_directories(tmp_path):
     for name in ("KTU 1.1.json", "KTU 1.2.json", "notes.txt"):
         (tmp_path / name).write_text("{}", encoding="utf-8")

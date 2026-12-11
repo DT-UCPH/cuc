@@ -67,13 +67,16 @@ def lint_morphology(document: dict) -> list[dict]:
         lint_file, load_generic_override_analyses, load_generic_override_lexemes,
         load_onomastic_override_pos,
     )
+    from tablet_json import is_checked
 
     generic_path = agent_dir / "data_sources" / "generic_parsing_overrides.tsv"
     lexemes = load_generic_override_lexemes(generic_path)
     analyses = load_generic_override_analyses(generic_path)
     onomastics = load_onomastic_override_pos(agent_dir / "data_sources" / "onomastic_gloss_overrides.tsv")
-    primary = [item for item in document["annotations"] if item["role"] == "primary"]
-    secondary = [[item] for item in document["annotations"] if item["role"] == "secondary"]
+    checked = [item for item in document["annotations"] if is_checked(
+        item.get("language", "ugaritic"), annotation_fields(item, item["alternatives"][0])[0])]
+    primary = [item for item in checked if item["role"] == "primary"]
+    secondary = [[item] for item in checked if item["role"] == "secondary"]
     output = []
     for group in [primary, *secondary]:
         if not group:

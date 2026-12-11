@@ -56,7 +56,10 @@ edited-reading rules. The import puts project-only remarks after the old
 Each word or range has one `language` and one `writingSystem` across its
 alternatives. Missing fields in older JSON mean `ugaritic` and `alphabetic`.
 Imports and edits record both fields. Other values are `hurrian` and
-`akkadian` for language, and `logosyllabic` for writing system.
+`akkadian` for language, `logosyllabic` for writing system, and `unassigned`
+and `non-linguistic` for both. The morphology rules are Ugaritic, so the linter
+applies them only to words with the language `ugaritic`. Numbers in figures keep
+their own check in any language.
 
 ## Versions
 

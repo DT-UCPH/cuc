@@ -43,7 +43,7 @@ from pipeline.config.l_preposition_bigram_rules import (
 from numeric_tokens import NUMERIC_POS, is_numeric_surface, numeric_row_error
 from project_paths import get_project_paths
 from reviewed_schema import reviewed_record_error
-from tablet_json import other_language_words, table_lines
+from tablet_json import table_lines
 from text_fabric.editorial_lookup import (
     analysis_target_surface,
     edited_reading_from_annotation,
@@ -2591,7 +2591,7 @@ def lint_file(
 ):
     """Check one file, or the `lines` of a table that is not on disk.
 
-    The words that an automatic table gives another language are not judged by Ugaritic rules.
+    Words that the file gives another language are not judged by Ugaritic rules.
     """
     issues: List[Issue] = []
     generic_override_lexemes = generic_override_lexemes or set()
@@ -2599,10 +2599,7 @@ def lint_file(
     generic_override_analyses = generic_override_analyses or {}
 
     if lines is None:
-        other_languages = other_language_words(path)
-        lines = [
-            "" if raw.split("\t", 1)[0] in other_languages else raw for raw in table_lines(path)
-        ]
+        lines = table_lines(path, ugaritic_only=True)
     is_out_tsv_file = path.parent.name == "out"
     has_reviewed_sign_span_column = file_has_reviewed_sign_span_column(lines)
 

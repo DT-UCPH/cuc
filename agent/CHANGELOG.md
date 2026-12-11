@@ -6,6 +6,8 @@
 - The linter, the pre-commit hook, the reports and the audit scripts read these
   tables and `annotations/KTU *.json`. The reviewed TSV files, their TSV export
   and the scripts that wrote them are gone.
+- The linter applies the Ugaritic rules only to words whose `language` is
+  `ugaritic`, in annotation files too.
 
 ## 2026-08-13
 

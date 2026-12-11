@@ -153,6 +153,20 @@ def test_blank_dulat_is_valid_but_morphology_is_still_checked():
                and "reconstruct" in issue["message"] for issue in lint_morphology(document))
 
 
+def test_ugaritic_rules_apply_only_to_words_marked_ugaritic():
+    source = TabletSource(TABLET, "0.2.8", RAW)
+    document, errors = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "d/"), source)
+    assert errors == []
+    annotation = document["annotations"][0]
+    assert any(issue["severity"] == "error" for issue in lint_morphology(document))
+    for language in ("hurrian", "akkadian", "unassigned", "non-linguistic"):
+        annotation["language"] = language
+        assert lint_morphology(document) == []
+    # Files from before the field existed are Ugaritic.
+    del annotation["language"], annotation["writingSystem"]
+    assert any(issue["severity"] == "error" for issue in lint_morphology(document))
+
+
 def test_legacy_merge_keeps_its_reconstruction_and_component_notes():
     source = TabletSource(TABLET, "0.2.8", RAW.replace("13\tš\tš\t[š  ]   ", "13\tkrk\tkrk\tkr{k}")
                           .replace("14\tm\tm\t<m>", "14\tt\tt\tt"))
