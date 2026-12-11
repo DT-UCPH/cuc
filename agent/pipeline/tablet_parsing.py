@@ -1,5 +1,7 @@
 """Reusable pipeline for parsing KTU tablets into JSON tables (``tablet_json``)."""
 
+import json
+import re
 import tempfile
 from dataclasses import dataclass
 from pathlib import Path
@@ -532,6 +534,16 @@ class TabletParsingPipeline:
             lines = path.read_text(encoding="utf-8").splitlines()
             path.write_text("\n".join(restore_numeric_rows(lines, rows)) + "\n", encoding="utf-8")
 
+    def require_one_tf_version(self) -> None:
+        """Word IDs differ between TF versions, so tables of two versions must not be mixed."""
+        version, out_dir = self.config.source_dir.name, self.config.out_dir
+        if re.fullmatch(r"\d+(\.\d+)+", out_dir.name) and out_dir.name != version:
+            raise ValueError(f"The source is TF {version}, but the output directory is for {out_dir.name}: {out_dir}")
+        for path in sorted(out_dir.glob("KTU *.json")):
+            found = json.loads(path.read_text(encoding="utf-8"))["tfVersion"]
+            if found != version:
+                raise ValueError(f"{path.name} in {out_dir} is for TF {found}, but the source is TF {version}")
+
     def load_existing_tables(self) -> None:
         """Put the published tables in the working files: some steps read the whole corpus."""
         for path in self.config.out_dir.glob("KTU *.json"):
@@ -605,6 +617,7 @@ class TabletParsingPipeline:
     def run(
         self, explicit_names: Optional[Sequence[str]] = None, dry_run: bool = False
     ) -> Dict[str, object]:
+        self.require_one_tf_version()
         targets = self.select_targets(explicit_names=explicit_names)
         bootstrap_targets, preserved_targets = self.partition_targets_for_bootstrap(targets)
         summary: Dict[str, object] = {

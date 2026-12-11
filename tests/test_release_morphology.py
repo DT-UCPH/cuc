@@ -1,5 +1,6 @@
 """Check that published morphology points into the released Text-Fabric corpus."""
 
+from collections import Counter
 import json
 from pathlib import Path
 import subprocess
@@ -13,6 +14,7 @@ from agent.annotations.source import SourceExport, normalized_surface
 
 ROOT = Path(__file__).resolve().parents[1]
 VERSION = '0.4.0'
+ANALYSED_WORDS = {'ugaritic': 27265, 'hurrian': 227, 'unassigned': 165, 'akkadian': 74}
 
 
 def automatic_tables():
@@ -47,16 +49,19 @@ def test_automatic_tables_cover_the_released_tokens(source_export):
 def test_tables_record_the_language_of_every_word_and_analyse_all_alike():
     """A user of the tables decides by the language whether a Ugaritic analysis applies."""
     api = Fabric(locations=str(ROOT / 'tf' / VERSION), silent='deep').load('language type', silent='deep')
-    analysed = set()
+    analysed = Counter()
     for tablet, table in automatic_tables().items():
         for word in (word for line in table['lines'] for word in line['words']):
             token = word['tokenId']
             assert word['language'] == (api.F.language.v(token) or 'unassigned').lower(), (tablet, token)
             assert word['writingSystem'] == 'alphabetic', (tablet, token)
-            assert not any('No Ugaritic analysis' in item['comment'] for item in word['alternatives']), (tablet, token)
+            alternatives = [json.dumps(item) for item in word['alternatives']]
+            assert alternatives and len(set(alternatives)) == len(alternatives), (tablet, token)
+            assert all(item['analysis'] for item in word['alternatives']), (tablet, token)
             if api.F.type.v(token) != 'numeric' and any(item['analysis'] != '?' for item in word['alternatives']):
-                analysed.add(word['language'])
-    assert analysed == {'ugaritic', 'hurrian', 'akkadian', 'unassigned'}
+                analysed[word['language']] += 1
+    # A loss of analyses must be noticed. After a regeneration that changes them, check the diff and update these.
+    assert analysed == ANALYSED_WORDS
 
 
 def test_annotations_point_to_words_in_the_released_text(source_export):

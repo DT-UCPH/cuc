@@ -43,6 +43,30 @@ def test_the_parser_analyses_every_word_and_records_its_language(tmp_path):
         ("bn", "ugaritic", "alphabetic"), ("mlk", "hurrian", "alphabetic"), ("16", "unassigned", "alphabetic")]
 
 
+def pipeline(tmp_path, out_dir):
+    source = tmp_path / "source" / "0.4.0"
+    source.mkdir(parents=True)
+    (source / "KTU 1.53.tsv").write_text("# KTU 1.53 1\n10\tbn\tbn\tbn\n", encoding="utf-8")
+    return TabletParsingPipeline(PipelineConfig(
+        source_dir=source, out_dir=out_dir, dulat_db=tmp_path / "dulat.sqlite",
+        udb_db=tmp_path / "udb.sqlite", refresh_reports=False))
+
+
+def test_tables_are_not_written_to_the_directory_of_another_tf_version(tmp_path):
+    out_dir = tmp_path / "auto_parsing" / "0.2.8"
+    with pytest.raises(ValueError, match="0.4.0.*0.2.8"):
+        pipeline(tmp_path, out_dir).run()
+    assert not out_dir.exists()
+
+
+def test_tables_of_another_tf_version_are_not_read_as_context(tmp_path):
+    out_dir = tmp_path / "out"
+    write_table(out_dir / "KTU 1.1.json", build_table(["# KTU 1.1 1", "1\tb\tb\tb\tprep.\tin\t"], "KTU 1.1", "0.2.8", None))
+    with pytest.raises(ValueError, match="KTU 1.1.json.*0.2.8.*0.4.0"):
+        pipeline(tmp_path, out_dir).run()
+    assert [path.name for path in out_dir.iterdir()] == ["KTU 1.1.json"]
+
+
 @pytest.mark.parametrize("languages, flagged", [(None, {"10", "11"}), ({"11": "hurrian"}, {"10"})])
 def test_the_linter_does_not_judge_other_languages_by_ugaritic_rules(tmp_path, languages, flagged):
     path = tmp_path / "KTU 1.53.json"

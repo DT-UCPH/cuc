@@ -15,7 +15,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_pipeline_uses_integrated_spacy_formula_context_step(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -64,7 +64,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_pipeline_uses_integrated_spacy_offering_context_step(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -90,7 +90,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_pipeline_uses_integrated_spacy_l_context_step(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -112,7 +112,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_pipeline_uses_integrated_spacy_baal_and_ydk_context_steps(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -153,7 +153,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_pipeline_uses_integrated_spacy_k_context_step(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -176,7 +176,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_default_glob_includes_ktu2_family(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -198,7 +198,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_select_targets_missing_only(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -223,7 +223,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_select_targets_explicit(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -246,7 +246,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_run_dry_run_returns_summary(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -271,7 +271,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_partition_targets_for_bootstrap_preserves_existing_outputs(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -298,7 +298,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_run_include_existing_applies_instruction_refinement(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -350,7 +350,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_run_include_existing_runs_refine_targets_for_preserved_outputs(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -406,7 +406,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_refine_targets_passes_direct_attestation_index(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -457,7 +457,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_suffix_payload_collapse_runs_after_known_ambiguities(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -565,7 +565,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_pipeline_includes_attested_split_token_merge_step(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -601,7 +601,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     )
 
     def _numeric_pipeline(self, root: Path) -> TabletParsingPipeline:
-        src = root / "cuc_tablets_tsv"
+        src = root / "cuc_tablets_tsv" / "0.4.0"
         out = root / "out"
         src.mkdir(parents=True)
         out.mkdir(parents=True)

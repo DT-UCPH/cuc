@@ -78,8 +78,14 @@ def format_table(table: dict) -> str:
 
 
 def write_table(path: Path, table: dict) -> None:
+    """Replace the file as a whole, so that an interrupted run cannot leave half a table."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(format_table(table), encoding="utf-8")
+    unfinished = path.with_name(f".{path.name}.tmp")
+    try:
+        unfinished.write_text(format_table(table), encoding="utf-8")
+        unfinished.replace(path)
+    finally:
+        unfinished.unlink(missing_ok=True)
 
 
 def is_checked(language: str, surface: str) -> bool:
