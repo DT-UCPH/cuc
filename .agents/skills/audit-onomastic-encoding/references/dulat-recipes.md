@@ -186,7 +186,7 @@ also the fastest way to spread a defect. Two cases from one session:
   `]t]` — a 2-vs-64 split is a defect, not a convention.
 
 Before citing a row as precedent, check it against the conventions doc or the
-population. `awk -F'\t' '$4 ~ /<pattern>/'` over `reviewed/*.tsv` costs nothing
+population. `grep '"analysis": "[^"]*<pattern>' annotations/*.json` costs nothing
 and tells you whether you are following a rule or an outlier.
 
 ### Clitic tails in POS (fixed — do not re-introduce)
@@ -200,17 +200,6 @@ state/case stripping. That was **348 of 740** reviewed-tree errors — 47%.
 If you touch that normaliser, keep the guarantee that a genuinely wrong head
 still fails once the tail is removed (`vb G suffc. 3 m. sg.` must not validate
 against `n`); `tests/test_linter_pos_normalization.py` asserts this.
-
-### The linter only strips `sign span` inside a directory named `reviewed`
-
-`file_has_reviewed_sign_span_column()` returns `False` unless
-`path.parent.name == "reviewed"`. Reviewed TSVs have 8 columns; automatic output
-has 7. Lint a reviewed file from a scratch directory named anything else and
-every column shifts by one — you get hundreds of bogus "Unknown DULAT token in
-column 4" errors, on the baseline as well as the candidate, so the diff looks
-plausible while being entirely meaningless.
-
-Always create `<tmp>/base/reviewed/` and `<tmp>/cur/reviewed/`.
 
 ### Compare ERROR counts, not totals
 

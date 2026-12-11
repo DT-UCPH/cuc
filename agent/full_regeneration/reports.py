@@ -12,7 +12,7 @@ from typing import Any
 from reviewed_evaluation import (
     EvaluationTargetResolver,
     MorphologyAgreementScorer,
-    MorphologyTsvLoader,
+    MorphologyLoader,
 )
 
 _SCORING_SUMMARY_KEYS = (
@@ -68,7 +68,7 @@ class ScoringReportWriter:
 
     def __init__(self, reports_dir: Path) -> None:
         self.reports_dir = reports_dir
-        self._loader = MorphologyTsvLoader()
+        self._loader = MorphologyLoader()
         self._resolver = EvaluationTargetResolver()
         self._scorer = MorphologyAgreementScorer()
 

@@ -15,6 +15,11 @@ ROOT = Path(__file__).resolve().parents[1]
 VERSION = '0.4.0'
 
 
+def automatic_tables():
+    return {path.stem: json.loads(path.read_text(encoding='utf-8'))
+            for path in sorted((ROOT / 'auto_parsing' / VERSION).iterdir())}
+
+
 @pytest.fixture(scope='module')
 def source_export(tmp_path_factory):
     directory = tmp_path_factory.mktemp('tf-morphology')
@@ -27,41 +32,31 @@ def source_export(tmp_path_factory):
 
 
 def test_automatic_tables_cover_the_released_tokens(source_export):
-    paths = sorted((ROOT / 'auto_parsing' / VERSION).glob('KTU *.tsv'))
-    assert {path.name for path in paths} == {
-        path.name for path in source_export.directory.glob('KTU *.tsv')
-    }
-    for path in paths:
-        source = source_export.tablet(path.stem)
-        seen = set()
-        for line in path.read_text(encoding='utf-8').splitlines():
-            fields = line.split('\t')
-            if fields[0].isdigit():
-                token = int(fields[0])
-                assert token in source.words, (path.name, token)
-                assert normalized_surface(fields[1]) == normalized_surface(source.words[token].surface), (
-                    path.name, token
-                )
-                seen.add(token)
-        assert seen == source.words.keys(), path.name
+    tables = automatic_tables()
+    assert tables.keys() == {path.stem for path in source_export.directory.glob('KTU *.tsv')}
+    for tablet, table in tables.items():
+        assert (table['tablet'], table['tfVersion']) == (tablet, VERSION)
+        source = source_export.tablet(tablet)
+        words = [word for line in table['lines'] for word in line['words']]
+        assert [word['tokenId'] for word in words] == list(source.words), tablet
+        for word in words:
+            assert normalized_surface(word['surface']) == normalized_surface(
+                source.words[word['tokenId']].surface), (tablet, word['tokenId'])
 
 
-def test_words_of_every_language_are_analysed_alike(source_export):
-    """The language is in TF. A user of the tables decides by it whether a Ugaritic analysis applies."""
+def test_tables_record_the_language_of_every_word_and_analyse_all_alike():
+    """A user of the tables decides by the language whether a Ugaritic analysis applies."""
     api = Fabric(locations=str(ROOT / 'tf' / VERSION), silent='deep').load('language type', silent='deep')
-    words, analysed = {}, {}
-    for path in (ROOT / 'auto_parsing' / VERSION).glob('KTU *.tsv'):
-        for line in path.read_text(encoding='utf-8').splitlines():
-            fields = line.split('\t')
-            if not fields[0].isdigit() or api.F.type.v(int(fields[0])) == 'numeric':
-                continue
-            language = api.F.language.v(int(fields[0]))
-            assert 'No Ugaritic analysis' not in fields[6], (path.name, fields[0])
-            words.setdefault(language, set()).add(fields[0])
-            if fields[2] != '?':
-                analysed.setdefault(language, set()).add(fields[0])
-    assert words.keys() == analysed.keys() == {'Ugaritic', 'Hurrian', 'Akkadian', None}
-    assert not (ROOT / 'auto_parsing' / VERSION / 'held_out_words.json').exists()
+    analysed = set()
+    for tablet, table in automatic_tables().items():
+        for word in (word for line in table['lines'] for word in line['words']):
+            token = word['tokenId']
+            assert word['language'] == (api.F.language.v(token) or 'unassigned').lower(), (tablet, token)
+            assert word['writingSystem'] == 'alphabetic', (tablet, token)
+            assert not any('No Ugaritic analysis' in item['comment'] for item in word['alternatives']), (tablet, token)
+            if api.F.type.v(token) != 'numeric' and any(item['analysis'] != '?' for item in word['alternatives']):
+                analysed.add(word['language'])
+    assert analysed == {'ugaritic', 'hurrian', 'akkadian', 'unassigned'}
 
 
 def test_annotations_point_to_words_in_the_released_text(source_export):

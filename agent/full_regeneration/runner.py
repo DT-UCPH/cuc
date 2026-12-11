@@ -96,7 +96,7 @@ class FullRegenerationRunner:
         lint_after = self._load_json(reports_dir / "lint_stats.json")
         scoring_scope = {"files": config.files} if config.files else {}
         scoring = score_writer.generate(
-            reviewed_root=self.paths.repo_root / "reviewed",
+            reviewed_root=self.paths.repo_root / "annotations",
             auto_root=config.out_dir,
             **scoring_scope,
         )

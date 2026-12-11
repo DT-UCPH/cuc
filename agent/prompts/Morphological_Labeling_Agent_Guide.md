@@ -1,10 +1,11 @@
 # Ugaritic Morphological Labeling Guide for LLM Agents
 
-## Expert feedback and final TSVs
+## Expert feedback and final files
 
-Reviewed files have eight fields: ID, surface, sign span, analysis, DULAT, POS,
-gloss, comments. Final automatic files have seven, without sign span. Both use
-one alternative per row. Packed semicolon/comma examples below describe legacy
+Reviewed tablets are `annotations/KTU *.json` and automatic tables are
+`auto_parsing/<TF version>/KTU *.json`. Both give each word its language and
+writing system and list its alternatives separately. The columns below are the
+fields of one alternative. Packed semicolon/comma examples below describe legacy
 pipeline intermediates, not the final file contract. Multiple lexemes within
 one token use spaces between analyses and ` | ` in DULAT, POS and gloss fields;
 commas and semicolons inside one lexical gloss retain their ordinary meanings.

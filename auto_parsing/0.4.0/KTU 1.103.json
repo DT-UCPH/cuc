@@ -1,0 +1,1300 @@
+{"schemaVersion": 1, "tablet": "KTU 1.103", "tfVersion": "0.4.0", "lines": [
+ {"line": "KTU 1.103 1", "words": [
+  {"tokenId": 209223, "surface": "ṯknt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ṯkn(t/t", "dulat": "ṯknt", "pos": "n. f. sg. abs. nom.", "gloss": "appearance", "comment": ""}
+  ]},
+  {"tokenId": 209224, "surface": "ṣin", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ṣin(I)/", "dulat": "ṣỉn (I)", "pos": "n. f. sg. abs. nom.", "gloss": "ewe", "comment": ""}
+  ]},
+  {"tokenId": 209225, "surface": "k", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "k(III)", "dulat": "k (III)", "pos": "Subordinating or completive functor", "gloss": "when", "comment": ""}
+  ]},
+  {"tokenId": 209226, "surface": "tld", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!t!(yld[", "dulat": "/y-l-d/", "pos": "vb G prefc. 3 f. sg.", "gloss": "to give birth (to), bear", "comment": ""},
+   {"analysis": "!t=!(yld[", "dulat": "/y-l-d/", "pos": "vb G prefc. 2 m. sg.", "gloss": "to give birth (to), bear", "comment": ""},
+   {"analysis": "!t==!(yld[", "dulat": "/y-l-d/", "pos": "vb G prefc. 2 f. sg.", "gloss": "to give birth (to), bear", "comment": ""},
+   {"analysis": "!t!(yld[", "dulat": "/y-l-d/", "pos": "vb G prefc. 3 m. du.", "gloss": "to give birth (to), bear", "comment": ""},
+   {"analysis": "!t!(yld[:w", "dulat": "/y-l-d/", "pos": "vb G prefc. 3 m. pl.", "gloss": "to give birth (to), bear", "comment": ""},
+   {"analysis": "!t===!(yld[", "dulat": "/y-l-d/", "pos": "vb G prefc. 2 m. pl.", "gloss": "to give birth (to), bear", "comment": ""}
+  ]},
+  {"tokenId": 209227, "surface": "at", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "a(t(II)/t", "dulat": "ảt (II)", "pos": "n. f. sg. abs. nom.", "gloss": "prodigious", "comment": ""}
+  ]},
+  {"tokenId": 209228, "surface": "abn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ab/+n", "dulat": "ảb", "pos": "n. m. cstr. nom.", "gloss": "father", "comment": ""},
+   {"analysis": "abn/", "dulat": "ảbn", "pos": "n. f. sg. cstr. nom.", "gloss": "1) stone a) k ảbnm l tỉggn like stones which do /do not/ murmur", "comment": ""},
+   {"analysis": "abn/", "dulat": "ảbn", "pos": "n. f. sg. abs. nom.", "gloss": "1) stone a) k ảbnm l tỉggn like stones which do /do not/ murmur", "comment": ""}
+  ]},
+  {"tokenId": 209229, "surface": "madtn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mad(t(I)/t+n", "dulat": "mảdt (I)", "pos": "n. f. sg. cstr. nom.", "gloss": "great quantity", "comment": ""}
+  ]},
+  {"tokenId": 209230, "surface": "tqln", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!t!ql[n", "dulat": "/q-l/", "pos": "vb G prefc.", "gloss": "to fall (down)", "comment": ""}
+  ]},
+  {"tokenId": 209231, "surface": "b", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209232, "surface": "ḥwt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥw(t/t", "dulat": "ḥwt", "pos": "n. f. sg. abs. gen.", "gloss": "1) country", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 2", "words": [
+  {"tokenId": 209233, "surface": "ˤlh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ˤl(I)+h", "dulat": "ʕl (I)", "pos": "prep.", "gloss": "upon", "comment": ""}
+  ]},
+  {"tokenId": 209234, "surface": "nḥš", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "nḥš/", "dulat": "nḥš", "pos": "n. m. sg. abs. nom.", "gloss": "serpent", "comment": ""}
+  ]},
+  {"tokenId": 209235, "surface": "yaṯr", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!(ʔ&aṯr[", "dulat": "/ʔ-ṯ-r/", "pos": "vb G prefc. 3 m. sg.", "gloss": "to go, follow", "comment": ""},
+   {"analysis": "!y!(ʔ&aṯr[:d", "dulat": "/ʔ-ṯ-r/", "pos": "vb D prefc. 3 m. sg.", "gloss": "force to follow, to transmit", "comment": ""}
+  ]},
+  {"tokenId": 209236, "surface": "yld", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!!yld[/", "dulat": "/y-l-d/", "pos": "vb G inf.", "gloss": "to give birth (to)", "comment": ""},
+   {"analysis": "(]n]yld[", "dulat": "/y-l-d/", "pos": "vb N suffc. 3 m. sg.", "gloss": "to give birth (to)", "comment": ""},
+   {"analysis": "(]n]yld[:w", "dulat": "/y-l-d/", "pos": "vb N suffc. 3 m. pl.", "gloss": "to give birth (to)", "comment": ""},
+   {"analysis": "yld/", "dulat": "yld", "pos": "n. m. pl. cstr. nom.", "gloss": "2) (animal) young", "comment": ""},
+   {"analysis": "yld/", "dulat": "yld", "pos": "n. m. sg. abs. nom.", "gloss": "2) (animal) young", "comment": ""}
+  ]},
+  {"tokenId": 209237, "surface": "bhmth", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "bhm(t/t+h", "dulat": "bhmt", "pos": "n. f. sg. cstr. nom.", "gloss": "cattle", "comment": ""}
+  ]},
+  {"tokenId": 209238, "surface": "tˤṭpn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!t!ˤṭp[n", "dulat": "/ʕ-ṭ-p/", "pos": "vb prefc.", "gloss": "1) to be weak", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 3", "words": [
+  {"tokenId": 209239, "surface": "gm", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "gm(II)", "dulat": "gm (II)", "pos": "adv.", "gloss": "also", "comment": ""}
+  ]},
+  {"tokenId": 209240, "surface": "ššxx", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT: NOT FOUND"}
+  ]},
+  {"tokenId": 209241, "surface": "rġbn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "rġbn/", "dulat": "rġbn", "pos": "n. m. sg. abs. nom.", "gloss": "hunger", "comment": ""}
+  ]},
+  {"tokenId": 209242, "surface": "ykn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!kn[", "dulat": "/k-n/", "pos": "vb G prefc. 3 m. sg.", "gloss": "to be (stable)", "comment": ""}
+  ]},
+  {"tokenId": 209243, "surface": "b", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209244, "surface": "ḥwt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥw(t/t", "dulat": "ḥwt", "pos": "n. f. sg. abs. gen.", "gloss": "country", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 4", "words": [
+  {"tokenId": 209245, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209246, "surface": "in", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "in/", "dulat": "ỉn", "pos": "n. m. sg. abs. nom.", "gloss": "lack of", "comment": ""}
+  ]},
+  {"tokenId": 209247, "surface": "xxxxxx", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+  ]},
+  {"tokenId": 209248, "surface": "ḥwtn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥwt/~n", "dulat": "ḥwt", "pos": "n. f. abs. nom.", "gloss": "1) country", "comment": ""}
+  ]},
+  {"tokenId": 209249, "surface": "tḫlq", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "&tḫlq[:d:pass", "dulat": "/ḫ-l-q/", "pos": "vb Dpass suffc.", "gloss": "to be destroyed, devastated", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 5", "words": [
+  {"tokenId": 209250, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209251, "surface": "qrbh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "qrb[+h", "dulat": "/q-r-b/", "pos": "vb G suffc.", "gloss": "to approach", "comment": ""},
+   {"analysis": "qrb/+h", "dulat": "qrb", "pos": "n. m. cstr. nom.", "gloss": "inside", "comment": ""}
+  ]},
+  {"tokenId": 209252, "surface": "ptḥ", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ptḥ[", "dulat": "/p-t-ḥ/", "pos": "vb G suffc. 3 m. sg.", "gloss": "to open", "comment": ""},
+   {"analysis": "ptḥ[", "dulat": "/p-t-ḥ/", "pos": "vb G impv. 2", "gloss": "to open", "comment": ""},
+   {"analysis": "ptḥ/", "dulat": "ptḥ", "pos": "n. m. sg. abs. nom.", "gloss": "entrance", "comment": ""}
+  ]},
+  {"tokenId": 209253, "surface": "rġbn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "rġbn/", "dulat": "rġbn", "pos": "n. m. sg. abs. nom.", "gloss": "hunger", "comment": ""}
+  ]},
+  {"tokenId": 209254, "surface": "ykn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!kn[", "dulat": "/k-n/", "pos": "vb G prefc. 3 m. sg.", "gloss": "to be (stable), have", "comment": ""}
+  ]},
+  {"tokenId": 209255, "surface": "b", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209256, "surface": "ḥwt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥw(t/t", "dulat": "ḥwt", "pos": "n. f. sg. abs. gen.", "gloss": "1) country", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 6", "words": [
+  {"tokenId": 209257, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209258, "surface": "in", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "in/", "dulat": "ỉn", "pos": "n. m. sg. abs. nom.", "gloss": "lack of", "comment": ""}
+  ]},
+  {"tokenId": 209259, "surface": "bh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b+h", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209260, "surface": "ap", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ap(I)", "dulat": "ảp (I)", "pos": "adv./conj.", "gloss": "also", "comment": ""},
+   {"analysis": "ap(II)/", "dulat": "ảp (II)", "pos": "n. m.", "gloss": "nose", "comment": ""}
+  ]},
+  {"tokenId": 209261, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209262, "surface": "ḫr", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḫr(I)/", "dulat": "ḫr (I)", "pos": "n. m. sg. abs. nom.", "gloss": "cave", "comment": ""}
+  ]},
+  {"tokenId": 209263, "surface": "apm", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ap(I)~m", "dulat": "ảp (I)", "pos": "adv./conj.", "gloss": "also", "comment": ""},
+   {"analysis": "ap(II)/~m", "dulat": "ảp (II)", "pos": "n. m. abs. nom.", "gloss": "1) nose", "comment": ""}
+  ]},
+  {"tokenId": 209264, "surface": "ḥwtn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥwt/~n", "dulat": "ḥwt", "pos": "n. f. abs. nom.", "gloss": "country", "comment": ""}
+  ]},
+  {"tokenId": 209265, "surface": "tḫlq", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!t!ḫlq[", "dulat": "/ḫ-l-q/", "pos": "vb G prefc. 3 f. sg.", "gloss": "to perish, to be lost", "comment": ""},
+   {"analysis": "!t=!ḫlq[", "dulat": "/ḫ-l-q/", "pos": "vb G prefc. 2 m. sg.", "gloss": "to perish, to be lost", "comment": ""},
+   {"analysis": "!t==!ḫlq[", "dulat": "/ḫ-l-q/", "pos": "vb G prefc. 2 f. sg.", "gloss": "to perish, to be lost", "comment": ""},
+   {"analysis": "!t!ḫlq[", "dulat": "/ḫ-l-q/", "pos": "vb G prefc. 3 m. du.", "gloss": "to perish, to be lost", "comment": ""},
+   {"analysis": "!t!ḫlq[:w", "dulat": "/ḫ-l-q/", "pos": "vb G prefc. 3 m. pl.", "gloss": "to perish, to be lost", "comment": ""},
+   {"analysis": "!t===!ḫlq[", "dulat": "/ḫ-l-q/", "pos": "vb G prefc. 2 m. pl.", "gloss": "to perish, to be lost", "comment": ""},
+   {"analysis": "&tḫlq[:d:pass", "dulat": "/ḫ-l-q/", "pos": "vb Dpass suffc.", "gloss": "to be destroyed, devastated", "comment": ""}
+  ]},
+  {"tokenId": 209266, "surface": "mṯn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mṯn/", "dulat": "mṯn", "pos": "n. m. sg. cstr. nom.", "gloss": "repetition", "comment": ""},
+   {"analysis": "mṯn/", "dulat": "mṯn", "pos": "n. m. sg. abs. nom.", "gloss": "repetition", "comment": ""}
+  ]},
+  {"tokenId": 209267, "surface": "rgm", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "rgm[", "dulat": "/r-g-m/", "pos": "vb G suffc. 3 m. sg.", "gloss": "to say", "comment": ""},
+   {"analysis": "rgm[", "dulat": "/r-g-m/", "pos": "vb G impv. 2", "gloss": "to say", "comment": ""},
+   {"analysis": "!!rgm[/", "dulat": "/r-g-m/", "pos": "vb G inf.", "gloss": "to say", "comment": ""},
+   {"analysis": "rgm/", "dulat": "rgm", "pos": "n. m. sg. abs. nom.", "gloss": "word", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 7", "words": [
+  {"tokenId": 209268, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209269, "surface": "in", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "in/", "dulat": "ỉn", "pos": "n. m. sg. abs. nom.", "gloss": "lack of", "comment": ""}
+  ]},
+  {"tokenId": 209270, "surface": "xxxx", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+  ]},
+  {"tokenId": 209271, "surface": "mlkn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mlk(I)&n/", "dulat": "mlk (I)", "pos": "n. m. sg. abs. nom.", "gloss": "2) qualifier in the genitive functioning as an adjective a) in gen.", "comment": ""}
+  ]},
+  {"tokenId": 209272, "surface": "yiḫd", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!(ʔ&iḫd[", "dulat": "/ʔ-ḫ-d(/ḏ)/", "pos": "vb G prefc. 3 m. sg.", "gloss": "to collect, to take (back), grasp, seize, hold", "comment": ""}
+  ]},
+  {"tokenId": 209273, "surface": "ḥwt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥw(t/t", "dulat": "ḥwt", "pos": "n. f. sg. abs. nom.", "gloss": "1) country", "comment": ""}
+  ]},
+  {"tokenId": 209274, "surface": "ibh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ib(I)/+h", "dulat": "ỉb (I)", "pos": "n. m. cstr. nom.", "gloss": "enemy", "comment": ""}
+  ]},
+  {"tokenId": 209275, "surface": "mrḥy", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mrḥ/y", "dulat": "mrḥ", "pos": "n. f. pl. cstr. nom.", "gloss": "lance", "comment": ""}
+  ]},
+  {"tokenId": 209276, "surface": "mlk", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mlk(I)/", "dulat": "mlk (I)", "pos": "n. m. sg. abs. nom.", "gloss": "2) qualifier in the genitive functioning as an adjective a) in gen.", "comment": ""}
+  ]},
+  {"tokenId": 209277, "surface": "tdlln", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!t!dll[n:d", "dulat": "/d-l-l/", "pos": "vb D prefc.", "gloss": "to oppress, subdue, subjugate", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 8", "words": [
+  {"tokenId": 209278, "surface": "ˤnh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ˤn(I)/+h", "dulat": "ʕn (I)", "pos": "n. f. cstr. nom.", "gloss": "eye", "comment": ""}
+  ]},
+  {"tokenId": 209279, "surface": "mxxxxxxxmḫt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT: NOT FOUND"}
+  ]},
+  {"tokenId": 209280, "surface": "bhmt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "bhm(t/t", "dulat": "bhmt", "pos": "n. f. sg. abs. nom.", "gloss": "cattle", "comment": ""}
+  ]},
+  {"tokenId": 209281, "surface": "ḥwt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥw(t/t", "dulat": "ḥwt", "pos": "n. f. sg. abs. nom.", "gloss": "country", "comment": ""}
+  ]},
+  {"tokenId": 209282, "surface": "tḫlq", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!t!ḫlq[", "dulat": "/ḫ-l-q/", "pos": "vb G prefc. 3 f. sg.", "gloss": "to perish, to be lost", "comment": ""},
+   {"analysis": "!t=!ḫlq[", "dulat": "/ḫ-l-q/", "pos": "vb G prefc. 2 m. sg.", "gloss": "to perish, to be lost", "comment": ""},
+   {"analysis": "!t==!ḫlq[", "dulat": "/ḫ-l-q/", "pos": "vb G prefc. 2 f. sg.", "gloss": "to perish, to be lost", "comment": ""},
+   {"analysis": "!t!ḫlq[", "dulat": "/ḫ-l-q/", "pos": "vb G prefc. 3 m. du.", "gloss": "to perish, to be lost", "comment": ""},
+   {"analysis": "!t!ḫlq[:w", "dulat": "/ḫ-l-q/", "pos": "vb G prefc. 3 m. pl.", "gloss": "to perish, to be lost", "comment": ""},
+   {"analysis": "!t===!ḫlq[", "dulat": "/ḫ-l-q/", "pos": "vb G prefc. 2 m. pl.", "gloss": "to perish, to be lost", "comment": ""},
+   {"analysis": "&tḫlq[:d:pass", "dulat": "/ḫ-l-q/", "pos": "vb Dpass suffc.", "gloss": "to be destroyed, devastated", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 9", "words": [
+  {"tokenId": 209283, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209284, "surface": "in", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "in/", "dulat": "ỉn", "pos": "n. m. sg. abs. nom.", "gloss": "lack of", "comment": ""}
+  ]},
+  {"tokenId": 209285, "surface": "šq", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "šq/", "dulat": "šq", "pos": "n. m. sg. abs. nom.", "gloss": "thigh", "comment": ""}
+  ]},
+  {"tokenId": 209286, "surface": "šmal", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "šmal/", "dulat": "šmảl", "pos": "adj. m. sg. abs. nom.", "gloss": "1) left", "comment": ""}
+  ]},
+  {"tokenId": 209287, "surface": "bh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b+h", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209288, "surface": "mlkn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mlk(I)&n/", "dulat": "mlk (I)", "pos": "n. m. sg. abs. nom.", "gloss": "king", "comment": ""}
+  ]},
+  {"tokenId": 209289, "surface": "y", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "~y", "dulat": "-y (II)", "pos": "prep. functor", "gloss": "indeed", "comment": ""},
+   {"analysis": "y", "dulat": "y", "pos": "prep. functor", "gloss": "oh!", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 10", "words": [
+  {"tokenId": 209290, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209291, "surface": "in", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "in/", "dulat": "ỉn", "pos": "n. m. sg. abs. nom.", "gloss": "lack of", "comment": ""}
+  ]},
+  {"tokenId": 209292, "surface": "qṣr", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "qṣr(II)/", "dulat": "qṣr (II)", "pos": "n. m. sg. abs. nom.", "gloss": "anklebone", "comment": ""}
+  ]},
+  {"tokenId": 209293, "surface": "šmal", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "šmal/", "dulat": "šmảl", "pos": "adj. m. sg. abs. nom.", "gloss": "1) left", "comment": ""}
+  ]},
+  {"tokenId": 209294, "surface": "mlkn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mlk(I)&n/", "dulat": "mlk (I)", "pos": "n. m. sg. abs. nom.", "gloss": "king", "comment": ""}
+  ]},
+  {"tokenId": 209295, "surface": "xxxx", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+  ]},
+  {"tokenId": 209296, "surface": "ḥwt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥw(t/t", "dulat": "ḥwt", "pos": "n. f. sg. abs. nom.", "gloss": "country", "comment": ""}
+  ]},
+  {"tokenId": 209297, "surface": "ibh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ib(I)/+h", "dulat": "ỉb (I)", "pos": "n. m. cstr. nom.", "gloss": "enemy", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 11", "words": [
+  {"tokenId": 209298, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209299, "surface": "qrn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "qrn/", "dulat": "qrn", "pos": "n. f. sg. cstr. nom.", "gloss": "3) excrescence", "comment": ""},
+   {"analysis": "qrn/", "dulat": "qrn", "pos": "n. f. sg. abs. nom.", "gloss": "3) excrescence", "comment": ""}
+  ]},
+  {"tokenId": 209300, "surface": "šir", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "šir(I)/", "dulat": "šỉr (I)", "pos": "n. m. sg. abs. nom.", "gloss": "flesh", "comment": ""}
+  ]},
+  {"tokenId": 209301, "surface": "b", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209302, "surface": "pith", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "pi(t/t+h", "dulat": "pỉt", "pos": "n. m. sg. cstr. gen.", "gloss": "1) temple", "comment": ""}
+  ]},
+  {"tokenId": 209303, "surface": "šmal", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "šmal/", "dulat": "šmảl", "pos": "adj. m. sg. abs. nom.", "gloss": "1) left", "comment": ""}
+  ]},
+  {"tokenId": 209304, "surface": "mlkn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mlk(I)&n/", "dulat": "mlk (I)", "pos": "n. m. sg. abs. nom.", "gloss": "king", "comment": ""}
+  ]},
+  {"tokenId": 209305, "surface": "xxxx", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+  ]},
+  {"tokenId": 209306, "surface": "ḥwt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥw(t/t", "dulat": "ḥwt", "pos": "n. f. sg. abs. nom.", "gloss": "country", "comment": ""}
+  ]},
+  {"tokenId": 209307, "surface": "ibh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ib(I)/+h", "dulat": "ỉb (I)", "pos": "n. m. cstr. nom.", "gloss": "enemy", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 12", "words": [
+  {"tokenId": 209308, "surface": "ṭḥl", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ṭḥl/", "dulat": "ṭḥl", "pos": "n. m. sg. abs. nom.", "gloss": "spleen", "comment": ""}
+  ]},
+  {"tokenId": 209309, "surface": "in", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "in/", "dulat": "ỉn", "pos": "n. m. sg. abs. nom.", "gloss": "lack of", "comment": ""}
+  ]},
+  {"tokenId": 209310, "surface": "bh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b+h", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209311, "surface": "rġbn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "rġbn/", "dulat": "rġbn", "pos": "n. m. sg. abs. nom.", "gloss": "hunger", "comment": ""}
+  ]},
+  {"tokenId": 209312, "surface": "ykn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!kn[", "dulat": "/k-n/", "pos": "vb G prefc. 3 m. sg.", "gloss": "to be (stable)", "comment": ""}
+  ]},
+  {"tokenId": 209313, "surface": "b", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209314, "surface": "ḥwt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥw(t/t", "dulat": "ḥwt", "pos": "n. f. sg. abs. gen.", "gloss": "country", "comment": ""}
+  ]},
+  {"tokenId": 209315, "surface": "xxxṯn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT: NOT FOUND"}
+  ]},
+  {"tokenId": 209316, "surface": "ykn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!kn[", "dulat": "/k-n/", "pos": "vb G prefc. 3 m. sg.", "gloss": "to be (stable)", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 13", "words": [
+  {"tokenId": 209317, "surface": "mlkn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mlk(I)&n/", "dulat": "mlk (I)", "pos": "n. m. sg. abs. nom.", "gloss": "1) king a) human sovereign in gen", "comment": ""}
+  ]},
+  {"tokenId": 209318, "surface": "l", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "l(II)", "dulat": "l (II)", "pos": "adv.", "gloss": "no", "comment": ""}
+  ]},
+  {"tokenId": 209319, "surface": "ypq", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!pq[", "dulat": "/p-q/", "pos": "vb G prefc. 3 m. sg.", "gloss": "to obtain, acquire", "comment": ""}
+  ]},
+  {"tokenId": 209320, "surface": "špḥ", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "špḥ/", "dulat": "špḥ", "pos": "n. m. abs. nom.", "gloss": "family", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 14", "words": [
+  {"tokenId": 209321, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209322, "surface": "in", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "in/", "dulat": "ỉn", "pos": "n. m. sg. abs. nom.", "gloss": "lack of", "comment": ""}
+  ]},
+  {"tokenId": 209323, "surface": "uškm", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ušk/m", "dulat": "ủšk", "pos": "n. m. pl. abs. nom.", "gloss": "testicle", "comment": ""}
+  ]},
+  {"tokenId": 209324, "surface": "bh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b+h", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209325, "surface": "ḏrˤ", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḏrˤ/", "dulat": "d/ḏrʕ", "pos": "n. m. sg. abs. nom.", "gloss": "seed", "comment": ""}
+  ]},
+  {"tokenId": 209326, "surface": "ḥwt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥw(t/t", "dulat": "ḥwt", "pos": "n. f. sg. abs. nom.", "gloss": "country", "comment": ""}
+  ]},
+  {"tokenId": 209327, "surface": "hyt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "hy&t", "dulat": "hy", "pos": "pers. pn.", "gloss": "she", "comment": ""}
+  ]},
+  {"tokenId": 209328, "surface": "yḥsl", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!(]n]ḥsl[", "dulat": "/ḥ-s-l/", "pos": "vb N prefc. 3 m. sg.", "gloss": "to be destroyed", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 15", "words": [
+  {"tokenId": 209329, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209330, "surface": "in", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "in/", "dulat": "ỉn", "pos": "n. m. sg. abs. nom.", "gloss": "lack of", "comment": ""}
+  ]},
+  {"tokenId": 209331, "surface": "krˤ", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "krˤ", "dulat": "krʕ", "pos": "", "gloss": "knuckle", "comment": ""}
+  ]},
+  {"tokenId": 209332, "surface": "ydh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "yd(I)/+h", "dulat": "yd (I)", "pos": "n. f. cstr. nom.", "gloss": "1) hand b) for parts of the body", "comment": ""}
+  ]},
+  {"tokenId": 209333, "surface": "šmal", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "šmal/", "dulat": "šmảl", "pos": "adj. m. sg. abs. nom.", "gloss": "1) left", "comment": ""}
+  ]},
+  {"tokenId": 209334, "surface": "mlkn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mlk(I)&n/", "dulat": "mlk (I)", "pos": "n. m. sg. abs. nom.", "gloss": "king", "comment": ""}
+  ]},
+  {"tokenId": 209335, "surface": "yḫlq", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!ḫlq[:d", "dulat": "/ḫ-l-q/", "pos": "vb D prefc. 3 m. sg.", "gloss": "to destroy", "comment": ""},
+   {"analysis": "&yḫlq[:d:pass", "dulat": "/ḫ-l-q/", "pos": "vb Dpass suffc.", "gloss": "to be destroyed, devastated", "comment": ""}
+  ]},
+  {"tokenId": 209336, "surface": "bhmt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "bhm(t/t", "dulat": "bhmt", "pos": "n. f. sg. abs. nom.", "gloss": "cattle", "comment": ""}
+  ]},
+  {"tokenId": 209337, "surface": "ibh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ib(I)/+h", "dulat": "ỉb (I)", "pos": "n. m. cstr. nom.", "gloss": "enemy", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 16", "words": [
+  {"tokenId": 209338, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209339, "surface": "in", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "in/", "dulat": "ỉn", "pos": "n. m. sg. abs. nom.", "gloss": "lack of", "comment": ""}
+  ]},
+  {"tokenId": 209340, "surface": "x", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+  ]},
+  {"tokenId": 209341, "surface": "ibn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ib(I)/+n", "dulat": "ỉb (I)", "pos": "n. m. cstr. nom.", "gloss": "enemy", "comment": ""}
+  ]},
+  {"tokenId": 209342, "surface": "yḫlq", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!ḫlq[:d", "dulat": "/ḫ-l-q/", "pos": "vb D prefc. 3 m. sg.", "gloss": "to destroy", "comment": ""}
+  ]},
+  {"tokenId": 209343, "surface": "bhmt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "bhm(t/t", "dulat": "bhmt", "pos": "n. f. sg. abs. nom.", "gloss": "cattle", "comment": ""}
+  ]},
+  {"tokenId": 209344, "surface": "ḥwt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥw(t/t", "dulat": "ḥwt", "pos": "n. f. sg. abs. nom.", "gloss": "1) country", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 17", "words": [
+  {"tokenId": 209345, "surface": "ḥ", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥ/", "dulat": "ḥ", "pos": "n. m. abs. nom.", "gloss": "life", "comment": ""}
+  ]},
+  {"tokenId": 209346, "surface": "ṯnn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ṯnn(I)/", "dulat": "ṯnn (I)", "pos": "n. m. sg. abs. nom.", "gloss": "archer", "comment": ""},
+   {"analysis": "ṯn(II)&n/", "dulat": "ṯn (II)", "pos": "num./adj.", "gloss": "second", "comment": ""}
+  ]},
+  {"tokenId": 209347, "surface": "ˤz", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ˤz[", "dulat": "/ʕ-z(-z)/", "pos": "vb G suffc. 3 m. sg.", "gloss": "to be strong", "comment": ""},
+   {"analysis": "ˤz(II)/", "dulat": "ʕz (II)", "pos": "n. m. sg. abs. nom.", "gloss": "caprine animal", "comment": ""},
+   {"analysis": "ˤz(III)/", "dulat": "ʕz (III)", "pos": "adj. m. sg. abs. nom.", "gloss": "1) strong", "comment": ""},
+   {"analysis": "ˤz(I)/", "dulat": "ʕz (I)", "pos": "n. m. sg. abs. nom.", "gloss": "strength", "comment": ""}
+  ]},
+  {"tokenId": 209348, "surface": "yuḫd", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!(ʔ&uḫd[", "dulat": "/ʔ-ḫ-d(/ḏ)/", "pos": "vb G prefc. 3 m. sg.", "gloss": "to collect, to take (back), grasp, seize, hold", "comment": ""}
+  ]},
+  {"tokenId": 209349, "surface": "ib", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ib(I)/", "dulat": "ỉb (I)", "pos": "n. m. sg. cstr. nom.", "gloss": "enemy", "comment": ""},
+   {"analysis": "ib(I)/", "dulat": "ỉb (I)", "pos": "n. m. sg. abs. nom.", "gloss": "enemy", "comment": ""},
+   {"analysis": "ib(II)/", "dulat": "ỉb (II)", "pos": "n. m. cstr. nom.", "gloss": "fruit", "comment": ""},
+   {"analysis": "ib(II)/", "dulat": "ỉb (II)", "pos": "n. m. sg. abs. nom.", "gloss": "fruit", "comment": ""}
+  ]},
+  {"tokenId": 209350, "surface": "mlk", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mlk(I)/", "dulat": "mlk (I)", "pos": "n. m. sg. abs. nom.", "gloss": "1) king a) human sovereign in gen", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 18", "words": [
+  {"tokenId": 209351, "surface": "", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+  ]},
+  {"tokenId": 209352, "surface": "ibn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ib(I)/+n", "dulat": "ỉb (I)", "pos": "n. m. cstr. nom.", "gloss": "enemy", "comment": ""}
+  ]},
+  {"tokenId": 209353, "surface": "yḫlq", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!ḫlq[:d", "dulat": "/ḫ-l-q/", "pos": "vb D prefc. 3 m. sg.", "gloss": "to destroy", "comment": ""},
+   {"analysis": "&yḫlq[:d:pass", "dulat": "/ḫ-l-q/", "pos": "vb Dpass suffc.", "gloss": "to be destroyed, devastated", "comment": ""}
+  ]},
+  {"tokenId": 209354, "surface": "mṯn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mṯn/", "dulat": "mṯn", "pos": "n. m. sg. cstr. nom.", "gloss": "repetition", "comment": ""},
+   {"analysis": "mṯn/", "dulat": "mṯn", "pos": "n. m. sg. abs. nom.", "gloss": "repetition", "comment": ""}
+  ]},
+  {"tokenId": 209355, "surface": "rgm", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "rgm[", "dulat": "/r-g-m/", "pos": "vb G suffc. 3 m. sg.", "gloss": "to say", "comment": ""},
+   {"analysis": "rgm[", "dulat": "/r-g-m/", "pos": "vb G impv. 2", "gloss": "to say", "comment": ""},
+   {"analysis": "!!rgm[/", "dulat": "/r-g-m/", "pos": "vb G inf.", "gloss": "to say", "comment": ""},
+   {"analysis": "rgm/", "dulat": "rgm", "pos": "n. m. sg. abs. nom.", "gloss": "2) matter", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 19", "words": [
+  {"tokenId": 209356, "surface": "rġb", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!!rġb[/", "dulat": "/r-ġ-b/", "pos": "vb G inf.", "gloss": "to be hungry", "comment": ""}
+  ]},
+  {"tokenId": 209357, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209358, "surface": "tp", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "tp(II)/", "dulat": "tp (II)", "pos": "n. m. sg. abs. nom.", "gloss": "aspect", "comment": ""},
+   {"analysis": "tp(I)/", "dulat": "tp (I)", "pos": "n. m. sg. abs. nom.", "gloss": "drum", "comment": ""}
+  ]},
+  {"tokenId": 209359, "surface": "mṣqt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mṣq(t/t", "dulat": "mṣqt", "pos": "n. f. sg. abs. nom.", "gloss": "difficult situation", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 20", "words": [
+  {"tokenId": 209360, "surface": "tˤzzn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT: NOT FOUND"}
+  ]}
+ ]},
+ {"line": "KTU 1.103 21", "words": [
+  {"tokenId": 209361, "surface": "", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+  ]},
+  {"tokenId": 209362, "surface": "txxrn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT: NOT FOUND"}
+  ]}
+ ]},
+ {"line": "KTU 1.103 22", "words": [
+  {"tokenId": 209363, "surface": "", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+  ]},
+  {"tokenId": 209364, "surface": "ibh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ib(I)/+h", "dulat": "ỉb (I)", "pos": "n. m. cstr. nom.", "gloss": "enemy", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 23", "words": [
+  {"tokenId": 209365, "surface": "", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+  ]},
+  {"tokenId": 209366, "surface": "tpšlt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "tpšl(t/t", "dulat": "tpšlt", "pos": "n. f. sg. cstr. nom.", "gloss": "oppression", "comment": ""}
+  ]},
+  {"tokenId": 209367, "surface": "", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 24", "words": [
+  {"tokenId": 209368, "surface": "xxxxxx", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+  ]},
+  {"tokenId": 209369, "surface": "l", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "l(I)", "dulat": "l (I)", "pos": "prep.", "gloss": "to", "comment": ""}
+  ]},
+  {"tokenId": 209370, "surface": "", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 25", "words": [
+  {"tokenId": 209371, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209372, "surface": "qrn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "qrn/", "dulat": "qrn", "pos": "n. f. sg. cstr. nom.", "gloss": "horn", "comment": ""},
+   {"analysis": "qrn/", "dulat": "qrn", "pos": "n. f. sg. abs. nom.", "gloss": "horn", "comment": ""}
+  ]},
+  {"tokenId": 209373, "surface": "šir", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "šir(I)/", "dulat": "šỉr (I)", "pos": "n. m. sg. abs. nom.", "gloss": "flesh", "comment": ""}
+  ]},
+  {"tokenId": 209374, "surface": "l", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "l(I)", "dulat": "l (I)", "pos": "prep.", "gloss": "to", "comment": ""},
+   {"analysis": "l(II)", "dulat": "l (II)", "pos": "adv.", "gloss": "no", "comment": ""},
+   {"analysis": "l(III)", "dulat": "l (III)", "pos": "functor", "gloss": "certainly", "comment": ""}
+  ]},
+  {"tokenId": 209375, "surface": "kr", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "kr[", "dulat": "/k-r/", "pos": "vb suffc. 3 m. sg.", "gloss": "to be hot", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 26", "words": [
+  {"tokenId": 209376, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209377, "surface": "in", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "in/", "dulat": "ỉn", "pos": "n. m. sg. abs. nom.", "gloss": "2) he / she / it does not have", "comment": ""}
+  ]},
+  {"tokenId": 209378, "surface": "šq", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "šq/", "dulat": "šq", "pos": "n. m. sg. abs. nom.", "gloss": "thigh", "comment": ""}
+  ]},
+  {"tokenId": 209379, "surface": "ymn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ymn(I)/", "dulat": "ymn (I)", "pos": "n. m. sg. abs. nom.", "gloss": "1) right (side) b) said of other parts of the body", "comment": ""}
+  ]},
+  {"tokenId": 209380, "surface": "bh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b+h", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 27", "words": [
+  {"tokenId": 209381, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209382, "surface": "in", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "in/", "dulat": "ỉn", "pos": "n. m. sg. abs. nom.", "gloss": "lack of", "comment": ""}
+  ]},
+  {"tokenId": 209383, "surface": "ḫrṣp", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT candidates (no reconstructable encoding): ḫrṣ/ẓp - ankle"}
+  ]},
+  {"tokenId": 209384, "surface": "b", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209385, "surface": "krˤ", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "krˤ", "dulat": "krʕ", "pos": "", "gloss": "knuckle", "comment": ""}
+  ]},
+  {"tokenId": 209386, "surface": "ydh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "yd(I)/+h", "dulat": "yd (I)", "pos": "n. f. cstr. nom.", "gloss": "hand", "comment": ""}
+  ]},
+  {"tokenId": 209387, "surface": "", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 28", "words": [
+  {"tokenId": 209388, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209389, "surface": "in", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "in/", "dulat": "ỉn", "pos": "n. m. sg. abs. nom.", "gloss": "lack of", "comment": ""}
+  ]},
+  {"tokenId": 209390, "surface": "krˤ", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "krˤ", "dulat": "krʕ", "pos": "", "gloss": "knuckle", "comment": ""}
+  ]},
+  {"tokenId": 209391, "surface": "ydh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "yd(I)/+h", "dulat": "yd (I)", "pos": "n. f. cstr. nom.", "gloss": "1) hand b) for parts of the body", "comment": ""}
+  ]},
+  {"tokenId": 209392, "surface": "ymn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ymn(I)/", "dulat": "ymn (I)", "pos": "n. m. sg. abs. nom.", "gloss": "right (side)", "comment": ""}
+  ]},
+  {"tokenId": 209393, "surface": "mlkn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mlk(I)&n/", "dulat": "mlk (I)", "pos": "n. m. sg. abs. nom.", "gloss": "king", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 29", "words": [
+  {"tokenId": 209394, "surface": "l", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "l(I)", "dulat": "l (I)", "pos": "prep.", "gloss": "to", "comment": ""},
+   {"analysis": "l(II)", "dulat": "l (II)", "pos": "adv.", "gloss": "no", "comment": ""},
+   {"analysis": "l(III)", "dulat": "l (III)", "pos": "functor", "gloss": "certainly", "comment": ""}
+  ]},
+  {"tokenId": 209395, "surface": "ypq", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!pq[", "dulat": "/p-q/", "pos": "vb G prefc. 3 m. sg.", "gloss": "to obtain", "comment": ""},
+   {"analysis": "ypq[", "dulat": "/y-p-q/", "pos": "vb G suffc. 3 m. sg.", "gloss": "to get", "comment": ""}
+  ]},
+  {"tokenId": 209396, "surface": "špḥ", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "špḥ/", "dulat": "špḥ", "pos": "n. m. abs. nom.", "gloss": "family", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 30", "words": [
+  {"tokenId": 209397, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209398, "surface": "in", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "in/", "dulat": "ỉn", "pos": "n. m. sg. abs. nom.", "gloss": "lack of", "comment": ""}
+  ]},
+  {"tokenId": 209399, "surface": "ḫr", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḫr(I)/", "dulat": "ḫr (I)", "pos": "n. m. sg. abs. nom.", "gloss": "cave", "comment": ""},
+   {"analysis": "ḫr[", "dulat": "/ḫ-r(-r)/", "pos": "vb G suffc. 3 m. sg.", "gloss": "to have spasms (of diarrhoea)", "comment": ""},
+   {"analysis": "ḫr[/", "dulat": "/ḫ-r(-r)/", "pos": "vb G ptcpl. m. sg. abs. nom.", "gloss": "to have spasms (of diarrhoea)", "comment": ""}
+  ]},
+  {"tokenId": 209400, "surface": "apm", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ap(I)~m", "dulat": "ảp (I)", "pos": "adv./conj.", "gloss": "also", "comment": ""},
+   {"analysis": "ap(II)/~m", "dulat": "ảp (II)", "pos": "n. m. abs. nom.", "gloss": "nose", "comment": ""}
+  ]},
+  {"tokenId": 209401, "surface": "kl", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "kl/", "dulat": "kl", "pos": "n. m. sg. abs. nom.", "gloss": "totality (of)", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 31", "words": [
+  {"tokenId": 209402, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209403, "surface": "in", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "in/", "dulat": "ỉn", "pos": "n. m. sg. abs. nom.", "gloss": "lack of", "comment": ""}
+  ]},
+  {"tokenId": 209404, "surface": "lšn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "lšn/", "dulat": "lšn", "pos": "n. f. sg. abs. nom.", "gloss": "1) tongue", "comment": ""}
+  ]},
+  {"tokenId": 209405, "surface": "bh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b+h", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209406, "surface": "rġbn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "rġbn/", "dulat": "rġbn", "pos": "n. m. sg. abs. nom.", "gloss": "hunger", "comment": ""}
+  ]},
+  {"tokenId": 209407, "surface": "", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 32", "words": [
+  {"tokenId": 209408, "surface": "šphth", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "špt&h/", "dulat": "špt", "pos": "n. f. abs. nom.", "gloss": "lip", "comment": "Edited reading: špth"}
+  ]},
+  {"tokenId": 209409, "surface": "tḥyt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT: NOT FOUND"}
+  ]},
+  {"tokenId": 209410, "surface": "krt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "krt/", "dulat": "krt", "pos": "PN sg. abs. nom.", "gloss": "name of the king of bt ḫbr", "comment": ""}
+  ]},
+  {"tokenId": 209411, "surface": "x", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 33", "words": [
+  {"tokenId": 209412, "surface": "pnh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "pn(m&/+h", "dulat": "pnm", "pos": "n. m. pl. cstr. nom.", "gloss": "1) face", "comment": ""}
+  ]},
+  {"tokenId": 209413, "surface": "pn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "pn(m/", "dulat": "pnm", "pos": "n. m. pl. cstr. nom.", "gloss": "1) face", "comment": ""}
+  ]},
+  {"tokenId": 209414, "surface": "irn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "irn(I)/", "dulat": "ỉrn (I)", "pos": "n. m. sg. abs. nom.", "gloss": "puppy", "comment": ""}
+  ]},
+  {"tokenId": 209415, "surface": "uxxxxxxx", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT: NOT FOUND"}
+  ]},
+  {"tokenId": 209416, "surface": "ib", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ib(I)/", "dulat": "ỉb (I)", "pos": "n. m. sg. cstr. nom.", "gloss": "enemy", "comment": ""},
+   {"analysis": "ib(I)/", "dulat": "ỉb (I)", "pos": "n. m. sg. abs. nom.", "gloss": "enemy", "comment": ""},
+   {"analysis": "ib(II)/", "dulat": "ỉb (II)", "pos": "n. m. cstr. nom.", "gloss": "fruit", "comment": ""},
+   {"analysis": "ib(II)/", "dulat": "ỉb (II)", "pos": "n. m. sg. abs. nom.", "gloss": "fruit", "comment": ""}
+  ]},
+  {"tokenId": 209417, "surface": "tqṣrn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!t!qṣr[n", "dulat": "/q-ṣ-r/", "pos": "vb G prefc.", "gloss": "to be short", "comment": ""},
+   {"analysis": "!t!qṣr[n:d", "dulat": "/q-ṣ-r/", "pos": "vb D prefc.", "gloss": "1) to be short", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 34", "words": [
+  {"tokenId": 209418, "surface": "ymy", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ym(I)&y/", "dulat": "ym (I)", "pos": "n. m. cstr. nom.", "gloss": "1) day b) as a period in time", "comment": ""}
+  ]},
+  {"tokenId": 209419, "surface": "bˤlhn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "bˤl(II)/+hn", "dulat": "bʕl (II)", "pos": "n. m. cstr. gen.", "gloss": "lord", "comment": ""}
+  ]},
+  {"tokenId": 209420, "surface": "bhmt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "bhm(t/t", "dulat": "bhmt", "pos": "n. f. sg. abs. nom.", "gloss": "cattle", "comment": ""}
+  ]},
+  {"tokenId": 209421, "surface": "ib", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ib(I)/", "dulat": "ỉb (I)", "pos": "n. m. sg. cstr. nom.", "gloss": "enemy", "comment": ""},
+   {"analysis": "ib(I)/", "dulat": "ỉb (I)", "pos": "n. m. sg. abs. nom.", "gloss": "enemy", "comment": ""},
+   {"analysis": "ib(II)/", "dulat": "ỉb (II)", "pos": "n. m. cstr. nom.", "gloss": "fruit", "comment": ""},
+   {"analysis": "ib(II)/", "dulat": "ỉb (II)", "pos": "n. m. sg. abs. nom.", "gloss": "fruit", "comment": ""}
+  ]},
+  {"tokenId": 209422, "surface": "tḫlq", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!t!ḫlq[", "dulat": "/ḫ-l-q/", "pos": "vb G prefc. 3 f. sg.", "gloss": "to perish, to be lost", "comment": ""},
+   {"analysis": "!t=!ḫlq[", "dulat": "/ḫ-l-q/", "pos": "vb G prefc. 2 m. sg.", "gloss": "to perish, to be lost", "comment": ""},
+   {"analysis": "!t==!ḫlq[", "dulat": "/ḫ-l-q/", "pos": "vb G prefc. 2 f. sg.", "gloss": "to perish, to be lost", "comment": ""},
+   {"analysis": "!t!ḫlq[", "dulat": "/ḫ-l-q/", "pos": "vb G prefc. 3 m. du.", "gloss": "to perish, to be lost", "comment": ""},
+   {"analysis": "!t!ḫlq[:w", "dulat": "/ḫ-l-q/", "pos": "vb G prefc. 3 m. pl.", "gloss": "to perish, to be lost", "comment": ""},
+   {"analysis": "!t===!ḫlq[", "dulat": "/ḫ-l-q/", "pos": "vb G prefc. 2 m. pl.", "gloss": "to perish, to be lost", "comment": ""},
+   {"analysis": "&tḫlq[:d:pass", "dulat": "/ḫ-l-q/", "pos": "vb Dpass suffc.", "gloss": "to be destroyed, devastated", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 35", "words": [
+  {"tokenId": 209423, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "3) in the correlation protasis-apodosis", "comment": ""}
+  ]},
+  {"tokenId": 209424, "surface": "in", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "in/", "dulat": "ỉn", "pos": "n. m. sg. abs. nom.", "gloss": "2) he / she / it does not have", "comment": ""}
+  ]},
+  {"tokenId": 209425, "surface": "udn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "udn(I)/", "dulat": "ủdn (I)", "pos": "n. m. sg. abs. nom.", "gloss": "ear", "comment": ""}
+  ]},
+  {"tokenId": 209426, "surface": "ymn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ymn(I)/", "dulat": "ymn (I)", "pos": "n. m. sg. abs. nom.", "gloss": "1) right (side) b) said of other parts of the body", "comment": ""}
+  ]},
+  {"tokenId": 209427, "surface": "bh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b+h", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209428, "surface": "ibn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ib(I)/+n", "dulat": "ỉb (I)", "pos": "n. m. cstr. nom.", "gloss": "enemy", "comment": ""}
+  ]},
+  {"tokenId": 209429, "surface": "yšdd", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!šdd(II)[", "dulat": "/š-d-d/ (II)", "pos": "vb G prefc. 3 m. sg.", "gloss": "to devastate", "comment": ""}
+  ]},
+  {"tokenId": 209430, "surface": "ḥwt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥw(t/t", "dulat": "ḥwt", "pos": "n. f. sg. abs. nom.", "gloss": "country", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 36", "words": [
+  {"tokenId": 209431, "surface": "hyt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "hy&t", "dulat": "hy", "pos": "pers. pn.", "gloss": "she", "comment": ""}
+  ]},
+  {"tokenId": 209432, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209433, "surface": "yḥslnn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!ḥsl[+nn", "dulat": "/ḥ-s-l/", "pos": "vb G prefc. 3 m. sg.", "gloss": "to wipe out", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 37", "words": [
+  {"tokenId": 209434, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209435, "surface": "in", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "in/", "dulat": "ỉn", "pos": "n. m. sg. abs. nom.", "gloss": "lack of", "comment": ""}
+  ]},
+  {"tokenId": 209436, "surface": "udn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "udn(I)/", "dulat": "ủdn (I)", "pos": "n. m. sg. abs. nom.", "gloss": "ear", "comment": ""}
+  ]},
+  {"tokenId": 209437, "surface": "šmal", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "šmal/", "dulat": "šmảl", "pos": "adj. m. sg. abs. nom.", "gloss": "1) left", "comment": ""}
+  ]},
+  {"tokenId": 209438, "surface": "bh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b+h", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209439, "surface": "mlkn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mlk(I)&n/", "dulat": "mlk (I)", "pos": "n. m. sg. abs. nom.", "gloss": "1) king a) human sovereign in gen", "comment": ""}
+  ]},
+  {"tokenId": 209440, "surface": "yšdd", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!šdd(II)[", "dulat": "/š-d-d/ (II)", "pos": "vb G prefc. 3 m. sg.", "gloss": "to devastate", "comment": ""}
+  ]},
+  {"tokenId": 209441, "surface": "ḥwt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥw(t/t", "dulat": "ḥwt", "pos": "n. f. sg. abs. nom.", "gloss": "1) country", "comment": ""}
+  ]},
+  {"tokenId": 209442, "surface": "ibh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ib(I)/+h", "dulat": "ỉb (I)", "pos": "n. m. cstr. nom.", "gloss": "enemy", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 38", "words": [
+  {"tokenId": 209443, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209444, "surface": "yḥslnn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!ḥsl[+nn", "dulat": "/ḥ-s-l/", "pos": "vb G prefc. 3 m. sg.", "gloss": "to wipe out, destroy", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 39", "words": [
+  {"tokenId": 209445, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209446, "surface": "qṣrt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "qṣr(t/t", "dulat": "qṣrt", "pos": "n. f. sg. cstr. nom.", "gloss": "shortness", "comment": ""}
+  ]},
+  {"tokenId": 209447, "surface": "pˤnh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "pˤn/+h", "dulat": "pʕn", "pos": "n. f. cstr. gen.", "gloss": "1) foot c) of animals", "comment": ""}
+  ]},
+  {"tokenId": 209448, "surface": "bˤln", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "bˤl(II)&n/", "dulat": "bʕl (II)", "pos": "n. m. sg. abs. nom.", "gloss": "lord", "comment": ""}
+  ]},
+  {"tokenId": 209449, "surface": "yġtr", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!ġtr[", "dulat": "/ġ-t-r/", "pos": "vb G prefc. 3 m. sg.", "gloss": "to implore", "comment": ""}
+  ]},
+  {"tokenId": 209450, "surface": "ḫrd", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḫrd/", "dulat": "ḫrd", "pos": "n. m. pl. cstr. nom.", "gloss": "1) (royal) guard", "comment": ""},
+   {"analysis": "ḫrd/", "dulat": "ḫrd", "pos": "n. m. sg. abs. nom.", "gloss": "1) (royal) guard", "comment": ""}
+  ]},
+  {"tokenId": 209451, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209452, "surface": "uḫr", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT: NOT FOUND"}
+  ]}
+ ]},
+ {"line": "KTU 1.103 40", "words": [
+  {"tokenId": 209453, "surface": "y", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "~y", "dulat": "-y (II)", "pos": "prep. functor", "gloss": "indeed", "comment": ""},
+   {"analysis": "y", "dulat": "y", "pos": "prep. functor", "gloss": "oh!", "comment": ""}
+  ]},
+  {"tokenId": 209454, "surface": "ykly", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!kly[:d", "dulat": "/k-l-y/", "pos": "vb D prefc. 3 m. sg.", "gloss": "to finish (off), destroy, drain", "comment": ""}
+  ]},
+  {"tokenId": 209455, "surface": "ršp", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ršp/", "dulat": "ršp", "pos": "DN sg. abs. nom.", "gloss": "Rašap", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 41", "words": [
+  {"tokenId": 209456, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209457, "surface": "aph", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ap(II)/+h", "dulat": "ảp (II)", "pos": "n. m. cstr. nom.", "gloss": "2) muzzle (of an animal)", "comment": ""}
+  ]},
+  {"tokenId": 209458, "surface": "k", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "k(I)", "dulat": "k (I)", "pos": "prep.", "gloss": "like", "comment": ""}
+  ]},
+  {"tokenId": 209459, "surface": "ap", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ap(I)", "dulat": "ảp (I)", "pos": "adv./conj.", "gloss": "also", "comment": ""},
+   {"analysis": "ap(II)/", "dulat": "ảp (II)", "pos": "n. m.", "gloss": "nose", "comment": ""}
+  ]},
+  {"tokenId": 209460, "surface": "ˤṣr", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ˤṣr(I)/", "dulat": "ʕṣr (I)", "pos": "n. f. sg. abs. nom.", "gloss": "1) bird", "comment": ""}
+  ]},
+  {"tokenId": 209461, "surface": "ilm", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "il(I)/m", "dulat": "ỉl (I)", "pos": "n. m. pl. abs. nom.", "gloss": "god", "comment": ""}
+  ]},
+  {"tokenId": 209462, "surface": "tbˤrn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!t!bˤr(II)[:d+n", "dulat": "/b-ʕ-r/ (II)", "pos": "vb D prefc.", "gloss": "to abandon", "comment": ""}
+  ]},
+  {"tokenId": 209463, "surface": "ḥwt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥw(t/t", "dulat": "ḥwt", "pos": "n. f. sg. abs. nom.", "gloss": "1) country", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 42", "words": [
+  {"tokenId": 209464, "surface": "hyt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "hy&t", "dulat": "hy", "pos": "pers. pn.", "gloss": "she", "comment": ""}
+  ]},
+  {"tokenId": 209465, "surface": "ḥwt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥw(t/t", "dulat": "ḥwt", "pos": "n. f. sg. abs. nom.", "gloss": "country", "comment": ""}
+  ]},
+  {"tokenId": 209466, "surface": "hy", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "hy", "dulat": "hy", "pos": "pers. pn.", "gloss": "she", "comment": ""}
+  ]},
+  {"tokenId": 209467, "surface": "št", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "št[", "dulat": "/š-t/", "pos": "vb G suffc. 3 m. sg.", "gloss": "to place", "comment": ""},
+   {"analysis": "št[", "dulat": "/š-t/", "pos": "vb G impv. 2", "gloss": "to place", "comment": ""},
+   {"analysis": "št[:pass", "dulat": "/š-t/", "pos": "vb Gpass suffc.", "gloss": "to be placed, set", "comment": ""}
+  ]},
+  {"tokenId": 209468, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209469, "surface": "ydu", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ydu[", "dulat": "/n-d-ʔ/", "pos": "vb G suffc. 3 m. sg.", "gloss": "to frighten away, scare off, eject", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 43", "words": [
+  {"tokenId": 209470, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209471, "surface": "xxxxxx", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+  ]},
+  {"tokenId": 209472, "surface": "l", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "l(I)", "dulat": "l (I)", "pos": "prep.", "gloss": "to", "comment": ""}
+  ]},
+  {"tokenId": 209473, "surface": "rišh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "riš(I)/+h", "dulat": "rỉš (I)", "pos": "n. m. cstr. gen.", "gloss": "5) used as a prep", "comment": ""}
+  ]},
+  {"tokenId": 209474, "surface": "ḏrˤ", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḏrˤ/", "dulat": "d/ḏrʕ", "pos": "n. m. sg. abs. nom.", "gloss": "seed", "comment": ""}
+  ]},
+  {"tokenId": 209475, "surface": "mlk", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mlk(I)/", "dulat": "mlk (I)", "pos": "n. m. sg. abs. nom.", "gloss": "1) king a) human sovereign in gen", "comment": ""}
+  ]},
+  {"tokenId": 209476, "surface": "hwt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "hw&t", "dulat": "hw", "pos": "pers. pn.", "gloss": "1) he", "comment": ""},
+   {"analysis": "hw(t(I)/t", "dulat": "hwt (I)", "pos": "n. f. sg. abs. nom.", "gloss": "word", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 44", "words": [
+  {"tokenId": 209477, "surface": "yḥsl", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!(]n]ḥsl[", "dulat": "/ḥ-s-l/", "pos": "vb N prefc. 3 m. sg.", "gloss": "to be destroyed", "comment": ""}
+  ]},
+  {"tokenId": 209478, "surface": "xxxxḥ", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT: NOT FOUND"}
+  ]}
+ ]},
+ {"line": "KTU 1.103 45", "words": [
+  {"tokenId": 209479, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209480, "surface": "lbh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "lb/+h", "dulat": "lb", "pos": "n. m. cstr. nom.", "gloss": "heart", "comment": ""}
+  ]},
+  {"tokenId": 209481, "surface": "b", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209482, "surface": "šbrh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "šbr/+h", "dulat": "šbr", "pos": "n. m. sg. cstr. gen.", "gloss": "stick", "comment": ""}
+  ]},
+  {"tokenId": 209483, "surface": "yṣu", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "yṣu(I)/", "dulat": "yṣủ (I)", "pos": "n. m. sg. abs. nom.", "gloss": "exit", "comment": ""}
+  ]},
+  {"tokenId": 209484, "surface": "špšn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "špš/+n", "dulat": "špš", "pos": "n. f. cstr. nom.", "gloss": "3) “sun”", "comment": ""}
+  ]},
+  {"tokenId": 209485, "surface": "tpšlt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "tpšl(t/t", "dulat": "tpšlt", "pos": "n. f. sg. cstr. nom.", "gloss": "oppression", "comment": ""}
+  ]},
+  {"tokenId": 209486, "surface": "ḥwt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥw(t/t", "dulat": "ḥwt", "pos": "n. f. sg. abs. nom.", "gloss": "country", "comment": ""}
+  ]},
+  {"tokenId": 209487, "surface": "hyt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "hy&t", "dulat": "hy", "pos": "pers. pn.", "gloss": "she", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 46", "words": [
+  {"tokenId": 209488, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209489, "surface": "xxxx", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+  ]},
+  {"tokenId": 209490, "surface": "", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+  ]},
+  {"tokenId": 209491, "surface": "mlkn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mlk(I)&n/", "dulat": "mlk (I)", "pos": "n. m. sg. abs. nom.", "gloss": "1) king a) human sovereign in gen", "comment": ""}
+  ]},
+  {"tokenId": 209492, "surface": "yd", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "yd(I)/", "dulat": "yd (I)", "pos": "n. f. sg. cstr. nom.", "gloss": "1) hand c) force", "comment": ""},
+   {"analysis": "yd(I)/", "dulat": "yd (I)", "pos": "n. f. sg. abs. nom.", "gloss": "1) hand c) force", "comment": ""}
+  ]},
+  {"tokenId": 209493, "surface": "ḫrdh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḫrd/+h", "dulat": "ḫrd", "pos": "n. m. cstr. nom.", "gloss": "1) (royal) guard", "comment": ""}
+  ]},
+  {"tokenId": 209494, "surface": "yddll", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT candidates (no reconstructable encoding): /d-l-l/ - to oppress, subdue, subjugate"}
+  ]}
+ ]},
+ {"line": "KTU 1.103 47", "words": [
+  {"tokenId": 209495, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209496, "surface": "gdl", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "gdl(II)/", "dulat": "gdl (II)", "pos": "n. m. sg. abs. nom.", "gloss": "fully grown", "comment": ""}
+  ]},
+  {"tokenId": 209497, "surface": "ušrh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ušr/+h", "dulat": "ủšr", "pos": "n. m. sg. cstr. nom.", "gloss": "penis", "comment": ""}
+  ]},
+  {"tokenId": 209498, "surface": "mrḥy", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mrḥ/y", "dulat": "mrḥ", "pos": "n. f. pl. cstr. nom.", "gloss": "lance", "comment": ""}
+  ]},
+  {"tokenId": 209499, "surface": "mlk", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mlk(I)/", "dulat": "mlk (I)", "pos": "n. m. sg. abs. nom.", "gloss": "king", "comment": ""}
+  ]},
+  {"tokenId": 209500, "surface": "tnšan", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT candidates (no reconstructable encoding): /n-š-ʔ/ - to be raised, lifted up"}
+  ]}
+ ]},
+ {"line": "KTU 1.103 48", "words": [
+  {"tokenId": 209501, "surface": "txxxn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT: NOT FOUND"}
+  ]},
+  {"tokenId": 209502, "surface": "b", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209503, "surface": "ydh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "yd(I)/+h", "dulat": "yd (I)", "pos": "n. f. cstr. gen.", "gloss": "5) used as a preposition", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 49", "words": [
+  {"tokenId": 209504, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209505, "surface": "bh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b+h", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209506, "surface": "l", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "l(I)", "dulat": "l (I)", "pos": "prep.", "gloss": "to", "comment": ""}
+  ]},
+  {"tokenId": 209507, "surface": "aṯrt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "aṯr(t(I)/t", "dulat": "ảṯrt (I)", "pos": "n. f. sg. abs. gen.", "gloss": "back part (of the head)", "comment": ""}
+  ]},
+  {"tokenId": 209508, "surface": "ˤnh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ˤn(I)/+h", "dulat": "ʕn (I)", "pos": "n. f. cstr. nom.", "gloss": "1) eye c) syntagms", "comment": ""}
+  ]},
+  {"tokenId": 209509, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209510, "surface": "ˤnh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ˤn(I)/+h", "dulat": "ʕn (I)", "pos": "n. f. cstr. nom.", "gloss": "1) eye c) syntagms", "comment": ""}
+  ]},
+  {"tokenId": 209511, "surface": "b", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209512, "surface": "lṣbh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "lṣb/+h", "dulat": "lṣb", "pos": "n. m. cstr. gen.", "gloss": "brow", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 50", "words": [
+  {"tokenId": 209513, "surface": "ibn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ib(I)/+n", "dulat": "ỉb (I)", "pos": "n. m. cstr. nom.", "gloss": "enemy", "comment": ""}
+  ]},
+  {"tokenId": 209514, "surface": "yrps", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!rps[", "dulat": "/r-p-s/", "pos": "vb G prefc. 3 m. sg.", "gloss": "to trample on", "comment": ""}
+  ]},
+  {"tokenId": 209515, "surface": "ḥwt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥw(t/t", "dulat": "ḥwt", "pos": "n. f. sg. abs. nom.", "gloss": "1) country", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 51", "words": [
+  {"tokenId": 209516, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209517, "surface": "lbh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "lb/+h", "dulat": "lb", "pos": "n. m. cstr. nom.", "gloss": "heart", "comment": ""}
+  ]},
+  {"tokenId": 209518, "surface": "b", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209519, "surface": "ph", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "p(III)/+h", "dulat": "p (III)", "pos": "n. m. cstr. gen.", "gloss": "1) mouth", "comment": ""}
+  ]},
+  {"tokenId": 209520, "surface": "yṣu", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "yṣu(I)/", "dulat": "yṣủ (I)", "pos": "n. m. sg. abs. nom.", "gloss": "exit", "comment": ""}
+  ]},
+  {"tokenId": 209521, "surface": "ibn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ib(I)/+n", "dulat": "ỉb (I)", "pos": "n. m. cstr. nom.", "gloss": "enemy", "comment": ""}
+  ]},
+  {"tokenId": 209522, "surface": "yspu", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!sp(ʔ[&u", "dulat": "/s-p-ʔ/", "pos": "vb G prefc. 3 m. sg.", "gloss": "to devour, eat, consume > to be consumed > fodder > give to eat > to feed, to serve > to eat", "comment": ""}
+  ]},
+  {"tokenId": 209523, "surface": "ḥwt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥw(t/t", "dulat": "ḥwt", "pos": "n. f. sg. abs. nom.", "gloss": "1) country", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 52", "words": [
+  {"tokenId": 209524, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209525, "surface": "in", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "in/", "dulat": "ỉn", "pos": "n. m. sg. abs. nom.", "gloss": "lack of", "comment": ""}
+  ]},
+  {"tokenId": 209526, "surface": "pˤnt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "pˤn/t=", "dulat": "pʕn", "pos": "n. f. pl. abs. nom.", "gloss": "1) foot c) of animals", "comment": ""}
+  ]},
+  {"tokenId": 209527, "surface": "bh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b+h", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209528, "surface": "ḫrdn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḫrd/+n", "dulat": "ḫrd", "pos": "n. m. cstr. nom.", "gloss": "1) (royal) guard", "comment": ""}
+  ]},
+  {"tokenId": 209529, "surface": "yhpk", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!hpk[", "dulat": "/h-p-k/", "pos": "vb G prefc. 3 m. sg.", "gloss": "to overturn, alter", "comment": ""},
+   {"analysis": "!y!(]n]hpk[", "dulat": "/h-p-k/", "pos": "vb N prefc. 3 m. sg.", "gloss": "to return", "comment": ""}
+  ]},
+  {"tokenId": 209530, "surface": "l", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "l(I)", "dulat": "l (I)", "pos": "prep.", "gloss": "to", "comment": ""}
+  ]},
+  {"tokenId": 209531, "surface": "mlk", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mlk(I)/", "dulat": "mlk (I)", "pos": "n. m. sg. abs. gen.", "gloss": "1) king a) human sovereign in gen", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 53", "words": [
+  {"tokenId": 209532, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209533, "surface": "in", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "in/", "dulat": "ỉn", "pos": "n. m. sg. abs. nom.", "gloss": "lack of", "comment": ""}
+  ]},
+  {"tokenId": 209534, "surface": "lšnh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "lšn/+h", "dulat": "lšn", "pos": "n. f. cstr. nom.", "gloss": "tongue", "comment": ""}
+  ]},
+  {"tokenId": 209535, "surface": "ḥwtn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥwt/~n", "dulat": "ḥwt", "pos": "n. f. abs. nom.", "gloss": "1) country", "comment": ""}
+  ]},
+  {"tokenId": 209536, "surface": "tprš", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!t!(]n]prš[", "dulat": "/p-r-š/", "pos": "vb N prefc. 3 f. sg.", "gloss": "to be extended, widened, expanded", "comment": ""},
+   {"analysis": "!t=!(]n]prš[", "dulat": "/p-r-š/", "pos": "vb N prefc. 2 m. sg.", "gloss": "to be extended, widened, expanded", "comment": ""},
+   {"analysis": "!t==!(]n]prš[", "dulat": "/p-r-š/", "pos": "vb N prefc. 2 f. sg.", "gloss": "to be extended, widened, expanded", "comment": ""},
+   {"analysis": "!t!(]n]prš[", "dulat": "/p-r-š/", "pos": "vb N prefc. 3 m. du.", "gloss": "to be extended, widened, expanded", "comment": ""},
+   {"analysis": "!t!(]n]prš[:w", "dulat": "/p-r-š/", "pos": "vb N prefc. 3 m. pl.", "gloss": "to be extended, widened, expanded", "comment": ""},
+   {"analysis": "!t===!(]n]prš[", "dulat": "/p-r-š/", "pos": "vb N prefc. 2 m. pl.", "gloss": "to be extended, widened, expanded", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 54", "words": [
+  {"tokenId": 209537, "surface": "b", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209538, "surface": "ḥxz", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT: NOT FOUND"}
+  ]},
+  {"tokenId": 209539, "surface": "ḥrh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥr(I)/+h", "dulat": "ḥr (I)", "pos": "n. m. cstr. nom.", "gloss": "intestine(s)", "comment": ""}
+  ]},
+  {"tokenId": 209540, "surface": "b", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209541, "surface": "pith", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "pi(t/t+h", "dulat": "pỉt", "pos": "n. m. sg. cstr. gen.", "gloss": "1) temple", "comment": ""}
+  ]},
+  {"tokenId": 209542, "surface": "mlkn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mlk(I)&n/", "dulat": "mlk (I)", "pos": "n. m. sg. abs. nom.", "gloss": "1) king a) human sovereign in gen", "comment": ""}
+  ]},
+  {"tokenId": 209543, "surface": "yšlm", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!šlm[", "dulat": "/š-l-m/", "pos": "vb G prefc. 3 m. sg.", "gloss": "to be well, do well, be in peace", "comment": ""},
+   {"analysis": "!y!šlm[:d", "dulat": "/š-l-m/", "pos": "vb D prefc. 3 m. sg.", "gloss": "to re-establish > to pay", "comment": ""}
+  ]},
+  {"tokenId": 209544, "surface": "l", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "l(I)", "dulat": "l (I)", "pos": "prep.", "gloss": "to", "comment": ""}
+  ]},
+  {"tokenId": 209545, "surface": "ibh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ib(I)/+h", "dulat": "ỉb (I)", "pos": "n. m. cstr. gen.", "gloss": "enemy", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 55", "words": [
+  {"tokenId": 209546, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209547, "surface": "in", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "in/", "dulat": "ỉn", "pos": "n. m. sg. abs. nom.", "gloss": "lack of", "comment": ""}
+  ]},
+  {"tokenId": 209548, "surface": "kbm", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "kb(II)/m", "dulat": "kb (II)", "pos": "n. m. pl. abs. nom.", "gloss": "intestine(s)", "comment": ""}
+  ]},
+  {"tokenId": 209549, "surface": "bh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b+h", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209550, "surface": "ḏrˤ", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḏrˤ/", "dulat": "d/ḏrʕ", "pos": "n. m. sg. abs. nom.", "gloss": "1) seed", "comment": ""}
+  ]},
+  {"tokenId": 209551, "surface": "ḥwt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥw(t/t", "dulat": "ḥwt", "pos": "n. f. sg. abs. nom.", "gloss": "country", "comment": ""}
+  ]},
+  {"tokenId": 209552, "surface": "hyt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "hy&t", "dulat": "hy", "pos": "pers. pn.", "gloss": "2) that", "comment": ""}
+  ]},
+  {"tokenId": 209553, "surface": "yḥsl", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!(]n]ḥsl[", "dulat": "/ḥ-s-l/", "pos": "vb N prefc. 3 m. sg.", "gloss": "to be destroyed", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 56", "words": [
+  {"tokenId": 209554, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209555, "surface": "ˤql", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT: NOT FOUND"}
+  ]},
+  {"tokenId": 209556, "surface": "", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+  ]},
+  {"tokenId": 209557, "surface": "ilm", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "il(I)/m", "dulat": "ỉl (I)", "pos": "n. m. pl. abs. nom.", "gloss": "god", "comment": ""}
+  ]},
+  {"tokenId": 209558, "surface": "tbˤrn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!t!bˤr(II)[:d+n", "dulat": "/b-ʕ-r/ (II)", "pos": "vb D prefc.", "gloss": "to abandon", "comment": ""}
+  ]},
+  {"tokenId": 209559, "surface": "ḥwt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥw(t/t", "dulat": "ḥwt", "pos": "n. f. sg. abs. nom.", "gloss": "country", "comment": ""}
+  ]},
+  {"tokenId": 209560, "surface": "hyt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "hy&t", "dulat": "hy", "pos": "pers. pn.", "gloss": "she", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 57", "words": [
+  {"tokenId": 209561, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209562, "surface": "ˤnh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ˤn(I)/+h", "dulat": "ʕn (I)", "pos": "n. f. cstr. nom.", "gloss": "eye", "comment": ""}
+  ]},
+  {"tokenId": 209563, "surface": "b", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209564, "surface": "lṣbh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "lṣb/+h", "dulat": "lṣb", "pos": "n. m. cstr. gen.", "gloss": "brow", "comment": ""}
+  ]},
+  {"tokenId": 209565, "surface": "mlkn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mlk(I)&n/", "dulat": "mlk (I)", "pos": "n. m. sg. abs. nom.", "gloss": "1) king a) human sovereign in gen", "comment": ""}
+  ]},
+  {"tokenId": 209566, "surface": "yˤzz", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!ˤz[z", "dulat": "/ʕ-z(-z)/", "pos": "vb G prefc. 3 m. sg.", "gloss": "to be strong, have power", "comment": ""}
+  ]},
+  {"tokenId": 209567, "surface": "ˤl", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ˤl(I)", "dulat": "ʕl (I)", "pos": "prep.", "gloss": "upon", "comment": ""},
+   {"analysis": "ˤl(II)", "dulat": "ʕl (II)", "pos": "adv.", "gloss": "above", "comment": ""},
+   {"analysis": "ˤl(III)/", "dulat": "ʕl (III)", "pos": "n. m. sg. abs. nom.", "gloss": "offspring", "comment": ""},
+   {"analysis": "ˤl(III)/", "dulat": "ʕl (III)", "pos": "n. m. sg. cstr. nom.", "gloss": "offspring", "comment": ""}
+  ]},
+  {"tokenId": 209568, "surface": "ḫpṯh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḫpṯ/+h", "dulat": "ḫpṯ", "pos": "n. m. cstr. nom.", "gloss": "2) a “legionary” or “mercenary of some kind” recruited from the “fugitives”", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 58", "words": [
+  {"tokenId": 209569, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209570, "surface": "ḥr", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥr(I)/", "dulat": "ḥr (I)", "pos": "n. m. sg. abs. nom.", "gloss": "intestine(s)", "comment": ""}
+  ]},
+  {"tokenId": 209571, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209572, "surface": "šr", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "šr(IV)/", "dulat": "šr (IV)", "pos": "n. m. sg. abs. nom.", "gloss": "navel", "comment": ""}
+  ]},
+  {"tokenId": 209573, "surface": "bh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b+h", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209574, "surface": "mlkn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "mlk(I)&n/", "dulat": "mlk (I)", "pos": "n. m. sg. abs. nom.", "gloss": "1) king a) human sovereign in gen", "comment": ""}
+  ]},
+  {"tokenId": 209575, "surface": "ybˤr", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "!y!bˤr(I)[:d", "dulat": "/b-ʕ-r/ (I)", "pos": "vb D prefc. 3 m. sg.", "gloss": "1) to ignite", "comment": ""},
+   {"analysis": "!y!bˤr(II)[:d", "dulat": "/b-ʕ-r/ (II)", "pos": "vb D prefc. 3 m. sg.", "gloss": "to abandon", "comment": ""}
+  ]},
+  {"tokenId": 209576, "surface": "ibh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ib(I)/+h", "dulat": "ỉb (I)", "pos": "n. m. cstr. nom.", "gloss": "enemy", "comment": ""}
+  ]}
+ ]},
+ {"line": "KTU 1.103 59", "words": [
+  {"tokenId": 209577, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+  ]},
+  {"tokenId": 209578, "surface": "in", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "in/", "dulat": "ỉn", "pos": "n. m. sg. abs. nom.", "gloss": "lack of", "comment": ""}
+  ]},
+  {"tokenId": 209579, "surface": "yd", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "yd(I)/", "dulat": "yd (I)", "pos": "n. f. sg. cstr. nom.", "gloss": "hand", "comment": ""},
+   {"analysis": "yd(I)/", "dulat": "yd (I)", "pos": "n. f. sg. abs. nom.", "gloss": "hand", "comment": ""},
+   {"analysis": "yd(II)/", "dulat": "yd (II)", "pos": "n. m. sg. cstr. nom.", "gloss": "love", "comment": ""}
+  ]},
+  {"tokenId": 209580, "surface": "šmal", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "šmal/", "dulat": "šmảl", "pos": "adj. m. sg. abs. nom.", "gloss": "1) left", "comment": ""}
+  ]},
+  {"tokenId": 209581, "surface": "bh", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "b+h", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+  ]},
+  {"tokenId": 209582, "surface": "ḥwt", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ḥw(t/t", "dulat": "ḥwt", "pos": "n. f. sg. abs. nom.", "gloss": "1) country", "comment": ""}
+  ]},
+  {"tokenId": 209583, "surface": "ib", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "ib(I)/", "dulat": "ỉb (I)", "pos": "n. m. sg. cstr. nom.", "gloss": "enemy", "comment": ""},
+   {"analysis": "ib(I)/", "dulat": "ỉb (I)", "pos": "n. m. sg. abs. nom.", "gloss": "enemy", "comment": ""},
+   {"analysis": "ib(II)/", "dulat": "ỉb (II)", "pos": "n. m. cstr. nom.", "gloss": "fruit", "comment": ""},
+   {"analysis": "ib(II)/", "dulat": "ỉb (II)", "pos": "n. m. sg. abs. nom.", "gloss": "fruit", "comment": ""}
+  ]},
+  {"tokenId": 209584, "surface": "tḫlq", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
+   {"analysis": "&tḫlq[:d:pass", "dulat": "/ḫ-l-q/", "pos": "vb Dpass suffc.", "gloss": "to be destroyed, devastated", "comment": ""}
+  ]}
+ ]}
+]}

@@ -153,7 +153,7 @@ class ProjectPaths:
         return self.reports_dir
 
     def default_token_ref_glob(self) -> str:
-        return str(self.default_output_dir() / "KTU 1.*.tsv")
+        return str(self.default_output_dir() / "KTU 1.*.json")
 
     @staticmethod
     def _resolve_agent_root(anchor: Path) -> Path:

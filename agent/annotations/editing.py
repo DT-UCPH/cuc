@@ -2,13 +2,33 @@
 
 from __future__ import annotations
 
+from urllib.parse import urlencode
 from uuid import UUID, uuid5
 
-from .export import comment_text
-from .legacy import FIELDS, analysis, comment_parts, legacy_id, legacy_range, read_links, without_language_comment
+from .legacy import (
+    FIELDS, analysis, comment_parts, is_web_citation, legacy_id, legacy_range, read_links, without_language_comment,
+)
 from .linguistics import projected_comment
 from .source import TabletSource, reviewed_surface
 from .validation import annotation_metadata, format_document
+
+
+def comment_text(parts: list[dict]) -> str:
+    """The comment as text for the edit field, with citations as Markdown links."""
+    output = []
+    for part in parts:
+        if part["kind"] == "text":
+            output.append(part["text"])
+        else:
+            label = part["text"].replace("\\", "\\\\").replace("[", "\\[").replace("]", "\\]")
+            locator = part["locator"]
+            if part["source"] == "web" and set(locator) == {"url"} and is_web_citation(locator["url"]):
+                href = locator["url"]
+            else:
+                query = urlencode(sorted(locator.items()))
+                href = "cuc-source:" + part["source"] + ("?" + query if query else "")
+            output.append(f"[{label}]({href})")
+    return "".join(output)
 
 
 def cleaned(alternative: dict) -> dict:

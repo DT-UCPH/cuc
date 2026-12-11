@@ -1,6 +1,6 @@
 ---
 name: audit-ugaritic-analysis-reconstruction
-description: Verify that Ugaritic morphological analyses reconstruct the edited linguistic reading in reviewed or automatic TSV files. Use when designing or reviewing marker encodings, diagnosing linter reconstruction failures, checking migrated token analyses, interpreting KTU erasure, redundant-sign, missing-sign, or restoration markup, or distinguishing a structurally valid parse from one that merely resembles the edited word. Handles intentional `MERGE WITH` split-token rows as explicit exceptions; does not decide lexical or morphological correctness by reconstruction alone.
+description: Verify that Ugaritic morphological analyses reconstruct the edited linguistic reading in reviewed annotations or automatic tables. Use when designing or reviewing marker encodings, diagnosing linter reconstruction failures, checking migrated token analyses, interpreting KTU erasure, redundant-sign, missing-sign, or restoration markup, or distinguishing a structurally valid parse from one that merely resembles the edited word. Handles intentional `MERGE WITH` split-token rows as explicit exceptions; does not decide lexical or morphological correctness by reconstruction alone.
 ---
 
 # Audit Ugaritic Analysis Reconstruction
@@ -20,10 +20,10 @@ Resolve this skill's directory from its `SKILL.md`, then run:
 
 ```bash
 python3 <skill-dir>/scripts/check_reconstruction.py --pair nšt ']n](nš(y[t'
-python3 <skill-dir>/scripts/check_reconstruction.py reviewed/KTU\ 1.5.tsv
+python3 <skill-dir>/scripts/check_reconstruction.py annotations/KTU\ 1.5.json
 ```
 
-The script auto-detects labeled TSV columns, uses `agent/pipeline/steps/analysis_utils.py`, skips unresolved `?` analyses, and reports intentional `MERGE WITH` rows separately. A nonzero exit means at least one ordinary analysis failed reconstruction.
+The script reads annotation files and automatic tables, uses `agent/pipeline/steps/analysis_utils.py`, skips unresolved `?` analyses, and reports intentional `MERGE WITH` rows separately. A nonzero exit means at least one ordinary analysis failed reconstruction.
 
 ## Diagnose a Mismatch
 

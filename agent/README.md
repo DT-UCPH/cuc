@@ -20,10 +20,10 @@ This repository now generates morphology lint reports locally and commits them u
 
 ### Pre-commit behavior
 
-For staged `auto_parsing/**/*.tsv` files, the pre-commit hook lints both the
+For staged `auto_parsing/**/*.json` files, the pre-commit hook lints both the
 staged file and its `HEAD` version. It blocks only newly introduced `ERROR`
-occurrences. The comparison deliberately ignores Text-Fabric token IDs and TSV
-row numbers, while retaining the surface, full diagnostic message, and number
+occurrences. The comparison deliberately ignores Text-Fabric token IDs and
+line numbers, while retaining the surface, full diagnostic message, and number
 of occurrences.
 
 Generated files include:
@@ -38,12 +38,12 @@ Generated files include:
 
 ## Tablet Parsing Pipeline
 
-Use the reusable pipeline from inside `agent/`. It auto-detects local DBs under `local_sources/`, exports raw source TSVs from the latest available `../tf/<version>/` into `agent/generated_sources/cuc_tablets_tsv/<version>/`, writes structured output under `../auto_parsing/<latest-version>/`, and refreshes reports under `agent/reports`:
+Use the reusable pipeline from inside `agent/`. It auto-detects local DBs under `local_sources/`, exports raw source TSVs from the latest available `../tf/<version>/` into `agent/generated_sources/cuc_tablets_tsv/<version>/`, writes one JSON table per tablet to `../auto_parsing/<latest-version>/`, and refreshes reports under `agent/reports`:
 
 - Dry-run target discovery: `UV_CACHE_DIR=.uv-cache uv run --python .venv/bin/python python scripts/run_tablet_parsing_pipeline.py --dry-run`
 - Export raw tablet sources only: `UV_CACHE_DIR=.uv-cache uv run --python .venv/bin/python python scripts/export_text_fabric_tablet_sources.py`
 - Parse only missing tablets (default): `UV_CACHE_DIR=.uv-cache uv run --python .venv/bin/python python scripts/run_tablet_parsing_pipeline.py`
-- Parse specific tablets: `UV_CACHE_DIR=.uv-cache uv run --python .venv/bin/python python scripts/run_tablet_parsing_pipeline.py --files 'KTU 1.181.tsv' 'KTU 1.182.tsv'`
+- Parse specific tablets: `UV_CACHE_DIR=.uv-cache uv run --python .venv/bin/python python scripts/run_tablet_parsing_pipeline.py --files 'KTU 1.181' 'KTU 1.182'`
 - Reprocess existing outputs too: `UV_CACHE_DIR=.uv-cache uv run --python .venv/bin/python python scripts/run_tablet_parsing_pipeline.py --include-existing`
 - Tighten/relax step safety threshold: `python scripts/run_tablet_parsing_pipeline.py --max-step-change-ratio 0.20` or `python scripts/run_tablet_parsing_pipeline.py --allow-large-step-changes`
 
@@ -57,13 +57,15 @@ Pipeline stages are:
 6. Apply ordered linguistic heuristics with safeguards (`pipeline/tablet_parsing.py`): formula disambiguation, plural/suffix/feminine and weak-verb normalization, KTU1-specific pruning, controlled ambiguity expansion, onomastic/generic overrides, and schema formatting (first and last).
 7. Regenerate lint reports in `reports/`.
 
-The parser analyses every word as if it were Ugaritic, also words that TF labels Hurrian or Akkadian or leaves without a language. The tables do not repeat the language. Anyone who uses them has to look at the word's `language` in TF (or in its annotation) first: an analysis of a word that is not Ugaritic is only a proposal for the case that the label is wrong. `word_languages.words_outside_ugaritic` gives these words. The linter skips them, `scripts/seed_reviewed_column_range.py` seeds them with `?`, and CUC Reviewer shows the analysis only once a reviewer changes the word to Ugaritic.
+The parser analyses every word as if it were Ugaritic, also words that TF labels Hurrian or Akkadian or leaves without a language. Each word in a table has its `language` and `writingSystem`. An analysis of a word that is not Ugaritic is only a proposal for the case that the label is wrong: the linter skips it, and CUC Reviewer shows it only once a reviewer changes the word to Ugaritic.
+
+`tablet_json.py` defines the tables and reads them and the annotation files. Between bootstrap and publication the stages work on tab-separated rows in a temporary directory; a run that fails publishes nothing. Until December 2026 the tables were TSV files, and the reviewed tablets were in `reviewed/`. Both are in the git history up to commit `039e5370`.
 
 Numbers written in figures (CUC ≥ 0.3.0 word `type=numeric`, e.g. `16`, `½`) are not Ugaritic words. The exporter takes their figures from the sign layer (their `g_cons` is empty), bootstrap gives them the one fixed row `id  16  16  (empty DULAT)  numeric  (empty gloss)`, and `run()` holds them out of stages 3–6 so no step reinterprets them or reads them as context; they return in place afterwards. They get no DULAT lexeme, no morphology and no language. The linter accepts exactly that row and rejects any other analysis of figures, or the `numeric` POS on a word (`numeric_tokens.py`).
 
 ## Reviewed Agreement Evaluation
 
-Use `scripts/score_reviewed_morphology.py` to compare automatic parses against the manually reviewed files in `../reviewed/`.
+Use `scripts/score_reviewed_morphology.py` to compare automatic parses against the reviewed tablets in `../annotations/`.
 
 - From inside `agent/`: `./.venv/bin/python scripts/score_reviewed_morphology.py`
 - From the repo root: `agent/.venv/bin/python agent/scripts/score_reviewed_morphology.py`

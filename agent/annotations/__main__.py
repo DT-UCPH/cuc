@@ -9,7 +9,6 @@ import re
 import sys
 import tempfile
 
-from .export import export_tablet
 from .legacy import import_tablet
 from .linguistics import lint_morphology
 from .source import SourceExport
@@ -77,34 +76,6 @@ def lint(args) -> int:
                    for result in results for issue in result["issues"]))
 
 
-def export_tsv(args) -> int:
-    files = {}
-    results = []
-    export = SourceExport(args.source_dir, args.tf_version)
-    blocked = False
-    for path in args.files:
-        document = strict_json(path.read_text(encoding="utf-8"))
-        problems = validate_document(document)
-        if problems:
-            blocked = True
-        else:
-            source = export.tablet(document["tablet"])
-            problems = validate_document(document, source)
-            if problems:
-                blocked = True
-            else:
-                name = document["tablet"] + ".tsv"
-                if name in files:
-                    raise ValueError(f"More than one input for {document['tablet']}")
-                files[name], problems = export_tablet(document, source)
-                blocked |= bool(problems) and not args.allow_loss
-        results.append({"file": str(path), "issues": problems})
-    print(json.dumps({"tablets": results}, ensure_ascii=False, indent=2))
-    if not blocked and args.out_dir is not None:
-        write_batch(args.out_dir, files)
-    return int(blocked)
-
-
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(required=True)
@@ -120,13 +91,6 @@ def main() -> int:
     linter.add_argument("--morphology", action="store_true", help="Run the corpus morphology linter")
     linter.add_argument("files", type=Path, nargs="+")
     linter.set_defaults(run=lint)
-    exporter = commands.add_parser("export-tsv", help="Preview or write a word-aligned TSV projection")
-    exporter.add_argument("--source-dir", type=Path, required=True, help="Export of the matching TF version")
-    exporter.add_argument("--tf-version", required=True)
-    exporter.add_argument("--out-dir", type=Path, help="New directory for the projected files")
-    exporter.add_argument("--allow-loss", action="store_true", help="Write even with reported omissions")
-    exporter.add_argument("files", type=Path, nargs="+")
-    exporter.set_defaults(run=export_tsv)
     args = parser.parse_args()
     if bool(args.source_dir) != bool(args.tf_version):
         parser.error("--source-dir and --tf-version must be used together")

@@ -9,7 +9,7 @@ from pathlib import Path
 from typing import Callable
 
 from numeric_tokens import is_numeric_surface
-from word_languages import WORD_LANGUAGES_FILENAME
+from annotations.source import WORD_LANGUAGES_FILENAME
 
 EMENDATION_MARKERS = {
     "restored": ("[", "]"),

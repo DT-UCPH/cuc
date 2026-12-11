@@ -1,0 +1,98 @@
+"""Automatic tables and annotation files are JSON; the tools read them as rows."""
+
+import json
+from pathlib import Path
+
+import pytest
+
+from tablet_json import build_table, format_table, labelled_rows, table_lines, tablet_files, write_table
+
+ROWS = [
+    "id\tsurface form\tmorphological parsing\tDULAT\tPOS\tgloss\tcomments",
+    "# KTU 1.53 1\t\t\t\t\t\t",
+    "10\tbn\tbn(I)/\tbn (I)\tn. m. sg.\tson\t",
+    "10\tbn\t!!bn[\t/b-n-y/\tvb G\tto build\tA \"quoted\" note.",
+    "11\tild\t?\t?\t?\t?\tDULAT: NOT FOUND",
+    "# KTU 1.53 2\t\t\t\t\t\t",
+    "12\t16\t16\t\tnumeric\t\t",
+]
+LANGUAGES = {"11": "hurrian", "12": "unassigned"}
+
+
+def test_a_table_records_language_and_writing_system_for_each_word():
+    table = build_table(ROWS, "KTU 1.53", "0.4.0", LANGUAGES)
+    assert {key: table[key] for key in ("schemaVersion", "tablet", "tfVersion")} == {
+        "schemaVersion": 1, "tablet": "KTU 1.53", "tfVersion": "0.4.0"}
+    first, second = table["lines"]
+    assert (first["line"], second["line"]) == ("KTU 1.53 1", "KTU 1.53 2")
+    assert first["words"][0] == {
+        "tokenId": 10, "surface": "bn", "language": "ugaritic", "writingSystem": "alphabetic",
+        "alternatives": [
+            {"analysis": "bn(I)/", "dulat": "bn (I)", "pos": "n. m. sg.", "gloss": "son", "comment": ""},
+            {"analysis": "!!bn[", "dulat": "/b-n-y/", "pos": "vb G", "gloss": "to build",
+             "comment": "A \"quoted\" note."},
+        ]}
+    assert [word["language"] for line in table["lines"] for word in line["words"]] == [
+        "ugaritic", "hurrian", "unassigned"]
+
+
+def test_a_tf_version_without_word_languages_records_none():
+    table = build_table(ROWS, "KTU 1.53", "0.2.8", None)
+    assert all("language" not in word for line in table["lines"] for word in line["words"])
+
+
+def test_the_file_keeps_one_analysis_per_line_and_reads_back_unchanged(tmp_path):
+    path = tmp_path / "0.4.0" / "KTU 1.53.json"
+    write_table(path, build_table(ROWS, "KTU 1.53", "0.4.0", LANGUAGES))
+    text = path.read_text(encoding="utf-8")
+    assert format_table(json.loads(text)) == text
+    lines = table_lines(path)
+    assert [line for line in lines if line] == [row.rstrip("\t") if row.startswith("#") else row for row in ROWS]
+    # The linter's line numbers are the line numbers of the JSON file.
+    printed = text.splitlines()
+    assert len(printed) == len(lines)
+    for row, line in zip(lines, printed):
+        if row.startswith("10\t"):
+            assert json.dumps(row.split("\t")[2], ensure_ascii=False) in line
+
+
+def test_a_word_split_by_another_word_is_refused():
+    with pytest.raises(ValueError, match="10"):
+        build_table([*ROWS, ROWS[2]], "KTU 1.53", "0.4.0", LANGUAGES)
+
+
+def annotation(analyses, words, **extra):
+    return {"id": "a", "role": "primary", "language": "ugaritic", "writingSystem": "alphabetic",
+            "target": {"start": {"line": "KTU 1.1 II:1", "occurrence": 1, "offset": 0}},
+            "words": [{"tokenId": token, "surface": surface, "signSpan": span} for token, surface, span in words],
+            "alternatives": [{"id": "x", "analysis": value, "dulat": {"label": "bn (I)"}, "pos": "n.", "gloss": "son",
+                              "comment": [{"kind": "text", "text": "One\nnote."}], "glos": {"label": ""},
+                              "parallels": []} for value in analyses], **extra}
+
+
+def test_annotations_read_as_rows_with_the_sign_span(tmp_path):
+    path = tmp_path / "annotations" / "KTU 1.1.json"
+    path.parent.mkdir()
+    document = {"schemaVersion": 1, "tablet": "KTU 1.1", "corpus": {"tfVersion": "0.4.0"}, "annotations": [
+        annotation(["bn(I)/", "bn(II)/"], [(10, "bn", "[b]n")]),
+        annotation(["ybl[m"], [(11, "y", "y "), (12, "blm", "blm")]),
+    ]}
+    path.write_text(json.dumps(document, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    rows = list(labelled_rows(path))
+    assert [(row["id"], row["surface form"], row["sign span"], row["morphological parsing"], row["comments"])
+            for _, row in rows] == [
+        ("10", "bn", "[b]n", "bn(I)/", "One note."),
+        ("10", "bn", "[b]n", "bn(II)/", "One note."),
+        ("11", "yblm", "y blm", "ybl[m", "One note."),
+    ]
+    printed = path.read_text(encoding="utf-8").splitlines()
+    assert all(row["morphological parsing"] in printed[number - 1] for number, row in rows)
+
+
+def test_tablet_files_takes_files_and_directories(tmp_path):
+    for name in ("KTU 1.1.json", "KTU 1.2.json", "notes.txt"):
+        (tmp_path / name).write_text("{}", encoding="utf-8")
+    assert [path.name for path in tablet_files([tmp_path])] == ["KTU 1.1.json", "KTU 1.2.json"]
+    assert tablet_files([tmp_path / "KTU 1.2.json"]) == [tmp_path / "KTU 1.2.json"]
+    with pytest.raises(FileNotFoundError):
+        tablet_files([Path(tmp_path / "missing")])

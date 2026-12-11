@@ -18,5 +18,5 @@ If regeneration is blocked — non-determinism, drift versus the committed
 baseline, a tripped step-change safeguard — **that blocker is the bug**. Stop
 and fix it; do not route around it by editing the output.
 
-Reviewed data (`reviewed/**`) is the opposite case: it is curated by hand and
+Reviewed data (`annotations/**`) is the opposite case: it is curated by hand and
 is never overwritten by regeneration.

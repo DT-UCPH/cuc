@@ -5,8 +5,7 @@ import json
 import subprocess
 import sys
 
-from agent.annotations.export import comment_text, export_tablet
-from agent.annotations.editing import edit_range, edit_word, editor_fields, editor_range
+from agent.annotations.editing import comment_text, edit_range, edit_word, editor_fields, editor_range
 from agent.annotations.legacy import comment_parts, import_tablet
 from agent.annotations.linguistics import lint_morphology
 from agent.annotations.review_preview import preview_tablet
@@ -40,7 +39,7 @@ def row(token, surface, signs, analysis, comment="", extra=()):
     return "\t".join((str(token), surface, signs, analysis, surface, "n. m. sg.", surface, comment, *extra))
 
 
-def test_links_and_citations_become_typed_fields_and_export_reports_loss():
+def test_links_and_citations_become_typed_fields():
     source = TabletSource(TABLET, "0.3.0", RAW, READINGS)
     suffix = ' ## CUC-LINKS {"v":1,"refs":{"dulat":{"key":"12","label":"b","locator":"p. 12"}}}'
     comment = "See [Tropper p. 602](cuc-source:tropper?book=tropper&page=624) for {b}." + suffix
@@ -57,10 +56,7 @@ def test_links_and_citations_become_typed_fields_and_export_reports_loss():
     assert alternative["dulat"]["locator"] == "p. 12"
     assert alternative["parallels"] == ["KTU 1.2 I:1"]
     assert annotation["words"][0]["signSpan"] == "b  "
-    tsv, losses = export_tablet(document, source)
-    assert "omits entry keys" in losses[0]["message"]
-    assert "CUC-LINKS" not in tsv
-    assert "See [Tropper p. 602]" in tsv
+    assert "CUC-LINKS" not in format_document(document)
 
 
 def test_public_citation_keeps_its_url_and_printed_citations_stay_plain():
@@ -118,7 +114,6 @@ def test_joined_annotation_keeps_exact_range_and_multiple_source_lines():
     assert pair["role"] == "primary"
     assert len(pair["alternatives"]) == 1
     assert pair["alternatives"][0]["comment"] == [{"kind": "text", "text": "ʿ and <m> are marked."}]
-    assert all(loss["message"].startswith("Omitted annotation") for loss in export_tablet(document, source)[1])
 
     changed_readings = {**READINGS, "11": [["bb", False], [". ", False]]}
     changed = TabletSource(TABLET, "0.3.0", RAW, changed_readings)
@@ -147,8 +142,6 @@ def test_blank_dulat_is_valid_but_morphology_is_still_checked():
     alternative = document["annotations"][0]["alternatives"][0]
     assert alternative["dulat"] == {"label": ""}
     assert not any(issue["severity"] == "error" for issue in lint_morphology(document))
-    tsv, _ = export_tablet(document, source)
-    assert tsv.splitlines()[-1].split("\t")[4] == ""
 
     # Dictionary-dependent checks can be skipped while encoding and stem checks still run.
     alternative["analysis"] = "b["
@@ -317,7 +310,6 @@ def test_annotation_metadata_round_trips_with_defaults_for_existing_files():
     }
     doc["annotations"] = [reopened]
     assert validate_document(doc, source) == []
-    assert any("omits the annotation's language" in issue["message"] for issue in export_tablet(doc, source)[1])
     with pytest.raises(ValueError, match="Choose a supported writing system"):
         edit_word(*edit, metadata={"writingSystem": "unknown"})
     reopened["language"] = "unknown"
@@ -490,12 +482,6 @@ def test_source_export_reads_the_toolkit_word_language_manifest(tmp_path):
     assert [source.word_metadata(token)["language"] for token in (10, 11, 12)] == ["hurrian", "unassigned", "ugaritic"]
 
 
-def test_tsv_export_reports_that_it_drops_a_tf_language():
-    source = TabletSource(TABLET, "0.4.0", RAW, READINGS, languages=LANGUAGES)
-    document, _ = import_tablet("# KTU 1.1 II:14\n" + row(10, "in", "[   ]in", "in/"), source)
-    assert any("omits the annotation's language" in issue["message"] for issue in export_tablet(document, source)[1])
-
-
 RICHTER = {"key": "84a-374", "label": "eman=am-", "locator": "p. 84"}
 
 
@@ -513,8 +499,6 @@ def test_a_word_can_be_linked_to_richters_hurrian_glossary():
     assert edited["alternatives"][0]["richter"] == RICHTER
     unlinked = edit_word(source, 12, original, [{**form, "links": {}}], [alternative["id"]], {"reviewer": "Alex"})
     assert "richter" not in unlinked["alternatives"][0]
-    _, losses = export_tablet(document, source)
-    assert any("Hurrian glossary" in loss["message"] for loss in losses)
 
 
 @pytest.mark.parametrize("link", [{"label": "eman"}, {**RICHTER, "label": ""}, {**RICHTER, "extra": "x"}])

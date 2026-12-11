@@ -1,9 +1,15 @@
 ---
 name: migrate-reviewed-text-fabric
-description: Migrate manually reviewed Ugaritic TSV files to a new Text-Fabric tokenization and ID space while preserving analyses, alternatives, sign spans, glosses, and editorial comments. Use when a TF release splits, joins, renumbers, or changes reviewed tokens. Do not use merely to regenerate automatic parser output or to normalize unchanged reviewed morphology.
+description: Migrate a former reviewed Ugaritic TSV file (from git history or an old branch) to a new Text-Fabric tokenization and ID space while preserving analyses, alternatives, sign spans, glosses, and editorial comments. Use when a TF release splits, joins, renumbers, or changes reviewed tokens. Do not use merely to regenerate automatic parser output or to normalize unchanged reviewed morphology.
 ---
 
 # Migrate Reviewed Text-Fabric
+
+> These scripts work on the rows of the former reviewed TSV files. Reviewed
+> tablets are now `annotations/KTU *.json`, and there is no tool yet that moves
+> annotation files to a new TF version. Use this skill only for a TSV file from
+> git history or an old branch, and import the result with
+> `python -m agent.annotations import-legacy`.
 
 Treat reviewed annotations as irreplaceable editorial data and the target raw and automatic TSVs as alignment evidence. Preview every migration outside the reviewed tree before replacing a file.
 
@@ -22,9 +28,9 @@ Run from `agent/` and always use `--out` for the first pass:
 
 ```bash
 ./.venv/bin/python scripts/migrate_reviewed_tablet.py \
-  ../reviewed/FILE.tsv \
+  /path/to/FILE.tsv \
   generated_sources/cuc_tablets_tsv/VERSION/FILE.tsv \
-  ../auto_parsing/VERSION/FILE.tsv \
+  /path/to/automatic/FILE.tsv \
   --out /tmp/FILE.migrated.tsv
 ```
 

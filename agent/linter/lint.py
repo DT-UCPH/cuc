@@ -43,7 +43,7 @@ from pipeline.config.l_preposition_bigram_rules import (
 from numeric_tokens import NUMERIC_POS, is_numeric_surface, numeric_row_error
 from project_paths import get_project_paths
 from reviewed_schema import reviewed_record_error
-from word_languages import words_outside_ugaritic
+from tablet_json import other_language_words, table_lines
 from text_fabric.editorial_lookup import (
     analysis_target_surface,
     edited_reading_from_annotation,
@@ -2079,16 +2079,15 @@ def is_labeled_tsv_header_row(parts: List[str]) -> bool:
     )
 
 
-def file_has_reviewed_sign_span_column(path: Path, lines: List[str]) -> bool:
+def file_has_reviewed_sign_span_column(lines: List[str]) -> bool:
     for raw in lines:
         if not raw.strip() or is_cuc_separator_line(raw):
             continue
         parts = raw.split("\t")
         if is_labeled_tsv_header_row(parts):
             return len(parts) >= 3 and parts[2].strip().lower() == SIGN_SPAN_HEADER
-        first = (parts[0] if parts else "").strip()
-        if first.isdigit():
-            return path.parent.name == "reviewed" and len(parts) >= 8
+        if (parts[0] if parts else "").strip().isdigit():
+            return False
     return False
 
 
@@ -2588,21 +2587,24 @@ def lint_file(
     generic_override_lexemes: Optional[set[str]] = None,
     onomastic_override_pos: Optional[Dict[Tuple[str, str], set[str]]] = None,
     generic_override_analyses: Optional[Dict[str, set[str]]] = None,
-    skipped_words: Iterable[str] = (),
+    lines: Optional[List[str]] = None,
 ):
-    """Check one file. Rows of `skipped_words` are not Ugaritic, so its rules do not apply to them."""
+    """Check one file, or the `lines` of a table that is not on disk.
+
+    The words that an automatic table gives another language are not judged by Ugaritic rules.
+    """
     issues: List[Issue] = []
     generic_override_lexemes = generic_override_lexemes or set()
     onomastic_override_pos = onomastic_override_pos or {}
     generic_override_analyses = generic_override_analyses or {}
 
-    skipped_words = set(skipped_words)
-    lines = [
-        "" if raw.split("\t", 1)[0] in skipped_words else raw
-        for raw in path.read_text(encoding="utf-8").splitlines()
-    ]
+    if lines is None:
+        other_languages = other_language_words(path)
+        lines = [
+            "" if raw.split("\t", 1)[0] in other_languages else raw for raw in table_lines(path)
+        ]
     is_out_tsv_file = path.parent.name == "out"
-    has_reviewed_sign_span_column = file_has_reviewed_sign_span_column(path, lines)
+    has_reviewed_sign_span_column = file_has_reviewed_sign_span_column(lines)
 
     invalid_reviewed_lines: set[int] = set()
     if has_reviewed_sign_span_column:
@@ -5768,19 +5770,12 @@ tr.info {{ background: #e8f4ff; }}
 # -----------------------------
 
 
-def other_language_words(path: Path) -> set[str]:
-    """Words, but not figures, of an automatic table (<TF version>/KTU *.tsv) that TF does not label Ugaritic."""
-    rows = (line.split("\t") for line in path.read_text(encoding="utf-8").splitlines())
-    tokens = (row[0] for row in rows if row[0].isdigit() and len(row) > 1 and not is_numeric_surface(row[1]))
-    return words_outside_ugaritic(tokens, path.parent.name)
-
-
 def main():
     parser = argparse.ArgumentParser(description="Morphology linter")
     parser.add_argument(
         "files",
         nargs="+",
-        help="Input labeled files (.txt) or raw CUC tablet files (.tsv)",
+        help="Automatic tables or annotation files (.json), or raw CUC tablet rows",
     )
     parser.add_argument("--html", help="Write HTML report to file")
     paths = get_project_paths(Path(__file__).resolve().parents[1])
@@ -5851,7 +5846,6 @@ def main():
             generic_override_lexemes=generic_override_lexemes,
             onomastic_override_pos=onomastic_override_pos,
             generic_override_analyses=generic_override_analyses,
-            skipped_words=other_language_words(fpath),
         )
         all_issues.extend(issues)
 

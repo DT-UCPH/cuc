@@ -1,11 +1,13 @@
-"""Reusable pipeline for parsing KTU tablets into structured out/*.tsv files."""
+"""Reusable pipeline for parsing KTU tablets into JSON tables (``tablet_json``)."""
 
+import tempfile
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Dict, List, Optional, Sequence
 
 import scripts.bootstrap_tablet_labeling as bootstrap
 import scripts.refine_results_mentions as refine
+from annotations.source import word_languages
 from lint_reports.generator import LintReportGenerator
 from held_token_rows import HeldTokenRow
 from numeric_tokens import hold_out_numeric_rows, restore_numeric_rows
@@ -82,6 +84,7 @@ from pipeline.steps.verbal_feature_completion import VerbalFeatureCompletionFixe
 from pipeline.steps.weak_final_sc import WeakFinalSuffixConjugationFixer
 from pipeline.steps.weak_verb import WeakVerbFixer
 from pipeline.steps.ytb_messenger_readings import YtbMessengerReadingPruner
+from tablet_json import build_table, table_lines, write_table
 from text_fabric.editorial_lookup import load_edited_reading_overrides
 
 
@@ -89,6 +92,7 @@ from text_fabric.editorial_lookup import load_edited_reading_overrides
 class PipelineConfig:
     """Configuration for tablet parsing pipeline."""
 
+    # The TF export to parse. The directory is named after its TF version.
     source_dir: Path
     out_dir: Path
     dulat_db: Path
@@ -105,6 +109,10 @@ class TabletParsingPipeline:
 
     def __init__(self, config: PipelineConfig) -> None:
         self.config = config
+        # The steps refine rows in working files. Only a run that finishes
+        # writes its tables to out_dir.
+        self._working_files = tempfile.TemporaryDirectory(prefix="cuc-parsing-")
+        self.work_dir = Path(self._working_files.name)
         self.instruction_refiner = InstructionRefiner(dulat_db=self.config.dulat_db)
         self.morph_gate = DulatMorphGate(self.config.dulat_db)
         self.attestation_index = DulatAttestationIndex.from_sqlite(self.config.dulat_db)
@@ -134,7 +142,7 @@ class TabletParsingPipeline:
             AlephPrefixFixer(),
             PronounClosureFixer(),
             SurfaceOptionPropagationFixer(
-                corpus_dir=self.config.out_dir,
+                corpus_dir=self.work_dir,
                 allowed_surfaces=SURFACE_OPTION_PROPAGATION_ALLOWLIST,
             ),
             AttestationSortFixer(index=self.attestation_index),
@@ -415,8 +423,8 @@ class TabletParsingPipeline:
     def discover_source_files(self) -> List[Path]:
         return sorted(self.config.source_dir.glob(self.config.source_glob))
 
-    def discover_out_files(self) -> List[Path]:
-        return sorted(self.config.out_dir.glob(self.config.source_glob))
+    def table_path(self, source: Path) -> Path:
+        return self.config.out_dir / f"{source.stem}.json"
 
     def partition_targets_for_bootstrap(
         self, targets: Sequence[Path]
@@ -425,8 +433,7 @@ class TabletParsingPipeline:
         needs_bootstrap: List[Path] = []
         preserved_existing: List[Path] = []
         for src in targets:
-            out_path = self.config.out_dir / src.name
-            if self.config.include_existing and out_path.exists():
+            if self.config.include_existing and self.table_path(src).exists():
                 preserved_existing.append(src)
                 continue
             needs_bootstrap.append(src)
@@ -434,23 +441,25 @@ class TabletParsingPipeline:
 
     def select_targets(self, explicit_names: Optional[Sequence[str]] = None) -> List[Path]:
         source_files = self.discover_source_files()
-        source_by_name = {item.name: item for item in source_files}
+        source_by_name = {item.stem: item for item in source_files}
 
         if explicit_names:
-            names = sorted(set(name.strip() for name in explicit_names if name and name.strip()))
+            names = sorted({
+                name.strip().removesuffix(".tsv").removesuffix(".json")
+                for name in explicit_names if name and name.strip()
+            })
             return [source_by_name[name] for name in names if name in source_by_name]
 
         if self.config.include_existing:
             return source_files
 
-        out_names = {item.name for item in self.discover_out_files()}
-        return [item for item in source_files if item.name not in out_names]
+        return [item for item in source_files if not self.table_path(item).exists()]
 
     def bootstrap_targets(self, targets: Sequence[Path]) -> Dict[str, int]:
         forms_map = bootstrap.load_dulat_forms(self.config.dulat_db)
         written = 0
         for src in targets:
-            dst = self.config.out_dir / src.name
+            dst = self.work_dir / src.name
             bootstrap.process_file(src, dst, forms_map)
             written += 1
         return {"bootstrap_written": written}
@@ -470,7 +479,7 @@ class TabletParsingPipeline:
         rows_total = 0
         changed_total = 0
         for src in targets:
-            out_file = self.config.out_dir / src.name
+            out_file = self.work_dir / src.name
             editorial_lookup_overrides = load_edited_reading_overrides(src)
             rows, changed = refine.refine_file(
                 out_file,
@@ -496,7 +505,7 @@ class TabletParsingPipeline:
         }
 
     def instruction_refine_targets(self, targets: Sequence[Path]) -> Dict[str, int]:
-        target_out_files = [self.config.out_dir / src.name for src in targets]
+        target_out_files = [self.work_dir / src.name for src in targets]
         result = self.instruction_refiner.refine_files(target_out_files)
         return {
             "instruction_refine_files": result.files,
@@ -513,9 +522,7 @@ class TabletParsingPipeline:
         """
         held: Dict[Path, List[HeldTokenRow]] = {}
         for src in targets:
-            path = self.config.out_dir / src.name
-            if not path.exists():
-                continue
+            path = self.work_dir / src.name
             kept, rows = hold_out_numeric_rows(path.read_text(encoding="utf-8").splitlines())
             if rows:
                 path.write_text("\n".join(kept) + "\n", encoding="utf-8")
@@ -527,6 +534,21 @@ class TabletParsingPipeline:
         for path, rows in held.items():
             lines = path.read_text(encoding="utf-8").splitlines()
             path.write_text("\n".join(restore_numeric_rows(lines, rows)) + "\n", encoding="utf-8")
+
+    def load_existing_tables(self) -> None:
+        """Put the published tables in the working files: some steps read the whole corpus."""
+        for path in self.config.out_dir.glob("KTU *.json"):
+            rows = [row for row in table_lines(path) if row]
+            (self.work_dir / f"{path.stem}.tsv").write_text("\n".join(rows) + "\n", encoding="utf-8")
+
+    def publish(self, targets: Sequence[Path]) -> None:
+        languages = word_languages(self.config.source_dir)
+        for src in targets:
+            rows = (self.work_dir / src.name).read_text(encoding="utf-8").splitlines()
+            write_table(self.table_path(src), build_table(
+                rows, src.stem, self.config.source_dir.name,
+                None if languages is None else languages.get(src.stem, {}),
+            ))
 
     def regenerate_reports(self) -> int:
         generator = LintReportGenerator(
@@ -540,7 +562,7 @@ class TabletParsingPipeline:
 
     def apply_refinement_steps(self, targets: Sequence[Path]) -> Dict[str, int]:
         """Run all registered refinement steps on target output files."""
-        target_out_files = [self.config.out_dir / src.name for src in targets]
+        target_out_files = [self.work_dir / src.name for src in targets]
         total_changed = 0
         step_details: Dict[str, int] = {}
         for step in self._refinement_steps:
@@ -594,8 +616,7 @@ class TabletParsingPipeline:
         if dry_run or not targets:
             return summary
 
-        self.config.out_dir.mkdir(parents=True, exist_ok=True)
-
+        self.load_existing_tables()
         if bootstrap_targets:
             summary.update(self.bootstrap_targets(bootstrap_targets))
         else:
@@ -607,24 +628,23 @@ class TabletParsingPipeline:
 
         held_numeric_rows = self.hold_out_numeric_rows(targets)
         summary["numeric_tokens_held_out"] = sum(len(rows) for rows in held_numeric_rows.values())
-        try:
-            # When include_existing is enabled, preserved outputs must still pass through
-            # DULAT-backed refinement so stale rows (e.g., legacy gloss payloads) are
-            # regenerated from authoritative lexical data.
-            refine_targets = targets if self.config.include_existing else bootstrap_targets
-            if refine_targets:
-                summary.update(self.refine_targets(refine_targets))
-            else:
-                summary.update(
-                    {
-                        "refine_rows": 0,
-                        "refine_changed": 0,
-                    }
-                )
-            summary.update(self.instruction_refine_targets(targets))
-            summary.update(self.apply_refinement_steps(targets))
-        finally:
-            self.restore_numeric_rows(held_numeric_rows)
+        # When include_existing is enabled, preserved outputs must still pass through
+        # DULAT-backed refinement so stale rows (e.g., legacy gloss payloads) are
+        # regenerated from authoritative lexical data.
+        refine_targets = targets if self.config.include_existing else bootstrap_targets
+        if refine_targets:
+            summary.update(self.refine_targets(refine_targets))
+        else:
+            summary.update(
+                {
+                    "refine_rows": 0,
+                    "refine_changed": 0,
+                }
+            )
+        summary.update(self.instruction_refine_targets(targets))
+        summary.update(self.apply_refinement_steps(targets))
+        self.restore_numeric_rows(held_numeric_rows)
+        self.publish(targets)
         if self.config.refresh_reports:
             summary["report_exit_code"] = self.regenerate_reports()
 

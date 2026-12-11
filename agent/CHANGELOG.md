@@ -1,3 +1,12 @@
+## 2026-12-11
+
+- The automatic tables are JSON (`auto_parsing/<TF version>/KTU *.json`). Each
+  word has its `language` and `writingSystem` beside its alternatives. The
+  analyses of all four versions are unchanged.
+- The linter, the pre-commit hook, the reports and the audit scripts read these
+  tables and `annotations/KTU *.json`. The reviewed TSV files, their TSV export
+  and the scripts that wrote them are gone.
+
 ## 2026-08-13
 
 - Added the source-backed KTU 2.18:5 Š-stem analysis of `yššil`

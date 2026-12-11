@@ -1,13 +1,10 @@
 #!/usr/bin/env bash
-# Lint-diff reviewed TSVs against a git baseline, with the sign-span trap avoided.
+# Lint-diff reviewed tablets (annotations/) against a git baseline.
 #
 # Usage:  lint_diff.sh [git-ref] [file ...]
-#   lint_diff.sh                       # HEAD, all changed reviewed/*.tsv
+#   lint_diff.sh                       # HEAD, all changed annotation files
 #   lint_diff.sh HEAD~3                # different baseline
-#   lint_diff.sh HEAD "KTU 1.4.tsv"    # specific files
-#
-# The linter only drops the reviewed 'sign span' column when the file's parent
-# directory is literally named 'reviewed', so both trees below must nest it.
+#   lint_diff.sh HEAD "KTU 1.4.json"   # specific files
 set -euo pipefail
 
 REF="${1:-HEAD}"
@@ -23,27 +20,35 @@ else
   # `mapfile` is bash 4+; macOS ships bash 3.2, so read the list portably.
   while IFS= read -r line; do
     [ -n "$line" ] && FILES+=("$line")
-  done < <(git diff --name-only "$REF" -- reviewed/ | sed 's#^reviewed/##')
+  done < <(git diff --name-only --diff-filter=d "$REF" -- annotations/ | sed 's#^annotations/##')
 fi
 
 if [ "${#FILES[@]}" -eq 0 ]; then
-  echo "No changed files under reviewed/ versus $REF." >&2
+  echo "No changed files under annotations/ versus $REF." >&2
   exit 0
 fi
 
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
-mkdir -p "$TMP/base/reviewed" "$TMP/cur/reviewed"
+mkdir -p "$TMP/base" "$TMP/cur"
 
 for f in "${FILES[@]}"; do
-  git show "$REF:reviewed/$f" > "$TMP/base/reviewed/$f"
-  cp "reviewed/$f" "$TMP/cur/reviewed/$f"
+  if git cat-file -e "$REF:annotations/$f" 2>/dev/null; then
+    git show "$REF:annotations/$f" > "$TMP/base/$f"
+  else
+    echo "$f is not in $REF: all its errors count as new." >&2
+  fi
+  cp "annotations/$f" "$TMP/cur/$f"
 done
 
 PY="${PYTHON:-python3}"
 for d in base cur; do
-  (cd "$ROOT/agent" && "$PY" linter/lint.py "$TMP/$d/reviewed"/*.tsv) > "$TMP/$d.txt" 2>&1 || true
-  sed -E "s#$TMP/$d/reviewed/##g; s#(KTU [0-9.]+)\.tsv:[0-9]+#\1#g" "$TMP/$d.txt" | sort > "$TMP/$d.norm"
+  : > "$TMP/$d.txt"
+  for f in "$TMP/$d"/*.json; do
+    [ -e "$f" ] || continue
+    (cd "$ROOT/agent" && "$PY" linter/lint.py "$f") >> "$TMP/$d.txt" 2>&1 || true
+  done
+  sed -E "s#$TMP/$d/##g; s#(KTU [0-9.]+)\.json:[0-9]+#\1#g" "$TMP/$d.txt" | sort > "$TMP/$d.norm"
 done
 
 echo "baseline ($REF): $(grep -c '^ERROR' "$TMP/base.norm" || true) errors"
@@ -62,5 +67,5 @@ echo "Note: 'Surface X parsed inconsistently' INFO churn and changed"
 echo "'choose one of: …' hints are expected when option rows or overrides change."
 echo
 echo "Both runs read agent/data_sources/*.tsv from the WORKING TREE, so this diff"
-echo "isolates the TSV edits. To measure an override-table change, stash it and"
+echo "isolates the annotation edits. To measure an override-table change, stash it and"
 echo "re-run, or lint one tree before and after editing the table."

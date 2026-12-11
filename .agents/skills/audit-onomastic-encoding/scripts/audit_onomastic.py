@@ -30,13 +30,12 @@ HOM_RE = re.compile(r"^(.*?)\s*\(([IVX]+)\)\s*$")
 
 def repo_root(start: Path) -> Path:
     for candidate in [start, *start.parents]:
-        if (candidate / "reviewed").is_dir() and (candidate / "agent").is_dir():
+        if (candidate / "annotations").is_dir() and (candidate / "agent").is_dir():
             return candidate
-    raise SystemExit("Could not locate repo root (needs reviewed/ and agent/ siblings)")
+    raise SystemExit("Could not locate repo root (needs annotations/ and agent/ siblings)")
 
 
 def dulat_db(root: Path) -> Path:
-    sys.path.insert(0, str(root / "agent"))
     try:
         from project_paths import get_project_paths  # type: ignore
 
@@ -47,7 +46,9 @@ def dulat_db(root: Path) -> Path:
 
 def load_rows(path: Path):
     """Yield dict rows, auto-detecting the reviewed sign-span column."""
-    lines = path.read_text(encoding="utf-8").splitlines()
+    from tablet_json import table_lines  # main() put agent/ on the path
+
+    lines = table_lines(path)
     columns = None
     for raw in lines:
         parts = raw.split("\t")
@@ -150,7 +151,7 @@ def fmt(r: dict) -> str:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("targets", nargs="+", help="TSV files or directories")
+    ap.add_argument("targets", nargs="+", help="tablet JSON files or directories")
     ap.add_argument(
         "--min-majority",
         type=int,
@@ -161,6 +162,7 @@ def main() -> int:
     args = ap.parse_args()
 
     root = repo_root(Path.cwd().resolve())
+    sys.path.insert(0, str(root / "agent"))
     entries = load_dulat_entries(dulat_db(root))
     overrides = load_overrides(root / "agent" / "data_sources" / "onomastic_gloss_overrides.tsv")
 
@@ -169,7 +171,7 @@ def main() -> int:
         p = Path(target)
         if not p.is_absolute():
             p = root / target
-        paths.extend(sorted(p.glob("*.tsv")) if p.is_dir() else [p])
+        paths.extend(sorted(p.glob("*.json")) if p.is_dir() else [p])
 
     rows = [r for p in paths if p.exists() for r in load_rows(p)]
     if not rows:

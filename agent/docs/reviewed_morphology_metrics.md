@@ -6,10 +6,10 @@ This document defines the metrics emitted by `scripts/score_reviewed_morphology.
 
 The scorer compares the `morphological parsing` column in:
 
-- reviewed gold files under `../reviewed/`
+- reviewed tablets under `../annotations/`
 - automatic parses under `../auto_parsing/<version>/`
 
-The evaluation unit is a token `id`, not a TSV row.
+The evaluation unit is a token `id`, not a row.
 
 For each `id`, the scorer builds:
 
@@ -20,7 +20,7 @@ Important details:
 
 - option order does not matter
 - duplicate analyses for the same `id` are removed before scoring
-- scoring is string-exact after TSV normalization; there is no structural canonicalization yet
+- scoring is string-exact after normalization; there is no structural canonicalization yet
 - the main metrics are computed over reviewed token ids only
 - auto-only ids are reported separately as `extra_auto_ids`, but do not affect the aggregate scores
 - if a reviewed id is missing from the auto file, it is scored as `A_i = {}` for that id
@@ -217,10 +217,9 @@ From the repository root:
 agent/.venv/bin/python agent/scripts/score_reviewed_morphology.py --json
 ```
 
-The script defaults to the repository `reviewed/` folder and the latest available `auto_parsing/<version>/` directory.
+The script defaults to the repository `annotations/` folder and the latest available `auto_parsing/<version>/` directory.
 
 ## Current Limitations
 
 - Comparison is string-based. Equivalent analyses written in different notations will count as mismatches.
 - Auto-only ids are not part of the main aggregate score, because the evaluation universe is the reviewed gold set.
-- Reviewed `.txt` files are accepted when they follow the same tabular layout as reviewed `.tsv` files.
