@@ -1,0 +1,177 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CUC tablet annotations, version 2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "tablet", "corpus", "annotations"],
+  "properties": {
+    "schemaVersion": {"const": 2},
+    "tablet": {"type": "string", "pattern": "^KTU [0-9]+\\.[0-9]+$"},
+    "corpus": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tfVersion", "transcription", "sha256"],
+      "properties": {
+        "tfVersion": {"type": "string", "pattern": "^[0-9]+(\\.[0-9]+)+$"},
+        "transcription": {"enum": ["cuc-sign-span-v1", "cuc-reviewer-reading-v1"]},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+      }
+    },
+    "annotations": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/annotation"}
+    }
+  },
+  "$defs": {
+    "field": {"type": "string", "not": {"pattern": "[\\x00-\\x1f\\x7f\\x85\\u2028\\u2029]"}},
+    "id": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}$"
+    },
+    "point": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["line", "occurrence", "offset"],
+      "properties": {
+        "line": {"type": "string", "minLength": 1},
+        "occurrence": {"type": "integer", "minimum": 1},
+        "offset": {"type": "integer", "minimum": 0}
+      }
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["start", "end", "exact", "prefix", "suffix"],
+      "properties": {
+        "start": {"$ref": "#/$defs/point"},
+        "end": {"$ref": "#/$defs/point"},
+        "exact": {"type": "string", "minLength": 1},
+        "prefix": {"type": "string", "maxLength": 24},
+        "suffix": {"type": "string", "maxLength": 24}
+      }
+    },
+    "word": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tokenId", "surface", "signSpan"],
+      "properties": {
+        "tokenId": {"type": "integer", "minimum": 1},
+        "surface": {"$ref": "#/$defs/field"},
+        "signSpan": {"$ref": "#/$defs/field"}
+      }
+    },
+    "dictionaryReference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label"],
+      "dependentRequired": {"key": ["locator"], "locator": ["key"]},
+      "properties": {
+        "label": {"$ref": "#/$defs/field"},
+        "key": {"type": "string", "minLength": 1},
+        "locator": {"type": "string", "minLength": 1}
+      }
+    },
+    "dictionaryLink": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "key", "locator"],
+      "properties": {
+        "label": {"$ref": "#/$defs/field", "minLength": 1},
+        "key": {"type": "string", "minLength": 1},
+        "locator": {"type": "string", "minLength": 1}
+      }
+    },
+    "commentPart": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "text"],
+          "properties": {
+            "kind": {"const": "text"},
+            "text": {"type": "string", "minLength": 1}
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "text", "source", "locator"],
+          "properties": {
+            "kind": {"const": "citation"},
+            "text": {"type": "string", "minLength": 1},
+            "source": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+            "locator": {
+              "type": "object",
+              "additionalProperties": {"type": "string"}
+            }
+          }
+        }
+      ]
+    },
+    "comment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["content"],
+      "properties": {
+        "author": {
+          "description": "Absent when the author is not recorded. \"CUC parser\" wrote the comments of the automatic parsing.",
+          "type": "string", "minLength": 1
+        },
+        "created": {"type": "string", "format": "date-time"},
+        "internal": {"description": "A remark for the project, not for users of the corpus.", "const": true},
+        "content": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/commentPart"}}
+      }
+    },
+    "alternative": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "analysis", "dulat", "pos", "gloss", "comments", "glos", "parallels"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "analysis": {"$ref": "#/$defs/field"},
+        "dulat": {"$ref": "#/$defs/dictionaryReference"},
+        "pos": {"$ref": "#/$defs/field"},
+        "gloss": {"$ref": "#/$defs/field"},
+        "comments": {"type": "array", "items": {"$ref": "#/$defs/comment"}},
+        "glos": {"$ref": "#/$defs/dictionaryReference"},
+        "richter": {
+          "description": "Entry in Th. Richter, Bibliographisches Glossar des Hurritischen (2012). Has no TSV column.",
+          "$ref": "#/$defs/dictionaryLink"
+        },
+        "parallels": {"type": "array", "items": {"$ref": "#/$defs/field", "minLength": 1}}
+      }
+    },
+    "annotation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "role", "target", "alternatives"],
+      "anyOf": [{"required": ["words"]}, {"required": ["editedSurface"]}],
+      "if": {"required": ["reconstruction"]},
+      "then": {
+        "required": ["words"],
+        "properties": {"words": {"minItems": 2}},
+        "not": {"required": ["editedSurface"]}
+      },
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "role": {"enum": ["primary", "secondary"]},
+        "target": {"$ref": "#/$defs/target"},
+        "language": {"enum": ["ugaritic", "hurrian", "akkadian", "sumerian", "hittite", "egyptian", "unassigned", "non-linguistic"], "default": "ugaritic"},
+        "writingSystem": {"enum": ["alphabetic", "alphabetic-short", "logosyllabic", "hieroglyphic", "unassigned", "non-linguistic"], "default": "alphabetic"},
+        "words": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/word"}},
+        "editedSurface": {"$ref": "#/$defs/field"},
+        "reconstruction": {"const": "legacy-combined-surface"},
+        "alternatives": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/alternative"}},
+        "attribution": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["reviewer"],
+          "properties": {
+            "reviewer": {"type": "string", "minLength": 1},
+            "updated": {"type": "string", "format": "date-time"}
+          }
+        }
+      }
+    }
+  }
+}

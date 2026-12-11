@@ -4,10 +4,14 @@
       "alternatives": [
         {
           "analysis": "ˤšt/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT cites this line under ʕšt(y), and Tropper §62.21 treats ʕšt as gender-indifferent."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT cites this line under ʕšt(y), and Tropper §62.21 treats ʕšt as gender-indifferent."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -53,10 +57,14 @@
       "alternatives": [
         {
           "analysis": "ˤšr(I)/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Tropper §62.21 reads the compound numeral “eleven.”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper §62.21 reads the compound numeral “eleven.”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -102,10 +110,14 @@
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Migrated from legacy reviewed tokenization."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Migrated from legacy reviewed tokenization."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -151,10 +163,14 @@
       "alternatives": [
         {
           "analysis": "ks(t/t=",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "“Eleven cloaks”; DULAT lists consonantally identical singular and plural forms."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Eleven cloaks”; DULAT lists consonantally identical singular and plural forms."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -200,7 +216,7 @@
       "alternatives": [
         {
           "analysis": "w",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "w"
           },
@@ -244,10 +260,14 @@
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT does not attest g here, and its noun “voice” does not fit the garment list."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT does not attest g here, and its noun “voice” does not fit the garment list."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -293,7 +313,7 @@
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -339,6 +359,6 @@
     "tfVersion": "0.4.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "tablet": "KTU 2.27"
 }

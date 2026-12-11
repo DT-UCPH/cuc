@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Conservatively audit feminine-ending encodings in reviewed CUC TSVs."""
+"""Conservatively audit feminine-ending encodings in tablet files."""
 
 from __future__ import annotations
 
@@ -9,6 +9,12 @@ import sys
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Iterable, Sequence
+
+for parent in Path(__file__).resolve().parents:
+    if (parent / "agent" / "tablet_json.py").is_file():
+        sys.path.insert(0, str(parent / "agent"))
+        break
+from tablet_json import labelled_rows, tablet_files  # noqa: E402
 
 
 FEMININE_POS_RE = re.compile(r"(?:\bn\.\s*f\.|\bDN\s+f\.)", re.IGNORECASE)
@@ -36,29 +42,16 @@ def parse_args(argv: Sequence[str]) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description=(
             "Audit mechanically provable feminine-ending errors in reviewed "
-            "eight-column TSV files."
+            "annotation files."
         )
     )
     parser.add_argument(
         "paths",
         nargs="*",
-        default=["reviewed"],
-        help="TSV files or directories to scan (default: reviewed)",
+        default=["annotations"],
+        help="tablet JSON files or directories to scan (default: annotations)",
     )
     return parser.parse_args(argv)
-
-
-def collect_tsvs(raw_paths: Iterable[str]) -> list[Path]:
-    paths: set[Path] = set()
-    for raw in raw_paths:
-        path = Path(raw)
-        if path.is_dir():
-            paths.update(candidate for candidate in path.rglob("*.tsv") if candidate.is_file())
-        elif path.is_file():
-            paths.add(path)
-        else:
-            raise FileNotFoundError(raw)
-    return sorted(paths)
 
 
 def declared_lexeme_ends_in_t(value: str) -> bool:
@@ -92,9 +85,10 @@ def nominal_number(pos: str) -> str | None:
     return next(iter(numbers)) if len(numbers) == 1 else None
 
 
-def inspect_row(path: Path, line_number: int, columns: list[str]) -> list[Issue]:
-    token_id, surface = columns[0].strip(), columns[1].strip()
-    analysis, lexeme, pos = columns[3].strip(), columns[4].strip(), columns[5].strip()
+def inspect_row(path: Path, line_number: int, row: dict[str, str]) -> list[Issue]:
+    token_id, surface, analysis, lexeme, pos = (
+        row[name].strip() for name in ("id", "surface form", "morphological parsing", "DULAT", "POS")
+    )
     issues: list[Issue] = []
 
     if not token_id.isdigit() or not FEMININE_POS_RE.search(pos):
@@ -149,42 +143,22 @@ def inspect_row(path: Path, line_number: int, columns: list[str]) -> list[Issue]
 
 
 def inspect_file(path: Path) -> list[Issue]:
-    issues: list[Issue] = []
-    with path.open(encoding="utf-8-sig") as source:
-        for line_number, raw_line in enumerate(source, start=1):
-            if not raw_line.strip() or raw_line.lstrip().startswith("#"):
-                continue
-            columns = raw_line.rstrip("\r\n").split("\t")
-            if columns[0].strip().lower() == "id":
-                continue
-            if len(columns) != 8:
-                token_id = columns[0].strip() if columns else ""
-                surface = columns[1].strip() if len(columns) > 1 else ""
-                issues.append(
-                    Issue(
-                        path,
-                        line_number,
-                        token_id,
-                        surface,
-                        "invalid-column-count",
-                        f"expected 8 TSV columns, found {len(columns)}",
-                    )
-                )
-                continue
-            issues.extend(inspect_row(path, line_number, columns))
-    return issues
+    return [
+        issue for line_number, row in labelled_rows(path)
+        for issue in inspect_row(path, line_number, row)
+    ]
 
 
 def main(argv: Sequence[str] | None = None) -> int:
     args = parse_args(argv or sys.argv[1:])
     try:
-        paths = collect_tsvs(args.paths)
+        paths = tablet_files(args.paths)
     except FileNotFoundError as error:
         print(f"error: path not found: {error}", file=sys.stderr)
         return 2
 
     if not paths:
-        print("error: no TSV files found", file=sys.stderr)
+        print("error: no tablet files found", file=sys.stderr)
         return 2
 
     issues = [issue for path in paths for issue in inspect_file(path)]
@@ -197,7 +171,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             )
 
     print(
-        f"Scanned {len(paths)} TSV file(s); found {len(issues)} issue(s).",
+        f"Scanned {len(paths)} tablet file(s); found {len(issues)} issue(s).",
         file=sys.stderr,
     )
     return 1 if issues else 0

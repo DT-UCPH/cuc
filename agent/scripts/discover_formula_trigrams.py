@@ -2,9 +2,16 @@
 """Discover frequent three-token formulas from parsed tablet TSV files."""
 
 import argparse
+import sys
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+
+from tablet_json import table_lines  # noqa: E402
 
 
 @dataclass(frozen=True)
@@ -27,7 +34,7 @@ class TrigramRecord:
 
 def _iter_rows(path: Path) -> list[tuple[str, TokenPayload]]:
     out: list[tuple[str, TokenPayload]] = []
-    for line in path.read_text(encoding="utf-8").splitlines():
+    for line in table_lines(path):
         if not line.strip() or line.lstrip().startswith("#"):
             continue
         parts = line.split("\t")
@@ -46,7 +53,7 @@ def _iter_rows(path: Path) -> list[tuple[str, TokenPayload]]:
 
 def discover_trigrams(
     out_dir: Path,
-    file_glob: str = "KTU 1.*.tsv",
+    file_glob: str = "KTU 1.*.json",
 ) -> tuple[Counter[tuple[str, str, str]], dict[tuple[str, str, str], Counter[TrigramRecord]]]:
     count_by_surface_trigram: Counter[tuple[str, str, str]] = Counter()
     payload_by_surface_trigram: dict[tuple[str, str, str], Counter[TrigramRecord]] = defaultdict(
@@ -75,7 +82,7 @@ def discover_trigrams(
 def main() -> int:
     parser = argparse.ArgumentParser(description="Discover frequent three-token formulas.")
     parser.add_argument("--out-dir", default="out", help="Parsed tablet directory")
-    parser.add_argument("--file-glob", default="KTU 1.*.tsv", help="Tablet filename glob")
+    parser.add_argument("--file-glob", default="KTU 1.*.json", help="Tablet filename glob")
     parser.add_argument("--top", type=int, default=60, help="Top N trigrams to print")
     parser.add_argument(
         "--min-count",

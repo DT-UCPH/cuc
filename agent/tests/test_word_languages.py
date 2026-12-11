@@ -1,102 +1,83 @@
-from hashlib import sha256
+"""The parser treats every word alike; its tables record which words are not Ugaritic."""
+
 import json
-from pathlib import Path
 from unittest.mock import patch
 
 import pytest
 
+from linter.lint import lint_file
 from pipeline.tablet_parsing import PipelineConfig, TabletParsingPipeline
-from word_languages import WORD_LANGUAGES_FILENAME, load_word_languages, skipped_word_languages
+from tablet_json import build_table, write_table
 
 
-TABLET = "KTU 1.53.tsv"
-RAW = (
-    "#---------------------------- KTU 1.53 1\n"
-    "10\tbn\tbn\tbn\n"
-    "11\tʿil\tʿil\tʿil\n"
-    "#---------------------------- KTU 1.53 2\n"
-    "12\tmlk\tmlk\tmlk\n"
-    "13\tṯlṯ\tṯlṯ\tṯlṯ\n"
-    "14\t16\t16\t16\n"
-)
-
-
-def export_fixture(tmp_path: Path) -> Path:
-    directory = tmp_path / "source"
-    directory.mkdir()
-    source = directory / TABLET
-    source.write_text(RAW, encoding="utf-8")
-    manifest = {
-        TABLET: {
-            "sha256": sha256(source.read_bytes()).hexdigest(),
-            "skipped": {"11": "Hurrian", "12": "Akkadian", "13": None, "14": None},
-        },
-    }
-    (directory / WORD_LANGUAGES_FILENAME).write_text(json.dumps(manifest), encoding="utf-8")
-    return source
-
-
-@pytest.mark.parametrize("include_existing", [False, True])
-def test_pipeline_holds_words_out_and_keeps_their_positions(tmp_path, include_existing):
-    source = export_fixture(tmp_path)
-    output = tmp_path / "out" / TABLET
-    output.parent.mkdir()
-    if include_existing:
-        output.write_text(
-            "#---------------------------- KTU 1.53 1\n"
-            "10\tbn\tbn/\tbn\tn.\tson\t\n"
-            "11\tʿil\til/\til\tn.\tgod\t\n"
-            "11\tʿil\til/\til\tDN\tEl\t\n"
-            "#---------------------------- KTU 1.53 2\n"
-            "12\tmlk\tmlk/\tmlk\tn.\tking\t\n"
-            "13\tṯlṯ\tṯlṯ/\tṯlṯ\tnum.\tthree\t\n"
-            "14\t16\t?\t?\t?\t?\t\n",
-            encoding="utf-8",
-        )
+def test_the_parser_analyses_every_word_and_records_its_language(tmp_path):
+    source = tmp_path / "0.4.0" / "KTU 1.53.tsv"
+    source.parent.mkdir()
+    source.write_text(
+        "#---------------------------- KTU 1.53 1\n10\tbn\tbn\tbn\n11\tmlk\tmlk\tmlk\n14\t16\t16\t16\n", encoding="utf-8")
+    (source.parent / "word_languages.json").write_text(json.dumps(
+        {source.name: {"skipped": {"11": "Hurrian", "14": None}}}), encoding="utf-8")
     pipeline = TabletParsingPipeline(PipelineConfig(
-        source_dir=source.parent,
-        out_dir=output.parent,
-        dulat_db=tmp_path / "dulat.sqlite",
-        udb_db=tmp_path / "udb.sqlite",
-        include_existing=include_existing,
-        refresh_reports=False,
-    ))
-
-    class Forms(dict):
-        def get(self, word, default):
-            assert word == "bn" or word == "16", word
-            return default
+        source_dir=source.parent, out_dir=tmp_path / "out", dulat_db=tmp_path / "dulat.sqlite",
+        udb_db=tmp_path / "udb.sqlite", refresh_reports=False))
+    seen = []
 
     def refine(_targets):
-        text = output.read_text(encoding="utf-8")
-        assert all(f"{token}\t" not in text for token in range(11, 15))
-        output.write_text(text.replace("#---------------------------- ", "# "), encoding="utf-8")
+        text = (pipeline.work_dir / source.name).read_text(encoding="utf-8")
+        seen.append([token for token in (10, 11, 14) if f"\n{token}\t" in text])
         return {}
 
     with (
-        patch("pipeline.tablet_parsing.bootstrap.load_dulat_forms", return_value=Forms()),
+        patch("pipeline.tablet_parsing.bootstrap.load_dulat_forms", return_value={}),
         patch.object(pipeline, "refine_targets", side_effect=refine),
-        patch.object(pipeline, "instruction_refine_targets", side_effect=refine),
-        patch.object(pipeline, "apply_refinement_steps", side_effect=refine),
+        patch.object(pipeline, "instruction_refine_targets", return_value={}),
+        patch.object(pipeline, "apply_refinement_steps", return_value={}),
     ):
         summary = pipeline.run()
-
-    lines = output.read_text(encoding="utf-8").splitlines()
-    assert summary["words_skipped_for_language"] == 3
+    assert seen == [[10, 11]]
     assert summary["numeric_tokens_held_out"] == 1
-    assert lines[0] == "# KTU 1.53 1"
-    assert lines[1].startswith("10\tbn\t")
-    assert lines[2:] == [
-        "11\tˤil\t?\t?\t?\t?\tNo Ugaritic analysis (Hurrian).",
-        "# KTU 1.53 2",
-        "12\tmlk\t?\t?\t?\t?\tNo Ugaritic analysis (Akkadian).",
-        "13\tṯlṯ\t?\t?\t?\t?\tNo Ugaritic analysis (language unassigned).",
-        "14\t16\t16\t\tnumeric\t\t",
-    ]
+    assert [path.name for path in (tmp_path / "out").iterdir()] == ["KTU 1.53.json"]
+    table = json.loads((tmp_path / "out" / "KTU 1.53.json").read_text(encoding="utf-8"))
+    assert (table["tablet"], table["tfVersion"]) == ("KTU 1.53", "0.4.0")
+    assert [(word["surface"], word["language"], word["writingSystem"]) for word in table["lines"][0]["words"]] == [
+        ("bn", "ugaritic", "alphabetic"), ("mlk", "hurrian", "alphabetic"), ("16", "unassigned", "alphabetic")]
 
 
-def test_parser_rejects_language_metadata_from_a_different_export(tmp_path):
-    source = export_fixture(tmp_path)
-    source.write_text(RAW.replace("13\tṯlṯ", "13\tṯlṯm"), encoding="utf-8")
-    with pytest.raises(ValueError, match="metadata does not match"):
-        skipped_word_languages(source, load_word_languages(source.parent))
+def pipeline(tmp_path, out_dir):
+    source = tmp_path / "source" / "0.4.0"
+    source.mkdir(parents=True)
+    (source / "KTU 1.53.tsv").write_text("# KTU 1.53 1\n10\tbn\tbn\tbn\n", encoding="utf-8")
+    return TabletParsingPipeline(PipelineConfig(
+        source_dir=source, out_dir=out_dir, dulat_db=tmp_path / "dulat.sqlite",
+        udb_db=tmp_path / "udb.sqlite", refresh_reports=False))
+
+
+def test_tables_are_not_written_to_the_directory_of_another_tf_version(tmp_path):
+    out_dir = tmp_path / "auto_parsing" / "0.2.8"
+    with pytest.raises(ValueError, match="0.4.0.*0.2.8"):
+        pipeline(tmp_path, out_dir).run()
+    assert not out_dir.exists()
+
+
+def test_tables_of_another_tf_version_are_not_read_as_context(tmp_path):
+    out_dir = tmp_path / "out"
+    write_table(out_dir / "KTU 1.1.json", build_table(["# KTU 1.1 1", "1\tb\tb\tb\tprep.\tin\t"], "KTU 1.1", "0.2.8", None))
+    with pytest.raises(ValueError, match="KTU 1.1.json.*0.2.8.*0.4.0"):
+        pipeline(tmp_path, out_dir).run()
+    assert [path.name for path in out_dir.iterdir()] == ["KTU 1.1.json"]
+
+
+@pytest.mark.parametrize("languages, flagged", [(None, {"10", "11"}), ({"11": "hurrian"}, {"10"})])
+def test_the_linter_does_not_judge_other_languages_by_ugaritic_rules(tmp_path, languages, flagged):
+    path = tmp_path / "KTU 1.53.json"
+    write_table(path, build_table(
+        ["# KTU 1.53 1", "10\tmlkd\tmlk/+d\tmlk\tn. m.\tking\t", "11\tildd\til/+d\til\tn. m.\tgod\t"],
+        "KTU 1.53", "0.4.0", languages))
+    issues = lint_file(
+        path=path, dulat_forms={}, entry_meta={}, lemma_map={}, entry_stems={}, entry_gender={},
+        udb_words=set(), baseline=None, db_checks=False)
+    errors = [issue for issue in issues if issue.level == "error"]
+    assert {issue.line_id for issue in errors} == flagged
+    # The reported line is the line of the analysis in the JSON file.
+    printed = path.read_text(encoding="utf-8").splitlines()
+    assert all(json.dumps(issue.analysis) in printed[issue.line_no - 1] for issue in errors)

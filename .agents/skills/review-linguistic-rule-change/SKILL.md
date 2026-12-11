@@ -35,7 +35,7 @@ Classify every hit as:
 - ambiguous: evidence does not select one analysis;
 - unrelated surface match.
 
-Inspect automatic parser code and tests separately from reviewed TSVs. Correct reviewed data only when asked; correct automatic parsing at the rule source when the behavior should generalize.
+Inspect automatic parser code and tests separately from reviewed annotations. Correct reviewed data only when asked; correct automatic parsing at the rule source when the behavior should generalize.
 
 ## Choose the Smallest Durable Change
 

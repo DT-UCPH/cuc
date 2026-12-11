@@ -43,6 +43,7 @@ from pipeline.config.l_preposition_bigram_rules import (
 from numeric_tokens import NUMERIC_POS, is_numeric_surface, numeric_row_error
 from project_paths import get_project_paths
 from reviewed_schema import reviewed_record_error
+from tablet_json import table_lines
 from text_fabric.editorial_lookup import (
     analysis_target_surface,
     edited_reading_from_annotation,
@@ -2078,16 +2079,15 @@ def is_labeled_tsv_header_row(parts: List[str]) -> bool:
     )
 
 
-def file_has_reviewed_sign_span_column(path: Path, lines: List[str]) -> bool:
+def file_has_reviewed_sign_span_column(lines: List[str]) -> bool:
     for raw in lines:
         if not raw.strip() or is_cuc_separator_line(raw):
             continue
         parts = raw.split("\t")
         if is_labeled_tsv_header_row(parts):
             return len(parts) >= 3 and parts[2].strip().lower() == SIGN_SPAN_HEADER
-        first = (parts[0] if parts else "").strip()
-        if first.isdigit():
-            return path.parent.name == "reviewed" and len(parts) >= 8
+        if (parts[0] if parts else "").strip().isdigit():
+            return False
     return False
 
 
@@ -2587,15 +2587,21 @@ def lint_file(
     generic_override_lexemes: Optional[set[str]] = None,
     onomastic_override_pos: Optional[Dict[Tuple[str, str], set[str]]] = None,
     generic_override_analyses: Optional[Dict[str, set[str]]] = None,
+    lines: Optional[List[str]] = None,
 ):
+    """Check one file, or the `lines` of a table that is not on disk.
+
+    Words that the file gives another language are not judged by Ugaritic rules.
+    """
     issues: List[Issue] = []
     generic_override_lexemes = generic_override_lexemes or set()
     onomastic_override_pos = onomastic_override_pos or {}
     generic_override_analyses = generic_override_analyses or {}
 
-    lines = path.read_text(encoding="utf-8").splitlines()
+    if lines is None:
+        lines = table_lines(path, ugaritic_only=True)
     is_out_tsv_file = path.parent.name == "out"
-    has_reviewed_sign_span_column = file_has_reviewed_sign_span_column(path, lines)
+    has_reviewed_sign_span_column = file_has_reviewed_sign_span_column(lines)
 
     invalid_reviewed_lines: set[int] = set()
     if has_reviewed_sign_span_column:
@@ -5766,7 +5772,7 @@ def main():
     parser.add_argument(
         "files",
         nargs="+",
-        help="Input labeled files (.txt) or raw CUC tablet files (.tsv)",
+        help="Automatic tables or annotation files (.json), or raw CUC tablet rows",
     )
     parser.add_argument("--html", help="Write HTML report to file")
     paths = get_project_paths(Path(__file__).resolve().parents[1])

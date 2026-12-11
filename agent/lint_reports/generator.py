@@ -32,9 +32,9 @@ class LintReportGenerator:
         self.plotter = SvgTrendPlotter()
 
     def run(self) -> int:
-        files = sorted(self.out_dir.glob("*.tsv"))
+        files = sorted(self.out_dir.glob("KTU *.json"))
         if not files:
-            raise RuntimeError(f"No TSV files found under {self.out_dir}.")
+            raise RuntimeError(f"No tablet files found under {self.out_dir}.")
         if not self.dulat_db.exists():
             raise RuntimeError("Missing DULAT sqlite: %s" % self.dulat_db)
         if not self.udb_db.exists():

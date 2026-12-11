@@ -4,13 +4,18 @@ from pathlib import Path
 from unittest.mock import patch
 
 from pipeline.tablet_parsing import PipelineConfig, TabletParsingPipeline
+from tablet_json import build_table, table_lines, write_table
+
+
+def write_rows(path: Path, rows: str) -> None:
+    write_table(path, build_table(("# KTU 1.1 1\n" + rows).splitlines(), path.stem, "0.4.0", None))
 
 
 class TabletParsingPipelineTest(unittest.TestCase):
     def test_pipeline_uses_integrated_spacy_formula_context_step(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -59,7 +64,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_pipeline_uses_integrated_spacy_offering_context_step(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -85,7 +90,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_pipeline_uses_integrated_spacy_l_context_step(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -107,7 +112,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_pipeline_uses_integrated_spacy_baal_and_ydk_context_steps(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -148,7 +153,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_pipeline_uses_integrated_spacy_k_context_step(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -171,7 +176,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_default_glob_includes_ktu2_family(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -193,7 +198,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_select_targets_missing_only(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -201,7 +206,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
             (src / "KTU 1.1.tsv").write_text("", encoding="utf-8")
             (src / "KTU 1.2.tsv").write_text("", encoding="utf-8")
             (src / "KTU 1.3.tsv").write_text("", encoding="utf-8")
-            (out / "KTU 1.1.tsv").write_text("", encoding="utf-8")
+            (out / "KTU 1.1.json").write_text("", encoding="utf-8")
 
             config = PipelineConfig(
                 source_dir=src,
@@ -218,7 +223,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_select_targets_explicit(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -234,14 +239,14 @@ class TabletParsingPipelineTest(unittest.TestCase):
                 include_existing=False,
             )
             pipeline = TabletParsingPipeline(config=config)
-            targets = pipeline.select_targets(explicit_names=["KTU 1.171.tsv", "KTU 1.170.tsv"])
+            targets = pipeline.select_targets(explicit_names=["KTU 1.171.tsv", "KTU 1.170"])
 
             self.assertEqual([p.name for p in targets], ["KTU 1.170.tsv", "KTU 1.171.tsv"])
 
     def test_run_dry_run_returns_summary(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -266,14 +271,14 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_partition_targets_for_bootstrap_preserves_existing_outputs(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
 
             (src / "KTU 1.1.tsv").write_text("", encoding="utf-8")
             (src / "KTU 1.2.tsv").write_text("", encoding="utf-8")
-            (out / "KTU 1.1.tsv").write_text("id\tsurface form\n", encoding="utf-8")
+            (out / "KTU 1.1.json").write_text("", encoding="utf-8")
 
             config = PipelineConfig(
                 source_dir=src,
@@ -293,16 +298,13 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_run_include_existing_applies_instruction_refinement(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
 
             (src / "KTU 1.1.tsv").write_text("", encoding="utf-8")
-            (out / "KTU 1.1.tsv").write_text(
-                "1\thwt\thwt(I)/\thwt (I)\tn.\tword\n",
-                encoding="utf-8",
-            )
+            write_rows(out / "KTU 1.1.json", "1\thwt\thwt(I)/\thwt (I)\tn.\tword\t\n")
 
             config = PipelineConfig(
                 source_dir=src,
@@ -348,15 +350,15 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_run_include_existing_runs_refine_targets_for_preserved_outputs(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
 
             (src / "KTU 1.1.tsv").write_text("", encoding="utf-8")
-            (out / "KTU 1.1.tsv").write_text(
+            write_rows(
+                out / "KTU 1.1.json",
                 "1\tyˤšr\t!y!ˤšr[:d\t/ʕ-š-r/\tvb D prefc.\tlegacy gloss\t\n",
-                encoding="utf-8",
             )
 
             config = PipelineConfig(
@@ -404,7 +406,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_refine_targets_passes_direct_attestation_index(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -455,7 +457,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_suffix_payload_collapse_runs_after_known_ambiguities(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -563,7 +565,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
     def test_pipeline_includes_attested_split_token_merge_step(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            src = root / "cuc_tablets_tsv"
+            src = root / "cuc_tablets_tsv" / "0.4.0"
             out = root / "out"
             src.mkdir(parents=True)
             out.mkdir(parents=True)
@@ -599,12 +601,15 @@ class TabletParsingPipelineTest(unittest.TestCase):
     )
 
     def _numeric_pipeline(self, root: Path) -> TabletParsingPipeline:
-        src = root / "cuc_tablets_tsv"
+        src = root / "cuc_tablets_tsv" / "0.4.0"
         out = root / "out"
         src.mkdir(parents=True)
         out.mkdir(parents=True)
         (src / "KTU 9.1.tsv").write_text("", encoding="utf-8")
-        (out / "KTU 9.1.tsv").write_text(self.NUMERIC_TABLET, encoding="utf-8")
+        write_table(
+            out / "KTU 9.1.json",
+            build_table(self.NUMERIC_TABLET.splitlines(), "KTU 9.1", "0.4.0", None),
+        )
         return TabletParsingPipeline(
             config=PipelineConfig(
                 source_dir=src,
@@ -620,16 +625,16 @@ class TabletParsingPipelineTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
             pipeline = self._numeric_pipeline(root)
-            out_file = root / "out" / "KTU 9.1.tsv"
+            work_file = pipeline.work_dir / "KTU 9.1.tsv"
             seen_by_stage = {}
 
             def stage(name, summary):
                 def run_stage(targets):
-                    text = out_file.read_text(encoding="utf-8")
+                    text = work_file.read_text(encoding="utf-8")
                     seen_by_stage[name] = text
                     # Refinement respells separators; numeric rows must still find their line.
-                    out_file.write_text(
-                        text.replace("#---------------------------- ", "# "), encoding="utf-8"
+                    work_file.write_text(
+                        text.replace("# ", "#---------------------------- "), encoding="utf-8"
                     )
                     return summary
 
@@ -657,7 +662,7 @@ class TabletParsingPipelineTest(unittest.TestCase):
                 with self.subTest(stage=name):
                     self.assertNotIn("11\t7", text)
             self.assertEqual(
-                out_file.read_text(encoding="utf-8"),
+                "".join(f"{row}\n" for row in table_lines(root / "out" / "KTU 9.1.json")[1:] if row),
                 "# KTU 9.1 1\n"
                 "10\tpls\tpls/\tpls\tPN\tpls\t\n"
                 "11\t7\t7\t\tnumeric\t\t\n"
@@ -665,10 +670,11 @@ class TabletParsingPipelineTest(unittest.TestCase):
                 "12\tbn\tbn(I)/\tbn (I)\tn. m.\tson\t\n",
             )
 
-    def test_run_restores_numeric_tokens_when_a_stage_fails(self):
+    def test_a_stage_that_fails_leaves_the_published_table_alone(self):
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
             pipeline = self._numeric_pipeline(root)
+            published = (root / "out" / "KTU 9.1.json").read_bytes()
             with (
                 patch.object(pipeline, "refine_targets", return_value={}),
                 patch.object(pipeline, "instruction_refine_targets", return_value={}),
@@ -679,10 +685,20 @@ class TabletParsingPipelineTest(unittest.TestCase):
                 with self.assertRaises(RuntimeError):
                     pipeline.run(dry_run=False)
 
-            self.assertIn(
-                "11\t7\t7\t\tnumeric\t\t\n",
-                (root / "out" / "KTU 9.1.tsv").read_text(encoding="utf-8"),
-            )
+            self.assertEqual((root / "out" / "KTU 9.1.json").read_bytes(), published)
+
+    def test_an_invalid_table_keeps_the_other_tables_from_being_published(self):
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            root = Path(tmp_dir)
+            pipeline = self._numeric_pipeline(root)
+            published = (root / "out" / "KTU 9.1.json").read_bytes()
+            row = "10\tpls\tnew/\tpls\tPN\tpls\t"
+            pipeline.work_dir.mkdir(parents=True, exist_ok=True)
+            (pipeline.work_dir / "KTU 9.1.tsv").write_text(f"# KTU 9.1 1\n{row}\n", encoding="utf-8")
+            (pipeline.work_dir / "KTU 9.2.tsv").write_text(f"# KTU 9.2 1\n{row}\textra\n", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "KTU 9.2: expected 7 fields"):
+                pipeline.publish([pipeline.config.source_dir / f"KTU 9.{n}.tsv" for n in (1, 2)])
+            self.assertEqual((root / "out" / "KTU 9.1.json").read_bytes(), published)
 
 
 if __name__ == "__main__":

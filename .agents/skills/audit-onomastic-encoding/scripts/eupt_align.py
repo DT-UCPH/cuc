@@ -13,7 +13,7 @@ import csv, json, os, re, sqlite3, collections, sys
 
 def _repo_root(start):
     for c in [start, *start.parents]:
-        if (c / "reviewed").is_dir() and (c / "agent").is_dir():
+        if (c / "annotations").is_dir() and (c / "agent").is_dir():
             return c
     raise SystemExit("run from inside the cuc-origin repo")
 
@@ -90,9 +90,10 @@ for r in mod.execute("select ref_norm, data_json from module_records "
 HDR = re.compile(r"^# KTU \S+ ([IVX]+):(\d+)")
 rows = collections.defaultdict(list)
 loc = None
-path = f"{R}/reviewed/KTU {TABLET}.tsv"
-for raw in open(path, encoding="utf-8"):
-    f = raw.rstrip("\n").split("\t")
+sys.path.insert(0, f"{R}/agent")
+from tablet_json import table_lines  # noqa: E402
+for raw in table_lines(Path(f"{R}/annotations/KTU {TABLET}.json")):
+    f = raw.split("\t")
     if f[0].startswith("#"):
         m = HDR.match(f[0]); loc = (m.group(1), int(m.group(2))) if m else None
         continue

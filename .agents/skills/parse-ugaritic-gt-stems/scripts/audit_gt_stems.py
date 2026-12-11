@@ -1,28 +1,22 @@
 #!/usr/bin/env python3
-"""Audit explicit Gt-stem markers in labeled Ugaritic TSV files."""
+"""Audit explicit Gt-stem markers in Ugaritic tablet files."""
 
 from __future__ import annotations
 
 import argparse
-import csv
 import re
 import sys
 from pathlib import Path
 
+for parent in Path(__file__).resolve().parents:
+    if (parent / "agent" / "tablet_json.py").is_file():
+        sys.path.insert(0, str(parent / "agent"))
+        break
+from tablet_json import labelled_rows, tablet_files  # noqa: E402
+
 FIRM_GT_POS_RE = re.compile(r"^\s*vb\.?\s+Gt(?![?/\w])", re.IGNORECASE)
 ROOT_RE = re.compile(r"^/(?P<first>[^-/()])(?:[-(])")
 REVERSED_ELIDED_FIRST_RE = re.compile(r"]t]\((?P<first>[nh])", re.IGNORECASE)
-
-
-def iter_tsv_paths(values: list[str]) -> list[Path]:
-    paths: list[Path] = []
-    for value in values:
-        path = Path(value)
-        if path.is_dir():
-            paths.extend(sorted(path.glob("*.tsv")))
-        elif path.suffix == ".tsv":
-            paths.append(path)
-    return paths
 
 
 def split_variants(value: str) -> list[str]:
@@ -39,52 +33,45 @@ def variant(values: list[str], index: int) -> str:
 
 def audit_file(path: Path, *, selected_ids: set[str]) -> list[str]:
     issues: list[str] = []
-    with path.open(encoding="utf-8", newline="") as handle:
-        reader = csv.DictReader(handle, delimiter="\t")
-        required = {"id", "surface form", "morphological parsing", "DULAT", "POS"}
-        if not reader.fieldnames or not required.issubset(reader.fieldnames):
-            return [f"{path}: unsupported TSV header"]
-        for line_no, row in enumerate(reader, 2):
-            line_id = (row.get("id") or "").strip()
-            if not line_id or line_id.startswith("#"):
+    for line_no, row in labelled_rows(path):
+        line_id = row["id"]
+        if selected_ids and line_id not in selected_ids:
+            continue
+        surface = (row.get("surface form") or "").strip()
+        analyses = split_variants(row.get("morphological parsing") or "")
+        pos_values = split_variants(row.get("POS") or "")
+        dulat_values = split_variants(row.get("DULAT") or "")
+        for index, analysis in enumerate(analyses):
+            pos = variant(pos_values, index)
+            if not FIRM_GT_POS_RE.search(pos):
                 continue
-            if selected_ids and line_id not in selected_ids:
+            dulat = variant(dulat_values, index)
+            prefix = f"{path}:{line_no} {line_id} {surface}"
+            if "]t]" not in analysis:
+                issues.append(f"{prefix}\tmissing-Gt-marker\t{analysis}")
                 continue
-            surface = (row.get("surface form") or "").strip()
-            analyses = split_variants(row.get("morphological parsing") or "")
-            pos_values = split_variants(row.get("POS") or "")
-            dulat_values = split_variants(row.get("DULAT") or "")
-            for index, analysis in enumerate(analyses):
-                pos = variant(pos_values, index)
-                if not FIRM_GT_POS_RE.search(pos):
-                    continue
-                dulat = variant(dulat_values, index)
-                prefix = f"{path}:{line_no} {line_id} {surface}"
-                if "]t]" not in analysis:
-                    issues.append(f"{prefix}\tmissing-Gt-marker\t{analysis}")
-                    continue
-                reversed_match = REVERSED_ELIDED_FIRST_RE.search(analysis)
-                root_match = ROOT_RE.match(dulat)
-                if (
-                    reversed_match is not None
-                    and root_match is not None
-                    and reversed_match.group("first") == root_match.group("first")
-                ):
-                    issues.append(
-                        f"{prefix}\tGt-marker-before-elided-first-radical\t{analysis}"
-                    )
+            reversed_match = REVERSED_ELIDED_FIRST_RE.search(analysis)
+            root_match = ROOT_RE.match(dulat)
+            if (
+                reversed_match is not None
+                and root_match is not None
+                and reversed_match.group("first") == root_match.group("first")
+            ):
+                issues.append(
+                    f"{prefix}\tGt-marker-before-elided-first-radical\t{analysis}"
+                )
     return issues
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("paths", nargs="+", help="TSV files or directories containing TSVs")
+    parser.add_argument("paths", nargs="+", help="tablet JSON files or directories")
     parser.add_argument("--id", action="append", default=[], help="limit the audit to one token ID")
     args = parser.parse_args()
 
-    paths = iter_tsv_paths(args.paths)
+    paths = tablet_files(args.paths)
     if not paths:
-        parser.error("no TSV files found")
+        parser.error("no tablet files found")
     selected_ids = set(args.id)
     issues = [
         issue for path in paths for issue in audit_file(path, selected_ids=selected_ids)

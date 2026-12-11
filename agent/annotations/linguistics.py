@@ -4,23 +4,43 @@ from __future__ import annotations
 
 from pathlib import Path
 import sys
-import tempfile
 
 
 HEADER = "id\tsurface form\tsign span\tmorphological parsing\tDULAT\tPOS\tgloss\tcomments"
 
 
-def projected_comment(alternative: dict, render) -> str:
-    published = render(alternative["comment"])
-    notes = alternative.get("reviewNotes")
-    return published + ("##" + " ".join(map(render, notes)) if notes else "")
+def projected_comment(alternative: dict) -> str:
+    """The comments as the linter reads them: the published ones, then the internal ones after ``##``."""
+    def text(internal):
+        return " ".join("".join(part["text"] for part in comment["content"])
+                        for comment in alternative["comments"] if comment.get("internal", False) is internal)
+
+    notes = text(True)
+    return text(False) + ("##" + notes if notes else "")
 
 
-def comment_labels(parts: list[dict]) -> str:
-    return "".join(part["text"] for part in parts)
+def annotation_fields(annotation: dict, alternative: dict) -> list[str]:
+    """Surface, sign span and analysis of one alternative, in the order of HEADER after the ID."""
+    words = annotation.get("words", [])
+    if "editedSurface" in annotation:
+        surface = annotation["editedSurface"]
+        sign_span = ""
+    else:
+        surface = "".join(word["surface"].strip() for word in words)
+        # Keep the legacy paired-row reconstruction convention.
+        sign_span = "" if annotation.get("reconstruction") else "".join(word["signSpan"] for word in words)
+    # Citation metadata is immaterial to linguistic checks. Retain its
+    # printed label where it occurs in the prose.
+    return [surface, sign_span, alternative["analysis"], alternative["dulat"]["label"],
+            alternative["pos"], alternative["gloss"], projected_comment(alternative)]
 
 
-def lint_rows(annotations: list[dict]) -> tuple[str, dict]:
+def row_text(fields: list[str]) -> str:
+    """One physical line per alternative. This view does not modify the JSON text."""
+    return "\t".join(" ".join(field.splitlines()).replace("\t", " ") for field in fields)
+
+
+def lint_rows(annotations: list[dict]) -> tuple[list[str], dict]:
     lines = [HEADER]
     locations = {}
     last_reference = None
@@ -30,31 +50,12 @@ def lint_rows(annotations: list[dict]) -> tuple[str, dict]:
         if reference != last_reference:
             lines.append("# " + target["line"])
             last_reference = reference
-        words = annotation.get("words", [])
-        if "editedSurface" in annotation:
-            surface = annotation["editedSurface"]
-            sign_span = ""
-        else:
-            surface = "".join(word["surface"].strip() for word in words)
-            # Keep the legacy paired-row reconstruction convention.
-            sign_span = "" if annotation.get("reconstruction") else "".join(
-                word["signSpan"] for word in words
-            )
         for alternative in annotation["alternatives"]:
-            # Citation metadata is immaterial to linguistic checks. Retain its
-            # printed label where it occurs in the prose.
-            comment = projected_comment(alternative, comment_labels)
-            fields = [
-                str(ordinal), surface, sign_span, alternative["analysis"], alternative["dulat"]["label"],
-                alternative["pos"], alternative["gloss"], comment,
-            ]
-            # The linter's row API uses a single physical line per variant.
-            # This projection is ephemeral and does not modify the JSON text.
-            lines.append("\t".join(" ".join(field.splitlines()).replace("\t", " ") for field in fields))
+            lines.append(row_text([str(ordinal), *annotation_fields(annotation, alternative)]))
             locations[len(lines)] = {
                 "annotation": annotation["id"], "target": target, "alternative": alternative["id"],
             }
-    return "\n".join(lines) + "\n", locations
+    return lines, locations
 
 
 def lint_morphology(document: dict) -> list[dict]:
@@ -66,29 +67,29 @@ def lint_morphology(document: dict) -> list[dict]:
         lint_file, load_generic_override_analyses, load_generic_override_lexemes,
         load_onomastic_override_pos,
     )
+    from tablet_json import is_checked
 
     generic_path = agent_dir / "data_sources" / "generic_parsing_overrides.tsv"
     lexemes = load_generic_override_lexemes(generic_path)
     analyses = load_generic_override_analyses(generic_path)
     onomastics = load_onomastic_override_pos(agent_dir / "data_sources" / "onomastic_gloss_overrides.tsv")
-    primary = [item for item in document["annotations"] if item["role"] == "primary"]
-    secondary = [[item] for item in document["annotations"] if item["role"] == "secondary"]
+    checked = [item for item in document["annotations"] if is_checked(
+        item.get("language", "ugaritic"), annotation_fields(item, item["alternatives"][0])[0])]
+    primary = [item for item in checked if item["role"] == "primary"]
+    secondary = [[item] for item in checked if item["role"] == "secondary"]
     output = []
-    with tempfile.TemporaryDirectory(prefix="cuc-lint-") as directory:
-        path = Path(directory) / f"{document['tablet']}.tsv"
-        for group in [primary, *secondary]:
-            if not group:
-                continue
-            content, locations = lint_rows(group)
-            path.write_text(content, encoding="utf-8")
-            issues = lint_file(
-                path, {}, {}, {}, {}, {}, None, None, db_checks=False,
-                generic_override_lexemes=lexemes, generic_override_analyses=analyses,
-                onomastic_override_pos=onomastics,
-            )
-            for issue in issues:
-                output.append({
-                    **locations.get(issue.line_no, {}), "severity": issue.level, "message": issue.message,
-                    "field": getattr(issue, "field", None) or "analysis",
-                })
+    for group in [primary, *secondary]:
+        if not group:
+            continue
+        lines, locations = lint_rows(group)
+        issues = lint_file(
+            Path(f"{document['tablet']}.json"), {}, {}, {}, {}, {}, None, None, db_checks=False, lines=lines,
+            generic_override_lexemes=lexemes, generic_override_analyses=analyses,
+            onomastic_override_pos=onomastics,
+        )
+        for issue in issues:
+            output.append({
+                **locations.get(issue.line_no, {}), "severity": issue.level, "message": issue.message,
+                "field": getattr(issue, "field", None) or "analysis",
+            })
     return output

@@ -1,10 +1,11 @@
 # Ugaritic Morphological Labeling Guide for LLM Agents
 
-## Expert feedback and final TSVs
+## Expert feedback and final files
 
-Reviewed files have eight fields: ID, surface, sign span, analysis, DULAT, POS,
-gloss, comments. Final automatic files have seven, without sign span. Both use
-one alternative per row. Packed semicolon/comma examples below describe legacy
+Reviewed tablets are `annotations/KTU *.json` and automatic tables are
+`auto_parsing/<TF version>/KTU *.json`. Both give each word its language and
+writing system and list its alternatives separately. The columns below are the
+fields of one alternative. Packed semicolon/comma examples below describe legacy
 pipeline intermediates, not the final file contract. Multiple lexemes within
 one token use spaces between analyses and ` | ` in DULAT, POS and gloss fields;
 commas and semicolons inside one lexical gloss retain their ordinary meanings.
@@ -101,9 +102,9 @@ Do not duplicate structured `DULAT/POS/gloss` payload in comments.
 Linter mode for this format:
 
 - raw source: `python scripts/export_text_fabric_tablet_sources.py && python linter/lint.py 'generated_sources/cuc_tablets_tsv/<latest-tf-version>/KTU 1.5.tsv' --input-format cuc_tablets_tsv --dulat local_sources/dulat_cache.sqlite --udb local_sources/udb_cache.sqlite`
-- labeled file: `python linter/lint.py 'out/KTU 1.5.tsv' --input-format labeled --dulat local_sources/dulat_cache.sqlite --udb local_sources/udb_cache.sqlite`
-- mixed project runs: `python linter/lint.py 'out/KTU 1.5.tsv' --input-format auto --dulat local_sources/dulat_cache.sqlite --udb local_sources/udb_cache.sqlite`.
-- token-id to KTU header lookup: `python3 scripts/token_ref_index.py --id 139891 --glob 'out/KTU 1.*.tsv'`
+- labeled file: `python linter/lint.py '../auto_parsing/<latest-tf-version>/KTU 1.5.json' --input-format labeled --dulat local_sources/dulat_cache.sqlite --udb local_sources/udb_cache.sqlite`
+- mixed project runs: `python linter/lint.py '../auto_parsing/<latest-tf-version>/KTU 1.5.json' --input-format auto --dulat local_sources/dulat_cache.sqlite --udb local_sources/udb_cache.sqlite`.
+- token-id to KTU header lookup: `python3 scripts/token_ref_index.py --id 139891 --glob '../auto_parsing/<latest-tf-version>/KTU 1.*.json'`
 
 ---
 

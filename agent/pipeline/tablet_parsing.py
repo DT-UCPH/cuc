@@ -1,14 +1,18 @@
-"""Reusable pipeline for parsing KTU tablets into structured out/*.tsv files."""
+"""Reusable pipeline for parsing KTU tablets into JSON tables (``tablet_json``)."""
 
+import json
+import re
+import tempfile
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Dict, List, Optional, Sequence
 
 import scripts.bootstrap_tablet_labeling as bootstrap
 import scripts.refine_results_mentions as refine
-from held_token_rows import HeldTokenRow, hold_out_token_rows, restore_token_rows
+from annotations.source import word_languages
 from lint_reports.generator import LintReportGenerator
-from numeric_tokens import NUMERIC_POS, is_numeric_surface, numeric_row
+from held_token_rows import HeldTokenRow
+from numeric_tokens import hold_out_numeric_rows, restore_numeric_rows
 from pipeline.config.surface_option_allowlist import SURFACE_OPTION_PROPAGATION_ALLOWLIST
 from pipeline.dulat_attestation_index import DulatAttestationIndex
 from pipeline.dulat_attestation_translation_index import DulatAttestationTranslationIndex
@@ -82,14 +86,15 @@ from pipeline.steps.verbal_feature_completion import VerbalFeatureCompletionFixe
 from pipeline.steps.weak_final_sc import WeakFinalSuffixConjugationFixer
 from pipeline.steps.weak_verb import WeakVerbFixer
 from pipeline.steps.ytb_messenger_readings import YtbMessengerReadingPruner
+from tablet_json import build_table, table_lines, tablet_name, write_table
 from text_fabric.editorial_lookup import load_edited_reading_overrides
-from word_languages import load_word_languages, skipped_word_languages, unparsed_word_row
 
 
 @dataclass(frozen=True)
 class PipelineConfig:
     """Configuration for tablet parsing pipeline."""
 
+    # The TF export to parse. The directory is named after its TF version.
     source_dir: Path
     out_dir: Path
     dulat_db: Path
@@ -106,6 +111,10 @@ class TabletParsingPipeline:
 
     def __init__(self, config: PipelineConfig) -> None:
         self.config = config
+        # The steps refine rows in working files. Only a run that finishes
+        # writes its tables to out_dir.
+        self._working_files = tempfile.TemporaryDirectory(prefix="cuc-parsing-")
+        self.work_dir = Path(self._working_files.name)
         self.instruction_refiner = InstructionRefiner(dulat_db=self.config.dulat_db)
         self.morph_gate = DulatMorphGate(self.config.dulat_db)
         self.attestation_index = DulatAttestationIndex.from_sqlite(self.config.dulat_db)
@@ -135,7 +144,7 @@ class TabletParsingPipeline:
             AlephPrefixFixer(),
             PronounClosureFixer(),
             SurfaceOptionPropagationFixer(
-                corpus_dir=self.config.out_dir,
+                corpus_dir=self.work_dir,
                 allowed_surfaces=SURFACE_OPTION_PROPAGATION_ALLOWLIST,
             ),
             AttestationSortFixer(index=self.attestation_index),
@@ -416,8 +425,8 @@ class TabletParsingPipeline:
     def discover_source_files(self) -> List[Path]:
         return sorted(self.config.source_dir.glob(self.config.source_glob))
 
-    def discover_out_files(self) -> List[Path]:
-        return sorted(self.config.out_dir.glob(self.config.source_glob))
+    def table_path(self, source: Path) -> Path:
+        return self.config.out_dir / f"{source.stem}.json"
 
     def partition_targets_for_bootstrap(
         self, targets: Sequence[Path]
@@ -426,8 +435,7 @@ class TabletParsingPipeline:
         needs_bootstrap: List[Path] = []
         preserved_existing: List[Path] = []
         for src in targets:
-            out_path = self.config.out_dir / src.name
-            if self.config.include_existing and out_path.exists():
+            if self.config.include_existing and self.table_path(src).exists():
                 preserved_existing.append(src)
                 continue
             needs_bootstrap.append(src)
@@ -435,26 +443,25 @@ class TabletParsingPipeline:
 
     def select_targets(self, explicit_names: Optional[Sequence[str]] = None) -> List[Path]:
         source_files = self.discover_source_files()
-        source_by_name = {item.name: item for item in source_files}
+        source_by_name = {item.stem: item for item in source_files}
 
         if explicit_names:
-            names = sorted(set(name.strip() for name in explicit_names if name and name.strip()))
+            names = sorted({tablet_name(name) for name in explicit_names if name and name.strip()})
             return [source_by_name[name] for name in names if name in source_by_name]
 
         if self.config.include_existing:
             return source_files
 
-        out_names = {item.name for item in self.discover_out_files()}
-        return [item for item in source_files if item.name not in out_names]
+        return [item for item in source_files if not self.table_path(item).exists()]
 
-    def bootstrap_targets(
-        self, targets: Sequence[Path], excluded_by_tablet: dict[Path, dict[str, str | None]],
-    ) -> Dict[str, int]:
+    def bootstrap_targets(self, targets: Sequence[Path]) -> Dict[str, int]:
         forms_map = bootstrap.load_dulat_forms(self.config.dulat_db)
+        written = 0
         for src in targets:
-            dst = self.config.out_dir / src.name
-            bootstrap.process_file(src, dst, forms_map, excluded_languages=excluded_by_tablet[src])
-        return {"bootstrap_written": len(targets)}
+            dst = self.work_dir / src.name
+            bootstrap.process_file(src, dst, forms_map)
+            written += 1
+        return {"bootstrap_written": written}
 
     def refine_targets(self, targets: Sequence[Path]) -> Dict[str, int]:
         _entries_by_id, forms_map, lemma_map, suffix_map, forms_morph = refine.load_entries(
@@ -471,7 +478,7 @@ class TabletParsingPipeline:
         rows_total = 0
         changed_total = 0
         for src in targets:
-            out_file = self.config.out_dir / src.name
+            out_file = self.work_dir / src.name
             editorial_lookup_overrides = load_edited_reading_overrides(src)
             rows, changed = refine.refine_file(
                 out_file,
@@ -497,7 +504,7 @@ class TabletParsingPipeline:
         }
 
     def instruction_refine_targets(self, targets: Sequence[Path]) -> Dict[str, int]:
-        target_out_files = [self.config.out_dir / src.name for src in targets]
+        target_out_files = [self.work_dir / src.name for src in targets]
         result = self.instruction_refiner.refine_files(target_out_files)
         return {
             "instruction_refine_files": result.files,
@@ -505,33 +512,57 @@ class TabletParsingPipeline:
             "instruction_refine_changed": result.changed,
         }
 
-    def hold_out_unparsed_rows(
-        self, excluded_by_tablet: dict[Path, dict[str, str | None]],
-    ) -> dict[Path, list[HeldTokenRow]]:
-        """Keep figures and words with no Ugaritic language label out of refinement."""
-        held = {}
-        for src, languages in excluded_by_tablet.items():
-            path = self.config.out_dir / src.name
+    def hold_out_numeric_rows(self, targets: Sequence[Path]) -> Dict[Path, List[HeldTokenRow]]:
+        """Take rows for tokens written in figures out of the target outputs.
 
-            def canonical_row(token, surface):
-                if is_numeric_surface(surface):
-                    return numeric_row(token, surface)
-                if token in languages:
-                    surface = refine.normalize_analysis(surface)
-                    return unparsed_word_row(token, surface, languages[token])
-                return None
-
-            kept, rows = hold_out_token_rows(path.read_text(encoding="utf-8").splitlines(), canonical_row)
+        A number in figures is not a Ugaritic word, so no refinement step may
+        reinterpret it or read it as linguistic context. It returns, in its
+        canonical shape, through ``restore_numeric_rows``.
+        """
+        held: Dict[Path, List[HeldTokenRow]] = {}
+        for src in targets:
+            path = self.work_dir / src.name
+            kept, rows = hold_out_numeric_rows(path.read_text(encoding="utf-8").splitlines())
             if rows:
                 path.write_text("\n".join(kept) + "\n", encoding="utf-8")
                 held[path] = rows
         return held
 
     @staticmethod
-    def restore_unparsed_rows(held: dict[Path, list[HeldTokenRow]]) -> None:
+    def restore_numeric_rows(held: Dict[Path, List[HeldTokenRow]]) -> None:
         for path, rows in held.items():
             lines = path.read_text(encoding="utf-8").splitlines()
-            path.write_text("\n".join(restore_token_rows(lines, rows)) + "\n", encoding="utf-8")
+            path.write_text("\n".join(restore_numeric_rows(lines, rows)) + "\n", encoding="utf-8")
+
+    def require_one_tf_version(self) -> None:
+        """Word IDs differ between TF versions, so tables of two versions must not be mixed."""
+        version, out_dir = self.config.source_dir.name, self.config.out_dir
+        if re.fullmatch(r"\d+(\.\d+)+", out_dir.name) and out_dir.name != version:
+            raise ValueError(f"The source is TF {version}, but the output directory is for {out_dir.name}: {out_dir}")
+        for path in sorted(out_dir.glob("KTU *.json")):
+            found = json.loads(path.read_text(encoding="utf-8"))["tfVersion"]
+            if found != version:
+                raise ValueError(f"{path.name} in {out_dir} is for TF {found}, but the source is TF {version}")
+
+    def load_existing_tables(self) -> None:
+        """Put the published tables in the working files: some steps read the whole corpus."""
+        for path in self.config.out_dir.glob("KTU *.json"):
+            rows = [row for row in table_lines(path) if row]
+            (self.work_dir / f"{path.stem}.tsv").write_text("\n".join(rows) + "\n", encoding="utf-8")
+
+    def publish(self, targets: Sequence[Path]) -> None:
+        languages = word_languages(self.config.source_dir)
+        tables = {
+            self.table_path(src): build_table(
+                (self.work_dir / src.name).read_text(encoding="utf-8").splitlines(),
+                src.stem, self.config.source_dir.name,
+                None if languages is None else languages.get(src.stem, {}),
+            )
+            for src in targets
+        }
+        # All tables are valid here, so a bad one leaves the published set as it was.
+        for path, table in tables.items():
+            write_table(path, table)
 
     def regenerate_reports(self) -> int:
         generator = LintReportGenerator(
@@ -545,7 +576,7 @@ class TabletParsingPipeline:
 
     def apply_refinement_steps(self, targets: Sequence[Path]) -> Dict[str, int]:
         """Run all registered refinement steps on target output files."""
-        target_out_files = [self.config.out_dir / src.name for src in targets]
+        target_out_files = [self.work_dir / src.name for src in targets]
         total_changed = 0
         step_details: Dict[str, int] = {}
         for step in self._refinement_steps:
@@ -586,6 +617,7 @@ class TabletParsingPipeline:
     def run(
         self, explicit_names: Optional[Sequence[str]] = None, dry_run: bool = False
     ) -> Dict[str, object]:
+        self.require_one_tf_version()
         targets = self.select_targets(explicit_names=explicit_names)
         bootstrap_targets, preserved_targets = self.partition_targets_for_bootstrap(targets)
         summary: Dict[str, object] = {
@@ -599,12 +631,9 @@ class TabletParsingPipeline:
         if dry_run or not targets:
             return summary
 
-        manifest = load_word_languages(self.config.source_dir, version=self.config.out_dir.name)
-        excluded_by_tablet = {src: skipped_word_languages(src, manifest) for src in targets}
-        self.config.out_dir.mkdir(parents=True, exist_ok=True)
-
+        self.load_existing_tables()
         if bootstrap_targets:
-            summary.update(self.bootstrap_targets(bootstrap_targets, excluded_by_tablet))
+            summary.update(self.bootstrap_targets(bootstrap_targets))
         else:
             summary.update(
                 {
@@ -612,28 +641,25 @@ class TabletParsingPipeline:
                 }
             )
 
-        held_rows = self.hold_out_unparsed_rows(excluded_by_tablet)
-        numeric_count = sum(row.raw.split("\t", 5)[4] == NUMERIC_POS for rows in held_rows.values() for row in rows)
-        summary["numeric_tokens_held_out"] = numeric_count
-        summary["words_skipped_for_language"] = sum(len(rows) for rows in held_rows.values()) - numeric_count
-        try:
-            # When include_existing is enabled, preserved outputs must still pass through
-            # DULAT-backed refinement so stale rows (e.g., legacy gloss payloads) are
-            # regenerated from authoritative lexical data.
-            refine_targets = targets if self.config.include_existing else bootstrap_targets
-            if refine_targets:
-                summary.update(self.refine_targets(refine_targets))
-            else:
-                summary.update(
-                    {
-                        "refine_rows": 0,
-                        "refine_changed": 0,
-                    }
-                )
-            summary.update(self.instruction_refine_targets(targets))
-            summary.update(self.apply_refinement_steps(targets))
-        finally:
-            self.restore_unparsed_rows(held_rows)
+        held_numeric_rows = self.hold_out_numeric_rows(targets)
+        summary["numeric_tokens_held_out"] = sum(len(rows) for rows in held_numeric_rows.values())
+        # When include_existing is enabled, preserved outputs must still pass through
+        # DULAT-backed refinement so stale rows (e.g., legacy gloss payloads) are
+        # regenerated from authoritative lexical data.
+        refine_targets = targets if self.config.include_existing else bootstrap_targets
+        if refine_targets:
+            summary.update(self.refine_targets(refine_targets))
+        else:
+            summary.update(
+                {
+                    "refine_rows": 0,
+                    "refine_changed": 0,
+                }
+            )
+        summary.update(self.instruction_refine_targets(targets))
+        summary.update(self.apply_refinement_steps(targets))
+        self.restore_numeric_rows(held_numeric_rows)
+        self.publish(targets)
         if self.config.refresh_reports:
             summary["report_exit_code"] = self.regenerate_reports()
 

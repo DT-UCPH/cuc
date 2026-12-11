@@ -4,7 +4,7 @@
 Run a conservative morphology refinement pass using extracted Notarius evidence.
 
 This script does not rewrite parsing columns by default. It links token rows in
-results/*.txt and results/*.tsv to KTU line refs via cuc_tablets_tsv and reports
+the automatic tables to KTU line refs via cuc_tablets_tsv and reports
 where Notarius claim entries suggest additional morphology attention.
 """
 
@@ -25,6 +25,7 @@ if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
 from project_paths import get_project_paths  # noqa: E402
+from tablet_json import table_lines  # noqa: E402
 from text_fabric import ensure_generated_cuc_tablet_sources  # noqa: E402
 
 
@@ -211,7 +212,7 @@ def collect_hits(
 ) -> List[Hit]:
     hits: List[Hit] = []
     for path in result_files:
-        for i, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
+        for i, raw in enumerate(table_lines(path), start=1):
             line = raw.rstrip("\n")
             if not line.strip() or line.lstrip().startswith("#"):
                 continue
@@ -334,10 +335,7 @@ def main() -> None:
     parser.add_argument(
         "--results",
         nargs="+",
-        default=[
-            str(paths.default_output_dir() / "*.tsv"),
-            str(paths.default_output_dir() / "*.txt"),
-        ],
+        default=[str(paths.default_output_dir() / "KTU *.json")],
         help="Glob patterns for result files.",
     )
     parser.add_argument(

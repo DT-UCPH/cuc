@@ -4,7 +4,7 @@
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -48,7 +48,7 @@
       "alternatives": [
         {
           "analysis": "b(t(I)/t",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "bt (I)"
           },
@@ -62,7 +62,7 @@
         },
         {
           "analysis": "bt(II)/",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "bt (II)"
           },
@@ -76,7 +76,7 @@
         },
         {
           "analysis": "bt(III)/",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "bt (III)"
           },
@@ -120,7 +120,7 @@
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -164,10 +164,14 @@
       "alternatives": [
         {
           "analysis": "šḥr/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT assigns this attestation to the divine name Šaḥru; Burns independently catalogues it, with uncertainty."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT assigns this attestation to the divine name Šaḥru; Burns independently catalogues it, with uncertainty."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -213,7 +217,7 @@
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -257,7 +261,7 @@
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -301,10 +305,14 @@
       "alternatives": [
         {
           "analysis": "al(I)",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT directly cites the sequence ảl ytbʕ as a third-person prohibitive, excluding emphatic ảl(II)."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT directly cites the sequence ảl ytbʕ as a third-person prohibitive, excluding emphatic ảl(II)."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -350,10 +358,14 @@
       "alternatives": [
         {
           "analysis": "!y!tbˤ[",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT directly cites ảl ytbʕ under /t-b-ʕ/ sense 2 “die”: “may he not die.”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT directly cites ảl ytbʕ under /t-b-ʕ/ sense 2 “die”: “may he not die.”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -399,10 +411,14 @@
       "alternatives": [
         {
           "analysis": "l(I)",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT directly cites l ảdn ḥwt, “to the lord of the country.”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT directly cites l ảdn ḥwt, “to the lord of the country.”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -448,7 +464,7 @@
       "alternatives": [
         {
           "analysis": "adn(I)/",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "ảdn (I)"
           },
@@ -492,7 +508,7 @@
       "alternatives": [
         {
           "analysis": "ḥw(t/t",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "ḥwt"
           },
@@ -536,7 +552,7 @@
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -580,7 +596,7 @@
       "alternatives": [
         {
           "analysis": "w",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "w"
           },
@@ -624,10 +640,14 @@
       "alternatives": [
         {
           "analysis": "!y!]š]š(ʔ&il[",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Tropper §§74.622.1, 74.622.3 analyses /yušašʔil-/ as Š-prefix 3ms, “may he grant (my request) / lend”; i writes the weak aleph."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper §§74.622.1, 74.622.3 analyses /yušašʔil-/ as Š-prefix 3ms, “may he grant (my request) / lend”; i writes the weak aleph."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -673,10 +693,14 @@
       "alternatives": [
         {
           "analysis": "ġlp/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT's exact form is plural construct; its two lexical senses remain unresolved."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT's exact form is plural construct; its two lexical senses remain unresolved."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -724,6 +748,6 @@
     "tfVersion": "0.4.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "tablet": "KTU 2.18"
 }

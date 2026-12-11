@@ -9,7 +9,7 @@ The repository comparator identifies an issue by:
 - surface form;
 - normalized full diagnostic message.
 
-It deliberately excludes mutable TSV row numbers and token IDs. Inside messages it normalizes references such as `first seen on line ...`, `ids: ...`, and `lines: ...`.
+It deliberately excludes mutable line numbers and token IDs. Inside messages it normalizes references such as `first seen on line ...`, `ids: ...`, and `lines: ...`.
 
 The comparison is a multiset subtraction. If a baseline contains one occurrence and the candidate contains two identical occurrences, one occurrence is new.
 

@@ -53,7 +53,7 @@ ENV_VARS = {
 def repo_root(start: Path | None = None) -> Path:
     start = (start or Path.cwd()).resolve()
     for cand in [start, *start.parents]:
-        if (cand / "reviewed").is_dir() and (cand / "agent").is_dir():
+        if (cand / "annotations").is_dir() and (cand / "agent").is_dir():
             return cand
     raise SystemExit("run this from inside the corpus repository")
 

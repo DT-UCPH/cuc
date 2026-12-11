@@ -5,58 +5,18 @@ from __future__ import annotations
 from collections import defaultdict
 from dataclasses import dataclass
 import re
-from urllib.parse import parse_qsl, urlsplit
 from uuid import NAMESPACE_URL, UUID, uuid5
 
 from ..reviewed_schema import reviewed_record_error
-from .source import TabletSource, normalized_surface
+from .comments import make_comments
+from .source import TabletSource, normalized_surface, reviewed_surface
 from .validation import annotation_metadata, strict_json
 
 
 RANGE_PREFIX = "# CUC-RANGE\t"
 LINK_SUFFIX = re.compile(r"(?:^| )## CUC-LINKS (?=\{)")
-CITATION = re.compile(
-    r"\[((?:\\[\[\]\\]|[^\[\]\\\n])+)\]\("
-    r"(?:cuc-source:(?P<source>[a-z0-9-]+)(?:\?(?P<query>[^\s()<>]*))?"
-    r"|(?P<url>https://[^\s()<>]+))\)"
-)
 MERGE = re.compile(r"^MERGE WITH THE (NEXT?|PREVIOUS)\b", re.IGNORECASE)
 FIELDS = ("analysis", "dulat", "pos", "gloss", "comment", "glos", "parallels")
-
-
-def is_web_citation(url: str) -> bool:
-    if not url.startswith("https://") or re.search(r"[\s()<>\\]", url):
-        return False
-    try:
-        parts = urlsplit(url)
-        return bool(parts.hostname) and parts.username is None and parts.password is None
-    except ValueError:
-        return False
-
-
-def comment_parts(text: str) -> list[dict]:
-    """Convert citation links into typed records, preserving the prose."""
-    parts = []
-    end = 0
-    for match in CITATION.finditer(text):
-        source = match["source"]
-        if match["url"]:
-            if not is_web_citation(match["url"]):
-                continue
-            source, locator = "web", {"url": match["url"]}
-        else:
-            params = parse_qsl(match["query"] or "", keep_blank_values=True)
-            locator = dict(params)
-            if len(params) != len(locator) or any(not key for key in locator):
-                continue
-        if match.start() > end:
-            parts.append({"kind": "text", "text": text[end:match.start()]})
-        label = re.sub(r"\\([\[\]\\])", r"\1", match[1])
-        parts.append({"kind": "citation", "text": label, "source": source, "locator": locator})
-        end = match.end()
-    if end < len(text):
-        parts.append({"kind": "text", "text": text[end:]})
-    return parts
 
 
 def read_links(text: str) -> tuple[str, dict]:
@@ -70,33 +30,30 @@ def read_links(text: str) -> tuple[str, dict]:
     return text[:marker.start()], payload["refs"]
 
 
-def analysis(fields: dict, links: dict) -> dict:
+def analysis(fields: dict, links: dict, comments: list[dict] | None = None) -> dict:
+    """One alternative. The comment column is read unless ``comments`` are given."""
     if (
         set(fields) != set(FIELDS)
         or any(not isinstance(value, str) for value in fields.values())
         or not isinstance(links, dict)
-        or links.keys() - {"dulat", "glos"}
+        or links.keys() - {"dulat", "glos", "richter"}
     ):
         raise ValueError("Invalid analysis fields or dictionary references")
-    record = dict(fields)
+    record = {key: value for key, value in fields.items() if key != "comment"}
+    for source, link in links.items():
+        if (
+            not isinstance(link, dict)
+            or set(link) != {"label", "key", "locator"}
+            or any(not isinstance(value, str) or not value for value in link.values())
+            or link["label"] != fields.get(source, link["label"])
+        ):
+            raise ValueError(f"{source} link does not match its label")
     for source in ("dulat", "glos"):
-        label = {"label": fields[source]}
-        if source in links:
-            link = links[source]
-            if (
-                not isinstance(link, dict)
-                or set(link) != {"label", "key", "locator"}
-                or link["label"] != fields[source]
-                or any(not isinstance(value, str) or not value for value in link.values())
-            ):
-                raise ValueError(f"{source} link does not match its label")
-            record[source] = dict(link)
-        else:
-            record[source] = label
-    published, separator, internal = fields["comment"].partition("##")
-    record["comment"] = comment_parts(published)
-    if separator:
-        record["reviewNotes"] = [comment_parts(internal)]
+        record[source] = dict(links.get(source) or {"label": fields[source]})
+    # Richter's Hurrian glossary has no TSV column, only an explicit link.
+    if "richter" in links:
+        record["richter"] = dict(links["richter"])
+    record["comments"] = make_comments(fields["comment"]) if comments is None else comments
     record["parallels"] = [fields["parallels"]] if fields["parallels"] else []
     return record
 
@@ -126,14 +83,14 @@ class LegacyRow:
 def join_alternatives(first: list[dict], second: list[dict]) -> list[dict]:
     """Pair copied analyses and keep distinct whole-word variants on the range."""
     remaining = list(second)
-    lexical_keys = set(FIELDS) - {"comment"}
-    identity_keys = ("analysis", "dulat", "glos")
+    lexical_keys = {*FIELDS, "richter"} - {"comment"}
+    identity_keys = ("analysis", "dulat", "glos", "richter")
     pairs = {}
     for keys in (lexical_keys, identity_keys):
         for index, preferred in enumerate(first):
             if index in pairs:
                 continue
-            matches = [row for row in remaining if all(row[key] == preferred[key] for key in keys)]
+            matches = [row for row in remaining if all(row.get(key) == preferred.get(key) for key in keys)]
             if len(matches) == 1:
                 pairs[index] = (matches[0], keys is lexical_keys)
                 remaining.remove(matches[0])
@@ -145,14 +102,9 @@ def join_alternatives(first: list[dict], second: list[dict]) -> list[dict]:
     joined = []
     for index, preferred in enumerate(first):
         matched, exact = pairs[index]
-        comments = preferred["comment"] or matched["comment"]
-        if preferred["comment"] and matched["comment"] and preferred["comment"] != matched["comment"]:
-            comments = [*preferred["comment"], {"kind": "text", "text": "\n"}, *matched["comment"]]
-        notes = preferred.get("reviewNotes", []) + matched.get("reviewNotes", [])
+        comments = preferred["comments"] + [item for item in matched["comments"] if item not in preferred["comments"]]
         for row in (preferred,) if exact else (preferred, matched):
-            variant = {**row, "comment": comments}
-            if notes:
-                variant["reviewNotes"] = notes
+            variant = {**row, "comments": comments}
             if variant not in joined:
                 joined.append(variant)
     return joined
@@ -205,7 +157,7 @@ def legacy_range(source: TabletSource, record: dict) -> dict:
             raise ValueError("Range replacement does not cover the declared words")
         value.update(role="primary", words=[source.words[token].reference() for token in replaces])
     elif "edited_surface" in record:
-        value["editedSurface"] = record["edited_surface"]
+        value["editedSurface"] = reviewed_surface(record["edited_surface"])
     elif start["offset"] == 0 and end["offset"] == len(last.text):
         tokens = source.tokens[source.order[first.token]:source.order[last.token] + 1]
         value["words"] = [source.words[token].reference() for token in tokens]
@@ -214,14 +166,14 @@ def legacy_range(source: TabletSource, record: dict) -> dict:
         quote = target["exact"]
         if not all(char.isalpha() or char.isspace() for char in quote):
             raise ValueError("Partial range with editorial marks needs an explicit edited reading")
-        value["editedSurface"] = "".join(quote.split())
+        value["editedSurface"] = reviewed_surface("".join(quote.split()))
     covered = source.tokens[source.order[first.token]:source.order[last.token] + 1]
     return {**source.words_metadata(covered), **value}
 
 
 def import_tablet(text: str, source: TabletSource) -> tuple[dict, list[dict]]:
     document = {
-        "schemaVersion": 1, "tablet": source.tablet, "corpus": source.corpus, "annotations": [],
+        "schemaVersion": 2, "tablet": source.tablet, "corpus": source.corpus, "annotations": [],
     }
     records: dict[int, list[LegacyRow]] = defaultdict(list)
     problems = []

@@ -17,7 +17,7 @@ from text_fabric import ensure_generated_cuc_tablet_sources  # noqa: E402
 def build_parser() -> argparse.ArgumentParser:
     paths = get_project_paths(REPO_ROOT)
     parser = argparse.ArgumentParser(
-        description="Parse KTU tablets into structured TSV output and refresh reports."
+        description="Parse KTU tablets into JSON tables and refresh reports."
     )
     parser.add_argument(
         "--source-dir",
@@ -64,7 +64,7 @@ def build_parser() -> argparse.ArgumentParser:
         "--files",
         nargs="*",
         default=None,
-        help="Explicit source file basenames (e.g., 'KTU 1.181.tsv')",
+        help="Tablets to parse (e.g., 'KTU 1.181')",
     )
     parser.add_argument(
         "--dry-run",

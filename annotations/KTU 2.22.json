@@ -4,10 +4,14 @@
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "The older UDB/KTU edition reads the sign m/t; neither reading yields a supported lexeme."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The older UDB/KTU edition reads the sign m/t; neither reading yields a supported lexeme."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -53,7 +57,7 @@
       "alternatives": [
         {
           "analysis": "w",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "w"
           },
@@ -97,10 +101,14 @@
       "alternatives": [
         {
           "analysis": "ˤrš/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT directly cites ʕrš at KTU 2.22:2."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT directly cites ʕrš at KTU 2.22:2."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -146,10 +154,14 @@
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "The current transcription reads dš, while the older UDB/KTU edition reads bn; no lexeme accounts securely for dš."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The current transcription reads dš, while the older UDB/KTU edition reads bn; no lexeme accounts securely for dš."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -195,10 +207,14 @@
       "alternatives": [
         {
           "analysis": "gzl/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT identifies PN Gzl in the older reading bn gzl."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT identifies PN Gzl in the older reading bn gzl."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -244,10 +260,14 @@
       "alternatives": [
         {
           "analysis": "irš(t/t",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT translates ỉršt ảdty as “the request of my Lady.”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT translates ỉršt ảdty as “the request of my Lady.”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -293,7 +313,7 @@
       "alternatives": [
         {
           "analysis": "ad(t/t+y",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "ảdt"
           },
@@ -337,7 +357,7 @@
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -381,10 +401,14 @@
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT reads PN Pln here, but it does not account for the complete written sequence."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT reads PN Pln here, but it does not account for the complete written sequence."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -430,10 +454,14 @@
       "alternatives": [
         {
           "analysis": "d/t",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT identifies dt as the feminine singular or plural form of relative/determinative d."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT identifies dt as the feminine singular or plural form of relative/determinative d."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -479,7 +507,7 @@
       "alternatives": [
         {
           "analysis": "b",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "b"
           },
@@ -523,7 +551,7 @@
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -567,7 +595,7 @@
       "alternatives": [
         {
           "analysis": "d",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "d"
           },
@@ -611,7 +639,7 @@
       "alternatives": [
         {
           "analysis": "ˤly[",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "/ʕ-l-y/"
           },
@@ -655,7 +683,7 @@
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -699,7 +727,7 @@
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -743,7 +771,7 @@
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -787,7 +815,7 @@
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -831,7 +859,7 @@
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -875,7 +903,7 @@
       "alternatives": [
         {
           "analysis": "d",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "d"
           },
@@ -921,6 +949,6 @@
     "tfVersion": "0.4.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "tablet": "KTU 2.22"
 }

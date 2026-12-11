@@ -22,14 +22,15 @@ navigation cache with its `readings.json` and `boundaries.json` files.
 
 ```sh
 python -m agent.annotations import-legacy \
-  --source-dir "$TF_EXPORT" --tf-version 0.3.0 'reviewed/KTU 1.1.tsv'
+  --source-dir "$TF_EXPORT" --tf-version 0.3.0 'KTU 1.1.tsv'
 ```
 
 The preview reports issues by input file and row. Add
 `--out-dir "$NEW_DIRECTORY"` to write the converted files after a clean
 preview. Each batch writes to a new directory. If any input requires a
 decision, resolve the source records or import the unaffected tablets as
-a separate batch. The TSVs held in Git remain the archive for the import.
+a separate batch. The reviewed TSVs were removed in December 2026. Git keeps them
+up to commit `039e5370`.
 
 ```sh
 python -m agent.annotations lint --morphology \
@@ -43,31 +44,52 @@ the annotation and alternative IDs. Existing linguistic errors can therefore
 be tracked through the format conversion. Without a source export, lint
 checks the schema, unique IDs and formatting.
 
+An alternative can carry a `richter` link to an entry in Th. Richter's
+*Bibliographisches Glossar des Hurritischen* (label, key and page). It is
+meant for Hurrian words.
+
 Imported `MERGE WITH` pairs record the legacy reconstruction convention,
 which checks the combined TF surface. Newly entered ranges use the
 edited-reading rules. The import puts project-only remarks after the old
-`##` separator into the typed `reviewNotes` field.
+`##` separator into a comment marked `internal`.
+
+## Comments
+
+Each alternative has a list of `comments`. A comment has its `content` (text and
+citations) and, when they are known, one `author` and the time it was `created`.
+`internal` marks a remark for the project that is not meant for users of the
+corpus. Reviewers add and remove whole comments. `CUC parser` is the author of a
+comment that a reviewer took over from the automatic parsing. Comments without
+an `author` date from before authors were recorded.
+
+The language of a word belongs in its `language` field, never in a comment.
+
+## Language and writing system
 
 Each word or range has one `language` and one `writingSystem` across its
 alternatives. Missing fields in older JSON mean `ugaritic` and `alphabetic`.
-Imports and edits record both fields. Other values are `hurrian` and
-`akkadian` for language, and `logosyllabic` for writing system.
+Imports and edits record both fields. The other languages are `hurrian`,
+`akkadian`, `sumerian`, `hittite` and `egyptian`. The other writing systems are
+`alphabetic-short` (the short alphabet), `logosyllabic` and `hieroglyphic`. Both
+fields also accept `unassigned` and `non-linguistic`.
 
-## Compatibility export
-
-```sh
-python -m agent.annotations export-tsv \
-  --source-dir "$TF_EXPORT" --tf-version 0.3.0 "$NEW_DIRECTORY/KTU 1.1.json"
-```
-
-The preview lists ranges and metadata that the old word table cannot carry.
-Use `--allow-loss --out-dir "$PROJECTION_DIRECTORY"` to write the reported
-projection for an older tool. DULAT and GlOS remain readable labels in the
-projection. Review and publish the JSON files.
+The morphology rules are Ugaritic, so the linter applies them only to words with
+the language `ugaritic`. Numbers in figures keep their own check in any language.
 
 ## Versions
 
-`schemaVersion` identifies the annotation format. `tfVersion` and the
+`schemaVersion` identifies the annotation format, now 2. Files of version 1 had
+one comment text per alternative and separate `reviewNotes`. Convert such files
+in place with
+
+```sh
+python -m agent.annotations upgrade annotations/*.json
+```
+
+The conversion also drops the sentence "No Ugaritic analysis (...)." with which
+the parser once recorded the language of a word.
+
+`tfVersion` and the
 transcription fingerprint identify the text. Future schema updates need an
 explicit converter and an import fixture for the previous version. The current
 CLI reports unsupported versions before writing. Changes to corpus anchors
