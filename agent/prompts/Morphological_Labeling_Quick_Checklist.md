@@ -20,11 +20,11 @@ For full rules and examples, see `agent/Morphological_Labeling_Agent_Guide.md`.
    - token rows are `id<TAB>surface<TAB>surface` where `col3` is only a placeholder.
 3. Use linter format mode explicitly when needed:
    - raw CUC TSV: `python scripts/export_text_fabric_tablet_sources.py && python linter/lint.py 'generated_sources/cuc_tablets_tsv/<latest-tf-version>/KTU 1.5.tsv' --input-format cuc_tablets_tsv --dulat local_sources/dulat_cache.sqlite --udb local_sources/udb_cache.sqlite`
-   - labeled output: `python linter/lint.py 'out/KTU 1.5.tsv' --input-format labeled --dulat local_sources/dulat_cache.sqlite --udb local_sources/udb_cache.sqlite`
-   - mixed/unknown: `python linter/lint.py 'out/KTU 1.5.tsv' --input-format auto --dulat local_sources/dulat_cache.sqlite --udb local_sources/udb_cache.sqlite`.
+   - labeled output: `python linter/lint.py '../auto_parsing/<latest-tf-version>/KTU 1.5.json' --input-format labeled --dulat local_sources/dulat_cache.sqlite --udb local_sources/udb_cache.sqlite`
+   - mixed/unknown: `python linter/lint.py '../auto_parsing/<latest-tf-version>/KTU 1.5.json' --input-format auto --dulat local_sources/dulat_cache.sqlite --udb local_sources/udb_cache.sqlite`.
 4. Check weak-final finite SC `-t` forms: for `/...-...-y/` or `/...-...-w/` verbs with surface ending `t`, use `[t` (for example N-stem `]n](nš(y[t`), not `t[`.
-5. For quick token-id -> line-reference lookup in current TSV files, use:
-   - `python3 scripts/token_ref_index.py --id 139891 --glob 'out/KTU 1.*.tsv'`
+5. For quick token-id -> line-reference lookup in the current tables, use:
+   - `python3 scripts/token_ref_index.py --id 139891 --glob '../auto_parsing/<latest-tf-version>/KTU 1.*.json'`
 6. If local DULAT+UDB server is available (`http://127.0.0.1:8000`), use:
    - `/concordance/?word=...` for UDB pattern probing (broken `x` cases),
    - `/api/entries/?q=...` for DULAT candidate extraction,

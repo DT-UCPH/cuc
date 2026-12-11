@@ -84,7 +84,7 @@ from pipeline.steps.verbal_feature_completion import VerbalFeatureCompletionFixe
 from pipeline.steps.weak_final_sc import WeakFinalSuffixConjugationFixer
 from pipeline.steps.weak_verb import WeakVerbFixer
 from pipeline.steps.ytb_messenger_readings import YtbMessengerReadingPruner
-from tablet_json import build_table, table_lines, write_table
+from tablet_json import build_table, table_lines, tablet_name, write_table
 from text_fabric.editorial_lookup import load_edited_reading_overrides
 
 
@@ -444,10 +444,7 @@ class TabletParsingPipeline:
         source_by_name = {item.stem: item for item in source_files}
 
         if explicit_names:
-            names = sorted({
-                name.strip().removesuffix(".tsv").removesuffix(".json")
-                for name in explicit_names if name and name.strip()
-            })
+            names = sorted({tablet_name(name) for name in explicit_names if name and name.strip()})
             return [source_by_name[name] for name in names if name in source_by_name]
 
         if self.config.include_existing:
@@ -543,12 +540,17 @@ class TabletParsingPipeline:
 
     def publish(self, targets: Sequence[Path]) -> None:
         languages = word_languages(self.config.source_dir)
-        for src in targets:
-            rows = (self.work_dir / src.name).read_text(encoding="utf-8").splitlines()
-            write_table(self.table_path(src), build_table(
-                rows, src.stem, self.config.source_dir.name,
+        tables = {
+            self.table_path(src): build_table(
+                (self.work_dir / src.name).read_text(encoding="utf-8").splitlines(),
+                src.stem, self.config.source_dir.name,
                 None if languages is None else languages.get(src.stem, {}),
-            ))
+            )
+            for src in targets
+        }
+        # All tables are valid here, so a bad one leaves the published set as it was.
+        for path, table in tables.items():
+            write_table(path, table)
 
     def regenerate_reports(self) -> int:
         generator = LintReportGenerator(

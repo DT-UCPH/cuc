@@ -142,6 +142,11 @@ def labelled_rows(path: Path) -> Iterator[tuple[int, dict[str, str]]]:
             yield number, dict(zip(names, fields))
 
 
+def tablet_name(value: str) -> str:
+    """``KTU 1.5`` from that name or the name of its table or source file."""
+    return value.strip().removesuffix(".json").removesuffix(".tsv")
+
+
 def tablet_files(values: Iterable[str | Path]) -> list[Path]:
     """The tablet files named by files and directories."""
     paths: set[Path] = set()

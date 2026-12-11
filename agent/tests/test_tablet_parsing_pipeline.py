@@ -687,6 +687,19 @@ class TabletParsingPipelineTest(unittest.TestCase):
 
             self.assertEqual((root / "out" / "KTU 9.1.json").read_bytes(), published)
 
+    def test_an_invalid_table_keeps_the_other_tables_from_being_published(self):
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            root = Path(tmp_dir)
+            pipeline = self._numeric_pipeline(root)
+            published = (root / "out" / "KTU 9.1.json").read_bytes()
+            row = "10\tpls\tnew/\tpls\tPN\tpls\t"
+            pipeline.work_dir.mkdir(parents=True, exist_ok=True)
+            (pipeline.work_dir / "KTU 9.1.tsv").write_text(f"# KTU 9.1 1\n{row}\n", encoding="utf-8")
+            (pipeline.work_dir / "KTU 9.2.tsv").write_text(f"# KTU 9.2 1\n{row}\textra\n", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "KTU 9.2: expected 7 fields"):
+                pipeline.publish([pipeline.config.source_dir / f"KTU 9.{n}.tsv" for n in (1, 2)])
+            self.assertEqual((root / "out" / "KTU 9.1.json").read_bytes(), published)
+
 
 if __name__ == "__main__":
     unittest.main()

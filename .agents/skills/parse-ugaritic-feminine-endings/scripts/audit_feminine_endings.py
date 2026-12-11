@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Conservatively audit feminine-ending encodings in reviewed CUC TSVs."""
+"""Conservatively audit feminine-ending encodings in tablet files."""
 
 from __future__ import annotations
 
@@ -85,9 +85,10 @@ def nominal_number(pos: str) -> str | None:
     return next(iter(numbers)) if len(numbers) == 1 else None
 
 
-def inspect_row(path: Path, line_number: int, columns: list[str]) -> list[Issue]:
-    token_id, surface = columns[0].strip(), columns[1].strip()
-    analysis, lexeme, pos = columns[3].strip(), columns[4].strip(), columns[5].strip()
+def inspect_row(path: Path, line_number: int, row: dict[str, str]) -> list[Issue]:
+    token_id, surface, analysis, lexeme, pos = (
+        row[name].strip() for name in ("id", "surface form", "morphological parsing", "DULAT", "POS")
+    )
     issues: list[Issue] = []
 
     if not token_id.isdigit() or not FEMININE_POS_RE.search(pos):
@@ -144,7 +145,7 @@ def inspect_row(path: Path, line_number: int, columns: list[str]) -> list[Issue]
 def inspect_file(path: Path) -> list[Issue]:
     return [
         issue for line_number, row in labelled_rows(path)
-        for issue in inspect_row(path, line_number, list(row.values()))
+        for issue in inspect_row(path, line_number, row)
     ]
 
 

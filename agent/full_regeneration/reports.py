@@ -14,6 +14,7 @@ from reviewed_evaluation import (
     MorphologyAgreementScorer,
     MorphologyLoader,
 )
+from tablet_json import tablet_name
 
 _SCORING_SUMMARY_KEYS = (
     "compared_ids",
@@ -80,7 +81,8 @@ class ScoringReportWriter:
 
         pairs = self._resolver.resolve(reviewed_root, auto_root)
         if files:
-            pairs = [pair for pair in pairs if pair.label in files]
+            names = {tablet_name(name) for name in files}
+            pairs = [pair for pair in pairs if tablet_name(pair.label) in names]
         file_results = []
         for pair in pairs:
             reviewed = self._loader.load(pair.reviewed_path)

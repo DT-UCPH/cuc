@@ -23,11 +23,13 @@ class FullRegenerationReportsTest(unittest.TestCase):
             (reviewed / "KTU 1.5.json").write_text(table)
             (reviewed / "KTU 2.10.json").write_text("broken")
             (auto / "KTU 1.5.json").write_text(table)
-            result = ScoringReportWriter(root / "reports").generate(
-                reviewed_root=reviewed, auto_root=auto, files=("KTU 1.5.json",),
-            )
-            self.assertEqual(result.current["requested_files"], ["KTU 1.5.json"])
-            self.assertEqual([f["label"] for f in result.current["files"]], ["KTU 1.5.json"])
+            for name in ("KTU 1.5", "KTU 1.5.json", "KTU 1.5.tsv"):
+                with self.subTest(name=name):
+                    result = ScoringReportWriter(root / "reports").generate(
+                        reviewed_root=reviewed, auto_root=auto, files=(name,),
+                    )
+                    self.assertEqual(result.current["requested_files"], [name])
+                    self.assertEqual([f["label"] for f in result.current["files"]], ["KTU 1.5.json"])
 
     def test_rerun_delta_writer_builds_lint_and_scoring_deltas(self) -> None:
         with tempfile.TemporaryDirectory() as tmp_dir:

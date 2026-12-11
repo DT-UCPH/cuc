@@ -102,9 +102,9 @@ Do not duplicate structured `DULAT/POS/gloss` payload in comments.
 Linter mode for this format:
 
 - raw source: `python scripts/export_text_fabric_tablet_sources.py && python linter/lint.py 'generated_sources/cuc_tablets_tsv/<latest-tf-version>/KTU 1.5.tsv' --input-format cuc_tablets_tsv --dulat local_sources/dulat_cache.sqlite --udb local_sources/udb_cache.sqlite`
-- labeled file: `python linter/lint.py 'out/KTU 1.5.tsv' --input-format labeled --dulat local_sources/dulat_cache.sqlite --udb local_sources/udb_cache.sqlite`
-- mixed project runs: `python linter/lint.py 'out/KTU 1.5.tsv' --input-format auto --dulat local_sources/dulat_cache.sqlite --udb local_sources/udb_cache.sqlite`.
-- token-id to KTU header lookup: `python3 scripts/token_ref_index.py --id 139891 --glob 'out/KTU 1.*.tsv'`
+- labeled file: `python linter/lint.py '../auto_parsing/<latest-tf-version>/KTU 1.5.json' --input-format labeled --dulat local_sources/dulat_cache.sqlite --udb local_sources/udb_cache.sqlite`
+- mixed project runs: `python linter/lint.py '../auto_parsing/<latest-tf-version>/KTU 1.5.json' --input-format auto --dulat local_sources/dulat_cache.sqlite --udb local_sources/udb_cache.sqlite`.
+- token-id to KTU header lookup: `python3 scripts/token_ref_index.py --id 139891 --glob '../auto_parsing/<latest-tf-version>/KTU 1.*.json'`
 
 ---
 
