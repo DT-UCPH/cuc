@@ -103,6 +103,7 @@ def edited_comments(forms: list[dict], known: list[dict], reviewer: str | None, 
             continue
         comment = next((item for item in known if identity(comment_form(item)) == identity(form)), None)
         if comment is None:
-            raise ValueError("A comment changed. Reopen the edit.")
+            raise ValueError(f"This comment was changed or removed meanwhile: “{form['text'][:80]}”. "
+                             "Delete it from the edit, or reopen the word.")
         result.append(comment)
     return result

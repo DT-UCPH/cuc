@@ -83,7 +83,7 @@ def test_a_parser_comment_taken_over_keeps_the_parser_as_its_author():
 
 def test_an_unknown_stored_comment_is_refused():
     original = stored([TANIA])
-    with pytest.raises(ValueError, match="comment changed"):
+    with pytest.raises(ValueError, match="changed or removed meanwhile: “Quite clear.”"):
         edit(original, [{"author": "Tania", "created": TANIA["created"], "text": "Quite clear."}])
 
 
