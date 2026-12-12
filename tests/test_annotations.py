@@ -497,3 +497,10 @@ def test_part_of_a_word_spells_ayin_as_the_reviewed_files_do():
     for typed in ("ṭʿn", "ṭʕn"):
         check(edit_range(source, {**record, "edited_surface": typed}, None))
         check(edit_range(source, {**record, "edited_surface": typed, "alternative_ids": [new["alternatives"][0]["id"]]}, new))
+
+
+def test_the_parsers_language_sentence_is_not_imported_from_an_old_table():
+    source = TabletSource(TABLET, "0.4.0", RAW, READINGS)
+    document, issues = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "?", "No Ugaritic analysis (Hurrian). See Richter."), source)
+    assert not issues
+    assert [[part["text"] for part in comment["content"]] for comment in document["annotations"][0]["alternatives"][0]["comments"]] == [["See Richter."]]

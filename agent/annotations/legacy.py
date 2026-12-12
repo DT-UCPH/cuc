@@ -8,6 +8,7 @@ import re
 from uuid import NAMESPACE_URL, UUID, uuid5
 
 from ..reviewed_schema import reviewed_record_error
+from .upgrade import LANGUAGE_SENTENCE
 from .comments import make_comments
 from .source import TabletSource, normalized_surface, reviewed_surface
 from .validation import annotation_metadata, strict_json
@@ -53,7 +54,9 @@ def analysis(fields: dict, links: dict, comments: list[dict] | None = None) -> d
     # Richter's Hurrian glossary has no TSV column, only an explicit link.
     if "richter" in links:
         record["richter"] = dict(links["richter"])
-    record["comments"] = make_comments(fields["comment"]) if comments is None else comments
+    # A TSV of TF 0.4.0 from before December 2026 may hold the parser's sentence about the word's language.
+    text = re.sub(r"\s*" + LANGUAGE_SENTENCE.pattern, "", fields["comment"]).strip()
+    record["comments"] = make_comments(text) if comments is None else comments
     # The editor shows the list as one field, its items joined by "; ".
     record["parallels"] = [part.strip() for part in fields["parallels"].split(";") if part.strip()]
     return record
