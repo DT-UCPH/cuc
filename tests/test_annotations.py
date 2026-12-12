@@ -271,6 +271,29 @@ def test_saved_review_preview_retains_the_surviving_alternative_id_and_reviewer(
     assert actions[0]["note"] not in result["download"]
 
 
+def test_comment_text_a_saved_decision_adds_is_credited_to_its_reviewer():
+    source = TabletSource(TABLET, "0.3.0", RAW, READINGS)
+    header = "# KTU 1.1 II:14\n"
+    before = header + "\n".join((row(10, "in", "[   ]in", "in/", "Other word."), row(12, "b", "b", "b/", "Old remark.")))
+    after = header + "\n".join((row(10, "in", "[   ]in", "in/", "Other word. Mine."),
+                                row(12, "b", "b", "b/", "Old remark. Added later. ## Ask Tania."),
+                                row(11, "bb", "bb", "bb/", "Parser note. Seen.")))
+    actions = [{"id": "a", "status": "edited", "tokens": [12], "reviewer": "Tania"},
+               {"id": "b", "status": "accepted", "tokens": [11], "reviewer": "Alex", "offered": ["Parser note. Seen."]}]
+    result = preview_tablet(source, before, after, actions)
+    document = json.loads(result["download"])
+
+    def comments(token):
+        item = next(item for item in document["annotations"] if item["words"][0]["tokenId"] == token)
+        return [(c.get("author"), "".join(part["text"] for part in c["content"]), c.get("internal", False))
+                for c in item["alternatives"][0]["comments"]]
+
+    assert comments(12) == [(None, "Old remark.", False), ("Tania", "Added later.", False), ("Tania", "Ask Tania.", True)]
+    assert comments(11) == [("CUC parser", "Parser note. Seen.", False)]
+    # A word without a decision keeps its comments as the file has them.
+    assert comments(10) == [(None, "Other word. Mine.", False)]
+
+
 def test_saved_review_preview_allows_existing_errors_and_blocks_new_ones():
     source = TabletSource(TABLET, "0.3.0", RAW, READINGS)
     correct = "# KTU 1.1 II:14\n" + row(12, "b", "b", "b/")
