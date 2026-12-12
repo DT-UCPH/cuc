@@ -5,6 +5,7 @@ from __future__ import annotations
 from collections import Counter
 from dataclasses import dataclass
 import hashlib
+from hashlib import sha256
 import json
 from pathlib import Path
 
@@ -171,9 +172,17 @@ def word_languages(directory: Path) -> dict | None:
     toolkit = directory / WORD_LANGUAGES_FILENAME
     if not toolkit.is_file():
         return None
-    names = {"Ugaritic": "ugaritic", "Hurrian": "hurrian", "Akkadian": "akkadian", None: "unassigned"}
+    names = {name: name.lower() for name in ("Ugaritic", "Hurrian", "Akkadian", "Sumerian", "Hittite", "Egyptian")}
+    names[None] = "unassigned"
+    manifest = read_object(toolkit)
+    # The manifest describes the files it was written with. A file exported again without it
+    # would get the languages of other words, so a stale manifest is refused.
+    for path in sorted(directory.glob("*.tsv")):
+        entry = manifest.get(path.name)
+        if entry is None or entry.get("sha256") != sha256(path.read_bytes()).hexdigest():
+            raise ValueError(f"{toolkit.name} does not describe {path.name} as it is now. Export the TF source again.")
     result = {}
-    for filename, entry in read_object(toolkit).items():
+    for filename, entry in manifest.items():
         unknown = set(entry["skipped"].values()) - names.keys()
         if unknown:
             raise ValueError(f"Unknown TF language {sorted(map(str, unknown))[0]!r} in {toolkit}")

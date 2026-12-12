@@ -82,10 +82,34 @@ def write_table(path: Path, table: dict) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     unfinished = path.with_name(f".{path.name}.tmp")
     try:
-        unfinished.write_text(format_table(table), encoding="utf-8")
+        unfinished.write_text(format_table(table), encoding="utf-8", newline="\n")
         unfinished.replace(path)
     finally:
         unfinished.unlink(missing_ok=True)
+
+
+def require_source_words(table: dict, source: str) -> None:
+    """Refuse a table whose words are not the words of its TF source, in order and line by line.
+
+    A refinement step that loses a word, or a table kept from an earlier export of the same
+    TF version, would otherwise be published with words or languages that are not TF's.
+    """
+    letters = str.maketrans({"ʿ": "ˤ", "ʕ": "ˤ"})
+    expected, line = [], None
+    for raw in source.splitlines():
+        fields = raw.split("\t")
+        if raw.startswith("#"):
+            line = fields[0].lstrip("#- ").strip()
+        elif fields[0].isdigit():
+            expected.append((line, int(fields[0]), fields[1].translate(letters)))
+    found = [(item["line"], word["tokenId"], word["surface"].translate(letters))
+             for item in table["lines"] for word in item["words"]]
+    if found != expected:
+        position = next((index for index, pair in enumerate(zip(found, expected)) if pair[0] != pair[1]),
+                        min(len(found), len(expected)))
+        have = found[position] if position < len(found) else "nothing"
+        want = expected[position] if position < len(expected) else "nothing"
+        raise ValueError(f"{table['tablet']}: the table's word {position + 1} is {have}, but TF has {want}.")
 
 
 def is_checked(language: str, surface: str) -> bool:

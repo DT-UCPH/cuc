@@ -89,7 +89,13 @@ def upgrade(args) -> int:
         if (text := format_document(document)) != raw:
             files[path] = text
     for path, text in files.items():
-        path.write_bytes(text.encode("utf-8"))
+        # A whole new file replaces the old one, so an interrupted run cannot leave half a file.
+        unfinished = path.with_name(f".{path.name}.upgrade")
+        try:
+            unfinished.write_bytes(text.encode("utf-8"))
+            unfinished.replace(path)
+        finally:
+            unfinished.unlink(missing_ok=True)
     print(f"Converted {len(files)} of {len(args.files)} files.")
     return 0
 

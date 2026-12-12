@@ -1,3 +1,5 @@
+import json
+from hashlib import sha256
 import tempfile
 import unittest
 from pathlib import Path
@@ -10,6 +12,13 @@ from tablet_json import build_table, table_lines, write_table
 def write_rows(path: Path, rows: str) -> None:
     write_table(path, build_table(("# KTU 1.1 1\n" + rows).splitlines(), path.stem, "0.4.0", None))
 
+
+
+def describe_languages(directory: Path, skipped: dict | None = None) -> None:
+    """The exporter's word-language manifest for the tablet files of a test source."""
+    (directory / "word_languages.json").write_text(json.dumps({
+        path.name: {"sha256": sha256(path.read_bytes()).hexdigest(), "skipped": (skipped or {}).get(path.name, {})}
+        for path in directory.glob("*.tsv")}), encoding="utf-8")
 
 class TabletParsingPipelineTest(unittest.TestCase):
     def test_pipeline_uses_integrated_spacy_formula_context_step(self):
@@ -303,7 +312,8 @@ class TabletParsingPipelineTest(unittest.TestCase):
             src.mkdir(parents=True)
             out.mkdir(parents=True)
 
-            (src / "KTU 1.1.tsv").write_text("", encoding="utf-8")
+            (src / "KTU 1.1.tsv").write_text("# KTU 1.1 1\n1\thwt\thwt\thwt\n", encoding="utf-8")
+            describe_languages(src)
             write_rows(out / "KTU 1.1.json", "1\thwt\thwt(I)/\thwt (I)\tn.\tword\t\n")
 
             config = PipelineConfig(
@@ -355,7 +365,8 @@ class TabletParsingPipelineTest(unittest.TestCase):
             src.mkdir(parents=True)
             out.mkdir(parents=True)
 
-            (src / "KTU 1.1.tsv").write_text("", encoding="utf-8")
+            (src / "KTU 1.1.tsv").write_text("# KTU 1.1 1\n1\tyˤšr\tyˤšr\tyˤšr\n", encoding="utf-8")
+            describe_languages(src)
             write_rows(
                 out / "KTU 1.1.json",
                 "1\tyˤšr\t!y!ˤšr[:d\t/ʕ-š-r/\tvb D prefc.\tlegacy gloss\t\n",
@@ -605,7 +616,10 @@ class TabletParsingPipelineTest(unittest.TestCase):
         out = root / "out"
         src.mkdir(parents=True)
         out.mkdir(parents=True)
-        (src / "KTU 9.1.tsv").write_text("", encoding="utf-8")
+        (src / "KTU 9.1.tsv").write_text(
+            "#---------------------------- KTU 9.1 1\n10\tpls\tpls\tpls\n11\t7\t7\t7\n"
+            "#---------------------------- KTU 9.1 2\n12\tbn\tbn\tbn\n", encoding="utf-8")
+        describe_languages(src)
         write_table(
             out / "KTU 9.1.json",
             build_table(self.NUMERIC_TABLET.splitlines(), "KTU 9.1", "0.4.0", None),
@@ -693,12 +707,53 @@ class TabletParsingPipelineTest(unittest.TestCase):
             pipeline = self._numeric_pipeline(root)
             published = (root / "out" / "KTU 9.1.json").read_bytes()
             row = "10\tpls\tnew/\tpls\tPN\tpls\t"
+            source = pipeline.config.source_dir
+            (source / "KTU 9.2.tsv").write_text("# KTU 9.2 1\n10\tpls\tpls\tpls\n", encoding="utf-8")
+            describe_languages(source)
             pipeline.work_dir.mkdir(parents=True, exist_ok=True)
             (pipeline.work_dir / "KTU 9.1.tsv").write_text(f"# KTU 9.1 1\n{row}\n", encoding="utf-8")
             (pipeline.work_dir / "KTU 9.2.tsv").write_text(f"# KTU 9.2 1\n{row}\textra\n", encoding="utf-8")
             with self.assertRaisesRegex(ValueError, "KTU 9.2: expected 7 fields"):
                 pipeline.publish([pipeline.config.source_dir / f"KTU 9.{n}.tsv" for n in (1, 2)])
             self.assertEqual((root / "out" / "KTU 9.1.json").read_bytes(), published)
+
+    def test_a_table_that_lost_a_word_is_not_published(self):
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            root = Path(tmp_dir)
+            pipeline = self._numeric_pipeline(root)
+            published = (root / "out" / "KTU 9.1.json").read_bytes()
+            pipeline.work_dir.mkdir(parents=True, exist_ok=True)
+            (pipeline.work_dir / "KTU 9.1.tsv").write_text(
+                "# KTU 9.1 1\n10\tpls\tpls/\tpls\tPN\tpls\t\n# KTU 9.1 2\n12\tbn\tbn(I)/\tbn (I)\tn. m.\tson\t\n",
+                encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "KTU 9.1: the table's word 2 is .*12.*but TF has .*11"):
+                pipeline.publish([pipeline.config.source_dir / "KTU 9.1.tsv"])
+            self.assertEqual((root / "out" / "KTU 9.1.json").read_bytes(), published)
+
+    def test_a_language_manifest_of_an_earlier_export_is_refused(self):
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            root = Path(tmp_dir)
+            pipeline = self._numeric_pipeline(root)
+            source = pipeline.config.source_dir / "KTU 9.1.tsv"
+            source.write_text(source.read_text(encoding="utf-8") + "13\tmlk\tmlk\tmlk\n", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "does not describe KTU 9.1.tsv"):
+                pipeline.publish([source])
+
+    def test_a_tf_version_with_word_languages_needs_the_manifest(self):
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            root = Path(tmp_dir)
+            pipeline = self._numeric_pipeline(root)
+            (pipeline.config.source_dir / "word_languages.json").unlink()
+            with self.assertRaisesRegex(ValueError, "no word_languages.json"):
+                pipeline.publish([pipeline.config.source_dir / "KTU 9.1.tsv"])
+
+    def test_a_kept_table_of_a_tablet_tf_no_longer_has_is_refused(self):
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            root = Path(tmp_dir)
+            pipeline = self._numeric_pipeline(root)
+            write_rows(root / "out" / "KTU 1.1.json", "1\thwt\thwt(I)/\thwt (I)\tn.\tword\t\n")
+            with self.assertRaisesRegex(ValueError, "KTU 1.1.json .* tablet that TF 0.4.0 does not have"):
+                pipeline.require_one_tf_version()
 
 
 if __name__ == "__main__":

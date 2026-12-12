@@ -54,7 +54,8 @@ def analysis(fields: dict, links: dict, comments: list[dict] | None = None) -> d
     if "richter" in links:
         record["richter"] = dict(links["richter"])
     record["comments"] = make_comments(fields["comment"]) if comments is None else comments
-    record["parallels"] = [fields["parallels"]] if fields["parallels"] else []
+    # The editor shows the list as one field, its items joined by "; ".
+    record["parallels"] = [part.strip() for part in fields["parallels"].split(";") if part.strip()]
     return record
 
 

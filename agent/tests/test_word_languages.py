@@ -8,6 +8,7 @@ import pytest
 from linter.lint import lint_file
 from pipeline.tablet_parsing import PipelineConfig, TabletParsingPipeline
 from tablet_json import build_table, write_table
+from tests.test_tablet_parsing_pipeline import describe_languages
 
 
 def test_the_parser_analyses_every_word_and_records_its_language(tmp_path):
@@ -15,8 +16,7 @@ def test_the_parser_analyses_every_word_and_records_its_language(tmp_path):
     source.parent.mkdir()
     source.write_text(
         "#---------------------------- KTU 1.53 1\n10\tbn\tbn\tbn\n11\tmlk\tmlk\tmlk\n14\t16\t16\t16\n", encoding="utf-8")
-    (source.parent / "word_languages.json").write_text(json.dumps(
-        {source.name: {"skipped": {"11": "Hurrian", "14": None}}}), encoding="utf-8")
+    describe_languages(source.parent, {source.name: {"11": "Hurrian", "14": None}})
     pipeline = TabletParsingPipeline(PipelineConfig(
         source_dir=source.parent, out_dir=tmp_path / "out", dulat_db=tmp_path / "dulat.sqlite",
         udb_db=tmp_path / "udb.sqlite", refresh_reports=False))

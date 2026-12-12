@@ -86,7 +86,8 @@ from pipeline.steps.verbal_feature_completion import VerbalFeatureCompletionFixe
 from pipeline.steps.weak_final_sc import WeakFinalSuffixConjugationFixer
 from pipeline.steps.weak_verb import WeakVerbFixer
 from pipeline.steps.ytb_messenger_readings import YtbMessengerReadingPruner
-from tablet_json import build_table, table_lines, tablet_name, write_table
+from project_paths import get_project_paths
+from tablet_json import build_table, require_source_words, table_lines, tablet_name, write_table
 from text_fabric.editorial_lookup import load_edited_reading_overrides
 
 
@@ -539,10 +540,14 @@ class TabletParsingPipeline:
         version, out_dir = self.config.source_dir.name, self.config.out_dir
         if re.fullmatch(r"\d+(\.\d+)+", out_dir.name) and out_dir.name != version:
             raise ValueError(f"The source is TF {version}, but the output directory is for {out_dir.name}: {out_dir}")
+        tablets = {path.stem for path in self.config.source_dir.glob("*.tsv")}
         for path in sorted(out_dir.glob("KTU *.json")):
             found = json.loads(path.read_text(encoding="utf-8"))["tfVersion"]
             if found != version:
                 raise ValueError(f"{path.name} in {out_dir} is for TF {found}, but the source is TF {version}")
+            if path.stem not in tablets:
+                raise ValueError(f"{path.name} in {out_dir} is for a tablet that TF {version} does not have. "
+                                 "Regenerate into an empty directory.")
 
     def load_existing_tables(self) -> None:
         """Put the published tables in the working files: some steps read the whole corpus."""
@@ -551,15 +556,22 @@ class TabletParsingPipeline:
             (self.work_dir / f"{path.stem}.tsv").write_text("\n".join(rows) + "\n", encoding="utf-8")
 
     def publish(self, targets: Sequence[Path]) -> None:
+        version = self.config.source_dir.name
         languages = word_languages(self.config.source_dir)
-        tables = {
-            self.table_path(src): build_table(
+        if languages is None and (get_project_paths().tf_root_dir / version / "language.tf").is_file():
+            raise ValueError(f"TF {version} labels the language of each word, but {self.config.source_dir} has no "
+                             "word_languages.json. Export the TF source again.")
+        tables = {}
+        for src in targets:
+            if languages is not None and src.stem not in languages:
+                raise ValueError(f"The word languages of {self.config.source_dir} do not cover {src.name}.")
+            tables[src] = build_table(
                 (self.work_dir / src.name).read_text(encoding="utf-8").splitlines(),
-                src.stem, self.config.source_dir.name,
-                None if languages is None else languages.get(src.stem, {}),
+                src.stem, version, None if languages is None else languages[src.stem],
             )
-            for src in targets
-        }
+        for src, table in tables.items():
+            require_source_words(table, src.read_text(encoding="utf-8"))
+        tables = {self.table_path(src): table for src, table in tables.items()}
         # All tables are valid here, so a bad one leaves the published set as it was.
         for path, table in tables.items():
             write_table(path, table)

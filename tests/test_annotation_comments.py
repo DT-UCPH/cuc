@@ -194,3 +194,14 @@ def test_the_upgrade_command_rewrites_old_files_only(tmp_path):
     assert run("lint", old).returncode == 0
     assert run("upgrade", current).returncode == 2
     assert current.read_text(encoding="utf-8") == "{}"
+
+
+def test_several_parallels_stay_separate_items_after_an_edit():
+    from agent.annotations.legacy import analysis
+    fields = {key: "" for key in ("analysis", "dulat", "pos", "gloss", "comment", "glos", "parallels")}
+    stored = {"analysis": "b", "dulat": {"label": "b"}, "pos": "prep.", "gloss": "in", "glos": {"label": ""},
+              "comments": [], "parallels": ["KTU 1.3 II 5", "KTU 1.4 I 2"]}
+    shown = editor_fields(stored)
+    record = analysis({**fields, "analysis": "b", "dulat": "b", "pos": "prep.", "gloss": "in",
+                       "parallels": shown["parallels"]}, {}, comments=[])
+    assert record["parallels"] == ["KTU 1.3 II 5", "KTU 1.4 I 2"]
