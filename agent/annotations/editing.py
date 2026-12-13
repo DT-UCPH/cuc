@@ -104,11 +104,10 @@ def updated_alternatives(item: dict, original: dict | None, forms: list[dict], i
         comments = edited_comments(form["comments"], known, attribution.get("reviewer"), attribution.get("updated"))
         fields = {key: "" if key == "comment" else form[key] for key in FIELDS}
         proposed = analysis(fields, form.get("links", {}), comments)
-        kept = before.get(identifier) if identifier is not None else None
-        proposed = {**annotation_metadata(kept or default, overrides=values), **proposed}
+        if identifier is not None and (not isinstance(identifier, str) or identifier not in before or identifier in used):
+            raise ValueError("An analysis identifier changed. Reopen the edit.")
+        proposed = {**annotation_metadata(before.get(identifier) or default, overrides=values), **proposed}
         if identifier is not None:
-            if not isinstance(identifier, str) or identifier not in before or identifier in used:
-                raise ValueError("An analysis identifier changed. Reopen the edit.")
             used.add(identifier)
             if form["parallels"] == previous_fields[identifier]["parallels"]:
                 proposed["parallels"] = before[identifier]["parallels"]

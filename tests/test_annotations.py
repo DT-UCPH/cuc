@@ -380,6 +380,9 @@ def test_each_analysis_of_a_word_has_its_own_language():
     assert {row["language"] for row in edit_word(*edit, metadata={"language": "akkadian"})["alternatives"]} == {"akkadian"}
     with pytest.raises(ValueError, match="analysis list changed"):
         edit_word(*edit, metadata=[None])
+    # An identifier that is not text is refused as changed, before its analysis is looked up.
+    with pytest.raises(ValueError, match="identifier changed"):
+        edit_word(source, 12, original, [editor_fields(kept)], [[kept["id"]]], {"reviewer": "Alex"})
 
 
 def test_an_annotation_language_of_an_early_file_moves_to_its_analyses():
