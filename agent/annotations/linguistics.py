@@ -73,8 +73,10 @@ def lint_morphology(document: dict) -> list[dict]:
     lexemes = load_generic_override_lexemes(generic_path)
     analyses = load_generic_override_analyses(generic_path)
     onomastics = load_onomastic_override_pos(agent_dir / "data_sources" / "onomastic_gloss_overrides.tsv")
-    checked = [item for item in document["annotations"] if is_checked(
-        item.get("language", "ugaritic"), annotation_fields(item, item["alternatives"][0])[0])]
+    # The Ugaritic rules apply to the analyses that read a word as Ugaritic.
+    checked = [{**item, "alternatives": rows} for item in document["annotations"] if (rows := [
+        row for row in item["alternatives"]
+        if is_checked(row.get("language", "ugaritic"), annotation_fields(item, row)[0])])]
     primary = [item for item in checked if item["role"] == "primary"]
     secondary = [[item] for item in checked if item["role"] == "secondary"]
     output = []

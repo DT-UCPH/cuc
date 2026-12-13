@@ -62,19 +62,22 @@ corpus. Reviewers add and remove whole comments. `CUC parser` is the author of a
 comment that a reviewer took over from the automatic parsing. Comments without
 an `author` date from before authors were recorded.
 
-The language of a word belongs in its `language` field, never in a comment.
+The language of an analysis belongs in its `language` field, never in a comment.
 
 ## Language and writing system
 
-Each word or range has one `language` and one `writingSystem` across its
-alternatives. Missing fields in older JSON mean `ugaritic` and `alphabetic`.
-Imports and edits record both fields. The other languages are `hurrian`,
+Each alternative has its own `language` and `writingSystem`: the language it
+reads the word or range in, and the writing system it reads the signs in. One
+word can have an Ugaritic and a Hurrian analysis. Imports and edits record both
+fields on every alternative; a new analysis starts from the language TF gives
+the word. The other languages are `hurrian`,
 `akkadian`, `sumerian`, `hittite` and `egyptian`. The other writing systems are
 `alphabetic-short` (the short alphabet), `logosyllabic` and `hieroglyphic`. Both
 fields also accept `unassigned` and `non-linguistic`.
 
-The morphology rules are Ugaritic, so the linter applies them only to words with
-the language `ugaritic`. Numbers in figures keep their own check in any language.
+The morphology rules are Ugaritic, so the linter applies them only to analyses
+with the language `ugaritic`. Numbers in figures keep their own check in any
+language.
 
 ## Versions
 
@@ -87,7 +90,10 @@ python -m agent.annotations upgrade annotations/*.json
 ```
 
 The conversion also drops the sentence "No Ugaritic analysis (...)." with which
-the parser once recorded the language of a word.
+the parser once recorded the language of a word. It moves a `language` and
+`writingSystem` of the annotation, as files of version 1 and early files of
+version 2 had them, to each of its alternatives; where neither has them, they
+are `ugaritic` and `alphabetic`.
 
 `tfVersion` and the
 transcription fingerprint identify the text. Future schema updates need an

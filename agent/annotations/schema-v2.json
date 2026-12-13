@@ -125,9 +125,17 @@
     "alternative": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "analysis", "dulat", "pos", "gloss", "comments", "glos", "parallels"],
+      "required": ["id", "language", "writingSystem", "analysis", "dulat", "pos", "gloss", "comments", "glos", "parallels"],
       "properties": {
         "id": {"$ref": "#/$defs/id"},
+        "language": {
+          "description": "The language this analysis reads the word in. Analyses of one word can differ.",
+          "enum": ["ugaritic", "hurrian", "akkadian", "sumerian", "hittite", "egyptian", "unassigned", "non-linguistic"], "default": "ugaritic"
+        },
+        "writingSystem": {
+          "description": "The writing system this analysis reads the signs in.",
+          "enum": ["alphabetic", "alphabetic-short", "logosyllabic", "hieroglyphic", "unassigned", "non-linguistic"], "default": "alphabetic"
+        },
         "analysis": {"$ref": "#/$defs/field"},
         "dulat": {"$ref": "#/$defs/dictionaryReference"},
         "pos": {"$ref": "#/$defs/field"},
@@ -156,8 +164,6 @@
         "id": {"$ref": "#/$defs/id"},
         "role": {"enum": ["primary", "secondary"]},
         "target": {"$ref": "#/$defs/target"},
-        "language": {"enum": ["ugaritic", "hurrian", "akkadian", "sumerian", "hittite", "egyptian", "unassigned", "non-linguistic"], "default": "ugaritic"},
-        "writingSystem": {"enum": ["alphabetic", "alphabetic-short", "logosyllabic", "hieroglyphic", "unassigned", "non-linguistic"], "default": "alphabetic"},
         "words": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/word"}},
         "editedSurface": {"$ref": "#/$defs/field"},
         "reconstruction": {"const": "legacy-combined-surface"},

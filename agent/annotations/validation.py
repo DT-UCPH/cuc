@@ -40,16 +40,16 @@ def validator():
     return Draft202012Validator(schema)
 
 
-def annotation_metadata(annotation=None, *, overrides=None):
-    """Resolve the classification of a word or range, including older records."""
+def annotation_metadata(alternative=None, *, overrides=None):
+    """The language and writing system of an analysis, or of a word in TF, with `overrides` applied."""
     fields = {"language": "language", "writingSystem": "writing system"}
     if overrides is not None and (not isinstance(overrides, dict) or overrides.keys() - fields.keys()):
         raise ValueError("Invalid language or writing system fields.")
-    properties = validator().schema["$defs"]["annotation"]["properties"]
+    properties = validator().schema["$defs"]["alternative"]["properties"]
     values = {}
     for key, label in fields.items():
         field = properties[key]
-        value = (overrides or {}).get(key, (annotation or {}).get(key, field["default"]))
+        value = (overrides or {}).get(key, (alternative or {}).get(key, field["default"]))
         if value not in field["enum"]:
             raise ValueError(f"Choose a supported {label}.")
         values[key] = value

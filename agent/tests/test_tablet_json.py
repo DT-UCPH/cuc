@@ -78,11 +78,11 @@ def test_a_word_split_by_another_word_is_refused():
         build_table([*ROWS, ROWS[2]], "KTU 1.53", "0.4.0", LANGUAGES)
 
 
-def annotation(analyses, words, **extra):
-    return {"id": "a", "role": "primary", "language": "ugaritic", "writingSystem": "alphabetic",
+def annotation(analyses, words, language="ugaritic", **extra):
+    return {"id": "a", "role": "primary",
             "target": {"start": {"line": "KTU 1.1 II:1", "occurrence": 1, "offset": 0}},
             "words": [{"tokenId": token, "surface": surface, "signSpan": span} for token, surface, span in words],
-            "alternatives": [{"id": "x", "analysis": value, "dulat": {"label": "bn (I)"}, "pos": "n.", "gloss": "son",
+            "alternatives": [{"id": "x", "language": language, "writingSystem": "alphabetic", "analysis": value, "dulat": {"label": "bn (I)"}, "pos": "n.", "gloss": "son",
                               "comments": [{"content": [{"kind": "text", "text": "One\nnote."}]}], "glos": {"label": ""},
                               "parallels": []} for value in analyses], **extra}
 
@@ -116,13 +116,17 @@ def test_the_linter_gets_no_row_for_a_word_of_another_language(tmp_path):
     annotations = tmp_path / "KTU 1.1.json"
     other = annotation(["b/"], [(11, "b", "b")], language="hurrian")
     numeral = annotation(["16"], [(12, "16", "16")], language="non-linguistic")
+    mixed = annotation(["bn(III)/", "bn(IV)/"], [(13, "bn", "bn")])
+    mixed["alternatives"][1]["language"] = "hurrian"
     document = {"annotations": [annotation(["bn(I)/"], [(10, "bn", "bn")]), other, numeral,
                                 # An extra annotation on the Hurrian word is judged by its own language.
-                                annotation(["bn(II)/"], [(11, "bn", "bn")], role="secondary")]}
+                                annotation(["bn(II)/"], [(11, "bn", "bn")], role="secondary"),
+                                # Each analysis of a word is judged by the language it reads the word in.
+                                mixed]}
     annotations.write_text(json.dumps(document, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     everything, checked = table_lines(annotations), table_lines(annotations, ugaritic_only=True)
     assert len(everything) == len(checked)
-    assert [line.split("\t")[3] for line in checked if line[:1].isdigit()] == ["bn(I)/", "16", "bn(II)/"]
+    assert [line.split("\t")[3] for line in checked if line[:1].isdigit()] == ["bn(I)/", "16", "bn(II)/", "bn(III)/"]
 
 
 def test_tablet_files_takes_files_and_directories(tmp_path):

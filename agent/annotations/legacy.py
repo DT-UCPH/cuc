@@ -134,6 +134,21 @@ def token_record(rows: list[LegacyRow]) -> LegacyRow:
     return row
 
 
+METADATA = ("language", "writingSystem")
+
+
+def with_metadata(item: dict, metadata: dict) -> dict:
+    """The annotation with `metadata` on each analysis that does not have its own language and writing system."""
+    return {**item, "alternatives": [
+        {**row, **annotation_metadata(metadata, overrides={key: row[key] for key in METADATA if key in row})}
+        for row in item["alternatives"]]}
+
+
+def range_tokens(source: TabletSource, record: dict) -> list[int]:
+    first, last = source.words[int(record["start"]["token"])], source.words[int(record["end"]["token"])]
+    return list(source.tokens[source.order[first.token]:source.order[last.token] + 1])
+
+
 def legacy_range(source: TabletSource, record: dict) -> dict:
     required = {"id", "tf_version", "start", "end", "reference", "text", "analyses", "reviewer", "updated"}
     if not required <= record.keys() <= required | {"replaces", "edited_surface"}:
@@ -171,8 +186,7 @@ def legacy_range(source: TabletSource, record: dict) -> dict:
         if not all(char.isalpha() or char.isspace() for char in quote):
             raise ValueError("Partial range with editorial marks needs an explicit edited reading")
         value["editedSurface"] = reviewed_surface("".join(quote.split()))
-    covered = source.tokens[source.order[first.token]:source.order[last.token] + 1]
-    return {**source.words_metadata(covered), **value}
+    return with_metadata(value, source.words_metadata(range_tokens(source, record)))
 
 
 def import_tablet(text: str, source: TabletSource) -> tuple[dict, list[dict]]:
@@ -266,10 +280,10 @@ def import_tablet(text: str, source: TabletSource) -> tuple[dict, list[dict]]:
             })
         except ValueError as exc:
             error(remaining[0].line, str(exc))
-    # Each word keeps the language TF gives it; ranges already carry theirs.
+    # Each analysis of a word reads it in the language TF gives the word; ranges already carry theirs.
     document["annotations"] = [
-        {**source.words_metadata([word["tokenId"] for word in item["words"]]), **item}
-        if "words" in item else {**annotation_metadata(), **item}
+        with_metadata(item, source.words_metadata([word["tokenId"] for word in item["words"]])
+                      if "words" in item else annotation_metadata())
         for item in sorted(document["annotations"], key=source.sort_key)
     ]
     problems.sort(key=lambda entry: entry["line"])

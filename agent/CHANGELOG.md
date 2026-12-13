@@ -7,11 +7,15 @@
   tables and `annotations/KTU *.json`. The reviewed TSV files, their TSV export
   and the scripts that wrote them are gone.
 - The linter applies the Ugaritic rules only to words whose `language` is
-  `ugaritic`, in annotation files too.
+  `ugaritic`, and in annotation files only to alternatives whose `language` is
+  `ugaritic`.
 - Annotation files have schema version 2. Each alternative has a list of
   `comments`, each with its own author, in place of `comment` and `reviewNotes`.
   All files in `annotations/` were converted with `python -m agent.annotations
   upgrade`. Their texts and lint results are unchanged.
+- In annotation files each alternative has its own `language` and
+  `writingSystem`, so the analyses of one word can read it in different
+  languages. `upgrade` moves the fields of an annotation to its alternatives.
 - The language of a word is recorded only in its `language` field. The editing
   code no longer looks for "No Ugaritic analysis (...)." comments.
 - `language` also accepts `sumerian`, `hittite` and `egyptian`, and

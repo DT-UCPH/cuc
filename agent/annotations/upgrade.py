@@ -35,14 +35,24 @@ def upgrade_alternative(alternative: dict) -> dict:
     return result
 
 
+METADATA = ("language", "writingSystem")
+
+
+def upgrade_item(item: dict) -> dict:
+    """An annotation whose language and writing system are its analyses'. Early files of schema 2 had
+    them on the annotation; schema 1 files had them there or nowhere, which meant Ugaritic, alphabetic."""
+    from .validation import annotation_metadata
+    shared = {key: item[key] for key in METADATA if key in item}
+    alternatives = [upgrade_alternative(row) for row in item["alternatives"]]
+    return {**{key: value for key, value in item.items() if key not in METADATA},
+            "alternatives": [{**row, **annotation_metadata({**shared, **row})} for row in alternatives]}
+
+
 def upgrade_document(document: dict) -> dict:
     """The document in the current schema version. The result still has to be validated."""
     if not isinstance(document, dict) or document.get("schemaVersion") not in (1, 2):
         return document
     try:
-        return {**document, "schemaVersion": 2, "annotations": [
-            {**item, "alternatives": [upgrade_alternative(row) for row in item["alternatives"]]}
-            for item in document["annotations"]
-        ]}
+        return {**document, "schemaVersion": 2, "annotations": [upgrade_item(item) for item in document["annotations"]]}
     except (AttributeError, KeyError, TypeError) as exc:
         raise ValueError(f"Not a valid annotation document of schema version {document['schemaVersion']}") from exc

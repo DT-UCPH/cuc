@@ -126,7 +126,7 @@ def _document_rows(document: dict) -> Iterator[tuple[str, bool]]:
             for alternative in annotation["alternatives"]:
                 fields = annotation_fields(annotation, alternative)
                 yield (row_text([str(words[0]["tokenId"]), *fields]),
-                       is_checked(annotation.get("language", "ugaritic"), fields[0]))
+                       is_checked(alternative.get("language", "ugaritic"), fields[0]))
     else:
         for line in document["lines"]:
             yield "# " + line["line"], True

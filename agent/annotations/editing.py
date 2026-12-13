@@ -5,7 +5,7 @@ from __future__ import annotations
 from uuid import UUID, uuid5
 
 from .comments import comment_form, edited_comments
-from .legacy import FIELDS, analysis, legacy_id, legacy_range
+from .legacy import FIELDS, analysis, legacy_id, legacy_range, range_tokens
 from .source import TabletSource, reviewed_surface
 from .validation import annotation_metadata, format_document
 
@@ -52,7 +52,7 @@ def editor_range(source: TabletSource, item: dict) -> dict:
         "reference": target["start"]["line"], "text": target["exact"],
         "analyses": [editor_fields(row) for row in item["alternatives"]],
         "alternative_ids": [row["id"] for row in item["alternatives"]],
-        "annotation_metadata": annotation_metadata(item),
+        "analysis_metadata": [annotation_metadata(row) for row in item["alternatives"]],
         "reviewer": attribution.get("reviewer", ""), "updated": attribution.get("updated"),
     }
     if not matches:
@@ -74,11 +74,25 @@ def editor_range(source: TabletSource, item: dict) -> dict:
     return value
 
 
+def analysis_metadata(metadata, count: int) -> list:
+    """One language and writing system per analysis, None where the analysis keeps its own.
+    A single mapping applies to every analysis."""
+    if metadata is None or isinstance(metadata, dict):
+        return [metadata] * count
+    if not isinstance(metadata, list) or len(metadata) != count:
+        raise ValueError("The analysis list changed. Reopen the edit.")
+    return metadata
+
+
 def updated_alternatives(item: dict, original: dict | None, forms: list[dict], identifiers: list,
-                         attribution: dict, offered_comments: list[dict] = ()) -> list[dict]:
-    """The edited analyses. Comments on any analysis of the item, and offered ones, can be kept on any other."""
+                         attribution: dict, offered_comments: list[dict] = (), metadata=None,
+                         default: dict | None = None) -> list[dict]:
+    """The edited analyses. Comments on any analysis of the item, and offered ones, can be kept on any other.
+    Each analysis has its own language and writing system: the one given in `metadata`, else its own,
+    else `default`."""
     if len(forms) != len(identifiers):
         raise ValueError("The analysis list changed. Reopen the edit.")
+    metadata = analysis_metadata(metadata, len(forms))
     before = {alt["id"]: alt for alt in original["alternatives"]} if original else {}
     known = [*(comment for alt in before.values() for comment in alt["comments"]), *offered_comments]
     allocated = set(before)
@@ -86,10 +100,12 @@ def updated_alternatives(item: dict, original: dict | None, forms: list[dict], i
     rows = []
     namespace = UUID(item["id"])
     previous_fields = {key: editor_fields(row) for key, row in before.items()}
-    for index, (form, identifier) in enumerate(zip(forms, identifiers)):
+    for index, (form, identifier, values) in enumerate(zip(forms, identifiers, metadata)):
         comments = edited_comments(form["comments"], known, attribution.get("reviewer"), attribution.get("updated"))
         fields = {key: "" if key == "comment" else form[key] for key in FIELDS}
         proposed = analysis(fields, form.get("links", {}), comments)
+        kept = before.get(identifier) if identifier is not None else None
+        proposed = {**annotation_metadata(kept or default, overrides=values), **proposed}
         if identifier is not None:
             if not isinstance(identifier, str) or identifier not in before or identifier in used:
                 raise ValueError("An analysis identifier changed. Reopen the edit.")
@@ -100,6 +116,7 @@ def updated_alternatives(item: dict, original: dict | None, forms: list[dict], i
             matches = [key for key, old in previous_fields.items() if old == form]
             if len(matches) == 1:
                 proposed = {key: value for key, value in before[matches[0]].items() if key != "id"}
+                proposed.update(annotation_metadata(proposed, overrides=values))
             name = f"edit/{index}/{format_document(proposed)}"
             identifier = str(uuid5(namespace, name))
             while identifier in allocated:
@@ -121,12 +138,12 @@ def edit_word(source, token, original, forms, identifiers, attribution, *, offer
         }
     else:
         original_fields = original
-    # A word annotated for the first time starts from its TF language.
-    resolved = annotation_metadata(original or source.word_metadata(token), overrides=metadata)
+    # A new analysis reads the word in its TF language unless it is given another.
     return {
-        **original_fields, **resolved, "attribution": attribution,
+        **original_fields, "attribution": attribution,
         "alternatives": updated_alternatives(
             original_fields, original, forms, identifiers, attribution, offered_comments,
+            metadata, source.word_metadata(token),
         ),
     }
 
@@ -147,6 +164,7 @@ def edit_range(source, record, original) -> dict:
             candidate["editedSurface"] = reviewed_surface(input["edited_surface"])
     else:
         candidate = legacy_range(source, {**input, "analyses": []})
-    candidate.update(annotation_metadata(original or candidate, overrides=record.get("annotation_metadata")))
-    candidate["alternatives"] = updated_alternatives(candidate, original, forms, identifiers, candidate["attribution"])
+    candidate["alternatives"] = updated_alternatives(
+        candidate, original, forms, identifiers, candidate["attribution"],
+        metadata=record.get("analysis_metadata"), default=source.words_metadata(range_tokens(source, record)))
     return candidate
