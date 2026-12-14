@@ -474,6 +474,35 @@ def import_registry(directory: Path, dulat: dict | None = None, eupt: dict | Non
     for identifier in waiting:
         documents[identifier]["senses"] = [{"id": f"{identifier}-1", "decided": "auto"}]
 
+    senses_by_id = {sense["id"]: (document, sense) for document in documents.values()
+                    for sense in document.get("senses", []) if not sense.get("retired")}
+    for sense_id, chosen in sorted((decisions or {}).get("senses", {}).items()):
+        if sense_id not in senses_by_id:
+            report.append(f"{sense_id}: the preliminary gloss names no sense here; not used")
+            continue
+        document, sense = senses_by_id[sense_id]
+        if "gloss" in sense:
+            report.append(f"{sense_id}: the sense has a gloss already; the preliminary gloss is not used")
+            continue
+        pos = chosen.get("pos")
+        if pos and "pos" not in sense:
+            if CATEGORY.get(pos) != document.get("pos"):
+                report.append(f"{sense_id}: the preliminary part of speech {pos} does not belong to "
+                              f"a {document.get('pos')}; not used")
+            else:
+                sense["pos"] = pos
+        if chosen.get("gender") and "gender" not in sense:
+            sense["gender"] = list(chosen["gender"])
+        sense["gloss"] = dict(chosen["gloss"])
+        uncertain = set(sense.get("uncertain", [])) | {field for field in chosen.get("uncertain", [])
+                                                        if field in sense}
+        if uncertain:
+            sense["uncertain"] = sorted(uncertain)
+        sense["evidence"] = (f"{sense['evidence']}; gloss: {chosen['evidence']}" if sense.get("evidence")
+                             else f"gloss: {chosen['evidence']}")
+        if by:
+            sense["by"] = by
+
     files = {f"{identifier}.json": format_lexeme(document) for identifier, document in sorted(documents.items())}
     files[UNLINKED] = format_lexeme({"entries": unlinked})
     lexeme_count = sum("mergedInto" not in document for document in documents.values())

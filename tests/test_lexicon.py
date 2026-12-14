@@ -212,6 +212,12 @@ DECISIONS = {
         "ULR-03008": {"mergeInto": "ULR-00349", "note": "LUPT lists this form under the root ytn"},
         "ULR-03009": {"notALexeme": "a grammatical term, not a word"},
     },
+    "senses": {
+        "ULR-03070-1": {"gender": ["m"], "uncertain": ["gloss"], "evidence": "DULAT and KWU",
+                        "gloss": {"en": "a garment", "ru": "одеяние", "uk": "одяг", "he": "בגד", "de": "ein Gewand"}},
+        "ULR-01163-1": {"gloss": {"en": "master"}, "evidence": "DULAT"},
+        "ULR-09999-1": {"gloss": {"en": "nothing"}, "evidence": "none"},
+    },
 }
 
 
@@ -399,6 +405,17 @@ def test_a_preliminary_decision_can_say_an_entry_is_not_a_word(registry):
     assert {"source": "lupt", "key": "Asyndeton", "decision": "not-a-lexeme", "by": "claude-preliminary",
             "note": "a grammatical term, not a word"} in documents["unlinked-entries.json"]["entries"]
     assert "ULR-03009 Asyndeton: not a lexeme; its links are listed as entries that name no lexeme" in report
+
+
+def test_a_preliminary_gloss_fills_a_sense_that_has_none(registry):
+    documents, _, report = everything(registry)
+    assert documents["ULR-03070.json"]["senses"] == [
+        {"id": "ULR-03070-1", "pos": "noun", "gender": ["m"], "decided": "auto", "by": "claude-preliminary",
+         "uncertain": ["gloss"], "evidence": "ULR: N; gloss: DULAT and KWU",
+         "gloss": {"en": "a garment", "ru": "одеяние", "uk": "одяг", "he": "בגד", "de": "ein Gewand"}}]
+    assert documents["ULR-01163.json"]["senses"][0]["gloss"]["en"] == "lord, owner"
+    assert "ULR-01163-1: the sense has a gloss already; the preliminary gloss is not used" in report
+    assert "ULR-09999-1: the preliminary gloss names no sense here; not used" in report
 
 
 def test_the_import_is_repeatable_and_its_output_passes_the_checks(registry, tmp_path):

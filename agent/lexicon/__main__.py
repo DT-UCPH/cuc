@@ -47,7 +47,8 @@ def main(argv=None) -> int:
     load.add_argument("--dulat-cache", type=Path, help="DULAT's article cache (SQLite) from the UgaritLab library")
     load.add_argument("--lupt-glossary", type=Path, help="LUPT's glossary (TEI XML); needed with --eupt-philology")
     load.add_argument("--eupt-philology", type=Path, help="a directory of EUPT's *_philology.html pages")
-    load.add_argument("--decisions", type=Path, help="preliminary decisions for lexemes no source gives a category")
+    load.add_argument("--decisions", type=Path,
+                      help="preliminary decisions for lexemes no source gives a category and senses no source glosses")
     arguments = parser.parse_args(argv)
 
     if arguments.command == "check":

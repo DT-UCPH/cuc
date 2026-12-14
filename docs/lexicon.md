@@ -120,7 +120,7 @@ A program's link to the whole old lexeme, and the dictionary entry the lexeme wa
 
 ### The preliminary decisions file
 
-`agent/lexicon/ulr-preliminary.json` holds a first parse of the lexemes that no source gives a category to. It was made by Claude from the dictionaries, and every decision in it is `auto`: linguists confirm or correct it in the reviewer app. The import uses a decision only while the sources still give no category, and reports any it does not use.
+`agent/lexicon/ulr-preliminary.json` holds a first parse of the lexemes that no source gives a category to, and a first gloss for the senses that no source glosses. It was made by Claude from the dictionaries, and every decision in it is `auto`: linguists confirm or correct it in the reviewer app. The import uses a decision only while the sources still leave the field empty, and reports any it does not use.
 
 ```json
 {
@@ -131,6 +131,10 @@ A program's link to the whole old lexeme, and the dictionary entry the lexeme wa
     "ULR-05441": [{"pos": "verb", "sense": {…}}, {"pos": "noun", "sense": {…}}],
     "ULR-05001": {"mergeInto": "ULR-00349", "note": "LUPT lists aštn as a Š form of the root ytn"},
     "ULR-05700": {"notALexeme": "a letter of the alphabet, not a word"}
+  },
+  "senses": {
+    "ULR-03070-1": {"gender": ["m"], "uncertain": ["gloss"], "evidence": "DULAT, KWU",
+                    "gloss": {"en": "…", "ru": "…", "uk": "…", "he": "…", "de": "…"}}
   }
 }
 ```
@@ -138,3 +142,4 @@ A program's link to the whole old lexeme, and the dictionary entry the lexeme wa
 - A list of parts gives one lexeme per part; two parts split the lexeme. `uncertain` on a part and on its sense works as in the lexicon.
 - `mergeInto` merges an inflected form or a duplicate into the lexeme it belongs to. Its links move there and are marked `review`.
 - `notALexeme` removes the entry and lists its links in `unlinked-entries.json`.
+- `senses` gives a gloss in five languages to a sense that has none. It may also give the sense a finer part of speech, if that belongs to the lexeme's category, and a gender, if the sense has none. `evidence` names the dictionaries the gloss was checked against, DULAT first. The gloss is Claude's own wording, not a quotation; `uncertain: ["gloss"]` marks a meaning the dictionaries leave unclear, and the gloss "unexplained word" marks a form no dictionary explains.
