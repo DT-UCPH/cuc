@@ -7,7 +7,7 @@
     {
       "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: ADV; gloss: Ukrainian lexicon",
+      "evidence": "ULR: ADV; gloss: no dictionary entry; read from the form",
       "gloss": {
         "de": "beide",
         "en": "both",
@@ -16,16 +16,11 @@
         "uk": "обидві"
       },
       "id": "ULR-05602-1",
-      "pos": "adverb"
+      "pos": "adverb",
+      "uncertain": [
+        "gloss"
+      ]
     }
   ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "klʔt(n)",
-      "source": "ukrainian"
-    }
-  ]
+  "sources": []
 }

@@ -7,7 +7,7 @@
     {
       "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PROP; gloss: Ukrainian lexicon",
+      "evidence": "ULR: PROP; gloss: no dictionary entry; read from the form",
       "gloss": {
         "de": "der Mächtigste (Titel Baals)",
         "en": "the Mightiest (title of Baal)",
@@ -16,16 +16,11 @@
         "uk": "Всесильний (титул Баала)"
       },
       "id": "ULR-05652-1",
-      "pos": "divine_name"
+      "pos": "divine_name",
+      "uncertain": [
+        "gloss"
+      ]
     }
   ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ˀalˀiy",
-      "source": "ukrainian"
-    }
-  ]
+  "sources": []
 }

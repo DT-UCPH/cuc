@@ -7,7 +7,7 @@
     {
       "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PREP; gloss: Ukrainian lexicon",
+      "evidence": "ULR: PREP; gloss: no dictionary entry; read from the form",
       "gloss": {
         "de": "wie; denn",
         "en": "like; for",
@@ -16,16 +16,11 @@
         "uk": "як; адже"
       },
       "id": "ULR-05597-1",
-      "pos": "preposition"
+      "pos": "preposition",
+      "uncertain": [
+        "gloss"
+      ]
     }
   ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "k-",
-      "source": "ukrainian"
-    }
-  ]
+  "sources": []
 }

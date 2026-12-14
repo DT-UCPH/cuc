@@ -7,7 +7,7 @@
     {
       "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: N; gloss: Ukrainian lexicon",
+      "evidence": "ULR: N; gloss: no dictionary entry; read from the form",
       "gender": [
         "m"
       ],
@@ -19,16 +19,11 @@
         "uk": "уламок, клапоть"
       },
       "id": "ULR-05625-1",
-      "pos": "noun"
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
     }
   ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "rs(s)",
-      "source": "ukrainian"
-    }
-  ]
+  "sources": []
 }
