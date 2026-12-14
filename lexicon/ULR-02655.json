@@ -1,0 +1,54 @@
+{
+  "homonym": "II",
+  "id": "ULR-02655",
+  "language": "ugaritic",
+  "lemma": "nṯk",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Biss; Zins, Ertrag",
+        "en": "bite; interest, yield",
+        "he": "נשיכה; ריבית, תשואה",
+        "ru": "укус; процент, доход",
+        "uk": "укус; відсоток, дохід"
+      },
+      "id": "ULR-02655-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nṯk (II)",
+      "key": "nṯk (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3220",
+      "label": "nṯk (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nṯk (II)",
+      "key": "2:|n-θ-k|#4",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "nṯk-III",
+      "note": "Beißen, Biss = bite.",
+      "source": "lupt"
+    }
+  ]
+}

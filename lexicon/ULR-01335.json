@@ -1,0 +1,69 @@
+{
+  "homonym": "I",
+  "id": "ULR-01335",
+  "language": "ugaritic",
+  "lemma": "gg",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Dach, Flachdach, Dachterrasse",
+        "en": "roof, flat roof, roof terrace",
+        "he": "גג, גג שטוח, מרפסת גג",
+        "ru": "крыша, плоская кровля, терраса на крыше",
+        "uk": "дах, плоска покрівля, тераса на даху"
+      },
+      "id": "ULR-01335-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gg (I)",
+      "key": "gg (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1529",
+      "label": "gg (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gg (I)",
+      "key": "1:|g-g(-g)|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "gg",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%82%F0%90%8E%82#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "gg",
+      "note": "'Dach(terrasse)' = DULAT gg (I) 'roof, flat roof, roof terrace', not the personal name; the XML's verbal POS is inconsistent with its noun gloss",
+      "sense": "ULR-01335-1",
+      "source": "lupt"
+    }
+  ]
+}

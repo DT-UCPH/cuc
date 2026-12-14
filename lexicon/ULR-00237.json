@@ -1,0 +1,60 @@
+{
+  "id": "ULR-00237",
+  "language": "ugaritic",
+  "lemma": "/n-ṯ-k/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "beißen",
+        "en": "to bite",
+        "he": "לנשוך",
+        "ru": "кусать",
+        "uk": "кусати"
+      },
+      "id": "ULR-00237-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-ṯ-k/",
+      "key": "/n-ṯ-k/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3218",
+      "label": "/n-ṯ-k/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-θ-k|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "nṯk-I",
+      "note": "CROSS-LEMMA: 'beißen' is the VERB = DULAT /n-ṯ-k/ 'to bite', not either nṯk noun",
+      "sense": "ULR-00237-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%90%F0%90%8E%98%F0%90%8E%8B#Verb",
+      "note": "CORRECTION of an auto-link to ULR-02655 (the noun 'bite'): 'to bite' is the root /n-ṯ-k/",
+      "sense": "ULR-00237-1",
+      "source": "wiktionary"
+    }
+  ]
+}

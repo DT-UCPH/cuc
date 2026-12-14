@@ -1,0 +1,70 @@
+{
+  "id": "ULR-00395",
+  "language": "ugaritic",
+  "lemma": "/š-m-ʕ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "hören, zuhören, bemerken",
+        "en": "to hear, listen to, notice",
+        "he": "לשמוע, להקשיב, להבחין",
+        "ru": "слышать, слушать, замечать",
+        "uk": "чути, слухати, помічати"
+      },
+      "id": "ULR-00395-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "aufhorchen, Acht geben",
+        "en": "to pay attention, take note",
+        "he": "לשים לב, לתת את הדעת",
+        "ru": "обращать внимание, принимать к сведению",
+        "uk": "звертати увагу, брати до відома"
+      },
+      "id": "ULR-00395-2",
+      "pos": "root",
+      "stem": "Gt"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-m-ʕ/",
+      "key": "/š-m-ʕ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4059",
+      "label": "/š-m-ʕ/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-m-ʕ/",
+      "key": "2:|s1-m| (2)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√šmʿ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8C%F0%90%8E%8E%F0%90%8E%93#Verb",
+      "note": "the verb section 'to hear, listen' belongs to /š-m-ʕ/, not the occupational noun selected by spelling alone",
+      "source": "wiktionary"
+    }
+  ]
+}

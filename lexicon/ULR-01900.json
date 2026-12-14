@@ -1,0 +1,54 @@
+{
+  "id": "ULR-01900",
+  "language": "ugaritic",
+  "lemma": "ks/śm(n)",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Emmer (Zweikorn)",
+        "en": "emmer wheat",
+        "he": "חיטת אמר (חיטה דו־גרגרית)",
+        "ru": "пшеница-двузернянка (эммер)",
+        "uk": "пшениця-двозернянка (емер)"
+      },
+      "id": "ULR-01900-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ks/śm(n)",
+      "key": "ks/śm(n)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2378",
+      "label": "ks/śm(n)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ks/śm(n)",
+      "key": "1:|k-S-m| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ksm-III",
+      "note": "'Emmer (eine Getreideart)' = DULAT ks/śm(n) 'emmer-corn'; DULAT ksm (II) is only a cross-reference to it",
+      "sense": "ULR-01900-1",
+      "source": "lupt"
+    }
+  ]
+}

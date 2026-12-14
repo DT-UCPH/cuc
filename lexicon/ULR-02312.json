@@ -1,0 +1,70 @@
+{
+  "homonym": "II",
+  "id": "ULR-02312",
+  "language": "ugaritic",
+  "lemma": "mt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Tod",
+        "en": "death",
+        "he": "מוות",
+        "ru": "смерть",
+        "uk": "смерть"
+      },
+      "id": "ULR-02312-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mt (II)",
+      "key": "mt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2940",
+      "label": "mt (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mt (II)",
+      "key": "2:|m-w-t|#6",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "mt-I",
+      "note": "Tod = death.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mt-II",
+      "note": "'death, plague' = the noun sense",
+      "sense": "ULR-02312-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mt~2",
+      "note": "'смерть' = death, the noun sense",
+      "sense": "ULR-02312-1",
+      "source": "ukrainian"
+    }
+  ]
+}

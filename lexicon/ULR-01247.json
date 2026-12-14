@@ -1,0 +1,77 @@
+{
+  "homonym": "II",
+  "id": "ULR-01247",
+  "language": "ugaritic",
+  "lemma": "dm",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Blut; (roter) Saft",
+        "en": "blood; (red) juice",
+        "he": "דם; מיץ (אדום)",
+        "ru": "кровь; (красный) сок",
+        "uk": "кров; (червоний) сік"
+      },
+      "id": "ULR-01247-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dm (II)",
+      "key": "dm (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1398",
+      "label": "dm (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dm (II)",
+      "key": "1:|d-m| (1)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 1.00",
+      "key": "dm-II",
+      "source": "ukrainian"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 1.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%84%F0%90%8E%8E#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dm",
+      "note": "'blood' (confirming the auto-link)",
+      "sense": "ULR-01247-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dm-II",
+      "note": "'Blut, (roter) Saft' = DULAT dm (II)",
+      "sense": "ULR-01247-1",
+      "source": "lupt"
+    }
+  ]
+}

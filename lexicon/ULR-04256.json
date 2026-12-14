@@ -1,0 +1,54 @@
+{
+  "homonym": "I",
+  "id": "ULR-04256",
+  "language": "ugaritic",
+  "lemma": "ʕz",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kraft, Stärke",
+        "en": "strength, force",
+        "he": "כוח, עוצמה",
+        "ru": "сила, мощь",
+        "uk": "сила, міць"
+      },
+      "id": "ULR-04256-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕz (I)",
+      "key": "ʕz (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1098",
+      "label": "ʕz (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕz (I)",
+      "key": "1:|ʕ-z-z|#7",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ˁz-II",
+      "note": "Stärke = strength.",
+      "source": "lupt"
+    }
+  ]
+}

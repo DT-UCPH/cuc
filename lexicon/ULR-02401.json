@@ -1,0 +1,55 @@
+{
+  "homonym": "II",
+  "id": "ULR-02401",
+  "language": "ugaritic",
+  "lemma": "mʕrb",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Sonnenuntergang",
+        "en": "sunset",
+        "he": "שקיעה",
+        "ru": "закат",
+        "uk": "захід сонця"
+      },
+      "id": "ULR-02401-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mʕrb (II)",
+      "key": "mʕrb (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2589",
+      "label": "mʕrb (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mʕrb (II)",
+      "key": "1:|ɣ-r-b| (1)#6",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mˁrb",
+      "note": "'(Sonnen-)Untergang' = DULAT mʕrb (II) 'sunset'",
+      "sense": "ULR-02401-1",
+      "source": "lupt"
+    }
+  ]
+}

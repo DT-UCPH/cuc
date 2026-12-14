@@ -1,0 +1,45 @@
+{
+  "homonym": "II",
+  "id": "ULR-01899",
+  "language": "ugaritic",
+  "lemma": "ks",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gloss": {
+        "de": "der göttliche Berg (Mons Casius), Wohnsitz Baʕlus",
+        "en": "the divine mountain (Mons Casius), dwelling of Baʕlu",
+        "he": "ההר האלוהי (הר צפון), משכן בעל",
+        "ru": "божественная гора (Mons Casius), жилище Ваала",
+        "uk": "божественна гора (Mons Casius), житло Ваала"
+      },
+      "id": "ULR-01899-1",
+      "pos": "toponym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ks (II)",
+      "key": "ks (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2368",
+      "label": "ks (II)",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ks-II",
+      "note": "'Ortsname (Berggipfel, Wohnort Baˁlus; Mons Casius)' = DULAT ks (II), the divine mountain",
+      "sense": "ULR-01899-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "homonym": "I",
+  "id": "ULR-01898",
+  "language": "ugaritic",
+  "lemma": "ks",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Becher, Kelch",
+        "en": "cup, goblet",
+        "he": "כוס, גביע",
+        "ru": "чаша, кубок",
+        "uk": "чаша, келих"
+      },
+      "id": "ULR-01898-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ks (I)",
+      "key": "ks (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2367",
+      "label": "ks (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ks (I)",
+      "key": "1:|k-s|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "ks",
+      "source": "ukrainian"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8B%F0%90%8E%92#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ks-I",
+      "note": "'Becher' = DULAT ks (I) 'cup'",
+      "sense": "ULR-01898-1",
+      "source": "lupt"
+    }
+  ],
+  "variants": [
+    "ULR-01897"
+  ]
+}

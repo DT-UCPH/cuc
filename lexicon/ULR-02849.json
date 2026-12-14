@@ -1,0 +1,68 @@
+{
+  "homonym": "I",
+  "id": "ULR-02849",
+  "language": "ugaritic",
+  "lemma": "qdm",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Vorderseite; Vorzeit; der Osten",
+        "en": "front, front part; former time; the East",
+        "he": "חזית; ימי קדם; מזרח",
+        "ru": "перёд; былое время; Восток",
+        "uk": "перед; давнина; Схід"
+      },
+      "id": "ULR-02849-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qdm (I)",
+      "key": "qdm (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3460",
+      "label": "qdm (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qdm (I)",
+      "key": "1:|ḳ-d-m|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "qdm",
+      "source": "huehnergard"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "qdm-II",
+      "note": "Osten, Vorzeit = East/former time.",
+      "source": "lupt"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 1.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%96%F0%90%8E%84%F0%90%8E%8E#Noun",
+      "source": "wiktionary"
+    }
+  ]
+}

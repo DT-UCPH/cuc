@@ -1,0 +1,54 @@
+{
+  "homonym": "III",
+  "id": "ULR-03094",
+  "language": "ugaritic",
+  "lemma": "skn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gefahr, gefährlicher Augenblick",
+        "en": "danger, dangerous moment",
+        "he": "סכנה, רגע מסוכן",
+        "ru": "опасность",
+        "uk": "небезпека"
+      },
+      "id": "ULR-03094-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states skn (III)",
+      "key": "skn (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3755",
+      "label": "skn (III)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "2:|s-k-n| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "skn-IV",
+      "note": "Gefahr = danger.",
+      "source": "lupt"
+    }
+  ]
+}

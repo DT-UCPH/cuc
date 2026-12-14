@@ -1,0 +1,70 @@
+{
+  "homonym": "I",
+  "id": "ULR-01389",
+  "language": "ugaritic",
+  "lemma": "gpn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Weinstock, Weinberg",
+        "en": "vine, vine-stock, vineyard",
+        "he": "גפן, כרם",
+        "ru": "лоза, виноградник",
+        "uk": "лоза, виноградник"
+      },
+      "id": "ULR-01389-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gpn (I)",
+      "key": "gpn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1590",
+      "label": "gpn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gpn (I)",
+      "key": "1:|g-p-n|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 5.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%82%F0%90%8E%94%F0%90%8E%90#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gpn-I",
+      "note": "'Weinrebe, Weinstock' = DULAT gpn (I) 'vine'",
+      "sense": "ULR-01389-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gpn",
+      "note": "'лоза (винограду)' = the vine",
+      "sense": "ULR-01389-1",
+      "source": "ukrainian"
+    }
+  ]
+}

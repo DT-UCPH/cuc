@@ -1,0 +1,52 @@
+{
+  "id": "ULR-00056",
+  "language": "ugaritic",
+  "lemma": "/b-q-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "untersuchen, prüfen",
+        "en": "to examine, scrutinise",
+        "he": "לבדוק, לחקור",
+        "ru": "исследовать, осматривать",
+        "uk": "досліджувати, оглядати"
+      },
+      "id": "ULR-00056-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-q-r/",
+      "key": "/b-q-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1253",
+      "label": "/b-q-r/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-q-r/",
+      "key": "1:|b-ḳ-r| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bqr-I",
+      "note": "CROSS-LEMMA: 'genau untersucht werden (Leber)' is the VERB = DULAT /b-q-r/ 'to examine, scrutinise'",
+      "sense": "ULR-00056-1",
+      "source": "lupt"
+    }
+  ]
+}

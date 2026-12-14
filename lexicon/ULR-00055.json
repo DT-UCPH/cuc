@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00055",
+  "language": "ugaritic",
+  "lemma": "/b-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "verstehen",
+        "en": "to understand",
+        "he": "להבין",
+        "ru": "понимать",
+        "uk": "розуміти"
+      },
+      "id": "ULR-00055-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "aufmerksam betrachten, prüfen, erkennen",
+        "en": "to observe intently, scrutinize, recognize",
+        "he": "להתבונן היטב, לבחון, לזהות",
+        "ru": "внимательно наблюдать, исследовать, узнавать",
+        "uk": "уважно спостерігати, досліджувати, упізнавати"
+      },
+      "id": "ULR-00055-2",
+      "pos": "root",
+      "stem": "Lt"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-n/",
+      "key": "/b-n/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1210",
+      "label": "/b-n/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-n/",
+      "key": "1:|b-y-n| (1)#1",
+      "source": "glos"
+    }
+  ]
+}

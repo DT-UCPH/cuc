@@ -1,0 +1,65 @@
+{
+  "homonym": "II",
+  "id": "ULR-01744",
+  "language": "ugaritic",
+  "lemma": "kbd",
+  "pos": "noun",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Summe, Gesamtzahl; plus",
+        "en": "total, sum; plus",
+        "he": "סך הכול; ועוד",
+        "ru": "итог, сумма; плюс",
+        "uk": "підсумок, сума; плюс"
+      },
+      "id": "ULR-01744-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kbd (II)",
+      "key": "kbd (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2191",
+      "label": "kbd (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kbd (II)",
+      "key": "1:|k-b-d|#16",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "kbd-II",
+      "note": "'plus, in addition' = DULAT kbd (II) 'total ... plus'",
+      "source": "huehnergard"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "kbd-IV",
+      "note": "The accounting particle plus/und corresponds to DULAT's total/exact-number entry.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8B%F0%90%8E%81%F0%90%8E%84#Noun~2",
+      "note": "'amount, total' = DULAT kbd (II)",
+      "source": "wiktionary"
+    }
+  ]
+}

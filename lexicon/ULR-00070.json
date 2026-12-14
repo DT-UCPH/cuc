@@ -1,0 +1,71 @@
+{
+  "id": "ULR-00070",
+  "language": "ugaritic",
+  "lemma": "/b-ʕ-l/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "machen, herstellen; arbeiten",
+        "en": "to make, manufacture; to work",
+        "he": "לעשות, לייצר; לעבוד",
+        "ru": "делать, изготовлять; работать",
+        "uk": "робити, виготовляти; працювати"
+      },
+      "id": "ULR-00070-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "etwas anfertigen lassen",
+        "en": "to have (something) made",
+        "he": "להזמין עשייה של משהו",
+        "ru": "поручать изготовить",
+        "uk": "доручати виготовити"
+      },
+      "id": "ULR-00070-2",
+      "pos": "root",
+      "stem": "Š"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-ʕ-l/",
+      "key": "/b-ʕ-l/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1124",
+      "label": "/b-ʕ-l/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|p-ʕ-l|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-ʕ-l/",
+      "key": "2:|p-ʕ-l|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bˁl-I",
+      "note": "'machen, herstellen' (G-Stamm) = DULAT /b-ʕ-l/ G sense. LUPT's Š sense 'herstellen (lassen)' is ULR-00070-2",
+      "sense": "ULR-00070-1",
+      "source": "lupt"
+    }
+  ]
+}

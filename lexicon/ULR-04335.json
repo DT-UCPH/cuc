@@ -1,0 +1,69 @@
+{
+  "homonym": "I",
+  "id": "ULR-04335",
+  "language": "ugaritic",
+  "lemma": "ḥbl",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Seil, Strick; Verband, Schwarm",
+        "en": "cord, rope, mooring rope; band, flock",
+        "he": "חבל; להקה, קבוצה",
+        "ru": "верёвка, канат; связка, стая",
+        "uk": "мотузка, канат; в'язка, зграя"
+      },
+      "id": "ULR-04335-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥbl (I)",
+      "key": "ḥbl (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1809",
+      "label": "ḥbl (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥbl (I)",
+      "key": "1:|ħ-b-l|#7",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ḥbl",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 7.0,
+      "decided": "auto",
+      "evidence": "scored 7.00 vs 5.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%88%F0%90%8E%81%F0%90%8E%8D#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥbl-I",
+      "note": "'Seil, Strick; Verband = Schwarm, Gruppe' = DULAT ḥbl (I)",
+      "sense": "ULR-04335-1",
+      "source": "lupt"
+    }
+  ]
+}

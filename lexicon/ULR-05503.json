@@ -1,0 +1,39 @@
+{
+  "id": "ULR-05503",
+  "language": "ugaritic",
+  "lemma": "ṣly",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Gebet, Beschwörung",
+        "en": "prayer, spell, incantation",
+        "he": "תפילה, לחש",
+        "ru": "молитва, заклинание",
+        "uk": "молитва, заклинання"
+      },
+      "id": "ULR-05503-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṣly",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|ṣ-l-w/y|#3",
+      "note": "'prayer, spell' = the source-only ṣly lexeme also defined by LUPT; GlOS's target text `/ṣ-l-y/)` is a malformed cross-reference, not another word",
+      "sense": "ULR-05503-1",
+      "source": "glos"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "homonym": "II",
+  "id": "ULR-04257",
+  "language": "ugaritic",
+  "lemma": "ʕz",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Ziege, Zicklein",
+        "en": "goat, kid, caprine animal",
+        "he": "עז, גדי",
+        "ru": "коза, козлёнок",
+        "uk": "коза, козеня"
+      },
+      "id": "ULR-04257-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕz (II)",
+      "key": "ʕz (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1099",
+      "label": "ʕz (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕz (II)",
+      "key": "1:|ʕ-n-z|#3",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ˁz-III",
+      "note": "Ziege = goat.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ʿz-I",
+      "note": "/ʿizzu/ 'goat' (confirming the auto-link)",
+      "sense": "ULR-04257-1",
+      "source": "huehnergard"
+    }
+  ]
+}

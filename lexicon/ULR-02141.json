@@ -1,0 +1,54 @@
+{
+  "homonym": "I",
+  "id": "ULR-02141",
+  "language": "ugaritic",
+  "lemma": "mk",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Grube, Senke; Pfütze, Sumpf",
+        "en": "pit, hollow; large puddle, bog",
+        "he": "בור, שקע; שלולית, ביצה",
+        "ru": "яма, впадина; лужа, топь",
+        "uk": "яма, западина; калюжа, багно"
+      },
+      "id": "ULR-02141-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mk (I)",
+      "key": "mk (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2690",
+      "label": "mk (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mk (I)",
+      "key": "2:|m-k(-k)|#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "mk-II",
+      "note": "Grube, Senke = puddle/bog.",
+      "source": "lupt"
+    }
+  ]
+}

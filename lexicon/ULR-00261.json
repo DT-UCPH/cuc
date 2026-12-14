@@ -1,0 +1,70 @@
+{
+  "id": "ULR-00261",
+  "language": "ugaritic",
+  "lemma": "/q-b-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "begraben",
+        "en": "to bury",
+        "he": "לקבור",
+        "ru": "хоронить",
+        "uk": "ховати"
+      },
+      "id": "ULR-00261-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "begraben werden",
+        "en": "to be buried",
+        "he": "להיקבר",
+        "ru": "быть похороненным",
+        "uk": "бути похованим"
+      },
+      "id": "ULR-00261-2",
+      "pos": "root",
+      "stem": "Gp"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-b-r/",
+      "key": "/q-b-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3451",
+      "label": "/q-b-r/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-b-r/",
+      "key": "1:|ḳ-b-r|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√qbr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "qbr-I",
+      "note": "G/Gp verbal root 'begraben; begraben werden' = DULAT /q-b-r/, not the noun qbr (I) 'grave' or the personal name",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "ULR-00054",
+  "language": "ugaritic",
+  "lemma": "/b-n-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "bauen, errichten, schaffen; wiederaufbauen",
+        "en": "to build, construct, create; to rebuild",
+        "he": "לבנות, להקים, ליצור; לבנות מחדש",
+        "ru": "строить, сооружать, создавать; перестраивать",
+        "uk": "будувати, споруджувати, створювати; перебудовувати"
+      },
+      "id": "ULR-00054-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "gebaut werden",
+        "en": "to be built",
+        "he": "להיבנות",
+        "ru": "быть построенным",
+        "uk": "бути збудованим"
+      },
+      "id": "ULR-00054-2",
+      "pos": "root",
+      "stem": "N"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-n-y/",
+      "key": "/b-n-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1245",
+      "label": "/b-n-y/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-n-y/",
+      "key": "1:|b-n-w/y|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√bny",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "bny-I",
+      "note": "the cross-reference to /b-n-w/y/ belongs to the verbal root, not the builder noun selected by spelling alone",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%81%F0%90%8E%90%F0%90%8E%8A#Verb",
+      "note": "the verb section 'to build, construct' belongs to /b-n-y/, not the builder noun",
+      "source": "wiktionary"
+    }
+  ]
+}

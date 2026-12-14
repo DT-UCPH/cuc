@@ -1,0 +1,75 @@
+{
+  "id": "ULR-00304",
+  "language": "ugaritic",
+  "lemma": "/r-ḥ-ṣ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "waschen",
+        "en": "to wash",
+        "he": "לרחוץ",
+        "ru": "мыть",
+        "uk": "мити"
+      },
+      "id": "ULR-00304-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "sich waschen",
+        "en": "to wash oneself",
+        "he": "להתרחץ",
+        "ru": "мыться",
+        "uk": "митися"
+      },
+      "id": "ULR-00304-2",
+      "pos": "root",
+      "stem": "Gt"
+    },
+    {
+      "gloss": {
+        "de": "reinigen, säubern",
+        "en": "to clean, cleanse",
+        "he": "לנקות, לטהר",
+        "ru": "чистить, очищать",
+        "uk": "чистити, очищати"
+      },
+      "id": "ULR-00304-3",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-ḥ-ṣ/",
+      "key": "/r-ḥ-ṣ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3642",
+      "label": "/r-ḥ-ṣ/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|r-ħ-ṣ́|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√rḥṣ",
+      "source": "huehnergard"
+    }
+  ]
+}

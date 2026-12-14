@@ -1,0 +1,63 @@
+{
+  "homonym": "I",
+  "id": "ULR-04029",
+  "language": "ugaritic",
+  "lemma": "šʕrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Wolle, Haar; Wollstoff",
+        "en": "wool, hair; woollen textile",
+        "he": "צמר, שיער; אריג צמר",
+        "ru": "шерсть, волос; шерстяная ткань",
+        "uk": "вовна, волос; вовняна тканина"
+      },
+      "id": "ULR-04029-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šʕrt (I)",
+      "key": "šʕrt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3964",
+      "label": "šʕrt (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šʕrt (I)",
+      "key": "2:|s2-ʕ-r| (1)#6",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šʿrt",
+      "note": "'wool' (confirming the auto-link)",
+      "sense": "ULR-04029-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šˁrt",
+      "note": "'Haar, Schurwolle' = DULAT šʕrt (I)",
+      "sense": "ULR-04029-1",
+      "source": "lupt"
+    }
+  ]
+}

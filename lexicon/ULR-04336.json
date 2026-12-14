@@ -1,0 +1,55 @@
+{
+  "homonym": "II",
+  "id": "ULR-04336",
+  "language": "ugaritic",
+  "lemma": "ḥbl",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Pfand, Bürgschaft; Zinsen",
+        "en": "deposit, pledge; interest on a debt",
+        "he": "פיקדון, ערבון; ריבית",
+        "ru": "залог, поручительство; проценты",
+        "uk": "застава, порука; відсотки"
+      },
+      "id": "ULR-04336-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥbl (II)",
+      "key": "ḥbl (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1810",
+      "label": "ḥbl (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥbl (II)",
+      "key": "1:|x-b-l| (1)#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥbl-II",
+      "note": "'Zins(en)' = DULAT ḥbl (II) 'deposit, guarantee, pledge', read as the interest on one",
+      "sense": "ULR-04336-1",
+      "source": "lupt"
+    }
+  ]
+}

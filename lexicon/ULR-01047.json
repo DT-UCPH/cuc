@@ -1,0 +1,60 @@
+{
+  "homonym": "I",
+  "id": "ULR-01047",
+  "language": "ugaritic",
+  "lemma": "bl",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "nicht",
+        "en": "no, not",
+        "he": "לא",
+        "ru": "не, нет",
+        "uk": "не, ні"
+      },
+      "id": "ULR-01047-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bl (I)",
+      "key": "bl (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1186",
+      "label": "bl (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bl (I)",
+      "key": "1:|b-l-y| (2)#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bl",
+      "note": "adv. 'not' (confirming the auto-link)",
+      "sense": "ULR-01047-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bl-I",
+      "note": "'negation sowie Satznegation' = DULAT bl (I) 'no, not'",
+      "sense": "ULR-01047-1",
+      "source": "lupt"
+    }
+  ]
+}

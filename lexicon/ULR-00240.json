@@ -1,0 +1,75 @@
+{
+  "id": "ULR-00240",
+  "language": "ugaritic",
+  "lemma": "/p-h-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "sehen, erblicken, ansehen",
+        "en": "to see, espy, look at",
+        "he": "לראות, להבחין, להביט ב־",
+        "ru": "видеть, замечать, смотреть на",
+        "uk": "бачити, помічати, дивитися на"
+      },
+      "id": "ULR-00240-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "kennen, erkennen",
+        "en": "to know, recognise",
+        "he": "לדעת, להכיר",
+        "ru": "знать, узнавать",
+        "uk": "знати, упізнавати"
+      },
+      "id": "ULR-00240-2",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "besuchen",
+        "en": "to visit",
+        "he": "לבקר",
+        "ru": "посещать",
+        "uk": "відвідувати"
+      },
+      "id": "ULR-00240-3",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-h-y/",
+      "key": "/p-h-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3292",
+      "label": "/p-h-y/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-h-y/",
+      "key": "2:|p-h-y|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√phy",
+      "source": "huehnergard"
+    }
+  ]
+}

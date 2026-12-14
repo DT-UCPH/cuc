@@ -1,0 +1,48 @@
+{
+  "homonym": "II",
+  "id": "ULR-03712",
+  "language": "ugaritic",
+  "lemma": "yʕr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Wald, Dickicht",
+        "en": "wood, thicket",
+        "he": "יער, סבך",
+        "ru": "лес, чаща",
+        "uk": "ліс, хащі"
+      },
+      "id": "ULR-03712-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yʕr (II)",
+      "key": "yʕr (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4708",
+      "label": "yʕr (II)",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "yˁr-II",
+      "note": "'Wald, Dickicht' = DULAT yʕr (II) 'wood', not razor or the personal name",
+      "sense": "ULR-03712-1",
+      "source": "lupt"
+    }
+  ]
+}

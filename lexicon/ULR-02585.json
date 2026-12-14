@@ -1,0 +1,54 @@
+{
+  "id": "ULR-02585",
+  "language": "ugaritic",
+  "lemma": "nsk",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Metallgießer, Metallarbeiter, Schmied",
+        "en": "metal caster, metalworker, smith",
+        "he": "יוצק מתכת, עובד מתכת, נפח",
+        "ru": "литейщик, металлообработчик, кузнец",
+        "uk": "ливарник, металообробник, коваль"
+      },
+      "id": "ULR-02585-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nsk",
+      "key": "nsk",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3179",
+      "label": "nsk",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-s-k|#4",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "nsk-II",
+      "note": "'Metallgießer, -arbeiter, Schmied' is the occupational noun nsk",
+      "sense": "ULR-02585-1",
+      "source": "lupt"
+    }
+  ]
+}

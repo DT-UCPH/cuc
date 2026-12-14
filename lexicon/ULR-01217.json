@@ -1,0 +1,43 @@
+{
+  "id": "ULR-01217",
+  "language": "ugaritic",
+  "lemma": "ddm",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Dadmema, Orts- oder Landesname, möglicherweise das Königreich Aleppo",
+        "en": "Dadmema, place or country name, possibly the kingdom of Aleppo",
+        "he": "דדממה, שם מקום או ארץ, אולי ממלכת חלב",
+        "ru": "Дадмема, название местности или страны, возможно царства Алеппо",
+        "uk": "Дадмема, назва місцевості або країни, можливо Алеппського царства"
+      },
+      "id": "ULR-01217-1",
+      "pos": "toponym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ddm",
+      "key": "ddm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1362",
+      "label": "ddm",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|d-d-m|#2",
+      "source": "glos"
+    }
+  ]
+}

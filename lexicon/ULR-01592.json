@@ -1,0 +1,71 @@
+{
+  "homonym": "I",
+  "id": "ULR-01592",
+  "language": "ugaritic",
+  "lemma": "ỉlt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Göttin",
+        "en": "goddess",
+        "he": "אלה",
+        "ru": "богиня",
+        "uk": "богиня"
+      },
+      "id": "ULR-01592-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉlt (I)",
+      "key": "ilt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "369",
+      "label": "ỉlt (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉlt (I)",
+      "key": "1:|ʔ-l| (2)#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ỉlt",
+      "note": "'goddess' (confirming the auto-link)",
+      "sense": "ULR-01592-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ilt",
+      "note": "'Göttin' = goddess",
+      "sense": "ULR-01592-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%9B%F0%90%8E%8D%F0%90%8E%9A#Noun",
+      "note": "'goddess' = the common noun",
+      "sense": "ULR-01592-1",
+      "source": "wiktionary"
+    }
+  ]
+}

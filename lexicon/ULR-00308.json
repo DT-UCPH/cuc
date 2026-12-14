@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00308",
+  "language": "ugaritic",
+  "lemma": "/s-g-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "schließen, verschließen",
+        "en": "to close, shut",
+        "he": "לסגור",
+        "ru": "закрывать, запирать",
+        "uk": "закривати, замикати"
+      },
+      "id": "ULR-00308-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /s-g-r/",
+      "key": "/s-g-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3733",
+      "label": "/s-g-r/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /s-g-r/",
+      "key": "2:|s-G-r|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√sgr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "sgr-I",
+      "note": "'verschließen' = the verbal root /s-g-r/, not any sgr noun",
+      "sense": "ULR-00308-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%92%F0%90%8E%82%F0%90%8E%97#Verb",
+      "note": "'to close, shut' = the verbal root /s-g-r/, not any sgr noun",
+      "sense": "ULR-00308-1",
+      "source": "wiktionary"
+    }
+  ]
+}

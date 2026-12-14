@@ -1,0 +1,37 @@
+{
+  "id": "ULR-05613",
+  "language": "ugaritic",
+  "lemma": "n-s-k",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "gießen",
+        "en": "to pour, cast",
+        "he": "לצקת",
+        "ru": "лить, отливать",
+        "uk": "лити, відливати"
+      },
+      "id": "ULR-05613-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "n-s-k",
+      "source": "ukrainian"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "sk-III",
+      "note": "explicitly 'siehe (Wurzel) nsk \"gießen\" (G-Imp.)', so this form points to the verbal root n-s-k, not either noun sk",
+      "sense": "ULR-05613-1",
+      "source": "lupt"
+    }
+  ]
+}

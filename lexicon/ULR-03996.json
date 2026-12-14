@@ -1,0 +1,52 @@
+{
+  "homonym": "II",
+  "id": "ULR-03996",
+  "language": "ugaritic",
+  "lemma": "šrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Pfeil, Pfeilspitze; Bogenschützeneinheit",
+        "en": "arrow, arrowhead; a unit of bowmen",
+        "he": "חץ, ראש חץ; יחידת קשתים",
+        "ru": "стрела, наконечник; отряд лучников",
+        "uk": "стріла, вістря; загін лучників"
+      },
+      "id": "ULR-03996-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šrt (II)",
+      "key": "šrt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4162",
+      "label": "šrt (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šrt (II)",
+      "key": "2:|s1-r-w/y|#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šrt",
+      "note": "'Pfeil, Pfeilspitze' vs DULAT's '? unit or squad of bowmen' — the same word read as the weapon or as the men who carry it; DULAT's šrt (I) carries no gloss at all",
+      "sense": "ULR-03996-1",
+      "source": "lupt"
+    }
+  ]
+}

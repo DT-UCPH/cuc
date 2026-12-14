@@ -1,0 +1,59 @@
+{
+  "id": "ULR-00434",
+  "language": "ugaritic",
+  "lemma": "/ʔ-m-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "gesehen werden, erscheinen; anschauen",
+        "en": "to be seen, appear; to look at",
+        "he": "להיראות, להופיע; להביט",
+        "ru": "быть увиденным, являться; смотреть",
+        "uk": "бути побаченим, з'являтися; дивитися"
+      },
+      "id": "ULR-00434-1",
+      "pos": "root",
+      "stem": "Gt"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʔ-m-r/",
+      "key": "/ʔ-m-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "410",
+      "label": "/ʔ-m-r/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-m-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ʾmr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%80%F0%90%8E%8E%F0%90%8E%97#Verb",
+      "note": "CORRECTION of an auto-link to ULR-00772 (the noun): 'to see; to say' is the root /ʔ-m-r/, whose Gt is 'to be seen, appear'",
+      "sense": "ULR-00434-1",
+      "source": "wiktionary"
+    }
+  ]
+}

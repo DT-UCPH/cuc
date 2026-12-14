@@ -1,0 +1,54 @@
+{
+  "id": "ULR-02490",
+  "language": "ugaritic",
+  "lemma": "nảt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Klage; Art Opfer, vielleicht ein Opfer ungesäuerten Brotes",
+        "en": "lament; type of sacrifice, possibly an offering of unleavened bread",
+        "he": "קינה; סוג קורבן, אולי מנחת מצות",
+        "ru": "плач; вид жертвоприношения, возможно приношение пресного хлеба",
+        "uk": "плач; вид жертвопринесення, можливо приношення прісного хліба"
+      },
+      "id": "ULR-02490-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nảt",
+      "key": "nat",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3013",
+      "label": "nảt",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "nat",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|n-ʔ(-t)|#1",
+      "note": "'a type of sacrifice' and its explicit DULAT comparison to 'lament' / 'sacrifice of unleavened bread' describe the sole nảt lexeme",
+      "sense": "ULR-02490-1",
+      "source": "glos"
+    }
+  ]
+}

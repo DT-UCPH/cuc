@@ -1,0 +1,52 @@
+{
+  "homonym": "I",
+  "id": "ULR-p6cqj6",
+  "language": "ugaritic",
+  "lemma": "mšr",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Mišaru, die vergöttlichte Gerechtigkeit — zweites Element von ṣdq-w-mšr",
+        "en": "Mišaru, Justice deified — second element of ṣdq-w-mšr",
+        "he": "מישרֻ, הצדק המואלה — רכיב שני ב־ṣdq-w-mšr",
+        "ru": "Мишару, обожествлённая Справедливость",
+        "uk": "Мішару, обожнена Справедливість"
+      },
+      "id": "ULR-p6cqj6-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mšr (I)",
+      "key": "mšr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2927",
+      "label": "mšr (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mšr (I)",
+      "key": "2:|y-s1-r|#14",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mšr-I",
+      "note": "'Правда' tagged DN = Justice deified, the second element of the composite DN ṣdq-w-mšr",
+      "sense": "ULR-p6cqj6-1",
+      "source": "ukrainian"
+    }
+  ]
+}

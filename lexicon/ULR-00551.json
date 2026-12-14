@@ -1,0 +1,64 @@
+{
+  "id": "ULR-00551",
+  "language": "ugaritic",
+  "lemma": "/ṣ-m-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "anschirren, einspannen",
+        "en": "to harness, yoke",
+        "he": "לרתום, לצמוד לעול",
+        "ru": "запрягать, впрягать в ярмо",
+        "uk": "запрягати, впрягати в ярмо"
+      },
+      "id": "ULR-00551-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "anbinden, zusammenbinden",
+        "en": "to tie, bind",
+        "he": "לקשור, לכרוך",
+        "ru": "связывать, скреплять",
+        "uk": "зв'язувати, скріплювати"
+      },
+      "id": "ULR-00551-2",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṣ-m-d/",
+      "key": "/ṣ-m-d/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3894",
+      "label": "/ṣ-m-d/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṣ-m-d/",
+      "key": "2:|ṣ́-m-d|#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ṣmd-I",
+      "note": "'anbinden, (Zugtier) anspannen, anschirren' is the harness/yoke sense of the verbal root /ṣ-m-d/, not the noun ṣmd selected by spelling alone",
+      "sense": "ULR-00551-1",
+      "source": "lupt"
+    }
+  ]
+}

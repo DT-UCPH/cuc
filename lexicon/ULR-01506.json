@@ -1,0 +1,45 @@
+{
+  "homonym": "II",
+  "id": "ULR-01506",
+  "language": "ugaritic",
+  "lemma": "ỉ",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "wo? (Variante von ỉy)",
+        "en": "where? (variant of ỉy)",
+        "he": "היכן? (וריאנט של ỉy)",
+        "ru": "где? (вариант ỉy)",
+        "uk": "де? (варіант ỉy)"
+      },
+      "id": "ULR-01506-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉ (II)",
+      "key": "i (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1",
+      "label": "ỉ (II)",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "i-I",
+      "note": "'wo?' = DULAT ỉ (II), which is a cross-reference to ỉy 'where?' (confirming the auto-link)",
+      "sense": "ULR-01506-1",
+      "source": "lupt"
+    }
+  ]
+}

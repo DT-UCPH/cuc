@@ -1,0 +1,48 @@
+{
+  "homonym": "I",
+  "id": "ULR-02967",
+  "language": "ugaritic",
+  "lemma": "rbt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Herrin, Große Herrin",
+        "en": "Lady, Great Lady",
+        "he": "גברת, הגבירה הגדולה",
+        "ru": "госпожа, Владычица",
+        "uk": "пані, Володарка"
+      },
+      "id": "ULR-02967-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rbt (I)",
+      "key": "rbt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3617",
+      "label": "rbt (I)",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "rbt-I",
+      "note": "'Herrin, Gebieterin, Fürstin, häufig als Titel der Göttin' = DULAT rbt (I) 'Lady'",
+      "sense": "ULR-02967-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "ULR-00546",
+  "language": "ugaritic",
+  "lemma": "/ḫ-ṭ-ʔ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "einen Fehler machen, irren, sündigen",
+        "en": "to make a mistake, err, sin",
+        "he": "לטעות, לחטוא",
+        "ru": "ошибаться, заблуждаться, грешить",
+        "uk": "помилятися, хибити, грішити"
+      },
+      "id": "ULR-00546-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "schaden, Böses tun, irreführen",
+        "en": "to harm, do evil, lead astray",
+        "he": "להזיק, להרע, להטעות",
+        "ru": "вредить, творить зло, вводить в заблуждение",
+        "uk": "шкодити, чинити зло, вводити в оману"
+      },
+      "id": "ULR-00546-2",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-ṭ-ʔ/",
+      "key": "/ḫ-ṭ-ʔ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2161",
+      "label": "/ḫ-ṭ-ʔ/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ḫṭʾ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "1:|x-ṭ-ʔ/y|#1",
+      "note": "'to make a mistake' = DULAT /ḫ-ṭ-ʔ/ 'err, sin'",
+      "sense": "ULR-00546-1",
+      "source": "glos"
+    }
+  ]
+}

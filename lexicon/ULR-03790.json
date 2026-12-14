@@ -1,0 +1,102 @@
+{
+  "id": "ULR-03790",
+  "language": "ugaritic",
+  "lemma": "ġlm",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Junge, Jüngling",
+        "en": "boy, lad, youth",
+        "he": "נער, בחור",
+        "ru": "мальчик, юноша",
+        "uk": "хлопець, юнак"
+      },
+      "id": "ULR-03790-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Page, Diener oder Bote",
+        "en": "page, servant or messenger",
+        "he": "נער משרת, עבד או שליח",
+        "ru": "паж, слуга или посланник",
+        "uk": "паж, слуга або посланець"
+      },
+      "id": "ULR-03790-2",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Prinz, Adliger; Göttertitel",
+        "en": "prince, noble; divine title",
+        "he": "נסיך, אציל; תואר אלוהי",
+        "ru": "царевич, знатный человек; божественный титул",
+        "uk": "царевич, знатна людина; божественний титул"
+      },
+      "id": "ULR-03790-3",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġlm",
+      "key": "ġlm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1666",
+      "label": "ġlm",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġlm",
+      "key": "1:|ɣ-l-m| (1)#5",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ġlm-II",
+      "note": "Huehnergard's second ġlm homonym is the boy/youth noun",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ġlm-II",
+      "note": "'junger Mann, Diener' belongs to the boy/youth/servant noun ġlm",
+      "source": "lupt"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "ġlm",
+      "source": "ukrainian"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%99%F0%90%8E%8D%F0%90%8E%8E#Noun",
+      "source": "wiktionary"
+    }
+  ]
+}

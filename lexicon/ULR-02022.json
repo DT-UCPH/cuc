@@ -1,0 +1,75 @@
+{
+  "homonym": "II",
+  "id": "ULR-02022",
+  "language": "ugaritic",
+  "lemma": "lm",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "gloss": {
+        "de": "warum?, wozu?",
+        "en": "why?, what for?",
+        "he": "למה?, לשם מה?",
+        "ru": "почему?, зачем?",
+        "uk": "чому?, навіщо?"
+      },
+      "id": "ULR-02022-1",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lm (II)",
+      "key": "lm (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2506",
+      "label": "lm (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "2:|l| (1)#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "2:|m| (2)#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "lm",
+      "note": "'why?' = DULAT lm (II) (confirming the auto-link)",
+      "sense": "ULR-02022-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "lm-I",
+      "note": "'warum?' = DULAT lm (II), the interrogative",
+      "sense": "ULR-02022-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8D%F0%90%8E%8E#Adverb",
+      "note": "CORRECTION of an auto-link to ULR-02021: '(interrogative) why' is DULAT lm (II); lm (I) is a cross-reference to l (I) and carries no gloss",
+      "sense": "ULR-02022-1",
+      "source": "wiktionary"
+    }
+  ]
+}

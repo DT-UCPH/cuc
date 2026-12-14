@@ -1,0 +1,37 @@
+{
+  "id": "ULR-00517",
+  "language": "ugaritic",
+  "lemma": "/ḥ-s/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Verb unbekannter Bedeutung",
+        "en": "unidentified verb",
+        "he": "פועל שמשמעותו אינה ידועה",
+        "ru": "глагол с неустановленным значением",
+        "uk": "дієслово з невстановленим значенням"
+      },
+      "id": "ULR-00517-1",
+      "pos": "root"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1921",
+      "label": "/ḥ-s/",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "/ḥ-s/ (?)",
+      "note": "CUC's uncertainty-marked root exactly denotes DULAT /ḥ-s/, an unidentified verb",
+      "sense": "ULR-00517-1",
+      "source": "cuc-lexicon"
+    }
+  ]
+}

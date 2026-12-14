@@ -1,0 +1,71 @@
+{
+  "homonym": "I",
+  "id": "ULR-02823",
+  "language": "ugaritic",
+  "lemma": "pḫr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Versammlung, Rat; Gruppe, Familie",
+        "en": "assembly, council; group, family",
+        "he": "אספה, מועצה; קבוצה, משפחה",
+        "ru": "собрание, совет; группа, род",
+        "uk": "зібрання, рада; група, рід"
+      },
+      "id": "ULR-02823-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pḫr (I)",
+      "key": "pḫr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3299",
+      "label": "pḫr (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pḫr (I)",
+      "key": "2:|p-x-r| (2)#7",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "pḫr",
+      "note": "'assembly' (confirming the auto-link)",
+      "sense": "ULR-02823-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "pḫr-I",
+      "note": "'Versammlung' = assembly",
+      "sense": "ULR-02823-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%94%F0%90%8E%83%F0%90%8E%97#Noun",
+      "note": "'assembly, council; potter' conflates DULAT's two pḫr; mapped to the assembly it leads with",
+      "sense": "ULR-02823-1",
+      "source": "wiktionary"
+    }
+  ]
+}

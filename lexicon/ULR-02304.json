@@ -1,0 +1,62 @@
+{
+  "id": "ULR-02304",
+  "language": "ugaritic",
+  "lemma": "msk",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Mischung, Würzzusatz; Mischwein, Mischgetränk, Met",
+        "en": "mixture, spice additive; mixed wine, mixed drink, mead",
+        "he": "תערובת, תוספת תבלינים; יין ממוסך, משקה מעורב, תמד",
+        "ru": "смесь, пряная добавка; смешанное вино, смешанный напиток, медовуха",
+        "uk": "суміш, пряна домішка; змішане вино, змішаний напій, медовуха"
+      },
+      "id": "ULR-02304-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states msk",
+      "key": "msk",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2867",
+      "label": "msk",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-s-k|#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "msk-II",
+      "note": "'Würzzusatz (für Wein), Mischung' = the noun msk 'mixture, mixed wine'",
+      "sense": "ULR-02304-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8E%F0%90%8E%92%F0%90%8E%8B#Noun",
+      "note": "live raw page defines 'mixed drink, mead', the noun msk",
+      "sense": "ULR-02304-1",
+      "source": "wiktionary"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "homonym": "I",
+  "id": "ULR-02913",
+  "language": "ugaritic",
+  "lemma": "qrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Stadt",
+        "en": "city",
+        "he": "עיר",
+        "ru": "город",
+        "uk": "місто"
+      },
+      "id": "ULR-02913-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qrt (I)",
+      "key": "qrt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3537",
+      "label": "qrt (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qrt (I)",
+      "key": "1:|ḳ-r-(y)| (1)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 5.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%96%F0%90%8E%97%F0%90%8E%9A#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "qrt",
+      "note": "'Stadt' = city",
+      "sense": "ULR-02913-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "qrt-I",
+      "note": "'місто' = city",
+      "sense": "ULR-02913-1",
+      "source": "ukrainian"
+    }
+  ]
+}

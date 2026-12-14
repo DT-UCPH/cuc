@@ -1,0 +1,63 @@
+{
+  "homonym": "I",
+  "id": "ULR-00772",
+  "language": "ugaritic",
+  "lemma": "ảmr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Befehl, Forderung; Rede, Wort",
+        "en": "order, demand; speech, word",
+        "he": "צו, דרישה; אמירה, דבר",
+        "ru": "приказ, требование; речь, слово",
+        "uk": "наказ, вимога; мовлення, слово"
+      },
+      "id": "ULR-00772-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảmr (I)",
+      "key": "amr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "411",
+      "label": "ảmr (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảmr (I)",
+      "key": "1:|ʔ-m-r| (1)#5",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảmr",
+      "note": "'perhaps G infin. /ʾamāru/, speech, utterance' = DULAT ảmr (I), whose senses are 'order, demand' and 'word(?)'",
+      "sense": "ULR-00772-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "amr-I",
+      "note": "'Kunde' = message, news; DULAT ảmr (I)",
+      "sense": "ULR-00772-1",
+      "source": "lupt"
+    }
+  ]
+}

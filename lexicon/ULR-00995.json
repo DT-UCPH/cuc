@@ -1,0 +1,61 @@
+{
+  "homonym": "II",
+  "id": "ULR-00995",
+  "language": "ugaritic",
+  "lemma": "ảṯr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ort, Heiligtum; Rest, Übriggebliebenes",
+        "en": "place, sanctuary; remains, what is left",
+        "he": "מקום, מקדש; שארית",
+        "ru": "место, святилище; остаток",
+        "uk": "місце, святилище; залишок"
+      },
+      "id": "ULR-00995-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảṯr (II)",
+      "key": "aṯr (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "725",
+      "label": "ảṯr (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảṯr (II)",
+      "key": "1:|ʔ-θ-r|#5",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "aṯr-I",
+      "note": "Ort, (Kult-)Stätte corresponds to DULAT II's place/remains sense.",
+      "source": "lupt"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 1.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%80%F0%90%8E%98%F0%90%8E%97#Noun",
+      "source": "wiktionary"
+    }
+  ]
+}

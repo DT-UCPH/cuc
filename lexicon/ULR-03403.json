@@ -1,0 +1,69 @@
+{
+  "homonym": "I",
+  "id": "ULR-03403",
+  "language": "ugaritic",
+  "lemma": "ủdn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Ohr",
+        "en": "ear",
+        "he": "אוזן",
+        "ru": "ухо",
+        "uk": "вухо"
+      },
+      "id": "ULR-03403-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ủdn (I)",
+      "key": "udn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "110",
+      "label": "ủdn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ủdn (I)",
+      "key": "1:|ʔ-ð-n|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ủdn",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 5.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%9C%F0%90%8E%84%F0%90%8E%90#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "udn-I",
+      "note": "'Ohr' = DULAT ủdn (I) 'ear'",
+      "sense": "ULR-03403-1",
+      "source": "lupt"
+    }
+  ]
+}

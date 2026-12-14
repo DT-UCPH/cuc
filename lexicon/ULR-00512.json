@@ -1,0 +1,58 @@
+{
+  "id": "ULR-00512",
+  "language": "ugaritic",
+  "lemma": "/ḥ-r-š/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Zauberformeln sprechen, beschwören",
+        "en": "to make spells or incantations",
+        "he": "ללחוש לחשים, לכשף",
+        "ru": "творить заклинания",
+        "uk": "творити закляття"
+      },
+      "id": "ULR-00512-1",
+      "pos": "root",
+      "stem": "Gt"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-r-š/",
+      "key": "/ḥ-r-š/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1904",
+      "label": "/ḥ-r-š/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-r-š/",
+      "key": "1:|ħ-r-s1|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ḥrš-I",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥrš-I",
+      "note": "'handwerklich tätig sein' = the VERB. Same root as DULAT /ḥ-r-š/, though DULAT records only the Gt 'make spells' sense for it; mapped to the lexeme, not a sense, so no stem is asserted",
+      "source": "lupt"
+    }
+  ]
+}

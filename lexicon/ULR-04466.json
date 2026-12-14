@@ -1,0 +1,68 @@
+{
+  "id": "ULR-04466",
+  "language": "ugaritic",
+  "lemma": "ḥẓr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Wohnstatt, Haus, Anwesen",
+        "en": "mansion, dwelling, house",
+        "he": "אחוזה, משכן, בית",
+        "ru": "особняк, жилище, дом",
+        "uk": "садиба, оселя, дім"
+      },
+      "id": "ULR-04466-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Hof, Innenhof; Dorf (Wiktionary-Deutungen)",
+        "en": "court, courtyard; village (Wiktionary interpretations)",
+        "he": "חצר; כפר (לפי ויקימילון)",
+        "ru": "двор, внутренний двор; деревня (толкования Wiktionary)",
+        "uk": "двір, внутрішній двір; село (тлумачення Wiktionary)"
+      },
+      "id": "ULR-04466-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥẓr",
+      "key": "ḥẓr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1967",
+      "label": "ḥẓr",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%88%F0%90%8E%91%F0%90%8E%97#Noun",
+      "note": "the noun section's court/courtyard/village readings are competing senses of DULAT ḥẓr 'mansion'",
+      "source": "wiktionary"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ḥẓr",
+      "note": "'Wohnstatt, Haus' is the common noun ḥẓr, not the newly separated Hazor place name",
+      "sense": "ULR-04466-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "ULR-00082",
+  "language": "ugaritic",
+  "lemma": "/d-l-l/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "unterdrücken, unterwerfen",
+        "en": "to oppress, subdue, subjugate",
+        "he": "לדכא, להכניע",
+        "ru": "угнетать, покорять",
+        "uk": "гнобити, підкорювати"
+      },
+      "id": "ULR-00082-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /d-l-l/",
+      "key": "/d-l-l/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1386",
+      "label": "/d-l-l/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ð-l-l|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dll-I",
+      "note": "CROSS-LEMMA: 'unterdrücken, unterwerfen' is the VERB = DULAT /d-l-l/",
+      "sense": "ULR-00082-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%84%F0%90%8E%8D%F0%90%8E%8D#Verb",
+      "note": "CORRECTION of an auto-link to ULR-01237 (the noun 'courier'): 'to oppress, subjugate' is the root /d-l-l/",
+      "sense": "ULR-00082-1",
+      "source": "wiktionary"
+    }
+  ]
+}

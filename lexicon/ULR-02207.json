@@ -1,0 +1,95 @@
+{
+  "homonym": "I",
+  "id": "ULR-02207",
+  "language": "ugaritic",
+  "lemma": "mn",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "gloss": {
+        "de": "was?, welcher?, wie viel?",
+        "en": "what?, which?, how much?",
+        "he": "מה?, איזה?, כמה?",
+        "ru": "что?, какой?, сколько?",
+        "uk": "що?, який?, скільки?"
+      },
+      "id": "ULR-02207-1",
+      "pos": "pronoun"
+    },
+    {
+      "gloss": {
+        "de": "derjenige, der; wer auch immer",
+        "en": "the one who, whoever",
+        "he": "מי ש־, כל אשר",
+        "ru": "тот, кто; кто бы ни",
+        "uk": "той, хто; хто б не"
+      },
+      "id": "ULR-02207-2",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mn (I)",
+      "key": "mn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2761",
+      "label": "mn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mn (I)",
+      "key": "2:|m| (2)#12",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mn",
+      "note": "pron. 'which?' = the interrogative sense",
+      "sense": "ULR-02207-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mn-I",
+      "note": "'was? warum? wieviel' = the interrogative sense",
+      "sense": "ULR-02207-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mn-II",
+      "note": "'wer? welcher?' = the same interrogative; DULAT keeps both in mn (I)",
+      "sense": "ULR-02207-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "mnn-I",
+      "note": "'whoever, anyone' is mn (I) with enclitic -n, not the personal name mnn",
+      "sense": "ULR-02207-2",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8E%F0%90%8E%90#Pronoun",
+      "note": "'whoever' = the relative sense DULAT numbers '2: The one who, who(so)ever'",
+      "sense": "ULR-02207-2",
+      "source": "wiktionary"
+    }
+  ]
+}

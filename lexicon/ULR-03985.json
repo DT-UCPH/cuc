@@ -1,0 +1,55 @@
+{
+  "homonym": "II",
+  "id": "ULR-03985",
+  "language": "ugaritic",
+  "lemma": "šr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Sänger, Musiker",
+        "en": "singer, musician",
+        "he": "זמר, נגן",
+        "ru": "певец, музыкант",
+        "uk": "співець, музикант"
+      },
+      "id": "ULR-03985-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šr (II)",
+      "key": "šr (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4140",
+      "label": "šr (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šr (II)",
+      "key": "2:|s1-y-r| (1)#6",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šr-II",
+      "note": "'Sänger' = singer",
+      "sense": "ULR-03985-1",
+      "source": "lupt"
+    }
+  ]
+}

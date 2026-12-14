@@ -1,0 +1,62 @@
+{
+  "homonym": "I",
+  "id": "ULR-02115",
+  "language": "ugaritic",
+  "lemma": "mgn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Geschenk, Gabe",
+        "en": "gift, present",
+        "he": "מתנה, שי",
+        "ru": "подарок, дар",
+        "uk": "подарунок, дар"
+      },
+      "id": "ULR-02115-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mgn (I)",
+      "key": "mgn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2642",
+      "label": "mgn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mgn (I)",
+      "key": "2:|m-g-n|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 7.0,
+      "decided": "auto",
+      "evidence": "scored 7.00 vs 5.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8E%F0%90%8E%82%F0%90%8E%90#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "mgn-II",
+      "note": "'Geschenk' = DULAT mgn (I) 'gift, present', not mgn (II) 'shield'",
+      "sense": "ULR-02115-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "homonym": "IV",
+  "id": "ULR-01746",
+  "language": "ugaritic",
+  "lemma": "kbd",
+  "pos": "noun",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Glanz, Herrlichkeit",
+        "en": "splendour, glory",
+        "he": "הוד, תפארת",
+        "ru": "великолепие, слава",
+        "uk": "пишнота, слава"
+      },
+      "id": "ULR-01746-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kbd (IV)",
+      "key": "kbd (IV)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2193",
+      "label": "kbd (IV)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kbd (IV)",
+      "key": "1:|k-b-d|#17",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8B%F0%90%8E%81%F0%90%8E%84#Noun~3",
+      "note": "'splendor' = DULAT kbd (IV) 'splendour, glory'",
+      "source": "wiktionary"
+    }
+  ]
+}

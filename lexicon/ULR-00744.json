@@ -1,0 +1,68 @@
+{
+  "homonym": "II",
+  "id": "ULR-00744",
+  "language": "ugaritic",
+  "lemma": "ảlp",
+  "pos": "numeral",
+  "senses": [
+    {
+      "gloss": {
+        "de": "tausend",
+        "en": "thousand",
+        "he": "אלף",
+        "ru": "тысяча",
+        "uk": "тисяча"
+      },
+      "id": "ULR-00744-1",
+      "pos": "numeral"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảlp (II)",
+      "key": "alp (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "341",
+      "label": "ảlp (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảlp (II)",
+      "key": "1:|ʔ-l-p|#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảlp-II",
+      "note": "'thousand'",
+      "sense": "ULR-00744-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "alp-II",
+      "note": "'1000'",
+      "sense": "ULR-00744-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%80%F0%90%8E%8D%F0%90%8E%94#Numeral",
+      "note": "'thousand'",
+      "sense": "ULR-00744-1",
+      "source": "wiktionary"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "homonym": "III",
+  "id": "ULR-04131",
+  "language": "ugaritic",
+  "lemma": "ʕl",
+  "pos": "noun",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Nachkomme, Junges",
+        "en": "offspring, young",
+        "he": "צאצא, ולד",
+        "ru": "потомство, детёныш",
+        "uk": "потомство, дитинча"
+      },
+      "id": "ULR-04131-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕl (III)",
+      "key": "ʕl (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "910",
+      "label": "ʕl (III)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕl (III)",
+      "key": "1:|ʕ-w-l|#7",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁl-III",
+      "note": "'Säugling, Tierjunges' = DULAT ʕl (III) 'offspring'",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "homonym": "I",
+  "id": "ULR-01016",
+  "language": "ugaritic",
+  "lemma": "bd",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gesang, Klagelied, Klagegeschrei",
+        "en": "song, dirge, lamentation",
+        "he": "שיר, קינה, מספד",
+        "ru": "песня, погребальный плач, причитание",
+        "uk": "пісня, голосіння, плач"
+      },
+      "id": "ULR-01016-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bd (I)",
+      "key": "bd (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1156",
+      "label": "bd (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bd (I)",
+      "key": "1:|b-d-y(?)|#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "bd-II",
+      "note": "Klagegesang = song, dirge.",
+      "source": "lupt"
+    }
+  ]
+}

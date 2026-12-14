@@ -1,0 +1,69 @@
+{
+  "homonym": "I",
+  "id": "ULR-00987",
+  "language": "ugaritic",
+  "lemma": "ảḫt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Schwester; Gefährtin, Geliebte",
+        "en": "sister; companion, lover",
+        "he": "אחות; רעיה, אהובה",
+        "ru": "сестра; подруга, возлюбленная",
+        "uk": "сестра; подруга, кохана"
+      },
+      "id": "ULR-00987-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảḫt (I)",
+      "key": "aḫt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "234",
+      "label": "ảḫt (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảḫt (I)",
+      "key": "1:|ʔ-x| (1)#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ảḫt",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 8.0,
+      "decided": "auto",
+      "evidence": "scored 8.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%80%F0%90%8E%83%F0%90%8E%9A#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "aḫt",
+      "note": "'Schwester' = DULAT ảḫt (I) 'sister'",
+      "sense": "ULR-00987-1",
+      "source": "lupt"
+    }
+  ]
+}

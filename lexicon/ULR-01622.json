@@ -1,0 +1,71 @@
+{
+  "homonym": "I",
+  "id": "ULR-01622",
+  "language": "ugaritic",
+  "lemma": "ỉmr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Lamm, Schaf",
+        "en": "lamb, sheep",
+        "he": "טלה, כבש",
+        "ru": "ягнёнок, овца",
+        "uk": "ягня, вівця"
+      },
+      "id": "ULR-01622-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉmr (I)",
+      "key": "imr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "414",
+      "label": "ỉmr (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉmr (I)",
+      "key": "1:|ʔ-m-r| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ỉmr",
+      "note": "'sheep' = DULAT ỉmr (I) 'lamb'",
+      "sense": "ULR-01622-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "imr",
+      "note": "'Lamm' = lamb",
+      "sense": "ULR-01622-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%9B%F0%90%8E%8E%F0%90%8E%97#Noun",
+      "note": "'lamb' (confirming the auto-link)",
+      "sense": "ULR-01622-1",
+      "source": "wiktionary"
+    }
+  ]
+}

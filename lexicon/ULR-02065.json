@@ -1,0 +1,71 @@
+{
+  "id": "ULR-02065",
+  "language": "ugaritic",
+  "lemma": "m(h)",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "gloss": {
+        "de": "was?",
+        "en": "what?",
+        "he": "מה?",
+        "ru": "что?",
+        "uk": "що?"
+      },
+      "id": "ULR-02065-1",
+      "pos": "pronoun"
+    },
+    {
+      "gloss": {
+        "de": "irgendetwas, etwas",
+        "en": "anything, something",
+        "he": "דבר כלשהו, משהו",
+        "ru": "что-либо, нечто",
+        "uk": "що-небудь, щось"
+      },
+      "id": "ULR-02065-2",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states m(h)",
+      "key": "m(h)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2653",
+      "label": "m(h)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 1.00",
+      "key": "2:|m| (2)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "mh",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8E%F0%90%8E%85#Pronoun",
+      "source": "wiktionary"
+    }
+  ],
+  "variants": [
+    "ULR-05114"
+  ]
+}

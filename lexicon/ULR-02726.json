@@ -1,0 +1,74 @@
+{
+  "id": "ULR-02726",
+  "language": "ugaritic",
+  "lemma": "pnm",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gesicht, Antlitz",
+        "en": "face, countenance",
+        "he": "פנים, ארשת",
+        "ru": "лицо, лик",
+        "uk": "обличчя, вираз обличчя"
+      },
+      "id": "ULR-02726-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gegenwart, Anwesenheit",
+        "en": "presence",
+        "he": "נוכחות",
+        "ru": "присутствие",
+        "uk": "присутність"
+      },
+      "id": "ULR-02726-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pnm",
+      "key": "pnm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3335",
+      "label": "pnm",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "2:|p-n|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "pnm",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "pnm",
+      "source": "ukrainian"
+    }
+  ]
+}

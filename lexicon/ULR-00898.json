@@ -1,0 +1,69 @@
+{
+  "homonym": "I",
+  "id": "ULR-00898",
+  "language": "ugaritic",
+  "lemma": "ảrz",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Zeder; Konifere",
+        "en": "cedar; conifer",
+        "he": "ארז; עץ מחט",
+        "ru": "кедр; хвойное дерево",
+        "uk": "кедр; хвойне дерево"
+      },
+      "id": "ULR-00898-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Speer",
+        "en": "spear",
+        "he": "חנית",
+        "ru": "копьё",
+        "uk": "спис"
+      },
+      "id": "ULR-00898-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảrz (I)",
+      "key": "arz (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "635",
+      "label": "ảrz (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%80%F0%90%8E%97%F0%90%8E%87#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "arz",
+      "note": "'Zeder (genauer wohl: Konifere); Speer' belongs with DULAT ảrz (I) 'cedar', not the personal name; LUPT additionally records a spear sense",
+      "sense": "ULR-00898-1",
+      "source": "lupt"
+    }
+  ]
+}

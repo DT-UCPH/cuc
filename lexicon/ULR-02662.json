@@ -1,0 +1,90 @@
+{
+  "homonym": "III",
+  "id": "ULR-02662",
+  "language": "ugaritic",
+  "lemma": "p",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Mund, Maul",
+        "en": "mouth, snout",
+        "he": "פה, לוע",
+        "ru": "рот, пасть",
+        "uk": "рот, паща"
+      },
+      "id": "ULR-02662-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Öffnung, Vulva",
+        "en": "orifice, vulva",
+        "he": "פתח, ערווה",
+        "ru": "отверстие, вульва",
+        "uk": "отвір, вульва"
+      },
+      "id": "ULR-02662-2",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Stimme",
+        "en": "voice",
+        "he": "קול",
+        "ru": "голос",
+        "uk": "голос"
+      },
+      "id": "ULR-02662-3",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states p (III)",
+      "key": "p (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3236",
+      "label": "p (III)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states p (III)",
+      "key": "2:|p(-w/y)|#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "p-II",
+      "note": "Mund = mouth.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "p-II",
+      "note": "'mouth' (confirming the auto-link)",
+      "sense": "ULR-02662-1",
+      "source": "huehnergard"
+    }
+  ]
+}

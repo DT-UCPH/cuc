@@ -1,0 +1,52 @@
+{
+  "id": "ULR-00227",
+  "language": "ugaritic",
+  "lemma": "/n-ʕ-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "abschütteln",
+        "en": "to shake off",
+        "he": "לנער",
+        "ru": "стряхивать",
+        "uk": "струшувати"
+      },
+      "id": "ULR-00227-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-ʕ-r/",
+      "key": "/n-ʕ-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3027",
+      "label": "/n-ʕ-r/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-ʕ-r| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "nˁr-I",
+      "note": "CROSS-LEMMA: 'abschütteln' is the VERB = DULAT /n-ʕ-r/ 'to shake off', not the noun nʕr (I) 'boy'",
+      "sense": "ULR-00227-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "ULR-01458",
+  "language": "ugaritic",
+  "lemma": "hlm",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "und so, und dann; sobald",
+        "en": "and so, and then; as soon as",
+        "he": "ואז, ועל כן; ברגע ש־",
+        "ru": "и вот, и тогда; как только",
+        "uk": "і ось, і тоді; щойно"
+      },
+      "id": "ULR-01458-1",
+      "pos": "conjunction"
+    },
+    {
+      "gloss": {
+        "de": "siehe!, nun!",
+        "en": "behold!, now!",
+        "he": "הנה!, עתה!",
+        "ru": "вот!, ну вот!",
+        "uk": "ось!, ну ж бо!"
+      },
+      "id": "ULR-01458-2",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hlm",
+      "key": "hlm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1753",
+      "label": "hlm",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "hlm",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "hlm",
+      "source": "ukrainian"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "hlm-II",
+      "note": "'sobald (als), siehe (da)' is the conjunction/adverbial functor hlm",
+      "sense": "ULR-01458-1",
+      "source": "lupt"
+    }
+  ]
+}

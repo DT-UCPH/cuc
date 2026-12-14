@@ -1,0 +1,55 @@
+{
+  "homonym": "II",
+  "id": "ULR-02739",
+  "language": "ugaritic",
+  "lemma": "pr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Jungstier, Jungtier",
+        "en": "young bull, bullock",
+        "he": "פר צעיר, עגל",
+        "ru": "молодой бык, бычок",
+        "uk": "молодий бик, бичок"
+      },
+      "id": "ULR-02739-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pr (II)",
+      "key": "pr (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3350",
+      "label": "pr (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pr (II)",
+      "key": "2:|p-r-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "pr-II",
+      "note": "'Jungtier, Jungstier' = DULAT pr (II) 'young bull'",
+      "sense": "ULR-02739-1",
+      "source": "lupt"
+    }
+  ]
+}

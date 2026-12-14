@@ -1,0 +1,75 @@
+{
+  "homonym": "I",
+  "id": "ULR-04179",
+  "language": "ugaritic",
+  "lemma": "ʕn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Auge",
+        "en": "eye",
+        "he": "עין",
+        "ru": "глаз",
+        "uk": "око"
+      },
+      "id": "ULR-04179-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Quelle",
+        "en": "spring, water source",
+        "he": "מעיין",
+        "ru": "источник",
+        "uk": "джерело"
+      },
+      "id": "ULR-04179-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕn (I)",
+      "key": "ʕn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "967",
+      "label": "ʕn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕn (I)",
+      "key": "1:|ʕ-y-n|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ʿn",
+      "note": "'eye; spring' covers both senses of DULAT ʕn (I)",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁn-I",
+      "note": "'Auge (fem.); Quelle' covers both senses",
+      "source": "lupt"
+    }
+  ]
+}

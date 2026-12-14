@@ -1,0 +1,76 @@
+{
+  "homonym": "I",
+  "id": "ULR-04160",
+  "language": "ugaritic",
+  "lemma": "ʕmq",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Tal, Niederung",
+        "en": "valley, low ground",
+        "he": "עמק, שפלה",
+        "ru": "долина, низина",
+        "uk": "долина, низина"
+      },
+      "id": "ULR-04160-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕmq (I)",
+      "key": "ʕmq (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "948",
+      "label": "ʕmq (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕmq (I)",
+      "key": "1:|ʕ-m-ḳ| (1)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ʿmq",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 1.00",
+      "key": "ʕmq",
+      "source": "ukrainian"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 1.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%93%F0%90%8E%8E%F0%90%8E%96#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁmq-I",
+      "note": "'Tal' = DULAT ʕmq (I) 'valley'",
+      "sense": "ULR-04160-1",
+      "source": "lupt"
+    }
+  ]
+}

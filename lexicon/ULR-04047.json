@@ -1,0 +1,78 @@
+{
+  "homonym": "I",
+  "id": "ULR-04047",
+  "language": "ugaritic",
+  "lemma": "ʕbd",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Diener, Sklave",
+        "en": "servant, slave",
+        "he": "עבד, משרת",
+        "ru": "слуга, раб",
+        "uk": "слуга, раб"
+      },
+      "id": "ULR-04047-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕbd (I)",
+      "key": "ʕbd (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "812",
+      "label": "ʕbd (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕbd (I)",
+      "key": "1:|ʕ-b-d|#3",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ˁbd-II",
+      "note": "Diener, Sklave = servant, slave.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ʿbd",
+      "note": "'slave, servant' (confirming the auto-link)",
+      "sense": "ULR-04047-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ʕbd",
+      "note": "the Ukrainian row carries only a lemma — no POS, gloss or root — so this rests on the reading that a learner vocabulary listing a bare `ʕbd` means the common noun 'servant', not ʕbd (II), which is a personal name",
+      "sense": "ULR-04047-1",
+      "source": "ukrainian"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%93%F0%90%8E%81%F0%90%8E%84#Noun",
+      "note": "'slave' (confirming the auto-link)",
+      "sense": "ULR-04047-1",
+      "source": "wiktionary"
+    }
+  ]
+}

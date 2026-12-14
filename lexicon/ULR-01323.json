@@ -1,0 +1,54 @@
+{
+  "homonym": "II",
+  "id": "ULR-01323",
+  "language": "ugaritic",
+  "lemma": "gd",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Sehne",
+        "en": "sinew, tendon",
+        "he": "גיד, מיתר",
+        "ru": "жила, сухожилие",
+        "uk": "жила, сухожилля"
+      },
+      "id": "ULR-01323-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gd (II)",
+      "key": "gd (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1517",
+      "label": "gd (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gd (II)",
+      "key": "1:|g-y-d| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "gd-I",
+      "note": "Sehne = sinew, tendon.",
+      "source": "lupt"
+    }
+  ]
+}

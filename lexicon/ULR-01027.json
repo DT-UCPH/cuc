@@ -1,0 +1,50 @@
+{
+  "id": "ULR-01027",
+  "language": "ugaritic",
+  "lemma": "bdn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Bdn (Personenname; vielleicht „fett, korpulent“)",
+        "en": "Bdn (personal name; perhaps “fat, corpulent”)",
+        "he": "בדן (שם פרטי; אולי „שמן, כבד גוף“)",
+        "ru": "Bdn (личное имя; возможно «толстый, тучный»)",
+        "uk": "Bdn (особове ім'я; можливо «товстий, огрядний»)"
+      },
+      "id": "ULR-01027-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bdn",
+      "key": "bdn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1167",
+      "label": "bdn",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|b-d-n|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "bdn",
+      "source": "huehnergard"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ULR-04121",
+  "language": "ugaritic",
+  "lemma": "ʕgrn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gloss": {
+        "de": "ʕgrn (unsicherer Personenname)",
+        "en": "ʕgrn (uncertain personal name)",
+        "he": "ʕgrn (שם פרטי לא ודאי)",
+        "ru": "ʕgrn (предположительное личное имя)",
+        "uk": "ʕgrn (непевне особове ім'я)"
+      },
+      "id": "ULR-04121-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "899",
+      "label": "ʕgrn",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ʕgrn (?)",
+      "note": "CUC's `ʕgrn (?)` denotes DULAT's sole uncertain personal name ʕgrn",
+      "sense": "ULR-04121-1",
+      "source": "cuc-lexicon"
+    }
+  ]
+}

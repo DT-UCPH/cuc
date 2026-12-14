@@ -1,0 +1,52 @@
+{
+  "homonym": "I",
+  "id": "ULR-04145",
+  "language": "ugaritic",
+  "lemma": "ʕly",
+  "pos": "adjective",
+  "senses": [
+    {
+      "gloss": {
+        "de": "höchster, erhabenster",
+        "en": "most high, exalted",
+        "he": "עליון, נישא",
+        "ru": "всевышний, превознесённый",
+        "uk": "всевишній, піднесений"
+      },
+      "id": "ULR-04145-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕly (I)",
+      "key": "ʕly (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "928",
+      "label": "ʕly (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕly (I)",
+      "key": "1:|ʕ-l-y|#10",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁly-I",
+      "note": "'der Höchste' = DULAT ʕly (I) 'most high'",
+      "sense": "ULR-04145-1",
+      "source": "lupt"
+    }
+  ]
+}

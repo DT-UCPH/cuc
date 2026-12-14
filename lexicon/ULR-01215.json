@@ -1,0 +1,53 @@
+{
+  "homonym": "II",
+  "id": "ULR-01215",
+  "language": "ugaritic",
+  "lemma": "dd",
+  "pos": "noun",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Kessel; Hohlmaß",
+        "en": "cauldron; a dry measure",
+        "he": "קדרה; מידת יבש",
+        "ru": "котёл; мера сыпучих тел",
+        "uk": "казан; міра сипких тіл"
+      },
+      "id": "ULR-01215-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dd (II)",
+      "key": "dd (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1360",
+      "label": "dd (II)",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "1:|d-d|#1",
+      "note": "'cauldron(ful)' = DULAT dd (II)",
+      "sense": "ULR-01215-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dd-II",
+      "note": "'(tiefer) Topf, Hohlmaß' = DULAT dd (II) 'cauldronful'",
+      "sense": "ULR-01215-1",
+      "source": "lupt"
+    }
+  ]
+}

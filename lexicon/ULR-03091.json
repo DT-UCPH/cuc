@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-03091",
+  "language": "ugaritic",
+  "lemma": "sk",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Decke, Umhang",
+        "en": "coverlet, cloak",
+        "he": "כיסוי, גלימה",
+        "ru": "покрывало, плащ",
+        "uk": "покривало, плащ"
+      },
+      "id": "ULR-03091-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states sk (I)",
+      "key": "sk (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3749",
+      "label": "sk (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states sk (I)",
+      "key": "2:|s-k-k| (1)#4",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "sk-I",
+      "note": "'ein Kleidungstyp' = DULAT sk (I) 'coverlet, cloak'",
+      "sense": "ULR-03091-1",
+      "source": "lupt"
+    }
+  ]
+}

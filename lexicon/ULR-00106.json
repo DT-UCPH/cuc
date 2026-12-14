@@ -1,0 +1,63 @@
+{
+  "id": "ULR-00106",
+  "language": "ugaritic",
+  "lemma": "/g-r-š/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "hinauswerfen, vertreiben, ausweisen oder verstoßen",
+        "en": "to eject, drive out, evict or cast out",
+        "he": "לגרש, לסלק, לפנות או להשליך",
+        "ru": "изгонять, выгонять, выселять или выбрасывать",
+        "uk": "виганяти, проганяти, виселяти або викидати"
+      },
+      "id": "ULR-00106-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "hinauswerfen, vertreiben, ausweisen oder fortschicken",
+        "en": "to eject, drive out, evict or send away",
+        "he": "לגרש, לסלק, לפנות או לשלח",
+        "ru": "изгонять, выгонять, выселять или отсылать",
+        "uk": "виганяти, проганяти, виселяти або відсилати"
+      },
+      "id": "ULR-00106-2",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /g-r-š/",
+      "key": "/g-r-š/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1618",
+      "label": "/g-r-š/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /g-r-š/",
+      "key": "1:|g-r-S|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√grš",
+      "source": "huehnergard"
+    }
+  ]
+}

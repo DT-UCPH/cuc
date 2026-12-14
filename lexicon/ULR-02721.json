@@ -1,0 +1,72 @@
+{
+  "id": "ULR-02721",
+  "language": "ugaritic",
+  "lemma": "pn",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "damit nicht; tu es nicht!",
+        "en": "lest; don't!",
+        "he": "פן; אל נא!",
+        "ru": "чтобы не; не смей!",
+        "uk": "щоб не; не смій!"
+      },
+      "id": "ULR-02721-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pn",
+      "key": "pn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3328",
+      "label": "pn",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "pn-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "pn-II",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "pn-III",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%94%F0%90%8E%90#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "2:|p-n|#2",
+      "note": "'don’t!; stop it!' = DULAT pn, the functor 'lest'; GlOS's stated target is the word 'negative', not a label",
+      "sense": "ULR-02721-1",
+      "source": "glos"
+    }
+  ]
+}

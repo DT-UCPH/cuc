@@ -1,0 +1,54 @@
+{
+  "homonym": "II",
+  "id": "ULR-02434",
+  "language": "ugaritic",
+  "lemma": "mḫṣ",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schlagwerkzeug, Keule",
+        "en": "striking instrument, club, machete",
+        "he": "כלי הכאה, אלה",
+        "ru": "ударное орудие, дубина",
+        "uk": "ударне знаряддя, довбня"
+      },
+      "id": "ULR-02434-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mḫṣ (II)",
+      "key": "mḫṣ (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2686",
+      "label": "mḫṣ (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mḫṣ (II)",
+      "key": "2:|m-x-ṣ́|#9",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "mḫṣ-III",
+      "note": "Keule = striking instrument.",
+      "source": "lupt"
+    }
+  ]
+}

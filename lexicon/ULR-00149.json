@@ -1,0 +1,75 @@
+{
+  "id": "ULR-00149",
+  "language": "ugaritic",
+  "lemma": "/l-ʔ-k/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "eine Nachricht oder einen Boten senden",
+        "en": "to send a message or messenger",
+        "he": "לשלוח הודעה או שליח",
+        "ru": "посылать сообщение или посланника",
+        "uk": "надсилати повідомлення або посланця"
+      },
+      "id": "ULR-00149-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "gesandt werden",
+        "en": "to be sent",
+        "he": "להישלח",
+        "ru": "быть посланным",
+        "uk": "бути посланим"
+      },
+      "id": "ULR-00149-2",
+      "pos": "root",
+      "stem": "Gp"
+    },
+    {
+      "gloss": {
+        "de": "wiederholt Nachrichten senden",
+        "en": "to send messages repeatedly",
+        "he": "לשלוח הודעות שוב ושוב",
+        "ru": "неоднократно посылать сообщения",
+        "uk": "неодноразово надсилати повідомлення"
+      },
+      "id": "ULR-00149-3",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /l-ʔ-k/",
+      "key": "/l-ʔ-k/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2454",
+      "label": "/l-ʔ-k/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|l-ʔ-k|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√lʾk",
+      "source": "huehnergard"
+    }
+  ]
+}

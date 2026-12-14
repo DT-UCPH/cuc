@@ -1,0 +1,59 @@
+{
+  "homonym": "I",
+  "id": "ULR-02104",
+  "language": "ugaritic",
+  "lemma": "mdʕ",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "warum?",
+        "en": "why?",
+        "he": "למה?",
+        "ru": "почему?",
+        "uk": "чому?"
+      },
+      "id": "ULR-02104-1",
+      "pos": "functor"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mdʕ (I)",
+      "key": "mdʕ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2600",
+      "label": "mdʕ (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "2:|m| (2)#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mdʕ (I)",
+      "key": "2:|w-d-ʕ|#14",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "mdˁ",
+      "note": "'warum?' = DULAT mdʕ (I), the interrogative functor, not mdʕ (II) 'royal family'",
+      "sense": "ULR-02104-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ULR-00263",
+  "language": "ugaritic",
+  "lemma": "/q-d-m/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "hinzutreten, vorrücken; darbringen",
+        "en": "to step forward, advance; to present, offer",
+        "he": "להתקדם, לגשת; להגיש, להקריב",
+        "ru": "выступать вперёд; подносить, приносить",
+        "uk": "виступати вперед; підносити, приносити"
+      },
+      "id": "ULR-00263-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-d-m/",
+      "key": "/q-d-m/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3459",
+      "label": "/q-d-m/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-d-m/",
+      "key": "1:|ḳ-d-m|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "qdm-I",
+      "note": "CROSS-LEMMA: 'hinzutreten, vorrücken; (Opfer) darbringen' is the VERB, DULAT's /q-d-m/",
+      "sense": "ULR-00263-1",
+      "source": "lupt"
+    }
+  ]
+}

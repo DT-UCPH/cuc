@@ -1,0 +1,64 @@
+{
+  "id": "ULR-00396",
+  "language": "ugaritic",
+  "lemma": "/š-m-ḫ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "froh sein, sich freuen; aufleuchten",
+        "en": "to be glad, rejoice; to light up",
+        "he": "לשמוח; להאיר",
+        "ru": "радоваться, ликовать; озаряться",
+        "uk": "радіти, тішитися; осяюватися"
+      },
+      "id": "ULR-00396-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "erfreuen, gefallen, glücklich machen",
+        "en": "to gladden, please, make happy",
+        "he": "לשמח, לרצות",
+        "ru": "радовать, угождать, осчастливливать",
+        "uk": "радувати, догоджати, робити щасливим"
+      },
+      "id": "ULR-00396-2",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-m-ḫ/",
+      "key": "/š-m-ḫ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4069",
+      "label": "/š-m-ḫ/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√šmḫ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|s1-m-x| (1)#2",
+      "note": "'to be glad, rejoice; light up' = the sole /š-m-ḫ/ root; the target field is merely truncated",
+      "sense": "ULR-00396-1",
+      "source": "glos"
+    }
+  ]
+}

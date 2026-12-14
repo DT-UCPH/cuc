@@ -1,0 +1,53 @@
+{
+  "homonym": "II",
+  "id": "ULR-00333",
+  "language": "ugaritic",
+  "lemma": "/y-d-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "zerreißen, zerkratzen",
+        "en": "to rip, scratch, tear out",
+        "he": "לקרוע, לשרוט",
+        "ru": "рвать, царапать",
+        "uk": "рвати, дряпати"
+      },
+      "id": "ULR-00333-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-d-y/ (II)",
+      "key": "/y-d-y/ (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4756",
+      "label": "/y-d-y/ (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-d-y/ (II)",
+      "key": "2:|w-ð-y|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ydy-II",
+      "note": "CROSS-LEMMA: '(die Haut mit den Nägeln) zerkratzen' = DULAT /y-d-y/ (II) 'to rip, scratch'",
+      "sense": "ULR-00333-1",
+      "source": "lupt"
+    }
+  ]
+}

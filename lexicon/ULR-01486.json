@@ -1,0 +1,55 @@
+{
+  "homonym": "II",
+  "id": "ULR-01486",
+  "language": "ugaritic",
+  "lemma": "hrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Schild; Gerät",
+        "en": "shield; implement",
+        "he": "מגן; כלי",
+        "ru": "щит; орудие",
+        "uk": "щит; знаряддя"
+      },
+      "id": "ULR-01486-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hrt (II)",
+      "key": "hrt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1787",
+      "label": "hrt (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hrt (II)",
+      "key": "1:|h-r-y| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "hrt",
+      "note": "'ein Gerät' describes an implement and therefore DULAT hrt (II) 'shield', not hrt (I) 'conception'",
+      "sense": "ULR-01486-1",
+      "source": "lupt"
+    }
+  ]
+}

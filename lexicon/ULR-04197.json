@@ -1,0 +1,69 @@
+{
+  "homonym": "I",
+  "id": "ULR-04197",
+  "language": "ugaritic",
+  "lemma": "ʕpr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Staub, Erde, Boden",
+        "en": "dust, earth, ground",
+        "he": "עפר, אדמה",
+        "ru": "прах, земля",
+        "uk": "порох, земля"
+      },
+      "id": "ULR-04197-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕpr (I)",
+      "key": "ʕpr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "991",
+      "label": "ʕpr (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕpr (I)",
+      "key": "1:|ʕ-p-r| (2)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "ʕpr",
+      "source": "ukrainian"
+    },
+    {
+      "confidence": 7.0,
+      "decided": "auto",
+      "evidence": "scored 7.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%93%F0%90%8E%94%F0%90%8E%97#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁpr",
+      "note": "'Staub, Unterwelt' = DULAT ʕpr (I) 'dust, earth'",
+      "sense": "ULR-04197-1",
+      "source": "lupt"
+    }
+  ]
+}

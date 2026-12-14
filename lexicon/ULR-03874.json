@@ -1,0 +1,72 @@
+{
+  "homonym": "I",
+  "id": "ULR-03874",
+  "language": "ugaritic",
+  "lemma": "šd",
+  "pos": "noun",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Feld, Grundstück",
+        "en": "field, plot of land",
+        "he": "שדה, חלקת אדמה",
+        "ru": "поле, участок",
+        "uk": "поле, ділянка"
+      },
+      "id": "ULR-03874-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šd (I)",
+      "key": "šd (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3993",
+      "label": "šd (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šd (I)",
+      "key": "2:|s2-d-w|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šd",
+      "note": "'field, plot, land, farm'",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šd-I",
+      "note": "'Feld, Gefilde' = DULAT šd (I) 'open field'",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šd",
+      "note": "no gloss in ug_ua.tsv (root √šd, noun); assigned to (I) 'field' on POS and frequency, not on gloss",
+      "source": "ukrainian"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8C%F0%90%8E%84#Noun",
+      "note": "'field'",
+      "source": "wiktionary"
+    }
+  ]
+}

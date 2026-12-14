@@ -1,0 +1,58 @@
+{
+  "id": "ULR-02964",
+  "language": "ugaritic",
+  "lemma": "rb(b)",
+  "pos": "noun",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Nieselregen, Sprühregen",
+        "en": "drizzle, fine rain",
+        "he": "טפטוף, גשם דק",
+        "ru": "морось, мелкий дождь",
+        "uk": "мряка, дрібний дощ"
+      },
+      "id": "ULR-02964-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rb(b)",
+      "key": "rb(b)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3612",
+      "label": "rb(b)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rb(b)",
+      "key": "2:|r-b-b| (1), |r-b-y|#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "rb(b)",
+      "source": "ukrainian"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "rb-II",
+      "note": "'Teil des Epithetons der Ṭallayu, vielleicht identisch mit RBB Tauregen' = DULAT rb(b) 'drizzle'",
+      "sense": "ULR-02964-1",
+      "source": "lupt"
+    }
+  ]
+}

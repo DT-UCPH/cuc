@@ -1,0 +1,54 @@
+{
+  "homonym": "I",
+  "id": "ULR-03711",
+  "language": "ugaritic",
+  "lemma": "yʕr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schermesser, Rasiermesser",
+        "en": "razor",
+        "he": "תער",
+        "ru": "бритва",
+        "uk": "бритва"
+      },
+      "id": "ULR-03711-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yʕr (I)",
+      "key": "yʕr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4707",
+      "label": "yʕr (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yʕr (I)",
+      "key": "1:|ʕ-r| (?)#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "yˁr-III",
+      "note": "Schermesser = razor.",
+      "source": "lupt"
+    }
+  ]
+}

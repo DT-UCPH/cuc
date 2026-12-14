@@ -1,0 +1,43 @@
+{
+  "id": "ULR-04112",
+  "language": "ugaritic",
+  "lemma": "ʕdy",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gloss": {
+        "de": "ʕdy (Personenname)",
+        "en": "ʕdy (personal name)",
+        "he": "עדי (שם פרטי)",
+        "ru": "ʕdy (личное имя)",
+        "uk": "ʕdy (особове ім'я)"
+      },
+      "id": "ULR-04112-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕdy",
+      "key": "ʕdy",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "885",
+      "label": "ʕdy",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁdy",
+      "source": "lupt"
+    }
+  ]
+}

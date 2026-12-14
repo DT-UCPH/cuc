@@ -1,0 +1,52 @@
+{
+  "homonym": "II",
+  "id": "ULR-04006",
+  "language": "ugaritic",
+  "lemma": "št",
+  "pos": "noun",
+  "senses": [
+    {
+      "gloss": {
+        "de": "ein Hohlmaß",
+        "en": "a measure of capacity",
+        "he": "מידת נפח",
+        "ru": "мера объёма",
+        "uk": "міра об'єму"
+      },
+      "id": "ULR-04006-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states št (II)",
+      "key": "št (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4176",
+      "label": "št (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states št (II)",
+      "key": "2:|S-ʔ|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "št-III",
+      "note": "'ein Hohlmaß' = DULAT št (II) 'measure of capacity' — LUPT's III, not its II",
+      "sense": "ULR-04006-1",
+      "source": "lupt"
+    }
+  ]
+}

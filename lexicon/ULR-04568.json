@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-04568",
+  "language": "ugaritic",
+  "lemma": "ḫr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Loch, Höhle; Grab",
+        "en": "hole, cave, fossa; tomb",
+        "he": "חור, מערה; קבר",
+        "ru": "дыра, пещера; гробница",
+        "uk": "діра, печера; гробниця"
+      },
+      "id": "ULR-04568-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫr (I)",
+      "key": "ḫr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2093",
+      "label": "ḫr (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫr (I)",
+      "key": "1:|x-r-r/y| (1)#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḫr-I",
+      "note": "'Loch, Höhle' = DULAT ḫr (I) 'cave, fossa'",
+      "sense": "ULR-04568-1",
+      "source": "lupt"
+    }
+  ]
+}

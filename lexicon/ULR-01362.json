@@ -1,0 +1,68 @@
+{
+  "homonym": "I",
+  "id": "ULR-01362",
+  "language": "ugaritic",
+  "lemma": "gml",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Erstes Mondviertel; Mondsichel",
+        "en": "first quarter of the moon; crescent moon",
+        "he": "רבע ראשון של הירח; סהר",
+        "ru": "первая четверть луны; лунный серп",
+        "uk": "перша чверть місяця; місячний серп"
+      },
+      "id": "ULR-01362-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Sichel",
+        "en": "sickle",
+        "he": "מגל",
+        "ru": "серп",
+        "uk": "серп"
+      },
+      "id": "ULR-01362-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gml (I)",
+      "key": "gml (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1564",
+      "label": "gml (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gml (I)",
+      "key": "1:|g-m-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "gml",
+      "note": "'Sichel, Mondsichel' belongs with DULAT gml (I), the curved lunar/first-quarter term, not gml (II) 'together'",
+      "source": "lupt"
+    }
+  ]
+}

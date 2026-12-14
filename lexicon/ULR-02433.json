@@ -1,0 +1,62 @@
+{
+  "homonym": "I",
+  "id": "ULR-02433",
+  "language": "ugaritic",
+  "lemma": "mḫṣ",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Weber; der schlägt",
+        "en": "weaver; one who strikes",
+        "he": "אורג; מכה",
+        "ru": "ткач; бьющий",
+        "uk": "ткач; той, хто б'є"
+      },
+      "id": "ULR-02433-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mḫṣ (I)",
+      "key": "mḫṣ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2685",
+      "label": "mḫṣ (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mḫṣ (I)",
+      "key": "2:|m-x-ṣ́|#8",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "mḫṣ-II",
+      "note": "Weber = weaver.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8E%F0%90%8E%83%F0%90%8E%95#Noun",
+      "note": "'weaver' (confirming the auto-link)",
+      "sense": "ULR-02433-1",
+      "source": "wiktionary"
+    }
+  ]
+}

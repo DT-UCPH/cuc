@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-02469",
+  "language": "ugaritic",
+  "lemma": "mṯ",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Säugling, kleiner Junge",
+        "en": "infant, baby boy",
+        "he": "תינוק, ילד",
+        "ru": "младенец, мальчик",
+        "uk": "немовля, хлопчик"
+      },
+      "id": "ULR-02469-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṯ (I)",
+      "key": "mṯ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2972",
+      "label": "mṯ (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṯ (I)",
+      "key": "2:|m-θ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mṯ",
+      "note": "'Junge' = DULAT mṯ (I) 'infant, baby boy'",
+      "sense": "ULR-02469-1",
+      "source": "lupt"
+    }
+  ]
+}

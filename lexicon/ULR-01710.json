@@ -1,0 +1,61 @@
+{
+  "id": "ULR-01710",
+  "language": "ugaritic",
+  "lemma": "ỉšryt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Glück, Glückseligkeit",
+        "en": "happiness, bliss",
+        "he": "אושר, חדווה",
+        "ru": "счастье, блаженство",
+        "uk": "щастя, блаженство"
+      },
+      "id": "ULR-01710-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉšryt",
+      "key": "išryt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "678",
+      "label": "ỉšryt",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "išryt",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%9B%F0%90%8E%8C%F0%90%8E%97%F0%90%8E%8A%F0%90%8E%9A#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "1:|ʔ/y-S-r|#2",
+      "note": "'happiness' = the sole ỉšryt lexeme; the cited `ỉṣryt` is a spelling discrepancy in GlOS's DULAT target field",
+      "sense": "ULR-01710-1",
+      "source": "glos"
+    }
+  ]
+}

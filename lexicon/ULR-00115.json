@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00115",
+  "language": "ugaritic",
+  "lemma": "/h-l-k/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "gehen; fließen",
+        "en": "to go, walk; to flow",
+        "he": "ללכת; לזרום",
+        "ru": "идти, ходить; течь",
+        "uk": "йти, ходити; текти"
+      },
+      "id": "ULR-00115-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /h-l-k/",
+      "key": "/h-l-k/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1747",
+      "label": "/h-l-k/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|h-l-k|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√hlk-I",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "hlk-I",
+      "note": "CROSS-LEMMA: 'gehen, fließen' is the VERB = DULAT /h-l-k/, not the noun hlk (I)",
+      "sense": "ULR-00115-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%85%F0%90%8E%8D%F0%90%8E%8B#Verb",
+      "note": "CORRECTION of an auto-link to ULR-01454: 'to go' is the root /h-l-k/, not the noun 'walk, course'",
+      "sense": "ULR-00115-1",
+      "source": "wiktionary"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "homonym": "I",
+  "id": "ULR-02836",
+  "language": "ugaritic",
+  "lemma": "pṯt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Flachs; Leinengewebe",
+        "en": "flax; linen fabric",
+        "he": "פשתן; אריג פשתן",
+        "ru": "лён; льняная ткань",
+        "uk": "льон; лляна тканина"
+      },
+      "id": "ULR-02836-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pṯt (I)",
+      "key": "pṯt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3428",
+      "label": "pṯt (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pṯt (I)",
+      "key": "2:|p-θ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 5.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%94%F0%90%8E%98%F0%90%8E%9A#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "pṯt",
+      "note": "'Flachs, Leinen(gewebe)' = DULAT pṯt (I) 'linen'",
+      "sense": "ULR-02836-1",
+      "source": "lupt"
+    }
+  ]
+}

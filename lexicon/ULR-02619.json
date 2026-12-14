@@ -1,0 +1,60 @@
+{
+  "homonym": "I",
+  "id": "ULR-02619",
+  "language": "ugaritic",
+  "lemma": "nʕmn",
+  "pos": "adjective",
+  "senses": [
+    {
+      "gloss": {
+        "de": "schön, gnädig, angenehm",
+        "en": "handsome, gracious, pleasant",
+        "he": "נאה, חנון, נעים",
+        "ru": "прекрасный, милостивый",
+        "uk": "прекрасний, милостивий"
+      },
+      "id": "ULR-02619-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nʕmn (I)",
+      "key": "nʕmn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3020",
+      "label": "nʕmn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nʕmn (I)",
+      "key": "2:|n-ʕ-m|#10",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "nʿmn",
+      "note": "adj. 'good, gracious, pleasant' (confirming the auto-link)",
+      "sense": "ULR-02619-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "nˁmn",
+      "note": "'lieblich, der Liebliche' = DULAT nʕmn (I) 'handsome'",
+      "sense": "ULR-02619-1",
+      "source": "lupt"
+    }
+  ]
+}

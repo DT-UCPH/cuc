@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-01578",
+  "language": "ugaritic",
+  "lemma": "ỉln",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gottheit, Gott",
+        "en": "deity, god; divine being",
+        "he": "אלוהות, אל",
+        "ru": "божество, бог",
+        "uk": "божество, бог"
+      },
+      "id": "ULR-01578-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉln (I)",
+      "key": "iln (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "327",
+      "label": "ỉln (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉln (I)",
+      "key": "1:|ʔ-l| (2)#7",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "iln",
+      "note": "'Gott, Göttlicher' = DULAT ỉln (I) 'deity, god'",
+      "sense": "ULR-01578-1",
+      "source": "lupt"
+    }
+  ]
+}

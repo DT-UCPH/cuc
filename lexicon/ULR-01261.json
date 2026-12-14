@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-01261",
+  "language": "ugaritic",
+  "lemma": "dn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Urteil, Rechtsfall, Richterspruch",
+        "en": "judgment, case, verdict",
+        "he": "דין, משפט, פסק דין",
+        "ru": "суд, тяжба, приговор",
+        "uk": "суд, справа, вирок"
+      },
+      "id": "ULR-01261-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dn (I)",
+      "key": "dn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1415",
+      "label": "dn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dn (I)",
+      "key": "1:|d-y-n|#5",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dn-I",
+      "note": "'Recht, Gericht' = DULAT dn (I) 'judgment'",
+      "sense": "ULR-01261-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "homonym": "III",
+  "id": "ULR-03812",
+  "language": "ugaritic",
+  "lemma": "ġr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Haut, Fell",
+        "en": "skin, hide",
+        "he": "עור",
+        "ru": "кожа, шкура",
+        "uk": "шкіра, шкура"
+      },
+      "id": "ULR-03812-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġr (III)",
+      "key": "ġr (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1693",
+      "label": "ġr (III)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġr (III)",
+      "key": "1:|ɣ-w-r| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ġr-II",
+      "note": "Haut, Tierfell = skin.",
+      "source": "lupt"
+    }
+  ]
+}

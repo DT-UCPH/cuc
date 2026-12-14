@@ -1,0 +1,43 @@
+{
+  "id": "ULR-01483",
+  "language": "ugaritic",
+  "lemma": "hrnmy",
+  "pos": "gentilic",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Hrnamäer, Einwohner des Ortes Hrnm",
+        "en": "Hrnamian, native of the place Hrnm",
+        "he": "איש Hrnm",
+        "ru": "уроженец Hrnm",
+        "uk": "уродженець Hrnm"
+      },
+      "id": "ULR-01483-1",
+      "pos": "gentilic"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hrnmy",
+      "key": "hrnmy",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1783",
+      "label": "hrnmy",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "hrnmy",
+      "source": "lupt"
+    }
+  ]
+}

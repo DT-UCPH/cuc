@@ -1,0 +1,50 @@
+{
+  "id": "ULR-04861",
+  "language": "ugaritic",
+  "lemma": "ṯnm",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "zweimal; zum zweiten Mal",
+        "en": "twice; a second time",
+        "he": "פעמיים; בשנית",
+        "ru": "дважды; во второй раз",
+        "uk": "двічі; вдруге"
+      },
+      "id": "ULR-04861-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯnm",
+      "key": "ṯnm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4579",
+      "label": "ṯnm",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯnm-I",
+      "note": "'zweimal' = DULAT ṯnm, printed as 'ṯnm, cf. ṯn (I)'",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯnm-II",
+      "note": "'zum zweiten Mal' = the same DULAT ṯnm; DULAT does not split the adverbial, LUPT does, so both map here",
+      "source": "lupt"
+    }
+  ]
+}

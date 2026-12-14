@@ -1,0 +1,53 @@
+{
+  "homonym": "I",
+  "id": "ULR-04127",
+  "language": "ugaritic",
+  "lemma": "ʕky",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Akko, eine phönizische Küstenstadt",
+        "en": "Akko (Acre), a Phoenician coastal city",
+        "he": "עכו, עיר חוף פיניקית",
+        "ru": "Акко, финикийский прибрежный город",
+        "uk": "Акко, фінікійське прибережне місто"
+      },
+      "id": "ULR-04127-1",
+      "pos": "toponym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕky (I)",
+      "key": "ʕky (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "905",
+      "label": "ʕky (I)",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ʿky",
+      "note": "'Akko' is the town name ʕky (I), not the personal name",
+      "sense": "ULR-04127-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%93%F0%90%8E%8B%F0%90%8E%8A#Proper noun",
+      "note": "live raw page defines Acre/Acco, the Phoenician coastal city = town name ʕky (I), not the personal name",
+      "sense": "ULR-04127-1",
+      "source": "wiktionary"
+    }
+  ]
+}

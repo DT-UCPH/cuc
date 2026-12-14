@@ -1,0 +1,55 @@
+{
+  "homonym": "II",
+  "id": "ULR-04414",
+  "language": "ugaritic",
+  "lemma": "ḥrš",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Zauberformel, Beschwörung",
+        "en": "magic spell, incantation",
+        "he": "לחש, כישוף",
+        "ru": "магическое заклинание",
+        "uk": "магічне закляття"
+      },
+      "id": "ULR-04414-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥrš (II)",
+      "key": "ḥrš (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1906",
+      "label": "ḥrš (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥrš (II)",
+      "key": "1:|ħ-r-s1|#5",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥrš-IV",
+      "note": "'magische Formel, Beschwörung' = DULAT ḥrš (II) 'magic spell'",
+      "sense": "ULR-04414-1",
+      "source": "lupt"
+    }
+  ]
+}

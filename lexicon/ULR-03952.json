@@ -1,0 +1,54 @@
+{
+  "id": "ULR-03952",
+  "language": "ugaritic",
+  "lemma": "šmʕ",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Prüfer, Aufsichtsbeamter",
+        "en": "auditor, inspecting official",
+        "he": "מבקר, פקיד מפקח",
+        "ru": "ревизор, проверяющий чиновник",
+        "uk": "ревізор, перевіряльний урядовець"
+      },
+      "id": "ULR-03952-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šmʕ",
+      "key": "šmʕ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4060",
+      "label": "šmʕ",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|s1-m| (2)#7",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "šmˁ",
+      "note": "the occupational entry belongs to šmʕ 'auditor', not the verbal root",
+      "sense": "ULR-03952-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "homonym": "I",
+  "id": "ULR-04194",
+  "language": "ugaritic",
+  "lemma": "ʕp",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Vogel",
+        "en": "bird",
+        "he": "ציפור",
+        "ru": "птица",
+        "uk": "птах"
+      },
+      "id": "ULR-04194-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕp (I)",
+      "key": "ʕp",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "986",
+      "label": "ʕp (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁp",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%93%F0%90%8E%94#Verb",
+      "source": "wiktionary"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "1:|ʕ-w-p|#2",
+      "note": "'bird' states the unnumbered target ʕp, which is DULAT ʕp (I), the registry's only ʕp lexeme",
+      "sense": "ULR-04194-1",
+      "source": "glos"
+    }
+  ]
+}

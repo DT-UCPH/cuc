@@ -1,0 +1,54 @@
+{
+  "homonym": "III",
+  "id": "ULR-00789",
+  "language": "ugaritic",
+  "lemma": "ản",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kraft",
+        "en": "strength",
+        "he": "כוח",
+        "ru": "сила",
+        "uk": "сила"
+      },
+      "id": "ULR-00789-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ản (III)",
+      "key": "an (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "433",
+      "label": "ản (III)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ản (III)",
+      "key": "1:|ʔ-w-n|#3",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "an-II",
+      "note": "Kraft = strength.",
+      "source": "lupt"
+    }
+  ]
+}

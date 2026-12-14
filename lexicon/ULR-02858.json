@@ -1,0 +1,62 @@
+{
+  "homonym": "II",
+  "id": "ULR-02858",
+  "language": "ugaritic",
+  "lemma": "qdš",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Heiligtum; heiliger, tabuisierter Ort",
+        "en": "sanctuary; sacred, taboo place",
+        "he": "מקדש; מקום קדוש, אסור",
+        "ru": "святилище; священное место",
+        "uk": "святилище; священне місце"
+      },
+      "id": "ULR-02858-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qdš (II)",
+      "key": "qdš (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3470",
+      "label": "qdš (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "1:|ḳ-d-s1| (1)#3",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "qdš-III",
+      "note": "Heiligtum = sanctuary.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "qdš~2",
+      "note": "'святиня' = sanctuary (confirming the auto-link)",
+      "sense": "ULR-02858-1",
+      "source": "ukrainian"
+    }
+  ]
+}

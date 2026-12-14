@@ -1,0 +1,74 @@
+{
+  "homonym": "I",
+  "id": "ULR-02857",
+  "language": "ugaritic",
+  "lemma": "qdš",
+  "pos": "adjective",
+  "senses": [
+    {
+      "gloss": {
+        "de": "heilig",
+        "en": "holy, sacred",
+        "he": "קדוש",
+        "ru": "святой, священный",
+        "uk": "святий, священний"
+      },
+      "id": "ULR-02857-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qdš (I)",
+      "key": "qdš (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3469",
+      "label": "qdš (I)",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "1:|ḳ-d-s1| (1)#9",
+      "note": "'holy, the Holy one' = DULAT qdš (I), whose two senses are the adjective and '(his) Holiness'; mapped to the lexeme because the entry covers both",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "qdš-I",
+      "note": "'holiness' = DULAT qdš (I), whose gloss is 'holy' and '(his) Holiness'",
+      "source": "huehnergard"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "qdš-II",
+      "note": "heilig = holy.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "qdš",
+      "note": "CORRECTION of an auto-link to ULR-02858: 'святий' is the ADJECTIVE 'holy', not the sanctuary",
+      "sense": "ULR-02857-1",
+      "source": "ukrainian"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%96%F0%90%8E%84%F0%90%8E%8C#Adjective",
+      "note": "'holy, sacred' (confirming the auto-link)",
+      "sense": "ULR-02857-1",
+      "source": "wiktionary"
+    }
+  ]
+}

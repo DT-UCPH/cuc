@@ -1,0 +1,48 @@
+{
+  "homonym": "I",
+  "id": "ULR-03587",
+  "language": "ugaritic",
+  "lemma": "yly",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gefährte; Angehöriger, Verwandter",
+        "en": "companion; relative, kinsman",
+        "he": "בן לוויה; קרוב משפחה",
+        "ru": "товарищ; родственник",
+        "uk": "товариш; родич"
+      },
+      "id": "ULR-03587-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yly (I)",
+      "key": "yly (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4794",
+      "label": "yly (I)",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "yly",
+      "note": "'Angehöriger, Verwandter' = DULAT yly (I) 'comrade, companion', not the personal name",
+      "sense": "ULR-03587-1",
+      "source": "lupt"
+    }
+  ]
+}

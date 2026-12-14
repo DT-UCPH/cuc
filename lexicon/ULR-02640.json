@@ -1,0 +1,45 @@
+{
+  "homonym": "II",
+  "id": "ULR-02640",
+  "language": "ugaritic",
+  "lemma": "nḫl",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Nḫl (Ortsname)",
+        "en": "Nḫl (place name)",
+        "he": "נחל (שם מקום)",
+        "ru": "Нхл (топоним)",
+        "uk": "Нхл (топонім)"
+      },
+      "id": "ULR-02640-1",
+      "pos": "toponym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nḫl (II)",
+      "key": "nḫl (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3100",
+      "label": "nḫl (II)",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "nḫl-II",
+      "note": "'Ortsname' = DULAT nḫl (II), the place name",
+      "sense": "ULR-02640-1",
+      "source": "lupt"
+    }
+  ]
+}

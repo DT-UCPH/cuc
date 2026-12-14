@@ -1,0 +1,52 @@
+{
+  "id": "ULR-00464",
+  "language": "ugaritic",
+  "lemma": "/ʕ-l-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "hinaufgehen, aufsteigen",
+        "en": "to go up, rise, ascend",
+        "he": "לעלות",
+        "ru": "подниматься, восходить",
+        "uk": "підійматися, сходити"
+      },
+      "id": "ULR-00464-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-l-y/",
+      "key": "/ʕ-l-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "927",
+      "label": "/ʕ-l-y/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ʿly",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%93%F0%90%8E%8D%F0%90%8E%8A#Verb",
+      "note": "CORRECTION of an auto-link to ULR-04146 (a noun): 'to ascend, go up' is the root /ʕ-l-y/",
+      "sense": "ULR-00464-1",
+      "source": "wiktionary"
+    }
+  ]
+}

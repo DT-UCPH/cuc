@@ -1,0 +1,78 @@
+{
+  "homonym": "I",
+  "id": "ULR-00994",
+  "language": "ugaritic",
+  "lemma": "ảṯr",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "danach, später; hinten",
+        "en": "then, afterwards; behind",
+        "he": "אחר כך, לאחר מכן; מאחור",
+        "ru": "затем, потом; позади",
+        "uk": "потім, згодом; позаду"
+      },
+      "id": "ULR-00994-1",
+      "pos": "adverb"
+    },
+    {
+      "gloss": {
+        "de": "hinter, nach, im Gefolge von",
+        "en": "behind, after, in the train of",
+        "he": "אחרי, בעקבות",
+        "ru": "за, после, вслед за",
+        "uk": "за, після, услід за"
+      },
+      "id": "ULR-00994-2",
+      "pos": "preposition"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảṯr (I)",
+      "key": "aṯr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "724",
+      "label": "ảṯr (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảṯr (I)",
+      "key": "1:|ʔ-θ-r|#4",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "aṯr-II",
+      "note": "im Gefolge von, hinter, nach = behind/after.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "aṯr-III",
+      "note": "'hinten, dann, später' = the adverbial sense of DULAT ảṯr (I)",
+      "sense": "ULR-00994-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảṯr",
+      "note": "prep. 'behind, after' = the prepositional sense (confirming the auto-link)",
+      "sense": "ULR-00994-2",
+      "source": "huehnergard"
+    }
+  ]
+}

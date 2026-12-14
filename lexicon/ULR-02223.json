@@ -1,0 +1,91 @@
+{
+  "homonym": "I",
+  "id": "ULR-02223",
+  "language": "ugaritic",
+  "lemma": "mnt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Anteil, Portion; Teil, Glied",
+        "en": "portion, ration; part, member",
+        "he": "מנה, חלק; אבר",
+        "ru": "доля, порция; часть, член",
+        "uk": "частка, порція; частина, член"
+      },
+      "id": "ULR-02223-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Aufzählung, Rezitation; Beschwörung",
+        "en": "enumeration, recitation; incantation",
+        "he": "מניין, דקלום; לחש",
+        "ru": "перечисление, речитация; заклинание",
+        "uk": "перелік, речитація; закляття"
+      },
+      "id": "ULR-02223-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mnt (I)",
+      "key": "mnt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2784",
+      "label": "mnt (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mnt (I)",
+      "key": "2:|m-n-w/y| (1)#7",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mnt (I)",
+      "key": "2:|m-n-w/y| (1)#8",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8E%F0%90%8E%90%F0%90%8E%9A#Noun",
+      "note": "'number; portion; tale' covers both senses of mnt (I)",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mnt-I",
+      "note": "'Teil, Anteil, Portion; Körperteil' = the portion sense (confirming the auto-link)",
+      "sense": "ULR-02223-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mnt-II",
+      "note": "'Aufzählung; Rezitation, Beschwörungsformel' = the enumeration sense, which DULAT keeps inside mnt (I)",
+      "sense": "ULR-02223-2",
+      "source": "lupt"
+    }
+  ]
+}

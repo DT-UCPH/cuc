@@ -1,0 +1,61 @@
+{
+  "id": "ULR-q1fp6c",
+  "language": "ugaritic",
+  "lemma": "lmd",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Lehrling, Schüler oder Auszubildender; geübte Person",
+        "en": "student, pupil or apprentice; trained person",
+        "he": "תלמיד, חניך או שוליה; אדם מיומן",
+        "ru": "ученик, учащийся или подмастерье; обученный человек",
+        "uk": "учень, вихованець або підмайстер; навчена людина"
+      },
+      "id": "ULR-q1fp6c-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lmd",
+      "key": "lmd",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2508",
+      "label": "lmd",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|l-m-d|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "lmd",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "lmd-II",
+      "note": "'Lehrling, Schüler, instruierte Person' is the student/apprentice noun lmd",
+      "sense": "ULR-q1fp6c-1",
+      "source": "lupt"
+    }
+  ]
+}

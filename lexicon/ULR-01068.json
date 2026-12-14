@@ -1,0 +1,75 @@
+{
+  "homonym": "I",
+  "id": "ULR-01068",
+  "language": "ugaritic",
+  "lemma": "bn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Sohn",
+        "en": "son",
+        "he": "בן",
+        "ru": "сын",
+        "uk": "син"
+      },
+      "id": "ULR-01068-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bn (I)",
+      "key": "bn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1211",
+      "label": "bn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bn (I)",
+      "key": "1:|b-n|#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bn-I",
+      "note": "'son'",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bn-I",
+      "note": "'Sohn' = DULAT bn (I) 'son'",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bn",
+      "note": "'син' = son",
+      "source": "ukrainian"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%81%F0%90%8E%90#Noun",
+      "note": "'son'",
+      "source": "wiktionary"
+    }
+  ]
+}

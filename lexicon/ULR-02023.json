@@ -1,0 +1,60 @@
+{
+  "id": "ULR-02023",
+  "language": "ugaritic",
+  "lemma": "lmd",
+  "pos": "adjective",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "ausgebildet, unterwiesen oder geübt",
+        "en": "trained, instructed or skilled",
+        "he": "מאומן, מודרך או מיומן",
+        "ru": "обученный, наставленный или умелый",
+        "uk": "навчений, наставлений або вправний"
+      },
+      "id": "ULR-02023-2",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lmd",
+      "key": "lmd",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2508",
+      "label": "lmd",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|l-m-d|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "lmd",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8D%F0%90%8E%8E%F0%90%8E%84#Noun",
+      "note": "the noun section 'student, pupil; apprentice' belongs to lmd",
+      "source": "wiktionary"
+    }
+  ]
+}

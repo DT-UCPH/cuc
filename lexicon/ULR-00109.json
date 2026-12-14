@@ -1,0 +1,63 @@
+{
+  "id": "ULR-00109",
+  "language": "ugaritic",
+  "lemma": "/g-ʕ-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "schelten, tadeln oder zurechtweisen",
+        "en": "to reproach, rebuke or scold",
+        "he": "לגעור, לנזוף או להוכיח",
+        "ru": "укорять, порицать или бранить",
+        "uk": "дорікати, докоряти або сварити"
+      },
+      "id": "ULR-00109-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "schnauben, keuchen oder brüllen",
+        "en": "to puff, gasp or roar",
+        "he": "להתנשף, לנשוף או לשאוג",
+        "ru": "пыхтеть, задыхаться или реветь",
+        "uk": "пихкати, задихатися або ревіти"
+      },
+      "id": "ULR-00109-2",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /g-ʕ-r/",
+      "key": "/g-ʕ-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1497",
+      "label": "/g-ʕ-r/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|g-ʕ-r|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√gʿr",
+      "source": "huehnergard"
+    }
+  ]
+}

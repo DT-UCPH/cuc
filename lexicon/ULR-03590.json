@@ -1,0 +1,63 @@
+{
+  "homonym": "I",
+  "id": "ULR-03590",
+  "language": "ugaritic",
+  "lemma": "ym",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Tag",
+        "en": "day",
+        "he": "יום",
+        "ru": "день",
+        "uk": "день"
+      },
+      "id": "ULR-03590-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ym (I)",
+      "key": "ym (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4796",
+      "label": "ym (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ym(I)",
+      "key": "2:|y-w-m|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ym-I",
+      "note": "'day'",
+      "sense": "ULR-03590-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ym-I",
+      "note": "'Tag' = day",
+      "sense": "ULR-03590-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "homonym": "III",
+  "id": "ULR-02859",
+  "language": "ugaritic",
+  "lemma": "qdš",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gloss": {
+        "de": "der Heilige, Beiname des Gottes Ilu",
+        "en": "the Holy One, epithet of the god Ilu",
+        "he": "הקדוש, כינוי לאל אִלֻ",
+        "ru": "Святой, эпитет бога Илу",
+        "uk": "Святий, епітет бога Ілу"
+      },
+      "id": "ULR-02859-1",
+      "pos": "divine_name"
+    },
+    {
+      "gloss": {
+        "de": "Qudšu aus dem Doppelnamen qdš-w-amrr, Diener Aṯiratus",
+        "en": "Qudšu of the double name qdš-w-amrr, attendant of Athirat",
+        "he": "קֻדשֻ מן השם הכפול qdš-w-amrr, משרת אתירת",
+        "ru": "Кудшу из двойного имени qdš-w-amrr, слуга Атирату",
+        "uk": "Кудшу з подвійного імені qdš-w-amrr, слуга Атірату"
+      },
+      "id": "ULR-02859-2",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qdš (III)",
+      "key": "qdš (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3471",
+      "label": "qdš (III)",
+      "source": "dulat"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "qdš-V",
+      "note": "Göttername der Heilige (Beiname des Gottes Ilu) = the epithet sense (sharpened, claude-review)",
+      "sense": "ULR-02859-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%96%F0%90%8E%84%F0%90%8E%8C#Proper noun",
+      "note": "CORRECTION of an auto-link to ULR-02858: 'Qudshu, Qetesh (goddess)' is the DN. The entry also names Kadesh the city, which is DULAT's qdš (IV) TN, but its gloss leads with the deity",
+      "sense": "ULR-02859-1",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "qdš-VI",
+      "note": "'Teil des Doppelnamens qdš w amrr, Diener der Aṯirat' = the attendant sense",
+      "sense": "ULR-02859-2",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "qdš~3",
+      "note": "CORRECTION of an auto-link to ULR-02858: 'Кудш, «Святий»; джура Ашери' is Athirat's attendant, a DIVINE name",
+      "sense": "ULR-02859-2",
+      "source": "ukrainian"
+    }
+  ]
+}

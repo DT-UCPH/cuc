@@ -1,0 +1,62 @@
+{
+  "homonym": "III",
+  "id": "ULR-02209",
+  "language": "ugaritic",
+  "lemma": "mn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Mine, eine Gewichtseinheit",
+        "en": "mina, a unit of weight",
+        "he": "מנה, יחידת משקל",
+        "ru": "мина, единица веса",
+        "uk": "міна, одиниця ваги"
+      },
+      "id": "ULR-02209-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mn (III)",
+      "key": "mn (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2763",
+      "label": "mn (III)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mn (III)",
+      "key": "2:|m-n-w/y| (1)#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 5.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8E%F0%90%8E%90#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mn-III",
+      "note": "'Gewichtseinheit (Mine)' = DULAT mn (III) 'mina'",
+      "sense": "ULR-02209-1",
+      "source": "lupt"
+    }
+  ]
+}

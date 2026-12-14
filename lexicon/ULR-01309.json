@@ -1,0 +1,48 @@
+{
+  "homonym": "I",
+  "id": "ULR-01309",
+  "language": "ugaritic",
+  "lemma": "gbl",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gipfel, Berg; Höhe, Zenit",
+        "en": "summit, mount; height, zenith",
+        "he": "פסגה, הר; גובה, זנית",
+        "ru": "вершина, гора; высота, зенит",
+        "uk": "вершина, гора; висота, зеніт"
+      },
+      "id": "ULR-01309-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gbl (I)",
+      "key": "gbl (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1508",
+      "label": "gbl (I)",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gbl",
+      "note": "'Höhe, Zenit' = DULAT gbl (I) 'summit, mount', not gbl (II) 'limit, frontier'",
+      "sense": "ULR-01309-1",
+      "source": "lupt"
+    }
+  ]
+}

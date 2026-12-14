@@ -1,0 +1,72 @@
+{
+  "homonym": "I",
+  "id": "ULR-02983",
+  "language": "ugaritic",
+  "lemma": "rỉš",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kopf, Haupt; Oberhaupt; Gipfel; Anfang",
+        "en": "head; chief, authority; top; beginning",
+        "he": "ראש; מנהיג; פסגה; ראשית",
+        "ru": "голова; глава; вершина; начало",
+        "uk": "голова; глава; вершина; початок"
+      },
+      "id": "ULR-02983-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rỉš (I)",
+      "key": "riš (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3593",
+      "label": "rỉš (I)",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "2:|r-ʔ-s1|#5",
+      "note": "'head, chief, top, first(fruit)' = DULAT rỉš (I)",
+      "sense": "ULR-02983-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "rỉš",
+      "note": "'head, chief, top' (confirming the auto-link)",
+      "sense": "ULR-02983-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "riš",
+      "note": "'Kopf, Haupt, Oberhaupt, Anfang' = DULAT rỉš (I)",
+      "sense": "ULR-02983-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%97%F0%90%8E%9B%F0%90%8E%8C#Noun",
+      "note": "'head' (confirming the auto-link)",
+      "sense": "ULR-02983-1",
+      "source": "wiktionary"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "ULR-00818",
+  "language": "ugaritic",
+  "lemma": "ảny(t)",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Schiff; Flotte",
+        "en": "ship; fleet",
+        "he": "אונייה; צי",
+        "ru": "корабль; флот",
+        "uk": "корабель; флот"
+      },
+      "id": "ULR-00818-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảny(t)",
+      "key": "any(t)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "488",
+      "label": "ảny(t)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 1.00",
+      "key": "1:|ʔ-n-y| (1)#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ảny",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "any",
+      "source": "lupt"
+    }
+  ],
+  "variants": [
+    "ULR-05702"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "ULR-02073",
+  "language": "ugaritic",
+  "lemma": "mảt",
+  "pos": "numeral",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Hunderte (Plural von mỉt „hundert“)",
+        "en": "hundreds (plural of mỉt 'hundred')",
+        "he": "מאות (ריבוי של mỉt „מאה“)",
+        "ru": "сотни (множественное число от mỉt «сто»)",
+        "uk": "сотні (множина від mỉt «сто»)"
+      },
+      "id": "ULR-02073-1",
+      "pos": "numeral"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mảt",
+      "key": "mat",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2566",
+      "label": "mảt",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8E%F0%90%8E%80%F0%90%8E%9A#Numeral",
+      "note": "live raw page defines the plural of mỉt 'hundred', agreeing with DULAT's cross-reference and not with the interrogative follower entries",
+      "sense": "ULR-02073-1",
+      "source": "wiktionary"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "homonym": "II",
+  "id": "ULR-00519",
+  "language": "ugaritic",
+  "lemma": "/ḥ-w-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "sich niederwerfen, sich verbeugen",
+        "en": "to prostrate oneself, bow down",
+        "he": "להשתחוות",
+        "ru": "падать ниц, кланяться",
+        "uk": "падати ниц, вклонятися"
+      },
+      "id": "ULR-00519-1",
+      "pos": "root",
+      "stem": "Št"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-w-y/ (II)",
+      "key": "/ḥ-w-y/ (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1954",
+      "label": "/ḥ-w-y/ (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-w-y/ (II)",
+      "key": "1:|ħ-w-y| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "√ḥwy-I",
+      "note": "Huehnergard's first ḥwy root is Št 'to prostrate oneself'",
+      "sense": "ULR-00519-1",
+      "source": "huehnergard"
+    }
+  ]
+}

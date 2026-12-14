@@ -1,0 +1,63 @@
+{
+  "id": "ULR-00204",
+  "language": "ugaritic",
+  "lemma": "/n-p-l/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "fallen, niederfallen",
+        "en": "to fall, fall down",
+        "he": "ליפול, ליפול ארצה",
+        "ru": "падать, упасть",
+        "uk": "падати, впасти"
+      },
+      "id": "ULR-00204-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "fallen; sterben",
+        "en": "to fall; to die",
+        "he": "ליפול; למות",
+        "ru": "падать; умирать",
+        "uk": "падати; помирати"
+      },
+      "id": "ULR-00204-2",
+      "pos": "root",
+      "stem": "Gt"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-p-l/",
+      "key": "/n-p-l/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3137",
+      "label": "/n-p-l/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-p-l| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√npl",
+      "source": "huehnergard"
+    }
+  ]
+}

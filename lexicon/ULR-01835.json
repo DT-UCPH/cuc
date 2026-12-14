@@ -1,0 +1,52 @@
+{
+  "homonym": "I",
+  "id": "ULR-01835",
+  "language": "ugaritic",
+  "lemma": "kn",
+  "pos": "adjective",
+  "senses": [
+    {
+      "gloss": {
+        "de": "fest, unwandelbar; vollständig, in Ordnung",
+        "en": "fixed, immutable; complete, in order",
+        "he": "קבוע, יציב; שלם, מסודר",
+        "ru": "прочный, неизменный; полный",
+        "uk": "міцний, незмінний; повний"
+      },
+      "id": "ULR-01835-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kn (I)",
+      "key": "kn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2299",
+      "label": "kn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kn (I)",
+      "key": "1:|k-w-n|#6",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "kn-III",
+      "note": "'fest (stehend), fest verankert' = DULAT kn (I) 'fixed, immutable'",
+      "sense": "ULR-01835-1",
+      "source": "lupt"
+    }
+  ]
+}

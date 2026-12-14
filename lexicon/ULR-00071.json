@@ -1,0 +1,65 @@
+{
+  "homonym": "I",
+  "id": "ULR-00071",
+  "language": "ugaritic",
+  "lemma": "/b-ʕ-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "entzünden, brennen, versengen",
+        "en": "to ignite, burn, scorch",
+        "he": "להצית, לבעור, לחרוך",
+        "ru": "зажигать, гореть, опалять",
+        "uk": "запалювати, горіти, обпалювати"
+      },
+      "id": "ULR-00071-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "zerstören, entfernen",
+        "en": "to destroy, remove",
+        "he": "להשמיד, להסיר",
+        "ru": "уничтожать, устранять",
+        "uk": "знищувати, усувати"
+      },
+      "id": "ULR-00071-2",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-ʕ-r/ (I)",
+      "key": "/b-ʕ-r/ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1146",
+      "label": "/b-ʕ-r/ (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-ʕ-r/ (I)",
+      "key": "1:|b-ʕ-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "√bʿr-II",
+      "note": "'to destroy' is the destructive/burning sense of /b-ʕ-r/ (I), not /b-ʕ-r/ (II) 'to abandon'",
+      "sense": "ULR-00071-2",
+      "source": "huehnergard"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ULR-00264",
+  "language": "ugaritic",
+  "lemma": "/q-d-š/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "weihen, opfern",
+        "en": "to consecrate, offer as sacrifice",
+        "he": "לקדש, להקריב",
+        "ru": "освящать, приносить в жертву",
+        "uk": "освячувати, приносити в жертву"
+      },
+      "id": "ULR-00264-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-d-š/",
+      "key": "/q-d-š/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3468",
+      "label": "/q-d-š/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-d-š/",
+      "key": "1:|ḳ-d-s1| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "qdš-I",
+      "note": "CROSS-LEMMA: 'weihen, opfern' is the VERB = DULAT /q-d-š/, not any qdš noun",
+      "sense": "ULR-00264-1",
+      "source": "lupt"
+    }
+  ]
+}

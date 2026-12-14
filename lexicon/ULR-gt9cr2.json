@@ -1,0 +1,61 @@
+{
+  "id": "ULR-gt9cr2",
+  "language": "ugaritic",
+  "lemma": "pġt",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Pughat, Schwester Aqhats und Tochter Daniils",
+        "en": "Pughat, sister of Aqhat and daughter of Daniil",
+        "he": "פגת, אחותו של אקהת ובתו של דנאל",
+        "ru": "Пугхат, сестра Акхата и дочь Даниила",
+        "uk": "Пугат, сестра Акхата й донька Даніїла"
+      },
+      "id": "ULR-gt9cr2-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pġt",
+      "key": "pġt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3288",
+      "label": "pġt",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pġt",
+      "key": "2:|p-γ-y|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%94%F0%90%8E%99%F0%90%8E%9A#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "pġt-II",
+      "note": "'Pūġâ/îtu, Schwester Aqhatus' is the personal-name Pughat sense",
+      "sense": "ULR-gt9cr2-1",
+      "source": "lupt"
+    }
+  ]
+}

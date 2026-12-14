@@ -1,0 +1,67 @@
+{
+  "id": "ULR-01288",
+  "language": "ugaritic",
+  "lemma": "dt",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "feminines Relativpronomen im Singular oder Plural: die, welche",
+        "en": "feminine singular or plural relative pronoun: who, which, that",
+        "he": "כינוי זיקה בנקבה יחידה או רבות: אשר, ש־",
+        "ru": "относительное местоимение женского рода единственного или множественного числа: кто, которая, которые",
+        "uk": "відносний займенник жіночого роду однини або множини: хто, яка, які"
+      },
+      "id": "ULR-01288-1",
+      "pos": "pronoun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "maskulines Relativpronomen im Plural: die, welche",
+        "en": "masculine plural relative pronoun: who, which, that",
+        "he": "כינוי זיקה בזכר רבים: אשר, ש־",
+        "ru": "относительное местоимение мужского рода множественного числа: кто, которые",
+        "uk": "відносний займенник чоловічого роду множини: хто, які"
+      },
+      "id": "ULR-01288-2",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dt",
+      "key": "dt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1451",
+      "label": "dt",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "dt-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "dt-II",
+      "source": "lupt"
+    }
+  ]
+}

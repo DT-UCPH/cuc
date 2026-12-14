@@ -1,0 +1,70 @@
+{
+  "homonym": "I",
+  "id": "ULR-04217",
+  "language": "ugaritic",
+  "lemma": "ʕr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Stadt",
+        "en": "city, town",
+        "he": "עיר",
+        "ru": "город",
+        "uk": "місто"
+      },
+      "id": "ULR-04217-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕr (I)",
+      "key": "ʕr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1013",
+      "label": "ʕr (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕr (I)",
+      "key": "1:|ʕ-y-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 5.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%93%F0%90%8E%97#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ʿr",
+      "note": "'city' (confirming the auto-link)",
+      "sense": "ULR-04217-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁr-I",
+      "note": "'Stadt, Wohnort' = city",
+      "sense": "ULR-04217-1",
+      "source": "lupt"
+    }
+  ]
+}

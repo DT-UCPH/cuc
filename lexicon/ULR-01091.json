@@ -1,0 +1,54 @@
+{
+  "homonym": "II",
+  "id": "ULR-01091",
+  "language": "ugaritic",
+  "lemma": "bnt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Erzeugnis; Geschöpf",
+        "en": "produce; creature",
+        "he": "תוצרת; יצור",
+        "ru": "произведение; творение",
+        "uk": "витвір; створіння"
+      },
+      "id": "ULR-01091-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bnt (II)",
+      "key": "bnt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1239",
+      "label": "bnt (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bnt (II)",
+      "key": "1:|b-n-w/y|#4",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "bnt-I",
+      "note": "Erzeugnis = produce/creature.",
+      "source": "lupt"
+    }
+  ]
+}

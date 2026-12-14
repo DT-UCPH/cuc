@@ -1,0 +1,76 @@
+{
+  "homonym": "I",
+  "id": "ULR-02087",
+  "language": "ugaritic",
+  "lemma": "mdd",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Geliebter, Liebling, Freund",
+        "en": "beloved, darling, friend",
+        "he": "אהוב, ידיד",
+        "ru": "любимый, друг",
+        "uk": "коханий, друг"
+      },
+      "id": "ULR-02087-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mdd (I)",
+      "key": "mdd (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2606",
+      "label": "mdd (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mdd (I)",
+      "key": "2:|w-d-d|#8",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "mdd",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "mdd",
+      "source": "ukrainian"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8E%F0%90%8E%84%F0%90%8E%84#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mdd",
+      "note": "'Liebling' = DULAT mdd (I) 'beloved, friend'",
+      "sense": "ULR-02087-1",
+      "source": "lupt"
+    }
+  ]
+}

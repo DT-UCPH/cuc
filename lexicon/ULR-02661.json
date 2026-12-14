@@ -1,0 +1,51 @@
+{
+  "homonym": "II",
+  "id": "ULR-02661",
+  "language": "ugaritic",
+  "lemma": "p",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "hier",
+        "en": "here",
+        "he": "כאן",
+        "ru": "здесь",
+        "uk": "тут"
+      },
+      "id": "ULR-02661-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states p (II)",
+      "key": "p (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3235",
+      "label": "p (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states p (II)",
+      "key": "2:|p-w|#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "p-III",
+      "note": "hier = here.",
+      "source": "lupt"
+    }
+  ]
+}

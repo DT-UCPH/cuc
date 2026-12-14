@@ -1,0 +1,79 @@
+{
+  "id": "ULR-04594",
+  "language": "ugaritic",
+  "lemma": "ḫrṣ/ẓp",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Knöchel, Fußsohle, Vorderfuß oder Zehen; metonymisch Fuß",
+        "en": "ankle, sole, forefoot or toes; by extension foot",
+        "he": "קרסול, כף רגל, קדמת כף הרגל או אצבעות; ובהשאלה רגל",
+        "ru": "лодыжка, подошва, передняя часть стопы или пальцы; метонимически стопа",
+        "uk": "кісточка, підошва, передня частина стопи або пальці; метонімічно стопа"
+      },
+      "id": "ULR-04594-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Sehne (alternative Deutung)",
+        "en": "tendon, sinew (alternate interpretation)",
+        "he": "גיד (פירוש חלופי)",
+        "ru": "сухожилие, жила (альтернативное толкование)",
+        "uk": "сухожилля, жила (альтернативне тлумачення)"
+      },
+      "id": "ULR-04594-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫrṣ/ẓp",
+      "key": "ḫrṣ/ẓp",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2119",
+      "label": "ḫrṣ/ẓp",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫrṣ/ẓp",
+      "key": "1:|x-r-S-(B)|#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ḫrṣp",
+      "note": "'Fußsohlen/Fußknöchel/Vorderfuß/Zehen' is the same anatomical lexeme as DULAT ḫrṣ/ẓp 'ankle, foot', not a separate source-only word",
+      "sense": "ULR-04594-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%83%F0%90%8E%97%F0%90%8E%95%F0%90%8E%94#Noun",
+      "note": "live raw page defines 'tendon, sinew', an anatomical interpretation of the sole ḫrṣp / DULAT ḫrṣ/ẓp lexeme",
+      "sense": "ULR-04594-2",
+      "source": "wiktionary"
+    }
+  ],
+  "variants": [
+    "ULR-05487"
+  ]
+}

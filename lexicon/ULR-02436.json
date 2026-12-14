@@ -1,0 +1,55 @@
+{
+  "homonym": "II",
+  "id": "ULR-02436",
+  "language": "ugaritic",
+  "lemma": "mṣb",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Aufbewahrungsort; Weinvorrat",
+        "en": "a place of deposit; a reserve, of wine",
+        "he": "מקום אחסון; מלאי יין",
+        "ru": "место хранения; запас вина",
+        "uk": "місце зберігання; запас вина"
+      },
+      "id": "ULR-02436-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṣb (II)",
+      "key": "mṣb (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2876",
+      "label": "mṣb (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṣb (II)",
+      "key": "2:|n-ṣ-b| Cf |w-ṣ-b|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mṣb-II",
+      "note": "'eine Weinsorte' = DULAT mṣb (II), whose gloss names a reserve of wine",
+      "sense": "ULR-02436-1",
+      "source": "lupt"
+    }
+  ]
+}

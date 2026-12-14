@@ -1,0 +1,71 @@
+{
+  "homonym": "I",
+  "id": "ULR-00743",
+  "language": "ugaritic",
+  "lemma": "ảlp",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Rind, Stück Vieh",
+        "en": "ox, head of cattle",
+        "he": "שור, ראש בקר",
+        "ru": "бык, голова скота",
+        "uk": "бик, голова худоби"
+      },
+      "id": "ULR-00743-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảlp (I)",
+      "key": "alp (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "340",
+      "label": "ảlp (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảlp (I)",
+      "key": "1:|ʔ-l-p|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảlp-I",
+      "note": "'ox'",
+      "sense": "ULR-00743-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "alp-I",
+      "note": "'Rind' = cattle",
+      "sense": "ULR-00743-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%80%F0%90%8E%8D%F0%90%8E%94#Noun",
+      "note": "'bull, head of cattle'",
+      "sense": "ULR-00743-1",
+      "source": "wiktionary"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "homonym": "V",
+  "id": "ULR-04828",
+  "language": "ugaritic",
+  "lemma": "ṯlṯ",
+  "pos": "noun",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Kupfer, Bronze",
+        "en": "copper, bronze",
+        "he": "נחושת, ארד",
+        "ru": "медь, бронза",
+        "uk": "мідь, бронза"
+      },
+      "id": "ULR-04828-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯlṯ (V)",
+      "key": "ṯlṯ (V)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4540",
+      "label": "ṯlṯ (V)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯlṯ (V)",
+      "key": "2:|θ-l-θ|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯlṯ-V",
+      "note": "'Kupfer, Bronze' = DULAT ṯlṯ (V) 'copper, bronze'",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%98%F0%90%8E%8D%F0%90%8E%98#Noun",
+      "note": "'copper, bronze'",
+      "source": "wiktionary"
+    }
+  ]
+}

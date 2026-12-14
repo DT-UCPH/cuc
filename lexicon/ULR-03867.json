@@ -1,0 +1,90 @@
+{
+  "homonym": "I",
+  "id": "ULR-03867",
+  "language": "ugaritic",
+  "lemma": "šbʕ",
+  "pos": "numeral",
+  "senses": [
+    {
+      "gloss": {
+        "de": "sieben",
+        "en": "seven",
+        "he": "שבע",
+        "ru": "семь",
+        "uk": "сім"
+      },
+      "id": "ULR-03867-1",
+      "pos": "numeral"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šbʕ (I)",
+      "key": "šbʕ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3972",
+      "label": "šbʕ (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šbʕ (I)",
+      "key": "2:|s1-b-ʕ|#3",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "šbˁ-II",
+      "note": "zum siebten Mal tun = repeat for the seventh time.",
+      "source": "lupt"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "šbˁ-IV",
+      "note": "sieben = seven.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šbʿ-I",
+      "note": "num. 'seven'",
+      "sense": "ULR-03867-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šbˁ-VI",
+      "note": "'Siebenzahl' = a collective use of the numeral seven, which DULAT keeps in šbʕ (I)",
+      "sense": "ULR-03867-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šbʕ",
+      "note": "'сім' = seven",
+      "sense": "ULR-03867-1",
+      "source": "ukrainian"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8C%F0%90%8E%81%F0%90%8E%93#Numeral",
+      "note": "'feminine of šbʿt' = the numeral seven",
+      "sense": "ULR-03867-1",
+      "source": "wiktionary"
+    }
+  ]
+}

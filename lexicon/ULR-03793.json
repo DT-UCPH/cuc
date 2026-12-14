@@ -1,0 +1,63 @@
+{
+  "homonym": "I",
+  "id": "ULR-03793",
+  "language": "ugaritic",
+  "lemma": "ġlmt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Mädchen, Jungfrau; Fürstin",
+        "en": "damsel, girl; Damsel, Princess",
+        "he": "עלמה, נערה; הנסיכה",
+        "ru": "девица; Дева, Царевна",
+        "uk": "дівчина; Діва, Царівна"
+      },
+      "id": "ULR-03793-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġlmt (I)",
+      "key": "ġlmt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1669",
+      "label": "ġlmt (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġlmt (I)",
+      "key": "1:|ɣ-l-m| (1)#6",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ġlmt-I",
+      "note": "'Mädchen' = DULAT ġlmt (I) 'damsel'",
+      "sense": "ULR-03793-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%99%F0%90%8E%8D%F0%90%8E%8E%F0%90%8E%9A#Noun",
+      "note": "'girl' = DULAT ġlmt (I)",
+      "sense": "ULR-03793-1",
+      "source": "wiktionary"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "homonym": "I",
+  "id": "ULR-03930",
+  "language": "ugaritic",
+  "lemma": "šmm",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Himmel",
+        "en": "heavens, sky",
+        "he": "שמיים",
+        "ru": "небеса, небо",
+        "uk": "небеса, небо"
+      },
+      "id": "ULR-03930-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šmm (I)",
+      "key": "šmm (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4075",
+      "label": "šmm (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "2:|s1-m-w/y|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šmm",
+      "note": "'sky, heaven(s)' (confirming the auto-link)",
+      "sense": "ULR-03930-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šmm",
+      "note": "'Himmel' = heavens",
+      "sense": "ULR-03930-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šmm",
+      "note": "'небеса' = heavens (confirming the auto-link)",
+      "sense": "ULR-03930-1",
+      "source": "ukrainian"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8C%F0%90%8E%8E%F0%90%8E%8E#Noun",
+      "note": "'sky, heavens' (confirming the auto-link)",
+      "sense": "ULR-03930-1",
+      "source": "wiktionary"
+    }
+  ]
+}

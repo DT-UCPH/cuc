@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-00883",
+  "language": "ugaritic",
+  "lemma": "ảrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Schild",
+        "en": "shield, buckler",
+        "he": "מגן, צינה",
+        "ru": "щит",
+        "uk": "щит"
+      },
+      "id": "ULR-00883-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảrt (I)",
+      "key": "art (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "611",
+      "label": "ảrt (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảrt (I)",
+      "key": "1:|h-r-y| (2)#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "art",
+      "note": "'Schild' = DULAT ảrt (I) 'shield'",
+      "sense": "ULR-00883-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "homonym": "I",
+  "id": "ULR-04663",
+  "language": "ugaritic",
+  "lemma": "ṣdq",
+  "pos": "adjective",
+  "senses": [
+    {
+      "gloss": {
+        "de": "rechtmäßig, gerecht",
+        "en": "lawful, righteous",
+        "he": "צודק, ישר",
+        "ru": "законный, праведный",
+        "uk": "законний, праведний"
+      },
+      "id": "ULR-04663-2",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṣdq (I)",
+      "key": "ṣdq (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3867",
+      "label": "ṣdq (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ṣdq",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "2:|ṣ-d-ḳ|#6",
+      "note": "'lawful, righteous; DN' = the adjectival sense of DULAT ṣdq (I)",
+      "sense": "ULR-04663-2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṣdq-II",
+      "note": "'gerecht, rechtmäßig' = the adjectival sense; DULAT keeps both in ṣdq (I)",
+      "sense": "ULR-04663-2",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "homonym": "I",
+  "id": "ULR-04280",
+  "language": "ugaritic",
+  "lemma": "ʕṣr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Vogel; Hausgeflügel",
+        "en": "bird; domestic fowl",
+        "he": "ציפור; עוף בית",
+        "ru": "птица; домашняя птица",
+        "uk": "птах; свійська птиця"
+      },
+      "id": "ULR-04280-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕṣr (I)",
+      "key": "ʕṣr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1051",
+      "label": "ʕṣr (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕṣr (I)",
+      "key": "1:|ʕ-ṣ-r|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ʿṣr",
+      "note": "'bird' (confirming the auto-link)",
+      "sense": "ULR-04280-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁṣr",
+      "note": "'Vogel' = bird",
+      "sense": "ULR-04280-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%93%F0%90%8E%95%F0%90%8E%97#Noun",
+      "note": "'bird' (confirming the auto-link)",
+      "sense": "ULR-04280-1",
+      "source": "wiktionary"
+    }
+  ]
+}

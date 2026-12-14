@@ -1,0 +1,53 @@
+{
+  "homonym": "II",
+  "id": "ULR-00723",
+  "language": "ugaritic",
+  "lemma": "ảl",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "gewiss, fürwahr",
+        "en": "surely, indeed",
+        "he": "אכן, בוודאי",
+        "ru": "конечно, воистину",
+        "uk": "звісно, воістину"
+      },
+      "id": "ULR-00723-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảl (II)",
+      "key": "al (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "261",
+      "label": "ảl (II)",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảl-II",
+      "note": "'indeed, certainly' = DULAT ảl (II) 'surely, yes'",
+      "sense": "ULR-00723-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "al-II",
+      "note": "'gewiss!, fürwahr!' = DULAT ảl (II)",
+      "sense": "ULR-00723-1",
+      "source": "lupt"
+    }
+  ]
+}

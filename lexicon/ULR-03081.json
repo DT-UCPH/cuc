@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-03081",
+  "language": "ugaritic",
+  "lemma": "sgr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Umfriedung, geschlossener Hof",
+        "en": "enclosure, closed courtyard",
+        "he": "מכלאה, חצר סגורה",
+        "ru": "ограда, закрытый двор",
+        "uk": "огорожа, закрите подвір'я"
+      },
+      "id": "ULR-03081-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states sgr (I)",
+      "key": "sgr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3734",
+      "label": "sgr (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states sgr (I)",
+      "key": "2:|s-G-r|#11",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "sgr-I",
+      "note": "'двір, осада' = DULAT sgr (I) 'enclosure, closed courtyard'",
+      "sense": "ULR-03081-1",
+      "source": "ukrainian"
+    }
+  ]
+}

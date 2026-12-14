@@ -1,0 +1,57 @@
+{
+  "id": "ULR-00576",
+  "language": "ugaritic",
+  "lemma": "/ṯ-k-ḥ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "brennen, entflammen; sexuell entflammt, erregt sein",
+        "en": "to burn, inflame; to become sexually inflamed, excited",
+        "he": "לבעור, להלהיט; להתלהט, להתרגש",
+        "ru": "гореть, воспламенять; возбуждаться",
+        "uk": "горіти, запалювати; збуджуватися"
+      },
+      "id": "ULR-00576-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "sich vergessen (alternative Deutung)",
+        "en": "to forget oneself (alternate interpretation)",
+        "he": "לשכוח את עצמו (פירוש חלופי)",
+        "ru": "забываться (альтернативное толкование)",
+        "uk": "забуватися (альтернативне тлумачення)"
+      },
+      "id": "ULR-00576-2",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-k-ḥ/",
+      "key": "/ṯ-k-ḥ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4504",
+      "label": "/ṯ-k-ḥ/",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|θ-k-ħ|#1",
+      "note": "'to forget oneself' is an explicitly recorded alternate interpretation of DULAT /ṯ-k-ḥ/, otherwise 'burn, become inflamed/excited'",
+      "sense": "ULR-00576-2",
+      "source": "glos"
+    }
+  ]
+}

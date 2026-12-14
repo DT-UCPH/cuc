@@ -1,0 +1,47 @@
+{
+  "id": "ULR-03740",
+  "language": "ugaritic",
+  "lemma": "yṯb",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Bewohner; Gehilfe, Bediensteter",
+        "en": "resident; assistant, person in service",
+        "he": "תושב; עוזר, איש שירות",
+        "ru": "житель; помощник, человек на службе",
+        "uk": "мешканець; помічник, людина на службі"
+      },
+      "id": "ULR-03740-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yṯb",
+      "key": "yṯb",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4932",
+      "label": "yṯb",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "2:|w-θ-b|#5",
+      "note": "'assistant' = DULAT yṯb 'resident; assistant, one in service'; GlOS's stated yšb target is the allophonic resident entry, not this occupational sense",
+      "sense": "ULR-03740-1",
+      "source": "glos"
+    }
+  ]
+}

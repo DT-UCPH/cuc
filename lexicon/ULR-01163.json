@@ -1,0 +1,75 @@
+{
+  "homonym": "II",
+  "id": "ULR-01163",
+  "language": "ugaritic",
+  "lemma": "bʕl",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Herr, Besitzer",
+        "en": "lord, owner, master",
+        "he": "אדון, בעל",
+        "ru": "господин, владелец",
+        "uk": "володар, власник"
+      },
+      "id": "ULR-01163-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bʕl (II)",
+      "key": "bʕl (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1126",
+      "label": "bʕl (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bʕl (II)",
+      "key": "1:|b-ʕ-l| (2)#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bʿl",
+      "note": "'lord, master'",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bˁl-II",
+      "note": "'Herr, Besitzer' = DULAT bʕl (II) 'lord, owner'",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bʕl",
+      "note": "'володар' = lord",
+      "source": "ukrainian"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%81%F0%90%8E%93%F0%90%8E%8D#Noun",
+      "note": "'lord; owner'",
+      "source": "wiktionary"
+    }
+  ]
+}

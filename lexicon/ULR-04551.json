@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-04551",
+  "language": "ugaritic",
+  "lemma": "ḫnzr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Beamter, Diener, Assistent, Minister",
+        "en": "official, servant, assistant, minister",
+        "he": "פקיד, משרת, עוזר, שר",
+        "ru": "сановник, слуга, помощник, министр",
+        "uk": "урядовець, слуга, помічник, міністр"
+      },
+      "id": "ULR-04551-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫnzr (I)",
+      "key": "ḫnzr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2076",
+      "label": "ḫnzr (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫnzr (I)",
+      "key": "1:|x-n-z-r| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ḫnzr",
+      "note": "'Diener, Assistent, Minister' = DULAT ḫnzr (I) 'official', not the personal name",
+      "sense": "ULR-04551-1",
+      "source": "lupt"
+    }
+  ]
+}

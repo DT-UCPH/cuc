@@ -1,0 +1,55 @@
+{
+  "homonym": "II",
+  "id": "ULR-02824",
+  "language": "ugaritic",
+  "lemma": "pḫr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Töpfer",
+        "en": "potter",
+        "he": "קדר",
+        "ru": "гончар",
+        "uk": "гончар"
+      },
+      "id": "ULR-02824-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pḫr (II)",
+      "key": "pḫr (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3300",
+      "label": "pḫr (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pḫr (II)",
+      "key": "2:|p-x-r| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "pḫr-II",
+      "note": "'Töpfer' = DULAT pḫr (II) 'potter'",
+      "sense": "ULR-02824-1",
+      "source": "lupt"
+    }
+  ]
+}

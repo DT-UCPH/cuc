@@ -1,0 +1,58 @@
+{
+  "homonym": "II",
+  "id": "ULR-04539",
+  "language": "ugaritic",
+  "lemma": "ḫmš",
+  "pos": "adjective",
+  "senses": [
+    {
+      "gloss": {
+        "de": "fünfter",
+        "en": "fifth",
+        "he": "חמישי",
+        "ru": "пятый",
+        "uk": "п'ятий"
+      },
+      "id": "ULR-04539-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫmš (II)",
+      "key": "ḫmš (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2060",
+      "label": "ḫmš (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫmš (II)",
+      "key": "1:|x-m-s1|#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḫmš-III",
+      "note": "SHIFT: 'fünfter' = DULAT ḫmš (II) 'fifth', not ḫmš (III)",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%83%F0%90%8E%8E%F0%90%8E%8C#Adjective",
+      "note": "'fifth'",
+      "source": "wiktionary"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "homonym": "I",
+  "id": "ULR-04538",
+  "language": "ugaritic",
+  "lemma": "ḫmš",
+  "pos": "numeral",
+  "senses": [
+    {
+      "gloss": {
+        "de": "fünf",
+        "en": "five",
+        "he": "חמש",
+        "ru": "пять",
+        "uk": "п'ять"
+      },
+      "id": "ULR-04538-1",
+      "pos": "numeral"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫmš (I)",
+      "key": "ḫmš (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2059",
+      "label": "ḫmš (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫmš (I)",
+      "key": "1:|x-m-s1|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḫmš-I",
+      "note": "num. 'five'",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḫmš-II",
+      "note": "SHIFT: 'fünf' = DULAT ḫmš (I) 'five', not ḫmš (II)",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%83%F0%90%8E%8E%F0%90%8E%8C#Numeral",
+      "note": "'feminine of ḫmšt' = the numeral 'five'",
+      "source": "wiktionary"
+    }
+  ]
+}

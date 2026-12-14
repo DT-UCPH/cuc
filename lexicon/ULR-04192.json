@@ -1,0 +1,51 @@
+{
+  "homonym": "II",
+  "id": "ULR-04192",
+  "language": "ugaritic",
+  "lemma": "ʕnt",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "jetzt",
+        "en": "now",
+        "he": "עכשיו",
+        "ru": "теперь",
+        "uk": "тепер"
+      },
+      "id": "ULR-04192-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕnt (II)",
+      "key": "ʕnt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "980",
+      "label": "ʕnt (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕnt (II)",
+      "key": "1:|ʕ-n|#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ˁnt-I",
+      "note": "nun, jetzt = now.",
+      "source": "lupt"
+    }
+  ]
+}

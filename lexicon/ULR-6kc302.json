@@ -1,0 +1,63 @@
+{
+  "homonym": "I",
+  "id": "ULR-6kc302",
+  "language": "ugaritic",
+  "lemma": "dd",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Liebe",
+        "en": "love",
+        "he": "אהבה",
+        "ru": "любовь",
+        "uk": "любов"
+      },
+      "id": "ULR-6kc302-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dd (I)",
+      "key": "dd (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1359",
+      "label": "dd (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "1:|d-w/y-d|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dd-I",
+      "note": "'Liebe' = the noun sense of DULAT dd (I) 'love, loved one'",
+      "sense": "ULR-6kc302-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%84%F0%90%8E%84#Noun",
+      "note": "'love'",
+      "sense": "ULR-6kc302-1",
+      "source": "wiktionary"
+    }
+  ]
+}

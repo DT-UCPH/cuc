@@ -1,0 +1,61 @@
+{
+  "homonym": "I",
+  "id": "ULR-02885",
+  "language": "ugaritic",
+  "lemma": "qmṣ",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Haufen, Stapel; Handvoll",
+        "en": "heap, pile; handful",
+        "he": "ערימה, גל; חופן",
+        "ru": "куча, груда; горсть",
+        "uk": "купа, стос; жменя"
+      },
+      "id": "ULR-02885-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qmṣ (I)",
+      "key": "qmṣ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3500",
+      "label": "qmṣ (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qmṣ (I)",
+      "key": "1:|G-L-ṣ|#4",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "qmṣ-II",
+      "note": "Haufen, Stapel = heap, pile; DULAT II is a measure of length.",
+      "source": "lupt"
+    },
+    {
+      "confidence": 7.0,
+      "decided": "auto",
+      "evidence": "scored 7.00 vs 5.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%96%F0%90%8E%8E%F0%90%8E%95#Noun",
+      "source": "wiktionary"
+    }
+  ]
+}

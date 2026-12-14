@@ -1,0 +1,54 @@
+{
+  "homonym": "II",
+  "id": "ULR-02241",
+  "language": "ugaritic",
+  "lemma": "mqd",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Weidesteuer, Weidegebühr oder Weiderecht",
+        "en": "grazing tax, grazing fee or right",
+        "he": "מס מרעה, דמי מרעה או זכות מרעה",
+        "ru": "пастбищный налог, плата или право выпаса",
+        "uk": "пасовищний податок, плата або право випасу"
+      },
+      "id": "ULR-02241-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mqd (II)",
+      "key": "mqd (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2796",
+      "label": "mqd (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mqd (II)",
+      "key": "2:|n-ḳ-d|#5",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "mqd-I",
+      "note": "Weidegebühr = grazing tax.",
+      "source": "lupt"
+    }
+  ]
+}

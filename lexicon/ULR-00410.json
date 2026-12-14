@@ -1,0 +1,60 @@
+{
+  "id": "ULR-00410",
+  "language": "ugaritic",
+  "lemma": "/š-r-p/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "brennen, verbrennen",
+        "en": "to burn",
+        "he": "לשרוף",
+        "ru": "жечь, сжигать",
+        "uk": "палити, спалювати"
+      },
+      "id": "ULR-00410-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-r-p/",
+      "key": "/š-r-p/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4153",
+      "label": "/š-r-p/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-r-p/",
+      "key": "2:|s2-r-p|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "šrp-I",
+      "note": "the verbal 'verbrennen' entry belongs to /š-r-p/, not the burnt-offering noun selected by spelling alone",
+      "sense": "ULR-00410-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8C%F0%90%8E%97%F0%90%8E%94#Verb",
+      "note": "the verb section 'to burn' belongs to /š-r-p/, not the noun selected by spelling alone",
+      "sense": "ULR-00410-1",
+      "source": "wiktionary"
+    }
+  ]
+}

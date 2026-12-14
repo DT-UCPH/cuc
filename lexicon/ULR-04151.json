@@ -1,0 +1,70 @@
+{
+  "homonym": "II",
+  "id": "ULR-04151",
+  "language": "ugaritic",
+  "lemma": "ʕm",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Sippe, Volk, Vorfahren",
+        "en": "kin, people, ancestry",
+        "he": "משפחה, עם, שארים",
+        "ru": "род, народ, предки",
+        "uk": "рід, народ, предки"
+      },
+      "id": "ULR-04151-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕm (II)",
+      "key": "ʕm (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "933",
+      "label": "ʕm (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕm (II)",
+      "key": "1:|ʕ-m-m| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ˁm-I",
+      "note": "Sippe, Volk = lineage, ancestors.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ʿm-II",
+      "note": "'people, uncle' = the kinship noun, DULAT ʕm (II) 'lineage, ancestors'",
+      "sense": "ULR-04151-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ʕm~2",
+      "note": "'рід, народ' = kin, people",
+      "sense": "ULR-04151-1",
+      "source": "ukrainian"
+    }
+  ]
+}

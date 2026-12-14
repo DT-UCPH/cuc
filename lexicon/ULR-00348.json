@@ -1,0 +1,70 @@
+{
+  "id": "ULR-00348",
+  "language": "ugaritic",
+  "lemma": "/y-r-ṯ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "erben, besitzen",
+        "en": "to inherit, possess",
+        "he": "לרשת, להחזיק ב־",
+        "ru": "наследовать, владеть",
+        "uk": "успадковувати, володіти"
+      },
+      "id": "ULR-00348-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "in Besitz nehmen",
+        "en": "to take possession",
+        "he": "לתפוס חזקה, להשתלט על",
+        "ru": "вступать во владение, завладевать",
+        "uk": "вступати у володіння, заволодівати"
+      },
+      "id": "ULR-00348-2",
+      "pos": "root",
+      "stem": "Gt"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-r-ṯ/",
+      "key": "/y-r-ṯ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4877",
+      "label": "/y-r-ṯ/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-r-ṯ/",
+      "key": "2:|w-r-θ| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√yrṯ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "yrṯ-I",
+      "note": "'*wrṯ, in Besitz nehmen, für sich beanspruchen' is the verbal root /y-r-ṯ/, not either yrṯ noun; the wording does not isolate its G from Gt stem",
+      "source": "lupt"
+    }
+  ]
+}

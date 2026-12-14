@@ -1,0 +1,38 @@
+{
+  "homonym": "I",
+  "id": "ULR-01360",
+  "language": "ugaritic",
+  "lemma": "gm",
+  "senses": [],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gm (I)",
+      "key": "gm (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1560",
+      "label": "gm (I)",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gm",
+      "note": "the print reads 'gm see g', and DULAT's gm (I) is likewise a cross-reference to g",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gm",
+      "note": "'siehe g' = the same cross-reference",
+      "source": "lupt"
+    }
+  ]
+}

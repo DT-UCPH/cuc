@@ -1,0 +1,62 @@
+{
+  "homonym": "I",
+  "id": "ULR-01410",
+  "language": "ugaritic",
+  "lemma": "grn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Dreschplatz, Tenne",
+        "en": "threshing-floor",
+        "he": "גורן",
+        "ru": "гумно, ток",
+        "uk": "тік, гумно"
+      },
+      "id": "ULR-01410-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states grn (I)",
+      "key": "grn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1615",
+      "label": "grn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states grn (I)",
+      "key": "1:|g-r-n| (1)#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 7.0,
+      "decided": "auto",
+      "evidence": "scored 7.00 vs 1.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%82%F0%90%8E%97%F0%90%8E%90#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "grn",
+      "note": "'Dreschplatz, Tenne' = DULAT grn (I) 'threshing-floor'",
+      "sense": "ULR-01410-1",
+      "source": "lupt"
+    }
+  ]
+}

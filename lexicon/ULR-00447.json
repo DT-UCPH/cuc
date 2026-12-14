@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00447",
+  "language": "ugaritic",
+  "lemma": "/ʔ-ḫ-d(/ḏ)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "sammeln, nehmen, greifen, ergreifen, besitzen; heiraten",
+        "en": "to collect, take, grasp, seize, possess; to marry",
+        "he": "לאסוף, לקחת, לאחוז, לתפוס, להחזיק; להתחתן",
+        "ru": "собирать, брать, хватать, овладевать; жениться",
+        "uk": "збирати, брати, хапати, заволодівати; одружуватися"
+      },
+      "id": "ULR-00447-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "überziehen, einlegen, fassen",
+        "en": "to overlay, inlay, mount",
+        "he": "לצפות, לשבץ, להרכיב",
+        "ru": "обкладывать, инкрустировать, оправлять",
+        "uk": "обкладати, інкрустувати, оправляти"
+      },
+      "id": "ULR-00447-2",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʔ-ḫ-d(/ḏ)/",
+      "key": "/ʔ-ḫ-d(/ḏ)/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "215",
+      "label": "/ʔ-ḫ-d(/ḏ)/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "√ʾḫd",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "1:|ʔ-x-ð|#1",
+      "note": "'to hold, seize, grasp, possess; marry; overlay/inlay' = DULAT /ʔ-ḫ-d(/ḏ)/; the target field normalizes the final radical differently",
+      "sense": "ULR-00447-1",
+      "source": "glos"
+    }
+  ],
+  "variants": [
+    "ULR-05569"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "homonym": "I",
+  "id": "ULR-01454",
+  "language": "ugaritic",
+  "lemma": "hlk",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gehen, Gang; Bewegung",
+        "en": "walk, going, course; movement",
+        "he": "הליכה, מהלך; תנועה",
+        "ru": "хождение, ход; движение",
+        "uk": "ходіння, хід; рух"
+      },
+      "id": "ULR-01454-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hlk (I)",
+      "key": "hlk (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1748",
+      "label": "hlk (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hlk (I)",
+      "key": "1:|h-l-k|#4",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "hlk-II",
+      "note": "Gehen, Schreiten = walk, course.",
+      "source": "lupt"
+    }
+  ]
+}

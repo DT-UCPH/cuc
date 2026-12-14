@@ -1,0 +1,54 @@
+{
+  "homonym": "I",
+  "id": "ULR-00497",
+  "language": "ugaritic",
+  "lemma": "/ḏ-m-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "bewachen, schützen",
+        "en": "to protect, guard",
+        "he": "לשמור, להגן",
+        "ru": "защищать, охранять",
+        "uk": "захищати, охороняти"
+      },
+      "id": "ULR-00497-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḏ-m-r/ (I)",
+      "key": "/ḏ-m-r/ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1475",
+      "label": "/ḏ-m-r/ (I)",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "1:|ð-m-r| (1)#1",
+      "note": "'to protect, guard' = /ḏ-m-r/ (I), not (II) 'sing, praise'",
+      "sense": "ULR-00497-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḏmr-I",
+      "note": "CROSS-LEMMA: 'bewachen, schützen' is the VERB = DULAT /ḏ-m-r/ (I) 'to protect, guard'",
+      "sense": "ULR-00497-1",
+      "source": "lupt"
+    }
+  ]
+}

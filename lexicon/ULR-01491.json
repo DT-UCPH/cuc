@@ -1,0 +1,81 @@
+{
+  "id": "ULR-01491",
+  "language": "ugaritic",
+  "lemma": "hw",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "er, es",
+        "en": "he, it",
+        "he": "הוא, זה",
+        "ru": "он, оно",
+        "uk": "він, воно"
+      },
+      "id": "ULR-01491-1",
+      "pos": "pronoun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "dieser, jener",
+        "en": "this, that one",
+        "he": "זה, ההוא",
+        "ru": "этот, тот",
+        "uk": "цей, той"
+      },
+      "id": "ULR-01491-2",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hw",
+      "key": "hw",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1793",
+      "label": "hw",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|h-w| (1)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "hw",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "hw",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%85%F0%90%8E%86#Pronoun",
+      "source": "wiktionary"
+    }
+  ]
+}

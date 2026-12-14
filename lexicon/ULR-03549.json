@@ -1,0 +1,62 @@
+{
+  "homonym": "II",
+  "id": "ULR-03549",
+  "language": "ugaritic",
+  "lemma": "yd",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Liebe",
+        "en": "love",
+        "he": "אהבה",
+        "ru": "любовь",
+        "uk": "любов"
+      },
+      "id": "ULR-03549-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yd (II)",
+      "key": "yd (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4733",
+      "label": "yd (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yd (II)",
+      "key": "2:|w-d-d|#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "yd-III",
+      "note": "Liebe = love.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "yd-II",
+      "note": "'любов' = DULAT yd (II)",
+      "sense": "ULR-03549-1",
+      "source": "ukrainian"
+    }
+  ]
+}

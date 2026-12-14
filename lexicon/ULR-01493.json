@@ -1,0 +1,70 @@
+{
+  "homonym": "I",
+  "id": "ULR-01493",
+  "language": "ugaritic",
+  "lemma": "hwt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Wort, Äußerung",
+        "en": "word, statement",
+        "he": "דבר, אמירה",
+        "ru": "слово, речь",
+        "uk": "слово, промова"
+      },
+      "id": "ULR-01493-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hwt (I)",
+      "key": "hwt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1795",
+      "label": "hwt (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hwt (I)",
+      "key": "1:|h-w| (2)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "hwt",
+      "source": "ukrainian"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "hwt-II",
+      "note": "'word' = DULAT hwt (I) (confirming the auto-link)",
+      "sense": "ULR-01493-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "hwt-I",
+      "note": "'Wort, Äußerung' = DULAT hwt (I)",
+      "sense": "ULR-01493-1",
+      "source": "lupt"
+    }
+  ]
+}

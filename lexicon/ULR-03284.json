@@ -1,0 +1,59 @@
+{
+  "homonym": "I",
+  "id": "ULR-03284",
+  "language": "ugaritic",
+  "lemma": "tnn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Tunnanu, der Drache bzw. das Meeresungeheuer",
+        "en": "Tunnanu, the dragon or sea monster",
+        "he": "תנן, הדרקון או מפלצת הים",
+        "ru": "Туннану, дракон, морское чудовище",
+        "uk": "Туннану, дракон, морське чудовисько"
+      },
+      "id": "ULR-03284-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tnn (I)",
+      "key": "tnn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4326",
+      "label": "tnn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tnn (I)",
+      "key": "2:|t-n-n-n|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%9A%F0%90%8E%90%F0%90%8E%90#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "tnn",
+      "note": "'Seeungeheuer, Meeresdrache' = DULAT tnn (I) 'dragon'",
+      "sense": "ULR-03284-1",
+      "source": "lupt"
+    }
+  ]
+}

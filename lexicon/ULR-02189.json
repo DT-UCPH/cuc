@@ -1,0 +1,38 @@
+{
+  "homonym": "II",
+  "id": "ULR-02189",
+  "language": "ugaritic",
+  "lemma": "mly",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gloss": {
+        "de": "mly (unsicherer Personenname)",
+        "en": "mly (uncertain personal name)",
+        "he": "mly (שם פרטי לא ודאי)",
+        "ru": "mly (предположительное личное имя)",
+        "uk": "mly (непевне особове ім'я)"
+      },
+      "id": "ULR-02189-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2752",
+      "label": "mly (II)",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "mly (?) (II)",
+      "note": "CUC's uncertainty-marked `mly (?) (II)` exactly denotes DULAT mly (II), the uncertain personal name",
+      "sense": "ULR-02189-1",
+      "source": "cuc-lexicon"
+    }
+  ]
+}

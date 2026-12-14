@@ -1,0 +1,52 @@
+{
+  "homonym": "I",
+  "id": "ULR-02989",
+  "language": "ugaritic",
+  "lemma": "rkb",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Wolkenfahrer, Beiname Baʕlus",
+        "en": "Charioteer, Cloud-rider, epithet of Baʕlu",
+        "he": "רוכב העבים, כינוי לבעל",
+        "ru": "Колесничий, Облакогонитель, эпитет Ваала",
+        "uk": "Колісничий, Хмарогонець, епітет Ваала"
+      },
+      "id": "ULR-02989-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rkb (I)",
+      "key": "rkb (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3648",
+      "label": "rkb (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rkb (I)",
+      "key": "2:|r-k-b|#9",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "rkb-II",
+      "note": "'Wolkenfahrer (Epitheton des Gottes Baˁlu)' = DULAT rkb (I), whose capitalised 'Charioteer' is that epithet",
+      "sense": "ULR-02989-1",
+      "source": "lupt"
+    }
+  ]
+}

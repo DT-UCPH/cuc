@@ -1,0 +1,52 @@
+{
+  "homonym": "I",
+  "id": "ULR-04227",
+  "language": "ugaritic",
+  "lemma": "ʕrm",
+  "pos": "adjective",
+  "senses": [
+    {
+      "gloss": {
+        "de": "nackt",
+        "en": "naked",
+        "he": "ערום",
+        "ru": "нагой, голый",
+        "uk": "нагий, голий"
+      },
+      "id": "ULR-04227-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕrm (I)",
+      "key": "ʕrm (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1027",
+      "label": "ʕrm (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕrm (I)",
+      "key": "1:|ʕ-r-y|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁrm",
+      "note": "'nackt' = DULAT ʕrm (I) 'naked'",
+      "sense": "ULR-04227-1",
+      "source": "lupt"
+    }
+  ]
+}

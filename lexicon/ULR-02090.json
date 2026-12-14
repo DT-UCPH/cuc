@@ -1,0 +1,69 @@
+{
+  "homonym": "I",
+  "id": "ULR-02090",
+  "language": "ugaritic",
+  "lemma": "mddt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Geliebte, Liebste",
+        "en": "beloved, darling",
+        "he": "אהובה, יקירה",
+        "ru": "возлюбленная, любимая",
+        "uk": "кохана, улюблена"
+      },
+      "id": "ULR-02090-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Liebe",
+        "en": "love",
+        "he": "אהבה",
+        "ru": "любовь",
+        "uk": "кохання"
+      },
+      "id": "ULR-02090-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mddt (I)",
+      "key": "mddt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2609",
+      "label": "mddt (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mddt (I)",
+      "key": "2:|w-d-d|#9",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8E%F0%90%8E%84%F0%90%8E%84%F0%90%8E%9A#Noun",
+      "note": "live raw page defines 'love', the abstract sense of DULAT mddt (I) 'beloved', not mddt (II) 'dispenser'",
+      "sense": "ULR-02090-2",
+      "source": "wiktionary"
+    }
+  ]
+}

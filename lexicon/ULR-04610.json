@@ -1,0 +1,45 @@
+{
+  "homonym": "I",
+  "id": "ULR-04610",
+  "language": "ugaritic",
+  "lemma": "ḫty",
+  "pos": "gentilic",
+  "senses": [
+    {
+      "gloss": {
+        "de": "hethitisch, Hethiter",
+        "en": "Hittite",
+        "he": "חתי",
+        "ru": "хеттский, хетт",
+        "uk": "хетський, хет"
+      },
+      "id": "ULR-04610-1",
+      "pos": "gentilic"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫty (I)",
+      "key": "ḫty (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2154",
+      "label": "ḫty (I)",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḫty",
+      "note": "'hethitisch, Hethiter (Gentilizium)' = DULAT ḫty (I) 'Hittite'",
+      "sense": "ULR-04610-1",
+      "source": "lupt"
+    }
+  ]
+}

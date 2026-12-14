@@ -1,0 +1,95 @@
+{
+  "id": "ULR-01003",
+  "language": "ugaritic",
+  "lemma": "ảṯt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Frau",
+        "en": "woman",
+        "he": "אישה",
+        "ru": "женщина",
+        "uk": "жінка"
+      },
+      "id": "ULR-01003-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "verheiratete Frau, Ehefrau",
+        "en": "married woman, wife",
+        "he": "אישה נשואה, רעיה",
+        "ru": "замужняя женщина, жена",
+        "uk": "заміжня жінка, дружина"
+      },
+      "id": "ULR-01003-2",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Herrin, Dame",
+        "en": "lady",
+        "he": "גבירה",
+        "ru": "госпожа",
+        "uk": "пані"
+      },
+      "id": "ULR-01003-3",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảṯt",
+      "key": "aṯt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "734",
+      "label": "ảṯt",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảṯt",
+      "key": "1:|ʔ-n-θ| (1)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "ảṯt",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "aṯt-I",
+      "note": "'(Ehe-)Frau' spans the woman and wife senses, as distinct from the leather-strap homonym",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%80%F0%90%8E%98%F0%90%8E%9A#Noun",
+      "note": "live raw page spans the 'woman' and 'wife' senses, as distinct from the leather-strap homonym",
+      "source": "wiktionary"
+    }
+  ]
+}

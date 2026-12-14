@@ -1,0 +1,52 @@
+{
+  "homonym": "I",
+  "id": "ULR-02617",
+  "language": "ugaritic",
+  "lemma": "nʕm",
+  "pos": "adjective",
+  "senses": [
+    {
+      "gloss": {
+        "de": "schön, angenehm, gnädig",
+        "en": "handsome, pleasant, gracious",
+        "he": "נאה, נעים, חנון",
+        "ru": "красивый, приятный, милостивый",
+        "uk": "гарний, приємний, милостивий"
+      },
+      "id": "ULR-02617-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nʕm (I)",
+      "key": "nʕm (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3018",
+      "label": "nʕm (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nʕm (I)",
+      "key": "2:|n-ʕ-m|#8",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "nˁm-I",
+      "note": "'gut, angenehm, lieblich' = DULAT nʕm (I) adj.",
+      "sense": "ULR-02617-1",
+      "source": "lupt"
+    }
+  ]
+}

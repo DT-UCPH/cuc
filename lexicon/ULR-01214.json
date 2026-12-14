@@ -1,0 +1,51 @@
+{
+  "homonym": "I",
+  "id": "ULR-01214",
+  "language": "ugaritic",
+  "lemma": "dd",
+  "pos": "adjective",
+  "senses": [
+    {
+      "gloss": {
+        "de": "geliebt, Liebling",
+        "en": "beloved, darling",
+        "he": "אהוב, יקיר",
+        "ru": "любимый, милый",
+        "uk": "коханий, любий"
+      },
+      "id": "ULR-01214-2",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dd (I)",
+      "key": "dd (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1359",
+      "label": "dd (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "1:|d-w/y-d|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dd",
+      "note": "'любов, любий' covers BOTH senses, so it maps to the lexeme, not one sense",
+      "source": "ukrainian"
+    }
+  ]
+}

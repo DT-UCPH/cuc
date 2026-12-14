@@ -1,0 +1,76 @@
+{
+  "id": "ULR-02635",
+  "language": "ugaritic",
+  "lemma": "nḥl",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Lehnsmann, Teilpächter, Konzessionär, Pächter",
+        "en": "feudatory, sharecropper, concessionaire, lessee",
+        "he": "בעל נחלה כפוף, אריס, בעל זיכיון, חוכר",
+        "ru": "зависимый землевладелец, испольщик, концессионер, арендатор",
+        "uk": "залежний землевласник, здольник, концесіонер, орендар"
+      },
+      "id": "ULR-02635-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Erbe (Deutung von LUPT und Wiktionary)",
+        "en": "heir (LUPT and Wiktionary interpretation)",
+        "he": "יורש (לפי הפירוש של LUPT וויקימילון)",
+        "ru": "наследник (толкование LUPT и Wiktionary)",
+        "uk": "спадкоємець (тлумачення LUPT і Wiktionary)"
+      },
+      "id": "ULR-02635-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nḥl",
+      "key": "nḥl",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3091",
+      "label": "nḥl",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nḥl",
+      "key": "2:|n-ħ-l|#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "nḥl",
+      "note": "'Erbe, Erb(sohn)' is the source's heir interpretation, kept distinct from DULAT/GlOS 'feudatory, sharecropper'",
+      "sense": "ULR-02635-2",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%90%F0%90%8E%88%F0%90%8E%8D#Noun",
+      "note": "live raw page defines 'heir'; this is the LUPT/Wiktionary interpretation, not DULAT/GlOS's occupational one",
+      "sense": "ULR-02635-2",
+      "source": "wiktionary"
+    }
+  ]
+}

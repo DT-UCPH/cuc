@@ -1,0 +1,71 @@
+{
+  "homonym": "III",
+  "id": "ULR-02313",
+  "language": "ugaritic",
+  "lemma": "mt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Mann; Ehemann; Held",
+        "en": "man; husband; hero",
+        "he": "איש; בעל; גיבור",
+        "ru": "муж, мужчина; герой",
+        "uk": "муж, чоловік; герой"
+      },
+      "id": "ULR-02313-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mt (III)",
+      "key": "mt (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2941",
+      "label": "mt (III)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mt (III)",
+      "key": "2:|m-t|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mt-I",
+      "note": "'man' = DULAT mt (III), not mt (I) 'dead person'",
+      "sense": "ULR-02313-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mt-III",
+      "note": "'Mann, Mensch' = DULAT mt (III)",
+      "sense": "ULR-02313-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mt",
+      "note": "'муж' = man, husband",
+      "sense": "ULR-02313-1",
+      "source": "ukrainian"
+    }
+  ]
+}

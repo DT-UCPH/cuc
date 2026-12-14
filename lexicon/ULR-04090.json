@@ -1,0 +1,109 @@
+{
+  "homonym": "I",
+  "id": "ULR-04090",
+  "language": "ugaritic",
+  "lemma": "ʕd",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "bis, bis zu; bei, um … herum",
+        "en": "up to, until; close to, around",
+        "he": "עד; ליד, סביב",
+        "ru": "до, вплоть до; около, вокруг",
+        "uk": "до, аж до; біля, навколо"
+      },
+      "id": "ULR-04090-1",
+      "pos": "preposition"
+    },
+    {
+      "gloss": {
+        "de": "solange, während, bis",
+        "en": "while, when, as long as",
+        "he": "בעוד, כאשר, כל עוד",
+        "ru": "пока, когда",
+        "uk": "поки, коли"
+      },
+      "id": "ULR-04090-2",
+      "pos": "conjunction"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕd (I)",
+      "key": "ʕd (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "858",
+      "label": "ʕd (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕd (I)",
+      "key": "1:|ʕ-w-d| (1)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕd (I)",
+      "key": "1:|ʕ-w-d| (1)#4",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ˁd-III",
+      "note": "bis, hin zu = up to, until.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ʿd",
+      "note": "prep. 'up to, as far as, until' (confirming the auto-link)",
+      "sense": "ULR-04090-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁd-IV",
+      "note": "'in der Umgebung, bei, um ... herum' = the 'close to, around' half of DULAT ʕd (I)",
+      "sense": "ULR-04090-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%93%F0%90%8E%84#Preposition",
+      "note": "'up to, until' = the preposition sense",
+      "sense": "ULR-04090-1",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁd-V",
+      "note": "'solange, während, bis' = the conjunction 'while, when' DULAT keeps in ʕd (I)",
+      "sense": "ULR-04090-2",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%93%F0%90%8E%84#Conjunction",
+      "note": "'until' = the conjunction sense",
+      "sense": "ULR-04090-2",
+      "source": "wiktionary"
+    }
+  ]
+}

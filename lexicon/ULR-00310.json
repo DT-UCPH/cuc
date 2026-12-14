@@ -1,0 +1,82 @@
+{
+  "id": "ULR-00310",
+  "language": "ugaritic",
+  "lemma": "/s-p-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "zählen, rechnen",
+        "en": "to count, number",
+        "he": "לספור, למנות",
+        "ru": "считать, исчислять",
+        "uk": "рахувати, обчислювати"
+      },
+      "id": "ULR-00310-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "rezitieren",
+        "en": "to recite",
+        "he": "לדקלם",
+        "ru": "декламировать",
+        "uk": "декламувати"
+      },
+      "id": "ULR-00310-2",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "schreiben, schriftlich mitteilen",
+        "en": "to write, inform in writing",
+        "he": "לכתוב, להודיע בכתב",
+        "ru": "писать, извещать письменно",
+        "uk": "писати, сповіщати письмово"
+      },
+      "id": "ULR-00310-3",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /s-p-r/",
+      "key": "/s-p-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3804",
+      "label": "/s-p-r/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /s-p-r/",
+      "key": "2:|S-p-r| (1)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√spr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "spr-I",
+      "note": "CROSS-LEMMA: 'zählen, rezitieren, aufschreiben' is the VERB = DULAT /s-p-r/, not one of the four spr nouns",
+      "source": "lupt"
+    }
+  ]
+}

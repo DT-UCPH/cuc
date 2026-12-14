@@ -1,0 +1,70 @@
+{
+  "homonym": "I",
+  "id": "ULR-01720",
+  "language": "ugaritic",
+  "lemma": "ỉṯ",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Vorhandensein, Existenz; es gibt, sein",
+        "en": "presence, existence; there is, to be",
+        "he": "הימצאות, קיום; יש, להיות",
+        "ru": "наличие, существование; есть, быть",
+        "uk": "наявність, існування; є, бути"
+      },
+      "id": "ULR-01720-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉṯ (I)",
+      "key": "iṯ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "709",
+      "label": "ỉṯ (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉṯ (I)",
+      "key": "1:|ʔ/y-θ|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉṯ (I)",
+      "key": "1:|ʔ/y-θ|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ỉṯ",
+      "note": "CORRECTION of an auto-link to ULR-01721 (ỉṯ (II), a personal name): the particle 'there is/are' is DULAT ỉṯ (I)",
+      "sense": "ULR-01720-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "iṯ",
+      "note": "'es gibt' = DULAT ỉṯ (I)",
+      "sense": "ULR-01720-1",
+      "source": "lupt"
+    }
+  ]
+}

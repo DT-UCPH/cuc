@@ -1,0 +1,71 @@
+{
+  "homonym": "II",
+  "id": "ULR-00999",
+  "language": "ugaritic",
+  "lemma": "ảṯrt",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Aṯiratu (Aschera), die Gattin Ilus",
+        "en": "Athiratu (Asherah), the wife of El",
+        "he": "אתירת (אשרה), אשת אל",
+        "ru": "Атирату (Ашера), жена Эла",
+        "uk": "Атірату (Ашера), дружина Ела"
+      },
+      "id": "ULR-00999-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảṯrt (II)",
+      "key": "aṯrt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "729",
+      "label": "ảṯrt (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảṯrt (II)",
+      "key": "1:|ʔ-θ-r|#9",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảṯrt",
+      "note": "glossary prints 'DN, the goddess Asherah', so the deity, not ảṯrt (I) 'nape'",
+      "sense": "ULR-00999-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "aṯrt",
+      "note": "'fem. Göttername, Aṯir(a)tu (=Aschera)'",
+      "sense": "ULR-00999-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%80%F0%90%8E%98%F0%90%8E%97%F0%90%8E%9A#Proper noun",
+      "note": "'Athirat, Asherah, wife of El'",
+      "sense": "ULR-00999-1",
+      "source": "wiktionary"
+    }
+  ]
+}

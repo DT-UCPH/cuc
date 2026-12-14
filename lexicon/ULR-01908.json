@@ -1,0 +1,68 @@
+{
+  "id": "ULR-01908",
+  "language": "ugaritic",
+  "lemma": "ksm",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Anteil, Portion",
+        "en": "part, share, portion",
+        "he": "חלק, מנה",
+        "ru": "часть, доля, порция",
+        "uk": "частина, частка, порція"
+      },
+      "id": "ULR-01908-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ksm",
+      "key": "ksm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2376",
+      "label": "ksm",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "1:|k-s-m| (1)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 7.0,
+      "decided": "auto",
+      "evidence": "scored 7.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8B%F0%90%8E%92%F0%90%8E%8E#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8B%F0%90%8E%9D%F0%90%8E%8E#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ksm-I",
+      "note": "'Anteil, Portion' = DULAT ksm (I) 'part, share'",
+      "sense": "ULR-01908-1",
+      "source": "lupt"
+    }
+  ]
+}

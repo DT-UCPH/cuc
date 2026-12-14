@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-02980",
+  "language": "ugaritic",
+  "lemma": "rỉdn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Behälter, großer Becher",
+        "en": "container, large cup",
+        "he": "כלי קיבול, גביע גדול",
+        "ru": "сосуд, большая чаша",
+        "uk": "посудина, велика чаша"
+      },
+      "id": "ULR-02980-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rỉdn (I)",
+      "key": "ridn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3588",
+      "label": "rỉdn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "2:|r-ʔ-d|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ridn",
+      "note": "'Behälter, Becher' = DULAT rỉdn (I), a container or large cup, not the divine name",
+      "sense": "ULR-02980-1",
+      "source": "lupt"
+    }
+  ]
+}

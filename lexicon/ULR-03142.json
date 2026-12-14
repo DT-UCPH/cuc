@@ -1,0 +1,54 @@
+{
+  "homonym": "III",
+  "id": "ULR-03142",
+  "language": "ugaritic",
+  "lemma": "spr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Zahl, Anzahl",
+        "en": "number, count",
+        "he": "מספר, ספירה",
+        "ru": "число, счёт",
+        "uk": "число, лік"
+      },
+      "id": "ULR-03142-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states spr (III)",
+      "key": "spr (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3807",
+      "label": "spr (III)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states spr (III)",
+      "key": "2:|S-p-r| (1)#8",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "spr-II",
+      "note": "Aufzählung, Zahl = number/inventory.",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-vpxwp7",
+  "language": "ugaritic",
+  "lemma": "ỉlt",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Elat, die Göttin",
+        "en": "Elat, the Goddess",
+        "he": "אלת, האלה",
+        "ru": "Элат, Богиня",
+        "uk": "Елат, Богиня"
+      },
+      "id": "ULR-vpxwp7-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉlt (I)",
+      "key": "ilt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "369",
+      "label": "ỉlt (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉlt (I)",
+      "key": "1:|ʔ-l| (2)#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%9B%F0%90%8E%8D%F0%90%8E%9A#Proper noun",
+      "note": "'Elat' = the specific goddess; DULAT's ỉlt (I) glosses both 'goddess' and 'the goddess'",
+      "sense": "ULR-vpxwp7-1",
+      "source": "wiktionary"
+    }
+  ]
+}

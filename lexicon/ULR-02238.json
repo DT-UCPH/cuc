@@ -1,0 +1,54 @@
+{
+  "id": "ULR-02238",
+  "language": "ugaritic",
+  "lemma": "mpḫrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Versammlung, Zusammenkunft",
+        "en": "assembly, gathering",
+        "he": "אספה, התכנסות",
+        "ru": "собрание, сходка",
+        "uk": "зібрання, збори"
+      },
+      "id": "ULR-02238-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mpḫrt",
+      "key": "mpḫrt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2791",
+      "label": "mpḫrt",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mpḫrt",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "2:|p-x-r| (2)#10",
+      "note": "'assembly, gathering' = DULAT mpḫrt, its own headword; GlOS states 'mpḥrt', with ḥ for ḫ",
+      "sense": "ULR-02238-1",
+      "source": "glos"
+    }
+  ]
+}

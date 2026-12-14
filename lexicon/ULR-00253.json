@@ -1,0 +1,52 @@
+{
+  "id": "ULR-00253",
+  "language": "ugaritic",
+  "lemma": "/p-r-ʕ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "waschen, sich baden; entfernen",
+        "en": "to wash, bathe; to remove",
+        "he": "לרחוץ, להתרחץ; להסיר",
+        "ru": "мыть, омывать; удалять",
+        "uk": "мити, обмивати; усувати"
+      },
+      "id": "ULR-00253-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-r-ʕ/",
+      "key": "/p-r-ʕ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3352",
+      "label": "/p-r-ʕ/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-r-ʕ/",
+      "key": "2:|p-r-ʕ| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "prˁ-I",
+      "note": "CROSS-LEMMA: 'lösen (von Krankheit); sich duschen' is the VERB = DULAT /p-r-ʕ/ 'to wash, bathe'",
+      "sense": "ULR-00253-1",
+      "source": "lupt"
+    }
+  ]
+}

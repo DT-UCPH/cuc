@@ -1,0 +1,68 @@
+{
+  "homonym": "I",
+  "id": "ULR-01743",
+  "language": "ugaritic",
+  "lemma": "kbd",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Leber; Inneres, Sitz des Gefühls",
+        "en": "liver; innards, seat of feeling",
+        "he": "כבד; קרביים, מושב הרגש",
+        "ru": "печень; внутренности",
+        "uk": "печінка; нутрощі"
+      },
+      "id": "ULR-01743-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kbd (I)",
+      "key": "kbd (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2190",
+      "label": "kbd (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kbd (I)",
+      "key": "1:|k-b-d|#15",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "kbd-III",
+      "note": "Leber, Inneres = liver, innards.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "kbd",
+      "note": "'нутрощі' = entrails = DULAT kbd (I) 'liver, innards'",
+      "source": "ukrainian"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8B%F0%90%8E%81%F0%90%8E%84#Noun",
+      "note": "'liver; inner, inside' = DULAT kbd (I)",
+      "source": "wiktionary"
+    }
+  ]
+}

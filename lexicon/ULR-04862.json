@@ -1,0 +1,63 @@
+{
+  "homonym": "I",
+  "id": "ULR-04862",
+  "language": "ugaritic",
+  "lemma": "ṯnn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Bogenschütze, besonders Streitwagenbogenschütze",
+        "en": "archer, especially a chariot archer",
+        "he": "קשת, במיוחד קשת מרכבה",
+        "ru": "лучник, особенно колесничный лучник",
+        "uk": "лучник, особливо колісничний лучник"
+      },
+      "id": "ULR-04862-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯnn (I)",
+      "key": "ṯnn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4580",
+      "label": "ṯnn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯnn (I)",
+      "key": "2:|θ-n-n|Cf. |θ-n|#3",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ṯnn",
+      "note": "'archer' = DULAT ṯnn (I), not the personal name",
+      "sense": "ULR-04862-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ṯnn",
+      "note": "'Streitwagen-Bogenschütze' = DULAT ṯnn (I), not the personal name",
+      "sense": "ULR-04862-1",
+      "source": "lupt"
+    }
+  ]
+}

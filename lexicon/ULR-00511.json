@@ -1,0 +1,63 @@
+{
+  "id": "ULR-00511",
+  "language": "ugaritic",
+  "lemma": "/ḥ-r-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "verdorren, schrumpfen, verbrennen, Feuer fangen",
+        "en": "to dry up, shrivel, burn up, catch fire",
+        "he": "להתייבש, להצטמק, להישרף, להתלקח",
+        "ru": "высыхать, сморщиваться, сгорать, воспламеняться",
+        "uk": "висихати, зморщуватися, згоряти, займатися"
+      },
+      "id": "ULR-00511-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "verbrennen, rösten",
+        "en": "to burn, roast",
+        "he": "לשרוף, לצלות",
+        "ru": "сжигать, жарить",
+        "uk": "спалювати, смажити"
+      },
+      "id": "ULR-00511-2",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-r-r/",
+      "key": "/ḥ-r-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1898",
+      "label": "/ḥ-r-r/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-r-r/",
+      "key": "1:|ħ-r-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ḥrr",
+      "note": "'brennen, rösten, verdorren' is the verbal root /ḥ-r-r/, not either name entry; its gloss spans the G and D senses",
+      "source": "lupt"
+    }
+  ]
+}

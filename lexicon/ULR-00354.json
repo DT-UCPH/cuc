@@ -1,0 +1,75 @@
+{
+  "id": "ULR-00354",
+  "language": "ugaritic",
+  "lemma": "/y-ṣ-q/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "gießen, ausgießen, einschenken",
+        "en": "to pour out, serve",
+        "he": "לצקת, למזוג, להגיש",
+        "ru": "лить, наливать, подавать",
+        "uk": "лити, наливати, подавати"
+      },
+      "id": "ULR-00354-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "Metall schmelzen oder gießen",
+        "en": "to smelt or cast metal",
+        "he": "להתיך או לצקת מתכת",
+        "ru": "плавить или отливать металл",
+        "uk": "плавити або відливати метал"
+      },
+      "id": "ULR-00354-2",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "ausgegossen oder eingeschenkt werden",
+        "en": "to be poured out or served",
+        "he": "להיות ניצק או נמזג",
+        "ru": "быть налитым или поданным",
+        "uk": "бути налитим або поданим"
+      },
+      "id": "ULR-00354-3",
+      "pos": "root",
+      "stem": "Gp"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-ṣ-q/",
+      "key": "/y-ṣ-q/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4900",
+      "label": "/y-ṣ-q/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-ṣ-q/",
+      "key": "2:|y-ṣ-ḳ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√yṣq",
+      "source": "huehnergard"
+    }
+  ]
+}

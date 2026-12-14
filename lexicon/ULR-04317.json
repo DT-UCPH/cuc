@@ -1,0 +1,54 @@
+{
+  "homonym": "II",
+  "id": "ULR-04317",
+  "language": "ugaritic",
+  "lemma": "ḏmr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Festung; Schutz, Stärke",
+        "en": "fortress; protection, strength",
+        "he": "מבצר; מגן, כוח",
+        "ru": "крепость; защита, сила",
+        "uk": "фортеця; захист, сила"
+      },
+      "id": "ULR-04317-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḏmr (II)",
+      "key": "ḏmr (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1478",
+      "label": "ḏmr (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḏmr (II)",
+      "key": "1:|ð-m-r| (1)#9",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ḏmr-IV",
+      "note": "Stärke, Schutz = fortress/protection.",
+      "source": "lupt"
+    }
+  ]
+}

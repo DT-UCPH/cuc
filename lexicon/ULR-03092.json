@@ -1,0 +1,62 @@
+{
+  "homonym": "II",
+  "id": "ULR-03092",
+  "language": "ugaritic",
+  "lemma": "sk",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Höhle, Lager; Dickicht",
+        "en": "den, lair; thicket",
+        "he": "מאורה; סבך",
+        "ru": "логово; чаща",
+        "uk": "лігво; хащі"
+      },
+      "id": "ULR-03092-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states sk (II)",
+      "key": "sk (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3750",
+      "label": "sk (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states sk (II)",
+      "key": "2:|s-k-k| (1)#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 5.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%92%F0%90%8E%8B#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "sk-II",
+      "note": "'Dickicht' belongs with DULAT sk (II) 'den, cove', not the garment",
+      "sense": "ULR-03092-1",
+      "source": "lupt"
+    }
+  ]
+}

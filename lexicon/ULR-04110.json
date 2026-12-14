@@ -1,0 +1,69 @@
+{
+  "homonym": "I",
+  "id": "ULR-04110",
+  "language": "ugaritic",
+  "lemma": "ʕdt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Zusammenkunft, Versammlung; Zusammenfluss",
+        "en": "assembly, gathering; confluence",
+        "he": "אספה, כינוס; מפגש זרמים",
+        "ru": "собрание, сход; слияние потоков",
+        "uk": "зібрання, сход; злиття потоків"
+      },
+      "id": "ULR-04110-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Überfließen, Überschwemmung",
+        "en": "overflowing, flooding",
+        "he": "שפע, הצפה",
+        "ru": "разлив, наводнение",
+        "uk": "розлив, повінь"
+      },
+      "id": "ULR-04110-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕdt (I)",
+      "key": "ʕdt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "882",
+      "label": "ʕdt (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 3.00",
+      "key": "2:|w-ʕ-d|#3",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ˁdt-I",
+      "note": "'Zusammenkunft, Versammlung' = DULAT ʕdt (I) 'assembly'",
+      "sense": "ULR-04110-1",
+      "source": "lupt"
+    }
+  ]
+}

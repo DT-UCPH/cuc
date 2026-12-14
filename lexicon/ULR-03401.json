@@ -1,0 +1,47 @@
+{
+  "id": "ULR-03401",
+  "language": "ugaritic",
+  "lemma": "ủdmy",
+  "pos": "gentilic",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ủdmy, Gentiliz zum Ortsnamen Ủdm",
+        "en": "Ủdmy, gentilic derived from the place name Ủdm",
+        "he": "אדמי, שם ייחוס הנגזר משם המקום אדם",
+        "ru": "Ủdmy, этникон от топонима Ủdm",
+        "uk": "Ủdmy, етнікон від топоніма Ủdm"
+      },
+      "id": "ULR-03401-1",
+      "pos": "gentilic"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ủdmy",
+      "key": "udmy",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "105",
+      "label": "ủdmy",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "udm~2",
+      "note": "*udmm is a gentilic derived from ủdm, not the place name itself",
+      "sense": "ULR-03401-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "homonym": "I",
+  "id": "ULR-04115",
+  "language": "ugaritic",
+  "lemma": "ʕgl",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kalb, Jungstier",
+        "en": "calf, bullock",
+        "he": "עגל",
+        "ru": "телёнок, бычок",
+        "uk": "теля, бичок"
+      },
+      "id": "ULR-04115-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕgl (I)",
+      "key": "ʕgl (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "893",
+      "label": "ʕgl (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%93%F0%90%8E%82%F0%90%8E%8D#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "1:|ʕ-g-l| (1)#3",
+      "note": "CORRECTION of an auto-link to ULR-04116 (ʕgl (II), a proper name): 'calf' is DULAT ʕgl (I)",
+      "sense": "ULR-04115-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁgl",
+      "note": "'Jungstier, Kalb' = DULAT ʕgl (I)",
+      "sense": "ULR-04115-1",
+      "source": "lupt"
+    }
+  ]
+}

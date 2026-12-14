@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-01205",
+  "language": "ugaritic",
+  "lemma": "dbb",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Getier, mythisches Tier",
+        "en": "beast, mythical animal",
+        "he": "חיה, חיה מיתולוגית",
+        "ru": "зверь, мифическое животное",
+        "uk": "звір, міфічна тварина"
+      },
+      "id": "ULR-01205-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dbb (I)",
+      "key": "dbb (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1347",
+      "label": "dbb (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dbb (I)",
+      "key": "1:|d-b-b| (4)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dbb-I",
+      "note": "'Getier' = DULAT dbb (I) 'beast, mythical animal'",
+      "sense": "ULR-01205-1",
+      "source": "lupt"
+    }
+  ]
+}

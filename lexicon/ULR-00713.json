@@ -1,0 +1,55 @@
+{
+  "homonym": "II",
+  "id": "ULR-00713",
+  "language": "ugaritic",
+  "lemma": "ảkl",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Getreide, Futter; Nahrung",
+        "en": "grain, fodder; food, victuals",
+        "he": "דגן, מספוא; מזון",
+        "ru": "зерно, корм; пища",
+        "uk": "зерно, корм; їжа"
+      },
+      "id": "ULR-00713-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảkl (II)",
+      "key": "akl (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "246",
+      "label": "ảkl (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảkl (II)",
+      "key": "1:|ʔ-k-l|#7",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "akl",
+      "note": "'Nahrung, Speise, Getreide' = DULAT ảkl (II) 'grain, fodder, food'",
+      "sense": "ULR-00713-1",
+      "source": "lupt"
+    }
+  ]
+}

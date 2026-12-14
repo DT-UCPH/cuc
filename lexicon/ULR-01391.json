@@ -1,0 +1,55 @@
+{
+  "homonym": "III",
+  "id": "ULR-01391",
+  "language": "ugaritic",
+  "lemma": "gpn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gapnu, einer der Boten Baʕlus",
+        "en": "Gapnu, one of Baʕlu's messenger-boys",
+        "he": "גפנֻ, אחד ממשרתי בעל",
+        "ru": "Гапну, вестник Ваала",
+        "uk": "Гапну, вісник Ваала"
+      },
+      "id": "ULR-01391-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gpn (III)",
+      "key": "gpn (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1592",
+      "label": "gpn (III)",
+      "source": "dulat"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "gpn",
+      "note": "The unnumbered LUPT deity entry is DULAT's DN homonym III.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gpn~2",
+      "note": "'Ґапн, джура Баала' = DULAT gpn (III), Baʕlu's messenger",
+      "sense": "ULR-01391-1",
+      "source": "ukrainian"
+    }
+  ]
+}

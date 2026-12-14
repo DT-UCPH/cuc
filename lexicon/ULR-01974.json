@@ -1,0 +1,62 @@
+{
+  "homonym": "III",
+  "id": "ULR-01974",
+  "language": "ugaritic",
+  "lemma": "kṯr",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kotharu, Gott des Handwerks, erstes Element von kṯr-w-ḫss",
+        "en": "Kotharu, god of craft, first element of kṯr-w-ḫss",
+        "he": "כותֻ, אל האומנות, רכיב ראשון ב־kṯr-w-ḫss",
+        "ru": "Котару, бог ремесла, первый элемент kṯr-w-ḫss",
+        "uk": "Котару, бог ремесла, перший елемент kṯr-w-ḫss"
+      },
+      "id": "ULR-01974-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kṯr (III)",
+      "key": "kṯr (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2425",
+      "label": "kṯr (III)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kṯr (III)",
+      "key": "1:|k-w-θ-r|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "kṯr~2",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "kṯr-II",
+      "note": "/kôṯaru/ 'DN, the god Kothar' = DULAT kṯr (III)",
+      "sense": "ULR-01974-1",
+      "source": "huehnergard"
+    }
+  ]
+}

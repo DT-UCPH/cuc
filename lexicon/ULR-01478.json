@@ -1,0 +1,50 @@
+{
+  "id": "ULR-01478",
+  "language": "ugaritic",
+  "lemma": "hnn",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "hier",
+        "en": "here",
+        "he": "כאן",
+        "ru": "здесь",
+        "uk": "тут"
+      },
+      "id": "ULR-01478-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hnn",
+      "key": "hnn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1776",
+      "label": "hnn",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "hnn",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "hnn",
+      "source": "lupt"
+    }
+  ]
+}

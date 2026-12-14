@@ -1,0 +1,70 @@
+{
+  "id": "ULR-00161",
+  "language": "ugaritic",
+  "lemma": "/m-l-k/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "herrschen, regieren",
+        "en": "to reign, rule",
+        "he": "למלוך, לשלוט",
+        "ru": "царствовать, править",
+        "uk": "царювати, правити"
+      },
+      "id": "ULR-00161-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "zum König machen, inthronisieren",
+        "en": "to enthrone, make king",
+        "he": "להמליך",
+        "ru": "возводить на престол",
+        "uk": "зводити на престол"
+      },
+      "id": "ULR-00161-2",
+      "pos": "root",
+      "stem": "Š"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-l-k/",
+      "key": "/m-l-k/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2726",
+      "label": "/m-l-k/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-l-k/",
+      "key": "2:|m-l-k|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√mlk",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mlk-I",
+      "note": "'König sein, regieren; zum König machen' = DULAT /m-l-k/ vb 'to reign, rule; to enthrone' p.543. Cross-lemma: the scorer cannot reach it, LUPT's headword is mlk and DULAT's is the root",
+      "source": "lupt"
+    }
+  ]
+}

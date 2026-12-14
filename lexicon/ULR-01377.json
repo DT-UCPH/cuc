@@ -1,0 +1,62 @@
+{
+  "homonym": "I",
+  "id": "ULR-01377",
+  "language": "ugaritic",
+  "lemma": "gn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Garten, Obstgarten; Friedhof, königliches Pantheon",
+        "en": "garden, orchard; cemetery, royal pantheon",
+        "he": "גן, פרדס; בית קברות, פנתאון מלכותי",
+        "ru": "сад; кладбище, царский пантеон",
+        "uk": "сад; цвинтар, царський пантеон"
+      },
+      "id": "ULR-01377-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gn (I)",
+      "key": "gn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1578",
+      "label": "gn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gn (I)",
+      "key": "1:|g-n-n| (2)#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%82%F0%90%8E%90#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gn",
+      "note": "'Garten, kultiviertes Land' = DULAT gn (I)",
+      "sense": "ULR-01377-1",
+      "source": "lupt"
+    }
+  ]
+}

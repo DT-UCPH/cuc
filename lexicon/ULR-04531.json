@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-04531",
+  "language": "ugaritic",
+  "lemma": "ḫmn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kapelle, kleiner Tempel",
+        "en": "chapel, small temple, cult room",
+        "he": "קפלה, מקדש קטן",
+        "ru": "часовня, малый храм",
+        "uk": "каплиця, малий храм"
+      },
+      "id": "ULR-04531-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫmn (I)",
+      "key": "ḫmn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2050",
+      "label": "ḫmn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫmn (I)",
+      "key": "1:|x-y-m|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḫmn",
+      "note": "'Kapelle, Kultraum' = DULAT ḫmn (I) 'chapel, small temple'",
+      "sense": "ULR-04531-1",
+      "source": "lupt"
+    }
+  ]
+}

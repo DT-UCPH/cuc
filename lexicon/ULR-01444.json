@@ -1,0 +1,49 @@
+{
+  "id": "ULR-01444",
+  "language": "ugaritic",
+  "lemma": "hd(d)",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Hadad, Wettergott und alternativer Name Baals",
+        "en": "Hadad, storm god and alternative name of Baal",
+        "he": "הדד, אל הסערה ושם חלופי לבעל",
+        "ru": "Хадад, бог грозы и другое имя Баала",
+        "uk": "Хадад, бог грози й інше ім'я Баала"
+      },
+      "id": "ULR-01444-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hd(d)",
+      "key": "hd(d)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1735",
+      "label": "hd(d)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "1:|h-d-d|#3",
+      "source": "glos"
+    }
+  ],
+  "variants": [
+    "ULR-05060"
+  ]
+}

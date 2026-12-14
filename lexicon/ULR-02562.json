@@ -1,0 +1,103 @@
+{
+  "homonym": "I",
+  "id": "ULR-02562",
+  "language": "ugaritic",
+  "lemma": "npš",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Kehle, Rachen",
+        "en": "throat, gullet",
+        "he": "גרון, לוע",
+        "ru": "горло, глотка",
+        "uk": "горло, горлянка"
+      },
+      "id": "ULR-02562-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Appetit, Gier",
+        "en": "appetite, desire",
+        "he": "תיאבון, תשוקה",
+        "ru": "аппетит, желание",
+        "uk": "апетит, бажання"
+      },
+      "id": "ULR-02562-2",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Atem, Kraft; Seele, Leben; Person",
+        "en": "breath, vigour; soul, life; person",
+        "he": "נשימה, און; נפש, חיים; אדם",
+        "ru": "дыхание, сила; душа, жизнь; человек",
+        "uk": "подих, сила; душа, життя; особа"
+      },
+      "id": "ULR-02562-3",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states npš (I)",
+      "key": "npš (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3145",
+      "label": "npš (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states npš (I)",
+      "key": "2:|n-p-S|#5",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "npš",
+      "note": "'soul, person, self; throat; life; desire' covers DULAT npš (I) senses 1-3",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "npš-I",
+      "note": "'Kehle, Gier, Seele, Leben, Person(en)' covers the same three senses",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "npš",
+      "note": "'горло; жага; життєві сили' = DULAT npš (I) senses 1, 2, 3",
+      "source": "ukrainian"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%90%F0%90%8E%94%F0%90%8E%8C#Noun",
+      "note": "'throat; breath; spirit; soul' covers senses 1 and 3",
+      "source": "wiktionary"
+    }
+  ]
+}

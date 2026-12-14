@@ -1,0 +1,45 @@
+{
+  "homonym": "I",
+  "id": "ULR-01036",
+  "language": "ugaritic",
+  "lemma": "bỉrt",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Beirut",
+        "en": "Beirut",
+        "he": "ביירות",
+        "ru": "Бейрут",
+        "uk": "Бейрут"
+      },
+      "id": "ULR-01036-1",
+      "pos": "toponym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bỉrt (I)",
+      "key": "birt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1115",
+      "label": "bỉrt (I)",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "bỉrt",
+      "note": "'Beirut' = the town name bỉrt (I), not the personal name",
+      "sense": "ULR-01036-1",
+      "source": "huehnergard"
+    }
+  ]
+}

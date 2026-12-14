@@ -1,0 +1,47 @@
+{
+  "homonym": "II",
+  "id": "ULR-02095",
+  "language": "ugaritic",
+  "lemma": "mdl",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "vielleicht ein Meteor, Donnerkeil",
+        "en": "perhaps a meteor, thunderbolt",
+        "he": "אולי מטאור, ברק",
+        "ru": "возможно, метеор, громовая стрела",
+        "uk": "можливо, метеор, громова стріла"
+      },
+      "id": "ULR-02095-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mdl (II)",
+      "key": "mdl (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2617",
+      "label": "mdl (II)",
+      "source": "dulat"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "mdl-III",
+      "note": "Donnerkeil = lightning.",
+      "source": "lupt"
+    }
+  ]
+}

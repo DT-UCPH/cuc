@@ -1,0 +1,55 @@
+{
+  "homonym": "II",
+  "id": "ULR-01511",
+  "language": "ugaritic",
+  "lemma": "ỉb",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Knospe, Trieb, Blüte; Frucht",
+        "en": "bud, shoot, flower; fruit",
+        "he": "ניצן, נבט, פרח; פרי",
+        "ru": "росток, побег, цветок; плод",
+        "uk": "паросток, пагін, квітка; плід"
+      },
+      "id": "ULR-01511-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉb (II)",
+      "key": "ib (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "6",
+      "label": "ỉb (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉb (II)",
+      "key": "1:|ʕ-n-b|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ib-II",
+      "note": "'Spross, Trieb, Stengel' = DULAT ỉb (II) 'bud, flower'",
+      "sense": "ULR-01511-1",
+      "source": "lupt"
+    }
+  ]
+}

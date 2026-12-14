@@ -1,0 +1,112 @@
+{
+  "homonym": "I",
+  "id": "ULR-03934",
+  "language": "ugaritic",
+  "lemma": "šmn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Öl",
+        "en": "oil",
+        "he": "שמן",
+        "ru": "масло, елей",
+        "uk": "олія, єлей"
+      },
+      "id": "ULR-03934-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Fett, Butter",
+        "en": "fat, butter",
+        "he": "חֵלב, חמאה",
+        "ru": "жир, масло",
+        "uk": "жир, масло"
+      },
+      "id": "ULR-03934-2",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "ein Aromabaum, vielleicht Kiefer",
+        "en": "an aromatic tree, possibly pine",
+        "he": "עץ ריחני, אולי אורן",
+        "ru": "ароматное дерево, возможно сосна",
+        "uk": "ароматне дерево, можливо сосна"
+      },
+      "id": "ULR-03934-3",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šmn (I)",
+      "key": "šmn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4079",
+      "label": "šmn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šmn (I)",
+      "key": "2:|s1-m-n|#6",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šmn-I",
+      "note": "'Öl, (tierisches) Fett' covers DULAT's senses 1 and 2, so it maps to the lexeme",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šmn",
+      "note": "'олія, лій' covers oil and fat, DULAT's senses 1 and 2",
+      "source": "ukrainian"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8C%F0%90%8E%8E%F0%90%8E%90#Noun",
+      "note": "'fat, oil' covers senses 1 and 2",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šmn",
+      "note": "'oil'",
+      "sense": "ULR-03934-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šmn-II",
+      "note": "'eine Baumart' = DULAT šmn (I) sense 3, 'An aromatic plant (pine (?))' — not a separate word",
+      "sense": "ULR-03934-3",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "ULR-01212",
+  "language": "ugaritic",
+  "lemma": "dbḥ",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Opfer, Opfermahl",
+        "en": "sacrifice, sacrificial banquet",
+        "he": "זבח, סעודת זבח",
+        "ru": "жертва, жертвенная трапеза",
+        "uk": "жертва, жертовна трапеза"
+      },
+      "id": "ULR-01212-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Opfergabe",
+        "en": "offering",
+        "he": "מנחה, קורבן",
+        "ru": "приношение",
+        "uk": "приношення"
+      },
+      "id": "ULR-01212-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dbḥ",
+      "key": "dbḥ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1351",
+      "label": "dbḥ",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dbḥ",
+      "key": "1:|ð-b-ħ|#4",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "dbḥ-II",
+      "note": "'Schlachtopfer, Mahl' = the sacrifice/sacrificial-banquet sense of the noun dbḥ",
+      "sense": "ULR-01212-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%84%F0%90%8E%81%F0%90%8E%88#Noun",
+      "note": "live raw noun section defines 'sacrifice'",
+      "sense": "ULR-01212-1",
+      "source": "wiktionary"
+    }
+  ]
+}

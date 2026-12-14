@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-02933",
+  "language": "ugaritic",
+  "lemma": "qš",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Krug, Kanne, Schale",
+        "en": "tankard, jug, bowl",
+        "he": "ספל, כד, קערה",
+        "ru": "кружка, кувшин, чаша",
+        "uk": "кухоль, глек, чаша"
+      },
+      "id": "ULR-02933-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qš (I)",
+      "key": "qš (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3562",
+      "label": "qš (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qš (I)",
+      "key": "1:|ḳ-s2-w|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "qš",
+      "note": "'Kanne, Schale' = DULAT qš (I) 'tankard', not qš (II) 'harsh, severe'",
+      "sense": "ULR-02933-1",
+      "source": "lupt"
+    }
+  ]
+}

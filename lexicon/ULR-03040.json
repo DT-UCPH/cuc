@@ -1,0 +1,55 @@
+{
+  "homonym": "II",
+  "id": "ULR-03040",
+  "language": "ugaritic",
+  "lemma": "rḥ",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Duft, Geruch, Parfüm",
+        "en": "aroma, scent, perfume",
+        "he": "ניחוח, ריח, בושם",
+        "ru": "аромат, запах, благовоние",
+        "uk": "аромат, запах, пахощі"
+      },
+      "id": "ULR-03040-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rḥ (II)",
+      "key": "rḥ (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3631",
+      "label": "rḥ (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rḥ (II)",
+      "key": "2:|r-w-ħ|#5",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "rḥ-II",
+      "note": "'Geruch, Duft, Parfüm' = DULAT rḥ (II) 'aroma, perfume'",
+      "sense": "ULR-03040-1",
+      "source": "lupt"
+    }
+  ]
+}

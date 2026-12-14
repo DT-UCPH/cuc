@@ -1,0 +1,70 @@
+{
+  "homonym": "I",
+  "id": "ULR-04316",
+  "language": "ugaritic",
+  "lemma": "ḏmr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Wächter, Krieger, Soldat",
+        "en": "guardian, warrior, soldier",
+        "he": "שומר, לוחם, חייל",
+        "ru": "страж, воин",
+        "uk": "страж, воїн"
+      },
+      "id": "ULR-04316-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḏmr (I)",
+      "key": "ḏmr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1477",
+      "label": "ḏmr (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḏmr (I)",
+      "key": "1:|ð-m-r| (1)#8",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ḏmr-III",
+      "note": "Soldat(en) = guardian, warrior.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḏmr",
+      "note": "'soldier' = DULAT ḏmr (I) 'guardian, warrior'",
+      "sense": "ULR-04316-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḏmr",
+      "note": "'воїн' = warrior",
+      "sense": "ULR-04316-1",
+      "source": "ukrainian"
+    }
+  ]
+}

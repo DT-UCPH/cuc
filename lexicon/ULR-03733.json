@@ -1,0 +1,69 @@
+{
+  "homonym": "I",
+  "id": "ULR-03733",
+  "language": "ugaritic",
+  "lemma": "yṣr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Töpfer, Keramiker",
+        "en": "potter, ceramist",
+        "he": "קדר, יוצר",
+        "ru": "гончар, керамист",
+        "uk": "гончар, кераміст"
+      },
+      "id": "ULR-03733-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yṣr (I)",
+      "key": "yṣr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4901",
+      "label": "yṣr (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yṣr (I)",
+      "key": "2:|w-ṣ-r|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "yṣr",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8A%F0%90%8E%95%F0%90%8E%97#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "yṣr",
+      "note": "'Töpfer' = DULAT yṣr (I) 'potter'",
+      "sense": "ULR-03733-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "homonym": "III",
+  "id": "ULR-04092",
+  "language": "ugaritic",
+  "lemma": "ʕd",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Thron, Thronsaal",
+        "en": "throne, throne-room",
+        "he": "כיסא מלכות, אולם כס",
+        "ru": "трон, тронный зал",
+        "uk": "трон, тронна зала"
+      },
+      "id": "ULR-04092-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕd (III)",
+      "key": "ʕd (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "860",
+      "label": "ʕd (III)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕd (III)",
+      "key": "1:|ʕ-w-d| (1)#5",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ˁd-II",
+      "note": "Thronraum, -saal = throne, throne-room.",
+      "source": "lupt"
+    }
+  ]
+}

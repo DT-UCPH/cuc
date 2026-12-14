@@ -1,0 +1,52 @@
+{
+  "homonym": "I",
+  "id": "ULR-01996",
+  "language": "ugaritic",
+  "lemma": "lbnn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Libanon, der Weiße Berg",
+        "en": "Lebanon, the White Mountain",
+        "he": "לבנון, ההר הלבן",
+        "ru": "Ливан, Белая гора",
+        "uk": "Ліван, Біла гора"
+      },
+      "id": "ULR-01996-1",
+      "pos": "toponym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lbnn (I)",
+      "key": "lbnn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2470",
+      "label": "lbnn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8D%F0%90%8E%81%F0%90%8E%90%F0%90%8E%90#Proper noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "lbnn",
+      "note": "'Libanon(gebirge)' = DULAT lbnn (I) 'Lebanon'",
+      "sense": "ULR-01996-1",
+      "source": "lupt"
+    }
+  ]
+}

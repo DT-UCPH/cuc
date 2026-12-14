@@ -1,0 +1,52 @@
+{
+  "id": "ULR-00478",
+  "language": "ugaritic",
+  "lemma": "/ʕ-q-b/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "verdrängen, auf dem Fuße folgen",
+        "en": "to supplant, be at the heel of",
+        "he": "לעקוב, ללכת בעקב",
+        "ru": "вытеснять, идти по пятам",
+        "uk": "витісняти, іти по п'ятах"
+      },
+      "id": "ULR-00478-1",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-q-b/",
+      "key": "/ʕ-q-b/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1002",
+      "label": "/ʕ-q-b/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-q-b/",
+      "key": "1:|ʕ-ḳ-b|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mˁqb",
+      "note": "CROSS-LEMMA: 'siehe (Wurzel) ˁqb D-Stamm' points at the root = DULAT /ʕ-q-b/",
+      "sense": "ULR-00478-1",
+      "source": "lupt"
+    }
+  ]
+}

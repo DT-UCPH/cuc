@@ -1,0 +1,48 @@
+{
+  "homonym": "II",
+  "id": "ULR-04440",
+  "language": "ugaritic",
+  "lemma": "ḥy",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Leben (Variante von ḥym)",
+        "en": "life (variant of ḥym)",
+        "he": "חיים (וריאנט של ḥym)",
+        "ru": "жизнь (вариант ḥym)",
+        "uk": "життя (варіант ḥym)"
+      },
+      "id": "ULR-04440-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥy (II)",
+      "key": "ḥy (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1957",
+      "label": "ḥy (II)",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥy-I",
+      "note": "'Leben' = DULAT ḥy (II), which is a cross-reference to ḥym 'life' — not ḥy (I), the adjective 'alive'",
+      "sense": "ULR-04440-1",
+      "source": "lupt"
+    }
+  ]
+}

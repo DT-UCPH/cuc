@@ -1,0 +1,62 @@
+{
+  "homonym": "II",
+  "id": "ULR-02428",
+  "language": "ugaritic",
+  "lemma": "mḫr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Zöllner; Kaufmann, Käufer",
+        "en": "tax collector; merchant, buyer",
+        "he": "גובה מס; סוחר",
+        "ru": "сборщик податей; купец",
+        "uk": "збирач податків; купець"
+      },
+      "id": "ULR-02428-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mḫr (II)",
+      "key": "mḫr (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2681",
+      "label": "mḫr (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mḫr (II)",
+      "key": "2:|m-x-r|#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 7.0,
+      "decided": "auto",
+      "evidence": "scored 7.00 vs 5.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8E%F0%90%8E%83%F0%90%8E%97#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mḫr-II",
+      "note": "'ein Beruf, Kaufmann, Zöllner' = DULAT mḫr (II) 'tax collector'",
+      "sense": "ULR-02428-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "homonym": "II",
+  "id": "ULR-01733",
+  "language": "ugaritic",
+  "lemma": "k",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "wahrlich, fürwahr",
+        "en": "truly, indeed",
+        "he": "אכן, אמנם",
+        "ru": "истинно, действительно",
+        "uk": "справді, дійсно"
+      },
+      "id": "ULR-01733-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states k (II)",
+      "key": "k (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2179",
+      "label": "k (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states k (II)",
+      "key": "1:|k| (4)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "k-VI",
+      "note": "SHIFT: 'gewiss! fürwahr!' = DULAT k (II) 'yes, truly'",
+      "source": "lupt"
+    }
+  ]
+}

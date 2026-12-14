@@ -1,0 +1,69 @@
+{
+  "homonym": "I",
+  "id": "ULR-01241",
+  "language": "ugaritic",
+  "lemma": "dlt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Tür, Türflügel",
+        "en": "door, door-leaf",
+        "he": "דלת, כנף דלת",
+        "ru": "дверь, дверная створка",
+        "uk": "двері, дверна стулка"
+      },
+      "id": "ULR-01241-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dlt (I)",
+      "key": "dlt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1392",
+      "label": "dlt (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dlt (I)",
+      "key": "1:|d-l|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "dlt",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 5.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%84%F0%90%8E%8D%F0%90%8E%9A#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dlt",
+      "note": "'Türflügel' = DULAT dlt (I) 'door'",
+      "sense": "ULR-01241-1",
+      "source": "lupt"
+    }
+  ]
+}

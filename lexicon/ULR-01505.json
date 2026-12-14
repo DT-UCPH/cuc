@@ -1,0 +1,52 @@
+{
+  "homonym": "I",
+  "id": "ULR-01505",
+  "language": "ugaritic",
+  "lemma": "ỉ",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "wehe!, oh!; wahrlich, fürwahr",
+        "en": "woe!, oh!; verily, truly!",
+        "he": "אוי!, הו!; אכן, אמנם",
+        "ru": "увы!, о!; воистину!",
+        "uk": "горе!, о!; воістину!"
+      },
+      "id": "ULR-01505-1",
+      "pos": "interjection"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉ (I)",
+      "key": "i (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "0",
+      "label": "ỉ (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉ (I)",
+      "key": "1:|ʔ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "i-II",
+      "note": "'so wahr!, gewiss!' = DULAT ỉ (I) 'verily, true!'",
+      "sense": "ULR-01505-1",
+      "source": "lupt"
+    }
+  ]
+}

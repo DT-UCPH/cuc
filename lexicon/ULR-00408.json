@@ -1,0 +1,45 @@
+{
+  "id": "ULR-00408",
+  "language": "ugaritic",
+  "lemma": "/š-r-g/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "verdrehen, verwickeln; lügen, täuschen",
+        "en": "to twist, tangle; to lie, deceive, delude",
+        "he": "לפתל, לסבך; לשקר, להונות",
+        "ru": "скручивать, запутывать; лгать, обманывать",
+        "uk": "скручувати, заплутувати; брехати, обманювати"
+      },
+      "id": "ULR-00408-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-r-g/",
+      "key": "/š-r-g/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4150",
+      "label": "/š-r-g/",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|s1-r-g|#1",
+      "note": "'to lie, deceive' = the figurative sense of DULAT /š-r-g/ 'twist, entangle; deceive'",
+      "sense": "ULR-00408-1",
+      "source": "glos"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "homonym": "I",
+  "id": "ULR-00663",
+  "language": "ugaritic",
+  "lemma": "ảdm",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Mensch; Menschheit, Leute",
+        "en": "man; mankind, people",
+        "he": "אדם; אנושות, בני אדם",
+        "ru": "человек; человечество, люди",
+        "uk": "людина; людство, люди"
+      },
+      "id": "ULR-00663-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảdm (I)",
+      "key": "adm (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "100",
+      "label": "ảdm (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảdm (I)",
+      "key": "1:|ʔ-d-m| (1)#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 1.00",
+      "key": "adm",
+      "source": "lupt"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 1.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%80%F0%90%8E%84%F0%90%8E%8E#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảdm",
+      "note": "'humanity' = DULAT ảdm (I) 'man, mankind'",
+      "sense": "ULR-00663-1",
+      "source": "huehnergard"
+    }
+  ]
+}

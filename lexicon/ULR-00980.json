@@ -1,0 +1,77 @@
+{
+  "homonym": "I",
+  "id": "ULR-00980",
+  "language": "ugaritic",
+  "lemma": "ảḫ",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Bruder; Gefährte, Kollege; Geliebter",
+        "en": "brother; companion, colleague; lover",
+        "he": "אח; רֵע, עמית; אהוב",
+        "ru": "брат; товарищ, ровня; возлюбленный",
+        "uk": "брат; товариш, рівня; коханий"
+      },
+      "id": "ULR-00980-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảḫ (I)",
+      "key": "aḫ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "212",
+      "label": "ảḫ (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảḫ (I)",
+      "key": "1:|ʔ-x| (1)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ảḫ",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 8.0,
+      "decided": "auto",
+      "evidence": "scored 8.00 vs 5.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%80%F0%90%8E%83#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "aḫ-I",
+      "note": "'Bruder' = DULAT ảḫ (I)",
+      "sense": "ULR-00980-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "aḫ",
+      "note": "'брат' = brother",
+      "sense": "ULR-00980-1",
+      "source": "ukrainian"
+    }
+  ]
+}

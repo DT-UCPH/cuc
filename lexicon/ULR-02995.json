@@ -1,0 +1,55 @@
+{
+  "homonym": "II",
+  "id": "ULR-02995",
+  "language": "ugaritic",
+  "lemma": "rm",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Errichtung, Bau; Höhe",
+        "en": "erection, structure; height",
+        "he": "הקמה, מבנה; גובה",
+        "ru": "возведение, постройка; высота",
+        "uk": "зведення, будова; висота"
+      },
+      "id": "ULR-02995-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rm (II)",
+      "key": "rm (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3656",
+      "label": "rm (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rm (II)",
+      "key": "2:|r-w/y-m|#5",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "rm-I",
+      "note": "'Errichtung, Bau; Höhe' = DULAT rm (II) 'erection, height', not the adjective",
+      "sense": "ULR-02995-1",
+      "source": "lupt"
+    }
+  ]
+}

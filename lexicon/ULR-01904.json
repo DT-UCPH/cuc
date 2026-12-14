@@ -1,0 +1,62 @@
+{
+  "homonym": "I",
+  "id": "ULR-01904",
+  "language": "ugaritic",
+  "lemma": "ksd",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Beruf oder soziale Gruppe, vielleicht Halsketten- oder Textilhersteller",
+        "en": "occupation or social group, perhaps necklace or textile manufacturer",
+        "he": "מקצוע או קבוצה חברתית, אולי יצרני משראות או אריגים",
+        "ru": "профессия или социальная группа, возможно изготовители ожерелий или текстиля",
+        "uk": "фах або соціальна група, можливо виробники намиста чи текстилю"
+      },
+      "id": "ULR-01904-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ksd (I)",
+      "key": "ksd (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2372",
+      "label": "ksd (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ksd (I)",
+      "key": "1:|k-S-d| (2)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8B%F0%90%8E%92%F0%90%8E%84#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ksd",
+      "note": "'eine Berufsbezeichnung im Zusammenhang mit der Herstellung von Textilien' = DULAT ksd (I), an occupation or social group, not the personal name",
+      "sense": "ULR-01904-1",
+      "source": "lupt"
+    }
+  ]
+}

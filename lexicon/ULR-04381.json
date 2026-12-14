@@ -1,0 +1,55 @@
+{
+  "homonym": "II",
+  "id": "ULR-04381",
+  "language": "ugaritic",
+  "lemma": "ḥmt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Weinschlauch",
+        "en": "wineskin",
+        "he": "נאד יין",
+        "ru": "бурдюк",
+        "uk": "бурдюк"
+      },
+      "id": "ULR-04381-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥmt (II)",
+      "key": "ḥmt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1870",
+      "label": "ḥmt (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥmt (II)",
+      "key": "1:|ħ-m-t|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥmt-II",
+      "note": "'(Wein-)Schlauch' = DULAT ḥmt (II) 'wineskin'",
+      "sense": "ULR-04381-1",
+      "source": "lupt"
+    }
+  ]
+}

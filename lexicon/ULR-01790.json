@@ -1,0 +1,54 @@
+{
+  "id": "ULR-01790",
+  "language": "ugaritic",
+  "lemma": "kknt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Topf, Krug; gurkenförmige Flasche",
+        "en": "pot, jar, pitcher; cucumber-shaped flask",
+        "he": "סיר, כד; בקבוק דמוי מלפפון",
+        "ru": "горшок, кувшин; фляга в форме огурца",
+        "uk": "горщик, глек; фляга у формі огірка"
+      },
+      "id": "ULR-01790-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kknt",
+      "key": "kknt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2246",
+      "label": "kknt",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "kknt",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "1:|k-k-n|#2",
+      "note": "'cucumber(-shaped flask)' is a shape-specific interpretation of the sole kknt vessel, also 'pot, jar, pitcher' in DULAT/LUPT",
+      "sense": "ULR-01790-1",
+      "source": "glos"
+    }
+  ]
+}

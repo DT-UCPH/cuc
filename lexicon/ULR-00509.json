@@ -1,0 +1,52 @@
+{
+  "id": "ULR-00509",
+  "language": "ugaritic",
+  "lemma": "/ḥ-n-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "gnädig sein, sich erbarmen",
+        "en": "to be gracious, merciful",
+        "he": "לחון, לרחם",
+        "ru": "быть милостивым",
+        "uk": "бути милостивим"
+      },
+      "id": "ULR-00509-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-n-n/",
+      "key": "/ḥ-n-n/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1877",
+      "label": "/ḥ-n-n/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-n-n/",
+      "key": "1:|ħ-n-n|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥnn",
+      "note": "CROSS-LEMMA: 'gnädig, barmherzig sein' is the VERB = DULAT /ḥ-n-n/, not the noun ḥnn (I)",
+      "sense": "ULR-00509-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-02248",
+  "language": "ugaritic",
+  "lemma": "mr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Myrrhe",
+        "en": "myrrh",
+        "he": "מור",
+        "ru": "мирра",
+        "uk": "мирра"
+      },
+      "id": "ULR-02248-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mr (I)",
+      "key": "mr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2804",
+      "label": "mr (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mr (I)",
+      "key": "2:|m-r(-r)| (2)#5",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mr-I",
+      "note": "'Myrrhe' = DULAT mr (I) 'myrrh'",
+      "sense": "ULR-02248-1",
+      "source": "lupt"
+    }
+  ]
+}

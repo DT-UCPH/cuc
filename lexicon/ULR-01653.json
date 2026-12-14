@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-01653",
+  "language": "ugaritic",
+  "lemma": "ỉrn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Welpe, junger Hund",
+        "en": "puppy, young dog",
+        "he": "גור כלבים, כלב צעיר",
+        "ru": "щенок, молодая собака",
+        "uk": "цуценя, молодий собака"
+      },
+      "id": "ULR-01653-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉrn (I)",
+      "key": "irn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "582",
+      "label": "ỉrn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉrn (I)",
+      "key": "1:|ʔ-n/r-r/n|#5",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "irn",
+      "note": "'(junger) Hund' = DULAT ỉrn (I) 'puppy', not the personal name",
+      "sense": "ULR-01653-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "homonym": "I",
+  "id": "ULR-00722",
+  "language": "ugaritic",
+  "lemma": "ảl",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "nicht (prohibitiv)",
+        "en": "no, not (prohibitive)",
+        "he": "אל, לא (איסור)",
+        "ru": "не, нет (запретительная)",
+        "uk": "не, ні (заборонна)"
+      },
+      "id": "ULR-00722-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảl (I)",
+      "key": "al (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "260",
+      "label": "ảl (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảl (I)",
+      "key": "1:|ʔ-l| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảl-I",
+      "note": "CORRECTION of an auto-link to ULR-00725 (ảl (IV), a proper name): adv. 'not' is DULAT ảl (I)",
+      "sense": "ULR-00722-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "al-I",
+      "note": "'nicht' = DULAT ảl (I)",
+      "sense": "ULR-00722-1",
+      "source": "lupt"
+    }
+  ]
+}

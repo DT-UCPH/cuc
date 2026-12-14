@@ -1,0 +1,62 @@
+{
+  "homonym": "II",
+  "id": "ULR-03302",
+  "language": "ugaritic",
+  "lemma": "tr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Turteltaube",
+        "en": "turtledove",
+        "he": "תור",
+        "ru": "горлица",
+        "uk": "горлиця"
+      },
+      "id": "ULR-03302-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tr (II)",
+      "key": "tr (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4345",
+      "label": "tr (II)",
+      "source": "dulat"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "tr-I",
+      "note": "Turteltaube = turtledove.",
+      "source": "lupt"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 5.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%9A%F0%90%8E%97#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "2:|t-r(-r)| (3)#1",
+      "note": "'turtle dove' = DULAT tr (II) 'turtledove'",
+      "sense": "ULR-03302-1",
+      "source": "glos"
+    }
+  ]
+}

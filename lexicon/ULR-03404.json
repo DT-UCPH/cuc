@@ -1,0 +1,55 @@
+{
+  "homonym": "II",
+  "id": "ULR-03404",
+  "language": "ugaritic",
+  "lemma": "ủdn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Herrschaftssitz, Stammsitz; Macht",
+        "en": "place of dominion, ancestral seat; power",
+        "he": "מקום שלטון, מושב אבות; כוח",
+        "ru": "место власти, родовое гнездо",
+        "uk": "місце влади, родове гніздо"
+      },
+      "id": "ULR-03404-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ủdn (II)",
+      "key": "udn (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "111",
+      "label": "ủdn (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ủdn (II)",
+      "key": "1:|ʔ-d|#8",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "udn-II",
+      "note": "'Nest, Lager; Sockel, Stammsitz' = DULAT ủdn (II) '(place of) dominion'",
+      "sense": "ULR-03404-1",
+      "source": "lupt"
+    }
+  ]
+}

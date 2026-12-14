@@ -1,0 +1,58 @@
+{
+  "id": "ULR-00160",
+  "language": "ugaritic",
+  "lemma": "/m-k-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "verkauft werden",
+        "en": "to be sold",
+        "he": "להימכר",
+        "ru": "быть проданным",
+        "uk": "бути проданим"
+      },
+      "id": "ULR-00160-1",
+      "pos": "root",
+      "stem": "N"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-k-r/",
+      "key": "/m-k-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2699",
+      "label": "/m-k-r/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-k-r|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√mkr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "mkr-I",
+      "note": "the N/Gp/Dp verbal entry 'verkauft werden' belongs to /m-k-r/, not the merchant noun selected by spelling alone",
+      "source": "lupt"
+    }
+  ]
+}

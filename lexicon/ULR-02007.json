@@ -1,0 +1,62 @@
+{
+  "homonym": "I",
+  "id": "ULR-02007",
+  "language": "ugaritic",
+  "lemma": "lg",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Log, ein kleines Flüssigkeitsmaß; Krug",
+        "en": "log, a small liquid measure; jar",
+        "he": "לוג, מידת נוזלים קטנה; כד",
+        "ru": "лог, малая мера жидкости; кувшин",
+        "uk": "лог, мала міра рідини; глек"
+      },
+      "id": "ULR-02007-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lg (I)",
+      "key": "lg (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2481",
+      "label": "lg (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lg (I)",
+      "key": "2:|l-g-g|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8D%F0%90%8E%82#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "lg",
+      "note": "'ein kleines Flüssigkeitsmaß, Log' = DULAT lg (I)",
+      "sense": "ULR-02007-1",
+      "source": "lupt"
+    }
+  ]
+}

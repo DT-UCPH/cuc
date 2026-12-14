@@ -1,0 +1,54 @@
+{
+  "homonym": "I",
+  "id": "ULR-03140",
+  "language": "ugaritic",
+  "lemma": "spr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schreiber",
+        "en": "scribe",
+        "he": "סופר",
+        "ru": "писец",
+        "uk": "писар"
+      },
+      "id": "ULR-03140-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states spr (I)",
+      "key": "spr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3805",
+      "label": "spr (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "2:|S-p-r| (1)#6",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "spr-IV",
+      "note": "Schreiber = scribe.",
+      "source": "lupt"
+    }
+  ]
+}

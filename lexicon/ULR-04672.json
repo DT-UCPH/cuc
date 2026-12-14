@@ -1,0 +1,63 @@
+{
+  "homonym": "I",
+  "id": "ULR-04672",
+  "language": "ugaritic",
+  "lemma": "ṣỉn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Kleinvieh, Schaf- und Ziegenherde",
+        "en": "flock of sheep and goats, small cattle",
+        "he": "צאן, בקר דק",
+        "ru": "отара, мелкий скот",
+        "uk": "отара, дрібна худоба"
+      },
+      "id": "ULR-04672-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṣỉn (I)",
+      "key": "ṣin (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3848",
+      "label": "ṣỉn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṣỉn (I)",
+      "key": "2:|ṣ́-ʔ-n|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṣỉn",
+      "note": "'flock, sheep, sheep and goats' (confirming the auto-link)",
+      "sense": "ULR-04672-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṣin",
+      "note": "'Kleinvieh(herde)' = DULAT ṣỉn (I)",
+      "sense": "ULR-04672-1",
+      "source": "lupt"
+    }
+  ]
+}

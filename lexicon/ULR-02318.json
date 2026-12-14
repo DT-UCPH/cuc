@@ -1,0 +1,60 @@
+{
+  "homonym": "I",
+  "id": "ULR-02318",
+  "language": "ugaritic",
+  "lemma": "mtn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Hüften, Lenden; Rückensehnen",
+        "en": "loins, hips; tendons of the lower back",
+        "he": "מותניים, חלציים; גידי הגב",
+        "ru": "бёдра, поясница; сухожилия",
+        "uk": "стегна, поперек; сухожилля"
+      },
+      "id": "ULR-02318-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mtn (I)",
+      "key": "mtn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2949",
+      "label": "mtn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mtn (I)",
+      "key": "2:|m-t-n| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mtn-I",
+      "note": "'Hüfte, Lende, Sehnen' = DULAT mtn (I) 'tendon, loin'",
+      "sense": "ULR-02318-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8E%F0%90%8E%9A%F0%90%8E%90#Noun",
+      "note": "'loin' (confirming the auto-link)",
+      "sense": "ULR-02318-1",
+      "source": "wiktionary"
+    }
+  ]
+}

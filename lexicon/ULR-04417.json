@@ -1,0 +1,63 @@
+{
+  "homonym": "I",
+  "id": "ULR-04417",
+  "language": "ugaritic",
+  "lemma": "ḥrṣ",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ersatzstück, als Reserve gehalten",
+        "en": "spare item, one held in reserve",
+        "he": "פריט חלופי, שמור ברזרבה",
+        "ru": "запасной экземпляр",
+        "uk": "запасний примірник"
+      },
+      "id": "ULR-04417-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥrṣ (I)",
+      "key": "ḥrṣ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1902",
+      "label": "ḥrṣ (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥrṣ (I)",
+      "key": "1:|ħ-r-S|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥrṣ",
+      "note": "'spare, reserve piece' (confirming the auto-link)",
+      "sense": "ULR-04417-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥrṣ-I",
+      "note": "'(ein zusätzliches Exemplar als) Reserve' = DULAT ḥrṣ (I)",
+      "sense": "ULR-04417-1",
+      "source": "lupt"
+    }
+  ]
+}

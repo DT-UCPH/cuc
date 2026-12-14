@@ -1,0 +1,74 @@
+{
+  "id": "ULR-01906",
+  "language": "ugaritic",
+  "lemma": "ksl",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Rücken, Schulter oder Lende",
+        "en": "back, shoulder or loin",
+        "he": "גב, כתף או חלציים",
+        "ru": "спина, плечо или поясница",
+        "uk": "спина, плече або поперек"
+      },
+      "id": "ULR-01906-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Sehne; Bogensehne (Deutung von LUPT)",
+        "en": "tendon; bowstring (LUPT interpretation)",
+        "he": "גיד; מיתר קשת (לפי LUPT)",
+        "ru": "сухожилие; тетива (толкование LUPT)",
+        "uk": "сухожилля; тятива (тлумачення LUPT)"
+      },
+      "id": "ULR-01906-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ksl",
+      "key": "ksl",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2374",
+      "label": "ksl",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|k-s-ħ|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ksl",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ksl",
+      "source": "ukrainian"
+    }
+  ]
+}

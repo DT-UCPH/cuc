@@ -1,0 +1,52 @@
+{
+  "id": "ULR-00543",
+  "language": "ugaritic",
+  "lemma": "/ḫ-t-ʔ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "zerdrücken, zermahlen; zermalmt, vernichtet werden",
+        "en": "to crush, grind up; to be crushed, annihilated",
+        "he": "לרסק, לטחון; להימחץ, להישמד",
+        "ru": "дробить, размалывать; быть сокрушённым, уничтоженным",
+        "uk": "дробити, розмелювати; бути розтрощеним, знищеним"
+      },
+      "id": "ULR-00543-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-t-ʔ/",
+      "key": "/ḫ-t-ʔ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2146",
+      "label": "/ḫ-t-ʔ/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ḫtʾ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "1:|x-t-ʔ|#1",
+      "note": "'to crush, grind up' = DULAT /ḫ-t-ʔ/ 'be ground up, crushed, annihilated'",
+      "sense": "ULR-00543-1",
+      "source": "glos"
+    }
+  ]
+}

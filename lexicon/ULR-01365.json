@@ -1,0 +1,48 @@
+{
+  "homonym": "I",
+  "id": "ULR-01365",
+  "language": "ugaritic",
+  "lemma": "gmn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Totenopfer",
+        "en": "funeral offering",
+        "he": "מנחת מתים",
+        "ru": "заупокойное приношение",
+        "uk": "заупокійне приношення"
+      },
+      "id": "ULR-01365-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gmn (I)",
+      "key": "gmn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1567",
+      "label": "gmn (I)",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gmn",
+      "note": "'eine Art Totenopfer' = DULAT gmn (I) 'funeral offering'",
+      "sense": "ULR-01365-1",
+      "source": "lupt"
+    }
+  ]
+}

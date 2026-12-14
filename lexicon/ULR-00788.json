@@ -1,0 +1,59 @@
+{
+  "homonym": "II",
+  "id": "ULR-00788",
+  "language": "ugaritic",
+  "lemma": "ản",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "wo, wohin",
+        "en": "where, whither, anywhere",
+        "he": "היכן, לאן",
+        "ru": "где, куда",
+        "uk": "де, куди"
+      },
+      "id": "ULR-00788-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ản (II)",
+      "key": "an (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "432",
+      "label": "ản (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ản (II)",
+      "key": "1:|ʔ-y-y| (1)#11",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "an-III",
+      "note": "wo? = wherever/anywhere.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ản-II",
+      "note": "adv. 'whither?' = DULAT ản (II) (confirming the auto-link)",
+      "sense": "ULR-00788-1",
+      "source": "huehnergard"
+    }
+  ]
+}

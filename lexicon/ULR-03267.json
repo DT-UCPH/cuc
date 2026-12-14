@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-03267",
+  "language": "ugaritic",
+  "lemma": "tmn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Rahmen, Gestalt, Form",
+        "en": "frame, shape, form",
+        "he": "מסגרת, צורה, תבנית",
+        "ru": "каркас, облик, форма",
+        "uk": "каркас, обрис, форма"
+      },
+      "id": "ULR-03267-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tmn (I)",
+      "key": "tmn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4309",
+      "label": "tmn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tmn (I)",
+      "key": "2:|m-w/y-n| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "tmn",
+      "note": "'Gestalt' = DULAT tmn (I) 'frame, form', not the personal name",
+      "sense": "ULR-03267-1",
+      "source": "lupt"
+    }
+  ]
+}

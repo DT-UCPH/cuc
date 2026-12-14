@@ -1,0 +1,45 @@
+{
+  "id": "ULR-00229",
+  "language": "ugaritic",
+  "lemma": "/n-ḥ-t/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "herunternehmen, nach etwas greifen, an sich nehmen",
+        "en": "to take down, reach for, take for oneself",
+        "he": "להוריד, להושיט יד אל, לקחת לעצמו",
+        "ru": "снимать, тянуться за чем-либо, брать себе",
+        "uk": "знімати, тягнутися по щось, брати собі"
+      },
+      "id": "ULR-00229-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-ḥ-t/",
+      "key": "/n-ḥ-t/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3095",
+      "label": "/n-ḥ-t/",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|n-ħ-t|#1",
+      "note": "'to take down' = the sole /n-ḥ-t/ root; `/n-ḥt/` in the target field omits only a separator",
+      "sense": "ULR-00229-1",
+      "source": "glos"
+    }
+  ]
+}

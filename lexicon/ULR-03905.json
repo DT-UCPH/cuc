@@ -1,0 +1,51 @@
+{
+  "homonym": "II",
+  "id": "ULR-03905",
+  "language": "ugaritic",
+  "lemma": "šlm",
+  "pos": "noun",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Heilsopfer, Gemeinschaftsopfer",
+        "en": "peace-offering, communion sacrifice",
+        "he": "זבח שלמים",
+        "ru": "мирная жертва",
+        "uk": "мирна жертва"
+      },
+      "id": "ULR-03905-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šlm (II)",
+      "key": "šlm (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4041",
+      "label": "šlm (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šlm (II)",
+      "key": "2:|s1-l-m|#8",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šlm-II",
+      "note": "'ein Opferbegriff' = DULAT šlm (II) 'communion victim / peace-offering'",
+      "source": "lupt"
+    }
+  ]
+}

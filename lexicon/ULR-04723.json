@@ -1,0 +1,69 @@
+{
+  "homonym": "I",
+  "id": "ULR-04723",
+  "language": "ugaritic",
+  "lemma": "ṣʕ",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Teller, weite Schale",
+        "en": "plate, wide bowl, platter",
+        "he": "צלחת, קערה רחבה",
+        "ru": "блюдо, чаша",
+        "uk": "полумисок, чаша"
+      },
+      "id": "ULR-04723-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṣʕ (I)",
+      "key": "ṣʕ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3851",
+      "label": "ṣʕ (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "2:|ṣ-w-ʕ|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "ṣʕ",
+      "source": "ukrainian"
+    },
+    {
+      "confidence": 7.0,
+      "decided": "auto",
+      "evidence": "scored 7.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%95%F0%90%8E%93#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṣˁ",
+      "note": "'Schale' = DULAT ṣʕ (I) 'plate, bowl'",
+      "sense": "ULR-04723-1",
+      "source": "lupt"
+    }
+  ]
+}

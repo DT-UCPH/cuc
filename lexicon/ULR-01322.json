@@ -1,0 +1,69 @@
+{
+  "homonym": "I",
+  "id": "ULR-01322",
+  "language": "ugaritic",
+  "lemma": "gd",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Koriander",
+        "en": "coriander",
+        "he": "כוסבר",
+        "ru": "кориандр",
+        "uk": "коріандр"
+      },
+      "id": "ULR-01322-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gd (I)",
+      "key": "gd (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1516",
+      "label": "gd (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gd (I)",
+      "key": "1:|g-d(-d)| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "gd-II",
+      "note": "Koriander = coriander.",
+      "source": "lupt"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 5.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%82%F0%90%8E%84#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gd",
+      "note": "'коріандр' = coriander",
+      "sense": "ULR-01322-1",
+      "source": "ukrainian"
+    }
+  ]
+}

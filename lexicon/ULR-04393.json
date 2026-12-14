@@ -1,0 +1,61 @@
+{
+  "homonym": "I",
+  "id": "ULR-04393",
+  "language": "ugaritic",
+  "lemma": "ḥpn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "hohle Hand, Handvoll",
+        "en": "cupped hand, handful",
+        "he": "חופן, מלוא כף יד",
+        "ru": "пригоршня, горсть",
+        "uk": "пригорща, жменя"
+      },
+      "id": "ULR-04393-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥpn (I)",
+      "key": "ḥpn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1881",
+      "label": "ḥpn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥpn (I)",
+      "key": "1:|ħ-p-n|#1",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ḥpn-II",
+      "note": "hohle Hand, Handvoll = hollow hand, handful.",
+      "source": "lupt"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 5.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%88%F0%90%8E%94%F0%90%8E%90#Noun",
+      "source": "wiktionary"
+    }
+  ]
+}

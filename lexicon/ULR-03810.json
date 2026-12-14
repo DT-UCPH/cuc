@@ -1,0 +1,79 @@
+{
+  "homonym": "I",
+  "id": "ULR-03810",
+  "language": "ugaritic",
+  "lemma": "ġr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Berg, Bergland",
+        "en": "mountain, hill country",
+        "he": "הר, אזור הררי",
+        "ru": "гора, нагорье",
+        "uk": "гора, нагір'я"
+      },
+      "id": "ULR-03810-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġr (I)",
+      "key": "ġr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1691",
+      "label": "ġr (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġr (I)",
+      "key": "2:|θ̣-w-r|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ġr",
+      "note": "'mountain' (confirming the auto-link)",
+      "sense": "ULR-03810-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ġr-I",
+      "note": "'Berg' = mountain",
+      "sense": "ULR-03810-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ġr",
+      "note": "'гора' = mountain",
+      "sense": "ULR-03810-1",
+      "source": "ukrainian"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%99%F0%90%8E%97#Noun",
+      "note": "'mountain'",
+      "sense": "ULR-03810-1",
+      "source": "wiktionary"
+    }
+  ]
+}

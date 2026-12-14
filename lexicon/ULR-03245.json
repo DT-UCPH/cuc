@@ -1,0 +1,69 @@
+{
+  "homonym": "II",
+  "id": "ULR-03245",
+  "language": "ugaritic",
+  "lemma": "tl",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Halterung oder Gurt für eine Waffe",
+        "en": "holder or strap for supporting a weapon",
+        "he": "מתקן או רצועה לנשיאת נשק",
+        "ru": "держатель или ремень для оружия",
+        "uk": "тримач або ремінь для зброї"
+      },
+      "id": "ULR-03245-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Waffe",
+        "en": "weapon",
+        "he": "נשק",
+        "ru": "оружие",
+        "uk": "зброя"
+      },
+      "id": "ULR-03245-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tl (II)",
+      "key": "tl (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4286",
+      "label": "tl (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "2:|t-l-l/y|#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "tl-II",
+      "note": "'Halterung' = DULAT tl (II), the holder or strap for a weapon, not the hill",
+      "sense": "ULR-03245-1",
+      "source": "lupt"
+    }
+  ]
+}

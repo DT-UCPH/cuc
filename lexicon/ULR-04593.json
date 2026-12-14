@@ -1,0 +1,81 @@
+{
+  "id": "ULR-04593",
+  "language": "ugaritic",
+  "lemma": "ḫrṣ",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gold",
+        "en": "gold",
+        "he": "זהב",
+        "ru": "золото",
+        "uk": "золото"
+      },
+      "id": "ULR-04593-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ring (Wiktionary-Bedeutung)",
+        "en": "ring (Wiktionary sense)",
+        "he": "טבעת (משמעות בוויקימילון)",
+        "ru": "кольцо (значение в Wiktionary)",
+        "uk": "каблучка (значення у Wiktionary)"
+      },
+      "id": "ULR-04593-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫrṣ",
+      "key": "ḫrṣ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2116",
+      "label": "ḫrṣ",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫrṣ",
+      "key": "1:|x-r-ṣ|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫrṣ",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫrṣ",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%83%F0%90%8E%97%F0%90%8E%95#Noun",
+      "note": "live raw noun section has separate 'gold' and 'ring' senses, both under the same headword",
+      "source": "wiktionary"
+    }
+  ]
+}

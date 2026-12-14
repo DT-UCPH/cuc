@@ -1,0 +1,51 @@
+{
+  "id": "ULR-00529",
+  "language": "ugaritic",
+  "lemma": "/ḫ-m-š/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "zum fünften Mal tun",
+        "en": "to repeat five times",
+        "he": "לעשות בפעם החמישית",
+        "ru": "повторять пять раз",
+        "uk": "повторювати п'ять разів"
+      },
+      "id": "ULR-00529-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-m-š/",
+      "key": "/ḫ-m-š/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2058",
+      "label": "/ḫ-m-š/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-m-š/",
+      "key": "1:|x-m-s1|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḫmš-I",
+      "note": "CROSS-LEMMA: 'zum fünften Mal tun' = DULAT /ḫ-m-š/ vb 'to repeat five times' p.391",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "homonym": "I",
+  "id": "ULR-01993",
+  "language": "ugaritic",
+  "lemma": "lbn",
+  "pos": "adjective",
+  "senses": [
+    {
+      "gloss": {
+        "de": "weiß",
+        "en": "white",
+        "he": "לבן",
+        "ru": "белый",
+        "uk": "білий"
+      },
+      "id": "ULR-01993-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lbn (I)",
+      "key": "lbn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2467",
+      "label": "lbn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lbn (I)",
+      "key": "2:|l-b-n| (1)#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "lbn",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8D%F0%90%8E%81%F0%90%8E%90#Adjective",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "lbn-II",
+      "note": "'weiß (Adjektiv)' = DULAT lbn (I) 'white'",
+      "sense": "ULR-01993-1",
+      "source": "lupt"
+    }
+  ]
+}

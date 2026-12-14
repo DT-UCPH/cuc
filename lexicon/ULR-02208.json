@@ -1,0 +1,54 @@
+{
+  "homonym": "II",
+  "id": "ULR-02208",
+  "language": "ugaritic",
+  "lemma": "mn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Art, Gattung (von Tieren)",
+        "en": "species (of animal)",
+        "he": "מין (של בעל חיים)",
+        "ru": "вид (животного)",
+        "uk": "вид (тварини)"
+      },
+      "id": "ULR-02208-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mn (II)",
+      "key": "mn (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2762",
+      "label": "mn (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mn (II)",
+      "key": "2:|m-w/y-n| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "mn-IV",
+      "note": "Art, Species = species.",
+      "source": "lupt"
+    }
+  ]
+}

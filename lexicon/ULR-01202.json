@@ -1,0 +1,69 @@
+{
+  "id": "ULR-01202",
+  "language": "ugaritic",
+  "lemma": "d/ḏrʕ",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Same, Saatgut, Aussaat; Nachkommen",
+        "en": "seed, seed-grain, sowing; offspring",
+        "he": "זרע, זרעים, זריעה; צאצאים",
+        "ru": "семя, зерно, посев; потомство",
+        "uk": "сім'я, зерно, посів; нащадки"
+      },
+      "id": "ULR-01202-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states d/ḏrʕ",
+      "key": "d/ḏrʕ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1437",
+      "label": "d/ḏrʕ",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states d/ḏrʕ",
+      "key": "1:|ð-r-ʕ| (2)#9",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%84%F0%90%8E%97%F0%90%8E%93#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḏrʿ-I",
+      "note": "'seed(-grain)' = DULAT d/ḏrʕ, the seed word, not the arm",
+      "sense": "ULR-01202-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḏrˁ",
+      "note": "'Same, Getreide' = DULAT d/ḏrʕ 'seed, seed-grain'",
+      "sense": "ULR-01202-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ULR-00548",
+  "language": "ugaritic",
+  "lemma": "/ṣ-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "jagen; durchkämmen",
+        "en": "to hunt; to scour, comb",
+        "he": "לצוד; לסרוק",
+        "ru": "охотиться; прочёсывать",
+        "uk": "полювати; прочісувати"
+      },
+      "id": "ULR-00548-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṣ-d/",
+      "key": "/ṣ-d/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3862",
+      "label": "/ṣ-d/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṣ-d/",
+      "key": "2:|ṣ-w/y-d|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%95%F0%90%8E%84#Verb",
+      "note": "'to hunt' is the verbal root /ṣ-d/; the scorer had wrongly linked the noun ṣd (I)",
+      "sense": "ULR-00548-1",
+      "source": "wiktionary"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "homonym": "I",
+  "id": "ULR-01551",
+  "language": "ugaritic",
+  "lemma": "ỉl",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gott, Gottheit",
+        "en": "god, deity",
+        "he": "אל, אלוהות",
+        "ru": "бог, божество",
+        "uk": "бог, божество"
+      },
+      "id": "ULR-01551-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉl (I)",
+      "key": "il (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "264",
+      "label": "ỉl (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉl (I)",
+      "key": "1:|ʔ-l| (2)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ỉl",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "il-I",
+      "note": "'Gott' = the common noun 'god' sense of DULAT ỉl (I)",
+      "sense": "ULR-01551-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%9B%F0%90%8E%8D#Noun",
+      "note": "live raw page defines 'god; deity', the common-noun sense",
+      "sense": "ULR-01551-1",
+      "source": "wiktionary"
+    }
+  ]
+}

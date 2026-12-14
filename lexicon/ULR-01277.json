@@ -1,0 +1,52 @@
+{
+  "homonym": "I",
+  "id": "ULR-01277",
+  "language": "ugaritic",
+  "lemma": "dqt",
+  "pos": "adjective",
+  "senses": [
+    {
+      "gloss": {
+        "de": "klein, fein, dünn",
+        "en": "small, tiny, fine",
+        "he": "קטן, זעיר, דק",
+        "ru": "малый, мелкий, тонкий",
+        "uk": "малий, дрібний, тонкий"
+      },
+      "id": "ULR-01277-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dqt (I)",
+      "key": "dqt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1433",
+      "label": "dqt (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dqt (I)",
+      "key": "1:|d-G(-G)| (1)#6",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dqt",
+      "note": "'dünnes Fladenbrot (als Opfermaterie)' vs DULAT 'small, tiny, fine' — the same sacrificial term read differently, exactly as with gdlt. One lexeme; the disagreement is about meaning, not identity",
+      "sense": "ULR-01277-1",
+      "source": "lupt"
+    }
+  ]
+}

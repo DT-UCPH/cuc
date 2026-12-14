@@ -1,0 +1,44 @@
+{
+  "id": "ULR-01628",
+  "language": "ugaritic",
+  "lemma": "ỉnd",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "überhaupt nicht; niemand",
+        "en": "not at all; no one",
+        "he": "כלל לא; איש אינו",
+        "ru": "вовсе не; никто",
+        "uk": "зовсім не; ніхто"
+      },
+      "id": "ULR-01628-1",
+      "pos": "functor"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉnd",
+      "key": "ind",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "440",
+      "label": "ỉnd",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "1:|ʔ-y-n|#3",
+      "note": "'not at all; no one' = the sole ỉnd functor, analyzed by DULAT as ỉn=d",
+      "sense": "ULR-01628-1",
+      "source": "glos"
+    }
+  ]
+}

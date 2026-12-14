@@ -1,0 +1,62 @@
+{
+  "homonym": "I",
+  "id": "ULR-03700",
+  "language": "ugaritic",
+  "lemma": "yšr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Rechtschaffenheit, Rechtmäßigkeit",
+        "en": "uprightness, lawfulness, propriety",
+        "he": "יושר, חוקיות, הגינות",
+        "ru": "правота, законность",
+        "uk": "правота, законність"
+      },
+      "id": "ULR-03700-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yšr (I)",
+      "key": "yšr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4907",
+      "label": "yšr (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yšr (I)",
+      "key": "2:|y-s1-r|#7",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "yšr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "yšr",
+      "note": "'Richtigkeit, Angemessenheit' = DULAT yšr (I) 'uprightness'",
+      "sense": "ULR-03700-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00349",
+  "language": "ugaritic",
+  "lemma": "/y-t-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "geben, übergeben, gewähren",
+        "en": "to give, hand over, grant",
+        "he": "לתת, למסור, להעניק",
+        "ru": "давать, передавать",
+        "uk": "давати, передавати"
+      },
+      "id": "ULR-00349-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-t-n/",
+      "key": "/y-t-n/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4914",
+      "label": "/y-t-n/",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "2:|n/w/y-D-n|#3",
+      "note": "CORRECTION of an auto-link to ULR-03678 (ytn (II), a proper name): the entry is the verb |w/y-t-n| 'to give' with its G, N/Gpass and C forms, DULAT /y-t-n/ (pp. 974ff.). GlOS names ytn (II) only in the entry's onomastic line, beside bʕltn, bʕlytn, mlkytn and tnản",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ytn",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ytn",
+      "note": "CROSS-LEMMA: '*wtn, geben' is the VERB = DULAT /y-t-n/ p.974, not ytn (I) 'a group or social class'",
+      "sense": "ULR-00349-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8A%F0%90%8E%9A%F0%90%8E%90#Verb",
+      "note": "CORRECTION of an auto-link to ULR-03677: 'to give' is the root /y-t-n/, not the social class ytn (I)",
+      "sense": "ULR-00349-1",
+      "source": "wiktionary"
+    }
+  ]
+}

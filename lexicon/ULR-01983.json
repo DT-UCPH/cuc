@@ -1,0 +1,58 @@
+{
+  "homonym": "I",
+  "id": "ULR-01983",
+  "language": "ugaritic",
+  "lemma": "l",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "zu, für, hin; von",
+        "en": "to, for, towards; from",
+        "he": "אל, ל־, לקראת; מן",
+        "ru": "к, для; от",
+        "uk": "до, для; від"
+      },
+      "id": "ULR-01983-1",
+      "pos": "preposition"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states l (I)",
+      "key": "l (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2449",
+      "label": "l (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states l (I)",
+      "key": "2:|l| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "l-I",
+      "note": "prep. 'to, for, at; from'",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "l-I",
+      "note": "'für, zu, gegen' = DULAT l (I) prep.",
+      "source": "lupt"
+    }
+  ]
+}

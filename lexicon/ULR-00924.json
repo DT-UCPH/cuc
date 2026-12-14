@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-00924",
+  "language": "ugaritic",
+  "lemma": "ảtn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Eselin",
+        "en": "she-ass, donkey",
+        "he": "אתון",
+        "ru": "ослица",
+        "uk": "ослиця"
+      },
+      "id": "ULR-00924-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảtn (I)",
+      "key": "atn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "697",
+      "label": "ảtn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảtn (I)",
+      "key": "1:|ʔ-t-n|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "atn",
+      "note": "'Eselin' = DULAT ảtn (I) 'she-ass'",
+      "sense": "ULR-00924-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "homonym": "I",
+  "id": "ULR-03858",
+  "language": "ugaritic",
+  "lemma": "šbn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Šubbanu, eine Stadt",
+        "en": "Šubbanu, a town",
+        "he": "שֻבַּנֻ, עיר",
+        "ru": "Шуббану, город",
+        "uk": "Шуббану, місто"
+      },
+      "id": "ULR-03858-1",
+      "pos": "toponym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šbn (I)",
+      "key": "šbn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3982",
+      "label": "šbn (I)",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šbn",
+      "note": "the print reads '/šubbanu/ GN, a town; gentilic adj. šbny', so DULAT's šbn (I), which is the TN — not šbn (II), which is a personal name",
+      "sense": "ULR-03858-1",
+      "source": "huehnergard"
+    }
+  ]
+}

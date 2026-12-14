@@ -1,0 +1,48 @@
+{
+  "homonym": "I",
+  "id": "ULR-b4zqje",
+  "language": "ugaritic",
+  "lemma": "qdš",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "„(seine) Heiligkeit“, ein Kultbeamter",
+        "en": "'(his) Holiness', a cult official",
+        "he": "«קדושתו», פקיד פולחן",
+        "ru": "«(его) святость», культовый служитель",
+        "uk": "«(його) святість», культовий служитель"
+      },
+      "id": "ULR-b4zqje-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qdš (I)",
+      "key": "qdš (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3469",
+      "label": "qdš (I)",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "qdš-IV",
+      "note": "'Geweihter, Mitglied des Kultpersonals' = DULAT qdš (I) sense 2, the cult official — not the sanctuary",
+      "sense": "ULR-b4zqje-1",
+      "source": "lupt"
+    }
+  ]
+}

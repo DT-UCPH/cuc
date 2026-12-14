@@ -1,0 +1,62 @@
+{
+  "homonym": "I",
+  "id": "ULR-02444",
+  "language": "ugaritic",
+  "lemma": "mṣlt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Zimbeln",
+        "en": "cymbals",
+        "he": "מצלתיים",
+        "ru": "цимбалы",
+        "uk": "цимбали"
+      },
+      "id": "ULR-02444-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṣlt (I)",
+      "key": "mṣlt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2886",
+      "label": "mṣlt (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṣlt (I)",
+      "key": "2:|ṣ-l-l| (2)#4",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "mṣlt-II",
+      "note": "Zimbeln = cymbals.",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "mṣlt",
+      "note": "'цимбали' = DULAT mṣlt (I) 'cymbals', not mṣlt (II) 'clang'",
+      "sense": "ULR-02444-1",
+      "source": "ukrainian"
+    }
+  ]
+}

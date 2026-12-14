@@ -1,0 +1,62 @@
+{
+  "homonym": "I",
+  "id": "ULR-02865",
+  "language": "ugaritic",
+  "lemma": "ql",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Stimme, Ruf, Schrei",
+        "en": "voice, shout, cry",
+        "he": "קול, צעקה",
+        "ru": "голос, крик",
+        "uk": "голос, крик"
+      },
+      "id": "ULR-02865-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ql (I)",
+      "key": "ql (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3477",
+      "label": "ql (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ql (I)",
+      "key": "1:|ḳ-w/y-l|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 5.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%96%F0%90%8E%8D#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ql-I",
+      "note": "'Stimme, Laut, Klang' = DULAT ql (I) 'voice'",
+      "sense": "ULR-02865-1",
+      "source": "lupt"
+    }
+  ]
+}

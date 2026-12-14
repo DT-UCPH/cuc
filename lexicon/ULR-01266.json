@@ -1,0 +1,69 @@
+{
+  "homonym": "I",
+  "id": "ULR-01266",
+  "language": "ugaritic",
+  "lemma": "dnt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Unzucht, Hurerei, Prostitution",
+        "en": "lechery, fornication, prostitution",
+        "he": "זימה, ניאוף, זנות",
+        "ru": "распутство, блуд, проституция",
+        "uk": "розпуста, блуд, проституція"
+      },
+      "id": "ULR-01266-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Minderwertigkeit, Niedrigkeit (alternative Deutung)",
+        "en": "baseness, inferiority (alternate interpretation)",
+        "he": "שפלות, נחיתות (פירוש חלופי)",
+        "ru": "низость, неполноценность (альтернативное толкование)",
+        "uk": "ницість, меншовартість (альтернативне тлумачення)"
+      },
+      "id": "ULR-01266-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dnt (I)",
+      "key": "dnt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1420",
+      "label": "dnt (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dnt (I)",
+      "key": "2:|z-n-y|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "dnt",
+      "note": "'Unzucht, Prostitution; Minderwertigkeit' = DULAT dnt (I) 'lechery, fornication'; its baseness etymology is also recorded by DULAT",
+      "sense": "ULR-01266-1",
+      "source": "lupt"
+    }
+  ]
+}

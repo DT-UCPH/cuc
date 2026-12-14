@@ -1,0 +1,70 @@
+{
+  "homonym": "I",
+  "id": "ULR-02282",
+  "language": "ugaritic",
+  "lemma": "mryn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Marjannu, Wagenkämpfer; Angehöriger einer Standesklasse",
+        "en": "maryannu, chariot warrior; member of a social class",
+        "he": "מריאנו, לוחם מרכבה; בן מעמד חברתי",
+        "ru": "марианну, колесничий воин",
+        "uk": "маріанну, колісничий воїн"
+      },
+      "id": "ULR-02282-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mryn (I)",
+      "key": "mryn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2858",
+      "label": "mryn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mryn (I)",
+      "key": "2:|m-r-y-n|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8E%F0%90%8E%97%F0%90%8E%8A%F0%90%8E%90#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mryn",
+      "note": "'charioteer' = DULAT mryn (I) 'member of a social group'",
+      "sense": "ULR-02282-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mryn",
+      "note": "'Bezeichnung einer sozialen Klasse' = the same",
+      "sense": "ULR-02282-1",
+      "source": "lupt"
+    }
+  ]
+}

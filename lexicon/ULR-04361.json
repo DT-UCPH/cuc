@@ -1,0 +1,85 @@
+{
+  "homonym": "I",
+  "id": "ULR-04361",
+  "language": "ugaritic",
+  "lemma": "ḥl",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kraft, Stärke",
+        "en": "strength, vigour",
+        "he": "כוח, עוצמה",
+        "ru": "сила, мощь",
+        "uk": "сила, міць"
+      },
+      "id": "ULR-04361-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Festung, Burg; Turm, Gehöft",
+        "en": "fortress, stronghold; tower, farmstead",
+        "he": "מבצר, מצודה; מגדל, חווה",
+        "ru": "крепость, твердыня; башня, усадьба",
+        "uk": "фортеця, твердиня; вежа, садиба"
+      },
+      "id": "ULR-04361-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥl (I)",
+      "key": "ḥl (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1845",
+      "label": "ḥl (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥl (I)",
+      "key": "1:|H-y-l|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥl-II",
+      "note": "'Kraft' = the strength sense of the same lexeme",
+      "sense": "ULR-04361-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%88%F0%90%8E%8D#Noun",
+      "note": "'strength, vigor' (confirming the auto-link)",
+      "sense": "ULR-04361-1",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥl-I",
+      "note": "'Festung' = the fortress sense DULAT keeps inside ḥl (I)",
+      "sense": "ULR-04361-2",
+      "source": "lupt"
+    }
+  ]
+}

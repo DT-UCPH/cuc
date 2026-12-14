@@ -1,0 +1,62 @@
+{
+  "id": "ULR-01055",
+  "language": "ugaritic",
+  "lemma": "blmt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Unsterblichkeit",
+        "en": "immortality",
+        "he": "אלמוות",
+        "ru": "бессмертие",
+        "uk": "безсмертя"
+      },
+      "id": "ULR-01055-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states blmt",
+      "key": "blmt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1196",
+      "label": "blmt",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "blmt",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "1:|b-l-y| (2)#5",
+      "note": "'immortality' = the sole blmt compound lexeme; GlOS's target field says only 'compound'",
+      "sense": "ULR-01055-1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|m-w-t|#7",
+      "note": "'immortality' = the same sole blmt compound lexeme, indexed under GlOS's second etymon",
+      "sense": "ULR-01055-1",
+      "source": "glos"
+    }
+  ]
+}

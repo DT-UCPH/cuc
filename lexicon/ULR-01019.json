@@ -1,0 +1,72 @@
+{
+  "homonym": "IV",
+  "id": "ULR-01019",
+  "language": "ugaritic",
+  "lemma": "bd",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "in die oder aus den Händen, in Besitz, Obhut oder Verwahrung; bestimmt für; durch",
+        "en": "into or from the hands, possession, charge, or custody of; intended for; through",
+        "he": "לידי או מידי, לרשות או למשמרת; מיועד ל־; באמצעות",
+        "ru": "в руки или из рук, владения, ведения или опеки; предназначенный для; через",
+        "uk": "у руки або з рук, володіння, відання чи опіки; призначений для; через"
+      },
+      "id": "ULR-01019-1",
+      "pos": "preposition"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bd (IV)",
+      "key": "bd (IV)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1159",
+      "label": "bd (IV)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bd (IV)",
+      "key": "1:|b|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bd (IV)",
+      "key": "2:|y-d|#7",
+      "source": "glos"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 3.00",
+      "key": "bd",
+      "source": "huehnergard"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "bd-I",
+      "note": "in/aus der/die Hand = into the hands of.",
+      "source": "lupt"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%81%F0%90%8E%84#Preposition",
+      "source": "wiktionary"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "homonym": "II",
+  "id": "ULR-01760",
+  "language": "ugaritic",
+  "lemma": "kd",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "weil, da; wenn, falls",
+        "en": "because, since; when, if",
+        "he": "כי, מאחר ש־; כאשר, אם",
+        "ru": "потому что, так как; если",
+        "uk": "бо, оскільки; якщо"
+      },
+      "id": "ULR-01760-1",
+      "pos": "conjunction"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kd (II)",
+      "key": "kd (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2208",
+      "label": "kd (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kd (II)",
+      "key": "1:|k| (3)#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "kd-I",
+      "note": "denn, weil = since/as.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "kd-II",
+      "note": "conj. 'because' = DULAT kd (II)",
+      "sense": "ULR-01760-1",
+      "source": "huehnergard"
+    }
+  ]
+}

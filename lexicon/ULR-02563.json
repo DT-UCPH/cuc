@@ -1,0 +1,55 @@
+{
+  "homonym": "II",
+  "id": "ULR-02563",
+  "language": "ugaritic",
+  "lemma": "npš",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "rote Wolle",
+        "en": "red wool",
+        "he": "צמר אדום",
+        "ru": "красная шерсть",
+        "uk": "червона вовна"
+      },
+      "id": "ULR-02563-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states npš (II)",
+      "key": "npš (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3146",
+      "label": "npš (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states npš (II)",
+      "key": "2:|n-B-S|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "npš-II",
+      "note": "'rote Wolle' = DULAT npš (II) 'red wool'",
+      "sense": "ULR-02563-1",
+      "source": "lupt"
+    }
+  ]
+}

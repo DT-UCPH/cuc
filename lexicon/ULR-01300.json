@@ -1,0 +1,84 @@
+{
+  "homonym": "I",
+  "id": "ULR-01300",
+  "language": "ugaritic",
+  "lemma": "dʕt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Wissen, Information, Mitteilung",
+        "en": "knowledge, information, communiqué",
+        "he": "ידע, מידע, הודעה",
+        "ru": "знание, сведения, сообщение",
+        "uk": "знання, відомості, повідомлення"
+      },
+      "id": "ULR-01300-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Freundschaft; Bekanntschaft, Bekannter, Gefährte",
+        "en": "friendship; acquaintance, friend, companion",
+        "he": "ידידות; היכרות, מכר, רע",
+        "ru": "дружба; знакомство, знакомый, товарищ",
+        "uk": "дружба; знайомство, знайомий, товариш"
+      },
+      "id": "ULR-01300-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dʕt (I)",
+      "key": "dʕt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1342",
+      "label": "dʕt (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dʕt (I)",
+      "key": "2:|w-d-ʕ|#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 5.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%84%F0%90%8E%93%F0%90%8E%9A#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "dˁt-I",
+      "note": "'Wissen, Gelerntes' = the knowledge sense of DULAT dʕt (I)",
+      "sense": "ULR-01300-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "dˁt-II",
+      "note": "'Bekanntschaft = Bekannter' = the friendship/acquaintance sense of DULAT dʕt (I), not dʕt (II) 'sweat'",
+      "sense": "ULR-01300-2",
+      "source": "lupt"
+    }
+  ]
+}

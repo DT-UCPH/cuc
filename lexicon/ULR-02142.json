@@ -1,0 +1,66 @@
+{
+  "homonym": "II",
+  "id": "ULR-02142",
+  "language": "ugaritic",
+  "lemma": "mk",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "siehe!; dann, schließlich",
+        "en": "behold!, see!; then, finally",
+        "he": "הנה!, ראה!; אז, לבסוף",
+        "ru": "вот!, смотри!; тогда",
+        "uk": "ось!, дивись!; тоді"
+      },
+      "id": "ULR-02142-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mk (II)",
+      "key": "mk (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2691",
+      "label": "mk (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mk (II)",
+      "key": "2:|m| (2)#6",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "mk-I",
+      "note": "siehe! = behold!",
+      "source": "lupt"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 1.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8E%F0%90%8E%8B#Interjection",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mk",
+      "note": "adv. 'then' = DULAT mk (II), the particle; LUPT's mk-I glosses it 'dann, schließlich; siehe!' the same way",
+      "sense": "ULR-02142-1",
+      "source": "huehnergard"
+    }
+  ]
+}

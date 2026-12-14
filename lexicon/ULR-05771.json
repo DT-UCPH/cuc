@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-05771",
+  "language": "ugaritic",
+  "lemma": "mlk",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "König, Herrscher",
+        "en": "king, sovereign",
+        "he": "מלך, שליט",
+        "ru": "царь, государь",
+        "uk": "цар, володар"
+      },
+      "id": "ULR-05771-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mlk (I)",
+      "key": "mlk (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2727",
+      "label": "mlk (I)",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mlk-II",
+      "note": "SHIFT: 'König' = DULAT mlk (I) 'king, sovereign' p.544, recovered by the #106 parser fix",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "2:|m-l-k|#11",
+      "note": "CORRECTION of an auto-link to ULR-02168: 'king; dead king(s); DN' is DULAT mlk (I), whose gloss is 'king, sovereign / royal / dead king(s)'. GlOS STATES mlk (IV), which is DULAT's PN — the stated target disagrees with the gloss, and the gloss decides",
+      "sense": "ULR-05771-1",
+      "source": "glos"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "ULR-4hf1eh",
+  "language": "ugaritic",
+  "lemma": "špš",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Schapasch (Schapschu), ugaritische Sonnengöttin",
+        "en": "Shapash (Shapshu), Ugaritic sun goddess",
+        "he": "שפש (שפשו), אלת השמש האוגריתית",
+        "ru": "Шапаш (Шапшу), угаритская богиня солнца",
+        "uk": "Шапаш (Шапшу), угаритська богиня сонця"
+      },
+      "id": "ULR-4hf1eh-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states špš",
+      "key": "špš",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4120",
+      "label": "špš",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states špš",
+      "key": "2:|S-m-s1|#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "špš",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "špš-II",
+      "note": "'Göttername Šapšu' = the divine-name sense",
+      "sense": "ULR-4hf1eh-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8C%F0%90%8E%94%F0%90%8E%8C#Proper noun",
+      "note": "live raw page defines Shapash, the Ugaritic sun goddess",
+      "sense": "ULR-4hf1eh-1",
+      "source": "wiktionary"
+    }
+  ]
+}

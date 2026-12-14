@@ -1,0 +1,54 @@
+{
+  "homonym": "II",
+  "id": "ULR-03141",
+  "language": "ugaritic",
+  "lemma": "spr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schriftstück, Liste, Verzeichnis",
+        "en": "document, register, list, inventory",
+        "he": "מסמך, רשימה, מצאי",
+        "ru": "документ, список, реестр",
+        "uk": "документ, список, реєстр"
+      },
+      "id": "ULR-03141-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states spr (II)",
+      "key": "spr (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3806",
+      "label": "spr (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states spr (II)",
+      "key": "2:|S-p-r| (1)#7",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "spr-III",
+      "note": "Schriftstück, Liste = tablet/register/document.",
+      "source": "lupt"
+    }
+  ]
+}

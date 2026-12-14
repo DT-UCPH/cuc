@@ -1,0 +1,31 @@
+{
+  "homonym": "I",
+  "id": "ULR-02021",
+  "language": "ugaritic",
+  "lemma": "lm",
+  "senses": [],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lm (I)",
+      "key": "lm (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2505",
+      "label": "lm (I)",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "lm-II",
+      "note": "'siehe l I' = DULAT lm (I), which is itself a cross-reference to l (I)",
+      "source": "lupt"
+    }
+  ]
+}

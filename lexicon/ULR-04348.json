@@ -1,0 +1,59 @@
+{
+  "homonym": "I",
+  "id": "ULR-04348",
+  "language": "ugaritic",
+  "lemma": "ḥdṯ",
+  "pos": "adjective",
+  "senses": [
+    {
+      "gloss": {
+        "de": "neu",
+        "en": "new, recent",
+        "he": "חדש",
+        "ru": "новый",
+        "uk": "новий"
+      },
+      "id": "ULR-04348-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥdṯ (I)",
+      "key": "ḥdṯ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1825",
+      "label": "ḥdṯ (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥdṯ (I)",
+      "key": "1:|ħ-d-θ|#4",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ḥdṯ-II",
+      "note": "neu = new.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥdṯ-I",
+      "note": "adj. 'new' (confirming the auto-link)",
+      "sense": "ULR-04348-1",
+      "source": "huehnergard"
+    }
+  ]
+}

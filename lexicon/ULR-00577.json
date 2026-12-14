@@ -1,0 +1,63 @@
+{
+  "id": "ULR-00577",
+  "language": "ugaritic",
+  "lemma": "/ṯ-l-ṯ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "zum dritten Mal tun",
+        "en": "to do a third time",
+        "he": "לעשות בפעם השלישית",
+        "ru": "делать в третий раз",
+        "uk": "робити втретє"
+      },
+      "id": "ULR-00577-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "pflügen",
+        "en": "to plough",
+        "he": "לחרוש",
+        "ru": "пахать",
+        "uk": "орати"
+      },
+      "id": "ULR-00577-2",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-l-ṯ/",
+      "key": "/ṯ-l-ṯ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4535",
+      "label": "/ṯ-l-ṯ/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-l-ṯ/",
+      "key": "2:|s2-l-θ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯlṯ-I",
+      "note": "CROSS-LEMMA: 'zum dritten Mal tun, zerfurchen' = DULAT /ṯ-l-ṯ/ vb 'to repeat for the third time, to plough' p.894",
+      "source": "lupt"
+    }
+  ]
+}

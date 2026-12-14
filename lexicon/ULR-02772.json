@@ -1,0 +1,63 @@
+{
+  "id": "ULR-02772",
+  "language": "ugaritic",
+  "lemma": "prś/s",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "ein Trockenmaß (Halbkor)",
+        "en": "a dry measure (half-kor)",
+        "he": "מידת יבש (חצי כור)",
+        "ru": "мера сыпучих тел (полукор)",
+        "uk": "міра сипких тіл (півкор)"
+      },
+      "id": "ULR-02772-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states prś/s",
+      "key": "prś/s",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3381",
+      "label": "prś/s",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "2:|p-r-s| (2)#2",
+      "note": "'a dry measure' = DULAT prś/s, not any of the three prs entries",
+      "sense": "ULR-02772-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "prs",
+      "note": "'Hohlmaß für Getreide (Halbkor)' = DULAT prś/s",
+      "sense": "ULR-02772-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%94%F0%90%8E%97%F0%90%8E%9D#Noun",
+      "note": "'a type of dry measure' = DULAT prś/s",
+      "sense": "ULR-02772-1",
+      "source": "wiktionary"
+    }
+  ]
+}

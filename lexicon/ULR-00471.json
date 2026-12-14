@@ -1,0 +1,64 @@
+{
+  "id": "ULR-00471",
+  "language": "ugaritic",
+  "lemma": "/ʕ-n-w/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "erniedrigt, unterwürfig oder bedrückt sein oder bleiben",
+        "en": "to be or remain humbled, submissive, depressed",
+        "he": "להיות או להישאר מושפל, כנוע, מדוכא",
+        "ru": "быть или оставаться смиренным, покорным, угнетённым",
+        "uk": "бути або залишатися смиренним, покірним, пригніченим"
+      },
+      "id": "ULR-00471-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "erniedrigen, unterwerfen, niederschlagen",
+        "en": "to humble, subjugate, knock down",
+        "he": "להשפיל, לשעבד, להפיל",
+        "ru": "унижать, подчинять, сбивать с ног",
+        "uk": "принижувати, підкоряти, збивати з ніг"
+      },
+      "id": "ULR-00471-2",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-n-w/",
+      "key": "/ʕ-n-w/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "982",
+      "label": "/ʕ-n-w/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ʿnw",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "1:|ʕ-n-w|#1",
+      "note": "'to be submissive/humbled; subjugate, knock down' = the sole /ʕ-n-w/ root",
+      "sense": "ULR-00471-1",
+      "source": "glos"
+    }
+  ]
+}

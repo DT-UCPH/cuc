@@ -1,0 +1,58 @@
+{
+  "homonym": "II",
+  "id": "ULR-01984",
+  "language": "ugaritic",
+  "lemma": "l",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "nicht",
+        "en": "not",
+        "he": "לא",
+        "ru": "не",
+        "uk": "не"
+      },
+      "id": "ULR-01984-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states l (II)",
+      "key": "l (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2450",
+      "label": "l (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states l (II)",
+      "key": "2:|l| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "l-III",
+      "note": "SHIFT: adv. 'not' = DULAT l (II), not l (III)",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "l-II",
+      "note": "'nicht (Negation)' = DULAT l (II) 'no, not'",
+      "source": "lupt"
+    }
+  ]
+}

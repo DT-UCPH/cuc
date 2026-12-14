@@ -1,0 +1,65 @@
+{
+  "homonym": "II",
+  "id": "ULR-01069",
+  "language": "ugaritic",
+  "lemma": "bn",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "zwischen, unter",
+        "en": "between, among",
+        "he": "בין",
+        "ru": "между, среди",
+        "uk": "між, серед"
+      },
+      "id": "ULR-01069-1",
+      "pos": "preposition"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bn (II)",
+      "key": "bn (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1212",
+      "label": "bn (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "1:|b-y-n| (1)#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bn-II",
+      "note": "prep. 'between, among'",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bn-II",
+      "note": "'zwischen, unter' = DULAT bn (II) 'between, among'",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%81%F0%90%8E%90#Preposition",
+      "note": "'between, among'",
+      "source": "wiktionary"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "homonym": "I",
+  "id": "ULR-04299",
+  "language": "ugaritic",
+  "lemma": "ʕẓm",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Knochen",
+        "en": "bone",
+        "he": "עצם",
+        "ru": "кость",
+        "uk": "кістка"
+      },
+      "id": "ULR-04299-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕẓm (I)",
+      "key": "ʕẓm (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1106",
+      "label": "ʕẓm (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕẓm (I)",
+      "key": "1:|ʕ-θ̣-m| (1)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ʿẓm-I",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 5.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%93%F0%90%8E%91%F0%90%8E%8E#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁẓm-I",
+      "note": "'Knochen' = DULAT ʕẓm (I) 'bone'",
+      "sense": "ULR-04299-1",
+      "source": "lupt"
+    }
+  ]
+}

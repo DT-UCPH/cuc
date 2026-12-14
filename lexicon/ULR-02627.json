@@ -1,0 +1,54 @@
+{
+  "homonym": "II",
+  "id": "ULR-02627",
+  "language": "ugaritic",
+  "lemma": "nʕr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "eine Mehl- oder Getreidesorte",
+        "en": "a type of flour or grain",
+        "he": "סוג של קמח או דגן",
+        "ru": "сорт муки или зерна",
+        "uk": "сорт борошна або зерна"
+      },
+      "id": "ULR-02627-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nʕr (II)",
+      "key": "nʕr (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3029",
+      "label": "nʕr (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nʕr (II)",
+      "key": "2:|n-ʕ-r| (3)#1",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "nˁr-III",
+      "note": "Mehl- oder Getreidesorte = type of flour.",
+      "source": "lupt"
+    }
+  ]
+}

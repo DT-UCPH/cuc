@@ -1,0 +1,62 @@
+{
+  "homonym": "II",
+  "id": "ULR-01210",
+  "language": "ugaritic",
+  "lemma": "dbr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Seuche, Pest; alternativ Steppe",
+        "en": "plague, pestilence; alternatively steppe",
+        "he": "מגפה, דבר; לפי פירוש אחר — ערבה",
+        "ru": "чума, мор; по другому толкованию — степь",
+        "uk": "чума, мор; за іншим тлумаченням — степ"
+      },
+      "id": "ULR-01210-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dbr (II)",
+      "key": "dbr (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1357",
+      "label": "dbr (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dbr (II)",
+      "key": "1:|d-b-r| (2)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dbr (II)",
+      "key": "1:|d-b-r| (3)#4",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "dbr-III",
+      "note": "'Tod, Unheil, Seuche' = DULAT dbr (II) 'plague, pestilence'; LUPT additionally gives 'Steppe'",
+      "sense": "ULR-01210-1",
+      "source": "lupt"
+    }
+  ]
+}

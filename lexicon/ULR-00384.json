@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00384",
+  "language": "ugaritic",
+  "lemma": "/š-d-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "gießen, einschenken",
+        "en": "to pour",
+        "he": "לשפוך, למזוג",
+        "ru": "лить, наливать",
+        "uk": "лити, наливати"
+      },
+      "id": "ULR-00384-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "gegossen, eingeschenkt werden",
+        "en": "to be poured",
+        "he": "להישפך, להימזג",
+        "ru": "быть вылитым, налитым",
+        "uk": "бути вилитим, налитим"
+      },
+      "id": "ULR-00384-2",
+      "pos": "root",
+      "stem": "Gp"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-d-y/",
+      "key": "/š-d-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4000",
+      "label": "/š-d-y/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-d-y/",
+      "key": "2:|s1-d-y|#1",
+      "source": "glos"
+    }
+  ]
+}

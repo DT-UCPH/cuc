@@ -1,0 +1,68 @@
+{
+  "homonym": "I",
+  "id": "ULR-02276",
+  "language": "ugaritic",
+  "lemma": "mrủ",
+  "pos": "adjective",
+  "senses": [
+    {
+      "gloss": {
+        "de": "gemästet; Masttier",
+        "en": "fattened; a fatling",
+        "he": "מפוטם; בהמת מרעה מפוטמת",
+        "ru": "откормленный; откормленное животное",
+        "uk": "відгодований; відгодована тварина"
+      },
+      "id": "ULR-02276-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mrủ (I)",
+      "key": "mru (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2812",
+      "label": "mrủ (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "2:|m-r-ʔ| (2)#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mrủ",
+      "note": "adj. 'fat' (confirming the auto-link)",
+      "sense": "ULR-02276-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mru-I",
+      "note": "'Masttier, Mastvieh' = DULAT mrủ (I) 'fattened, fatling'",
+      "sense": "ULR-02276-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mru-II",
+      "note": "'gemästet'; LUPT itself notes it is 'wohl morphologisch identisch mit mru I', so the same lexeme",
+      "sense": "ULR-02276-1",
+      "source": "lupt"
+    }
+  ]
+}

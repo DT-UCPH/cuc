@@ -1,0 +1,71 @@
+{
+  "homonym": "I",
+  "id": "ULR-01273",
+  "language": "ugaritic",
+  "lemma": "dqn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Bart; Kinn",
+        "en": "beard; chin",
+        "he": "זקן; סנטר",
+        "ru": "борода; подбородок",
+        "uk": "борода; підборіддя"
+      },
+      "id": "ULR-01273-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dqn (I)",
+      "key": "dqn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1429",
+      "label": "dqn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dqn (I)",
+      "key": "1:|ð-ḳ-n|#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dqn",
+      "note": "'beard' (confirming the auto-link)",
+      "sense": "ULR-01273-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dqn",
+      "note": "'Bart, Kinn' = DULAT dqn (I)",
+      "sense": "ULR-01273-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%84%F0%90%8E%96%F0%90%8E%90#Noun",
+      "note": "'beard; chin' (confirming the auto-link)",
+      "sense": "ULR-01273-1",
+      "source": "wiktionary"
+    }
+  ]
+}

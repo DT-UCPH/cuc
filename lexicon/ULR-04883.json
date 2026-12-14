@@ -1,0 +1,62 @@
+{
+  "homonym": "I",
+  "id": "ULR-04883",
+  "language": "ugaritic",
+  "lemma": "ṯpṭ",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Rechtsfall, Prozess, Urteil",
+        "en": "case, lawsuit, judgment",
+        "he": "דין, משפט, פסק",
+        "ru": "дело, тяжба, суд",
+        "uk": "справа, позов, суд"
+      },
+      "id": "ULR-04883-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯpṭ (I)",
+      "key": "ṯpṭ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4601",
+      "label": "ṯpṭ (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯpṭ (I)",
+      "key": "2:|θ-p-ṭ|#7",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ṯpṭ-III",
+      "note": "Rechtsfall = case/lawsuit/judgment.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%98%F0%90%8E%94%F0%90%8E%89#Noun~3",
+      "note": "'lawsuit' = DULAT ṯpṭ (I) (confirming the auto-link)",
+      "sense": "ULR-04883-1",
+      "source": "wiktionary"
+    }
+  ]
+}

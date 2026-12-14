@@ -1,0 +1,77 @@
+{
+  "id": "ULR-02601",
+  "language": "ugaritic",
+  "lemma": "nġr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Bewachung, Wache, Schutz",
+        "en": "guarding, watch, protection",
+        "he": "שמירה, משמר, הגנה",
+        "ru": "охрана, караул, защита",
+        "uk": "охорона, варта, захист"
+      },
+      "id": "ULR-02601-1",
+      "pos": "noun"
+    },
+    {
+      "gloss": {
+        "de": "Wächter, Beschützer",
+        "en": "guard, guardian, watchman",
+        "he": "שומר, מאבטח",
+        "ru": "страж, охранник, караульный",
+        "uk": "страж, охоронець, вартовий"
+      },
+      "id": "ULR-02601-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nġr",
+      "key": "nġr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3077",
+      "label": "nġr",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nġr",
+      "key": "2:|n-θ̣-r|#7",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%90%F0%90%8E%99%F0%90%8E%97#Noun",
+      "note": "the noun section 'watchman, guard' belongs to nġr",
+      "source": "wiktionary"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "nġr-II",
+      "note": "'Bewachung' is the abstract noun 'guarding, watch'",
+      "sense": "ULR-02601-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "nġr-III",
+      "note": "'Wächter' is the agent noun 'guard, guardian'",
+      "sense": "ULR-02601-2",
+      "source": "lupt"
+    }
+  ]
+}

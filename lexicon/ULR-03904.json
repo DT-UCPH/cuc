@@ -1,0 +1,51 @@
+{
+  "homonym": "I",
+  "id": "ULR-03904",
+  "language": "ugaritic",
+  "lemma": "šlm",
+  "pos": "noun",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Frieden, Wohlergehen, Gesundheit",
+        "en": "peace, well-being, health",
+        "he": "שלום, שלֵמות, בריאות",
+        "ru": "мир, благополучие, здоровье",
+        "uk": "мир, добробут, здоров'я"
+      },
+      "id": "ULR-03904-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šlm (I)",
+      "key": "šlm (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4040",
+      "label": "šlm (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šlm (I)",
+      "key": "2:|s1-l-m|#7",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šlm-I",
+      "note": "'Frieden, Heil' = DULAT šlm (I) 'peace, health, well-being'",
+      "source": "lupt"
+    }
+  ]
+}

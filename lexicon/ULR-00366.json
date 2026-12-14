@@ -1,0 +1,52 @@
+{
+  "id": "ULR-00366",
+  "language": "ugaritic",
+  "lemma": "/ġ-l-l/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "einführen, eindringen, eintauchen",
+        "en": "to insert, penetrate, plunge",
+        "he": "להכניס, לחדור, לטבול",
+        "ru": "вставлять, проникать, погружать",
+        "uk": "вставляти, проникати, занурювати"
+      },
+      "id": "ULR-00366-1",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ġ-l-l/",
+      "key": "/ġ-l-l/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1663",
+      "label": "/ġ-l-l/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ġ-l-l/",
+      "key": "1:|ɣ-l-l| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ġll-I",
+      "note": "'hineingehen, eindringen, eintauchen' is the verbal root /ġ-l-l/, not either ġll noun",
+      "sense": "ULR-00366-1",
+      "source": "lupt"
+    }
+  ]
+}

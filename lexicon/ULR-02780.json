@@ -1,0 +1,61 @@
+{
+  "id": "ULR-02780",
+  "language": "ugaritic",
+  "lemma": "prṭl",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kraut, Pflanze (Deutung unsicher)",
+        "en": "herb, plant (interpretation uncertain)",
+        "he": "עשב, צמח (פירוש לא ודאי)",
+        "ru": "трава, растение (толкование неуверенно)",
+        "uk": "трава, рослина (тлумачення непевне)"
+      },
+      "id": "ULR-02780-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Art Turban (alternative Deutung)",
+        "en": "type of turban (alternate interpretation)",
+        "he": "סוג טורבן (פירוש חלופי)",
+        "ru": "вид тюрбана (альтернативное толкование)",
+        "uk": "вид тюрбана (альтернативне тлумачення)"
+      },
+      "id": "ULR-02780-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states prṭl",
+      "key": "prṭl",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3395",
+      "label": "prṭl",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|p-D-l|#2",
+      "note": "'a kind of turban' is GlOS's explicitly contrasted interpretation of the sole prṭl attestation that DULAT reads as 'a herb'",
+      "sense": "ULR-02780-2",
+      "source": "glos"
+    }
+  ]
+}

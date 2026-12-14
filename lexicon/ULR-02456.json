@@ -1,0 +1,45 @@
+{
+  "homonym": "I",
+  "id": "ULR-02456",
+  "language": "ugaritic",
+  "lemma": "mṣry",
+  "pos": "gentilic",
+  "senses": [
+    {
+      "gloss": {
+        "de": "ägyptisch, Ägypter",
+        "en": "Egyptian",
+        "he": "מצרי",
+        "ru": "египетский, египтянин",
+        "uk": "єгипетський, єгиптянин"
+      },
+      "id": "ULR-02456-1",
+      "pos": "gentilic"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṣry (I)",
+      "key": "mṣry (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2899",
+      "label": "mṣry (I)",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mṣry",
+      "note": "'ägyptisch, Ägypter' = DULAT mṣry (I) 'Egyptian'",
+      "sense": "ULR-02456-1",
+      "source": "lupt"
+    }
+  ]
+}

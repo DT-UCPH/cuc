@@ -1,0 +1,52 @@
+{
+  "homonym": "I",
+  "id": "ULR-00712",
+  "language": "ugaritic",
+  "lemma": "ảkl",
+  "pos": "adjective",
+  "senses": [
+    {
+      "gloss": {
+        "de": "gefräßig, Vielfraß",
+        "en": "voracious, glutton",
+        "he": "רעבתן, זללן",
+        "ru": "прожорливый, обжора",
+        "uk": "ненажерливий, ненажера"
+      },
+      "id": "ULR-00712-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảkl (I)",
+      "key": "akl (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "245",
+      "label": "ảkl (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảkl (I)",
+      "key": "1:|ʔ-k-l|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảkl",
+      "note": "the parsed entry is ảkl(1) /ʾākilu/, the active participle 'eater' = DULAT ảkl (I) 'voracious, glutton'; ảkl(2) 'food' is another entry lost to #110",
+      "sense": "ULR-00712-1",
+      "source": "huehnergard"
+    }
+  ]
+}

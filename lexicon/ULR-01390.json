@@ -1,0 +1,55 @@
+{
+  "homonym": "II",
+  "id": "ULR-01390",
+  "language": "ugaritic",
+  "lemma": "gpn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Geschirr, Zaumzeug",
+        "en": "harness",
+        "he": "רתמה",
+        "ru": "упряжь",
+        "uk": "збруя"
+      },
+      "id": "ULR-01390-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gpn (II)",
+      "key": "gpn (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1591",
+      "label": "gpn (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gpn (II)",
+      "key": "1:|g-p-p|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gpn-II",
+      "note": "'Reit- od. Zugtiergeschirr' = DULAT gpn (II) 'harness'",
+      "sense": "ULR-01390-1",
+      "source": "lupt"
+    }
+  ]
+}

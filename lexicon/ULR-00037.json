@@ -1,0 +1,45 @@
+{
+  "homonym": "II",
+  "id": "ULR-00037",
+  "language": "ugaritic",
+  "lemma": "-m",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "emphatisches oder determinierendes Enklitikon",
+        "en": "emphatic or determinative enclitic",
+        "he": "חלקיק אנקליטי מדגיש או מגדיר",
+        "ru": "усилительная или определительная энклитика",
+        "uk": "підсилювальна або означальна енклітика"
+      },
+      "id": "ULR-00037-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states -m (II)",
+      "key": "-m (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2547",
+      "label": "-m (II)",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "-m",
+      "note": "/-mi/, /-ma/, /-mā/ 'enclitic particle' = DULAT -m (II), the emphatic/determinative enclitic, not adverbial /-am/",
+      "sense": "ULR-00037-1",
+      "source": "huehnergard"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "homonym": "II",
+  "id": "ULR-01811",
+  "language": "ugaritic",
+  "lemma": "klt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Gesamtheit, alles; Maß, Menge",
+        "en": "entirety, the whole; measure, quantity",
+        "he": "כלל, הכול; מידה, כמות",
+        "ru": "совокупность, всё; мера",
+        "uk": "сукупність, усе; міра"
+      },
+      "id": "ULR-01811-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states klt (II)",
+      "key": "klt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2270",
+      "label": "klt (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states klt (II)",
+      "key": "1:|k-l-l| (1)#8",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "klt-I",
+      "note": "Gesamtheit, Alles = measure/amount/quantity.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "klt",
+      "note": "'all, entirety' = DULAT klt (II), which LUPT's klt-I 'Gesamtheit, Alles' already points at — not the bride",
+      "sense": "ULR-01811-1",
+      "source": "huehnergard"
+    }
+  ]
+}

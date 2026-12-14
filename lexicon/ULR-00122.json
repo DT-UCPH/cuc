@@ -1,0 +1,51 @@
+{
+  "id": "ULR-00122",
+  "language": "ugaritic",
+  "lemma": "/k-b-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "ehren, huldigen, willkommen heißen",
+        "en": "to honour, pay homage to, welcome",
+        "he": "לכבד, לחלוק כבוד, לקבל בברכה",
+        "ru": "почитать, воздавать честь",
+        "uk": "шанувати, віддавати шану"
+      },
+      "id": "ULR-00122-1",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /k-b-d/",
+      "key": "/k-b-d/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2189",
+      "label": "/k-b-d/",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "kbd-I",
+      "note": "CROSS-LEMMA: 'die Ehre erweisen, verehren' = DULAT /k-b-d/ vb, D stem 'to honour, pay homage to' p.419",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8B%F0%90%8E%81%F0%90%8E%84#Verb",
+      "note": "'to extol' = DULAT /k-b-d/ vb",
+      "source": "wiktionary"
+    }
+  ]
+}

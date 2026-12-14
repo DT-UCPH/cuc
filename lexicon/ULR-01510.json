@@ -1,0 +1,63 @@
+{
+  "homonym": "I",
+  "id": "ULR-01510",
+  "language": "ugaritic",
+  "lemma": "ỉb",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Feind",
+        "en": "enemy",
+        "he": "אויב",
+        "ru": "враг",
+        "uk": "ворог"
+      },
+      "id": "ULR-01510-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉb (I)",
+      "key": "ib (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "5",
+      "label": "ỉb (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉb (I)",
+      "key": "1:|ʔ-y-b|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ỉb",
+      "note": "'enemy' (confirming the auto-link)",
+      "sense": "ULR-01510-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ib-I",
+      "note": "'Feind' = enemy",
+      "sense": "ULR-01510-1",
+      "source": "lupt"
+    }
+  ]
+}

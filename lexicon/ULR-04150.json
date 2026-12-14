@@ -1,0 +1,75 @@
+{
+  "homonym": "I",
+  "id": "ULR-04150",
+  "language": "ugaritic",
+  "lemma": "ʕm",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "mit, zusammen mit; zu, hin",
+        "en": "with, together with; to, towards",
+        "he": "עם, יחד עם; אל",
+        "ru": "с, вместе с; к",
+        "uk": "з, разом з; до"
+      },
+      "id": "ULR-04150-1",
+      "pos": "preposition"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕm (I)",
+      "key": "ʕm (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "932",
+      "label": "ʕm (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕm (I)",
+      "key": "1:|ʕ-m-m| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ˁm-II",
+      "note": "mit, bei, zu = with/towards.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ʿm-I",
+      "note": "'with, in the company of' = the preposition",
+      "sense": "ULR-04150-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ʕm",
+      "note": "'до' = the preposition",
+      "sense": "ULR-04150-1",
+      "source": "ukrainian"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%93%F0%90%8E%8E#Preposition",
+      "note": "'with'",
+      "sense": "ULR-04150-1",
+      "source": "wiktionary"
+    }
+  ]
+}

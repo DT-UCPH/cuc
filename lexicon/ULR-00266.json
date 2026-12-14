@@ -1,0 +1,80 @@
+{
+  "id": "ULR-00266",
+  "language": "ugaritic",
+  "lemma": "/q-l/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "fallen",
+        "en": "to fall down",
+        "he": "לנפול",
+        "ru": "падать",
+        "uk": "падати"
+      },
+      "id": "ULR-00266-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "gefällt oder geopfert werden",
+        "en": "to be felled or sacrificed",
+        "he": "להיות מופל או מוקרב לקורבן",
+        "ru": "быть поваленным или принесённым в жертву",
+        "uk": "бути зваленим або принесеним у жертву"
+      },
+      "id": "ULR-00266-2",
+      "pos": "root",
+      "stem": "Gp"
+    },
+    {
+      "gloss": {
+        "de": "zu Fall bringen, hinabwerfen, fällen, niederschlagen",
+        "en": "to cause to fall, throw down, fell, knock down",
+        "he": "להפיל, להשליך, להכות ארצה",
+        "ru": "ронять, бросать вниз, валить, сбивать",
+        "uk": "ронити, кидати вниз, валити, збивати"
+      },
+      "id": "ULR-00266-3",
+      "pos": "root",
+      "stem": "Š"
+    },
+    {
+      "gloss": {
+        "de": "hinabgehen, sich begeben, erreichen, eintreten",
+        "en": "to go down, make for, reach, enter",
+        "he": "לרדת, לפנות אל, להגיע, להיכנס",
+        "ru": "спускаться, направляться, достигать, входить",
+        "uk": "спускатися, прямувати, досягати, входити"
+      },
+      "id": "ULR-00266-4",
+      "pos": "root",
+      "stem": "Št"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-l/",
+      "key": "/q-l/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3476",
+      "label": "/q-l/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-l/",
+      "key": "1:|ḳ-y-l|#1",
+      "source": "glos"
+    }
+  ]
+}

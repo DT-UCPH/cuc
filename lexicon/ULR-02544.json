@@ -1,0 +1,43 @@
+{
+  "id": "ULR-02544",
+  "language": "ugaritic",
+  "lemma": "nn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Nn (Personenname)",
+        "en": "Nn (personal name)",
+        "he": "נן (שם פרטי)",
+        "ru": "Nn (личное имя)",
+        "uk": "Nn (особове ім'я)"
+      },
+      "id": "ULR-02544-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nn",
+      "key": "nn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3125",
+      "label": "nn",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "nn",
+      "source": "lupt"
+    }
+  ]
+}

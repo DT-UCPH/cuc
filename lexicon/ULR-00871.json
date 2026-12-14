@@ -1,0 +1,62 @@
+{
+  "homonym": "I",
+  "id": "ULR-00871",
+  "language": "ugaritic",
+  "lemma": "ảrn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kasten, Lade, Truhe",
+        "en": "chest, box, coffer",
+        "he": "ארגז, תיבה",
+        "ru": "сундук, ящик, ларец",
+        "uk": "скриня, ящик, скринька"
+      },
+      "id": "ULR-00871-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảrn (I)",
+      "key": "arn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "579",
+      "label": "ảrn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảrn (I)",
+      "key": "1:|ʔ-r-n| (3)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%80%F0%90%8E%97%F0%90%8E%90#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "arn",
+      "note": "'Kasten, Lade' = DULAT ảrn (I) 'chest', not either proper name",
+      "sense": "ULR-00871-1",
+      "source": "lupt"
+    }
+  ]
+}

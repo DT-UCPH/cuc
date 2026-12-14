@@ -1,0 +1,60 @@
+{
+  "id": "ULR-00120",
+  "language": "ugaritic",
+  "lemma": "/h-r-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "empfangen, schwanger werden",
+        "en": "to conceive, become pregnant",
+        "he": "להרות, להיכנס להיריון",
+        "ru": "зачать, забеременеть",
+        "uk": "зачати, завагітніти"
+      },
+      "id": "ULR-00120-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /h-r-y/",
+      "key": "/h-r-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1788",
+      "label": "/h-r-y/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|h-r-y| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "hry",
+      "note": "'empfangen, schwanger werden' is the verbal root /h-r-y/ 'to conceive', not either hry name",
+      "sense": "ULR-00120-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%85%F0%90%8E%97%F0%90%8E%8A#Verb",
+      "note": "live raw page defines 'to conceive (a child)' = verbal root /h-r-y/, not either hry name",
+      "sense": "ULR-00120-1",
+      "source": "wiktionary"
+    }
+  ]
+}

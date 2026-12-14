@@ -1,0 +1,71 @@
+{
+  "homonym": "I",
+  "id": "ULR-01796",
+  "language": "ugaritic",
+  "lemma": "klb",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Hund",
+        "en": "dog",
+        "he": "כלב",
+        "ru": "пёс, собака",
+        "uk": "пес, собака"
+      },
+      "id": "ULR-01796-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states klb (I)",
+      "key": "klb (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2254",
+      "label": "klb (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states klb (I)",
+      "key": "1:|k-l-b| (1)#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "klb",
+      "note": "'Hund' = dog",
+      "sense": "ULR-01796-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "klb",
+      "note": "'пес' = dog (confirming the auto-link)",
+      "sense": "ULR-01796-1",
+      "source": "ukrainian"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8B%F0%90%8E%8D%F0%90%8E%81#Noun",
+      "note": "'dog' (confirming the auto-link)",
+      "sense": "ULR-01796-1",
+      "source": "wiktionary"
+    }
+  ]
+}

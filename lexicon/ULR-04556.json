@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-04556",
+  "language": "ugaritic",
+  "lemma": "ḫpn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Mantel, Umhang; Satteldecke",
+        "en": "cloak, mantle; saddlecloth",
+        "he": "מעיל, גלימה; מרדעת",
+        "ru": "плащ, накидка; попона",
+        "uk": "плащ, накидка; попона"
+      },
+      "id": "ULR-04556-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫpn (I)",
+      "key": "ḫpn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2081",
+      "label": "ḫpn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫpn (I)",
+      "key": "1:|x-p-y|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḫpn",
+      "note": "'Mantel, Umhang, Satteldecke' = DULAT ḫpn (I), 'a garment or accessory'",
+      "sense": "ULR-04556-1",
+      "source": "lupt"
+    }
+  ]
+}

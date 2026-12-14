@@ -1,0 +1,62 @@
+{
+  "homonym": "I",
+  "id": "ULR-02015",
+  "language": "ugaritic",
+  "lemma": "ll",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Nacht, Einbruch der Nacht",
+        "en": "night, nightfall",
+        "he": "לילה, רדת הלילה",
+        "ru": "ночь, наступление ночи",
+        "uk": "ніч, настання ночі"
+      },
+      "id": "ULR-02015-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ll (I)",
+      "key": "ll (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2499",
+      "label": "ll (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ll (I)",
+      "key": "2:|l-y-l(-y)|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8D%F0%90%8E%8D#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ll-I",
+      "note": "'Nacht' = DULAT ll (I) 'night'",
+      "sense": "ULR-02015-1",
+      "source": "lupt"
+    }
+  ]
+}

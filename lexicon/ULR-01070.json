@@ -1,0 +1,44 @@
+{
+  "homonym": "III",
+  "id": "ULR-01070",
+  "language": "ugaritic",
+  "lemma": "bn",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "in, aus (Variante von b)",
+        "en": "in, from (variant of b)",
+        "he": "ב־, מן (וריאנט של b)",
+        "ru": "в, из (вариант b)",
+        "uk": "в, з (варіант b)"
+      },
+      "id": "ULR-01070-1",
+      "pos": "preposition"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bn (III)",
+      "key": "bn (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1213",
+      "label": "bn (III)",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bn-IV",
+      "note": "LUPT IV 'siehe b' = DULAT bn (III) 'cf. b (I)'; LUPT III is NOT this",
+      "source": "lupt"
+    }
+  ]
+}

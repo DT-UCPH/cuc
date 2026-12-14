@@ -1,0 +1,62 @@
+{
+  "homonym": "I",
+  "id": "ULR-01224",
+  "language": "ugaritic",
+  "lemma": "dg",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Fisch",
+        "en": "fish",
+        "he": "דג",
+        "ru": "рыба",
+        "uk": "риба"
+      },
+      "id": "ULR-01224-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dg (I)",
+      "key": "dg (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1370",
+      "label": "dg (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dg (I)",
+      "key": "1:|d-g|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%84%F0%90%8E%82#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dg",
+      "note": "'Fisch(e)' = DULAT dg (I) 'fish'",
+      "sense": "ULR-01224-1",
+      "source": "lupt"
+    }
+  ]
+}

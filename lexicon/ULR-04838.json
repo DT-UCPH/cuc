@@ -1,0 +1,52 @@
+{
+  "homonym": "II",
+  "id": "ULR-04838",
+  "language": "ugaritic",
+  "lemma": "ṯmn",
+  "pos": "adjective",
+  "senses": [
+    {
+      "gloss": {
+        "de": "achter",
+        "en": "eighth",
+        "he": "שמיני",
+        "ru": "восьмой",
+        "uk": "восьмий"
+      },
+      "id": "ULR-04838-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯmn (II)",
+      "key": "ṯmn (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4553",
+      "label": "ṯmn (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "2:|θ-m-n-y|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯmn-II",
+      "note": "'achter' = DULAT ṯmn (II) 'eighth'",
+      "sense": "ULR-04838-1",
+      "source": "lupt"
+    }
+  ]
+}

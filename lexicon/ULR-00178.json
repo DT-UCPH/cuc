@@ -1,0 +1,52 @@
+{
+  "id": "ULR-00178",
+  "language": "ugaritic",
+  "lemma": "/m-š-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "ein Fahrzeug in Bewegung setzen, es fahren",
+        "en": "to set a vehicle in motion, to drive it",
+        "he": "להניע רכב, לנהוג בו",
+        "ru": "приводить повозку в движение, ехать",
+        "uk": "приводити воза в рух, їхати"
+      },
+      "id": "ULR-00178-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-š-r/",
+      "key": "/m-š-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2926",
+      "label": "/m-š-r/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-š-r/",
+      "key": "2:|m-s1-r|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mšr-I",
+      "note": "CROSS-LEMMA: '(den Wagen) ziehen lassen, fahren' is the VERB = DULAT /m-š-r/ 'to set a vehicle in motion'",
+      "sense": "ULR-00178-1",
+      "source": "lupt"
+    }
+  ]
+}

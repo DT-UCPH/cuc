@@ -1,0 +1,52 @@
+{
+  "homonym": "I",
+  "id": "ULR-02373",
+  "language": "ugaritic",
+  "lemma": "mšt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Trinkgelage, Gastmahl",
+        "en": "banquet, drinking feast",
+        "he": "משתה, סעודת שתייה",
+        "ru": "пир, пиршество с возлияниями",
+        "uk": "бенкет, бенкет із питтям"
+      },
+      "id": "ULR-02373-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mšt (I)",
+      "key": "mšt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2934",
+      "label": "mšt (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mšt (I)",
+      "key": "2:|s1-t-y| (1)#5",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "mšt",
+      "note": "'Trinkgelage, Gastmahl' = the banquet interpretation of DULAT mšt (I)'s uncertain context, supported independently by GlOS, not the personal name",
+      "sense": "ULR-02373-1",
+      "source": "lupt"
+    }
+  ]
+}

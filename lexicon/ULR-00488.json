@@ -1,0 +1,45 @@
+{
+  "id": "ULR-00488",
+  "language": "ugaritic",
+  "lemma": "/ʕ-t-k/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "festbinden, befestigen, binden",
+        "en": "to tie, fasten, bind",
+        "he": "לקשור, להדק, לכרוך",
+        "ru": "привязывать, закреплять, связывать",
+        "uk": "прив'язувати, закріплювати, зв'язувати"
+      },
+      "id": "ULR-00488-1",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-t-k/",
+      "key": "/ʕ-t-k/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1070",
+      "label": "/ʕ-t-k/",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ˁtk-I",
+      "note": "'festbinden, befestigen' is the verbal root /ʕ-t-k/, not the monster name or adjective",
+      "sense": "ULR-00488-1",
+      "source": "lupt"
+    }
+  ]
+}

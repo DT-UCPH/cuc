@@ -1,0 +1,75 @@
+{
+  "id": "ULR-00526",
+  "language": "ugaritic",
+  "lemma": "/ḫ-l-q/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "zugrunde gehen, verloren gehen",
+        "en": "to perish, be lost",
+        "he": "לאבוד, להיעלם",
+        "ru": "погибать, пропадать",
+        "uk": "гинути, пропадати"
+      },
+      "id": "ULR-00526-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "zerstören",
+        "en": "to destroy",
+        "he": "להשמיד",
+        "ru": "уничтожать",
+        "uk": "знищувати"
+      },
+      "id": "ULR-00526-2",
+      "pos": "root",
+      "stem": "D"
+    },
+    {
+      "gloss": {
+        "de": "zerstört oder verwüstet werden",
+        "en": "to be destroyed or devastated",
+        "he": "להיהרס או להיחרב",
+        "ru": "быть уничтоженным или разорённым",
+        "uk": "бути знищеним або спустошеним"
+      },
+      "id": "ULR-00526-3",
+      "pos": "root",
+      "stem": "Dp"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-l-q/",
+      "key": "/ḫ-l-q/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2042",
+      "label": "/ḫ-l-q/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|x-l-ḳ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ḫlq-I",
+      "note": "the verbal 'zugrunde gehen' entry belongs to /ḫ-l-q/, not the adjective/noun ḫlq selected by spelling alone",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ULR-00194",
+  "language": "ugaritic",
+  "lemma": "/n-d-p/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "werfen",
+        "en": "to throw",
+        "he": "לזרוק",
+        "ru": "бросать",
+        "uk": "кидати"
+      },
+      "id": "ULR-00194-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-d-p/",
+      "key": "/n-d-p/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3054",
+      "label": "/n-d-p/",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|n-d-p|#1",
+      "note": "'to throw' = the sole /n-d-p/ root; the malformed target delimiter does not denote another word",
+      "sense": "ULR-00194-1",
+      "source": "glos"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "homonym": "I",
+  "id": "ULR-01931",
+  "language": "ugaritic",
+  "lemma": "ktt",
+  "pos": "adjective",
+  "senses": [
+    {
+      "gloss": {
+        "de": "gemahlen, zerstoßen",
+        "en": "ground, powdered; beaten small",
+        "he": "טחון, כתוש",
+        "ru": "молотый, толчёный",
+        "uk": "мелений, товчений"
+      },
+      "id": "ULR-01931-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ktt (I)",
+      "key": "ktt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2412",
+      "label": "ktt (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ktt (I)",
+      "key": "1:|k-t-t|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 7.0,
+      "decided": "auto",
+      "evidence": "scored 7.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8B%F0%90%8E%9A%F0%90%8E%9A#Adjective",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ktt",
+      "note": "'klein, in Stücke geschlagen' = DULAT ktt (I) 'ground, powdered'",
+      "sense": "ULR-01931-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-00893",
+  "language": "ugaritic",
+  "lemma": "ảry",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gefährte, Verwandter, Freund",
+        "en": "fellow, kinsman, friend",
+        "he": "רֵע, קרוב, ידיד",
+        "ru": "родич, товарищ",
+        "uk": "родич, товариш"
+      },
+      "id": "ULR-00893-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảry (I)",
+      "key": "ary (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "625",
+      "label": "ảry (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảry (I)",
+      "key": "1:|ʔ-r-y|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ary",
+      "note": "'Verwandte(r)' = DULAT ảry (I) 'fellow, friend, kin'",
+      "sense": "ULR-00893-1",
+      "source": "lupt"
+    }
+  ]
+}

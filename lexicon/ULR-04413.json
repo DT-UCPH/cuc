@@ -1,0 +1,71 @@
+{
+  "homonym": "I",
+  "id": "ULR-04413",
+  "language": "ugaritic",
+  "lemma": "ḥrš",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Handwerker, Hersteller, Baumeister",
+        "en": "craftsman, artisan, builder",
+        "he": "אומן, חרש, בנאי",
+        "ru": "ремесленник, мастер, строитель",
+        "uk": "ремісник, майстер, будівничий"
+      },
+      "id": "ULR-04413-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥrš (I)",
+      "key": "ḥrš (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1905",
+      "label": "ḥrš (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥrš (I)",
+      "key": "1:|ħ-r-s1|#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥrš-II",
+      "note": "'artisan, craftsman' (confirming the auto-link)",
+      "sense": "ULR-04413-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥrš-II",
+      "note": "'Handwerker, Hersteller' = DULAT ḥrš (I)",
+      "sense": "ULR-04413-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%88%F0%90%8E%97%F0%90%8E%8C#Noun",
+      "note": "one entry conflating 'craftsmanship' (DULAT ḥrš (I)) and 'spell' (ḥrš (II)), plus a 'childbirth' sense DULAT does not carry; mapped to the craftsman, the commoner word",
+      "sense": "ULR-04413-1",
+      "source": "wiktionary"
+    }
+  ]
+}

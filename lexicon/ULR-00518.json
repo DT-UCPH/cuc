@@ -1,0 +1,52 @@
+{
+  "id": "ULR-00518",
+  "language": "ugaritic",
+  "lemma": "/ḥ-t-k/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "bestimmen, entscheiden; herrschen über",
+        "en": "to determine, decide; to rule, exercise power over",
+        "he": "לקבוע, להחליט; למשול, לשלוט ב־",
+        "ru": "определять, решать; править, властвовать над",
+        "uk": "визначати, вирішувати; правити, панувати над"
+      },
+      "id": "ULR-00518-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-t-k/",
+      "key": "/ḥ-t-k/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1933",
+      "label": "/ḥ-t-k/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-t-k/",
+      "key": "1:|ħ-t-k|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ḥtk-I",
+      "note": "verbal root 'bestimmen, entscheiden, herrschen über' = DULAT /ḥ-t-k/, not any of the three nouns",
+      "sense": "ULR-00518-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "homonym": "I",
+  "id": "ULR-04660",
+  "language": "ugaritic",
+  "lemma": "ṣd",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Jagd",
+        "en": "hunt, hunting",
+        "he": "ציד",
+        "ru": "охота",
+        "uk": "полювання"
+      },
+      "id": "ULR-04660-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Wild, Jagdbeute; Wildbret; Proviant, Nahrung",
+        "en": "game, quarry; game meat; provisions, sustenance",
+        "he": "ציד, שלל; בשר ציד; צידה, מזון",
+        "ru": "дичь, добыча; мясо дичи; провизия, пропитание",
+        "uk": "дичина, здобич; м’ясо дичини; провізія, пожива"
+      },
+      "id": "ULR-04660-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṣd (I)",
+      "key": "ṣd (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3863",
+      "label": "ṣd (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṣd (I)",
+      "key": "2:|ṣ-w/y-d|#5",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ṣd-II",
+      "note": "'Jagd, Spiel' = the hunt sense of DULAT ṣd (I), not ṣd (II) 'roamer'",
+      "sense": "ULR-04660-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ṣd",
+      "note": "'provisions, sustenance or game' = the game/provisions sense of DULAT ṣd (I), not ṣd (II) 'roamer'",
+      "sense": "ULR-04660-2",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ṣd-I",
+      "note": "'Jagdbeute, Wildbret' = the game/venison sense of DULAT ṣd (I)",
+      "sense": "ULR-04660-2",
+      "source": "lupt"
+    }
+  ]
+}

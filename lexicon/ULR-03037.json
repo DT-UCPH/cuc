@@ -1,0 +1,69 @@
+{
+  "homonym": "I",
+  "id": "ULR-03037",
+  "language": "ugaritic",
+  "lemma": "rʕy",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Hirte",
+        "en": "shepherd",
+        "he": "רועה",
+        "ru": "пастух",
+        "uk": "пастух"
+      },
+      "id": "ULR-03037-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rʕy (I)",
+      "key": "rʕy (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3603",
+      "label": "rʕy (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rʕy (I)",
+      "key": "2:|r-ʕ-y| (1)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "rʿy",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%97%F0%90%8E%93%F0%90%8E%8A#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "rˁy",
+      "note": "'Hirte' = DULAT rʕy (I) 'shepherd'",
+      "sense": "ULR-03037-1",
+      "source": "lupt"
+    }
+  ]
+}

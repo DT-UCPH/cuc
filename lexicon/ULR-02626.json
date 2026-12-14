@@ -1,0 +1,62 @@
+{
+  "homonym": "I",
+  "id": "ULR-02626",
+  "language": "ugaritic",
+  "lemma": "nʕr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Junge, Bursche; Diener",
+        "en": "boy, lad; assistant, serving lad",
+        "he": "נער, בחור; משרת",
+        "ru": "мальчик, юноша; слуга",
+        "uk": "хлопець, юнак; слуга"
+      },
+      "id": "ULR-02626-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nʕr (I)",
+      "key": "nʕr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3028",
+      "label": "nʕr (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nʕr (I)",
+      "key": "2:|n-ʕ-r| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "nˁr-II",
+      "note": "Junge, Diener = boy/serving lad.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%90%F0%90%8E%93%F0%90%8E%97#Noun",
+      "note": "'boy, lad' (confirming the auto-link)",
+      "sense": "ULR-02626-1",
+      "source": "wiktionary"
+    }
+  ]
+}

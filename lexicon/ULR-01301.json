@@ -1,0 +1,54 @@
+{
+  "homonym": "II",
+  "id": "ULR-01301",
+  "language": "ugaritic",
+  "lemma": "dʕt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Schweiß",
+        "en": "sweat",
+        "he": "זיעה",
+        "ru": "пот",
+        "uk": "піт"
+      },
+      "id": "ULR-01301-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dʕt (II)",
+      "key": "dʕt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1343",
+      "label": "dʕt (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dʕt (II)",
+      "key": "2:|w-ð-ʕ|#3",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "dˁt-III",
+      "note": "Schweiß = sweat.",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ULR-00140",
+  "language": "ugaritic",
+  "lemma": "/l-b-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Ziegel machen, Ziegel formen",
+        "en": "to make bricks, mould bricks",
+        "he": "ללבן לבנים, לעצב לבנים",
+        "ru": "делать кирпичи",
+        "uk": "робити цеглу"
+      },
+      "id": "ULR-00140-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /l-b-n/",
+      "key": "/l-b-n/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2466",
+      "label": "/l-b-n/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|l-b-n| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "lbn-I",
+      "note": "CROSS-LEMMA: 'Ziegel streichen, formen' is the VERB = DULAT /l-b-n/ 'to make bricks'",
+      "sense": "ULR-00140-1",
+      "source": "lupt"
+    }
+  ]
+}

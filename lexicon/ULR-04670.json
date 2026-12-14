@@ -1,0 +1,61 @@
+{
+  "id": "ULR-04670",
+  "language": "ugaritic",
+  "lemma": "ṣdt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Wort unbekannter Bedeutung",
+        "en": "unidentified word",
+        "he": "מילה שמשמעותה אינה ידועה",
+        "ru": "слово с неустановленным значением",
+        "uk": "слово з невстановленим значенням"
+      },
+      "id": "ULR-04670-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Umherziehen, Jagdgesellschaft (alternative Deutung)",
+        "en": "roaming, hunting party (alternate interpretation)",
+        "he": "נדודים, חבורת ציד (פירוש חלופי)",
+        "ru": "скитание, охотничий отряд (альтернативное толкование)",
+        "uk": "мандрування, мисливський загін (альтернативне тлумачення)"
+      },
+      "id": "ULR-04670-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṣdt",
+      "key": "ṣdt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3874",
+      "label": "ṣdt",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|ṣ-w/y-d|#7",
+      "note": "'roaming, hunting party' is GlOS's interpretation of the sole uncertain ṣdt lexeme, not a separate word",
+      "sense": "ULR-04670-2",
+      "source": "glos"
+    }
+  ]
+}

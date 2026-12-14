@@ -1,0 +1,62 @@
+{
+  "homonym": "II",
+  "id": "ULR-01308",
+  "language": "ugaritic",
+  "lemma": "gb",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Rückgrat, Rücken; Lende; Rumpf",
+        "en": "spine, back; loin; body",
+        "he": "עמוד השדרה, גב; חלציים; גוף",
+        "ru": "позвоночник, спина; поясница; туловище",
+        "uk": "хребет, спина; поперек; тулуб"
+      },
+      "id": "ULR-01308-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gb (II)",
+      "key": "gb (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1502",
+      "label": "gb (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gb (II)",
+      "key": "1:|g-n-b| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 5.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%82%F0%90%8E%81#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "gb",
+      "note": "'Rumpf, Körper' = DULAT gb (II) 'spine, back; loin; body', not the cult installation",
+      "sense": "ULR-01308-1",
+      "source": "lupt"
+    }
+  ]
+}

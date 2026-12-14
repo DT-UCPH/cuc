@@ -1,0 +1,55 @@
+{
+  "homonym": "II",
+  "id": "ULR-03891",
+  "language": "ugaritic",
+  "lemma": "šỉr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "ein Flächenmaß",
+        "en": "a unit of area measure",
+        "he": "מידת שטח",
+        "ru": "мера площади",
+        "uk": "міра площі"
+      },
+      "id": "ULR-03891-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šỉr (II)",
+      "key": "šir (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3957",
+      "label": "šỉr (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šỉr (II)",
+      "key": "2:|s1-ʔ-r| (3)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šir-II",
+      "note": "'ein Flächenmaß (für Felder)' = DULAT šỉr (II) 'unit of area measure'",
+      "sense": "ULR-03891-1",
+      "source": "lupt"
+    }
+  ]
+}

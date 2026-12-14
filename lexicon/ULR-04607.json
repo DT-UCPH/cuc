@@ -1,0 +1,91 @@
+{
+  "homonym": "I",
+  "id": "ULR-04607",
+  "language": "ugaritic",
+  "lemma": "ḫtn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schwiegersohn, Verschwägerter",
+        "en": "son-in-law, relative by marriage",
+        "he": "חתן, קרוב מחמת נישואין",
+        "ru": "зять, родственник по браку",
+        "uk": "зять, родич через шлюб"
+      },
+      "id": "ULR-04607-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Heirat, Hochzeit; Verschwägerung",
+        "en": "marriage, wedding; relationship by marriage",
+        "he": "נישואין, חתונה; קרבת נישואין",
+        "ru": "брак, свадьба; родство по браку",
+        "uk": "шлюб, весілля; спорідненість через шлюб"
+      },
+      "id": "ULR-04607-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫtn (I)",
+      "key": "ḫtn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2150",
+      "label": "ḫtn (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%83%F0%90%8E%9A%F0%90%8E%90#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "confidence": 7.0,
+      "decided": "auto",
+      "evidence": "scored 7.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%83%F0%90%8E%9A%F0%90%8E%90#Noun~2",
+      "source": "wiktionary"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%83%F0%90%8E%9A%F0%90%8E%90#Verb",
+      "source": "wiktionary"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ḫtn-I",
+      "note": "'Verschwägerter, Schwiegersohn' = the relative-by-marriage/son-in-law sense of DULAT ḫtn (I), not the personal name",
+      "sense": "ULR-04607-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ḫtn-II",
+      "note": "'das Heiraten, die Verschwägerung' = the wedding/marriage-relationship sense of DULAT ḫtn (I), not the personal name",
+      "sense": "ULR-04607-2",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "ULR-ejdtsp",
+  "language": "ugaritic",
+  "lemma": "mỉ/ủd",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "reichlich, sehr, in hohem Maße, unablässig",
+        "en": "abundantly, greatly, very much, incessantly",
+        "he": "בשפע, מאוד, במידה רבה, בלי הרף",
+        "ru": "обильно, чрезвычайно, очень, непрестанно",
+        "uk": "рясно, надзвичайно, дуже, безперестанку"
+      },
+      "id": "ULR-ejdtsp-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mỉ/ủd",
+      "key": "mi/ud",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2551",
+      "label": "mỉ/ủd",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 1.00",
+      "key": "2:|m-ʔ-d|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mud",
+      "source": "lupt"
+    }
+  ]
+}

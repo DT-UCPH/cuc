@@ -1,0 +1,51 @@
+{
+  "id": "ULR-00050",
+  "language": "ugaritic",
+  "lemma": "/b-k-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "weinen, klagen, trauern",
+        "en": "to weep, cry, mourn",
+        "he": "לבכות, להתאבל",
+        "ru": "плакать, рыдать, оплакивать",
+        "uk": "плакати, ридати, оплакувати"
+      },
+      "id": "ULR-00050-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-k-y/",
+      "key": "/b-k-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1183",
+      "label": "/b-k-y/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|b-k-y|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√bky",
+      "source": "huehnergard"
+    }
+  ]
+}

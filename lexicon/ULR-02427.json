@@ -1,0 +1,48 @@
+{
+  "homonym": "I",
+  "id": "ULR-02427",
+  "language": "ugaritic",
+  "lemma": "mḫr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Preis, Gegenwert",
+        "en": "price, commercial value",
+        "he": "מחיר, ערך",
+        "ru": "цена, стоимость",
+        "uk": "ціна, вартість"
+      },
+      "id": "ULR-02427-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mḫr (I)",
+      "key": "mḫr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2680",
+      "label": "mḫr (I)",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mḫr-I",
+      "note": "'Gegenwert, Kaufpreis' = DULAT mḫr (I) 'price'",
+      "sense": "ULR-02427-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "homonym": "II",
+  "id": "ULR-01481",
+  "language": "ugaritic",
+  "lemma": "hr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Empfängnis",
+        "en": "conception",
+        "he": "התעברות",
+        "ru": "зачатие",
+        "uk": "зачаття"
+      },
+      "id": "ULR-01481-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hr (II)",
+      "key": "hr (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1780",
+      "label": "hr (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hr (II)",
+      "key": "1:|h-r-y| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "hr-II",
+      "note": "'Empfängnis' = DULAT hr (II) 'conception'",
+      "sense": "ULR-01481-1",
+      "source": "lupt"
+    }
+  ]
+}

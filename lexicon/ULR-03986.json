@@ -1,0 +1,55 @@
+{
+  "homonym": "III",
+  "id": "ULR-03986",
+  "language": "ugaritic",
+  "lemma": "šr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Fürst, Herrscher, Anführer",
+        "en": "prince, sovereign, leader",
+        "he": "נסיך, שליט, מנהיג",
+        "ru": "князь, правитель, вождь",
+        "uk": "князь, володар, провідник"
+      },
+      "id": "ULR-03986-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šr (III)",
+      "key": "šr (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4141",
+      "label": "šr (III)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šr (III)",
+      "key": "2:|s2-r-r|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šr-III",
+      "note": "'Leiter, Anführer, Vorsteher' = DULAT šr (III), whose first sense is 'Prince, Sovereign'",
+      "sense": "ULR-03986-1",
+      "source": "lupt"
+    }
+  ]
+}

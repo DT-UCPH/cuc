@@ -1,0 +1,130 @@
+{
+  "id": "ULR-00571",
+  "language": "ugaritic",
+  "lemma": "/ṯ-b/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "zurückkehren, sich umdrehen, zurückgehen, sich begeben, hindurchgehen",
+        "en": "to return, turn around, go back, make one's way, go through",
+        "he": "לחזור, לשוב, להסתובב, לעשות את דרכו, לעבור",
+        "ru": "возвращаться, оборачиваться, идти назад, направляться, проходить",
+        "uk": "повертатися, обертатися, іти назад, прямувати, проходити"
+      },
+      "id": "ULR-00571-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "wieder etwas tun; wiederholen",
+        "en": "to go back to doing something; to repeat",
+        "he": "לחזור ולעשות; לחזור על",
+        "ru": "возвращаться к действию; повторять",
+        "uk": "повертатися до дії; повторювати"
+      },
+      "id": "ULR-00571-2",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "antworten",
+        "en": "to answer",
+        "he": "לענות",
+        "ru": "отвечать",
+        "uk": "відповідати"
+      },
+      "id": "ULR-00571-3",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "sich zuwenden, sich um etwas kümmern",
+        "en": "to turn to, attend to",
+        "he": "לפנות אל, לטפל ב־",
+        "ru": "обращаться к, уделять внимание",
+        "uk": "звертатися до, приділяти увагу"
+      },
+      "id": "ULR-00571-4",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "sich umdrehen",
+        "en": "to turn oneself",
+        "he": "להסתובב",
+        "ru": "поворачиваться",
+        "uk": "обертатися"
+      },
+      "id": "ULR-00571-5",
+      "pos": "root",
+      "stem": "L"
+    },
+    {
+      "gloss": {
+        "de": "sich umdrehen",
+        "en": "to turn oneself",
+        "he": "להסתובב",
+        "ru": "поворачиваться",
+        "uk": "обертатися"
+      },
+      "id": "ULR-00571-6",
+      "pos": "root",
+      "stem": "R"
+    },
+    {
+      "gloss": {
+        "de": "Nachricht oder Antwort senden, antworten; zurückbringen, zurücksenden",
+        "en": "to send word or an answer, to answer; to return or send back",
+        "he": "לשלוח דבר או תשובה, להשיב; להחזיר, לשלוח חזרה",
+        "ru": "посылать весть или ответ, отвечать; возвращать, отсылать назад",
+        "uk": "надсилати звістку або відповідь, відповідати; повертати, відсилати назад"
+      },
+      "id": "ULR-00571-7",
+      "pos": "root",
+      "stem": "Š"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-b/",
+      "key": "/ṯ-b/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4456",
+      "label": "/ṯ-b/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-b/",
+      "key": "2:|θ-w-b|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "√ṯwb",
+      "note": "Huehnergard /ṯ-w-b/ and DULAT /ṯ-b/ are notation variants of the same root 'return, repeat'",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%98%F0%90%8E%81#Verb",
+      "note": "the verb section 'to return, repeat' belongs to /ṯ-b/, not the noun ṯb 'repetition/intercalary month'",
+      "source": "wiktionary"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "homonym": "I",
+  "id": "ULR-02738",
+  "language": "ugaritic",
+  "lemma": "pr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Frucht",
+        "en": "fruit",
+        "he": "פרי",
+        "ru": "плод, фрукт",
+        "uk": "плід, фрукт"
+      },
+      "id": "ULR-02738-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pr (I)",
+      "key": "pr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3349",
+      "label": "pr (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pr (I)",
+      "key": "2:|p-r(-w/y)| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 5.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%94%F0%90%8E%97#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "pr",
+      "note": "'fruit' (confirming the auto-link)",
+      "sense": "ULR-02738-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "pr-I",
+      "note": "'(Baum-)Frucht, Obst' = fruit",
+      "sense": "ULR-02738-1",
+      "source": "lupt"
+    }
+  ]
+}

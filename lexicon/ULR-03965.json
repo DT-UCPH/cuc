@@ -1,0 +1,63 @@
+{
+  "homonym": "II",
+  "id": "ULR-03965",
+  "language": "ugaritic",
+  "lemma": "šnt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Schlaf",
+        "en": "sleep",
+        "he": "שינה",
+        "ru": "сон",
+        "uk": "сон"
+      },
+      "id": "ULR-03965-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šnt (II)",
+      "key": "šnt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4112",
+      "label": "šnt (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šnt (II)",
+      "key": "2:|w-s1-n|#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šnt-II",
+      "note": "the print reads 'šnt(2) see yšn', the sleep root, so DULAT šnt (II) 'sleep'",
+      "sense": "ULR-03965-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šnt-II",
+      "note": "'Schlaf, Todesschlaf' = DULAT šnt (II) 'sleep'",
+      "sense": "ULR-03965-1",
+      "source": "lupt"
+    }
+  ]
+}

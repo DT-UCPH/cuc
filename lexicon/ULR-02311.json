@@ -1,0 +1,62 @@
+{
+  "homonym": "I",
+  "id": "ULR-02311",
+  "language": "ugaritic",
+  "lemma": "mt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Toter; Sterblicher",
+        "en": "dead person; mortal",
+        "he": "מת; בן תמותה",
+        "ru": "мертвец; смертный",
+        "uk": "мрець; смертний"
+      },
+      "id": "ULR-02311-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mt (I)",
+      "key": "mt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2939",
+      "label": "mt (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mt (I)",
+      "key": "2:|m-w-t|#5",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "mt-II",
+      "note": "tot, Toter = dead person/deceased.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mt~3",
+      "note": "'мрець, смертний' = DULAT mt (I) 'dead person, mortal'",
+      "sense": "ULR-02311-1",
+      "source": "ukrainian"
+    }
+  ]
+}

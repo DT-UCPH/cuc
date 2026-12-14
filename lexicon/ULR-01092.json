@@ -1,0 +1,54 @@
+{
+  "homonym": "III",
+  "id": "ULR-01092",
+  "language": "ugaritic",
+  "lemma": "bnt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Tamariske",
+        "en": "tamarisk",
+        "he": "אשל",
+        "ru": "тамариск",
+        "uk": "тамариск"
+      },
+      "id": "ULR-01092-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bnt (III)",
+      "key": "bnt (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1240",
+      "label": "bnt (III)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bnt (III)",
+      "key": "1:|b-y-n| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "bnt-II",
+      "note": "Tamariske = tamarisk.",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "ULR-00255",
+  "language": "ugaritic",
+  "lemma": "/p-t-ḥ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "öffnen",
+        "en": "to open",
+        "he": "לפתוח",
+        "ru": "открывать",
+        "uk": "відкривати"
+      },
+      "id": "ULR-00255-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "geöffnet werden",
+        "en": "to be opened",
+        "he": "להיפתח",
+        "ru": "быть открытым",
+        "uk": "бути відкритим"
+      },
+      "id": "ULR-00255-2",
+      "pos": "root",
+      "stem": "Gp"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-t-ḥ/",
+      "key": "/p-t-ḥ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3413",
+      "label": "/p-t-ḥ/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-t-ḥ/",
+      "key": "2:|p-t-ħ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ptḥ-I",
+      "note": "the G/Gp verb 'open, be opened' belongs to /p-t-ḥ/, not the door noun",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%94%F0%90%8E%9A%F0%90%8E%88#Verb",
+      "note": "the verb section 'to open' belongs to /p-t-ḥ/, not the door noun",
+      "source": "wiktionary"
+    }
+  ]
+}

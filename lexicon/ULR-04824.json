@@ -1,0 +1,72 @@
+{
+  "homonym": "I",
+  "id": "ULR-04824",
+  "language": "ugaritic",
+  "lemma": "ṯlṯ",
+  "pos": "numeral",
+  "senses": [
+    {
+      "gloss": {
+        "de": "drei; Dreiergruppe",
+        "en": "three; a set of three",
+        "he": "שלוש; שלישייה",
+        "ru": "три; тройка",
+        "uk": "три; трійка"
+      },
+      "id": "ULR-04824-1",
+      "pos": "numeral"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯlṯ (I)",
+      "key": "ṯlṯ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4536",
+      "label": "ṯlṯ (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯlṯ (I)",
+      "key": "2:|s2-l-θ|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯlṯ-I",
+      "note": "num. 'three'",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯlṯ-II",
+      "note": "SHIFT: 'drei' = DULAT ṯlṯ (I) 'three', not ṯlṯ (II)",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯlṯ-IV",
+      "note": "'Dreizahl, Triade' = DULAT ṯlṯ (I), whose senses include 'set of three, tercet, trio'",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%98%F0%90%8E%8D%F0%90%8E%98#Numeral",
+      "note": "'feminine of ṯlṯt' = the numeral 'three'",
+      "source": "wiktionary"
+    }
+  ]
+}

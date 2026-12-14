@@ -1,0 +1,54 @@
+{
+  "homonym": "II",
+  "id": "ULR-03533",
+  "language": "ugaritic",
+  "lemma": "ybl",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Stab; Riemen (einer Sandale)",
+        "en": "rod; strap (of a sandal)",
+        "he": "מוט; רצועה (של סנדל)",
+        "ru": "прут; ремешок (сандалии)",
+        "uk": "прут; ремінець (сандалії)"
+      },
+      "id": "ULR-03533-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ybl (II)",
+      "key": "ybl (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4717",
+      "label": "ybl (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ybl (II)",
+      "key": "2:|w-b-l| (1)#8",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ybl-III",
+      "note": "Träger/Riemen corresponds to rod/strap.",
+      "source": "lupt"
+    }
+  ]
+}

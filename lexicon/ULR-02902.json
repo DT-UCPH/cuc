@@ -1,0 +1,62 @@
+{
+  "homonym": "I",
+  "id": "ULR-02902",
+  "language": "ugaritic",
+  "lemma": "qrd",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Held, Krieger",
+        "en": "hero, warrior, powerful one",
+        "he": "גיבור, לוחם",
+        "ru": "герой, воин",
+        "uk": "герой, воїн"
+      },
+      "id": "ULR-02902-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qrd (I)",
+      "key": "qrd (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3523",
+      "label": "qrd (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qrd (I)",
+      "key": "1:|ḳ-r-d| (1)#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "qrd",
+      "source": "ukrainian"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "qrd",
+      "note": "'Krieger, Held' = DULAT qrd (I) 'hero, warrior'",
+      "sense": "ULR-02902-1",
+      "source": "lupt"
+    }
+  ]
+}

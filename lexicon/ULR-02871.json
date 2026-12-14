@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-02871",
+  "language": "ugaritic",
+  "lemma": "qlt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Niedertracht; Erniedrigung, Schmach",
+        "en": "vileness; humiliation, disgrace",
+        "he": "נבזות; השפלה, חרפה",
+        "ru": "мерзость; унижение, позор",
+        "uk": "мерзота; приниження, ганьба"
+      },
+      "id": "ULR-02871-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qlt (I)",
+      "key": "qlt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3488",
+      "label": "qlt (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qlt (I)",
+      "key": "1:|ḳ-l-l|#6",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "qlt",
+      "note": "'Verdorbenes, Minderwertiges; Erniedrigung, Schmach' = DULAT qlt (I) 'vileness, humiliation'",
+      "sense": "ULR-02871-1",
+      "source": "lupt"
+    }
+  ]
+}

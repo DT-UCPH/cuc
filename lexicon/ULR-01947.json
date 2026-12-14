@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-01947",
+  "language": "ugaritic",
+  "lemma": "kzy",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Pferdeknecht, Wagenlenker, Knappe",
+        "en": "groom, charioteer, squire",
+        "he": "סייס, רכב, נושא כלים",
+        "ru": "конюх, колесничий, оруженосец",
+        "uk": "конюх, колісничий, зброєносець"
+      },
+      "id": "ULR-01947-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kzy (I)",
+      "key": "kzy (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2447",
+      "label": "kzy (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kzy (I)",
+      "key": "1:|G-S|#4",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "kzy",
+      "note": "'Berufsgruppe, vielleicht Pferdeknecht, Streitwagenfahrer' = DULAT kzy (I) 'groom, squire', not the personal name",
+      "sense": "ULR-01947-1",
+      "source": "lupt"
+    }
+  ]
+}

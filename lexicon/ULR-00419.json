@@ -1,0 +1,48 @@
+{
+  "id": "ULR-00419",
+  "language": "ugaritic",
+  "lemma": "/š-t/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "setzen, stellen, aufstellen",
+        "en": "to place, set, set up",
+        "he": "לשים, להציב",
+        "ru": "класть, ставить",
+        "uk": "класти, ставити"
+      },
+      "id": "ULR-00419-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-t/",
+      "key": "/š-t/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4174",
+      "label": "/š-t/",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8C%F0%90%8E%9A#Verb",
+      "note": "CROSS-LEMMA: 'to put, place, set' is the VERB = DULAT /š-t/ p.835, not any of the four št nouns",
+      "sense": "ULR-00419-1",
+      "source": "wiktionary"
+    }
+  ],
+  "variants": [
+    "ULR-05566"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "homonym": "II",
+  "id": "ULR-04091",
+  "language": "ugaritic",
+  "lemma": "ʕd",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Zeit, Periode; Dauer",
+        "en": "time, period; duration",
+        "he": "זמן, תקופה; משך",
+        "ru": "время, период; длительность",
+        "uk": "час, період; тривалість"
+      },
+      "id": "ULR-04091-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕd (II)",
+      "key": "ʕd (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "859",
+      "label": "ʕd (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕd (II)",
+      "key": "1:|ʕ-w-d| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ˁd-I",
+      "note": "Dauer, Zeit = time, period.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁd-VI",
+      "note": "'lange, immerfort' = DULAT ʕd (II) 'time, period' used adverbially",
+      "sense": "ULR-04091-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "ULR-01531",
+  "language": "ugaritic",
+  "lemma": "ỉd",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "wenn, sobald",
+        "en": "when, as soon as",
+        "he": "כאשר, מיד כש־",
+        "ru": "когда, как только",
+        "uk": "коли, щойно"
+      },
+      "id": "ULR-01531-1",
+      "pos": "conjunction"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉd",
+      "key": "id",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "88",
+      "label": "ỉd",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "id-II",
+      "note": "'wenn, sobald als' is the conjunction ỉd 'when, as soon as'",
+      "sense": "ULR-01531-1",
+      "source": "lupt"
+    }
+  ]
+}

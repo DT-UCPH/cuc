@@ -1,0 +1,52 @@
+{
+  "homonym": "II",
+  "id": "ULR-04161",
+  "language": "ugaritic",
+  "lemma": "ʕmq",
+  "pos": "adjective",
+  "senses": [
+    {
+      "gloss": {
+        "de": "zäh, stark",
+        "en": "tough, strong",
+        "he": "חסון, חזק",
+        "ru": "крепкий, сильный",
+        "uk": "міцний, сильний"
+      },
+      "id": "ULR-04161-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕmq (II)",
+      "key": "ʕmq (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "949",
+      "label": "ʕmq (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕmq (II)",
+      "key": "1:|ʕ-m-ḳ| (2)#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁmq-II",
+      "note": "'weise' reads DULAT's ʕmq (II) as 'wise' where DULAT and GlOS read 'tough, strong'. One adjective, two readings",
+      "sense": "ULR-04161-1",
+      "source": "lupt"
+    }
+  ]
+}

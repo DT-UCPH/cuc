@@ -1,0 +1,55 @@
+{
+  "homonym": "II",
+  "id": "ULR-01824",
+  "language": "ugaritic",
+  "lemma": "kmn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kümmel",
+        "en": "cumin",
+        "he": "כמון",
+        "ru": "тмин",
+        "uk": "кмин"
+      },
+      "id": "ULR-01824-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kmn (II)",
+      "key": "kmn (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2286",
+      "label": "kmn (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kmn (II)",
+      "key": "1:|k-m-n| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "kmn-II",
+      "note": "'Kümmel' = DULAT kmn (II) 'cumin'",
+      "sense": "ULR-01824-1",
+      "source": "lupt"
+    }
+  ]
+}

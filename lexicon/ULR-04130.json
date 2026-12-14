@@ -1,0 +1,51 @@
+{
+  "homonym": "II",
+  "id": "ULR-04130",
+  "language": "ugaritic",
+  "lemma": "ʕl",
+  "pos": "functor",
+  "senses": [
+    {
+      "gloss": {
+        "de": "oben; außerdem",
+        "en": "above; besides, in addition",
+        "he": "למעלה; מלבד זאת",
+        "ru": "сверху; кроме того",
+        "uk": "згори; крім того"
+      },
+      "id": "ULR-04130-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕl (II)",
+      "key": "ʕl (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "909",
+      "label": "ʕl (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕl (II)",
+      "key": "1:|ʕ-l-y|#9",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁl-II",
+      "note": "'oben' = DULAT ʕl (II) adv. 'above'",
+      "source": "lupt"
+    }
+  ]
+}

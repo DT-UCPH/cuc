@@ -1,0 +1,55 @@
+{
+  "homonym": "II",
+  "id": "ULR-02319",
+  "language": "ugaritic",
+  "lemma": "mtn",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Geschenk",
+        "en": "gift",
+        "he": "מתנה",
+        "ru": "дар, подарок",
+        "uk": "дар, подарунок"
+      },
+      "id": "ULR-02319-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mtn (II)",
+      "key": "mtn (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2950",
+      "label": "mtn (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "2:|n/w/y-D-n|#12",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mtn-II",
+      "note": "'Geschenk' = DULAT mtn (II) 'gift'",
+      "sense": "ULR-02319-1",
+      "source": "lupt"
+    }
+  ]
+}

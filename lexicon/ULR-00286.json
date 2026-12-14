@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00286",
+  "language": "ugaritic",
+  "lemma": "/r-k-b/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "besteigen, fahren (besonders mit dem Wagen)",
+        "en": "to mount, ride (especially a chariot)",
+        "he": "לעלות, לרכוב (במיוחד על מרכבה)",
+        "ru": "садиться, ехать (особенно на колеснице)",
+        "uk": "сідати, їхати (особливо на колісниці)"
+      },
+      "id": "ULR-00286-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-k-b/",
+      "key": "/r-k-b/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3647",
+      "label": "/r-k-b/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|r-k-b|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√rkb",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "rkb-I",
+      "note": "CROSS-LEMMA: 'besteigen, fahren, reiten' is the VERB = DULAT /r-k-b/ 'to mount (especially a chariot)'",
+      "sense": "ULR-00286-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%97%F0%90%8E%8B%F0%90%8E%81#Verb",
+      "note": "CROSS-LEMMA: 'to ride; to mount' is the VERB = DULAT /r-k-b/",
+      "sense": "ULR-00286-1",
+      "source": "wiktionary"
+    }
+  ]
+}

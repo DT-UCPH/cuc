@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00081",
+  "language": "ugaritic",
+  "lemma": "/d-b-ḥ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "opfern; ein Opfer oder Opfermahl darbringen",
+        "en": "to sacrifice; to offer a sacrifice or give a sacrificial banquet",
+        "he": "להקריב קורבן; לערוך זבח או סעודת זבח",
+        "ru": "приносить в жертву; совершать жертвоприношение или устраивать жертвенную трапезу",
+        "uk": "приносити в жертву; здійснювати жертвопринесення або влаштовувати жертовну трапезу"
+      },
+      "id": "ULR-00081-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /d-b-ḥ/",
+      "key": "/d-b-ḥ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1350",
+      "label": "/d-b-ḥ/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /d-b-ḥ/",
+      "key": "1:|ð-b-ħ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√dbḥ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "dbḥ-I",
+      "note": "'schlachten, opfern' is the verbal root /d-b-ḥ/, not the noun dbḥ selected by spelling alone",
+      "sense": "ULR-00081-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%84%F0%90%8E%81%F0%90%8E%88#Verb",
+      "note": "live raw verb section defines 'to sacrifice', the root /d-b-ḥ/",
+      "sense": "ULR-00081-1",
+      "source": "wiktionary"
+    }
+  ]
+}

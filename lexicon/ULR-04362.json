@@ -1,0 +1,51 @@
+{
+  "homonym": "II",
+  "id": "ULR-04362",
+  "language": "ugaritic",
+  "lemma": "ḥl",
+  "pos": "adjective",
+  "senses": [
+    {
+      "gloss": {
+        "de": "profan, von Kultpflichten frei",
+        "en": "desacralised, free of cultic obligation",
+        "he": "מחולן, פטור מחובות פולחן",
+        "ru": "профанный, свободный от культовых обязанностей",
+        "uk": "профанний, вільний від культових обов'язків"
+      },
+      "id": "ULR-04362-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥl (II)",
+      "key": "ḥl (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1846",
+      "label": "ḥl (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "1:|ħ-l-l| (1)#6",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ḥl-III",
+      "note": "profan = desacralised/free.",
+      "source": "lupt"
+    }
+  ]
+}

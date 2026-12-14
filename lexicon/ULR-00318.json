@@ -1,0 +1,77 @@
+{
+  "id": "ULR-00318",
+  "language": "ugaritic",
+  "lemma": "/t-b-ʕ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "gehen, weggehen, aufbrechen",
+        "en": "to go, leave, depart",
+        "he": "ללכת, לעזוב, לצאת",
+        "ru": "идти, уходить, отправляться",
+        "uk": "іти, залишати, вирушати"
+      },
+      "id": "ULR-00318-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "sterben",
+        "en": "to die",
+        "he": "למות",
+        "ru": "умирать",
+        "uk": "помирати"
+      },
+      "id": "ULR-00318-2",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /t-b-ʕ/",
+      "key": "/t-b-ʕ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4212",
+      "label": "/t-b-ʕ/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|t-b-ʕ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√tbʿ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "tbˁ",
+      "note": "the verbal 'weggehen' entry belongs to /t-b-ʕ/, not the personal name tbʕ selected by spelling alone",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%9A%F0%90%8E%81%F0%90%8E%93#Verb",
+      "note": "the verb section belongs to /t-b-ʕ/, not the personal name selected by spelling alone",
+      "source": "wiktionary"
+    }
+  ]
+}

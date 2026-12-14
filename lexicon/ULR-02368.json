@@ -1,0 +1,54 @@
+{
+  "homonym": "I",
+  "id": "ULR-02368",
+  "language": "ugaritic",
+  "lemma": "mšr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gerechtigkeit, Rechtfertigung",
+        "en": "justice, justification",
+        "he": "צדק, הצדקה",
+        "ru": "справедливость, оправдание",
+        "uk": "справедливість, виправдання"
+      },
+      "id": "ULR-02368-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mšr (I)",
+      "key": "mšr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2927",
+      "label": "mšr (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mšr (I)",
+      "key": "2:|y-s1-r|#14",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "mšr-II",
+      "note": "Gerechtigkeit = justice.",
+      "source": "lupt"
+    }
+  ]
+}

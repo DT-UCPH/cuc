@@ -1,0 +1,90 @@
+{
+  "homonym": "II",
+  "id": "ULR-00828",
+  "language": "ugaritic",
+  "lemma": "ảp",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Nase, Schnauze, Schnabel",
+        "en": "nose, muzzle, beak",
+        "he": "אף, חוטם, מקור",
+        "ru": "нос, морда, клюв",
+        "uk": "ніс, морда, дзьоб"
+      },
+      "id": "ULR-00828-1",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Zorn",
+        "en": "anger",
+        "he": "חרון, זעם",
+        "ru": "гнев",
+        "uk": "гнів"
+      },
+      "id": "ULR-00828-2",
+      "pos": "noun"
+    },
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Vorderseite, Eingang",
+        "en": "front, entrance",
+        "he": "חזית, פתח",
+        "ru": "перед, вход",
+        "uk": "перед, вхід"
+      },
+      "id": "ULR-00828-3",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảp (II)",
+      "key": "ap (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "492",
+      "label": "ảp (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảp (II)",
+      "key": "1:|ʔ-n-p| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ap-II",
+      "note": "'Nase, Schnauze; im Du. Vorderseite; Zorn' covers DULAT ảp (II) senses 1-3",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảp-I",
+      "note": "'nose' (confirming the scorer's auto-link)",
+      "sense": "ULR-00828-1",
+      "source": "huehnergard"
+    }
+  ]
+}

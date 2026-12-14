@@ -1,0 +1,62 @@
+{
+  "homonym": "II",
+  "id": "ULR-02622",
+  "language": "ugaritic",
+  "lemma": "nʕmt",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Lieblichkeit, Güte; Huld",
+        "en": "delight, goodness; grace, thanksgiving",
+        "he": "נועם, טוב; חסד",
+        "ru": "отрада, благость; милость",
+        "uk": "відрада, благість; милість"
+      },
+      "id": "ULR-02622-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nʕmt (II)",
+      "key": "nʕmt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3023",
+      "label": "nʕmt (II)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nʕmt (II)",
+      "key": "2:|n-ʕ-m|#12",
+      "source": "glos"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 1.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%90%F0%90%8E%93%F0%90%8E%8E%F0%90%8E%9A#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "nˁmt",
+      "note": "'Lieblichkeit, Huld' = DULAT nʕmt (II) 'delight, grace', not the adjective",
+      "sense": "ULR-02622-1",
+      "source": "lupt"
+    }
+  ]
+}

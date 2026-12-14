@@ -1,0 +1,75 @@
+{
+  "id": "ULR-01305",
+  "language": "ugaritic",
+  "lemma": "g",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Stimme, laute Stimme, Ruf",
+        "en": "voice, loud voice, shout",
+        "he": "קול, קול רם, צעקה",
+        "ru": "голос, громкий голос, крик",
+        "uk": "голос, гучний голос, крик"
+      },
+      "id": "ULR-01305-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states g",
+      "key": "g",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1494",
+      "label": "g",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|g|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states G",
+      "key": "2:|n-d-d| (2)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "g",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "g",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%82#Noun",
+      "note": "live raw noun section defines 'voice'",
+      "sense": "ULR-01305-1",
+      "source": "wiktionary"
+    }
+  ]
+}

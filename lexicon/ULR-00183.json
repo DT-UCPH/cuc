@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00183",
+  "language": "ugaritic",
+  "lemma": "/m-ḫ-ṣ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "schlagen; weben",
+        "en": "to strike, beat; to weave",
+        "he": "להכות; לארוג",
+        "ru": "бить, ударять; ткать",
+        "uk": "бити, ударяти; ткати"
+      },
+      "id": "ULR-00183-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-ḫ-ṣ/",
+      "key": "/m-ḫ-ṣ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2684",
+      "label": "/m-ḫ-ṣ/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-ḫ-ṣ/",
+      "key": "2:|m-x-ṣ́|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√mḫṣ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mḫṣ-I",
+      "note": "CROSS-LEMMA: 'schlagen, weben' is the VERB = DULAT /m-ḫ-ṣ/, not the noun mḫṣ (I)",
+      "sense": "ULR-00183-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8E%F0%90%8E%83%F0%90%8E%95#Verb",
+      "note": "CROSS-LEMMA: 'to hit, strike, beat' is the root /m-ḫ-ṣ/",
+      "sense": "ULR-00183-1",
+      "source": "wiktionary"
+    }
+  ]
+}

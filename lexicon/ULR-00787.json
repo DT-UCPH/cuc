@@ -1,0 +1,60 @@
+{
+  "homonym": "I",
+  "id": "ULR-00787",
+  "language": "ugaritic",
+  "lemma": "ản",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "gloss": {
+        "de": "ich",
+        "en": "I",
+        "he": "אני",
+        "ru": "я",
+        "uk": "я"
+      },
+      "id": "ULR-00787-1",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ản (I)",
+      "key": "an (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "431",
+      "label": "ản (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ản (I)",
+      "key": "1:|ʔ-n| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ản-I",
+      "note": "pron. 'I' (confirming the auto-link)",
+      "sense": "ULR-00787-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "an-I",
+      "note": "'ich' = I",
+      "sense": "ULR-00787-1",
+      "source": "lupt"
+    }
+  ]
+}

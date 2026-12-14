@@ -1,0 +1,37 @@
+{
+  "id": "ULR-cgssp3",
+  "language": "ugaritic",
+  "lemma": "/ʕ-g-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "Verb unbekannter Bedeutung",
+        "en": "unidentified verb",
+        "he": "פועל שמשמעותו אינה ידועה",
+        "ru": "глагол с неустановленным значением",
+        "uk": "дієслово з невстановленим значенням"
+      },
+      "id": "ULR-cgssp3-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "892",
+      "label": "/ʕ-g-d/",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "/ʕ-g-d/ (?)",
+      "note": "CUC treats the uncertainty-marked /ʕ-g-d/ as a verb, while DULAT tentatively reads the same form as a personal name; both interpretations remain on one epigraphic lexeme",
+      "sense": "ULR-cgssp3-1",
+      "source": "cuc-lexicon"
+    }
+  ]
+}

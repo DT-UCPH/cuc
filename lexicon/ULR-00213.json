@@ -1,0 +1,87 @@
+{
+  "id": "ULR-00213",
+  "language": "ugaritic",
+  "lemma": "/n-s-k/",
+  "pos": "verb",
+  "senses": [
+    {
+      "gloss": {
+        "de": "gießen, ausgießen, verschütten",
+        "en": "to pour out, spill",
+        "he": "לצקת, לשפוך",
+        "ru": "лить, выливать, проливать",
+        "uk": "лити, виливати, проливати"
+      },
+      "id": "ULR-00213-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "gloss": {
+        "de": "ausgegossen werden",
+        "en": "to be poured out",
+        "he": "להישפך",
+        "ru": "быть вылитым",
+        "uk": "бути вилитим"
+      },
+      "id": "ULR-00213-2",
+      "pos": "root",
+      "stem": "Gp"
+    },
+    {
+      "gloss": {
+        "de": "ein Trankopfer ausgießen",
+        "en": "to pour a libation",
+        "he": "לנסוך נסך",
+        "ru": "совершать возлияние",
+        "uk": "здійснювати узливання"
+      },
+      "id": "ULR-00213-3",
+      "pos": "root",
+      "stem": "D"
+    },
+    {
+      "gloss": {
+        "de": "fließen lassen",
+        "en": "to make run or flow",
+        "he": "להזרים",
+        "ru": "заставлять течь",
+        "uk": "змушувати текти"
+      },
+      "id": "ULR-00213-4",
+      "pos": "root",
+      "stem": "Š"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-s-k/",
+      "key": "/n-s-k/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3178",
+      "label": "/n-s-k/",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-s-k/",
+      "key": "2:|n-s-k|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "nsk-I",
+      "note": "the G/Gp/D verbal entry 'ausgießen' belongs to /n-s-k/, not the metalworker noun selected by spelling alone",
+      "source": "lupt"
+    }
+  ]
+}

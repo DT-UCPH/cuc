@@ -1,0 +1,56 @@
+{
+  "homonym": "II",
+  "id": "ULR-01227",
+  "language": "ugaritic",
+  "lemma": "dgn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Dagan, Vater Baʕlus",
+        "en": "Dagan, father of Baʕlu",
+        "he": "דגן, אבי בעל",
+        "ru": "Даган, отец Ваала",
+        "uk": "Даган, батько Ваала"
+      },
+      "id": "ULR-01227-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dgn (II)",
+      "key": "dgn (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1373",
+      "label": "dgn (II)",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dgn",
+      "note": "'Göttername Gott Dagān, Vater des Baˁlu' = DULAT dgn (II)",
+      "sense": "ULR-01227-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%84%F0%90%8E%82%F0%90%8E%90#Proper noun",
+      "note": "CORRECTION of an auto-link to ULR-01226 'grain': 'Dagon, name of a god' is DULAT dgn (II)",
+      "sense": "ULR-01227-1",
+      "source": "wiktionary"
+    }
+  ]
+}

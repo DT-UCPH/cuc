@@ -1,0 +1,56 @@
+{
+  "homonym": "II",
+  "id": "ULR-01494",
+  "language": "ugaritic",
+  "lemma": "hwt",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "ihn, von ihm (Obliquus von hw)",
+        "en": "him, of him (oblique of hw)",
+        "he": "אותו, ממנו (נטיית hw)",
+        "ru": "его, о нём (косвенный от hw)",
+        "uk": "його, про нього (непрямий від hw)"
+      },
+      "id": "ULR-01494-1",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hwt (II)",
+      "key": "hwt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1796",
+      "label": "hwt (II)",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "hwt-I",
+      "note": "pron. 'him, that' = DULAT hwt (II), a cross-reference to hw (confirming the auto-link)",
+      "sense": "ULR-01494-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "hwt-II",
+      "note": "'ihn, von ihm (Obliquus)' = DULAT hwt (II) = oblique of hw",
+      "sense": "ULR-01494-1",
+      "source": "lupt"
+    }
+  ]
+}

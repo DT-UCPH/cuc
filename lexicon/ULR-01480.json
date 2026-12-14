@@ -1,0 +1,62 @@
+{
+  "homonym": "I",
+  "id": "ULR-01480",
+  "language": "ugaritic",
+  "lemma": "hr",
+  "pos": "noun",
+  "senses": [
+    {
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Berg, Hügel",
+        "en": "mountain, hill",
+        "he": "הר, גבעה",
+        "ru": "гора, холм",
+        "uk": "гора, пагорб"
+      },
+      "id": "ULR-01480-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hr (I)",
+      "key": "hr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1779",
+      "label": "hr (I)",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "1:|h-r-r| (1)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 5.00",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%85%F0%90%8E%97#Noun",
+      "source": "wiktionary"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "hr-I",
+      "note": "'Berg' = DULAT hr (I) 'mountain'",
+      "sense": "ULR-01480-1",
+      "source": "lupt"
+    }
+  ]
+}
