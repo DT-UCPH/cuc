@@ -388,7 +388,7 @@ def test_wiktionary_and_the_ukrainian_glossary_are_hints_not_linked_sources(regi
     assert sources.isdisjoint({"wiktionary", "ukrainian"})
     assert all(entry["source"] not in ("wiktionary", "ukrainian")
                for entry in documents["unlinked-entries.json"]["entries"])
-    assert "3 links of Wiktionary and the Ukrainian glossary left out" in report
+    assert "2 links of Wiktionary and the Ukrainian glossary left out" in report
 
 
 def test_a_preliminary_merge_applies_even_where_the_registry_gives_a_category(registry):

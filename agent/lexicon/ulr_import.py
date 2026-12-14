@@ -160,7 +160,6 @@ def import_registry(directory: Path, dulat: dict | None = None, eupt: dict | Non
     hints = 0
     for row in _rows(directory, "lexeme_mapping.tsv"):
         if row["source_code"] in HINTS:
-            hints += 1
             continue
         if row["uli"] in UNLINKED_DECISIONS:
             entry = {"source": SOURCES[row["source_code"]], "key": row["source_key"],
@@ -196,7 +195,8 @@ def import_registry(directory: Path, dulat: dict | None = None, eupt: dict | Non
     bare: list[str] = []  # lexemes the registry gives no senses, in registry order
     for uli, row in lexemes.items():
         if row["status"] == "superseded":
-            if resolved(uli) == uli:
+            final = resolved(uli)
+            if final == uli or final not in lexemes or lexemes[final]["status"] == "superseded":
                 retired.append(f"{uli} {_name(row)}: retired with nothing to merge into; not imported")
                 continue
             redirect = {"id": uli, "mergedInto": resolved(uli)}
@@ -243,6 +243,9 @@ def import_registry(directory: Path, dulat: dict | None = None, eupt: dict | Non
         return next(identifier for identifier in parts[SENSE_ID.match(sense).group(1)]
                     if any(item["id"] == sense_ids[sense] for item in documents[identifier]["senses"]))
 
+    def label(identifier: str) -> str:
+        return labels.get(identifier) or documents.get(identifier, {}).get("lemma", "")
+
     def stays_for_review(identifier: str, link: dict):
         link["decided"] = "review"
         report.append(f"{identifier}: the reviewed {link['source']} link {link['key']} stays with the "
@@ -281,7 +284,10 @@ def import_registry(directory: Path, dulat: dict | None = None, eupt: dict | Non
             report.append(f"{uli} is merged into {final}: its {name} moves there")
             if match:
                 report.append(f"{target}: the merged lexeme's sense is not kept; the {name} names the whole lexeme")
-            targets = parts.get(final, [])[:1]
+            targets = parts.get(final, [])
+            if len(targets) > 1 and link["source"] not in WHOLE_ENTRY and link["decided"] == "reviewed":
+                targets = targets[:1]
+                stays_for_review(targets[0], link)
         elif match:
             if target not in sense_ids:
                 report.append(f"{target}: the {name} names a sense the registry does not have; left out")
@@ -333,7 +339,7 @@ def import_registry(directory: Path, dulat: dict | None = None, eupt: dict | Non
                 target.update(id=new, senses=[], sources=[dict(link) for link in document["sources"]
                                                           if link["decided"] == "auto" or link["source"] in WHOLE_ENTRY])
                 documents[new] = target
-                split_report.append(f"{identifier} {labels[identifier]}: {part['pos']} → {new} "
+                split_report.append(f"{identifier} {label(identifier)}: {part['pos']} → {new} "
                                     f"({part['sense'].get('evidence', origin)})")
             target["pos"] = part["pos"]
             sense = {"id": f"{target['id']}-1", **part["sense"]}
@@ -375,11 +381,14 @@ def import_registry(directory: Path, dulat: dict | None = None, eupt: dict | Non
     by_label: dict[tuple[str, str], list[str]] = {}
     for key, article in dulat.items():
         by_label.setdefault((article["lemma"], article["homonym"]), []).append(key)
-    by_dulat: dict[str, list[str]] = {}
-    for identifier, document in documents.items():
-        for link in document.get("sources", []):
-            if link["source"] == "dulat":
-                by_dulat.setdefault(link["key"], []).append(identifier)
+
+    def dulat_index() -> dict[str, list[str]]:
+        found: dict[str, list[str]] = {}
+        for identifier, document in documents.items():
+            for link in document.get("sources", []):
+                if link["source"] == "dulat":
+                    found.setdefault(link["key"], []).append(identifier)
+        return found
 
     def inherited(identifier: str, other: str, evidence: str) -> dict:
         source = documents[other]
@@ -391,6 +400,7 @@ def import_registry(directory: Path, dulat: dict | None = None, eupt: dict | Non
         changed = True
         while changed:
             changed = False
+            by_dulat = dulat_index()
             for identifier in list(waiting):
                 document = documents[identifier]
                 for link in document["sources"]:
@@ -429,7 +439,7 @@ def import_registry(directory: Path, dulat: dict | None = None, eupt: dict | Non
                 break
     propagate()
     preliminary = (decisions or {}).get("lexemes", {})
-    by = (decisions or {}).get("by")
+    by = (decisions or {}).get("by") or "preliminary decision"
 
     def drop_variant(identifier: str):
         for other in documents[identifier].get("variants", []):
@@ -444,15 +454,17 @@ def import_registry(directory: Path, dulat: dict | None = None, eupt: dict | Non
             report.append(f"{identifier}: the preliminary decision names no lexeme here; not used")
         elif identifier not in waiting and not isinstance(chosen, dict):
             report.append(f"{identifier}: the preliminary decision is not used; the sources give the category")
+        elif isinstance(chosen, list) and not chosen:
+            report.append(f"{identifier}: the preliminary decision gives no parts; not used")
         elif isinstance(chosen, dict) and "notALexeme" in chosen:
             for link in documents[identifier]["sources"]:
                 unlinked.append({"source": link["source"], "key": link["key"], "decision": "not-a-lexeme",
-                                 "by": by, "note": chosen["notALexeme"]})
+                                 **({"by": by} if by else {}), "note": chosen["notALexeme"]})
             drop_variant(identifier)
             del documents[identifier]
             if identifier in waiting:
                 waiting.remove(identifier)
-            report.append(f"{identifier} {labels[identifier]}: not a lexeme; "
+            report.append(f"{identifier} {label(identifier)}: not a lexeme; "
                           "its links are listed as entries that name no lexeme")
         elif isinstance(chosen, dict):
             target = chosen["mergeInto"]
@@ -466,13 +478,13 @@ def import_registry(directory: Path, dulat: dict | None = None, eupt: dict | Non
                        for item in documents[target]["sources"]):
                     continue
                 moved = {key: value for key, value in link.items() if key != "sense"}
-                moved.update(decided="review", by=by, note=chosen["note"])
+                moved.update(decided="review", note=chosen["note"], **({"by": by} if by else {}))
                 documents[target]["sources"].append(moved)
             drop_variant(identifier)
             documents[identifier] = {"id": identifier, "mergedInto": target, "note": chosen["note"]}
             if identifier in waiting:
                 waiting.remove(identifier)
-            report.append(f"{identifier} {labels[identifier]}: merged into {target} by the preliminary pass; "
+            report.append(f"{identifier} {label(identifier)}: merged into {target} by the preliminary pass; "
                           "its links are marked for review")
         else:
             settle(identifier, [{"pos": part["pos"], "uncertain": part.get("uncertain", []),
@@ -480,6 +492,19 @@ def import_registry(directory: Path, dulat: dict | None = None, eupt: dict | Non
                                            **({"evidence": part["evidence"]} if part.get("evidence") else {})}}
                                 for part in chosen], "preliminary decision", by)
     propagate()
+    for identifier in sorted(documents):
+        document = documents[identifier]
+        if "mergedInto" not in document:
+            continue
+        final, seen = document["mergedInto"], {identifier}
+        while "mergedInto" in documents.get(final, {}) and final not in seen:
+            seen.add(final)
+            final = documents[final]["mergedInto"]
+        if final in documents and "mergedInto" not in documents[final]:
+            document["mergedInto"] = final
+        else:
+            del documents[identifier]
+            retired.append(f"{identifier}: merged into a lexeme that was removed; not imported")
     for identifier in waiting:
         documents[identifier]["senses"] = [{"id": f"{identifier}-1", "decided": "auto"}]
 
@@ -545,7 +570,7 @@ def import_registry(directory: Path, dulat: dict | None = None, eupt: dict | Non
         "",
         f"## Lexemes without a category ({len(waiting)})",
         "",
-        *[f"- {identifier} {labels[identifier]}" for identifier in waiting],
+        *[f"- {identifier} {label(identifier)}" for identifier in waiting],
         "",
         f"## Retired lexemes left out ({len(retired)})",
         "",

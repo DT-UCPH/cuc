@@ -109,8 +109,8 @@ The registry has senses for about a fifth of its lexemes. The import gives each 
 2. a lemma that is a verbal root, such as `/q-l-l/`;
 3. the part of speech of the linked DULAT article;
 4. a DULAT cross-reference (*see*, *cf.*, *allog. of*) to a lexeme whose category is known. *See* and *allog. of* also make the two lexemes variants of each other;
-5. EUPT, through the LUPT entry: the parts of speech of the word's analyses in the EUPT philological commentaries. When they disagree, the majority wins and the category is marked uncertain;
-6. the variants of a lexeme whose category is known;
+5. the variants of a lexeme whose category is known;
+6. EUPT, through the LUPT entry: the parts of speech of the word's analyses in the EUPT philological commentaries. When they disagree, the majority wins and the category is marked uncertain;
 7. the preliminary decisions file.
 
 The import splits a lexeme whose senses, or whose DULAT article, give two categories:
