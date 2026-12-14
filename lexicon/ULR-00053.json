@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/b-l-ʕ/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00053-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,15 @@
       "evidence": "only candidate for this lemma",
       "key": "1:|b-l-ʕ|#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "blˁ",
+      "note": "the LUPT root blʕ is the root /b-l-ʕ/",
+      "source": "lupt"
     }
   ]
 }

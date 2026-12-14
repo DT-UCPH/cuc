@@ -2,13 +2,38 @@
   "id": "ULR-05236",
   "language": "ugaritic",
   "lemma": "qwn",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT",
+      "gloss": {
+        "de": "sich aufrichten; sich einrollen",
+        "en": "to rear up; to curl up (of a scorpion)",
+        "he": "להזדקף; להתכרבל",
+        "ru": "подниматься; свёртываться (о скорпионе)",
+        "uk": "здійматися; згортатися (про скорпіона)"
+      },
+      "id": "ULR-05236-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
       "decided": "auto",
       "evidence": "only candidate for this lemma",
       "key": "qwn",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "qnn",
+      "note": "LUPT refers qnn to the root qwn/qyn",
       "source": "lupt"
     }
   ]

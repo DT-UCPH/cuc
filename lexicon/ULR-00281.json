@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/r-b-d/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00281-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,15 @@
       "evidence": "only candidate for this lemma",
       "key": "2:|r-b-d|#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "rbd",
+      "note": "the LUPT root rbd is the root /r-b-d/",
+      "source": "lupt"
     }
   ]
 }

@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/r-t-q/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00295-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,24 @@
       "evidence": "states /r-t-q/",
       "key": "2:|r-t-ḳ|#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "rtq",
+      "note": "the LUPT root rtq is the root /r-t-q/",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%97%F0%90%8E%9A%F0%90%8E%96#Verb",
+      "note": "the LUPT root rtq is the root /r-t-q/",
+      "source": "wiktionary"
     }
   ]
 }

@@ -2,7 +2,26 @@
   "id": "ULR-02960",
   "language": "ugaritic",
   "lemma": "rả",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "GlOS: the root /r-ʔ-y/; DULAT: meaning unknown",
+      "gloss": {
+        "de": "sehen",
+        "en": "to see",
+        "he": "לראות",
+        "ru": "видеть",
+        "uk": "бачити"
+      },
+      "id": "ULR-02960-1",
+      "pos": "verb",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,5 +45,8 @@
       "key": "2:|r-ʔ-y|#1",
       "source": "glos"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

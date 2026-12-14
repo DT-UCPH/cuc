@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/s-r-r/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00312-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,15 @@
       "evidence": "only candidate for this lemma",
       "key": "2:|s-r-r| (2)#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ystrn",
+      "note": "LUPT lists ystrn as a Gt form of the root srr",
+      "source": "lupt"
     }
   ]
 }

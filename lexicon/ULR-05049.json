@@ -2,7 +2,30 @@
   "id": "ULR-05049",
   "language": "ugaritic",
   "lemma": "ghr",
-  "senses": [],
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT: an adjective or a verb, meaning uncertain",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "laut; schwach",
+        "en": "loud; weak",
+        "he": "רועשת; חלשה",
+        "ru": "громкая; слабая",
+        "uk": "гучна; слабка"
+      },
+      "id": "ULR-05049-1",
+      "pos": "adjective",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -11,5 +34,8 @@
       "key": "ghr",
       "source": "lupt"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

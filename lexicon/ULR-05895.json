@@ -2,7 +2,26 @@
   "id": "ULR-05895",
   "language": "ugaritic",
   "lemma": "slʕ",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "GlOS: known from personal names",
+      "gloss": {
+        "de": "Fels",
+        "en": "cliff, rock",
+        "he": "סלע",
+        "ru": "скала, утёс",
+        "uk": "скеля, круча"
+      },
+      "id": "ULR-05895-1",
+      "pos": "noun",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -11,5 +30,8 @@
       "key": "2:|s-l-ʕ|#2",
       "source": "glos"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

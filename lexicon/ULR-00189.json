@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/m-ẓ-ʔ/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00189-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -33,6 +40,15 @@
       "evidence": "only candidate for this lemma",
       "key": "√mẓʾ",
       "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "mẓˀ",
+      "note": "the LUPT root mẓʔ is the root /m-ẓ-ʔ/",
+      "source": "lupt"
     }
   ]
 }

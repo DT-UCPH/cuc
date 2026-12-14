@@ -2,7 +2,26 @@
   "id": "ULR-00905",
   "language": "ugaritic",
   "lemma": "ảrḏl[n",
-  "senses": [],
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: perhaps a Hurrian place name",
+      "gloss": {
+        "de": "Ortsname",
+        "en": "place name",
+        "he": "שם מקום",
+        "ru": "топоним",
+        "uk": "топонім"
+      },
+      "id": "ULR-00905-1",
+      "pos": "toponym",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,5 +38,8 @@
       "label": "ảrḏl[n",
       "source": "dulat"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

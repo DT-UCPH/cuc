@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/š-k-ḥ/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00389-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -33,6 +40,15 @@
       "evidence": "only candidate for this lemma",
       "key": "√škḥ",
       "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "škḥ",
+      "note": "the LUPT root škḥ is the root /š-k-ḥ/",
+      "source": "lupt"
     }
   ]
 }

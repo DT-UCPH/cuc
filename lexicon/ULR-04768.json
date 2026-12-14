@@ -2,7 +2,14 @@
   "id": "ULR-04768",
   "language": "ugaritic",
   "lemma": "ṯbtnq",
-  "senses": [],
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "DULAT refers to ṯbʕnq: ULR-04772",
+      "id": "ULR-04768-1"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,5 +26,8 @@
       "label": "ṯbtnq",
       "source": "dulat"
     }
+  ],
+  "variants": [
+    "ULR-04772"
   ]
 }

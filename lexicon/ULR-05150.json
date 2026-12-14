@@ -2,7 +2,29 @@
   "id": "ULR-05150",
   "language": "ugaritic",
   "lemma": "mštʕltm",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT: a Št participle, feminine dual",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Dirnen",
+        "en": "loose women",
+        "he": "זונות",
+        "ru": "распутницы",
+        "uk": "розпусниці"
+      },
+      "id": "ULR-05150-1",
+      "pos": "noun",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -11,5 +33,8 @@
       "key": "mštˁltm",
       "source": "lupt"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

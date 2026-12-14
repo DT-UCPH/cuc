@@ -2,7 +2,27 @@
   "id": "ULR-04251",
   "language": "ugaritic",
   "lemma": "ʕtn",
-  "senses": [],
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to ʕnt; Huehnergard prefers a noun guard",
+      "gloss": {
+        "de": "jetzt",
+        "en": "now",
+        "he": "עתה",
+        "ru": "теперь",
+        "uk": "тепер"
+      },
+      "id": "ULR-04251-1",
+      "pos": "adverb",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,5 +46,8 @@
       "key": "ʿtn",
       "source": "huehnergard"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

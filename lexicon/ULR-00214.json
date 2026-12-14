@@ -4,7 +4,14 @@
   "language": "ugaritic",
   "lemma": "/n-s-y/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00214-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -27,6 +34,15 @@
       "evidence": "states /n-s-y/ (II)",
       "key": "2:|n-s-y| (2)#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nsy",
+      "note": "the LUPT root nsy is the root /n-s-y/ (II); the homonym needs checking",
+      "source": "lupt"
     }
   ]
 }

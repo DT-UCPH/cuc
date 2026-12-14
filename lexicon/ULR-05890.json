@@ -2,7 +2,26 @@
   "id": "ULR-05890",
   "language": "ugaritic",
   "lemma": "nqm",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "GlOS: an element of personal names",
+      "gloss": {
+        "de": "Rache, Rettung",
+        "en": "vengeance, salvation",
+        "he": "נקם, ישועה",
+        "ru": "мщение, спасение",
+        "uk": "помста, спасіння"
+      },
+      "id": "ULR-05890-1",
+      "pos": "noun",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -11,5 +30,8 @@
       "key": "2:|n-ḳ-m|#4",
       "source": "glos"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

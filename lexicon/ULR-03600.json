@@ -2,7 +2,27 @@
   "id": "ULR-03600",
   "language": "ugaritic",
   "lemma": "ymp/ẓ",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: broken context",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
+      "id": "ULR-03600-1",
+      "pos": "verb",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,5 +39,8 @@
       "label": "ymp/ẓ",
       "source": "dulat"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

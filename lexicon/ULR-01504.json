@@ -2,7 +2,14 @@
   "id": "ULR-01504",
   "language": "ugaritic",
   "lemma": "hzpḫ",
-  "senses": [],
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "DULAT refers to hzpy (II): ULR-01503",
+      "id": "ULR-01504-1"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,5 +26,8 @@
       "label": "hzpḫ",
       "source": "dulat"
     }
+  ],
+  "variants": [
+    "ULR-01503"
   ]
 }

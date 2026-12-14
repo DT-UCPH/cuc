@@ -6,6 +6,7 @@
   "pos": "adjective",
   "senses": [
     {
+      "decided": "auto",
       "gloss": {
         "de": "geliebt, Liebling",
         "en": "beloved, darling",
@@ -42,7 +43,7 @@
     },
     {
       "by": "claude-review",
-      "decided": "reviewed",
+      "decided": "review",
       "key": "dd",
       "note": "'любов, любий' covers BOTH senses, so it maps to the lexeme, not one sense",
       "source": "ukrainian"

@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/d-p-r/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00089-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,15 @@
       "evidence": "only candidate for this lemma",
       "key": "1:|d-p-r| (2)#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "dpr",
+      "note": "the LUPT root dpr is the root /d-p-r/",
+      "source": "lupt"
     }
   ]
 }

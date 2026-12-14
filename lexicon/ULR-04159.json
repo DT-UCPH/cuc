@@ -2,7 +2,14 @@
   "id": "ULR-04159",
   "language": "ugaritic",
   "lemma": "ʕmph",
-  "senses": [],
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "DULAT refers to ʕmrpỉ: ULR-04165",
+      "id": "ULR-04159-1"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,5 +26,8 @@
       "label": "ʕmph",
       "source": "dulat"
     }
+  ],
+  "variants": [
+    "ULR-04165"
   ]
 }

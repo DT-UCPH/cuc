@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/r-p-ʔ/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00293-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,15 @@
       "evidence": "states /r-p-ʔ/",
       "key": "2:|r-p-ʔ|#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "rpˀ",
+      "note": "the LUPT root rpʔ is the root /r-p-ʔ/",
+      "source": "lupt"
     }
   ]
 }

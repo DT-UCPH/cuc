@@ -2,7 +2,15 @@
   "id": "ULR-03240",
   "language": "ugaritic",
   "lemma": "tkt",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "DULAT refers to /n-k-t/: ULR-00201",
+      "id": "ULR-03240-1",
+      "pos": "root"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,5 +27,8 @@
       "label": "tkt",
       "source": "dulat"
     }
+  ],
+  "variants": [
+    "ULR-00201"
   ]
 }

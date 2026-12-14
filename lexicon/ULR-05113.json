@@ -2,7 +2,26 @@
   "id": "ULR-05113",
   "language": "ugaritic",
   "lemma": "lẓr",
-  "senses": [],
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT refers lẓr to ẓr",
+      "gloss": {
+        "de": "auf",
+        "en": "upon, on top of",
+        "he": "על",
+        "ru": "на, поверх",
+        "uk": "на, поверх"
+      },
+      "id": "ULR-05113-1",
+      "pos": "preposition",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -11,5 +30,8 @@
       "key": "lẓr",
       "source": "lupt"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

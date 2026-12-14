@@ -3,7 +3,15 @@
   "id": "ULR-04984",
   "language": "ugaritic",
   "lemma": "ẓr",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "DULAT refers to bẓr: ULR-01199",
+      "id": "ULR-04984-1",
+      "pos": "noun"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -27,5 +35,8 @@
       "note": "'evtl. Obsidian' = DULAT ẓr (II), which is itself a cross-reference to bẓr",
       "source": "lupt"
     }
+  ],
+  "variants": [
+    "ULR-01199"
   ]
 }

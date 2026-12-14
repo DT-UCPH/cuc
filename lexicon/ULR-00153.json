@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/l-ḥ-k/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00153-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,15 @@
       "evidence": "states /l-ḥ-k/",
       "key": "2:|l-ħ-k|#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "lḥk",
+      "note": "the LUPT root lḥk is the root /l-ḥ-k/",
+      "source": "lupt"
     }
   ]
 }

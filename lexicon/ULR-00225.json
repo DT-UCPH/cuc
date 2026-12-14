@@ -5,6 +5,7 @@
   "pos": "verb",
   "senses": [
     {
+      "decided": "auto",
       "gloss": {
         "de": "anheben, aufheben, aufhelfen; tragen, beladen; Kleidung tragen oder anziehen",
         "en": "to raise, lift, help up; to carry, load; to wear or put on clothing",
@@ -17,6 +18,7 @@
       "stem": "G"
     },
     {
+      "decided": "auto",
       "gloss": {
         "de": "hinaufgehen, sich erheben",
         "en": "to go up, rise",
@@ -29,6 +31,7 @@
       "stem": "Gt"
     },
     {
+      "decided": "auto",
       "gloss": {
         "de": "gehoben werden",
         "en": "to be raised or lifted up",
@@ -70,6 +73,42 @@
       "evidence": "only candidate for this lemma",
       "key": "√nšʾ",
       "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "tšu",
+      "note": "LUPT lists tšu as a form of the root nšʔ",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "yšu",
+      "note": "LUPT lists yšu as a prefix form of the root nšʔ",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ša",
+      "note": "LUPT lists ša as an imperative of the root nšʔ",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "šu",
+      "note": "LUPT lists šu as an imperative of the root nšʔ",
+      "source": "lupt"
     }
   ]
 }

@@ -2,7 +2,15 @@
   "id": "ULR-05558",
   "language": "ugaritic",
   "lemma": "/r-w-m/",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "the lemma is a verbal root",
+      "id": "ULR-05558-1",
+      "pos": "root"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -10,6 +18,15 @@
       "evidence": "only candidate for this lemma",
       "key": "√rwm",
       "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "rwm",
+      "note": "the LUPT root rwm is the root /r-w-m/; LUPT also refers it to rym",
+      "source": "lupt"
     }
   ]
 }

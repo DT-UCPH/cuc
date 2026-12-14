@@ -2,7 +2,14 @@
   "id": "ULR-03860",
   "language": "ugaritic",
   "lemma": "šbnt",
-  "senses": [],
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "DULAT refers to šbny: ULR-03861",
+      "id": "ULR-03860-1"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,5 +26,8 @@
       "label": "šbnt",
       "source": "dulat"
     }
+  ],
+  "variants": [
+    "ULR-03861"
   ]
 }

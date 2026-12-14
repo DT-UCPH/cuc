@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/y-q-y/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00343-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -33,6 +40,15 @@
       "evidence": "only candidate for this lemma",
       "key": "√yqy",
       "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "tqh",
+      "note": "LUPT lists tqh as a form of the root yqy",
+      "source": "lupt"
     }
   ]
 }

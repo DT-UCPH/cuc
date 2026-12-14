@@ -2,7 +2,15 @@
   "id": "ULR-01442",
   "language": "ugaritic",
   "lemma": "hbt",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "DULAT refers to hwt (I): ULR-01493",
+      "id": "ULR-01442-1",
+      "pos": "noun"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,5 +27,8 @@
       "label": "hbt",
       "source": "dulat"
     }
+  ],
+  "variants": [
+    "ULR-01493"
   ]
 }

@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/k-ḥ-d/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00139-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,15 @@
       "evidence": "states /k-ḥ-d/",
       "key": "1:|k-ħ-d|#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "kḥd",
+      "note": "the LUPT root kḥd is the root /k-ḥ-d/",
+      "source": "lupt"
     }
   ]
 }

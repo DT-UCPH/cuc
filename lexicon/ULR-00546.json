@@ -5,6 +5,7 @@
   "pos": "verb",
   "senses": [
     {
+      "decided": "auto",
       "gloss": {
         "de": "einen Fehler machen, irren, sündigen",
         "en": "to make a mistake, err, sin",
@@ -17,6 +18,7 @@
       "stem": "G"
     },
     {
+      "decided": "auto",
       "gloss": {
         "de": "schaden, Böses tun, irreführen",
         "en": "to harm, do evil, lead astray",
@@ -59,6 +61,15 @@
       "note": "'to make a mistake' = DULAT /ḫ-ṭ-ʔ/ 'err, sin'",
       "sense": "ULR-00546-1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫṭˀ",
+      "note": "the LUPT root ḫṭʔ is the root /ḫ-ṭ-ʔ/",
+      "source": "lupt"
     }
   ]
 }

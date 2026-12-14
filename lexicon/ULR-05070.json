@@ -2,7 +2,27 @@
   "id": "ULR-05070",
   "language": "ugaritic",
   "lemma": "ibrmnt",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT: word division and meaning uncertain",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
+      "id": "ULR-05070-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -11,5 +31,8 @@
       "key": "ibrmnt",
       "source": "lupt"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

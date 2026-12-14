@@ -2,13 +2,38 @@
   "id": "ULR-05048",
   "language": "ugaritic",
   "lemma": "gdt",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT",
+      "gloss": {
+        "de": "Zerschnittenes",
+        "en": "cut pieces",
+        "he": "נתחים",
+        "ru": "нарезанные куски",
+        "uk": "нарізані шматки"
+      },
+      "id": "ULR-05048-1",
+      "pos": "noun"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
       "decided": "auto",
       "evidence": "only candidate for this lemma",
       "key": "gdt",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "gdm",
+      "note": "LUPT refers gdm to gdt",
       "source": "lupt"
     }
   ]

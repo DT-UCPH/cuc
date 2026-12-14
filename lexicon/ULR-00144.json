@@ -5,6 +5,7 @@
   "pos": "verb",
   "senses": [
     {
+      "decided": "auto",
       "gloss": {
         "de": "nehmen, ergreifen, empfangen, annehmen, sammeln, halten, wählen",
         "en": "to take, grasp, receive, accept, collect, hold, choose",
@@ -17,6 +18,7 @@
       "stem": "G"
     },
     {
+      "decided": "auto",
       "gloss": {
         "de": "erlangen, erreichen; ergreifen, erobern, festhalten; pachten oder gegen Zahlung erwerben",
         "en": "to obtain, attain; to seize, conquer, detain; to lease or acquire by payment",
@@ -29,6 +31,7 @@
       "stem": "G"
     },
     {
+      "decided": "auto",
       "gloss": {
         "de": "heimführen, heiraten",
         "en": "to take home, marry",
@@ -41,6 +44,7 @@
       "stem": "G"
     },
     {
+      "decided": "auto",
       "gloss": {
         "de": "gesammelt oder empfangen werden",
         "en": "to be collected or received",
@@ -82,6 +86,15 @@
       "evidence": "only candidate for this lemma",
       "key": "√lqḥ",
       "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "yqḥ",
+      "note": "LUPT lists yqḥ as a prefix form of the root lqḥ",
+      "source": "lupt"
     }
   ]
 }

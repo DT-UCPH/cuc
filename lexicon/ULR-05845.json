@@ -5,6 +5,7 @@
   "pos": "verb",
   "senses": [
     {
+      "decided": "auto",
       "gloss": {
         "de": "ausschwitzen",
         "en": "to sweat out, excrete through sweat",
@@ -25,6 +26,15 @@
       "note": "'to sweat out' = the source-only /ḥ-y-ṣ/ root; GlOS's target `“?”)` is a malformed uncertainty marker",
       "sense": "ULR-05845-1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥyṣ",
+      "note": "the LUPT root ḥyṣ is the root /ḥ-y-ṣ/",
+      "source": "lupt"
     }
   ]
 }

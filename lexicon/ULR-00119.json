@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/h-r-r/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00119-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,15 @@
       "evidence": "only candidate for this lemma",
       "key": "1:|h-r-r| (2)#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "hrr",
+      "note": "the LUPT root hrr is the root /h-r-r/",
+      "source": "lupt"
     }
   ]
 }

@@ -2,7 +2,15 @@
   "id": "ULR-05838",
   "language": "ugaritic",
   "lemma": "/ʔ-w-d/",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "the lemma is a verbal root",
+      "id": "ULR-05838-1",
+      "pos": "root"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -10,6 +18,15 @@
       "evidence": "only candidate for this lemma",
       "key": "1:|ʔ-w-d|#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˀwd",
+      "note": "the LUPT root ʔwd is the root /ʔ-w-d/",
+      "source": "lupt"
     }
   ]
 }

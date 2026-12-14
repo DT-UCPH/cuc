@@ -6,6 +6,7 @@
   "pos": "noun",
   "senses": [
     {
+      "decided": "auto",
       "gender": [
         "m"
       ],
@@ -72,6 +73,15 @@
       "note": "'брат' = brother",
       "sense": "ULR-00980-1",
       "source": "ukrainian"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "uḫ",
+      "note": "LUPT refers uḫ to aḫ (I), brother",
+      "source": "lupt"
     }
   ]
 }

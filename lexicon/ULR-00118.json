@@ -5,6 +5,7 @@
   "pos": "verb",
   "senses": [
     {
+      "decided": "auto",
       "gloss": {
         "de": "töten",
         "en": "to kill",
@@ -40,6 +41,24 @@
       "note": "'to kill' = the sole /h-r-g/ root; `unc.` in the target field is a qualifier, not another lemma",
       "sense": "ULR-00118-1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "hrg",
+      "note": "the LUPT root hrg is the root /h-r-g/",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%85%F0%90%8E%97%F0%90%8E%82#Verb",
+      "note": "the LUPT root hrg is the root /h-r-g/",
+      "source": "wiktionary"
     }
   ]
 }

@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/ḥ-g-r/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00503-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,6 +26,15 @@
       "key": "1838",
       "label": "/ḥ-g-r/",
       "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥgr",
+      "note": "the LUPT root ḥgr is the root /ḥ-g-r/",
+      "source": "lupt"
     }
   ]
 }

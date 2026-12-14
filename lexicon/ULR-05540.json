@@ -2,7 +2,15 @@
   "id": "ULR-05540",
   "language": "ugaritic",
   "lemma": "/b-w-ʔ/",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "the lemma is a verbal root",
+      "id": "ULR-05540-1",
+      "pos": "root"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -10,6 +18,15 @@
       "evidence": "only candidate for this lemma",
       "key": "√bwʾ",
       "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "tbi",
+      "note": "LUPT lists tbi as a prefix form of the root bwʔ",
+      "source": "lupt"
     }
   ]
 }

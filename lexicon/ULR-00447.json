@@ -5,6 +5,7 @@
   "pos": "verb",
   "senses": [
     {
+      "decided": "auto",
       "gloss": {
         "de": "sammeln, nehmen, greifen, ergreifen, besitzen; heiraten",
         "en": "to collect, take, grasp, seize, possess; to marry",
@@ -17,6 +18,7 @@
       "stem": "G"
     },
     {
+      "decided": "auto",
       "gloss": {
         "de": "überziehen, einlegen, fassen",
         "en": "to overlay, inlay, mount",
@@ -59,6 +61,24 @@
       "note": "'to hold, seize, grasp, possess; marry; overlay/inlay' = DULAT /ʔ-ḫ-d(/ḏ)/; the target field normalizes the final radical differently",
       "sense": "ULR-00447-1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "uḫd",
+      "note": "LUPT lists uḫd as an imperative of the root ʔḫd",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "yuḫd",
+      "note": "LUPT lists yuḫd as a prefix form of the root ʔḫd",
+      "source": "lupt"
     }
   ],
   "variants": [

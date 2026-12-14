@@ -2,7 +2,26 @@
   "id": "ULR-05898",
   "language": "ugaritic",
   "lemma": "yʕb",
-  "senses": [],
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "GlOS: an element of names",
+      "gloss": {
+        "de": "weit",
+        "en": "ample, wide",
+        "he": "רחב",
+        "ru": "обширный, широкий",
+        "uk": "просторий, широкий"
+      },
+      "id": "ULR-05898-1",
+      "pos": "adjective",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -11,5 +30,8 @@
       "key": "2:|w-ʕ-b|#2",
       "source": "glos"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

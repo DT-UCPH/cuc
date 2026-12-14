@@ -2,7 +2,15 @@
   "id": "ULR-05547",
   "language": "ugaritic",
   "lemma": "/k-w-n/",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "the lemma is a verbal root",
+      "id": "ULR-05547-1",
+      "pos": "root"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -17,6 +25,24 @@
       "evidence": "only candidate for this lemma",
       "key": "√kwn",
       "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "yknn",
+      "note": "LUPT lists yknn as a form of the root kwn",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "yštkn",
+      "note": "LUPT lists yštkn as a Št form of the root kwn",
+      "source": "lupt"
     }
   ]
 }

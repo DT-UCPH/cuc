@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/b-š-l/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00066-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,24 @@
       "evidence": "states /b-š-l/",
       "key": "1:|b-s1-l|#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "bšl",
+      "note": "the LUPT root bšl is the root /b-š-l/",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%81%F0%90%8E%8C%F0%90%8E%8D#Verb",
+      "note": "the LUPT root bšl is the root /b-š-l/",
+      "source": "wiktionary"
     }
   ]
 }

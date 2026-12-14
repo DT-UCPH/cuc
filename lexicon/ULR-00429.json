@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/ʔ-d-n/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00429-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,15 @@
       "evidence": "only candidate for this lemma",
       "key": "1:|ʔ-ð-n|#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˀdn",
+      "note": "the LUPT root ʔdn is the root /ʔ-d-n/",
+      "source": "lupt"
     }
   ]
 }

@@ -2,7 +2,18 @@
   "id": "ULR-05058",
   "language": "ugaritic",
   "lemma": "hbr",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "EUPT (LUPT hbr): verb 13, noun 1",
+      "id": "ULR-05058-1",
+      "pos": "verb",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -18,5 +29,8 @@
       "key": "https://en.wiktionary.org/wiki/%F0%90%8E%85%F0%90%8E%81%F0%90%8E%97#Verb",
       "source": "wiktionary"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

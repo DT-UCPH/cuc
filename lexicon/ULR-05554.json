@@ -2,7 +2,15 @@
   "id": "ULR-05554",
   "language": "ugaritic",
   "lemma": "/p-w-q/",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "the lemma is a verbal root",
+      "id": "ULR-05554-1",
+      "pos": "root"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -10,6 +18,15 @@
       "evidence": "only candidate for this lemma",
       "key": "√pwq",
       "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "špq",
+      "note": "LUPT lists špq as a Š form of the root pwq",
+      "source": "lupt"
     }
   ]
 }

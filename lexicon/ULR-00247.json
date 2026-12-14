@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/p-n-y/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00247-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,6 +26,15 @@
       "key": "3340",
       "label": "/p-n-y/",
       "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "pny",
+      "note": "the LUPT root pny is the root /p-n-y/",
+      "source": "lupt"
     }
   ]
 }

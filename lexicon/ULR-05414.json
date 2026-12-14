@@ -2,7 +2,18 @@
   "id": "ULR-05414",
   "language": "ugaritic",
   "lemma": "ʔnš",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "EUPT (LUPT ˀnš): verb 6, pronoun 1",
+      "id": "ULR-05414-1",
+      "pos": "verb",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -18,5 +29,8 @@
       "key": "ˀnš~2",
       "source": "lupt"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

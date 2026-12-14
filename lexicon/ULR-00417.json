@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/š-t-m/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00417-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,15 @@
       "evidence": "states /š-t-m/",
       "key": "2:|s2-t-m|#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "štm",
+      "note": "the LUPT root štm is the root /š-t-m/",
+      "source": "lupt"
     }
   ]
 }

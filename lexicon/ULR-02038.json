@@ -2,7 +2,27 @@
   "id": "ULR-02038",
   "language": "ugaritic",
   "lemma": "lty",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT: uncertain; DULAT: meaning unknown",
+      "gloss": {
+        "de": "Zweig",
+        "en": "branch",
+        "he": "ענף",
+        "ru": "ветвь",
+        "uk": "гілка"
+      },
+      "id": "ULR-02038-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,5 +46,8 @@
       "key": "lty",
       "source": "lupt"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

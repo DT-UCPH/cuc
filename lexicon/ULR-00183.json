@@ -5,6 +5,7 @@
   "pos": "verb",
   "senses": [
     {
+      "decided": "auto",
       "gloss": {
         "de": "schlagen; weben",
         "en": "to strike, beat; to weave",
@@ -62,6 +63,15 @@
       "note": "CROSS-LEMMA: 'to hit, strike, beat' is the root /m-ḫ-ṣ/",
       "sense": "ULR-00183-1",
       "source": "wiktionary"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "mḫšt",
+      "note": "LUPT lists mḫšt as a form of the root mḫṣ",
+      "source": "lupt"
     }
   ]
 }

@@ -2,13 +2,30 @@
   "id": "ULR-05487",
   "language": "ugaritic",
   "lemma": "ḫrẓp",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "variant of ULR-04594",
+      "id": "ULR-05487-1",
+      "pos": "noun"
+    }
+  ],
   "sources": [
     {
       "confidence": 3.0,
       "decided": "auto",
       "evidence": "scored 3.00 vs 1.00",
       "key": "ḫrẓp",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫrẓˁ",
+      "note": "LUPT refers ḫrẓʕ to ḫrẓp",
       "source": "lupt"
     }
   ],

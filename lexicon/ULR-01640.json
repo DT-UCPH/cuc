@@ -5,6 +5,7 @@
   "pos": "noun",
   "senses": [
     {
+      "decided": "auto",
       "gender": [
         "m"
       ],
@@ -62,6 +63,15 @@
       "evidence": "only candidate for this lemma",
       "key": "https://en.wiktionary.org/wiki/%F0%90%8E%9B%F0%90%8E%96%F0%90%8E%90%F0%90%8E%9C#Noun",
       "source": "wiktionary"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "qnim",
+      "note": "LUPT refers qnim to iqnu, lapis lazuli",
+      "source": "lupt"
     }
   ]
 }

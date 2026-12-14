@@ -2,7 +2,26 @@
   "id": "ULR-05006",
   "language": "ugaritic",
   "lemma": "bkt",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT: a participle",
+      "gloss": {
+        "de": "weinend",
+        "en": "weeping",
+        "he": "בוכה",
+        "ru": "плачущий",
+        "uk": "що плаче"
+      },
+      "id": "ULR-05006-1",
+      "pos": "verb",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -11,5 +30,8 @@
       "key": "bkt",
       "source": "lupt"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

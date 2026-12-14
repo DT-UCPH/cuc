@@ -2,7 +2,15 @@
   "id": "ULR-05562",
   "language": "ugaritic",
   "lemma": "/y-p-ṯ/",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "the lemma is a verbal root",
+      "id": "ULR-05562-1",
+      "pos": "root"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -10,6 +18,15 @@
       "evidence": "only candidate for this lemma",
       "key": "√ypṯ",
       "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "wpṯm",
+      "note": "LUPT lists wpṯm as a D infinitive of the root ypṯ",
+      "source": "lupt"
     }
   ]
 }

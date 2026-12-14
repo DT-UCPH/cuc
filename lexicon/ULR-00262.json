@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/q-b-ʔ/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00262-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,15 @@
       "evidence": "states /q-b-ʔ/",
       "key": "1:|ḳ-b-ʔ|#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "qbˀ",
+      "note": "the LUPT root qbʔ is the root /q-b-ʔ/",
+      "source": "lupt"
     }
   ]
 }

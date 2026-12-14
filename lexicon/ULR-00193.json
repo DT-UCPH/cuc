@@ -5,6 +5,7 @@
   "pos": "verb",
   "senses": [
     {
+      "decided": "auto",
       "gloss": {
         "de": "gehen, sich bewegen; aufstehen",
         "en": "to go, move; to arise",
@@ -17,6 +18,7 @@
       "stem": "G"
     },
     {
+      "decided": "auto",
       "gloss": {
         "de": "entkommen, fliehen, verschwinden, erlöschen",
         "en": "to escape, flee, disappear, be extinguished",
@@ -60,6 +62,15 @@
       "note": "'to move, escape, flee' = the flight sense of DULAT /n-d-d/",
       "sense": "ULR-00193-2",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "tdd",
+      "note": "LUPT lists tdd as a form of the root ndd",
+      "source": "lupt"
     }
   ]
 }

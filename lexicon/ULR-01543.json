@@ -2,7 +2,27 @@
   "id": "ULR-01543",
   "language": "ugaritic",
   "lemma": "ỉgʕ",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: broken context; the form looks like a prefix-conjugation verb",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
+      "id": "ULR-01543-1",
+      "pos": "verb",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,5 +39,8 @@
       "label": "ỉgʕ",
       "source": "dulat"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

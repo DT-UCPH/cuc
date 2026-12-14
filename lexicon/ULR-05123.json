@@ -2,7 +2,27 @@
   "id": "ULR-05123",
   "language": "ugaritic",
   "lemma": "mlḥm",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT: a noun or a D participle of lḥm",
+      "gloss": {
+        "de": "Krieger",
+        "en": "warrior",
+        "he": "לוחם",
+        "ru": "воин",
+        "uk": "воїн"
+      },
+      "id": "ULR-05123-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -11,5 +31,8 @@
       "key": "mlḥm",
       "source": "lupt"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

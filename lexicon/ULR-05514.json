@@ -2,7 +2,26 @@
   "id": "ULR-05514",
   "language": "ugaritic",
   "lemma": "ṣḥy",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT: the root is uncertain",
+      "gloss": {
+        "de": "verzehren",
+        "en": "to consume",
+        "he": "לאכל",
+        "ru": "поглощать",
+        "uk": "поглинати"
+      },
+      "id": "ULR-05514-1",
+      "pos": "verb",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,

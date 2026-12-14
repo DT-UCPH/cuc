@@ -2,7 +2,15 @@
   "id": "ULR-01228",
   "language": "ugaritic",
   "lemma": "dgt",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "DULAT refers to mdgt: ULR-02093",
+      "id": "ULR-01228-1",
+      "pos": "noun"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,5 +27,8 @@
       "label": "dgt",
       "source": "dulat"
     }
+  ],
+  "variants": [
+    "ULR-02093"
   ]
 }

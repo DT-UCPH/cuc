@@ -6,6 +6,7 @@
   "pos": "noun",
   "senses": [
     {
+      "decided": "auto",
       "gender": [
         "m"
       ],
@@ -67,6 +68,15 @@
       "note": "'head' (confirming the auto-link)",
       "sense": "ULR-02983-1",
       "source": "wiktionary"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "rašm",
+      "note": "LUPT refers rašm to riš, head",
+      "source": "lupt"
     }
   ]
 }

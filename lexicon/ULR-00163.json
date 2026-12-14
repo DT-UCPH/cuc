@@ -5,6 +5,7 @@
   "pos": "verb",
   "senses": [
     {
+      "decided": "auto",
       "gloss": {
         "de": "voll sein oder werden",
         "en": "to be or become full",
@@ -17,6 +18,7 @@
       "stem": "G"
     },
     {
+      "decided": "auto",
       "gloss": {
         "de": "füllen, anfüllen",
         "en": "to fill or fill up",
@@ -29,6 +31,7 @@
       "stem": "D"
     },
     {
+      "decided": "auto",
       "gloss": {
         "de": "erfüllen, ausführen oder einlösen",
         "en": "to fulfil, carry out or redeem",
@@ -70,6 +73,15 @@
       "evidence": "only candidate for this lemma",
       "key": "√mlʾ",
       "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "mmlat",
+      "note": "LUPT lists mmlat as a D form of the root mlʔ",
+      "source": "lupt"
     }
   ]
 }

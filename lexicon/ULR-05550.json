@@ -2,7 +2,15 @@
   "id": "ULR-05550",
   "language": "ugaritic",
   "lemma": "/m-w-t/",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "the lemma is a verbal root",
+      "id": "ULR-05550-1",
+      "pos": "root"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -17,6 +25,15 @@
       "evidence": "only candidate for this lemma",
       "key": "√mwt",
       "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "mtt",
+      "note": "LUPT lists mtt as a suffix form of the root mwt",
+      "source": "lupt"
     }
   ]
 }

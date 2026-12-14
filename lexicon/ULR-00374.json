@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/ġ-w-y/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00374-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,15 @@
       "evidence": "states /ġ-w-y/",
       "key": "1:|ɣ-w-y|#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ġwy",
+      "note": "the LUPT root ġwy is the root /ġ-w-y/",
+      "source": "lupt"
     }
   ]
 }

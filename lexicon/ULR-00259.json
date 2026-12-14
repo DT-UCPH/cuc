@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/p-ẓ-l/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00259-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,15 @@
       "evidence": "states /p-ẓ-l/",
       "key": "2:|p-θ̣-l|#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "pẓl",
+      "note": "the LUPT root pẓl is the root /p-ẓ-l/",
+      "source": "lupt"
     }
   ]
 }

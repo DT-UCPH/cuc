@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/g-m-ḏ/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00103-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,15 @@
       "evidence": "states /g-m-ḏ/",
       "key": "1:|G-m-S|#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "gmḏ",
+      "note": "the LUPT root gmḏ is the root /g-m-ḏ/",
+      "source": "lupt"
     }
   ]
 }

@@ -2,7 +2,26 @@
   "id": "ULR-05874",
   "language": "ugaritic",
   "lemma": "ảšbḥ",
-  "senses": [],
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "GlOS: known from a personal name",
+      "gloss": {
+        "de": "höchst lobenswert",
+        "en": "most praiseworthy",
+        "he": "המהולל",
+        "ru": "достойнейший хвалы",
+        "uk": "найдостойніший хвали"
+      },
+      "id": "ULR-05874-1",
+      "pos": "adjective",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -11,5 +30,8 @@
       "key": "2:|s1-b-ħ|#5",
       "source": "glos"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

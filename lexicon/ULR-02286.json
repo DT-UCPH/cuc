@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "mrzḥ",
   "pos": "noun",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: N",
+      "id": "ULR-02286-1",
+      "pos": "noun"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -32,6 +39,15 @@
       "decided": "auto",
       "evidence": "only candidate for this lemma",
       "key": "mrzḥ",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "mrzˁ",
+      "note": "LUPT refers mrzʕ to mrzḥ",
       "source": "lupt"
     }
   ]

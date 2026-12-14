@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/š-q-p/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00405-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,15 @@
       "evidence": "states /š-q-p/",
       "key": "2:|s1-ḳ-p|#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "šqp",
+      "note": "the LUPT root šqp is the root /š-q-p/",
+      "source": "lupt"
     }
   ]
 }

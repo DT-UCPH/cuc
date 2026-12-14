@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/k-m-s/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00128-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,24 @@
       "evidence": "only candidate for this lemma",
       "key": "1:|k-m-S| (1)#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "kms",
+      "note": "the LUPT root kms is the root /k-m-s/",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "tkms",
+      "note": "LUPT lists tkms as a tD form of the root kms",
+      "source": "lupt"
     }
   ]
 }

@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/ʔ-ṯ-m/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00451-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,15 @@
       "evidence": "only candidate for this lemma",
       "key": "1:|ʔ-θ-m|#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˀṯm",
+      "note": "the LUPT root ʔṯm is the root /ʔ-ṯ-m/",
+      "source": "lupt"
     }
   ]
 }

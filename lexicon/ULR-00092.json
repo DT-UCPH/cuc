@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/d-r-q/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00092-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,6 +26,24 @@
       "key": "1444",
       "label": "/d-r-q/",
       "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "drq",
+      "note": "the LUPT root drq is the root /d-r-q/",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "drq",
+      "note": "the LUPT root drq is the root /d-r-q/",
+      "source": "ukrainian"
     }
   ]
 }

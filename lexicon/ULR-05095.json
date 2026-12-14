@@ -2,7 +2,21 @@
   "id": "ULR-05095",
   "language": "ugaritic",
   "lemma": "kṯrwḫss",
-  "senses": [],
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "EUPT (LUPT kṯrwḫss): proper_name 21, noun 6, functor 2",
+      "gender": [
+        "m"
+      ],
+      "id": "ULR-05095-1",
+      "pos": "divine_name",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -18,5 +32,8 @@
       "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8B%F0%90%8E%98%F0%90%8E%97%F0%90%8E%86%F0%90%8E%83%F0%90%8E%92%F0%90%8E%92#Proper noun",
       "source": "wiktionary"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

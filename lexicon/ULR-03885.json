@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "šỉbt",
   "pos": "noun",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: N",
+      "id": "ULR-03885-1",
+      "pos": "noun"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,6 +26,15 @@
       "key": "3947",
       "label": "šỉbt",
       "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "šỉibt",
+      "note": "Huehnergard's šỉibt is šỉbt, a female water-drawer",
+      "source": "huehnergard"
     }
   ]
 }

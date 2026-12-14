@@ -2,7 +2,21 @@
   "id": "ULR-05249",
   "language": "ugaritic",
   "lemma": "rby",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "EUPT (LUPT rby): noun 1, verb 1",
+      "gender": [
+        "f"
+      ],
+      "id": "ULR-05249-1",
+      "pos": "noun",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -11,5 +25,8 @@
       "key": "rby",
       "source": "lupt"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

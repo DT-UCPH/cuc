@@ -2,13 +2,38 @@
   "id": "ULR-05220",
   "language": "ugaritic",
   "lemma": "pwd",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT",
+      "gloss": {
+        "de": "abgenutzt sein",
+        "en": "to be worn out (of clothes)",
+        "he": "להתבלות",
+        "ru": "изнашиваться",
+        "uk": "зношуватися"
+      },
+      "id": "ULR-05220-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
       "decided": "auto",
       "evidence": "only candidate for this lemma",
       "key": "pwd",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ypdd",
+      "note": "LUPT lists ypdd as a form of the root pwd",
       "source": "lupt"
     }
   ]

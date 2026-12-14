@@ -2,7 +2,15 @@
   "id": "ULR-03482",
   "language": "ugaritic",
   "lemma": "ủy",
-  "senses": [],
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "DULAT refers to ủ: ULR-03383",
+      "id": "ULR-03482-1",
+      "pos": "conjunction"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,5 +27,8 @@
       "label": "ủy",
       "source": "dulat"
     }
+  ],
+  "variants": [
+    "ULR-03383"
   ]
 }

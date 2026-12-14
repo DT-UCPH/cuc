@@ -3,7 +3,27 @@
   "id": "ULR-04970",
   "language": "ugaritic",
   "lemma": "ẓbm",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: parallel with ṯr, as ẓby",
+      "gloss": {
+        "de": "Gazelle",
+        "en": "gazelle",
+        "he": "צבי",
+        "ru": "газель",
+        "uk": "газель"
+      },
+      "id": "ULR-04970-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -20,5 +40,8 @@
       "label": "ẓbm (II)",
       "source": "dulat"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

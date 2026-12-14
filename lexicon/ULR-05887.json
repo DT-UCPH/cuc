@@ -2,7 +2,26 @@
   "id": "ULR-05887",
   "language": "ugaritic",
   "lemma": "mlg",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "GlOS: known from a divine name",
+      "gloss": {
+        "de": "Mitgift",
+        "en": "trousseau, dowry",
+        "he": "נדוניה",
+        "ru": "приданое",
+        "uk": "посаг"
+      },
+      "id": "ULR-05887-1",
+      "pos": "noun",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -11,5 +30,8 @@
       "key": "2:|m-l-g|#1",
       "source": "glos"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

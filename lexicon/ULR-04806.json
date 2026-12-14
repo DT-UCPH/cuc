@@ -2,7 +2,27 @@
   "id": "ULR-04806",
   "language": "ugaritic",
   "lemma": "ṯl",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: meaning unknown; one DULAT entry is an allograph of ỉl",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
+      "id": "ULR-04806-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -41,5 +61,8 @@
       "key": "https://en.wiktionary.org/wiki/%F0%90%8E%98%F0%90%8E%8D#Noun",
       "source": "wiktionary"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

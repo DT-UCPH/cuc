@@ -2,7 +2,27 @@
   "id": "ULR-03884",
   "language": "ugaritic",
   "lemma": "šgty",
-  "senses": [],
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: a mistake for štgy",
+      "gloss": {
+        "de": "Personenname",
+        "en": "personal name",
+        "he": "שם פרטי",
+        "ru": "личное имя",
+        "uk": "особове ім'я"
+      },
+      "id": "ULR-03884-1",
+      "pos": "personal_name",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,5 +39,8 @@
       "label": "šgty",
       "source": "dulat"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

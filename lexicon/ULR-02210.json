@@ -3,7 +3,27 @@
   "id": "ULR-02210",
   "language": "ugaritic",
   "lemma": "mn",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: meaning unknown",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
+      "id": "ULR-02210-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -20,5 +40,8 @@
       "label": "mn (IV)",
       "source": "dulat"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

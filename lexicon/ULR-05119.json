@@ -3,7 +3,18 @@
   "id": "ULR-05119",
   "language": "ugaritic",
   "lemma": "mid",
-  "senses": [],
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "EUPT (LUPT mid-II): functor 3, noun 3, adjective 2, verb 1",
+      "id": "ULR-05119-1",
+      "pos": "adverb",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 3.0,
@@ -33,5 +44,8 @@
       "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8E%F0%90%8E%9B%F0%90%8E%84#Adverb",
       "source": "wiktionary"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

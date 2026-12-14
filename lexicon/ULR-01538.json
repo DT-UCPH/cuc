@@ -2,7 +2,27 @@
   "id": "ULR-01538",
   "language": "ugaritic",
   "lemma": "ỉdrp",
-  "senses": [],
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: an element in the titles of the god ršp",
+      "gloss": {
+        "de": "Beiname des Rašap",
+        "en": "an epithet of Rashap",
+        "he": "כינוי של רשף",
+        "ru": "эпитет Решефа",
+        "uk": "епітет Решефа"
+      },
+      "id": "ULR-01538-1",
+      "pos": "name_element",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,5 +39,8 @@
       "label": "ỉdrp",
       "source": "dulat"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

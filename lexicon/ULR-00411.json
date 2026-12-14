@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/š-r-y/w/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00411-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,24 @@
       "evidence": "states /š-r-y/w/",
       "key": "2:|s1-r-w/y|#2",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "šrh",
+      "note": "LUPT refers šrh to the root šry/w",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "šry",
+      "note": "the LUPT root šry is the root /š-r-y/w/",
+      "source": "lupt"
     }
   ]
 }

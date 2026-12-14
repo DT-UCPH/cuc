@@ -2,7 +2,15 @@
   "id": "ULR-05811",
   "language": "ugaritic",
   "lemma": "/m-y-ʕ/",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "the lemma is a verbal root",
+      "id": "ULR-05811-1",
+      "pos": "root"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -10,6 +18,15 @@
       "evidence": "only candidate for this lemma",
       "key": "2:|m-y-ʕ|#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "myˁ",
+      "note": "the LUPT root myʕ is the root /m-y-ʕ/",
+      "source": "lupt"
     }
   ]
 }

@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/n-ṣ-l/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00233-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,15 @@
       "evidence": "only candidate for this lemma",
       "key": "2:|n-ṣ-l|#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nṣl",
+      "note": "the LUPT root nṣl is the root /n-ṣ-l/",
+      "source": "lupt"
     }
   ]
 }

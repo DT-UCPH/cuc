@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/n-q-h/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00209-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,15 @@
       "evidence": "states /n-q-h/",
       "key": "2:|n-ḳ-h|#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nqh",
+      "note": "the LUPT root nqh is the root /n-q-h/",
+      "source": "lupt"
     }
   ]
 }

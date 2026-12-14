@@ -5,6 +5,7 @@
   "pos": "verb",
   "senses": [
     {
+      "decided": "auto",
       "gloss": {
         "de": "weinen, klagen, trauern",
         "en": "to weep, cry, mourn",
@@ -46,6 +47,24 @@
       "evidence": "only candidate for this lemma",
       "key": "√bky",
       "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "pky",
+      "note": "LUPT reads pky as a form of the root bky",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "tpky",
+      "note": "LUPT lists tpky as a prefix form of the root bky",
+      "source": "lupt"
     }
   ]
 }

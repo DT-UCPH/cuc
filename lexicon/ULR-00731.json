@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "ảlỉy",
   "pos": "adjective",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: ADJ",
+      "id": "ULR-00731-1",
+      "pos": "adjective"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -39,6 +46,15 @@
       "decided": "auto",
       "evidence": "only candidate for this lemma",
       "key": "aliy",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nliym",
+      "note": "LUPT refers nliym to aliy",
       "source": "lupt"
     }
   ]

@@ -2,7 +2,15 @@
   "id": "ULR-01252",
   "language": "ugaritic",
   "lemma": "dmr",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "DULAT refers to dd (II): ULR-01215",
+      "id": "ULR-01252-1",
+      "pos": "noun"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,5 +27,8 @@
       "label": "dmr",
       "source": "dulat"
     }
+  ],
+  "variants": [
+    "ULR-01215"
   ]
 }

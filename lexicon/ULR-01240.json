@@ -2,7 +2,14 @@
   "id": "ULR-01240",
   "language": "ugaritic",
   "lemma": "dlq",
-  "senses": [],
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "DULAT refers to ảld: ULR-00727",
+      "id": "ULR-01240-1"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,5 +26,8 @@
       "label": "dlq",
       "source": "dulat"
     }
+  ],
+  "variants": [
+    "ULR-00727"
   ]
 }

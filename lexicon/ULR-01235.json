@@ -2,7 +2,15 @@
   "id": "ULR-01235",
   "language": "ugaritic",
   "lemma": "dkym",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "DULAT refers to d-k(-k)/: ULR-01201",
+      "id": "ULR-01235-1",
+      "pos": "root"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,5 +34,8 @@
       "key": "dkym",
       "source": "lupt"
     }
+  ],
+  "variants": [
+    "ULR-01201"
   ]
 }

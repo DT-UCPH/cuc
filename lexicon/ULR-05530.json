@@ -2,13 +2,30 @@
   "id": "ULR-05530",
   "language": "ugaritic",
   "lemma": "ṯwb",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "EUPT (LUPT ṯwb): verb 27",
+      "id": "ULR-05530-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
       "decided": "auto",
       "evidence": "only candidate for this lemma",
       "key": "ṯwb",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯṯb",
+      "note": "LUPT lists ṯṯb as a form of the root ṯwb",
       "source": "lupt"
     }
   ]

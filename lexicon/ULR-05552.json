@@ -2,7 +2,15 @@
   "id": "ULR-05552",
   "language": "ugaritic",
   "lemma": "/n-w-r/",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "the lemma is a verbal root",
+      "id": "ULR-05552-1",
+      "pos": "root"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -10,6 +18,15 @@
       "evidence": "only candidate for this lemma",
       "key": "√nwr",
       "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nwr",
+      "note": "the LUPT root nwr is the root /n-w-r/",
+      "source": "lupt"
     }
   ]
 }

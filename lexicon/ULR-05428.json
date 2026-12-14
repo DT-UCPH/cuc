@@ -2,7 +2,18 @@
   "id": "ULR-05428",
   "language": "ugaritic",
   "lemma": "ʔṯy",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "EUPT (LUPT ˀṯy): verb 2, functor 1",
+      "id": "ULR-05428-1",
+      "pos": "verb",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -11,5 +22,8 @@
       "key": "ˀṯy",
       "source": "lupt"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

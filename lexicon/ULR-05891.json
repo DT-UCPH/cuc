@@ -2,7 +2,29 @@
   "id": "ULR-05891",
   "language": "ugaritic",
   "lemma": "nqṭ",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "GlOS: known from a personal name",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Oberhirte",
+        "en": "head shepherd",
+        "he": "נוקד ראשי",
+        "ru": "старший пастух",
+        "uk": "старший пастух"
+      },
+      "id": "ULR-05891-1",
+      "pos": "noun",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -11,5 +33,8 @@
       "key": "2:|n-ḳ-d|#3",
       "source": "glos"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

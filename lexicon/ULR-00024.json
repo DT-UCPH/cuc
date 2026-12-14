@@ -2,7 +2,15 @@
   "id": "ULR-00024",
   "language": "ugaritic",
   "lemma": "*pršủ",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "DULAT refers to /p-r-š/: ULR-00252",
+      "id": "ULR-00024-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,5 +27,8 @@
       "label": "*pršủ",
       "source": "dulat"
     }
+  ],
+  "variants": [
+    "ULR-00252"
   ]
 }

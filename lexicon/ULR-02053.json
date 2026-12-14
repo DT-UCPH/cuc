@@ -2,7 +2,27 @@
   "id": "ULR-02053",
   "language": "ugaritic",
   "lemma": "lḥmd",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: to be read mḥmd",
+      "gloss": {
+        "de": "Kostbares",
+        "en": "choice, desirable thing",
+        "he": "מחמד",
+        "ru": "отборное, желанное",
+        "uk": "добірне, бажане"
+      },
+      "id": "ULR-02053-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,5 +46,8 @@
       "key": "lḥmd",
       "source": "lupt"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

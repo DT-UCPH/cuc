@@ -3,7 +3,27 @@
   "id": "ULR-02398",
   "language": "ugaritic",
   "lemma": "mʕr",
-  "senses": [],
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: broken context; the CUC tagging lexicon gives a gloss",
+      "gloss": {
+        "de": "erregt",
+        "en": "aroused, agitated",
+        "he": "נרגש",
+        "ru": "возбуждённый",
+        "uk": "збуджений"
+      },
+      "id": "ULR-02398-1",
+      "pos": "adjective",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -20,5 +40,8 @@
       "label": "mʕr (I)",
       "source": "dulat"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

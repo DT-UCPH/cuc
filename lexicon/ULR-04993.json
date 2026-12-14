@@ -2,7 +2,26 @@
   "id": "ULR-04993",
   "language": "ugaritic",
   "lemma": "admn",
-  "senses": [],
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT; Huehnergard gives the noun red soil",
+      "gloss": {
+        "de": "rot; rote Erde",
+        "en": "red; red soil",
+        "he": "אדום; אדמה אדומה",
+        "ru": "красный; красная земля",
+        "uk": "червоний; червона земля"
+      },
+      "id": "ULR-04993-1",
+      "pos": "adjective",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -18,5 +37,8 @@
       "key": "admn",
       "source": "lupt"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

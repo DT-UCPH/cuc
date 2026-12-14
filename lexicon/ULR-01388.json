@@ -2,7 +2,15 @@
   "id": "ULR-01388",
   "language": "ugaritic",
   "lemma": "gp(m)",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "DULAT refers to sp: ULR-03138",
+      "id": "ULR-01388-1",
+      "pos": "noun"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,5 +27,8 @@
       "label": "gp(m)",
       "source": "dulat"
     }
+  ],
+  "variants": [
+    "ULR-03138"
   ]
 }

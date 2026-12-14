@@ -2,7 +2,21 @@
   "id": "ULR-05052",
   "language": "ugaritic",
   "lemma": "grdš",
-  "senses": [],
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "EUPT (LUPT grdš): proper_name 2, verb 2",
+      "gender": [
+        "m"
+      ],
+      "id": "ULR-05052-1",
+      "pos": "personal_name",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -11,5 +25,8 @@
       "key": "grdš",
       "source": "lupt"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/y-ṯ-q/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00358-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,6 +26,15 @@
       "key": "4938",
       "label": "/y-ṯ-q/",
       "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "yṯq",
+      "note": "the LUPT root yṯq is the root /y-ṯ-q/",
+      "source": "lupt"
     }
   ]
 }

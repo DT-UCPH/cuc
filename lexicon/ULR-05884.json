@@ -2,7 +2,26 @@
   "id": "ULR-05884",
   "language": "ugaritic",
   "lemma": "karīb",
-  "senses": [],
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "GlOS: known from personal names",
+      "gloss": {
+        "de": "gesegnet",
+        "en": "blessed",
+        "he": "מבורך",
+        "ru": "благословенный",
+        "uk": "благословенний"
+      },
+      "id": "ULR-05884-1",
+      "pos": "adjective",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -11,5 +30,8 @@
       "key": "1:|k-r-b| (2)#5",
       "source": "glos"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

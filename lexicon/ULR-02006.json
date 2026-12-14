@@ -2,7 +2,15 @@
   "id": "ULR-02006",
   "language": "ugaritic",
   "lemma": "ldt",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "DULAT refers to /y-l-d/: ULR-00337",
+      "id": "ULR-02006-1",
+      "pos": "root"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,5 +34,8 @@
       "key": "ldt",
       "source": "lupt"
     }
+  ],
+  "variants": [
+    "ULR-00337"
   ]
 }

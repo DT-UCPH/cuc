@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "kdwṯ",
   "pos": "noun",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: N",
+      "id": "ULR-01776-1",
+      "pos": "noun"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -32,6 +39,15 @@
       "decided": "auto",
       "evidence": "only candidate for this lemma",
       "key": "kdwṯ",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "kndwṯ",
+      "note": "LUPT refers kndwṯ to kdwṯ",
       "source": "lupt"
     }
   ]

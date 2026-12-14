@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/š-ḫ-n/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00425-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -33,6 +40,24 @@
       "evidence": "only candidate for this lemma",
       "key": "√šḫn",
       "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "išḫn",
+      "note": "LUPT lists išḫn as an imperative of the root šḫn",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "šḫn",
+      "note": "the LUPT root šḫn is the root /š-ḫ-n/",
+      "source": "lupt"
     }
   ]
 }

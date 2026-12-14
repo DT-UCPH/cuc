@@ -2,7 +2,21 @@
   "id": "ULR-05257",
   "language": "ugaritic",
   "lemma": "rpi",
-  "senses": [],
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "EUPT (LUPT rpi): proper_name 16, noun 2",
+      "gender": [
+        "m"
+      ],
+      "id": "ULR-05257-1",
+      "pos": "divine_name",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -11,5 +25,8 @@
       "key": "rpi",
       "source": "lupt"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

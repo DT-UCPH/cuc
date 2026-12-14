@@ -2,7 +2,26 @@
   "id": "ULR-05879",
   "language": "ugaritic",
   "lemma": "gamall",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "GlOS: known from a personal name",
+      "gloss": {
+        "de": "Gnade",
+        "en": "mercy",
+        "he": "חסד, גמול",
+        "ru": "милость",
+        "uk": "милість"
+      },
+      "id": "ULR-05879-1",
+      "pos": "noun",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -11,5 +30,8 @@
       "key": "1:|g-m-l| (2)#7",
       "source": "glos"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

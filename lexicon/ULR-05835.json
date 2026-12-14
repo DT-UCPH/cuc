@@ -2,7 +2,15 @@
   "id": "ULR-05835",
   "language": "ugaritic",
   "lemma": "/y-z-n/",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "the lemma is a verbal root",
+      "id": "ULR-05835-1",
+      "pos": "root"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -10,6 +18,34 @@
       "evidence": "only candidate for this lemma",
       "key": "2:|w-z-n|#2",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "states yzn",
+      "key": "yzn",
+      "note": "the LUPT root yzn is the root /y-z-n/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "anchor source",
+      "key": "4943",
+      "label": "yzn",
+      "note": "the LUPT root yzn is the root /y-z-n/",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "yzn",
+      "note": "the LUPT root yzn is the root /y-z-n/",
+      "source": "lupt"
     }
   ]
 }

@@ -2,7 +2,15 @@
   "id": "ULR-05807",
   "language": "ugaritic",
   "lemma": "/l-ḥ-n/",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "the lemma is a verbal root",
+      "id": "ULR-05807-1",
+      "pos": "root"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -10,6 +18,15 @@
       "evidence": "only candidate for this lemma",
       "key": "2:|l-ħ-n|#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "lḥn",
+      "note": "the LUPT root lḥn is the root /l-ḥ-n/",
+      "source": "lupt"
     }
   ]
 }

@@ -3,7 +3,18 @@
   "id": "ULR-05372",
   "language": "ugaritic",
   "lemma": "šib",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "EUPT (LUPT šib-I): verb 2, noun 1",
+      "id": "ULR-05372-1",
+      "pos": "verb",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 3.0,
@@ -19,5 +30,8 @@
       "key": "šib-II",
       "source": "lupt"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

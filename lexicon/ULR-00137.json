@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/k-t-b/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00137-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -33,6 +40,33 @@
       "evidence": "only candidate for this lemma",
       "key": "√ktb",
       "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ktb",
+      "note": "the LUPT root ktb is the root /k-t-b/",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8B%F0%90%8E%9A%F0%90%8E%81#Noun",
+      "note": "the LUPT root ktb is the root /k-t-b/",
+      "source": "wiktionary"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "https://en.wiktionary.org/wiki/%F0%90%8E%8B%F0%90%8E%9A%F0%90%8E%81#Verb",
+      "note": "the LUPT root ktb is the root /k-t-b/",
+      "source": "wiktionary"
     }
   ]
 }

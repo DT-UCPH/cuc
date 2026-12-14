@@ -2,13 +2,38 @@
   "id": "ULR-05272",
   "language": "ugaritic",
   "lemma": "rḫ",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT",
+      "gloss": {
+        "de": "Geist, Gesinnung",
+        "en": "spirit, mind",
+        "he": "רוח",
+        "ru": "дух, настрой",
+        "uk": "дух, настрій"
+      },
+      "id": "ULR-05272-1",
+      "pos": "noun"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
       "decided": "auto",
       "evidence": "only candidate for this lemma",
       "key": "rḫ",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "rḫnat",
+      "note": "LUPT reads rḫnat as rḫ followed by nat",
       "source": "lupt"
     }
   ]

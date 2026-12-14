@@ -2,7 +2,15 @@
   "id": "ULR-04120",
   "language": "ugaritic",
   "lemma": "ʕgml",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "DULAT refers to tgml: ULR-03216",
+      "id": "ULR-04120-1",
+      "pos": "noun"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,5 +27,8 @@
       "label": "ʕgml",
       "source": "dulat"
     }
+  ],
+  "variants": [
+    "ULR-03216"
   ]
 }

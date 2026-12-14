@@ -2,7 +2,15 @@
   "id": "ULR-05543",
   "language": "ugaritic",
   "lemma": "/d-w-k/",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "the lemma is a verbal root",
+      "id": "ULR-05543-1",
+      "pos": "root"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -10,6 +18,24 @@
       "evidence": "only candidate for this lemma",
       "key": "√dwk",
       "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "dkk",
+      "note": "LUPT refers dkk to the root dwk",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "dwk",
+      "note": "the LUPT root dwk is the root /d-w-k/",
+      "source": "lupt"
     }
   ]
 }

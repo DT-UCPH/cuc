@@ -5,6 +5,7 @@
   "pos": "verb",
   "senses": [
     {
+      "decided": "auto",
       "gloss": {
         "de": "gehen; fließen",
         "en": "to go, walk; to flow",
@@ -62,6 +63,24 @@
       "note": "CORRECTION of an auto-link to ULR-01454: 'to go' is the root /h-l-k/, not the noun 'walk, course'",
       "sense": "ULR-00115-1",
       "source": "wiktionary"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ylk",
+      "note": "LUPT lists ylk as a prefix form of the root hlk",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ytlk",
+      "note": "LUPT lists ytlk as a Gt form of the root hlk",
+      "source": "lupt"
     }
   ]
 }

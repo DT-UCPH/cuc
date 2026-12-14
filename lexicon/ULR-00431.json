@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/ʔ-g-g/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00431-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -33,6 +40,33 @@
       "evidence": "only candidate for this lemma",
       "key": "√ʾgg",
       "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "hgg",
+      "note": "LUPT refers hgg to the root ʔgg",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "tiggn",
+      "note": "LUPT lists tiggn as a form of the root ʔgg",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˀgg",
+      "note": "the LUPT root ʔgg is the root /ʔ-g-g/",
+      "source": "lupt"
     }
   ]
 }

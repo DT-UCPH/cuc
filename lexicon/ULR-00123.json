@@ -3,7 +3,14 @@
   "language": "ugaritic",
   "lemma": "/k-h-p/",
   "pos": "verb",
-  "senses": [],
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "ULR: V",
+      "id": "ULR-00123-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,6 +33,15 @@
       "evidence": "states /k-h-p/",
       "key": "1:|k-h-p|#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "khp",
+      "note": "the LUPT root khp is the root /k-h-p/",
+      "source": "lupt"
     }
   ]
 }

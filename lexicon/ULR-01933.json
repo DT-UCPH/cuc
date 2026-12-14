@@ -2,7 +2,15 @@
   "id": "ULR-01933",
   "language": "ugaritic",
   "lemma": "ktġḏ",
-  "senses": [],
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "DULAT refers to /ġ-ḏ-y/: ULR-00375",
+      "id": "ULR-01933-1",
+      "pos": "verb"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,5 +27,8 @@
       "label": "ktġḏ",
       "source": "dulat"
     }
+  ],
+  "variants": [
+    "ULR-00375"
   ]
 }

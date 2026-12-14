@@ -2,7 +2,15 @@
   "id": "ULR-02061",
   "language": "ugaritic",
   "lemma": "lẓpn",
-  "senses": [],
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "DULAT refers to lṭpn: ULR-02060",
+      "id": "ULR-02061-1",
+      "pos": "divine_name"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -26,5 +34,8 @@
       "key": "lẓpn",
       "source": "lupt"
     }
+  ],
+  "variants": [
+    "ULR-02060"
   ]
 }

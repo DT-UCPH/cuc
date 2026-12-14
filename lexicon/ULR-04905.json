@@ -2,7 +2,27 @@
   "id": "ULR-04905",
   "language": "ugaritic",
   "lemma": "ṯrdy",
-  "senses": [],
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: a scribal exercise; proposal by Arabic cognate",
+      "gloss": {
+        "de": "Schale",
+        "en": "bowl",
+        "he": "קערה",
+        "ru": "миска",
+        "uk": "миска"
+      },
+      "id": "ULR-04905-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,5 +39,8 @@
       "label": "ṯrdy",
       "source": "dulat"
     }
+  ],
+  "uncertain": [
+    "pos"
   ]
 }

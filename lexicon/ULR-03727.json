@@ -2,7 +2,15 @@
   "id": "ULR-03727",
   "language": "ugaritic",
   "lemma": "yḥr",
-  "senses": [],
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "evidence": "DULAT refers to ḥrn: ULR-04405",
+      "id": "ULR-03727-1",
+      "pos": "divine_name"
+    }
+  ],
   "sources": [
     {
       "confidence": 1.0,
@@ -19,5 +27,8 @@
       "label": "yḥr",
       "source": "dulat"
     }
+  ],
+  "variants": [
+    "ULR-04405"
   ]
 }
