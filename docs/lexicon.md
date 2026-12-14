@@ -25,7 +25,7 @@ then on it is edited here.
      "gloss": {"en": "lord, owner, master", "ru": "господин, владелец", "de": "Herr, Besitzer"}}
   ],
   "sources": [
-    {"source": "dulat", "key": "1126", "label": "bʕl (II)", "decided": "auto", "confidence": 1.0,
+    {"source": "dulat", "key": "1126", "label": "bʕl (II)", "page": "203–206", "decided": "auto", "confidence": 1.0,
      "evidence": "anchor source"},
     {"source": "lupt", "key": "bˁl-II", "decided": "reviewed", "by": "…", "note": "…"}
   ],
@@ -56,7 +56,8 @@ The rules:
 - **Dictionary links.**
   - A link names the whole lexeme, or one sense with `sense`.
   - `decided` says who decided the link. `auto` means a program; `confidence` and `evidence` then say why. `reviewed` means a person; `by` and `note` then say who and why. `review` means a link was decided once, but a later change, such as a split or a merge, put it in doubt: a person has to look at it again.
-  - Only keys and labels are stored here. The text of a dictionary article stays in the source library.
+  - Only keys, labels and pages are stored here. The text of a dictionary article stays in the source library.
+  - A link names a particular entry (`key`) and, for a printed dictionary, its page or pages (`page`). DULAT links take the page from the DULAT cache.
 - **Uncertainty.** A field can be a guess. Its value is still the best answer, and `uncertain` names the field:
   - a lexeme's `uncertain` can name `pos`;
   - a sense's `uncertain` can name `pos`, `gender`, `stem` and `gloss`.

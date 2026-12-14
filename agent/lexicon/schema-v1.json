@@ -104,6 +104,8 @@
         "source": {"$ref": "#/$defs/source"},
         "key": {"$ref": "#/$defs/text"},
         "label": {"$ref": "#/$defs/text"},
+        "page": {"description": "The page or pages of the entry in the printed dictionary, such as 213 or 213–214.",
+                 "$ref": "#/$defs/text"},
         "sense": {"$ref": "#/$defs/senseId"},
         "decided": {"$ref": "#/$defs/decision"},
         "by": {"$ref": "#/$defs/text"},

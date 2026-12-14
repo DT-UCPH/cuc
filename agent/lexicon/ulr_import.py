@@ -503,6 +503,11 @@ def import_registry(directory: Path, dulat: dict | None = None, eupt: dict | Non
         if by:
             sense["by"] = by
 
+    for document in documents.values():
+        for link in document.get("sources", []):
+            page = (dulat.get(link["key"]) or {}).get("page") if link["source"] == "dulat" else None
+            if page:
+                link["page"] = page
     files = {f"{identifier}.json": format_lexeme(document) for identifier, document in sorted(documents.items())}
     files[UNLINKED] = format_lexeme({"entries": unlinked})
     lexeme_count = sum("mergedInto" not in document for document in documents.values())

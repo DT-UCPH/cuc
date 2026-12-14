@@ -2,12 +2,14 @@
 
 from copy import deepcopy
 import json
+import sqlite3
 import subprocess
 import sys
 
 import pytest
 
 from agent.lexicon.model import check_lexicon, format_lexeme, new_lexeme_id
+from agent.lexicon.evidence import read_dulat
 from agent.lexicon.ulr_import import import_registry
 
 
@@ -196,7 +198,7 @@ REGISTRY = {
 
 # What the sources say about the lexemes the registry gives no category.
 DULAT = {
-    "400": {"lemma": "ảdn", "homonym": "", "pos": "n. m.", "text": "<b>ảdn</b> n. m."},
+    "400": {"lemma": "ảdn", "homonym": "", "pos": "n. m.", "text": "<b>ảdn</b> n. m.", "page": "20–21"},
     "501": {"lemma": "ảpk", "homonym": "", "pos": "→", "text": "<b>ảpk</b>, 3.33:7; see <i>ảpq</i>."},
     "502": {"lemma": "ảpq", "homonym": "", "pos": "n. m.", "text": "<b>ảpq</b> n. m."},
     "503": {"lemma": "lsm", "homonym": "", "pos": "subst., adj. m.", "text": "<b>lsm</b>"},
@@ -331,6 +333,25 @@ def test_a_lexeme_the_registry_retired_without_a_successor_is_not_imported(regis
     documents, _, report = imported(registry)
     assert "ULR-05860.json" not in documents
     assert "ULR-05860 ; D: retired with nothing to merge into; not imported" in report
+
+
+def test_a_dulat_link_names_the_page_of_its_article(registry):
+    documents, _, _ = imported(registry, dulat=DULAT)
+    link = next(item for item in documents["ULR-02000.json"]["sources"] if item["source"] == "dulat")
+    assert (link["key"], link["page"]) == ("400", "20–21")
+    other = next(item for item in documents["ULR-03001.json"]["sources"] if item["source"] == "dulat")
+    assert "page" not in other
+
+
+def test_the_dulat_page_is_read_from_the_cache(tmp_path):
+    cache = tmp_path / "dulat.sqlite"
+    with sqlite3.connect(cache) as connection:
+        connection.execute("CREATE TABLE entries (entry_id INTEGER, data TEXT, page_from TEXT, page_to TEXT)")
+        connection.executemany("INSERT INTO entries VALUES (?, ?, ?, ?)", [
+            (1, json.dumps({"lemma": "ủ"}), "p.3", "p.4"), (2, json.dumps({"lemma": "ỉ"}), "p.3", "p.3"),
+            (3, json.dumps({"lemma": "x"}), "", "")])
+    entries = read_dulat(cache)
+    assert [entries[key]["page"] for key in ("1", "2", "3")] == ["3–4", "3", ""]
 
 
 def test_dulat_gives_the_category_of_a_lexeme_the_registry_does_not(registry):

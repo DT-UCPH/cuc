@@ -54,10 +54,11 @@ def test_eupt_labels(label, reading):
 def test_the_readers_take_the_local_copies(tmp_path):
     cache = tmp_path / "dulat.sqlite"
     with sqlite3.connect(cache) as connection:
-        connection.execute("CREATE TABLE entries (entry_id INTEGER, data TEXT)")
-        connection.execute("INSERT INTO entries VALUES (502, ?)",
+        connection.execute("CREATE TABLE entries (entry_id INTEGER, data TEXT, page_from TEXT, page_to TEXT)")
+        connection.execute("INSERT INTO entries VALUES (502, ?, 'p.86', 'p.86')",
                            (json.dumps({"lemma": "ảpq", "homonym": None, "pos": "n. m.", "text": "<b>ảpq</b>"}),))
-    assert read_dulat(cache) == {"502": {"lemma": "ảpq", "homonym": "", "pos": "n. m.", "text": "<b>ảpq</b>"}}
+    assert read_dulat(cache) == {"502": {"lemma": "ảpq", "homonym": "", "pos": "n. m.", "text": "<b>ảpq</b>",
+                                         "page": "86"}}
 
     glossary = tmp_path / "lupt.xml"
     glossary.write_text(

@@ -111,13 +111,15 @@ def eupt_reading(morph: str) -> tuple[str, str | None] | None:
 
 
 def read_dulat(cache: Path) -> dict[str, dict]:
-    """DULAT's articles by entry id: lemma, homonym, part of speech and text."""
+    """DULAT's articles by entry id: lemma, homonym, part of speech, text and printed page."""
     with sqlite3.connect(f"{Path(cache).resolve().as_uri()}?mode=ro", uri=True) as connection:
-        rows = connection.execute("SELECT entry_id, data FROM entries").fetchall()
+        rows = connection.execute("SELECT entry_id, data, page_from, page_to FROM entries").fetchall()
     entries = {}
-    for key, data in rows:
+    for key, data, first, last in rows:
         article = json.loads(data or "{}")
         entries[str(key)] = {name: str(article.get(name) or "") for name in ("lemma", "homonym", "pos", "text")}
+        first, last = (re.sub(r"^p\.\s*", "", page or "") for page in (first, last))
+        entries[str(key)]["page"] = first if last in ("", first) else f"{first}–{last}"
     return entries
 
 
