@@ -59,9 +59,18 @@ def new_lexeme_id(taken) -> str:
             return identifier
 
 
+def _no_constant(name):
+    raise ValueError(f"{name} is not a JSON number")
+
+
+def load_json(text: str):
+    """Strict JSON: NaN and Infinity are refused, as format_lexeme cannot write them."""
+    return json.loads(text, parse_constant=_no_constant)
+
+
 def _question_marks(value, path=()):
     if isinstance(value, str):
-        if value.strip() == "?":
+        if value.strip() and set(value.strip()) <= {"?", "？"}:
             yield "/".join(map(str, path))
     elif isinstance(value, dict):
         for key in sorted(value):
@@ -89,9 +98,12 @@ def _lexeme_issues(document, lexemes, named_by):
             while "mergedInto" in final and final["id"] not in seen and final["mergedInto"] in lexemes:
                 seen.add(final["id"])
                 final = lexemes[final["mergedInto"]]
-            issues.append(f"{target['id']} is itself merged; point to {final['id']}")
+            if final["id"] in seen:
+                issues.append(f"The redirects from {identifier} go round in a circle")
+            else:
+                issues.append(f"{target['id']} is itself merged; point to {final['id']}")
         return issues
-    if not document["senses"]:
+    if not [sense for sense in document["senses"] if not sense.get("retired")]:
         issues.append("A lexeme has at least one sense; a word the sources gloss once has one")
     for field in document.get("uncertain", []):
         if field not in document:
@@ -123,6 +135,8 @@ def _lexeme_issues(document, lexemes, named_by):
             issues.append("A lexeme is not a variant of itself")
         elif variant not in lexemes:
             issues.append(f"Variant {variant} does not exist")
+        elif "mergedInto" in lexemes[variant]:
+            issues.append(f"Variant {variant} is merged into another lexeme; name the lexeme it leads to")
     for other in named_by.get(identifier, []):
         if other != identifier and other not in document.get("variants", []):
             issues.append(f"{other} names this lexeme as a variant; name it back")
@@ -130,21 +144,26 @@ def _lexeme_issues(document, lexemes, named_by):
 
 
 def read_lexicon(directory: Path) -> dict[str, dict]:
-    """Every lexeme and redirect, by id. A file that does not parse is left out; check_lexicon reports it."""
+    """Every lexeme and redirect, by id. A file that does not parse is left out, and of two files with one id
+    the one named after it wins; check_lexicon reports both."""
     lexemes = {}
     for path in sorted(Path(directory).glob("ULR-*.json")):
         try:
-            document = json.loads(path.read_text(encoding="utf-8"))
-        except (ValueError, UnicodeDecodeError):
+            document = load_json(path.read_text(encoding="utf-8"))
+        except ValueError:
             continue
         if isinstance(document, dict) and isinstance(document.get("id"), str):
-            lexemes[document["id"]] = document
+            identifier = document["id"]
+            if identifier not in lexemes or path.name == f"{identifier}.json":
+                lexemes[identifier] = document
     return lexemes
 
 
 def check_lexicon(directory: Path) -> list[dict]:
     """Every problem with the lexicon in a directory, as {"file", "message"}, in file order."""
     directory = Path(directory)
+    if not directory.is_dir():
+        return [{"file": directory.name, "message": "There is no such directory"}]
     lexemes = read_lexicon(directory)
     named_by = {}
     for document in lexemes.values():
@@ -159,9 +178,9 @@ def check_lexicon(directory: Path) -> list[dict]:
         if path.name != UNLINKED and not LEXEME_FILE.match(path.name):
             report(path, "Not a lexeme file: name it after the lexeme id, e.g. ULR-00042.json")
             continue
-        text = path.read_text(encoding="utf-8")
         try:
-            document = json.loads(text)
+            text = path.read_text(encoding="utf-8")
+            document = load_json(text)
         except ValueError as error:
             report(path, f"Not JSON: {error}")
             continue
@@ -170,6 +189,8 @@ def check_lexicon(directory: Path) -> list[dict]:
         if path.name != UNLINKED and not problems:
             if path.name != f"{document['id']}.json":
                 problems.append(f"The file name must be the lexeme id: {document['id']}.json")
+                if (directory / f"{document['id']}.json").is_file():
+                    problems.append(f"{document['id']} is also given in {document['id']}.json")
             problems += _lexeme_issues(document, lexemes, named_by)
         if text != format_lexeme(document):
             problems.insert(0, "Not in canonical form; run python -m agent.lexicon format")

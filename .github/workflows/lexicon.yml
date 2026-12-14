@@ -5,6 +5,15 @@ on:
     paths:
       - "lexicon/**"
       - "agent/lexicon/**"
+      - "requirements.txt"
+      - ".github/workflows/lexicon.yml"
+  push:
+    branches: [main]
+    paths:
+      - "lexicon/**"
+      - "agent/lexicon/**"
+      - "requirements.txt"
+      - ".github/workflows/lexicon.yml"
 
 permissions:
   contents: read

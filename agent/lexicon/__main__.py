@@ -9,7 +9,7 @@ import sys
 import tempfile
 
 from .evidence import read_dulat, read_eupt
-from .model import check_lexicon, format_lexeme, read_lexicon
+from .model import check_lexicon, format_lexeme, load_json
 from .ulr_import import import_registry
 
 DEFAULT = Path("lexicon")
@@ -54,10 +54,12 @@ def main(argv=None) -> int:
     if arguments.command == "check":
         return print_issues(check_lexicon(arguments.directory))
     if arguments.command == "format":
-        for document in read_lexicon(arguments.directory).values():
-            path = arguments.directory / f"{document['id']}.json"
-            if path.is_file():
-                path.write_text(format_lexeme(document), encoding="utf-8")
+        for path in sorted(arguments.directory.glob("*.json")):
+            try:
+                data = format_lexeme(load_json(path.read_text(encoding="utf-8"))).encode("utf-8")
+            except ValueError:
+                continue  # check_lexicon reports it
+            path.write_bytes(data)
         return print_issues(check_lexicon(arguments.directory))
     if bool(arguments.lupt_glossary) != bool(arguments.eupt_philology):
         parser.error("--lupt-glossary and --eupt-philology go together")

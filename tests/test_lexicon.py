@@ -73,6 +73,10 @@ def test_the_file_name_is_the_id_and_the_file_is_canonical(tmp_path):
      "A question mark is not a value: leave the field out, or record a check (senses/0/gloss/en)"),
     (lambda item: item.update(lemma=" ? "),
      "A question mark is not a value: leave the field out, or record a check (lemma)"),
+    (lambda item: item.update(lemma="??"),
+     "A question mark is not a value: leave the field out, or record a check (lemma)"),
+    (lambda item: item["senses"][0].update(retired=True),
+     "A lexeme has at least one sense; a word the sources gloss once has one"),
     (lambda item: item["senses"][0].update(id="ULR-01164-1"),
      "Sense ULR-01164-1 does not belong to ULR-01163"),
     (lambda item: item["senses"].append(SENSE("ULR-01163-1")),
@@ -109,6 +113,45 @@ def test_variants_name_each_other_and_a_redirect_leads_to_a_lexeme(tmp_path):
         "ULR-00002.json: ULR-00003 is itself merged; point to ULR-01163",
         "ULR-00004.json: ULR-09999 does not exist",
         "ULR-05777.json: ULR-01163 names this lexeme as a variant; name it back",
+    ]
+
+
+def test_a_variant_is_a_lexeme_not_a_redirect_and_redirects_do_not_go_round(tmp_path):
+    write(tmp_path, lexeme(variants=["ULR-00002"]), {"id": "ULR-00002", "mergedInto": "ULR-00003"},
+          {"id": "ULR-00003", "mergedInto": "ULR-00002"})
+    assert messages(tmp_path) == [
+        "ULR-00002.json: The redirects from ULR-00002 go round in a circle",
+        "ULR-00003.json: The redirects from ULR-00003 go round in a circle",
+        "ULR-01163.json: Variant ULR-00002 is merged into another lexeme; name the lexeme it leads to",
+    ]
+
+
+def test_a_file_that_cannot_be_read_is_reported_not_raised(tmp_path):
+    write(tmp_path, lexeme())
+    (tmp_path / "ULR-00001.json").write_bytes(b'{"id": "ULR-00001"\xff}')
+    (tmp_path / "ULR-00002.json").write_text('{"id": "ULR-00002", "mergedInto": "ULR-01163", "x": NaN}',
+                                             encoding="utf-8")
+    found = messages(tmp_path)
+    assert [line.split(":")[0] for line in found] == ["ULR-00001.json", "ULR-00002.json"]
+    assert all("Not JSON" in line for line in found)
+
+
+def test_a_missing_directory_is_an_error(tmp_path):
+    assert messages(tmp_path / "nothing") == ["nothing: There is no such directory"]
+
+
+def test_an_id_is_given_by_one_file_only_and_format_rewrites_each_file_in_place(tmp_path):
+    write(tmp_path, lexeme())
+    copy = lexeme(lemma="copy")
+    (tmp_path / "ULR-00009.json").write_text(json.dumps(copy), encoding="utf-8")
+    (tmp_path / "unlinked-entries.json").write_text('{"entries": []}', encoding="utf-8")
+    subprocess.run([sys.executable, "-m", "agent.lexicon", "format", str(tmp_path)], capture_output=True)
+    assert json.loads((tmp_path / "ULR-01163.json").read_text(encoding="utf-8"))["lemma"] == "bʕl"
+    assert (tmp_path / "ULR-00009.json").read_text(encoding="utf-8") == format_lexeme(copy)
+    assert (tmp_path / "unlinked-entries.json").read_text(encoding="utf-8") == format_lexeme({"entries": []})
+    assert messages(tmp_path) == [
+        "ULR-00009.json: The file name must be the lexeme id: ULR-01163.json",
+        "ULR-00009.json: ULR-01163 is also given in ULR-01163.json",
     ]
 
 
