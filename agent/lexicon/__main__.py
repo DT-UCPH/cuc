@@ -3,10 +3,12 @@
 from __future__ import annotations
 
 import argparse
+import json
 from pathlib import Path
 import sys
 import tempfile
 
+from .evidence import read_dulat, read_eupt
 from .model import check_lexicon, format_lexeme, read_lexicon
 from .ulr_import import import_registry
 
@@ -42,6 +44,10 @@ def main(argv=None) -> int:
     load.add_argument("registry", type=Path, help="the registry's data/lexeme_registry directory")
     load.add_argument("--out-dir", type=Path, required=True, help="a directory that does not exist yet")
     load.add_argument("--report", type=Path, help="write the list of decisions to review here")
+    load.add_argument("--dulat-cache", type=Path, help="DULAT's article cache (SQLite) from the UgaritLab library")
+    load.add_argument("--lupt-glossary", type=Path, help="LUPT's glossary (TEI XML); needed with --eupt-philology")
+    load.add_argument("--eupt-philology", type=Path, help="a directory of EUPT's *_philology.html pages")
+    load.add_argument("--decisions", type=Path, help="preliminary decisions for lexemes no source gives a category")
     arguments = parser.parse_args(argv)
 
     if arguments.command == "check":
@@ -52,7 +58,14 @@ def main(argv=None) -> int:
             if path.is_file():
                 path.write_text(format_lexeme(document), encoding="utf-8")
         return print_issues(check_lexicon(arguments.directory))
-    files, report = import_registry(arguments.registry)
+    if bool(arguments.lupt_glossary) != bool(arguments.eupt_philology):
+        parser.error("--lupt-glossary and --eupt-philology go together")
+    files, report = import_registry(
+        arguments.registry,
+        dulat=read_dulat(arguments.dulat_cache) if arguments.dulat_cache else None,
+        eupt=read_eupt(arguments.lupt_glossary, arguments.eupt_philology) if arguments.eupt_philology else None,
+        decisions=json.loads(arguments.decisions.read_text(encoding="utf-8")) if arguments.decisions else None,
+    )
     try:
         write_new_directory(arguments.out_dir, files)
     except FileExistsError as error:

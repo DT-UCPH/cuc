@@ -46,8 +46,8 @@
       "enum": ["dulat", "glos", "richter", "lupt", "huehnergard", "wiktionary", "ukrainian", "cuc-lexicon"]
     },
     "decision": {
-      "description": "auto: a program decided and nobody has confirmed it. reviewed: a person decided.",
-      "enum": ["auto", "reviewed"]
+      "description": "auto: a program or a preliminary pass decided and nobody has confirmed it. review: it was decided once, but a later change put it in doubt and a person must look again. reviewed: a person decided.",
+      "enum": ["auto", "review", "reviewed"]
     },
     "gloss": {
       "type": "object",
@@ -61,9 +61,10 @@
       }
     },
     "sense": {
+      "description": "One meaning of the lexeme. A word the sources gloss once has one sense.",
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "gloss"],
+      "required": ["id", "decided"],
       "properties": {
         "id": {"$ref": "#/$defs/senseId"},
         "pos": {"$ref": "#/$defs/pos"},
@@ -75,6 +76,19 @@
         },
         "stem": {"$ref": "#/$defs/stem"},
         "gloss": {"$ref": "#/$defs/gloss"},
+        "uncertain": {
+          "description": "Fields of this sense that are a guess. The field still holds the best answer.",
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"enum": ["pos", "gender", "stem", "gloss"]}
+        },
+        "decided": {"$ref": "#/$defs/decision"},
+        "by": {"$ref": "#/$defs/text"},
+        "evidence": {
+          "description": "Why the program or the preliminary pass chose the part of speech and the gloss.",
+          "$ref": "#/$defs/text"
+        },
         "retired": {
           "description": "The sense was removed. Its id stays so that nothing points to a number given to another sense.",
           "const": true
@@ -140,6 +154,13 @@
         "pos": {
           "description": "Absent until somebody decides it.",
           "$ref": "#/$defs/category"
+        },
+        "uncertain": {
+          "description": "Fields of this lexeme that are a guess. The field still holds the best answer.",
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"enum": ["pos"]}
         },
         "senses": {"type": "array", "items": {"$ref": "#/$defs/sense"}},
         "variants": {

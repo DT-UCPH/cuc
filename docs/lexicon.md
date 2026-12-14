@@ -21,7 +21,7 @@ then on it is edited here.
   "homonym": "II",
   "pos": "noun",
   "senses": [
-    {"id": "ULR-01163-1", "pos": "noun", "gender": ["m"],
+    {"id": "ULR-01163-1", "pos": "noun", "gender": ["m"], "decided": "auto",
      "gloss": {"en": "lord, owner, master", "ru": "господин, владелец", "de": "Herr, Besitzer"}}
   ],
   "sources": [
@@ -46,14 +46,22 @@ The rules:
   - A god or a place is therefore not the same lexeme as the common noun with the same spelling. The DULAT entry `bʕl (II)` links to both *bʕl* "lord" and *Baʕlu*.
   - The stems of a verb are one lexeme, and each sense can name its stem.
 - **Senses.**
+  - Every lexeme has at least one sense. A word that the dictionaries gloss once has one sense, its default sense.
   - A sense has a gloss in English, Russian, Ukrainian, Hebrew and German. These glosses are the project's own wording, not a dictionary's.
+  - A sense may have no gloss yet. Until a person writes one, the reviewer app shows what the linked dictionaries say, and the links stay as the record of where to look.
+  - `decided` says who decided the sense: `auto` for a program or a preliminary pass, `reviewed` for a person. `by` names who, and `evidence` says why the part of speech and the gloss were chosen.
   - A sense can give its part of speech, which must belong to the lexeme's category. Examples: a divine name within a proper name, a preposition within a functor.
   - A sense id is the lexeme id and a number, and that number is never given to another sense.
   - A sense that is removed while something still points to it is marked `retired` and is not deleted.
 - **Dictionary links.**
   - A link names the whole lexeme, or one sense with `sense`.
-  - `decided` says who decided the link. `auto` means a program; `confidence` and `evidence` then say why. `reviewed` means a person; `by` and `note` then say who and why.
+  - `decided` says who decided the link. `auto` means a program; `confidence` and `evidence` then say why. `reviewed` means a person; `by` and `note` then say who and why. `review` means a link was decided once, but a later change, such as a split or a merge, put it in doubt: a person has to look at it again.
   - Only keys and labels are stored here. The text of a dictionary article stays in the source library.
+- **Uncertainty.** A field can be a guess. Its value is still the best answer, and `uncertain` names the field:
+  - a lexeme's `uncertain` can name `pos`;
+  - a sense's `uncertain` can name `pos`, `gender`, `stem` and `gloss`.
+
+  A dictionary's question mark becomes an entry in `uncertain`. The field it names must be present.
 - **Was the lexeme looked up in a dictionary?**
 
   | state | record |
@@ -64,9 +72,9 @@ The rules:
 
   A question mark is never a value. The check refuses one in any field.
 - **Spelling variants.** Each spelling of a word is its own lexeme, and the two lexemes name each other in `variants`.
-- **Merging.** When two lexemes turn out to be one, the file of the one that goes becomes a redirect: `{"id": "ULR-01065", "mergedInto": "ULR-01009"}`. Anything that still names it is led to the lexeme it was merged into. A redirect never leads to another redirect.
+- **Merging.** When two lexemes turn out to be one, the file of the one that goes becomes a redirect: `{"id": "ULR-01065", "mergedInto": "ULR-01009"}`. A `note` can say why. Anything that still names it is led to the lexeme it was merged into. A redirect never leads to another redirect.
 - **Entries that name no lexeme** are in `lexicon/unlinked-entries.json`, so that a program does not link them again. An entry is there for one of two reasons:
-  - it describes a letter, not a word;
+  - it is not a word: a letter, the word divider, a grammatical term;
   - the sources do not say which lexeme it is.
 
 ## Ids
@@ -84,12 +92,49 @@ The import from the registry needs a directory that does not exist yet. It also 
 
 ```sh
 python -m agent.lexicon import-ulr "$ULR/data/lexeme_registry" \
-  --out-dir /tmp/lexicon --report /tmp/ulr-import.md
+  --out-dir /tmp/lexicon --report /tmp/ulr-import.md \
+  --dulat-cache "$DULAT/app/data/dulat_cache.sqlite" \
+  --lupt-glossary Ugaritisches-Glossar.xml \
+  --eupt-philology "$EUPT/api/eupt/html" \
+  --decisions agent/lexicon/ulr-preliminary.json
 ```
 
-The import splits a lexeme whose senses belong to different categories:
+`--lupt-glossary` and `--eupt-philology` go together. Every source flag is optional; without them the import uses the registry alone.
+
+The registry has senses for about a fifth of its lexemes. The import gives each of the others one default sense and finds its category in this order:
+
+1. the registry's own coarse part of speech;
+2. a lemma that is a verbal root, such as `/q-l-l/`;
+3. the part of speech of the linked DULAT article;
+4. a DULAT cross-reference (*see*, *cf.*, *allog. of*) to a lexeme whose category is known. *See* and *allog. of* also make the two lexemes variants of each other;
+5. EUPT, through the LUPT entry: the parts of speech of the word's analyses in the EUPT philological commentaries. When they disagree, the majority wins and the category is marked uncertain;
+6. the variants of a lexeme whose category is known;
+7. the preliminary decisions file.
+
+The import splits a lexeme whose senses, or whose DULAT article, give two categories:
 
 - the part of the category the registry names first keeps the id;
 - each further category becomes a lexeme with an id derived from the old one.
 
-A program's link to the whole old lexeme, and the dictionary entry the lexeme was built from, go to every part. A person's link stays with the first part and is listed in the report for review.
+A program's link to the whole old lexeme, and the dictionary entry the lexeme was built from, go to every part. A person's link stays with the first part, is marked `review`, and is listed in the report.
+
+### The preliminary decisions file
+
+`agent/lexicon/ulr-preliminary.json` holds a first parse of the lexemes that no source gives a category to. It was made by Claude from the dictionaries, and every decision in it is `auto`: linguists confirm or correct it in the reviewer app. The import uses a decision only while the sources still give no category, and reports any it does not use.
+
+```json
+{
+  "by": "claude-preliminary",
+  "lexemes": {
+    "ULR-01896": [{"pos": "noun", "evidence": "…",
+                   "sense": {"pos": "noun", "gloss": {"en": "…", "ru": "…", "uk": "…", "he": "…", "de": "…"}}}],
+    "ULR-05441": [{"pos": "verb", "sense": {…}}, {"pos": "noun", "sense": {…}}],
+    "ULR-05001": {"mergeInto": "ULR-00349", "note": "LUPT lists aštn as a Š form of the root ytn"},
+    "ULR-05700": {"notALexeme": "a letter of the alphabet, not a word"}
+  }
+}
+```
+
+- A list of parts gives one lexeme per part; two parts split the lexeme. `uncertain` on a part and on its sense works as in the lexicon.
+- `mergeInto` merges an inflected form or a duplicate into the lexeme it belongs to. Its links move there and are marked `review`.
+- `notALexeme` removes the entry and lists its links in `unlinked-entries.json`.

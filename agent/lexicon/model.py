@@ -91,8 +91,16 @@ def _lexeme_issues(document, lexemes, named_by):
                 final = lexemes[final["mergedInto"]]
             issues.append(f"{target['id']} is itself merged; point to {final['id']}")
         return issues
+    if not document["senses"]:
+        issues.append("A lexeme has at least one sense; a word the sources gloss once has one")
+    for field in document.get("uncertain", []):
+        if field not in document:
+            issues.append(f"The lexeme is marked uncertain in {field}, which it does not give")
     senses = set()
     for sense in document["senses"]:
+        for field in sense.get("uncertain", []):
+            if field not in sense:
+                issues.append(f"Sense {sense['id']} is marked uncertain in {field}, which it does not give")
         if not sense["id"].startswith(identifier + "-"):
             issues.append(f"Sense {sense['id']} does not belong to {identifier}")
         if sense["id"] in senses:
