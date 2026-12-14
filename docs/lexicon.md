@@ -122,7 +122,7 @@ A program's link to the whole old lexeme, and the dictionary entry the lexeme wa
 
 ### The preliminary decisions file
 
-`agent/lexicon/ulr-preliminary.json` holds a first parse of the lexemes that no source gives a category to, and a first gloss for the senses that no source glosses. It was made by Claude from the dictionaries, and every decision in it is `auto`: linguists confirm or correct it in the reviewer app. The import uses a decision only while the sources still leave the field empty, and reports any it does not use.
+`agent/lexicon/ulr-preliminary.json` holds a first parse of the lexemes that no source gives a category to, and a first gloss for the senses that no source glosses. It was made by Claude from the dictionaries, and every decision in it is `auto`: linguists confirm or correct it in the reviewer app. The import uses a category or a gloss only while the sources still leave the field empty; a merge or a removal it always applies. It reports any decision it does not use.
 
 ```json
 {

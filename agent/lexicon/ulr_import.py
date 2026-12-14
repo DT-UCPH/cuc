@@ -442,7 +442,7 @@ def import_registry(directory: Path, dulat: dict | None = None, eupt: dict | Non
     for identifier, chosen in sorted(preliminary.items()):
         if identifier not in documents or "mergedInto" in documents[identifier]:
             report.append(f"{identifier}: the preliminary decision names no lexeme here; not used")
-        elif identifier not in waiting:
+        elif identifier not in waiting and not isinstance(chosen, dict):
             report.append(f"{identifier}: the preliminary decision is not used; the sources give the category")
         elif isinstance(chosen, dict) and "notALexeme" in chosen:
             for link in documents[identifier]["sources"]:
@@ -450,7 +450,8 @@ def import_registry(directory: Path, dulat: dict | None = None, eupt: dict | Non
                                  "by": by, "note": chosen["notALexeme"]})
             drop_variant(identifier)
             del documents[identifier]
-            waiting.remove(identifier)
+            if identifier in waiting:
+                waiting.remove(identifier)
             report.append(f"{identifier} {labels[identifier]}: not a lexeme; "
                           "its links are listed as entries that name no lexeme")
         elif isinstance(chosen, dict):
@@ -469,7 +470,8 @@ def import_registry(directory: Path, dulat: dict | None = None, eupt: dict | Non
                 documents[target]["sources"].append(moved)
             drop_variant(identifier)
             documents[identifier] = {"id": identifier, "mergedInto": target, "note": chosen["note"]}
-            waiting.remove(identifier)
+            if identifier in waiting:
+                waiting.remove(identifier)
             report.append(f"{identifier} {labels[identifier]}: merged into {target} by the preliminary pass; "
                           "its links are marked for review")
         else:

@@ -148,6 +148,8 @@ REGISTRY = {
         ("ULR-03007", "*/q-l-l/", "", "", "active", ""),
         ("ULR-03008", "aštn", "", "", "active", ""),
         ("ULR-03009", "Asyndeton", "", "", "active", ""),
+        ("ULR-03010", "bʕlm", "", "N", "active", ""),
+        ("ULR-03011", "bʕx", "", "N", "active", ""),
     ],
     "lexeme_senses.tsv": [
         ("sense_id", "uli", "n", "pos", "gender", "stem", "gloss_en", "gloss_ru", "gloss_uk", "gloss_he", "gloss_de"),
@@ -215,6 +217,8 @@ DECISIONS = {
         "ULR-03002": [{"pos": "verb", "sense": {"pos": "verb"}}],
         "ULR-03008": {"mergeInto": "ULR-00349", "note": "LUPT lists this form under the root ytn"},
         "ULR-03009": {"notALexeme": "a grammatical term, not a word"},
+        "ULR-03010": {"mergeInto": "ULR-01163", "note": "a plural of bʕl"},
+        "ULR-03011": {"notALexeme": "a misspelling no dictionary records"},
     },
     "senses": {
         "ULR-03070-1": {"gender": ["m"], "uncertain": ["gloss"], "evidence": "DULAT and KWU",
@@ -342,6 +346,13 @@ def test_wiktionary_and_the_ukrainian_glossary_are_hints_not_linked_sources(regi
     assert all(entry["source"] not in ("wiktionary", "ukrainian")
                for entry in documents["unlinked-entries.json"]["entries"])
     assert "3 links of Wiktionary and the Ukrainian glossary left out" in report
+
+
+def test_a_preliminary_merge_applies_even_where_the_registry_gives_a_category(registry):
+    documents, _, report = everything(registry)
+    assert documents["ULR-03010.json"] == {"id": "ULR-03010", "mergedInto": "ULR-01163", "note": "a plural of bʕl"}
+    assert "ULR-03011.json" not in documents
+    assert "ULR-03011 bʕx: not a lexeme" in report
 
 
 def test_a_dulat_link_names_the_page_of_its_article(registry):
