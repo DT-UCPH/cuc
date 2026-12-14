@@ -6,9 +6,18 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: N;PROP",
-      "id": "ULR-tj03s7-1"
+      "evidence": "ULR: N;PROP; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "Personenname",
+        "en": "personal name",
+        "he": "שם פרטי",
+        "ru": "личное имя",
+        "uk": "особове ім'я"
+      },
+      "id": "ULR-tj03s7-1",
+      "pos": "personal_name"
     }
   ],
   "sources": [

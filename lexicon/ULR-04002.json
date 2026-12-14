@@ -5,9 +5,18 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PROP",
-      "id": "ULR-04002-1"
+      "evidence": "ULR: PROP; gloss: DULAT",
+      "gloss": {
+        "de": "Gentilname",
+        "en": "gentilic (name of a people or clan)",
+        "he": "שם עם",
+        "ru": "этноним",
+        "uk": "етнонім"
+      },
+      "id": "ULR-04002-1",
+      "pos": "ethnonym"
     }
   ],
   "sources": [

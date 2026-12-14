@@ -5,10 +5,21 @@
   "pos": "verb",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "DULAT refers to /g-r(-y)/: ULR-00104",
+      "evidence": "DULAT refers to /g-r(-y)/: ULR-00104; gloss: DULAT",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
       "id": "ULR-03220-1",
-      "pos": "verb"
+      "pos": "verb",
+      "uncertain": [
+        "gloss"
+      ]
     }
   ],
   "sources": [

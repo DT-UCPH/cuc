@@ -5,10 +5,21 @@
   "pos": "functor",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "DULAT refers to k (I): ULR-01732",
+      "evidence": "DULAT refers to k (I): ULR-01732; gloss: DULAT, KWU, Halayqa, LUPT",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
       "id": "ULR-01884-1",
-      "pos": "preposition"
+      "pos": "preposition",
+      "uncertain": [
+        "gloss"
+      ]
     }
   ],
   "sources": [

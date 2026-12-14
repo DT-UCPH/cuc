@@ -5,9 +5,18 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PROP",
-      "id": "ULR-00730-1"
+      "evidence": "ULR: PROP; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "die Mächtigste (Göttin)",
+        "en": "the Mightiest (a goddess)",
+        "he": "הכבירה (אלה)",
+        "ru": "Всемогущая (богиня)",
+        "uk": "Наймогутніша (богиня)"
+      },
+      "id": "ULR-00730-1",
+      "pos": "divine_name"
     }
   ],
   "sources": [

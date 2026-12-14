@@ -5,10 +5,21 @@
   "pos": "verb",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "the lemma is a verbal root",
+      "evidence": "the lemma is a verbal root; gloss: no dictionary entry; read from the form",
+      "gloss": {
+        "de": "werfen",
+        "en": "to throw",
+        "he": "לידות",
+        "ru": "бросать",
+        "uk": "кидати"
+      },
       "id": "ULR-05567-1",
-      "pos": "root"
+      "pos": "root",
+      "uncertain": [
+        "gloss"
+      ]
     }
   ],
   "sources": [

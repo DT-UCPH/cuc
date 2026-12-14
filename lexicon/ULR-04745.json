@@ -5,9 +5,18 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PROP",
-      "id": "ULR-04745-1"
+      "evidence": "ULR: PROP; gloss: DULAT, LUPT, reviewed CUC, Ukrainian lexicon",
+      "gloss": {
+        "de": "Ṭallay (Tochter Baals)",
+        "en": "Tallay (daughter of Baal)",
+        "he": "טלי (בת בעל)",
+        "ru": "Таллай (дочь Баала)",
+        "uk": "Таллай (дочка Баала)"
+      },
+      "id": "ULR-04745-1",
+      "pos": "divine_name"
     }
   ],
   "sources": [

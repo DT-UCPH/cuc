@@ -5,9 +5,18 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PROP",
-      "id": "ULR-04619-1"
+      "evidence": "ULR: PROP; gloss: DULAT, KWU, LUPT",
+      "gloss": {
+        "de": "Ḫiyaru (Monat)",
+        "en": "Hiyaru (a month)",
+        "he": "חיירו (חודש)",
+        "ru": "Хияру (месяц)",
+        "uk": "Хіяру (місяць)"
+      },
+      "id": "ULR-04619-1",
+      "pos": "month_name"
     }
   ],
   "sources": [

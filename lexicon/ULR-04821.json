@@ -5,10 +5,21 @@
   "pos": "adjective",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: ADJ",
+      "evidence": "ULR: ADJ; gloss: DULAT",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
       "id": "ULR-04821-1",
-      "pos": "adjective"
+      "pos": "adjective",
+      "uncertain": [
+        "gloss"
+      ]
     }
   ],
   "sources": [

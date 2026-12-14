@@ -5,9 +5,18 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PROP",
-      "id": "ULR-03917-1"
+      "evidence": "ULR: PROP; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "Speer (Gottheit)",
+        "en": "Spear (a deity)",
+        "he": "שלח (אל)",
+        "ru": "Копьё (божество)",
+        "uk": "Спис (божество)"
+      },
+      "id": "ULR-03917-1",
+      "pos": "divine_name"
     }
   ],
   "sources": [

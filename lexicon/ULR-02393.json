@@ -6,10 +6,21 @@
   "pos": "noun",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: N",
+      "evidence": "ULR: N; gloss: DULAT",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
       "id": "ULR-02393-1",
-      "pos": "noun"
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
     }
   ],
   "sources": [

@@ -5,10 +5,21 @@
   "pos": "functor",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "DULAT refers to y: ULR-03529",
+      "evidence": "DULAT refers to y: ULR-03529; gloss: DULAT",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
       "id": "ULR-03719-1",
-      "pos": "interjection"
+      "pos": "interjection",
+      "uncertain": [
+        "gloss"
+      ]
     }
   ],
   "sources": [

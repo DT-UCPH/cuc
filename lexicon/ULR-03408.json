@@ -6,9 +6,18 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PROP",
-      "id": "ULR-03408-1"
+      "evidence": "ULR: PROP; gloss: DULAT, KWU, LUPT, reviewed CUC",
+      "gloss": {
+        "de": "Ugar (Bote Baals)",
+        "en": "Ugar (Baal's messenger)",
+        "he": "אוגר (שליח בעל)",
+        "ru": "Угар (вестник Баала)",
+        "uk": "Угар (вісник Баала)"
+      },
+      "id": "ULR-03408-1",
+      "pos": "divine_name"
     }
   ],
   "sources": [

@@ -5,10 +5,21 @@
   "pos": "adjective",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "DULAT refers to knkt: ULR-01840",
+      "evidence": "DULAT refers to knkt: ULR-01840; gloss: DULAT",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
       "id": "ULR-01845-1",
-      "pos": "adjective"
+      "pos": "adjective",
+      "uncertain": [
+        "gloss"
+      ]
     }
   ],
   "sources": [

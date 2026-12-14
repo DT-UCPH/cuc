@@ -6,9 +6,18 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PROP",
-      "id": "ULR-01803-1"
+      "evidence": "ULR: PROP; gloss: DULAT, CUC lexicon",
+      "gloss": {
+        "de": "Gesundheit (Gottheit)",
+        "en": "Health (a deity)",
+        "he": "בריאות (אל)",
+        "ru": "Здоровье (божество)",
+        "uk": "Здоров'я (божество)"
+      },
+      "id": "ULR-01803-1",
+      "pos": "divine_name"
     }
   ],
   "sources": [

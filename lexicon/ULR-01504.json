@@ -5,9 +5,21 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "DULAT refers to hzpy (II): ULR-01503",
-      "id": "ULR-01504-1"
+      "evidence": "DULAT refers to hzpy (II): ULR-01503; gloss: DULAT",
+      "gloss": {
+        "de": "Gentilname",
+        "en": "gentilic (name of a people or clan)",
+        "he": "שם עם",
+        "ru": "этноним",
+        "uk": "етнонім"
+      },
+      "id": "ULR-01504-1",
+      "pos": "ethnonym",
+      "uncertain": [
+        "pos"
+      ]
     }
   ],
   "sources": [

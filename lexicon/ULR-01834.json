@@ -5,9 +5,18 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PROP",
-      "id": "ULR-01834-1"
+      "evidence": "ULR: PROP; gloss: DULAT",
+      "gloss": {
+        "de": "Bestandteil eines Gottesnamens",
+        "en": "an element of a divine name",
+        "he": "רכיב בשם אל",
+        "ru": "элемент имени божества",
+        "uk": "елемент імені божества"
+      },
+      "id": "ULR-01834-1",
+      "pos": "name_element"
     }
   ],
   "sources": [

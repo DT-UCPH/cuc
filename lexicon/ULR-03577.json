@@ -5,9 +5,18 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PROP",
-      "id": "ULR-03577-1"
+      "evidence": "ULR: PROP; gloss: DULAT, LUPT, reviewed CUC",
+      "gloss": {
+        "de": "Jagruš (göttliche Keule)",
+        "en": "Yagrush (a divine mace)",
+        "he": "יגרש (אלה של אל)",
+        "ru": "Ягруш (божественная булава)",
+        "uk": "Ягруш (божественна булава)"
+      },
+      "id": "ULR-03577-1",
+      "pos": "divine_name"
     }
   ],
   "sources": [

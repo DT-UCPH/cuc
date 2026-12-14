@@ -5,10 +5,21 @@
   "pos": "verb",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "the lemma is a verbal root",
+      "evidence": "the lemma is a verbal root; gloss: DULAT",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
       "id": "ULR-00020-1",
-      "pos": "root"
+      "pos": "root",
+      "uncertain": [
+        "gloss"
+      ]
     }
   ],
   "sources": [

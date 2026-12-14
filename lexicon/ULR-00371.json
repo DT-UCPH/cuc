@@ -5,10 +5,21 @@
   "pos": "verb",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: V",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "verpflichten, verurteilen",
+        "en": "to commit, condemn",
+        "he": "לחייב",
+        "ru": "обрекать, приговаривать",
+        "uk": "прирікати, засуджувати"
+      },
       "id": "ULR-00371-1",
-      "pos": "verb"
+      "pos": "verb",
+      "uncertain": [
+        "gloss"
+      ]
     }
   ],
   "sources": [

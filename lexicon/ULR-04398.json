@@ -5,9 +5,21 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "DULAT refers to ḥkpt: ULR-04360",
-      "id": "ULR-04398-1"
+      "evidence": "DULAT refers to ḥkpt: ULR-04360; gloss: DULAT, LUPT",
+      "gloss": {
+        "de": "Ortsname",
+        "en": "place name",
+        "he": "שם מקום",
+        "ru": "топоним",
+        "uk": "топонім"
+      },
+      "id": "ULR-04398-1",
+      "pos": "toponym",
+      "uncertain": [
+        "pos"
+      ]
     }
   ],
   "sources": [

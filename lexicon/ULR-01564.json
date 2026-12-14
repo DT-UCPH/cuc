@@ -5,9 +5,18 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PROP",
-      "id": "ULR-01564-1"
+      "evidence": "ULR: PROP; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "der Göttliche",
+        "en": "the Divine One",
+        "he": "האלוהי",
+        "ru": "Божественный",
+        "uk": "Божественний"
+      },
+      "id": "ULR-01564-1",
+      "pos": "divine_name"
     }
   ],
   "sources": [

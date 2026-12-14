@@ -5,9 +5,18 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PROP",
-      "id": "ULR-02958-1"
+      "evidence": "ULR: PROP; gloss: DULAT, reviewed CUC",
+      "gloss": {
+        "de": "ein Dämon",
+        "en": "a demon",
+        "he": "שד",
+        "ru": "демон",
+        "uk": "демон"
+      },
+      "id": "ULR-02958-1",
+      "pos": "divine_name"
     }
   ],
   "sources": [

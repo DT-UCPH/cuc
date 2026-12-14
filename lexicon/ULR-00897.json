@@ -5,9 +5,21 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PROP",
-      "id": "ULR-00897-1"
+      "evidence": "ULR: PROP; gloss: DULAT",
+      "gloss": {
+        "de": "Gottesname",
+        "en": "divine name",
+        "he": "שם אל",
+        "ru": "имя божества",
+        "uk": "ім'я божества"
+      },
+      "id": "ULR-00897-1",
+      "pos": "divine_name",
+      "uncertain": [
+        "pos"
+      ]
     }
   ],
   "sources": [

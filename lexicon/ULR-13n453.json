@@ -5,9 +5,18 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: N;PROP",
-      "id": "ULR-13n453-1"
+      "evidence": "ULR: N;PROP; gloss: DULAT, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "das Räuchergefäß (vergöttlicht)",
+        "en": "the incense burner (deified)",
+        "he": "המקטר (המאולה)",
+        "ru": "курильница (обожествлённая)",
+        "uk": "курильниця (обожнена)"
+      },
+      "id": "ULR-13n453-1",
+      "pos": "divine_name"
     }
   ],
   "sources": [

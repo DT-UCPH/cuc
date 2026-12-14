@@ -5,9 +5,18 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PROP",
-      "id": "ULR-01251-1"
+      "evidence": "ULR: PROP; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "die Gute (eine der Kotharat)",
+        "en": "the Good One (one of the Kotharat)",
+        "he": "הטובה (מן הכושרות)",
+        "ru": "Добрая (одна из Кошарот)",
+        "uk": "Добра (одна з Кошарот)"
+      },
+      "id": "ULR-01251-1",
+      "pos": "divine_name"
     }
   ],
   "sources": [

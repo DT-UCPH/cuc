@@ -5,9 +5,20 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "DULAT refers to bʕlsỉp: ULR-01172",
-      "id": "ULR-03090-1"
+      "evidence": "DULAT refers to bʕlsỉp: ULR-01172; gloss: DULAT, GlOS",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
+      "id": "ULR-03090-1",
+      "uncertain": [
+        "gloss"
+      ]
     }
   ],
   "sources": [

@@ -5,9 +5,18 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PROP",
-      "id": "ULR-01482-1"
+      "evidence": "ULR: PROP; gloss: DULAT, LUPT, CUC lexicon",
+      "gloss": {
+        "de": "Hargab (Vater der Adler)",
+        "en": "Hargab (father of eagles)",
+        "he": "הרגב (אבי הנשרים)",
+        "ru": "Харгаб (отец орлов)",
+        "uk": "Харгаб (батько орлів)"
+      },
+      "id": "ULR-01482-1",
+      "pos": "divine_name"
     }
   ],
   "sources": [

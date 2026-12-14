@@ -5,9 +5,18 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PROP",
-      "id": "ULR-00946-1"
+      "evidence": "ULR: PROP; gloss: DULAT, LUPT, reviewed CUC",
+      "gloss": {
+        "de": "Ajjamur (göttliche Keule)",
+        "en": "Ayyamur (a divine mace)",
+        "he": "איימר (אלה של אל)",
+        "ru": "Айямур (божественная булава)",
+        "uk": "Айямур (божественна булава)"
+      },
+      "id": "ULR-00946-1",
+      "pos": "divine_name"
     }
   ],
   "sources": [

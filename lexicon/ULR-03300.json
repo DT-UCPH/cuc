@@ -5,9 +5,18 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PROP",
-      "id": "ULR-03300-1"
+      "evidence": "ULR: PROP; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "Klatscherin (eine der Kotharat)",
+        "en": "Applauder (one of the Kotharat)",
+        "he": "המוחאת (מן הכושרות)",
+        "ru": "Рукоплещущая (одна из Кошарот)",
+        "uk": "Та, що плеще (одна з Кошарот)"
+      },
+      "id": "ULR-03300-1",
+      "pos": "divine_name"
     }
   ],
   "sources": [

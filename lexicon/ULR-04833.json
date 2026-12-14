@@ -5,9 +5,18 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PROP",
-      "id": "ULR-04833-1"
+      "evidence": "ULR: PROP; gloss: DULAT",
+      "gloss": {
+        "de": "Šimige (hurritischer Sonnengott)",
+        "en": "Shimige (Hurrian sun god)",
+        "he": "שימיגה (אל השמש החורי)",
+        "ru": "Шимиге (хурритский бог солнца)",
+        "uk": "Шіміге (хурритський бог сонця)"
+      },
+      "id": "ULR-04833-1",
+      "pos": "divine_name"
     }
   ],
   "sources": [

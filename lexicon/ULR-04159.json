@@ -5,9 +5,21 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "DULAT refers to ʕmrpỉ: ULR-04165",
-      "id": "ULR-04159-1"
+      "evidence": "DULAT refers to ʕmrpỉ: ULR-04165; gloss: DULAT",
+      "gloss": {
+        "de": "Personenname",
+        "en": "personal name",
+        "he": "שם פרטי",
+        "ru": "личное имя",
+        "uk": "особове ім'я"
+      },
+      "id": "ULR-04159-1",
+      "pos": "personal_name",
+      "uncertain": [
+        "pos"
+      ]
     }
   ],
   "sources": [

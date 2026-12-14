@@ -6,9 +6,18 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PROP",
-      "id": "ULR-00739-1"
+      "evidence": "ULR: PROP; gloss: DULAT, KWU, Halayqa, CUC lexicon",
+      "gloss": {
+        "de": "die Herrin (Göttin)",
+        "en": "the Lady (a goddess)",
+        "he": "הגבירה (אלה)",
+        "ru": "Госпожа (богиня)",
+        "uk": "Пані (богиня)"
+      },
+      "id": "ULR-00739-1",
+      "pos": "divine_name"
     }
   ],
   "sources": [

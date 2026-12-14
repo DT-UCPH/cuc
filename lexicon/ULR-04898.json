@@ -6,9 +6,18 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PROP",
-      "id": "ULR-04898-1"
+      "evidence": "ULR: PROP; gloss: DULAT, KWU, Halayqa",
+      "gloss": {
+        "de": "Bestandteil eines Personennamens",
+        "en": "an element of a personal name",
+        "he": "רכיב בשם פרטי",
+        "ru": "элемент личного имени",
+        "uk": "елемент особового імені"
+      },
+      "id": "ULR-04898-1",
+      "pos": "name_element"
     }
   ],
   "sources": [

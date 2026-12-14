@@ -5,9 +5,18 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PROP",
-      "id": "ULR-05652-1"
+      "evidence": "ULR: PROP; gloss: Ukrainian lexicon",
+      "gloss": {
+        "de": "der Mächtigste (Titel Baals)",
+        "en": "the Mightiest (title of Baal)",
+        "he": "הכביר (כינוי בעל)",
+        "ru": "Всесильный (титул Баала)",
+        "uk": "Всесильний (титул Баала)"
+      },
+      "id": "ULR-05652-1",
+      "pos": "divine_name"
     }
   ],
   "sources": [

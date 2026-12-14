@@ -5,9 +5,18 @@
   "pos": "proper_name",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "ULR: PROP",
-      "id": "ULR-04545-1"
+      "evidence": "ULR: PROP; gloss: DULAT",
+      "gloss": {
+        "de": "eine Göttergruppe",
+        "en": "a group of deities",
+        "he": "קבוצת אלים",
+        "ru": "группа божеств",
+        "uk": "група божеств"
+      },
+      "id": "ULR-04545-1",
+      "pos": "divine_name"
     }
   ],
   "sources": [

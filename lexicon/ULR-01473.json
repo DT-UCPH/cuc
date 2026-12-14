@@ -5,10 +5,21 @@
   "pos": "functor",
   "senses": [
     {
+      "by": "claude-preliminary",
       "decided": "auto",
-      "evidence": "DULAT refers to hn: ULR-01467",
+      "evidence": "DULAT refers to hn: ULR-01467; gloss: DULAT",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
       "id": "ULR-01473-1",
-      "pos": "functor"
+      "pos": "functor",
+      "uncertain": [
+        "gloss"
+      ]
     }
   ],
   "sources": [
