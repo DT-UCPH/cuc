@@ -43,7 +43,7 @@
     "stem": {"enum": ["G", "Gt", "Gp", "D", "Dt", "Dp", "tD", "Š", "Št", "Šp", "N", "R", "L", "Lt"]},
     "source": {
       "description": "A dictionary or word list whose entries link to lexemes.",
-      "enum": ["dulat", "glos", "richter", "lupt", "huehnergard", "wiktionary", "ukrainian", "cuc-lexicon"]
+      "enum": ["dulat", "glos", "richter", "lupt", "huehnergard", "cuc-lexicon"]
     },
     "decision": {
       "description": "auto: a program or a preliminary pass decided and nobody has confirmed it. review: it was decided once, but a later change put it in doubt and a person must look again. reviewed: a person decided.",

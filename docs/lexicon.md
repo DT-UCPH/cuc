@@ -2,8 +2,9 @@
 
 `lexicon/` holds the corpus's own lexicon: one JSON file per lexeme. Analyses
 of the corpus will link to these lexemes (issue #58). The dictionaries link to
-them too: DULAT, GlOS, Richter, LUPT, Huehnergard, Wiktionary, the Ukrainian
-lexicon and the CUC tagging lexicon. One dictionary entry can name several
+them too: DULAT, GlOS, Richter, LUPT, Huehnergard and the CUC tagging lexicon.
+Wiktionary and the short Ukrainian glossary are not linked: they may suggest an
+annotation, but they are not authorities. One dictionary entry can name several
 lexemes, and one lexeme can have entries in several dictionaries. No single
 dictionary is the hub.
 

@@ -41,11 +41,11 @@ SOURCES = {
     "GLOS": "glos",
     "LUPT": "lupt",
     "HUEH": "huehnergard",
-    "WIKT": "wiktionary",
-    "UA": "ukrainian",
     "CUC_LEX": "cuc-lexicon",
     "RICHTER": "richter",
 }
+# Glossaries that may suggest an annotation but are not authorities: the lexicon does not link to them.
+HINTS = {"WIKT", "UA"}
 # Links that describe the registry's lexeme as a whole: they belong to every part of a split.
 WHOLE_ENTRY = {"dulat", "cuc-lexicon"}
 # The registry's coarse parts of speech, as (category, part of speech of the sense).
@@ -157,7 +157,11 @@ def import_registry(directory: Path, dulat: dict | None = None, eupt: dict | Non
     merges = {row["duplicate_uli"]: row for row in _rows(directory, "lexeme_merges.tsv")}
     mapping = {}
     unlinked = []
+    hints = 0
     for row in _rows(directory, "lexeme_mapping.tsv"):
+        if row["source_code"] in HINTS:
+            hints += 1
+            continue
         if row["uli"] in UNLINKED_DECISIONS:
             entry = {"source": SOURCES[row["source_code"]], "key": row["source_key"],
                      "decision": UNLINKED_DECISIONS[row["uli"]], "by": row["decided_by"]}
@@ -246,6 +250,9 @@ def import_registry(directory: Path, dulat: dict | None = None, eupt: dict | Non
 
     for row in _rows(directory, "lexeme_sources.tsv"):
         target, code = row["uli"], row["source_code"]
+        if code in HINTS:
+            hints += 1
+            continue
         name = f"{SOURCES[code]} link {row['source_key']}"
         match = SENSE_ID.match(target)
         uli = match.group(1) if match else target
@@ -511,13 +518,20 @@ def import_registry(directory: Path, dulat: dict | None = None, eupt: dict | Non
     files = {f"{identifier}.json": format_lexeme(document) for identifier, document in sorted(documents.items())}
     files[UNLINKED] = format_lexeme({"entries": unlinked})
     lexeme_count = sum("mergedInto" not in document for document in documents.values())
+    sourceless = sorted(identifier for identifier, document in documents.items()
+                        if "mergedInto" not in document and not document.get("sources"))
     glossless = sum(1 for document in documents.values() for sense in document.get("senses", []) if "gloss" not in sense)
     text = [
         "# Import of the Ugaritic Lexeme Registry",
         "",
         f"{lexeme_count} lexemes, {len(documents) - lexeme_count} redirects of merged lexemes, "
         f"{len(unlinked)} entries that link to no lexeme. {len(waiting)} lexemes have no category yet; "
-        f"{glossless} senses have no gloss yet.",
+        f"{glossless} senses have no gloss yet. {hints} links of Wiktionary and the Ukrainian glossary "
+        "left out: they are hints for annotation, not sources.",
+        "",
+        f"## Lexemes no dictionary names ({len(sourceless)})",
+        "",
+        *[f"- {identifier} {documents[identifier].get('lemma', '')}" for identifier in sourceless],
         "",
         f"## Where the categories of lexemes without senses come from ({sum(origins.values())})",
         "",

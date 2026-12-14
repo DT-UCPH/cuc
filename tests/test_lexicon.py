@@ -163,6 +163,8 @@ REGISTRY = {
         ("uli", "source_code", "source_key", "confidence", "review", "evidence"),
         ("ULR-01163", "DULAT", "1126", "1.000", "auto", "anchor source"),
         ("ULR-01163", "CUC_LEX", "bʕl (II)", "1.000", "auto", "states bʕl (II)"),
+        ("ULR-01163", "UA", "bʕl", "1.000", "auto", "states bʕl"),
+        ("ULR-01163", "WIKT", "https://en.wiktionary.org/wiki/b#Noun", "1.000", "auto", "states bʕl"),
         ("ULR-01163", "GLOS", "1:|b-ʕ-l| (2)#3", "0.800", "auto", "scored 0.8"),
         ("ULR-01163", "HUEH", "bʿl", "1.000", "reviewed", "reviewed"),
         ("ULR-01163-2", "LUPT", "bˁl-IV", "1.000", "reviewed", "reviewed"),
@@ -260,8 +262,6 @@ def test_the_import_keeps_ids_senses_glosses_and_decisions(registry):
     ]
     assert documents["ULR-01065.json"] == {"id": "ULR-01065", "mergedInto": "ULR-00349", "note": "a spelling of ytn"}
     assert documents["unlinked-entries.json"]["entries"] == [
-        {"source": "wiktionary", "key": "https://en.wiktionary.org/wiki/x#Letter", "decision": "not-a-lexeme",
-         "by": "codex-audit", "note": "a letter of the alphabet"},
         {"source": "lupt", "key": "mr-III", "decision": "undecidable", "by": "claude-review", "note": "meaning disputed"},
     ]
     assert documents["ULR-03070.json"]["variants"] == ["ULR-05777"]
@@ -333,6 +333,15 @@ def test_a_lexeme_the_registry_retired_without_a_successor_is_not_imported(regis
     documents, _, report = imported(registry)
     assert "ULR-05860.json" not in documents
     assert "ULR-05860 ; D: retired with nothing to merge into; not imported" in report
+
+
+def test_wiktionary_and_the_ukrainian_glossary_are_hints_not_linked_sources(registry):
+    documents, _, report = imported(registry)
+    sources = {link["source"] for document in documents.values() for link in document.get("sources", [])}
+    assert sources.isdisjoint({"wiktionary", "ukrainian"})
+    assert all(entry["source"] not in ("wiktionary", "ukrainian")
+               for entry in documents["unlinked-entries.json"]["entries"])
+    assert "3 links of Wiktionary and the Ukrainian glossary left out" in report
 
 
 def test_a_dulat_link_names_the_page_of_its_article(registry):
