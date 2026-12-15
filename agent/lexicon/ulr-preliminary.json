@@ -3220,44 +3220,18 @@
     }
    }
   ],
-  "ULR-05004": [
-   {
-    "pos": "numeral",
-    "evidence": "LUPT; Wiktionary: a numeral",
-    "sense": {
-     "pos": "numeral",
-     "gloss": {
-      "en": "one (fem.)",
-      "ru": "одна",
-      "uk": "одна",
-      "he": "אחת",
-      "de": "eine"
-     },
-     "gender": [
-      "f"
-     ]
-    }
-   }
-  ],
-  "ULR-05006": [
-   {
-    "pos": "verb",
-    "evidence": "LUPT: a participle",
-    "sense": {
-     "pos": "verb",
-     "gloss": {
-      "en": "weeping",
-      "ru": "плачущий",
-      "uk": "що плаче",
-      "he": "בוכה",
-      "de": "weinend"
-     }
-    },
-    "uncertain": [
-     "pos"
-    ]
-   }
-  ],
+  "ULR-05004": {
+   "mergeInto": "ULR-00975",
+   "note": "the feminine of ảḥd"
+  },
+  "ULR-05005": {
+   "mergeInto": "ULR-01139",
+   "note": "LUPT refers this form to bt (II)"
+  },
+  "ULR-05006": {
+   "mergeInto": "ULR-00050",
+   "note": "the feminine participle of /b-k-y/"
+  },
   "ULR-05008": {
    "mergeInto": "ULR-00052",
    "note": "the same verb as /b-l-y/; KWU 24:16 describes it"
@@ -3310,26 +3284,18 @@
     }
    }
   ],
+  "ULR-05018": {
+   "mergeInto": "ULR-00068",
+   "note": "the same verb as /b-š/, with the root written differently"
+  },
   "ULR-05019": {
    "mergeInto": "ULR-00069",
    "note": "the same verb as /b-ʔ/; Halayqa 116:2 describes it"
   },
-  "ULR-05021": [
-   {
-    "pos": "verb",
-    "evidence": "LUPT",
-    "sense": {
-     "pos": "verb",
-     "gloss": {
-      "en": "to spend the night",
-      "ru": "ночевать",
-      "uk": "ночувати",
-      "he": "ללון",
-      "de": "übernachten"
-     }
-    }
-   }
-  ],
+  "ULR-05021": {
+   "mergeInto": "ULR-00064",
+   "note": "the same verb as /b-t/, with the root written differently"
+  },
   "ULR-05022": {
    "mergeInto": "ULR-00065",
    "note": "the same verb as /b-ġ-y/; KWU 23:10 describes it"
@@ -3337,6 +3303,10 @@
   "ULR-05023": {
    "mergeInto": "ULR-00066",
    "note": "the LUPT root bšl is the root /b-š-l/"
+  },
+  "ULR-05024": {
+   "mergeInto": "ULR-01160",
+   "note": "a form with enclitic -n of bʕd"
   },
   "ULR-05026": {
    "mergeInto": "ULR-00073",
@@ -3349,6 +3319,10 @@
   "ULR-05028": {
    "mergeInto": "ULR-05543",
    "note": "LUPT refers dkk to the root dwk"
+  },
+  "ULR-05029": {
+   "mergeInto": "ULR-00083",
+   "note": "the same verb as /d-l-p/, with the root written differently"
   },
   "ULR-05030": [
    {
@@ -3366,6 +3340,10 @@
     }
    }
   ],
+  "ULR-05031": {
+   "mergeInto": "ULR-00086",
+   "note": "the same verb as /d-m/, with the root written differently"
+  },
   "ULR-05032": {
    "mergeInto": "ULR-00085",
    "note": "the same verb as /d-m-ʕ/; KWU 30:9 describes it"
@@ -3393,6 +3371,18 @@
   "ULR-05039": {
    "mergeInto": "ULR-00095",
    "note": "the same verb as /d-w-y/; KWU 32:6 describes it"
+  },
+  "ULR-05040": {
+   "mergeInto": "ULR-00099",
+   "note": "the same verb as /d-ṯ/, with the root written differently"
+  },
+  "ULR-05041": {
+   "mergeInto": "ULR-00088",
+   "note": "the same verb as /d-n/, with the root written differently"
+  },
+  "ULR-05042": {
+   "mergeInto": "ULR-00096",
+   "note": "the same verb as /d-ʔ-y/, with the root written differently"
   },
   "ULR-05043": {
    "mergeInto": "ULR-00097",
@@ -3486,22 +3476,10 @@
     }
    }
   ],
-  "ULR-05056": [
-   {
-    "pos": "verb",
-    "evidence": "LUPT",
-    "sense": {
-     "pos": "verb",
-     "gloss": {
-      "en": "to dwell as a stranger",
-      "ru": "жить на чужбине",
-      "uk": "жити на чужині",
-      "he": "לגור",
-      "de": "als Fremder weilen"
-     }
-    }
-   }
-  ],
+  "ULR-05056": {
+   "mergeInto": "ULR-00107",
+   "note": "the same verb as /g-r/, with the root written differently"
+  },
   "ULR-05057": [
    {
     "pos": "morpheme",
@@ -3518,9 +3496,17 @@
     }
    }
   ],
+  "ULR-05058": {
+   "mergeInto": "ULR-00111",
+   "note": "the same verb as /h-b-r/, with the root written differently"
+  },
   "ULR-05059": {
    "mergeInto": "ULR-00112",
    "note": "the same verb as /h-b-ṭ/ẓ/; KWU 40:3 describes it"
+  },
+  "ULR-05061": {
+   "mergeInto": "ULR-00113",
+   "note": "the same verb as /h-d-y/, with the root written differently"
   },
   "ULR-05062": [
    {
@@ -3583,6 +3569,10 @@
     ]
    }
   ],
+  "ULR-05067": {
+   "mergeInto": "ULR-00117",
+   "note": "the same verb as /h-p-k/, with the root written differently"
+  },
   "ULR-05068": {
    "mergeInto": "ULR-00118",
    "note": "the LUPT root hrg is the root /h-r-g/"
@@ -3629,6 +3619,10 @@
     }
    }
   ],
+  "ULR-05072": {
+   "mergeInto": "ULR-01592",
+   "note": "LUPT refers this form to ỉlt (I)"
+  },
   "ULR-05073": [
    {
     "pos": "functor",
@@ -3683,6 +3677,10 @@
    "mergeInto": "ULR-00123",
    "note": "the LUPT root khp is the root /k-h-p/"
   },
+  "ULR-05082": {
+   "mergeInto": "ULR-01795",
+   "note": "a form with enclitics of klảt(n)"
+  },
   "ULR-05083": {
    "mergeInto": "ULR-00126",
    "note": "the same verb as /k-l-ʔ/; KWU 57:2 describes it"
@@ -3698,6 +3696,10 @@
   "ULR-05086": {
    "mergeInto": "ULR-00131",
    "note": "the same verb as /k-r-k-r/; Halayqa 190:1 describes it"
+  },
+  "ULR-05090": {
+   "mergeInto": "ULR-00136",
+   "note": "the same verb as /k-s-y/, with the root written differently"
   },
   "ULR-05091": {
    "mergeInto": "ULR-00137",
@@ -3733,25 +3735,14 @@
    "mergeInto": "ULR-00139",
    "note": "the LUPT root kḥd is the root /k-ḥ-d/"
   },
-  "ULR-05098": [
-   {
-    "pos": "noun",
-    "evidence": "LUPT",
-    "sense": {
-     "pos": "noun",
-     "gloss": {
-      "en": "going, walk",
-      "ru": "ходьба",
-      "uk": "ходіння",
-      "he": "הליכה",
-      "de": "Gehen"
-     },
-     "gender": [
-      "f"
-     ]
-    }
-   }
-  ],
+  "ULR-05097": {
+   "mergeInto": "ULR-00115",
+   "note": "LUPT refers this form to /h-l-k/"
+  },
+  "ULR-05098": {
+   "mergeInto": "ULR-00115",
+   "note": "the infinitive of /h-l-k/"
+  },
   "ULR-05099": [
    {
     "pos": "functor",
@@ -3808,6 +3799,10 @@
     }
    }
   ],
+  "ULR-05104": {
+   "mergeInto": "ULR-00143",
+   "note": "the same verb as /l-n/, with the root written differently"
+  },
   "ULR-05105": {
    "mergeInto": "ULR-00149",
    "note": "the same verb as /l-ʔ-k/; KWU 62:9 describes it"
@@ -3863,6 +3858,10 @@
     ]
    }
   ],
+  "ULR-05112": {
+   "mergeInto": "ULR-00156",
+   "note": "the same verb as /l-ṭ-š/, with the root written differently"
+  },
   "ULR-05113": [
    {
     "pos": "functor",
@@ -3932,22 +3931,10 @@
     }
    }
   ],
-  "ULR-05128": [
-   {
-    "pos": "noun",
-    "evidence": "LUPT",
-    "sense": {
-     "pos": "noun",
-     "gloss": {
-      "en": "tongs",
-      "ru": "щипцы",
-      "uk": "щипці",
-      "he": "מלקחיים",
-      "de": "Zange"
-     }
-    }
-   }
-  ],
+  "ULR-05128": {
+   "mergeInto": "ULR-02247",
+   "note": "the dual of mqḥ"
+  },
   "ULR-05129": [
    {
     "pos": "noun",
@@ -3968,25 +3955,10 @@
    "mergeInto": "ULR-00168",
    "note": "LUPT refers mrg to the root mrḫ"
   },
-  "ULR-05131": [
-   {
-    "pos": "noun",
-    "evidence": "LUPT refers to mru (I)",
-    "sense": {
-     "pos": "noun",
-     "gloss": {
-      "en": "fatling",
-      "ru": "откормленное животное",
-      "uk": "відгодована тварина",
-      "he": "מריא",
-      "de": "Mastvieh"
-     },
-     "gender": [
-      "m"
-     ]
-    }
-   }
-  ],
+  "ULR-05131": {
+   "mergeInto": "ULR-02276",
+   "note": "LUPT refers this form to mrủ (I)"
+  },
   "ULR-05132": [
    {
     "pos": "noun",
@@ -4018,22 +3990,10 @@
    "mergeInto": "ULR-00167",
    "note": "the same verb as /m-r-ʔ/; KWU 76:13 describes it"
   },
-  "ULR-05138": [
-   {
-    "pos": "functor",
-    "evidence": "LUPT",
-    "sense": {
-     "pos": "adverb",
-     "gloss": {
-      "en": "from afar",
-      "ru": "издалека",
-      "uk": "здалеку",
-      "he": "מרחוק",
-      "de": "von ferne"
-     }
-    }
-   }
-  ],
+  "ULR-05138": {
+   "mergeInto": "ULR-02294",
+   "note": "a form with enclitic -m of mrḥqt"
+  },
   "ULR-05139": {
    "mergeInto": "ULR-00168",
    "note": "the same verb as /m-r-ḫ/; KWU 77:13 describes it"
@@ -4077,6 +4037,14 @@
    "mergeInto": "ULR-05550",
    "note": "LUPT lists mtt as a suffix form of the root mwt"
   },
+  "ULR-05143": {
+   "mergeInto": "ULR-00173",
+   "note": "the same verb as /m-t-ʕ/, with the root written differently"
+  },
+  "ULR-05145": {
+   "mergeInto": "ULR-00174",
+   "note": "the same verb as /m-t/, with the root written differently"
+  },
   "ULR-05146": {
    "mergeInto": "ULR-05811",
    "note": "the LUPT root myʕ is the root /m-y-ʕ/"
@@ -4085,28 +4053,14 @@
    "mergeInto": "ULR-00176",
    "note": "the same verb as /m-z-ʕ/; KWU 84:2 describes it"
   },
-  "ULR-05150": [
-   {
-    "pos": "noun",
-    "evidence": "LUPT: a Št participle, feminine dual",
-    "sense": {
-     "pos": "noun",
-     "gloss": {
-      "en": "loose women",
-      "ru": "распутницы",
-      "uk": "розпусниці",
-      "he": "זונות",
-      "de": "Dirnen"
-     },
-     "gender": [
-      "f"
-     ]
-    },
-    "uncertain": [
-     "pos"
-    ]
-   }
-  ],
+  "ULR-05148": {
+   "mergeInto": "ULR-00177",
+   "note": "the same verb as /m-ġ-y/, with the root written differently"
+  },
+  "ULR-05150": {
+   "mergeInto": "ULR-02376",
+   "note": "the dual of mštʕlt"
+  },
   "ULR-05151": {
    "mergeInto": "ULR-00180",
    "note": "the LUPT root mʔd is the root /m-ʔ-d/"
@@ -4151,6 +4105,10 @@
    "mergeInto": "ULR-00183",
    "note": "LUPT lists mḫšt as a form of the root mḫṣ"
   },
+  "ULR-05157": {
+   "mergeInto": "ULR-05813",
+   "note": "the same verb as /m-ṣ-ḫ/, with the root written differently"
+  },
   "ULR-05158": {
    "mergeInto": "ULR-00188",
    "note": "the same verb as /m-ṯ-k/; KWU 83:5 describes it"
@@ -4190,25 +4148,10 @@
     }
    }
   ],
-  "ULR-05161": [
-   {
-    "pos": "verb",
-    "evidence": "LUPT lists mẓma as a D participle of the root ẓmʔ",
-    "sense": {
-     "pos": "verb",
-     "gloss": {
-      "en": "to be thirsty",
-      "ru": "испытывать жажду",
-      "uk": "відчувати спрагу",
-      "he": "לצמוא",
-      "de": "dürsten"
-     },
-     "uncertain": [
-      "gloss"
-     ]
-    }
-   }
-  ],
+  "ULR-05161": {
+   "mergeInto": "ULR-05536",
+   "note": "LUPT refers this form to ẓmʔ"
+  },
   "ULR-05162": {
    "mergeInto": "ULR-00189",
    "note": "the LUPT root mẓʔ is the root /m-ẓ-ʔ/"
@@ -4276,22 +4219,10 @@
    "mergeInto": "ULR-00199",
    "note": "the same verb as /n-g-ḥ/; KWU 86:9 describes it"
   },
-  "ULR-05172": [
-   {
-    "pos": "morpheme",
-    "evidence": "LUPT",
-    "sense": {
-     "pos": "morpheme",
-     "gloss": {
-      "en": "energic with object suffix",
-      "ru": "энергическое окончание с суффиксом",
-      "uk": "енергійне закінчення із суфіксом",
-      "he": "נון אנרגיקוס עם כינוי מושא",
-      "de": "Energikus mit Objektsuffix"
-     }
-    }
-   }
-  ],
+  "ULR-05172": {
+   "mergeInto": "ULR-00042",
+   "note": "the same word as -nh"
+  },
   "ULR-05173": [
    {
     "pos": "verb",
@@ -4396,22 +4327,14 @@
     }
    }
   ],
-  "ULR-05188": [
-   {
-    "pos": "verb",
-    "evidence": "LUPT",
-    "sense": {
-     "pos": "verb",
-     "gloss": {
-      "en": "to be offered as an elevation offering",
-      "ru": "приноситься как возношение",
-      "uk": "приноситися як возношення",
-      "he": "להיות מונף כתנופה",
-      "de": "als Erhebungsopfer dargebracht werden"
-     }
-    }
-   }
-  ],
+  "ULR-05187": {
+   "mergeInto": "ULR-00191",
+   "note": "the same verb as /n-b/, with the root written differently"
+  },
+  "ULR-05188": {
+   "mergeInto": "ULR-00207",
+   "note": "the same verb as /n-p/, with the root written differently"
+  },
   "ULR-05189": [
    {
     "pos": "verb",
@@ -4435,6 +4358,10 @@
    "mergeInto": "ULR-05552",
    "note": "the LUPT root nwr is the root /n-w-r/"
   },
+  "ULR-05191": {
+   "mergeInto": "ULR-00216",
+   "note": "the same verb as /n-s/, with the root written differently"
+  },
   "ULR-05192": [
    {
     "pos": "verb",
@@ -4454,22 +4381,22 @@
     }
    }
   ],
-  "ULR-05196": [
-   {
-    "pos": "morpheme",
-    "evidence": "LUPT: the 1st person dual and plural suffixes",
-    "sense": {
-     "pos": "morpheme",
-     "gloss": {
-      "en": "our (dual), us two (suffix -ny)",
-      "ru": "наш (двоих) (суффикс -ny)",
-      "uk": "наш (двох) (суфікс -ny)",
-      "he": "שלנו (זוגי) (סיומת ־ני)",
-      "de": "unser beider (Suffix -ny)"
-     }
-    }
-   }
-  ],
+  "ULR-05193": {
+   "mergeInto": "ULR-00324",
+   "note": "the same verb as /t-ʕ/ in KTU 1.6 VI 16; LUPT and KWU derive it from the root nwʕ"
+  },
+  "ULR-05194": {
+   "mergeInto": "ULR-00230",
+   "note": "the same verb as /n-ḥ/, with the root written differently"
+  },
+  "ULR-05195": {
+   "mergeInto": "ULR-00231",
+   "note": "the same verb as /n-ḫ/, with the root written differently"
+  },
+  "ULR-05196": {
+   "mergeInto": "ULR-00044",
+   "note": "the same word as -ny"
+  },
   "ULR-05197": {
    "mergeInto": "ULR-00222",
    "note": "the same verb as /n-ġ-ṣ/; KWU 87:3 describes it"
@@ -4562,22 +4489,14 @@
    "mergeInto": "ULR-00254",
    "note": "the same verb as /p-t(-y)/; KWU 97:10 describes it"
   },
-  "ULR-05220": [
-   {
-    "pos": "verb",
-    "evidence": "LUPT",
-    "sense": {
-     "pos": "verb",
-     "gloss": {
-      "en": "to be worn out (of clothes)",
-      "ru": "изнашиваться",
-      "uk": "зношуватися",
-      "he": "להתבלות",
-      "de": "abgenutzt sein"
-     }
-    }
-   }
-  ],
+  "ULR-05220": {
+   "mergeInto": "ULR-00238",
+   "note": "the same verb as /p-d-d/, with the root written differently"
+  },
+  "ULR-05221": {
+   "mergeInto": "ULR-00249",
+   "note": "the same verb as /p-q/, with the root written differently"
+  },
   "ULR-05222": {
    "mergeInto": "ULR-00258",
    "note": "the same verb as /p-ʕ-r/; KWU 94:4 describes it"
@@ -4606,28 +4525,17 @@
    "mergeInto": "ULR-05236",
    "note": "LUPT refers qnn to the root qwn/qyn"
   },
-  "ULR-05229": [
-   {
-    "pos": "noun",
-    "evidence": "LUPT",
-    "sense": {
-     "pos": "noun",
-     "gloss": {
-      "en": "lapis-lazuli craftsmen",
-      "ru": "мастера по лазуриту",
-      "uk": "майстри з лазуриту",
-      "he": "אומני לזורד",
-      "de": "Lapislazuli-Handwerker"
-     },
-     "gender": [
-      "m"
-     ]
-    }
-   }
-  ],
+  "ULR-05229": {
+   "mergeInto": "ULR-02892",
+   "note": "the plural of qnủy"
+  },
   "ULR-05230": {
    "mergeInto": "ULR-00270",
    "note": "the same verb as /q-n-y/; KWU 100:10 describes it"
+  },
+  "ULR-05231": {
+   "mergeInto": "ULR-00271",
+   "note": "the same verb as /q-n-ṣ/, with the root written differently"
   },
   "ULR-05233": {
    "mergeInto": "ULR-00274",
@@ -4637,22 +4545,22 @@
    "mergeInto": "ULR-00275",
    "note": "the same verb as /q-r-ṣ/; KWU 101:4 describes it"
   },
-  "ULR-05236": [
-   {
-    "pos": "verb",
-    "evidence": "LUPT",
-    "sense": {
-     "pos": "verb",
-     "gloss": {
-      "en": "to rear up; to curl up (of a scorpion)",
-      "ru": "подниматься; свёртываться (о скорпионе)",
-      "uk": "здійматися; згортатися (про скорпіона)",
-      "he": "להזדקף; להתכרבל",
-      "de": "sich aufrichten; sich einrollen"
-     }
-    }
-   }
-  ],
+  "ULR-05235": {
+   "mergeInto": "ULR-00268",
+   "note": "the same verb as /q-m/, with the root written differently"
+  },
+  "ULR-05236": {
+   "mergeInto": "ULR-00269",
+   "note": "the same verb as /q-n(-n)/, with the root written differently"
+  },
+  "ULR-05237": {
+   "mergeInto": "ULR-00266",
+   "note": "the same verb as /q-l/, with the root written differently"
+  },
+  "ULR-05239": {
+   "mergeInto": "ULR-00144",
+   "note": "LUPT refers this form to /l-q-ḥ/"
+  },
   "ULR-05240": [
    {
     "pos": "noun",
@@ -4669,22 +4577,10 @@
     }
    }
   ],
-  "ULR-05241": [
-   {
-    "pos": "verb",
-    "evidence": "LUPT",
-    "sense": {
-     "pos": "verb",
-     "gloss": {
-      "en": "to trim, cut off",
-      "ru": "подрезать, отрубать",
-      "uk": "підрізати, відрубувати",
-      "he": "לקצץ",
-      "de": "stutzen, abhauen"
-     }
-    }
-   }
-  ],
+  "ULR-05241": {
+   "mergeInto": "ULR-00276",
+   "note": "the same verb as /q-ṣ(-ṣ)/, with the root written differently"
+  },
   "ULR-05242": {
    "mergeInto": "ULR-00278",
    "note": "the same verb as /q-ṭ(-ṭ)/; KWU 102:12 describes it"
@@ -4771,6 +4667,10 @@
     }
    }
   ],
+  "ULR-05254": {
+   "mergeInto": "ULR-00289",
+   "note": "the same verb as /r-m/, with the root written differently"
+  },
   "ULR-05255": [
    {
     "pos": "noun",
@@ -4790,6 +4690,10 @@
   "ULR-05256": {
    "mergeInto": "ULR-00290",
    "note": "the same verb as /r-n(-n)/; KWU 107:8 describes it"
+  },
+  "ULR-05257": {
+   "mergeInto": "ULR-03009",
+   "note": "the plural of rpủ"
   },
   "ULR-05258": {
    "mergeInto": "ULR-00291",
@@ -4830,6 +4734,10 @@
   "ULR-05264": {
    "mergeInto": "ULR-00307",
    "note": "the same verb as /r-ẓ/; Halayqa 293:2 describes it"
+  },
+  "ULR-05265": {
+   "mergeInto": "ULR-00289",
+   "note": "the same verb as /r-m/, with the root written differently"
   },
   "ULR-05266": {
    "mergeInto": "ULR-00296",
@@ -4926,22 +4834,14 @@
    "mergeInto": "ULR-00317",
    "note": "the same verb as /s:ś-b-b/; Halayqa 294:1 describes it"
   },
-  "ULR-05280": [
-   {
-    "pos": "noun",
-    "evidence": "LUPT",
-    "sense": {
-     "pos": "noun",
-     "gloss": {
-      "en": "document, list",
-      "ru": "документ, список",
-      "uk": "документ, список",
-      "he": "מסמך, רשימה",
-      "de": "Schriftstück, Liste"
-     }
-    }
-   }
-  ],
+  "ULR-05278": {
+   "mergeInto": "ULR-03121",
+   "note": "the same word as smm"
+  },
+  "ULR-05280": {
+   "mergeInto": "ULR-03141",
+   "note": "a form with enclitic -n of spr (II)"
+  },
   "ULR-05282": {
    "mergeInto": "ULR-00311",
    "note": "the same verb as /s-p-ʔ/; KWU 110:13 describes it"
@@ -5105,44 +5005,18 @@
    "mergeInto": "ULR-00343",
    "note": "LUPT lists tqh as a form of the root yqy"
   },
-  "ULR-05301": [
-   {
-    "pos": "verb",
-    "evidence": "LUPT refers tqġ to the root qġw/y",
-    "sense": {
-     "pos": "verb",
-     "gloss": {
-      "en": "unexplained word",
-      "ru": "неясное слово",
-      "uk": "незрозуміле слово",
-      "he": "מילה לא מבוארת",
-      "de": "ungeklärtes Wort"
-     },
-     "uncertain": [
-      "gloss"
-     ]
-    }
-   }
-  ],
-  "ULR-05306": [
-   {
-    "pos": "verb",
-    "evidence": "LUPT refers twtḥ to the root ytḥ",
-    "sense": {
-     "pos": "verb",
-     "gloss": {
-      "en": "unexplained word",
-      "ru": "неясное слово",
-      "uk": "незрозуміле слово",
-      "he": "מילה לא מבוארת",
-      "de": "ungeklärtes Wort"
-     },
-     "uncertain": [
-      "gloss"
-     ]
-    }
-   }
-  ],
+  "ULR-05301": {
+   "mergeInto": "ULR-05238",
+   "note": "LUPT refers this form to qġw"
+  },
+  "ULR-05305": {
+   "mergeInto": "ULR-00322",
+   "note": "the same verb as /t-r/, with the root written differently"
+  },
+  "ULR-05306": {
+   "mergeInto": "ULR-05339",
+   "note": "LUPT refers this form to ytḥ"
+  },
   "ULR-05307": [
    {
     "pos": "verb",
@@ -5204,25 +5078,14 @@
     }
    }
   ],
-  "ULR-05312": [
-   {
-    "pos": "verb",
-    "evidence": "LUPT lists tʕʕ as a form of the root nwʕ",
-    "sense": {
-     "pos": "verb",
-     "gloss": {
-      "en": "to shake",
-      "ru": "трясти",
-      "uk": "трясти",
-      "he": "לנוע",
-      "de": "schwanken"
-     },
-     "uncertain": [
-      "gloss"
-     ]
-    }
-   }
-  ],
+  "ULR-05312": {
+   "mergeInto": "ULR-00324",
+   "note": "the same verb as /t-ʕ/, with the root written differently"
+  },
+  "ULR-05313": {
+   "mergeInto": "ULR-03436",
+   "note": "LUPT refers this form to ủm"
+  },
   "ULR-05314": {
    "mergeInto": "ULR-00272",
    "note": "LUPT lists uqrb as an imperative of the root qrb"
@@ -5267,9 +5130,17 @@
    "mergeInto": "ULR-00115",
    "note": "LUPT lists ylk as a prefix form of the root hlk"
   },
+  "ULR-05323": {
+   "mergeInto": "ULR-00116",
+   "note": "LUPT refers this form to /h-l-m/"
+  },
   "ULR-05324": {
    "mergeInto": "ULR-00240",
    "note": "LUPT lists ynphy as an N form of the root phy"
+  },
+  "ULR-05325": {
+   "mergeInto": "ULR-00342",
+   "note": "LUPT refers this form to /y-p-ʕ/"
   },
   "ULR-05326": {
    "mergeInto": "ULR-00339",
@@ -5278,6 +5149,10 @@
   "ULR-05327": {
    "mergeInto": "ULR-05220",
    "note": "LUPT lists ypdd as a form of the root pwd"
+  },
+  "ULR-05328": {
+   "mergeInto": "ULR-00325",
+   "note": "the same verb as /w-p-ṯ/, with the root written differently"
   },
   "ULR-05329": {
    "mergeInto": "ULR-00343",
@@ -5295,6 +5170,10 @@
    "mergeInto": "ULR-00347",
    "note": "the same verb as /y-r-ʔ/; KWU 141:2 describes it"
   },
+  "ULR-05333": {
+   "mergeInto": "ULR-00327",
+   "note": "the same verb as /w-s-r/, with the root written differently"
+  },
   "ULR-05334": {
    "mergeInto": "ULR-00312",
    "note": "LUPT lists ystrn as a Gt form of the root srr"
@@ -5307,67 +5186,22 @@
    "mergeInto": "ULR-00434",
    "note": "LUPT lists ytmr as a Gt form of the root ʔmr"
   },
-  "ULR-05337": [
-   {
-    "pos": "verb",
-    "evidence": "LUPT lists ytʕdd as a tD form of the root ʕwd",
-    "sense": {
-     "pos": "verb",
-     "gloss": {
-      "en": "to repeat",
-      "ru": "повторять",
-      "uk": "повторювати",
-      "he": "לחזור",
-      "de": "wiederholen"
-     },
-     "uncertain": [
-      "gloss"
-     ]
-    }
-   }
-  ],
-  "ULR-05338": [
-   {
-    "pos": "verb",
-    "evidence": "LUPT lists ytʕn as a Gt form of the root nwʕ",
-    "sense": {
-     "pos": "verb",
-     "gloss": {
-      "en": "to shake",
-      "ru": "трясти",
-      "uk": "трясти",
-      "he": "לנוע",
-      "de": "schwanken"
-     },
-     "uncertain": [
-      "gloss"
-     ]
-    }
-   }
-  ],
+  "ULR-05337": {
+   "mergeInto": "ULR-05446",
+   "note": "LUPT refers this form to ʕwd"
+  },
+  "ULR-05338": {
+   "mergeInto": "ULR-00324",
+   "note": "the same verb as /t-ʕ/ in KTU 1.6 VI 16; LUPT refers it to the root nwʕ"
+  },
   "ULR-05340": {
    "mergeInto": "ULR-00447",
    "note": "LUPT lists yuḫd as a prefix form of the root ʔḫd"
   },
-  "ULR-05341": [
-   {
-    "pos": "verb",
-    "evidence": "LUPT lists yšlḥ as a Š form of the root lḥḥ",
-    "sense": {
-     "pos": "verb",
-     "gloss": {
-      "en": "unexplained word",
-      "ru": "неясное слово",
-      "uk": "незрозуміле слово",
-      "he": "מילה לא מבוארת",
-      "de": "ungeklärtes Wort"
-     },
-     "uncertain": [
-      "gloss"
-     ]
-    }
-   }
-  ],
+  "ULR-05341": {
+   "mergeInto": "ULR-00152",
+   "note": "LUPT refers this form to /l-ḥ(-ḥ)/"
+  },
   "ULR-05342": {
    "mergeInto": "ULR-05547",
    "note": "LUPT lists yštkn as a Št form of the root kwn"
@@ -5439,6 +5273,10 @@
     }
    }
   ],
+  "ULR-05355": {
+   "mergeInto": "ULR-00364",
+   "note": "the same verb as /z-ġ(-y)/, with the root written differently"
+  },
   "ULR-05356": {
    "mergeInto": "ULR-00365",
    "note": "the same verb as /ġ-d-d/; KWU 37:6 describes it"
@@ -5451,22 +5289,10 @@
    "mergeInto": "ULR-00368",
    "note": "the same verb as /ġ-m-ʔ/; KWU 38:6 describes it"
   },
-  "ULR-05359": [
-   {
-    "pos": "noun",
-    "evidence": "LUPT",
-    "sense": {
-     "pos": "noun",
-     "gloss": {
-      "en": "heap (of grain)",
-      "ru": "куча (зерна)",
-      "uk": "купа (зерна)",
-      "he": "ערימה",
-      "de": "Haufen"
-     }
-    }
-   }
-  ],
+  "ULR-05359": {
+   "mergeInto": "ULR-03819",
+   "note": "a form with -n of ġrm"
+  },
   "ULR-05361": {
    "mergeInto": "ULR-00374",
    "note": "the LUPT root ġwy is the root /ġ-w-y/"
@@ -5487,6 +5313,10 @@
     }
    }
   ],
+  "ULR-05364": {
+   "mergeInto": "ULR-00375",
+   "note": "the same verb as /ġ-ḏ-y/, with the root written differently"
+  },
   "ULR-05365": {
    "mergeInto": "ULR-00376",
    "note": "the same verb as /ġ-ẓ-y/; KWU 39:13 describes it"
@@ -5578,6 +5408,10 @@
    "mergeInto": "ULR-00400",
    "note": "the same verb as /š-n-ʔ/; KWU 121:4 describes it"
   },
+  "ULR-05384": {
+   "mergeInto": "ULR-00401",
+   "note": "the same verb as /š-p-k/, with the root written differently"
+  },
   "ULR-05385": {
    "mergeInto": "ULR-00402",
    "note": "the same verb as /š-p-l/; KWU 122:2 describes it"
@@ -5602,6 +5436,10 @@
    "mergeInto": "ULR-00411",
    "note": "LUPT refers šrh to the root šry/w"
   },
+  "ULR-05391": {
+   "mergeInto": "ULR-00409",
+   "note": "the same verb as /š-r-k/, with the root written differently"
+  },
   "ULR-05392": [
    {
     "pos": "noun",
@@ -5624,6 +5462,10 @@
     }
    }
   ],
+  "ULR-05393": {
+   "mergeInto": "ULR-00411",
+   "note": "the same verb as /š-r-y/w/, with the root written differently"
+  },
   "ULR-05394": {
    "mergeInto": "ULR-00411",
    "note": "the LUPT root šry is the root /š-r-y/w/"
@@ -5635,6 +5477,14 @@
   "ULR-05396": {
    "mergeInto": "ULR-00225",
    "note": "LUPT lists šu as an imperative of the root nšʔ"
+  },
+  "ULR-05397": {
+   "mergeInto": "ULR-00412",
+   "note": "the same verb as /š-r/ (I), with the root written differently"
+  },
+  "ULR-05398": {
+   "mergeInto": "ULR-00419",
+   "note": "the same verb as /š-t/, with the root written differently"
   },
   "ULR-05399": {
    "mergeInto": "ULR-00420",
@@ -5732,22 +5582,10 @@
    "mergeInto": "ULR-05838",
    "note": "the LUPT root ʔwd is the root /ʔ-w-d/"
   },
-  "ULR-05422": [
-   {
-    "pos": "verb",
-    "evidence": "LUPT",
-    "sense": {
-     "pos": "verb",
-     "gloss": {
-      "en": "to be bright, shine",
-      "ru": "быть светлым, сиять",
-      "uk": "бути світлим, сяяти",
-      "he": "להאיר",
-      "de": "leuchten"
-     }
-    }
-   }
-  ],
+  "ULR-05422": {
+   "mergeInto": "ULR-00441",
+   "note": "the same verb as /ʔ-r/, with the root written differently"
+  },
   "ULR-05423": {
    "mergeInto": "ULR-00445",
    "note": "the LUPT root ʔzr is the root /ʔ-z-r/"
@@ -5810,6 +5648,10 @@
    "mergeInto": "ULR-00470",
    "note": "the same verb as /ʕ-m-t/; KWU 18:4 describes it"
   },
+  "ULR-05438": {
+   "mergeInto": "ULR-00471",
+   "note": "the same verb as /ʕ-n-w/, with the root written differently"
+  },
   "ULR-05439": {
    "mergeInto": "ULR-00472",
    "note": "the same verb as /ʕ-n-y/ (I); KWU 18:11 describes it"
@@ -5863,6 +5705,10 @@
     }
    }
   ],
+  "ULR-05443": {
+   "mergeInto": "ULR-00482",
+   "note": "the same verb as /ʕ-r-s/, with the root written differently"
+  },
   "ULR-05445": {
    "mergeInto": "ULR-05450",
    "note": "LUPT lists ʕst as a form of the root ʕws"
@@ -5883,6 +5729,14 @@
     }
    }
   ],
+  "ULR-05448": {
+   "mergeInto": "ULR-00477",
+   "note": "the same verb as /ʕ-p/, with the root written differently"
+  },
+  "ULR-05450": {
+   "mergeInto": "ULR-00486",
+   "note": "the same verb as /ʕ-s-y:s/, with the root written differently"
+  },
   "ULR-05451": [
    {
     "pos": "verb",
@@ -5954,6 +5808,10 @@
   "ULR-05465": {
    "mergeInto": "ULR-00506",
    "note": "the LUPT root ḥmd is the root /ḥ-m-d/"
+  },
+  "ULR-05466": {
+   "mergeInto": "ULR-04384",
+   "note": "LUPT refers this form to ḥmḥmt"
   },
   "ULR-05467": [
    {
@@ -6033,6 +5891,10 @@
     }
    }
   ],
+  "ULR-05473": {
+   "mergeInto": "ULR-00522",
+   "note": "the same verb as /ḥ-š/ (I), with the root written differently"
+  },
   "ULR-05474": [
    {
     "pos": "adjective",
@@ -6120,6 +5982,10 @@
    "mergeInto": "ULR-05487",
    "note": "LUPT refers ḫrẓʕ to ḫrẓp"
   },
+  "ULR-05489": {
+   "mergeInto": "ULR-00538",
+   "note": "the same verb as /ḫ-s-p/, with the root written differently"
+  },
   "ULR-05490": {
    "mergeInto": "ULR-00543",
    "note": "the same verb as /ḫ-t-ʔ/; KWU 54:1 describes it"
@@ -6159,22 +6025,14 @@
     }
    }
   ],
-  "ULR-05494": [
-   {
-    "pos": "verb",
-    "evidence": "LUPT",
-    "sense": {
-     "pos": "verb",
-     "gloss": {
-      "en": "to writhe in labour",
-      "ru": "корчиться в родах",
-      "uk": "корчитися в пологах",
-      "he": "לחול",
-      "de": "kreißen"
-     }
-    }
-   }
-  ],
+  "ULR-05494": {
+   "mergeInto": "ULR-00527",
+   "note": "the same verb as /ḫ-l/, with the root written differently"
+  },
+  "ULR-05495": {
+   "mergeInto": "ULR-00547",
+   "note": "the same verb as /ḫ-ṭ/, with the root written differently"
+  },
   "ULR-05498": {
    "mergeInto": "ULR-00545",
    "note": "the same verb as /ḫ-ṣ-b/; KWU 53:14 describes it"
@@ -6227,6 +6085,10 @@
    "mergeInto": "ULR-00556",
    "note": "the same verb as /ṣ-r-k/; KWU 115:2 describes it"
   },
+  "ULR-05507": {
+   "mergeInto": "ULR-00548",
+   "note": "the same verb as /ṣ-d/, with the root written differently"
+  },
   "ULR-05508": [
    {
     "pos": "noun",
@@ -6246,6 +6108,10 @@
     }
    }
   ],
+  "ULR-05509": {
+   "mergeInto": "ULR-00554",
+   "note": "the same verb as /ṣ-q/, with the root written differently"
+  },
   "ULR-05510": [
    {
     "pos": "verb",
@@ -6262,6 +6128,10 @@
     }
    }
   ],
+  "ULR-05511": {
+   "mergeInto": "ULR-00560",
+   "note": "the same verb as /ṣ-ḥ/, with the root written differently"
+  },
   "ULR-05512": {
    "mergeInto": "ULR-00557",
    "note": "the same verb as /ṣ-ġ-d/; KWU 113:3 describes it"
@@ -6293,9 +6163,17 @@
    "mergeInto": "ULR-00564",
    "note": "the same verb as /ṭ-l-l/; KWU 130:13 describes it"
   },
+  "ULR-05517": {
+   "mergeInto": "ULR-00568",
+   "note": "the same verb as /ṭ-ḫ/, with the root written differently"
+  },
   "ULR-05518": {
    "mergeInto": "ULR-00566",
    "note": "the same verb as /ṭ-ʕ-n/; KWU 130:4 describes it"
+  },
+  "ULR-05519": {
+   "mergeInto": "ULR-00567",
+   "note": "the same verb as /ṭ-ḥ-n/, with the root written differently"
   },
   "ULR-05520": {
    "mergeInto": "ULR-00574",
@@ -6316,6 +6194,18 @@
   "ULR-05526": {
    "mergeInto": "ULR-00586",
    "note": "the LUPT root ṯrp is the root /ṯ-r-p/"
+  },
+  "ULR-05528": {
+   "mergeInto": "ULR-04855",
+   "note": "the feminine of ṯn (I)"
+  },
+  "ULR-05529": {
+   "mergeInto": "ULR-00588",
+   "note": "the same verb as /ṯ-t-ʕ/, with the root written differently"
+  },
+  "ULR-05530": {
+   "mergeInto": "ULR-00571",
+   "note": "the same verb as /ṯ-b/, with the root written differently"
   },
   "ULR-05531": {
    "mergeInto": "ULR-00589",
@@ -6353,61 +6243,110 @@
    "mergeInto": "ULR-00069",
    "note": "the same verb as /b-ʔ/; Halayqa 116:2 describes it"
   },
+  "ULR-05541": {
+   "mergeInto": "ULR-00055",
+   "note": "the same verb as /b-n/, with the root written differently"
+  },
+  "ULR-05543": {
+   "mergeInto": "ULR-01201",
+   "note": "the same verb as d-k(-k)/, with the root written differently"
+  },
+  "ULR-05544": {
+   "mergeInto": "ULR-00096",
+   "note": "the same verb as /d-ʔ-y/, with the root written differently"
+  },
   "ULR-05547": {
    "mergeInto": "ULR-00129",
    "note": "the same verb as /k-n/; Halayqa 195:2 describes it"
+  },
+  "ULR-05548": {
+   "mergeInto": "ULR-00143",
+   "note": "the same verb as /l-n/, with the root written differently"
+  },
+  "ULR-05550": {
+   "mergeInto": "ULR-00174",
+   "note": "the same verb as /m-t/, with the root written differently"
+  },
+  "ULR-05552": {
+   "mergeInto": "ULR-00211",
+   "note": "the same verb as /n-r/, with the root written differently"
+  },
+  "ULR-05553": {
+   "mergeInto": "ULR-00231",
+   "note": "the same verb as /n-ḫ/, with the root written differently"
+  },
+  "ULR-05554": {
+   "mergeInto": "ULR-00249",
+   "note": "the same verb as /p-q/, with the root written differently"
+  },
+  "ULR-05555": {
+   "mergeInto": "ULR-00268",
+   "note": "the same verb as /q-m/, with the root written differently"
+  },
+  "ULR-05556": {
+   "mergeInto": "ULR-00266",
+   "note": "the same verb as /q-l/, with the root written differently"
+  },
+  "ULR-05558": {
+   "mergeInto": "ULR-00289",
+   "note": "the same verb as /r-m/, with the root written differently"
+  },
+  "ULR-05559": {
+   "mergeInto": "ULR-00298",
+   "note": "the same verb as /r-š(-š)/, with the root written differently"
+  },
+  "ULR-05561": {
+   "mergeInto": "ULR-00360",
+   "note": "the same verb as /y/w-ḥ-l/, with the root written differently"
+  },
+  "ULR-05562": {
+   "mergeInto": "ULR-00325",
+   "note": "the same verb as /w-p-ṯ/, with the root written differently"
+  },
+  "ULR-05564": {
+   "mergeInto": "ULR-00327",
+   "note": "the same verb as /w-s-r/, with the root written differently"
+  },
+  "ULR-05565": {
+   "mergeInto": "ULR-00360",
+   "note": "the same verb as /y/w-ḥ-l/, with the root written differently"
+  },
+  "ULR-05566": {
+   "mergeInto": "ULR-00419",
+   "note": "the same verb as /š-t/, with the root written differently"
   },
   "ULR-05569": {
    "mergeInto": "ULR-00447",
    "note": "/ʔ-ḫ-d/ is a spelling, typo or derived form of /ʔ-ḫ-d(/ḏ)/; only Wiktionary or the Ukrainian glossary listed it"
   },
+  "ULR-05571": {
+   "mergeInto": "ULR-00474",
+   "note": "the same verb as /ʕ-n/, with the root written differently"
+  },
   "ULR-05572": {
    "mergeInto": "ULR-00490",
    "note": "the same verb as /ʕ-z(-z)/; KWU 22:3 describes it"
+  },
+  "ULR-05575": {
+   "mergeInto": "ULR-00560",
+   "note": "the same verb as /ṣ-ḥ/, with the root written differently"
   },
   "ULR-05577": {
    "mergeInto": "ULR-03387",
    "note": "the Huehnergard entry dy is the end of ủbdy, cut off when the glossary was read"
   },
-  "ULR-05578": [
-   {
-    "pos": "numeral",
-    "evidence": "Huehnergard",
-    "sense": {
-     "pos": "numeral",
-     "gloss": {
-      "en": "both (fem.)",
-      "ru": "обе",
-      "uk": "обидві",
-      "he": "שתיהן",
-      "de": "beide"
-     },
-     "gender": [
-      "f"
-     ]
-    }
-   }
-  ],
+  "ULR-05578": {
+   "mergeInto": "ULR-01795",
+   "note": "a form of klảt(n)"
+  },
   "ULR-05579": {
    "mergeInto": "ULR-01901",
    "note": "Huehnergard's notation for ks/śủ; KWU 60:3 describes it"
   },
-  "ULR-05582": [
-   {
-    "pos": "noun",
-    "evidence": "Huehnergard; Wiktionary: a noun",
-    "sense": {
-     "pos": "noun",
-     "gloss": {
-      "en": "cymbals",
-      "ru": "кимвалы",
-      "uk": "кимвали",
-      "he": "מצלתיים",
-      "de": "Zimbeln"
-     }
-    }
-   }
-  ],
+  "ULR-05582": {
+   "mergeInto": "ULR-02444",
+   "note": "the dual of mṣlt (I)"
+  },
   "ULR-05583": [
    {
     "pos": "proper_name",
@@ -7180,38 +7119,34 @@
    "mergeInto": "ULR-01201",
    "note": "the same verb as d-k(-k)/; Halayqa 126:3 describes it"
   },
-  "ULR-05863": [
-   {
-    "pos": "morpheme",
-    "evidence": "GlOS",
-    "sense": {
-     "pos": "morpheme",
-     "gloss": {
-      "en": "times (with numbers)",
-      "ru": "раз (с числами)",
-      "uk": "раз (з числами)",
-      "he": "פעמים",
-      "de": "-mal"
-     }
-    }
-   }
-  ],
-  "ULR-05864": [
-   {
-    "pos": "morpheme",
-    "evidence": "GlOS",
-    "sense": {
-     "pos": "morpheme",
-     "gloss": {
-      "en": "their, them (both)",
-      "ru": "их (двоих)",
-      "uk": "їх (обох)",
-      "he": "שלהם (שניהם)",
-      "de": "ihr beider"
-     }
-    }
-   }
-  ],
+  "ULR-05816": {
+   "mergeInto": "ULR-02488",
+   "note": "the same verb as n-k-m, with the root written differently"
+  },
+  "ULR-05821": {
+   "mergeInto": "ULR-00023",
+   "note": "the same verb as *p-ṭ-r, with the root written differently"
+  },
+  "ULR-05826": {
+   "mergeInto": "ULR-00012",
+   "note": "the same verb as */r-q-q/, with the root written differently"
+  },
+  "ULR-05834": {
+   "mergeInto": "ULR-00322",
+   "note": "the same verb as /t-r/, with the root written differently"
+  },
+  "ULR-05856": {
+   "mergeInto": "ULR-00554",
+   "note": "the same verb as /ṣ-q/, with the root written differently"
+  },
+  "ULR-05863": {
+   "mergeInto": "ULR-00031",
+   "note": "the same word as -ỉd"
+  },
+  "ULR-05864": {
+   "mergeInto": "ULR-00028",
+   "note": "the same word as -hm"
+  },
   "ULR-05866": [
    {
     "pos": "morpheme",
@@ -7228,25 +7163,14 @@
     }
    }
   ],
-  "ULR-05867": [
-   {
-    "pos": "morpheme",
-    "evidence": "GlOS",
-    "sense": {
-     "pos": "morpheme",
-     "gloss": {
-      "en": "your (fem. plural)",
-      "ru": "ваш (жен. мн.)",
-      "uk": "ваш (жін. мн.)",
-      "he": "שלכן",
-      "de": "euer (fem.)"
-     },
-     "gender": [
-      "f"
-     ]
-    }
-   }
-  ],
+  "ULR-05867": {
+   "mergeInto": "ULR-00035",
+   "note": "the same word as -kn"
+  },
+  "ULR-05868": {
+   "mergeInto": "ULR-00040",
+   "note": "the same word as -n (III)"
+  },
   "ULR-05869": [
    {
     "pos": "morpheme",
@@ -7876,25 +7800,22 @@
     ]
    }
   ],
-  "ULR-05920": [
-   {
-    "pos": "morpheme",
-    "evidence": "GlOS",
-    "sense": {
-     "pos": "morpheme",
-     "gloss": {
-      "en": "their, them (fem.)",
-      "ru": "их (жен.)",
-      "uk": "їх (жін.)",
-      "he": "שלהן",
-      "de": "ihr (fem.)"
-     },
-     "gender": [
-      "f"
-     ]
-    }
-   }
-  ],
+  "ULR-05916": {
+   "mergeInto": "ULR-05002",
+   "note": "the same word as aḥdh"
+  },
+  "ULR-05919": {
+   "mergeInto": "ULR-00372",
+   "note": "the same verb as /ġ-r/ (II), with the root written differently"
+  },
+  "ULR-05920": {
+   "mergeInto": "ULR-00029",
+   "note": "the same word as -hn (I)"
+  },
+  "ULR-05925": {
+   "mergeInto": "ULR-00035",
+   "note": "the same word as -kn"
+  },
   "ULR-05926": {
    "notALexeme": "mdl: no dictionary records this form; only Wiktionary or the Ukrainian glossary listed it"
   },
@@ -7913,9 +7834,17 @@
    "mergeInto": "ULR-02066",
    "note": "the same verb as m-r(-r)/ (II); KWU 78:5 describes it"
   },
+  "ULR-05951": {
+   "mergeInto": "ULR-00034",
+   "note": "the same word as -km"
+  },
   "ULR-05954": {
    "mergeInto": "ULR-04693",
    "note": "ṣpn is a spelling, typo or derived form of ṣpn; only Wiktionary or the Ukrainian glossary listed it"
+  },
+  "ULR-05956": {
+   "mergeInto": "ULR-00029",
+   "note": "the same word as -hn (I)"
   },
   "ULR-05961": {
    "mergeInto": "ULR-04734",
@@ -50273,19 +50202,6 @@
     "de": "Personenname"
    }
   },
-  "ULR-05005-1": {
-   "gender": [
-    "m"
-   ],
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "houses",
-    "ru": "дома",
-    "uk": "доми",
-    "he": "בתים",
-    "de": "Häuser"
-   }
-  },
   "ULR-05007-1": {
    "evidence": "KWU, LUPT, GlOS",
    "gloss": {
@@ -50333,16 +50249,6 @@
     "de": "Bît-Ḫubur (Ort)"
    }
   },
-  "ULR-05018-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "to delay, hesitate",
-    "ru": "медлить",
-    "uk": "зволікати",
-    "he": "להתמהמה",
-    "de": "zögern"
-   }
-  },
   "ULR-05020-1": {
    "uncertain": [
     "gloss"
@@ -50354,16 +50260,6 @@
     "uk": "розривати, губити",
     "he": "לקרוע",
     "de": "zerreißen"
-   }
-  },
-  "ULR-05024-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "behind",
-    "ru": "позади",
-    "uk": "позаду",
-    "he": "מאחור",
-    "de": "hinten"
    }
   },
   "ULR-05025-1": {
@@ -50379,26 +50275,6 @@
     "de": "junger Mann"
    }
   },
-  "ULR-05029-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "to totter",
-    "ru": "шататься",
-    "uk": "хитатися",
-    "he": "להתנודד",
-    "de": "wanken"
-   }
-  },
-  "ULR-05031-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to be still",
-    "ru": "быть неподвижным",
-    "uk": "бути нерухомим",
-    "he": "לדום",
-    "de": "stillhalten"
-   }
-  },
   "ULR-05037-1": {
    "pos": "divine_name",
    "evidence": "LUPT, GlOS",
@@ -50408,36 +50284,6 @@
     "uk": "Дітану",
     "he": "דתן",
     "de": "Ditānu"
-   }
-  },
-  "ULR-05040-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "to trample",
-    "ru": "топтать",
-    "uk": "топтати",
-    "he": "לדוש",
-    "de": "zertreten"
-   }
-  },
-  "ULR-05041-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "to judge",
-    "ru": "судить",
-    "uk": "судити",
-    "he": "לדון",
-    "de": "richten"
-   }
-  },
-  "ULR-05042-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to fly",
-    "ru": "летать",
-    "uk": "літати",
-    "he": "לדאות",
-    "de": "fliegen"
    }
   },
   "ULR-05046-1": {
@@ -50464,16 +50310,6 @@
     "de": "Personenname"
    }
   },
-  "ULR-05058-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to bow",
-    "ru": "кланяться",
-    "uk": "кланятися",
-    "he": "להשתחוות",
-    "de": "sich verneigen"
-   }
-  },
   "ULR-05060-1": {
    "pos": "divine_name",
    "evidence": "KWU, LUPT",
@@ -50485,16 +50321,6 @@
     "de": "Haddu"
    }
   },
-  "ULR-05061-1": {
-   "evidence": "LUPT",
-   "gloss": {
-    "en": "to gash oneself (in mourning)",
-    "ru": "наносить себе порезы (в трауре)",
-    "uk": "завдавати собі порізів (у жалобі)",
-    "he": "להתגודד",
-    "de": "sich ritzen"
-   }
-  },
   "ULR-05065-1": {
    "evidence": "KWU, LUPT",
    "gloss": {
@@ -50503,29 +50329,6 @@
     "uk": "ті",
     "he": "הֵמָּה",
     "de": "jene"
-   }
-  },
-  "ULR-05067-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "to turn, overturn",
-    "ru": "поворачивать, опрокидывать",
-    "uk": "повертати, перекидати",
-    "he": "להפוך",
-    "de": "umwenden"
-   }
-  },
-  "ULR-05072-1": {
-   "gender": [
-    "f"
-   ],
-   "evidence": "LUPT",
-   "gloss": {
-    "en": "goddesses",
-    "ru": "богини",
-    "uk": "богині",
-    "he": "אלות",
-    "de": "Göttinnen"
    }
   },
   "ULR-05079-1": {
@@ -50539,19 +50342,6 @@
     "uk": "сукновал",
     "he": "כובס",
     "de": "Walker"
-   }
-  },
-  "ULR-05082-1": {
-   "gender": [
-    "f"
-   ],
-   "evidence": "LUPT",
-   "gloss": {
-    "en": "both (hands)",
-    "ru": "обеими (руками)",
-    "uk": "обома (руками)",
-    "he": "בשתי ידיים",
-    "de": "mit beiden (Händen)"
    }
   },
   "ULR-05087-1": {
@@ -50580,16 +50370,6 @@
     "de": "ein Ölmaß"
    }
   },
-  "ULR-05090-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to clothe, cover",
-    "ru": "одеваться, покрывать",
-    "uk": "одягатися, покривати",
-    "he": "לכסות",
-    "de": "sich bekleiden"
-   }
-  },
   "ULR-05095-1": {
    "pos": "divine_name",
    "evidence": "LUPT",
@@ -50615,36 +50395,6 @@
     "uk": "братова народів",
     "he": "יבמת לאומים",
     "de": "Schwägerin der Völker"
-   }
-  },
-  "ULR-05097-1": {
-   "evidence": "LUPT",
-   "gloss": {
-    "en": "to go",
-    "ru": "идти",
-    "uk": "йти",
-    "he": "ללכת",
-    "de": "gehen"
-   }
-  },
-  "ULR-05104-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "to spend the night",
-    "ru": "ночевать",
-    "uk": "ночувати",
-    "he": "ללון",
-    "de": "übernachten"
-   }
-  },
-  "ULR-05112-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "to sharpen",
-    "ru": "точить",
-    "uk": "гострити",
-    "he": "ללטוש",
-    "de": "schärfen"
    }
   },
   "ULR-05114-1": {
@@ -50753,36 +50503,6 @@
     "de": "Ortsname"
    }
   },
-  "ULR-05143-1": {
-   "evidence": "LUPT",
-   "gloss": {
-    "en": "to remove",
-    "ru": "снимать, удалять",
-    "uk": "знімати, видаляти",
-    "he": "להסיר",
-    "de": "ablegen"
-   }
-  },
-  "ULR-05145-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "to die",
-    "ru": "умирать",
-    "uk": "помирати",
-    "he": "למות",
-    "de": "sterben"
-   }
-  },
-  "ULR-05148-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to arrive",
-    "ru": "прибывать",
-    "uk": "прибувати",
-    "he": "להגיע",
-    "de": "ankommen"
-   }
-  },
   "ULR-05149-1": {
    "gender": [
     "m"
@@ -50794,16 +50514,6 @@
     "uk": "ложе",
     "he": "משכב",
     "de": "Bett"
-   }
-  },
-  "ULR-05157-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to drag down",
-    "ru": "валить наземь",
-    "uk": "валити додолу",
-    "he": "להפיל",
-    "de": "zu Boden reißen"
    }
   },
   "ULR-05176-1": {
@@ -50839,56 +50549,6 @@
     "de": "herausreißen"
    }
   },
-  "ULR-05187-1": {
-   "evidence": "LUPT",
-   "gloss": {
-    "en": "to be covered",
-    "ru": "быть покрытым",
-    "uk": "бути покритим",
-    "he": "להיות מצופה",
-    "de": "überzogen sein"
-   }
-  },
-  "ULR-05191-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "to flee",
-    "ru": "бежать",
-    "uk": "тікати",
-    "he": "לנוס",
-    "de": "fliehen"
-   }
-  },
-  "ULR-05193-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to shake",
-    "ru": "трясти",
-    "uk": "трясти",
-    "he": "לנוע",
-    "de": "rütteln"
-   }
-  },
-  "ULR-05194-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "to lament, sigh",
-    "ru": "плакать, вздыхать",
-    "uk": "плакати, зітхати",
-    "he": "לנהות, להיאנח",
-    "de": "klagen"
-   }
-  },
-  "ULR-05195-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to rest",
-    "ru": "отдыхать",
-    "uk": "відпочивати",
-    "he": "לנוח",
-    "de": "ruhen"
-   }
-  },
   "ULR-05203-1": {
    "evidence": "KWU, LUPT",
    "gloss": {
@@ -50912,26 +50572,6 @@
     "de": "Gestrüpp"
    }
   },
-  "ULR-05221-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "to obtain",
-    "ru": "обретать",
-    "uk": "здобувати",
-    "he": "להשיג",
-    "de": "erlangen"
-   }
-  },
-  "ULR-05231-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to be in labour",
-    "ru": "мучиться родами",
-    "uk": "мучитися пологами",
-    "he": "לחול",
-    "de": "in Wehen liegen"
-   }
-  },
   "ULR-05232-1": {
    "pos": "toponym",
    "evidence": "LUPT",
@@ -50943,26 +50583,6 @@
     "de": "Ortsname"
    }
   },
-  "ULR-05235-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to rise",
-    "ru": "вставать",
-    "uk": "вставати",
-    "he": "לקום",
-    "de": "aufstehen"
-   }
-  },
-  "ULR-05237-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to fall down",
-    "ru": "падать",
-    "uk": "падати",
-    "he": "ליפול",
-    "de": "niederfallen"
-   }
-  },
   "ULR-05238-1": {
    "evidence": "KWU, LUPT",
    "gloss": {
@@ -50971,16 +50591,6 @@
     "uk": "схиляти (вухо)",
     "he": "להטות (אוזן)",
     "de": "(das Ohr) zuneigen"
-   }
-  },
-  "ULR-05239-1": {
-   "evidence": "LUPT",
-   "gloss": {
-    "en": "take!",
-    "ru": "возьми!",
-    "uk": "візьми!",
-    "he": "קח!",
-    "de": "nimm!"
    }
   },
   "ULR-05244-1": {
@@ -51032,37 +50642,6 @@
     "de": "groß (Herrin)"
    }
   },
-  "ULR-05254-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to be high",
-    "ru": "быть высоким",
-    "uk": "бути високим",
-    "he": "לרום",
-    "de": "hoch sein"
-   }
-  },
-  "ULR-05257-1": {
-   "pos": "divine_name",
-   "evidence": "LUPT",
-   "gloss": {
-    "en": "the Rephaim",
-    "ru": "рапаиты",
-    "uk": "рапаїти",
-    "he": "הרפאים",
-    "de": "die Rapiʾūma"
-   }
-  },
-  "ULR-05265-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to be high",
-    "ru": "быть высоким",
-    "uk": "бути високим",
-    "he": "לרום",
-    "de": "hoch sein"
-   }
-  },
   "ULR-05269-1": {
    "gender": [
     "m"
@@ -51077,19 +50656,6 @@
     "uk": "розбитий",
     "he": "רצוץ",
     "de": "zerschlagen"
-   }
-  },
-  "ULR-05278-1": {
-   "gender": [
-    "m"
-   ],
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "spices, incense",
-    "ru": "пряности, благовония",
-    "uk": "прянощі, пахощі",
-    "he": "סמים",
-    "de": "Räucherwerk"
    }
   },
   "ULR-05279-1": {
@@ -51148,16 +50714,6 @@
     "de": "verachten, verderben"
    }
   },
-  "ULR-05305-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "to roam",
-    "ru": "бродить",
-    "uk": "блукати",
-    "he": "לתור",
-    "de": "herumziehen"
-   }
-  },
   "ULR-05308-1": {
    "evidence": "KWU, LUPT",
    "gloss": {
@@ -51166,59 +50722,6 @@
     "uk": "блукати",
     "he": "לתעות",
     "de": "umherirren"
-   }
-  },
-  "ULR-05313-1": {
-   "gender": [
-    "f"
-   ],
-   "evidence": "Halayqa, LUPT",
-   "gloss": {
-    "en": "families",
-    "ru": "роды, семьи",
-    "uk": "роди, родини",
-    "he": "משפחות",
-    "de": "Sippen"
-   }
-  },
-  "ULR-05323-1": {
-   "evidence": "LUPT",
-   "gloss": {
-    "en": "to strike",
-    "ru": "бить",
-    "uk": "бити",
-    "he": "להלום",
-    "de": "schlagen"
-   }
-  },
-  "ULR-05325-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to rise",
-    "ru": "подниматься",
-    "uk": "підноситися",
-    "he": "להופיע",
-    "de": "sich erheben"
-   }
-  },
-  "ULR-05328-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "to spit, insult",
-    "ru": "плевать, оскорблять",
-    "uk": "плювати, ображати",
-    "he": "לירוק",
-    "de": "spucken, beschimpfen"
-   }
-  },
-  "ULR-05333-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "to instruct",
-    "ru": "наставлять",
-    "uk": "наставляти",
-    "he": "לייסר",
-    "de": "unterweisen"
    }
   },
   "ULR-05339-1": {
@@ -51252,16 +50755,6 @@
     "de": "Jaṭpan"
    }
   },
-  "ULR-05355-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to bark, low",
-    "ru": "лаять, мычать",
-    "uk": "гавкати, мукати",
-    "he": "לנבוח, לגעות",
-    "de": "bellen, muhen"
-   }
-  },
   "ULR-05360-1": {
    "evidence": "KWU, Halayqa, LUPT",
    "gloss": {
@@ -51285,16 +50778,6 @@
     "de": "Tiefen"
    }
   },
-  "ULR-05364-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to dart",
-    "ru": "мчаться",
-    "uk": "мчати",
-    "he": "לזנק",
-    "de": "dahinschießen"
-   }
-  },
   "ULR-05367-1": {
    "evidence": "LUPT",
    "gloss": {
@@ -51313,56 +50796,6 @@
     "uk": "знищувати",
     "he": "להשמיד",
     "de": "vernichten"
-   }
-  },
-  "ULR-05384-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "to pour out",
-    "ru": "проливать",
-    "uk": "проливати",
-    "he": "לשפוך",
-    "de": "ausgießen"
-   }
-  },
-  "ULR-05391-1": {
-   "evidence": "LUPT",
-   "gloss": {
-    "en": "to join",
-    "ru": "присоединяться",
-    "uk": "приєднуватися",
-    "he": "להצטרף",
-    "de": "sich anschließen"
-   }
-  },
-  "ULR-05393-1": {
-   "evidence": "LUPT",
-   "gloss": {
-    "en": "to let loose, hurl",
-    "ru": "отпускать, метать",
-    "uk": "відпускати, метати",
-    "he": "לשחרר",
-    "de": "loslassen, schleudern"
-   }
-  },
-  "ULR-05397-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "to sing",
-    "ru": "петь",
-    "uk": "співати",
-    "he": "לשיר",
-    "de": "singen"
-   }
-  },
-  "ULR-05398-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to place, set",
-    "ru": "ставить, класть",
-    "uk": "ставити, класти",
-    "he": "לשית",
-    "de": "stellen, legen"
    }
   },
   "ULR-05408-1": {
@@ -51437,16 +50870,6 @@
     "de": "Furche"
    }
   },
-  "ULR-05438-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "to humble",
-    "ru": "смирять",
-    "uk": "упокорювати",
-    "he": "לענות",
-    "de": "demütigen"
-   }
-  },
   "ULR-05440-1": {
    "evidence": "KWU, LUPT",
    "gloss": {
@@ -51455,16 +50878,6 @@
     "uk": "піклуватися",
     "he": "לטפל",
     "de": "umsorgen"
-   }
-  },
-  "ULR-05443-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to rejoice",
-    "ru": "радоваться",
-    "uk": "радіти",
-    "he": "לשמוח",
-    "de": "sich freuen"
    }
   },
   "ULR-05444-1": {
@@ -51483,16 +50896,6 @@
     "de": "Blöße"
    }
   },
-  "ULR-05448-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to fly",
-    "ru": "летать",
-    "uk": "літати",
-    "he": "לעוף",
-    "de": "fliegen"
-   }
-  },
   "ULR-05449-1": {
    "gender": [
     "f"
@@ -51504,16 +50907,6 @@
     "uk": "сліпота",
     "he": "עיוורון",
     "de": "Blindheit"
-   }
-  },
-  "ULR-05450-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to roam at night",
-    "ru": "бродить ночью",
-    "uk": "блукати вночі",
-    "he": "לשוטט בלילה",
-    "de": "nachts umherstreifen"
    }
   },
   "ULR-05454-1": {
@@ -51575,29 +50968,6 @@
     "de": "Schwanz"
    }
   },
-  "ULR-05466-1": {
-   "gender": [
-    "f"
-   ],
-   "evidence": "LUPT",
-   "gloss": {
-    "en": "heat, conception",
-    "ru": "жар, зачатие",
-    "uk": "жар, зачаття",
-    "he": "ייחום",
-    "de": "Hitze, Empfängnis"
-   }
-  },
-  "ULR-05473-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "to hurry",
-    "ru": "спешить",
-    "uk": "поспішати",
-    "he": "לחוש",
-    "de": "eilen"
-   }
-  },
   "ULR-05480-1": {
    "pos": "personal_name",
    "uncertain": [
@@ -51625,16 +50995,6 @@
     "de": "Fußsohlen"
    }
   },
-  "ULR-05489-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to sink, wilt",
-    "ru": "опускаться, вянуть",
-    "uk": "опускатися, в'янути",
-    "he": "לנבול",
-    "de": "welken"
-   }
-  },
   "ULR-05492-1": {
    "evidence": "KWU, LUPT",
    "gloss": {
@@ -51643,16 +51003,6 @@
     "uk": "збуджувати",
     "he": "לעורר",
     "de": "erregen"
-   }
-  },
-  "ULR-05495-1": {
-   "evidence": "LUPT",
-   "gloss": {
-    "en": "to awake",
-    "ru": "пробуждаться",
-    "uk": "прокидатися",
-    "he": "להתעורר",
-    "de": "erwachen"
    }
   },
   "ULR-05496-1": {
@@ -51695,36 +51045,6 @@
     "de": "Gottesname"
    }
   },
-  "ULR-05507-1": {
-   "evidence": "LUPT",
-   "gloss": {
-    "en": "to hunt",
-    "ru": "охотиться",
-    "uk": "полювати",
-    "he": "לצוד",
-    "de": "jagen"
-   }
-  },
-  "ULR-05509-1": {
-   "evidence": "Halayqa, LUPT",
-   "gloss": {
-    "en": "to press hard",
-    "ru": "теснить",
-    "uk": "тіснити",
-    "he": "להציק",
-    "de": "bedrängen"
-   }
-  },
-  "ULR-05511-1": {
-   "evidence": "LUPT",
-   "gloss": {
-    "en": "to cry out",
-    "ru": "кричать",
-    "uk": "кричати",
-    "he": "לצווח",
-    "de": "rufen"
-   }
-  },
   "ULR-05515-1": {
    "pos": "toponym",
    "uncertain": [
@@ -51737,26 +51057,6 @@
     "uk": "топонім",
     "he": "שם מקום",
     "de": "Ortsname"
-   }
-  },
-  "ULR-05517-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "to plaster",
-    "ru": "штукатурить",
-    "uk": "тинькувати",
-    "he": "לטוח",
-    "de": "verputzen"
-   }
-  },
-  "ULR-05519-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to grind",
-    "ru": "молоть",
-    "uk": "молоти",
-    "he": "לטחון",
-    "de": "mahlen"
    }
   },
   "ULR-05523-1": {
@@ -51798,36 +51098,6 @@
     "de": "fest, stark"
    }
   },
-  "ULR-05528-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "two",
-    "ru": "два",
-    "uk": "два",
-    "he": "שניים",
-    "de": "zwei"
-   }
-  },
-  "ULR-05529-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "to be afraid",
-    "ru": "бояться",
-    "uk": "боятися",
-    "he": "לפחד",
-    "de": "sich fürchten"
-   }
-  },
-  "ULR-05530-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to return",
-    "ru": "возвращаться",
-    "uk": "повертатися",
-    "he": "לשוב",
-    "de": "zurückkehren"
-   }
-  },
   "ULR-05532-1": {
    "gender": [
     "m"
@@ -51861,16 +51131,6 @@
     "de": "wählen"
    }
   },
-  "ULR-05541-1": {
-   "evidence": "KWU, Halayqa",
-   "gloss": {
-    "en": "to understand",
-    "ru": "понимать",
-    "uk": "розуміти",
-    "he": "להבין",
-    "de": "verstehen"
-   }
-  },
   "ULR-05542-1": {
    "evidence": "Halayqa",
    "gloss": {
@@ -51879,26 +51139,6 @@
     "uk": "любити",
     "he": "לדוד, לאהוב",
     "de": "lieben"
-   }
-  },
-  "ULR-05543-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to crush",
-    "ru": "толочь",
-    "uk": "товкти",
-    "he": "לדוך",
-    "de": "zerstoßen"
-   }
-  },
-  "ULR-05544-1": {
-   "evidence": "KWU",
-   "gloss": {
-    "en": "to fly",
-    "ru": "летать",
-    "uk": "літати",
-    "he": "לדאות",
-    "de": "fliegen"
    }
   },
   "ULR-05545-1": {
@@ -51924,26 +51164,6 @@
     "de": "murmeln"
    }
   },
-  "ULR-05548-1": {
-   "evidence": "KWU, Halayqa, GlOS",
-   "gloss": {
-    "en": "to spend the night",
-    "ru": "ночевать",
-    "uk": "ночувати",
-    "he": "ללון",
-    "de": "übernachten"
-   }
-  },
-  "ULR-05550-1": {
-   "evidence": "KWU, Halayqa, LUPT, GlOS",
-   "gloss": {
-    "en": "to die",
-    "ru": "умирать",
-    "uk": "помирати",
-    "he": "למות",
-    "de": "sterben"
-   }
-  },
   "ULR-05551-1": {
    "evidence": "KWU",
    "gloss": {
@@ -51952,102 +51172,6 @@
     "uk": "бути спорядженим",
     "he": "להצטייד",
     "de": "ausgerüstet werden"
-   }
-  },
-  "ULR-05552-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to shine",
-    "ru": "светить",
-    "uk": "світити",
-    "he": "לנהור",
-    "de": "leuchten"
-   }
-  },
-  "ULR-05553-1": {
-   "evidence": "KWU",
-   "gloss": {
-    "en": "to rest",
-    "ru": "отдыхать",
-    "uk": "відпочивати",
-    "he": "לנוח",
-    "de": "ruhen"
-   }
-  },
-  "ULR-05554-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "to obtain",
-    "ru": "обретать",
-    "uk": "здобувати",
-    "he": "להפיק",
-    "de": "erlangen"
-   }
-  },
-  "ULR-05555-1": {
-   "evidence": "KWU",
-   "gloss": {
-    "en": "to rise",
-    "ru": "вставать",
-    "uk": "вставати",
-    "he": "לקום",
-    "de": "aufstehen"
-   }
-  },
-  "ULR-05556-1": {
-   "evidence": "KWU",
-   "gloss": {
-    "en": "to fall",
-    "ru": "падать",
-    "uk": "падати",
-    "he": "ליפול",
-    "de": "niederfallen"
-   }
-  },
-  "ULR-05558-1": {
-   "evidence": "Halayqa, LUPT",
-   "gloss": {
-    "en": "to be high",
-    "ru": "быть высоким",
-    "uk": "бути високим",
-    "he": "לרום",
-    "de": "hoch sein"
-   }
-  },
-  "ULR-05559-1": {
-   "uncertain": [
-    "gloss"
-   ],
-   "evidence": "no dictionary entry; read from the form",
-   "gloss": {
-    "en": "to be crushed",
-    "ru": "быть разбитым",
-    "uk": "бути розбитим",
-    "he": "להתרוצץ",
-    "de": "zerschlagen sein"
-   }
-  },
-  "ULR-05561-1": {
-   "uncertain": [
-    "gloss"
-   ],
-   "evidence": "no dictionary entry; read from the form",
-   "gloss": {
-    "en": "to wait",
-    "ru": "ждать",
-    "uk": "чекати",
-    "he": "לייחל",
-    "de": "warten"
-   }
-  },
-  "ULR-05562-1": {
-   "evidence": "KWU, Halayqa, LUPT",
-   "gloss": {
-    "en": "to spit, insult",
-    "ru": "плевать, оскорблять",
-    "uk": "плювати, ображати",
-    "he": "לירוק",
-    "de": "spucken"
    }
   },
   "ULR-05563-1": {
@@ -52061,26 +51185,6 @@
     "uk": "коритися",
     "he": "לציית",
     "de": "gehorchen"
-   }
-  },
-  "ULR-05564-1": {
-   "evidence": "KWU, Halayqa",
-   "gloss": {
-    "en": "to instruct",
-    "ru": "наставлять",
-    "uk": "наставляти",
-    "he": "לייסר",
-    "de": "unterweisen"
-   }
-  },
-  "ULR-05565-1": {
-   "evidence": "KWU, LUPT",
-   "gloss": {
-    "en": "to despair",
-    "ru": "отчаиваться",
-    "uk": "впадати у відчай",
-    "he": "להתייאש",
-    "de": "verzweifeln"
    }
   },
   "ULR-05567-1": {
@@ -52130,16 +51234,6 @@
     "uk": "бити; бачити сон",
     "he": "להלום; לחלום",
     "de": "schlagen; träumen"
-   }
-  },
-  "ULR-05575-1": {
-   "evidence": "GlOS",
-   "gloss": {
-    "en": "to shout, call",
-    "ru": "кричать, звать",
-    "uk": "кричати, кликати",
-    "he": "לצווח",
-    "de": "rufen"
    }
   },
   "ULR-05580-1": {
@@ -52405,16 +51499,6 @@
     "de": "freigebig sein"
    }
   },
-  "ULR-05816-1": {
-   "evidence": "GlOS",
-   "gloss": {
-    "en": "to store up",
-    "ru": "накапливать",
-    "uk": "накопичувати",
-    "he": "לאגור",
-    "de": "aufhäufen"
-   }
-  },
   "ULR-05817-1": {
    "evidence": "GlOS",
    "gloss": {
@@ -52455,16 +51539,6 @@
     "de": "bergen"
    }
   },
-  "ULR-05821-1": {
-   "evidence": "KWU, GlOS",
-   "gloss": {
-    "en": "to release",
-    "ru": "освобождать",
-    "uk": "звільняти",
-    "he": "לפטור",
-    "de": "lösen"
-   }
-  },
   "ULR-05822-1": {
    "evidence": "GlOS",
    "gloss": {
@@ -52493,16 +51567,6 @@
     "uk": "стрибати, танцювати",
     "he": "לרקד",
     "de": "springen, tanzen"
-   }
-  },
-  "ULR-05826-1": {
-   "evidence": "GlOS",
-   "gloss": {
-    "en": "to be thin",
-    "ru": "быть тонким",
-    "uk": "бути тонким",
-    "he": "לדקק",
-    "de": "dünn sein"
    }
   },
   "ULR-05827-1": {
@@ -52576,16 +51640,6 @@
     "uk": "бути глибоким",
     "he": "להעמיק",
     "de": "tief sein"
-   }
-  },
-  "ULR-05834-1": {
-   "evidence": "KWU, Halayqa, GlOS",
-   "gloss": {
-    "en": "to roam",
-    "ru": "бродить",
-    "uk": "блукати",
-    "he": "לתור",
-    "de": "umherziehen"
    }
   },
   "ULR-05835-1": {
