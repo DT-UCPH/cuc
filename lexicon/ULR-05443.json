@@ -1,31 +1,5 @@
 {
   "id": "ULR-05443",
-  "language": "ugaritic",
-  "lemma": "ʕrs",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ˁrs): verb 1; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "sich freuen",
-        "en": "to rejoice",
-        "he": "לשמוח",
-        "ru": "радоваться",
-        "uk": "радіти"
-      },
-      "id": "ULR-05443-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ˁrs",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00482",
+  "note": "the same verb as /ʕ-r-s/, with the root written differently"
 }

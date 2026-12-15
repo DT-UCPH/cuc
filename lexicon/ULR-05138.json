@@ -1,40 +1,5 @@
 {
   "id": "ULR-05138",
-  "language": "ugaritic",
-  "lemma": "mrḥqtm",
-  "pos": "functor",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "LUPT",
-      "gloss": {
-        "de": "von ferne",
-        "en": "from afar",
-        "he": "מרחוק",
-        "ru": "издалека",
-        "uk": "здалеку"
-      },
-      "id": "ULR-05138-1",
-      "pos": "adverb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "mrḥqtm",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "77:12",
-      "label": "mrḥqtm",
-      "page": "77",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-02294",
+  "note": "a form with enclitic -m of mrḥqt"
 }

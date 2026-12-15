@@ -1,49 +1,5 @@
 {
   "id": "ULR-05450",
-  "language": "ugaritic",
-  "lemma": "ʕws",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ˁws): verb 1; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "nachts umherstreifen",
-        "en": "to roam at night",
-        "he": "לשוטט בלילה",
-        "ru": "бродить ночью",
-        "uk": "блукати вночі"
-      },
-      "id": "ULR-05450-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ˁws",
-      "source": "lupt"
-    },
-    {
-      "by": "claude-preliminary",
-      "confidence": 1.0,
-      "decided": "review",
-      "evidence": "only candidate for this lemma",
-      "key": "ˁst",
-      "note": "LUPT lists ʕst as a form of the root ʕws",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "21:14",
-      "label": "√ʿws",
-      "page": "21",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00486",
+  "note": "the same verb as /ʕ-s-y:s/, with the root written differently"
 }

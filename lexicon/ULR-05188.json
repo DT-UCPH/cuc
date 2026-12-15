@@ -1,40 +1,5 @@
 {
   "id": "ULR-05188",
-  "language": "ugaritic",
-  "lemma": "nwp",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "LUPT",
-      "gloss": {
-        "de": "als Erhebungsopfer dargebracht werden",
-        "en": "to be offered as an elevation offering",
-        "he": "להיות מונף כתנופה",
-        "ru": "приноситься как возношение",
-        "uk": "приноситися як возношення"
-      },
-      "id": "ULR-05188-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "nwp",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "review",
-      "evidence": "same spelling only",
-      "key": "92:13",
-      "label": "√nwp",
-      "page": "92",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00207",
+  "note": "the same verb as /n-p/, with the root written differently"
 }

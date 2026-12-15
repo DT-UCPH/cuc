@@ -1,49 +1,5 @@
 {
   "id": "ULR-05552",
-  "language": "ugaritic",
-  "lemma": "/n-w-r/",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "the lemma is a verbal root; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "leuchten",
-        "en": "to shine",
-        "he": "לנהור",
-        "ru": "светить",
-        "uk": "світити"
-      },
-      "id": "ULR-05552-1",
-      "pos": "root"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "√nwr",
-      "source": "huehnergard"
-    },
-    {
-      "by": "claude-preliminary",
-      "confidence": 1.0,
-      "decided": "review",
-      "evidence": "only candidate for this lemma",
-      "key": "nwr",
-      "note": "the LUPT root nwr is the root /n-w-r/",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "92:15",
-      "label": "√nwr",
-      "page": "92",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00211",
+  "note": "the same verb as /n-r/, with the root written differently"
 }

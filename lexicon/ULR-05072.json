@@ -1,43 +1,5 @@
 {
   "id": "ULR-05072",
-  "language": "ugaritic",
-  "lemma": "ilht",
-  "pos": "noun",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ilht): noun 1; gloss: LUPT",
-      "gender": [
-        "f"
-      ],
-      "gloss": {
-        "de": "Göttinnen",
-        "en": "goddesses",
-        "he": "אלות",
-        "ru": "богини",
-        "uk": "богині"
-      },
-      "id": "ULR-05072-1",
-      "pos": "noun"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ilht",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "the only lexeme spelled so",
-      "key": "10:1",
-      "label": "ilht",
-      "page": "10",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-01592",
+  "note": "LUPT refers this form to ỉlt (I)"
 }

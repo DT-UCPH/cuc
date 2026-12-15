@@ -1,49 +1,5 @@
 {
   "id": "ULR-05236",
-  "language": "ugaritic",
-  "lemma": "qwn",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "LUPT",
-      "gloss": {
-        "de": "sich aufrichten; sich einrollen",
-        "en": "to rear up; to curl up (of a scorpion)",
-        "he": "להזדקף; להתכרבל",
-        "ru": "подниматься; свёртываться (о скорпионе)",
-        "uk": "здійматися; згортатися (про скорпіона)"
-      },
-      "id": "ULR-05236-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "qwn",
-      "source": "lupt"
-    },
-    {
-      "by": "claude-preliminary",
-      "confidence": 1.0,
-      "decided": "review",
-      "evidence": "only candidate for this lemma",
-      "key": "qnn",
-      "note": "LUPT refers qnn to the root qwn/qyn",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "103:3",
-      "label": "√qwn/qyn",
-      "page": "103",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00269",
+  "note": "the same verb as /q-n(-n)/, with the root written differently"
 }

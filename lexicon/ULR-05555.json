@@ -1,31 +1,5 @@
 {
   "id": "ULR-05555",
-  "language": "ugaritic",
-  "lemma": "/q-w-m/",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "the lemma is a verbal root; gloss: KWU",
-      "gloss": {
-        "de": "aufstehen",
-        "en": "to rise",
-        "he": "לקום",
-        "ru": "вставать",
-        "uk": "вставати"
-      },
-      "id": "ULR-05555-1",
-      "pos": "root"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "√qwm",
-      "source": "huehnergard"
-    }
-  ]
+  "mergedInto": "ULR-00268",
+  "note": "the same verb as /q-m/, with the root written differently"
 }

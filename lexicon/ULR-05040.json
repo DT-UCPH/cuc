@@ -1,40 +1,5 @@
 {
   "id": "ULR-05040",
-  "language": "ugaritic",
-  "lemma": "dwṯ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT dwṯ): verb 2; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "zertreten",
-        "en": "to trample",
-        "he": "לדוש",
-        "ru": "топтать",
-        "uk": "топтати"
-      },
-      "id": "ULR-05040-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "dwṯ",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "32:5",
-      "label": "√dwṯ",
-      "page": "32",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00099",
+  "note": "the same verb as /d-ṯ/, with the root written differently"
 }

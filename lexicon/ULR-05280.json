@@ -1,40 +1,5 @@
 {
   "id": "ULR-05280",
-  "language": "ugaritic",
-  "lemma": "sprn",
-  "pos": "noun",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "LUPT",
-      "gloss": {
-        "de": "Schriftstück, Liste",
-        "en": "document, list",
-        "he": "מסמך, רשימה",
-        "ru": "документ, список",
-        "uk": "документ, список"
-      },
-      "id": "ULR-05280-1",
-      "pos": "noun"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "sprn",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "111:7",
-      "label": "sprn",
-      "page": "111",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-03141",
+  "note": "a form with enclitic -n of spr (II)"
 }

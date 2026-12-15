@@ -1,49 +1,5 @@
 {
   "id": "ULR-05554",
-  "language": "ugaritic",
-  "lemma": "/p-w-q/",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "the lemma is a verbal root; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "erlangen",
-        "en": "to obtain",
-        "he": "להפיק",
-        "ru": "обретать",
-        "uk": "здобувати"
-      },
-      "id": "ULR-05554-1",
-      "pos": "root"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "√pwq",
-      "source": "huehnergard"
-    },
-    {
-      "by": "claude-preliminary",
-      "confidence": 1.0,
-      "decided": "review",
-      "evidence": "only candidate for this lemma",
-      "key": "špq",
-      "note": "LUPT lists špq as a Š form of the root pwq",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "review",
-      "evidence": "a headword of LUPT or Huehnergard only",
-      "key": "122:3",
-      "label": "špq",
-      "page": "122",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00249",
+  "note": "the same verb as /p-q/, with the root written differently"
 }

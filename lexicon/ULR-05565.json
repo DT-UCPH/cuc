@@ -1,43 +1,5 @@
 {
   "id": "ULR-05565",
-  "language": "ugaritic",
-  "lemma": "/y-ḥ-l/",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "the lemma is a verbal root; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "verzweifeln",
-        "en": "to despair",
-        "he": "להתייאש",
-        "ru": "отчаиваться",
-        "uk": "впадати у відчай"
-      },
-      "id": "ULR-05565-1",
-      "pos": "root"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 3.0,
-      "decided": "auto",
-      "evidence": "scored 3.00 vs 2.00",
-      "key": "√yḥl",
-      "source": "huehnergard"
-    },
-    {
-      "by": "claude-preliminary",
-      "confidence": 1.0,
-      "decided": "review",
-      "evidence": "only candidate for this lemma",
-      "key": "yḥl",
-      "note": "the LUPT root yḥl is the root /y-ḥ-l/",
-      "source": "lupt"
-    }
-  ],
-  "variants": [
-    "ULR-00360"
-  ]
+  "mergedInto": "ULR-00360",
+  "note": "the same verb as /y/w-ḥ-l/, with the root written differently"
 }

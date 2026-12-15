@@ -1,40 +1,5 @@
 {
   "id": "ULR-05507",
-  "language": "ugaritic",
-  "lemma": "ṣwd",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ṣwd): verb 7; gloss: LUPT",
-      "gloss": {
-        "de": "jagen",
-        "en": "to hunt",
-        "he": "לצוד",
-        "ru": "охотиться",
-        "uk": "полювати"
-      },
-      "id": "ULR-05507-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ṣwd",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "115:11",
-      "label": "√ṣw/yd",
-      "page": "115",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00548",
+  "note": "the same verb as /ṣ-d/, with the root written differently"
 }

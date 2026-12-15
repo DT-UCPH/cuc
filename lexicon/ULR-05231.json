@@ -1,31 +1,5 @@
 {
   "id": "ULR-05231",
-  "language": "ugaritic",
-  "lemma": "qnṣ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT qnṣ): verb 2; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "in Wehen liegen",
-        "en": "to be in labour",
-        "he": "לחול",
-        "ru": "мучиться родами",
-        "uk": "мучитися пологами"
-      },
-      "id": "ULR-05231-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "qnṣ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00271",
+  "note": "the same verb as /q-n-ṣ/, with the root written differently"
 }

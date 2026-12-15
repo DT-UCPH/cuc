@@ -1,56 +1,5 @@
 {
   "id": "ULR-05550",
-  "language": "ugaritic",
-  "lemma": "/m-w-t/",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "the lemma is a verbal root; gloss: KWU, Halayqa, LUPT, GlOS",
-      "gloss": {
-        "de": "sterben",
-        "en": "to die",
-        "he": "למות",
-        "ru": "умирать",
-        "uk": "помирати"
-      },
-      "id": "ULR-05550-1",
-      "pos": "root"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "2:|m-w-t|#1",
-      "source": "glos"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "√mwt",
-      "source": "huehnergard"
-    },
-    {
-      "by": "claude-preliminary",
-      "confidence": 1.0,
-      "decided": "review",
-      "evidence": "only candidate for this lemma",
-      "key": "mtt",
-      "note": "LUPT lists mtt as a suffix form of the root mwt",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "review",
-      "evidence": "a headword of LUPT or Huehnergard only",
-      "key": "82:10",
-      "label": "mtt",
-      "page": "82",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00174",
+  "note": "the same verb as /m-t/, with the root written differently"
 }

@@ -1,31 +1,5 @@
 {
   "id": "ULR-05556",
-  "language": "ugaritic",
-  "lemma": "/q-y-l/",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "the lemma is a verbal root; gloss: KWU",
-      "gloss": {
-        "de": "niederfallen",
-        "en": "to fall",
-        "he": "ליפול",
-        "ru": "падать",
-        "uk": "падати"
-      },
-      "id": "ULR-05556-1",
-      "pos": "root"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "√qyl",
-      "source": "huehnergard"
-    }
-  ]
+  "mergedInto": "ULR-00266",
+  "note": "the same verb as /q-l/, with the root written differently"
 }

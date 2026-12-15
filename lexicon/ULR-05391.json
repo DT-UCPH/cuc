@@ -1,31 +1,5 @@
 {
   "id": "ULR-05391",
-  "language": "ugaritic",
-  "lemma": "šrk",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT šrk): verb 3; gloss: LUPT",
-      "gloss": {
-        "de": "sich anschließen",
-        "en": "to join",
-        "he": "להצטרף",
-        "ru": "присоединяться",
-        "uk": "приєднуватися"
-      },
-      "id": "ULR-05391-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "šrk",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00409",
+  "note": "the same verb as /š-r-k/, with the root written differently"
 }

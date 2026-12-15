@@ -1,43 +1,5 @@
 {
   "id": "ULR-05131",
-  "language": "ugaritic",
-  "lemma": "mria",
-  "pos": "noun",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "LUPT refers to mru (I)",
-      "gender": [
-        "m"
-      ],
-      "gloss": {
-        "de": "Mastvieh",
-        "en": "fatling",
-        "he": "מריא",
-        "ru": "откормленное животное",
-        "uk": "відгодована тварина"
-      },
-      "id": "ULR-05131-1",
-      "pos": "noun"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "mria",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "the only lexeme spelled so",
-      "key": "76:14",
-      "label": "mria",
-      "page": "76",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-02276",
+  "note": "LUPT refers this form to mrủ (I)"
 }

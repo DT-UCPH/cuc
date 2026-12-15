@@ -1,31 +1,5 @@
 {
   "id": "ULR-05511",
-  "language": "ugaritic",
-  "lemma": "ṣyḥ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ṣyḥ): verb 141; gloss: LUPT",
-      "gloss": {
-        "de": "rufen",
-        "en": "to cry out",
-        "he": "לצווח",
-        "ru": "кричать",
-        "uk": "кричати"
-      },
-      "id": "ULR-05511-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ṣyḥ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00560",
+  "note": "the same verb as /ṣ-ḥ/, with the root written differently"
 }

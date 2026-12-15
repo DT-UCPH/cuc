@@ -1,40 +1,5 @@
 {
   "id": "ULR-05187",
-  "language": "ugaritic",
-  "lemma": "nwb",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT nwb): verb 1; gloss: LUPT",
-      "gloss": {
-        "de": "überzogen sein",
-        "en": "to be covered",
-        "he": "להיות מצופה",
-        "ru": "быть покрытым",
-        "uk": "бути покритим"
-      },
-      "id": "ULR-05187-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "nwb",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "92:10",
-      "label": "√nw/yb",
-      "page": "92",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00191",
+  "note": "the same verb as /n-b/, with the root written differently"
 }

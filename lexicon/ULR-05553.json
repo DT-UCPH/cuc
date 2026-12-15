@@ -1,31 +1,5 @@
 {
   "id": "ULR-05553",
-  "language": "ugaritic",
-  "lemma": "/n-w-ḫ/",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "the lemma is a verbal root; gloss: KWU",
-      "gloss": {
-        "de": "ruhen",
-        "en": "to rest",
-        "he": "לנוח",
-        "ru": "отдыхать",
-        "uk": "відпочивати"
-      },
-      "id": "ULR-05553-1",
-      "pos": "root"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "√nwḫ",
-      "source": "huehnergard"
-    }
-  ]
+  "mergedInto": "ULR-00231",
+  "note": "the same verb as /n-ḫ/, with the root written differently"
 }

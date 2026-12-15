@@ -1,40 +1,5 @@
 {
   "id": "ULR-05494",
-  "language": "ugaritic",
-  "lemma": "ḫyl",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "LUPT",
-      "gloss": {
-        "de": "kreißen",
-        "en": "to writhe in labour",
-        "he": "לחול",
-        "ru": "корчиться в родах",
-        "uk": "корчитися в пологах"
-      },
-      "id": "ULR-05494-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ḫyl",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "review",
-      "evidence": "same spelling only",
-      "key": "54:12",
-      "label": "√ḫyl",
-      "page": "54",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00527",
+  "note": "the same verb as /ḫ-l/, with the root written differently"
 }

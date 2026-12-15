@@ -1,31 +1,5 @@
 {
   "id": "ULR-05495",
-  "language": "ugaritic",
-  "lemma": "ḫyṭ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ḫyṭ): verb 2; gloss: LUPT",
-      "gloss": {
-        "de": "erwachen",
-        "en": "to awake",
-        "he": "להתעורר",
-        "ru": "пробуждаться",
-        "uk": "прокидатися"
-      },
-      "id": "ULR-05495-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ḫyṭ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00547",
+  "note": "the same verb as /ḫ-ṭ/, with the root written differently"
 }

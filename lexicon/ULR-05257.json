@@ -1,40 +1,5 @@
 {
   "id": "ULR-05257",
-  "language": "ugaritic",
-  "lemma": "rpi",
-  "pos": "proper_name",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT rpi): proper_name 16, noun 2; gloss: LUPT",
-      "gender": [
-        "m"
-      ],
-      "gloss": {
-        "de": "die Rapiʾūma",
-        "en": "the Rephaim",
-        "he": "הרפאים",
-        "ru": "рапаиты",
-        "uk": "рапаїти"
-      },
-      "id": "ULR-05257-1",
-      "pos": "divine_name",
-      "uncertain": [
-        "pos"
-      ]
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "rpi",
-      "source": "lupt"
-    }
-  ],
-  "uncertain": [
-    "pos"
-  ]
+  "mergedInto": "ULR-03009",
+  "note": "the plural of rpủ"
 }

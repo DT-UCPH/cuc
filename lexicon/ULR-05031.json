@@ -1,39 +1,5 @@
 {
-  "homonym": "I",
   "id": "ULR-05031",
-  "language": "ugaritic",
-  "lemma": "dmm",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT dmm-I): verb 2; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "stillhalten",
-        "en": "to be still",
-        "he": "לדום",
-        "ru": "быть неподвижным",
-        "uk": "бути нерухомим"
-      },
-      "id": "ULR-05031-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "dmm-I",
-      "source": "lupt"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "dmm-II",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00086",
+  "note": "the same verb as /d-m/, with the root written differently"
 }

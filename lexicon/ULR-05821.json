@@ -1,31 +1,5 @@
 {
   "id": "ULR-05821",
-  "language": "ugaritic",
-  "lemma": "/p-ṭ-r/",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "the lemma is a verbal root; gloss: KWU, GlOS",
-      "gloss": {
-        "de": "lösen",
-        "en": "to release",
-        "he": "לפטור",
-        "ru": "освобождать",
-        "uk": "звільняти"
-      },
-      "id": "ULR-05821-1",
-      "pos": "root"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "2:|p-ṭ-r|#1",
-      "source": "glos"
-    }
-  ]
+  "mergedInto": "ULR-00023",
+  "note": "the same verb as *p-ṭ-r, with the root written differently"
 }

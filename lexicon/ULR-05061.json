@@ -1,31 +1,5 @@
 {
   "id": "ULR-05061",
-  "language": "ugaritic",
-  "lemma": "hdy",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT hdy): verb 2; gloss: LUPT",
-      "gloss": {
-        "de": "sich ritzen",
-        "en": "to gash oneself (in mourning)",
-        "he": "להתגודד",
-        "ru": "наносить себе порезы (в трауре)",
-        "uk": "завдавати собі порізів (у жалобі)"
-      },
-      "id": "ULR-05061-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "hdy",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00113",
+  "note": "the same verb as /h-d-y/, with the root written differently"
 }

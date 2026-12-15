@@ -1,31 +1,5 @@
 {
   "id": "ULR-05816",
-  "language": "ugaritic",
-  "lemma": "/n-k-m/",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "the lemma is a verbal root; gloss: GlOS",
-      "gloss": {
-        "de": "aufhäufen",
-        "en": "to store up",
-        "he": "לאגור",
-        "ru": "накапливать",
-        "uk": "накопичувати"
-      },
-      "id": "ULR-05816-1",
-      "pos": "root"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "2:|n-k-m|#1",
-      "source": "glos"
-    }
-  ]
+  "mergedInto": "ULR-02488",
+  "note": "the same verb as n-k-m, with the root written differently"
 }

@@ -1,31 +1,5 @@
 {
   "id": "ULR-05438",
-  "language": "ugaritic",
-  "lemma": "ʕnw",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ˁnw): verb 4; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "demütigen",
-        "en": "to humble",
-        "he": "לענות",
-        "ru": "смирять",
-        "uk": "упокорювати"
-      },
-      "id": "ULR-05438-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ˁnw",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00471",
+  "note": "the same verb as /ʕ-n-w/, with the root written differently"
 }

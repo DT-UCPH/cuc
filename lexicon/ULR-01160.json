@@ -56,11 +56,29 @@
       "source": "lupt"
     },
     {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "bˁdn",
+      "note": "a form with enclitic -n of bʕd",
+      "source": "lupt"
+    },
+    {
       "by": "link-books",
       "decided": "auto",
       "evidence": "1 KTU line in common with DULAT; same gloss",
       "key": "22:9",
       "label": "bʿd",
+      "page": "22",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; kwu 22:9 fits better",
+      "key": "22:10",
+      "label": "bʿdn",
       "page": "22",
       "source": "kwu"
     },

@@ -1,40 +1,5 @@
 {
   "id": "ULR-05448",
-  "language": "ugaritic",
-  "lemma": "ʕwp",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ˁwp): verb 1; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "fliegen",
-        "en": "to fly",
-        "he": "לעוף",
-        "ru": "летать",
-        "uk": "літати"
-      },
-      "id": "ULR-05448-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ˁwp",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "21:10",
-      "label": "√ʿwp",
-      "page": "21",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00477",
+  "note": "the same verb as /ʕ-p/, with the root written differently"
 }

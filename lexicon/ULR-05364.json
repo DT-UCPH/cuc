@@ -1,31 +1,5 @@
 {
   "id": "ULR-05364",
-  "language": "ugaritic",
-  "lemma": "ġḏḏ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ġḏḏ): verb 2; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "dahinschießen",
-        "en": "to dart",
-        "he": "לזנק",
-        "ru": "мчаться",
-        "uk": "мчати"
-      },
-      "id": "ULR-05364-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ġḏḏ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00375",
+  "note": "the same verb as /ġ-ḏ-y/, with the root written differently"
 }

@@ -1,31 +1,5 @@
 {
   "id": "ULR-05157",
-  "language": "ugaritic",
-  "lemma": "mṣḫ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT mṣḫ): verb 3; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "zu Boden reißen",
-        "en": "to drag down",
-        "he": "להפיל",
-        "ru": "валить наземь",
-        "uk": "валити додолу"
-      },
-      "id": "ULR-05157-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "mṣḫ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-05813",
+  "note": "the same verb as /m-ṣ-ḫ/, with the root written differently"
 }

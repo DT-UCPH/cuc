@@ -1,40 +1,5 @@
 {
   "id": "ULR-05509",
-  "language": "ugaritic",
-  "lemma": "ṣwq",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ṣwq): verb 1; gloss: Halayqa, LUPT",
-      "gloss": {
-        "de": "bedrängen",
-        "en": "to press hard",
-        "he": "להציק",
-        "ru": "теснить",
-        "uk": "тіснити"
-      },
-      "id": "ULR-05509-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ṣwq",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "115:13",
-      "label": "√ṣw/yq",
-      "page": "115",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00554",
+  "note": "the same verb as /ṣ-q/, with the root written differently"
 }

@@ -1,31 +1,5 @@
 {
   "id": "ULR-05489",
-  "language": "ugaritic",
-  "lemma": "ḫsp",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ḫsp): verb 1; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "welken",
-        "en": "to sink, wilt",
-        "he": "לנבול",
-        "ru": "опускаться, вянуть",
-        "uk": "опускатися, в'янути"
-      },
-      "id": "ULR-05489-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ḫsp",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00538",
+  "note": "the same verb as /ḫ-s-p/, with the root written differently"
 }

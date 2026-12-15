@@ -1,49 +1,5 @@
 {
   "id": "ULR-05530",
-  "language": "ugaritic",
-  "lemma": "ṯwb",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ṯwb): verb 27; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "zurückkehren",
-        "en": "to return",
-        "he": "לשוב",
-        "ru": "возвращаться",
-        "uk": "повертатися"
-      },
-      "id": "ULR-05530-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ṯwb",
-      "source": "lupt"
-    },
-    {
-      "by": "claude-preliminary",
-      "confidence": 1.0,
-      "decided": "review",
-      "evidence": "only candidate for this lemma",
-      "key": "ṯṯb",
-      "note": "LUPT lists ṯṯb as a form of the root ṯwb",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "136:7",
-      "label": "√ṯwb",
-      "page": "136",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00571",
+  "note": "the same verb as /ṯ-b/, with the root written differently"
 }

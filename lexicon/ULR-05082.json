@@ -1,43 +1,5 @@
 {
   "id": "ULR-05082",
-  "language": "ugaritic",
-  "lemma": "klatnm",
-  "pos": "noun",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT klatnm): noun 2; gloss: LUPT",
-      "gender": [
-        "f"
-      ],
-      "gloss": {
-        "de": "mit beiden (Händen)",
-        "en": "both (hands)",
-        "he": "בשתי ידיים",
-        "ru": "обеими (руками)",
-        "uk": "обома (руками)"
-      },
-      "id": "ULR-05082-1",
-      "pos": "noun"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "klatnm",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "57:4",
-      "label": "klatn-m",
-      "page": "57",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-01795",
+  "note": "a form with enclitics of klảt(n)"
 }

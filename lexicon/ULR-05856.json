@@ -1,31 +1,5 @@
 {
   "id": "ULR-05856",
-  "language": "ugaritic",
-  "lemma": "/ṣ-y-q/",
-  "pos": "verb",
-  "senses": [
-    {
-      "decided": "auto",
-      "gloss": {
-        "de": "greifen; stoßen, Druck ausüben",
-        "en": "to grasp; to push, exert pressure",
-        "he": "לאחוז; לדחוף, להפעיל לחץ",
-        "ru": "хватать; толкать, оказывать давление",
-        "uk": "хапати; штовхати, тиснути"
-      },
-      "id": "ULR-05856-1",
-      "pos": "root",
-      "stem": "G"
-    }
-  ],
-  "sources": [
-    {
-      "by": "codex-review",
-      "decided": "reviewed",
-      "key": "2:|ṣ́-w/y-ḳ|#1",
-      "note": "'to grasp; push, put pressure on' = the source-only /ṣ-y-q/ root; `/` in the target field is truncation",
-      "sense": "ULR-05856-1",
-      "source": "glos"
-    }
-  ]
+  "mergedInto": "ULR-00554",
+  "note": "the same verb as /ṣ-q/, with the root written differently"
 }

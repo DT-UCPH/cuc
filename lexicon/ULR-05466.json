@@ -1,43 +1,5 @@
 {
   "id": "ULR-05466",
-  "language": "ugaritic",
-  "lemma": "ḥmḥ",
-  "pos": "noun",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ḥmḥ): noun 1; gloss: LUPT",
-      "gender": [
-        "f"
-      ],
-      "gloss": {
-        "de": "Hitze, Empfängnis",
-        "en": "heat, conception",
-        "he": "ייחום",
-        "ru": "жар, зачатие",
-        "uk": "жар, зачаття"
-      },
-      "id": "ULR-05466-1",
-      "pos": "noun"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ḥmḥ",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "review",
-      "evidence": "same spelling only",
-      "key": "45:8",
-      "label": "ḥmḥ",
-      "page": "45",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-04384",
+  "note": "LUPT refers this form to ḥmḥmt"
 }

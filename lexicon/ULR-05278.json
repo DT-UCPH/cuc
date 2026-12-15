@@ -1,43 +1,5 @@
 {
   "id": "ULR-05278",
-  "language": "ugaritic",
-  "lemma": "sm",
-  "pos": "noun",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT sm): noun 1; gloss: KWU, LUPT",
-      "gender": [
-        "m"
-      ],
-      "gloss": {
-        "de": "Räucherwerk",
-        "en": "spices, incense",
-        "he": "סמים",
-        "ru": "пряности, благовония",
-        "uk": "прянощі, пахощі"
-      },
-      "id": "ULR-05278-1",
-      "pos": "noun"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "sm",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "110:9",
-      "label": "sm*",
-      "page": "110",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-03121",
+  "note": "the same word as smm"
 }

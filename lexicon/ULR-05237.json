@@ -1,31 +1,5 @@
 {
   "id": "ULR-05237",
-  "language": "ugaritic",
-  "lemma": "qyl",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT qyl): verb 31; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "niederfallen",
-        "en": "to fall down",
-        "he": "ליפול",
-        "ru": "падать",
-        "uk": "падати"
-      },
-      "id": "ULR-05237-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "qyl",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00266",
+  "note": "the same verb as /q-l/, with the root written differently"
 }

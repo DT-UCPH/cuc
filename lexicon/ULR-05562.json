@@ -1,49 +1,5 @@
 {
   "id": "ULR-05562",
-  "language": "ugaritic",
-  "lemma": "/y-p-ṯ/",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "the lemma is a verbal root; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "spucken",
-        "en": "to spit, insult",
-        "he": "לירוק",
-        "ru": "плевать, оскорблять",
-        "uk": "плювати, ображати"
-      },
-      "id": "ULR-05562-1",
-      "pos": "root"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "√ypṯ",
-      "source": "huehnergard"
-    },
-    {
-      "by": "claude-preliminary",
-      "confidence": 1.0,
-      "decided": "review",
-      "evidence": "only candidate for this lemma",
-      "key": "wpṯm",
-      "note": "LUPT lists wpṯm as a D infinitive of the root ypṯ",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "review",
-      "evidence": "a headword of LUPT or Huehnergard only",
-      "key": "136:13",
-      "label": "wpṯ-m",
-      "page": "136",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00325",
+  "note": "the same verb as /w-p-ṯ/, with the root written differently"
 }

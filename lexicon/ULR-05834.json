@@ -1,32 +1,5 @@
 {
-  "homonym": "B",
   "id": "ULR-05834",
-  "language": "ugaritic",
-  "lemma": "/t-w-r/",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "the lemma is a verbal root; gloss: KWU, Halayqa, GlOS",
-      "gloss": {
-        "de": "umherziehen",
-        "en": "to roam",
-        "he": "לתור",
-        "ru": "бродить",
-        "uk": "блукати"
-      },
-      "id": "ULR-05834-1",
-      "pos": "root"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "2:|t-w-r|#2",
-      "source": "glos"
-    }
-  ]
+  "mergedInto": "ULR-00322",
+  "note": "the same verb as /t-r/, with the root written differently"
 }

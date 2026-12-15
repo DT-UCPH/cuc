@@ -1,31 +1,5 @@
 {
   "id": "ULR-05564",
-  "language": "ugaritic",
-  "lemma": "/y-s-r/",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "the lemma is a verbal root; gloss: KWU, Halayqa",
-      "gloss": {
-        "de": "unterweisen",
-        "en": "to instruct",
-        "he": "לייסר",
-        "ru": "наставлять",
-        "uk": "наставляти"
-      },
-      "id": "ULR-05564-1",
-      "pos": "root"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "√ysr",
-      "source": "huehnergard"
-    }
-  ]
+  "mergedInto": "ULR-00327",
+  "note": "the same verb as /w-s-r/, with the root written differently"
 }

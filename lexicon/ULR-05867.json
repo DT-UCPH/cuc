@@ -1,34 +1,5 @@
 {
   "id": "ULR-05867",
-  "language": "ugaritic",
-  "lemma": "=kn",
-  "pos": "morpheme",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "GlOS",
-      "gender": [
-        "f"
-      ],
-      "gloss": {
-        "de": "euer (fem.)",
-        "en": "your (fem. plural)",
-        "he": "שלכן",
-        "ru": "ваш (жен. мн.)",
-        "uk": "ваш (жін. мн.)"
-      },
-      "id": "ULR-05867-1",
-      "pos": "morpheme"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "1:|k| (1)#10",
-      "source": "glos"
-    }
-  ]
+  "mergedInto": "ULR-00035",
+  "note": "the same word as -kn"
 }

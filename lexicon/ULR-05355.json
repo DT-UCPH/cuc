@@ -1,40 +1,5 @@
 {
   "id": "ULR-05355",
-  "language": "ugaritic",
-  "lemma": "zġw",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT zġw): verb 3; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "bellen, muhen",
-        "en": "to bark, low",
-        "he": "לנבוח, לגעות",
-        "ru": "лаять, мычать",
-        "uk": "гавкати, мукати"
-      },
-      "id": "ULR-05355-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "zġw",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "144:2",
-      "label": "√zġw",
-      "page": "144",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00364",
+  "note": "the same verb as /z-ġ(-y)/, with the root written differently"
 }

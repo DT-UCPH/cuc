@@ -1,40 +1,5 @@
 {
   "id": "ULR-05193",
-  "language": "ugaritic",
-  "lemma": "nwʕ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT nwˁ): verb 1; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "rütteln",
-        "en": "to shake",
-        "he": "לנוע",
-        "ru": "трясти",
-        "uk": "трясти"
-      },
-      "id": "ULR-05193-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "nwˁ",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "92:9",
-      "label": "√nwʿ",
-      "page": "92",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00324",
+  "note": "the same verb as /t-ʕ/ in KTU 1.6 VI 16; LUPT and KWU derive it from the root nwʕ"
 }

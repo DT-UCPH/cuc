@@ -1,40 +1,5 @@
 {
   "id": "ULR-05239",
-  "language": "ugaritic",
-  "lemma": "qḥ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT qḥ): verb 2; gloss: LUPT",
-      "gloss": {
-        "de": "nimm!",
-        "en": "take!",
-        "he": "קח!",
-        "ru": "возьми!",
-        "uk": "візьми!"
-      },
-      "id": "ULR-05239-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "qḥ",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "review",
-      "evidence": "same spelling only",
-      "key": "99:10",
-      "label": "qḥ",
-      "page": "99",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00144",
+  "note": "LUPT refers this form to /l-q-ḥ/"
 }

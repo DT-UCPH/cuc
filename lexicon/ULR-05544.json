@@ -1,31 +1,5 @@
 {
   "id": "ULR-05544",
-  "language": "ugaritic",
-  "lemma": "/d-ʔ-w/",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "the lemma is a verbal root; gloss: KWU",
-      "gloss": {
-        "de": "fliegen",
-        "en": "to fly",
-        "he": "לדאות",
-        "ru": "летать",
-        "uk": "літати"
-      },
-      "id": "ULR-05544-1",
-      "pos": "root"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "√dʾw",
-      "source": "huehnergard"
-    }
-  ]
+  "mergedInto": "ULR-00096",
+  "note": "the same verb as /d-ʔ-y/, with the root written differently"
 }

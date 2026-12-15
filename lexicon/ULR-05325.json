@@ -1,40 +1,5 @@
 {
   "id": "ULR-05325",
-  "language": "ugaritic",
-  "lemma": "ynpʕ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ynpˁ): verb 1; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "sich erheben",
-        "en": "to rise",
-        "he": "להופיע",
-        "ru": "подниматься",
-        "uk": "підноситися"
-      },
-      "id": "ULR-05325-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ynpˁ",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "review",
-      "evidence": "same gloss",
-      "key": "140:5",
-      "label": "ynpʿ",
-      "page": "140",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00342",
+  "note": "LUPT refers this form to /y-p-ʕ/"
 }

@@ -1,31 +1,5 @@
 {
   "id": "ULR-05826",
-  "language": "ugaritic",
-  "lemma": "/r-q-q/",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "the lemma is a verbal root; gloss: GlOS",
-      "gloss": {
-        "de": "dünn sein",
-        "en": "to be thin",
-        "he": "לדקק",
-        "ru": "быть тонким",
-        "uk": "бути тонким"
-      },
-      "id": "ULR-05826-1",
-      "pos": "root"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "2:|r-ḳ-ḳ| (1)#1",
-      "source": "glos"
-    }
-  ]
+  "mergedInto": "ULR-00012",
+  "note": "the same verb as */r-q-q/, with the root written differently"
 }

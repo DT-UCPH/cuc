@@ -1,48 +1,5 @@
 {
-  "homonym": "I",
   "id": "ULR-05541",
-  "language": "ugaritic",
-  "lemma": "/b-y-n/",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "the lemma is a verbal root; gloss: KWU, Halayqa",
-      "gloss": {
-        "de": "verstehen",
-        "en": "to understand",
-        "he": "להבין",
-        "ru": "понимать",
-        "uk": "розуміти"
-      },
-      "id": "ULR-05541-1",
-      "pos": "root"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "√byn-I",
-      "source": "huehnergard"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "√byn-II",
-      "source": "huehnergard"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "28:1",
-      "label": "√byn",
-      "page": "28",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00055",
+  "note": "the same verb as /b-n/, with the root written differently"
 }

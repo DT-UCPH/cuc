@@ -1,38 +1,5 @@
 {
   "id": "ULR-05548",
-  "language": "ugaritic",
-  "lemma": "/l-y-n/",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "the lemma is a verbal root; gloss: KWU, Halayqa, GlOS",
-      "gloss": {
-        "de": "übernachten",
-        "en": "to spend the night",
-        "he": "ללון",
-        "ru": "ночевать",
-        "uk": "ночувати"
-      },
-      "id": "ULR-05548-1",
-      "pos": "root"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "2:|l-y-l(-y)|#1",
-      "source": "glos"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "√lyn",
-      "source": "huehnergard"
-    }
-  ]
+  "mergedInto": "ULR-00143",
+  "note": "the same verb as /l-n/, with the root written differently"
 }

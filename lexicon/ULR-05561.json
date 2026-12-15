@@ -1,37 +1,5 @@
 {
   "id": "ULR-05561",
-  "language": "ugaritic",
-  "lemma": "/w-ḥ-l/",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "the lemma is a verbal root; gloss: no dictionary entry; read from the form",
-      "gloss": {
-        "de": "warten",
-        "en": "to wait",
-        "he": "לייחל",
-        "ru": "ждать",
-        "uk": "чекати"
-      },
-      "id": "ULR-05561-1",
-      "pos": "root",
-      "uncertain": [
-        "gloss"
-      ]
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 3.0,
-      "decided": "auto",
-      "evidence": "scored 3.00 vs 1.00",
-      "key": "√wḥl",
-      "source": "huehnergard"
-    }
-  ],
-  "variants": [
-    "ULR-00360"
-  ]
+  "mergedInto": "ULR-00360",
+  "note": "the same verb as /y/w-ḥ-l/, with the root written differently"
 }

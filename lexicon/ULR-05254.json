@@ -1,48 +1,5 @@
 {
-  "homonym": "I",
   "id": "ULR-05254",
-  "language": "ugaritic",
-  "lemma": "rmm",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT rmm-II): verb 32; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "hoch sein",
-        "en": "to be high",
-        "he": "לרום",
-        "ru": "быть высоким",
-        "uk": "бути високим"
-      },
-      "id": "ULR-05254-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "rmm-I",
-      "source": "lupt"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "rmm-II",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "review",
-      "evidence": "same gloss",
-      "key": "107:6",
-      "label": "rmm",
-      "page": "107",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00289",
+  "note": "the same verb as /r-m/, with the root written differently"
 }

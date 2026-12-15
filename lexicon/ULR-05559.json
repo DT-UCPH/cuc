@@ -1,37 +1,5 @@
 {
   "id": "ULR-05559",
-  "language": "ugaritic",
-  "lemma": "/r-š-š/",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "the lemma is a verbal root; gloss: no dictionary entry; read from the form",
-      "gloss": {
-        "de": "zerschlagen sein",
-        "en": "to be crushed",
-        "he": "להתרוצץ",
-        "ru": "быть разбитым",
-        "uk": "бути розбитим"
-      },
-      "id": "ULR-05559-1",
-      "pos": "root",
-      "uncertain": [
-        "gloss"
-      ]
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 3.0,
-      "decided": "auto",
-      "evidence": "scored 3.00 vs 1.00",
-      "key": "√ršš",
-      "source": "huehnergard"
-    }
-  ],
-  "variants": [
-    "ULR-00298"
-  ]
+  "mergedInto": "ULR-00298",
+  "note": "the same verb as /r-š(-š)/, with the root written differently"
 }

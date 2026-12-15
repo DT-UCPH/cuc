@@ -1,38 +1,5 @@
 {
   "id": "ULR-05575",
-  "language": "ugaritic",
-  "lemma": "/ṣ-y-ḥ/",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "the lemma is a verbal root; gloss: GlOS",
-      "gloss": {
-        "de": "rufen",
-        "en": "to shout, call",
-        "he": "לצווח",
-        "ru": "кричать, звать",
-        "uk": "кричати, кликати"
-      },
-      "id": "ULR-05575-1",
-      "pos": "root"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "2:|ṣ-w/y-ħ|#1",
-      "source": "glos"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "√ṣyḥ",
-      "source": "huehnergard"
-    }
-  ]
+  "mergedInto": "ULR-00560",
+  "note": "the same verb as /ṣ-ḥ/, with the root written differently"
 }

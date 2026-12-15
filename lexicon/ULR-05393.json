@@ -1,31 +1,5 @@
 {
   "id": "ULR-05393",
-  "language": "ugaritic",
-  "lemma": "šrw",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT šrw): verb 3; gloss: LUPT",
-      "gloss": {
-        "de": "loslassen, schleudern",
-        "en": "to let loose, hurl",
-        "he": "לשחרר",
-        "ru": "отпускать, метать",
-        "uk": "відпускати, метати"
-      },
-      "id": "ULR-05393-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "šrw",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00411",
+  "note": "the same verb as /š-r-y/w/, with the root written differently"
 }

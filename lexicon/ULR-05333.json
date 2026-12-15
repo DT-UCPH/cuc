@@ -1,31 +1,5 @@
 {
   "id": "ULR-05333",
-  "language": "ugaritic",
-  "lemma": "ysr",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ysr): verb 2; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "unterweisen",
-        "en": "to instruct",
-        "he": "לייסר",
-        "ru": "наставлять",
-        "uk": "наставляти"
-      },
-      "id": "ULR-05333-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ysr",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00327",
+  "note": "the same verb as /w-s-r/, with the root written differently"
 }

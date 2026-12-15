@@ -45,6 +45,24 @@
       "evidence": "states smm",
       "key": "2:|s-m-m|#1",
       "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "sm",
+      "note": "the same word as smm",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "110:9",
+      "label": "sm*",
+      "page": "110",
+      "source": "kwu"
     }
   ]
 }

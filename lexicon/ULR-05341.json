@@ -1,43 +1,5 @@
 {
   "id": "ULR-05341",
-  "language": "ugaritic",
-  "lemma": "yšlḥ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "LUPT lists yšlḥ as a Š form of the root lḥḥ",
-      "gloss": {
-        "de": "ungeklärtes Wort",
-        "en": "unexplained word",
-        "he": "מילה לא מבוארת",
-        "ru": "неясное слово",
-        "uk": "незрозуміле слово"
-      },
-      "id": "ULR-05341-1",
-      "pos": "verb",
-      "uncertain": [
-        "gloss"
-      ]
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "yšlḥ",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "review",
-      "evidence": "same spelling only",
-      "key": "142:10",
-      "label": "yšlḥ",
-      "page": "142",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00152",
+  "note": "LUPT refers this form to /l-ḥ(-ḥ)/"
 }

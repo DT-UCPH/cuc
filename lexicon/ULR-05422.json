@@ -1,40 +1,5 @@
 {
   "id": "ULR-05422",
-  "language": "ugaritic",
-  "lemma": "ʔwr",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "LUPT",
-      "gloss": {
-        "de": "leuchten",
-        "en": "to be bright, shine",
-        "he": "להאיר",
-        "ru": "быть светлым, сиять",
-        "uk": "бути світлим, сяяти"
-      },
-      "id": "ULR-05422-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ˀwr",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "2:13",
-      "label": "√ʾwr",
-      "page": "2",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00441",
+  "note": "the same verb as /ʔ-r/, with the root written differently"
 }

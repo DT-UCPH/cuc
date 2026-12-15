@@ -1,31 +1,5 @@
 {
   "id": "ULR-05148",
-  "language": "ugaritic",
-  "lemma": "mġy",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT mġy): verb 38; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "ankommen",
-        "en": "to arrive",
-        "he": "להגיע",
-        "ru": "прибывать",
-        "uk": "прибувати"
-      },
-      "id": "ULR-05148-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "mġy",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00177",
+  "note": "the same verb as /m-ġ-y/, with the root written differently"
 }

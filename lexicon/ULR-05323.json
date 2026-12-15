@@ -1,40 +1,5 @@
 {
   "id": "ULR-05323",
-  "language": "ugaritic",
-  "lemma": "ylm",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ylm): verb 2; gloss: LUPT",
-      "gloss": {
-        "de": "schlagen",
-        "en": "to strike",
-        "he": "להלום",
-        "ru": "бить",
-        "uk": "бити"
-      },
-      "id": "ULR-05323-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ylm",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "review",
-      "evidence": "same spelling only",
-      "key": "139:11",
-      "label": "ylm",
-      "page": "139",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00116",
+  "note": "LUPT refers this form to /h-l-m/"
 }

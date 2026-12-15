@@ -1,31 +1,5 @@
 {
   "id": "ULR-05221",
-  "language": "ugaritic",
-  "lemma": "pwq",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT pwq): verb 17; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "erlangen",
-        "en": "to obtain",
-        "he": "להשיג",
-        "ru": "обретать",
-        "uk": "здобувати"
-      },
-      "id": "ULR-05221-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "pwq",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00249",
+  "note": "the same verb as /p-q/, with the root written differently"
 }

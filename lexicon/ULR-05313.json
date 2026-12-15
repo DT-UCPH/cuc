@@ -1,34 +1,5 @@
 {
   "id": "ULR-05313",
-  "language": "ugaritic",
-  "lemma": "umht",
-  "pos": "noun",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT umht): noun 3; gloss: Halayqa, LUPT",
-      "gender": [
-        "f"
-      ],
-      "gloss": {
-        "de": "Sippen",
-        "en": "families",
-        "he": "משפחות",
-        "ru": "роды, семьи",
-        "uk": "роди, родини"
-      },
-      "id": "ULR-05313-1",
-      "pos": "noun"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "umht",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-03436",
+  "note": "LUPT refers this form to ủm"
 }

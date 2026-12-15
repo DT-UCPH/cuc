@@ -1,49 +1,5 @@
 {
   "id": "ULR-05150",
-  "language": "ugaritic",
-  "lemma": "mštʕltm",
-  "pos": "noun",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "LUPT: a Št participle, feminine dual",
-      "gender": [
-        "f"
-      ],
-      "gloss": {
-        "de": "Dirnen",
-        "en": "loose women",
-        "he": "זונות",
-        "ru": "распутницы",
-        "uk": "розпусниці"
-      },
-      "id": "ULR-05150-1",
-      "pos": "noun",
-      "uncertain": [
-        "pos"
-      ]
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "mštˁltm",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "81:8",
-      "label": "mštʿltm",
-      "page": "81",
-      "source": "kwu"
-    }
-  ],
-  "uncertain": [
-    "pos"
-  ]
+  "mergedInto": "ULR-02376",
+  "note": "the dual of mštʕlt"
 }

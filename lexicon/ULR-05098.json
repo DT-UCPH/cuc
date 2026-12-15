@@ -1,43 +1,5 @@
 {
   "id": "ULR-05098",
-  "language": "ugaritic",
-  "lemma": "lkt",
-  "pos": "noun",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "LUPT",
-      "gender": [
-        "f"
-      ],
-      "gloss": {
-        "de": "Gehen",
-        "en": "going, walk",
-        "he": "הליכה",
-        "ru": "ходьба",
-        "uk": "ходіння"
-      },
-      "id": "ULR-05098-1",
-      "pos": "noun"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "lkt",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "65:4",
-      "label": "lkt",
-      "page": "65",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00115",
+  "note": "the infinitive of /h-l-k/"
 }

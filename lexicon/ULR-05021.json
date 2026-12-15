@@ -1,40 +1,5 @@
 {
   "id": "ULR-05021",
-  "language": "ugaritic",
-  "lemma": "byt",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "LUPT",
-      "gloss": {
-        "de": "übernachten",
-        "en": "to spend the night",
-        "he": "ללון",
-        "ru": "ночевать",
-        "uk": "ночувати"
-      },
-      "id": "ULR-05021-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "byt",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "28:2",
-      "label": "√byt",
-      "page": "28",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00064",
+  "note": "the same verb as /b-t/, with the root written differently"
 }

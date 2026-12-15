@@ -44,9 +44,18 @@
       "source": "glos"
     },
     {
-      "by": "link-books",
+      "by": "claude-preliminary",
+      "confidence": 1.0,
       "decided": "review",
-      "evidence": "spelled /ġ-ḏ-y/ in DULAT; 2 KTU lines in common with DULAT",
+      "evidence": "only candidate for this lemma",
+      "key": "ġḏḏ",
+      "note": "the same verb as /ġ-ḏ-y/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
       "key": "37:8",
       "label": "√ġḏḏ",
       "page": "37",

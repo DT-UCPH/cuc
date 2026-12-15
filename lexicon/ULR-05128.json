@@ -1,40 +1,5 @@
 {
   "id": "ULR-05128",
-  "language": "ugaritic",
-  "lemma": "mqḥm",
-  "pos": "noun",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "LUPT",
-      "gloss": {
-        "de": "Zange",
-        "en": "tongs",
-        "he": "מלקחיים",
-        "ru": "щипцы",
-        "uk": "щипці"
-      },
-      "id": "ULR-05128-1",
-      "pos": "noun"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "mqḥm",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "76:4",
-      "label": "mqḥm",
-      "page": "76",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-02247",
+  "note": "the dual of mqḥ"
 }

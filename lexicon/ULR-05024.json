@@ -1,40 +1,5 @@
 {
   "id": "ULR-05024",
-  "language": "ugaritic",
-  "lemma": "bʕdn",
-  "pos": "functor",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT bˁdn): functor 3; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "hinten",
-        "en": "behind",
-        "he": "מאחור",
-        "ru": "позади",
-        "uk": "позаду"
-      },
-      "id": "ULR-05024-1",
-      "pos": "adverb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "bˁdn",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "22:10",
-      "label": "bʿdn",
-      "page": "22",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-01160",
+  "note": "a form with enclitic -n of bʕd"
 }

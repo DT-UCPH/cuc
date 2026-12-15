@@ -1,37 +1,5 @@
 {
   "id": "ULR-05058",
-  "language": "ugaritic",
-  "lemma": "hbr",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT hbr): verb 13, noun 1; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "sich verneigen",
-        "en": "to bow",
-        "he": "להשתחוות",
-        "ru": "кланяться",
-        "uk": "кланятися"
-      },
-      "id": "ULR-05058-1",
-      "pos": "verb",
-      "uncertain": [
-        "pos"
-      ]
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "hbr",
-      "source": "lupt"
-    }
-  ],
-  "uncertain": [
-    "pos"
-  ]
+  "mergedInto": "ULR-00111",
+  "note": "the same verb as /h-b-r/, with the root written differently"
 }

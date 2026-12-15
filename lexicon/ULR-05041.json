@@ -1,40 +1,5 @@
 {
   "id": "ULR-05041",
-  "language": "ugaritic",
-  "lemma": "dyn",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT dyn): verb 4; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "richten",
-        "en": "to judge",
-        "he": "לדון",
-        "ru": "судить",
-        "uk": "судити"
-      },
-      "id": "ULR-05041-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "dyn",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "32:7",
-      "label": "√dyn",
-      "page": "32",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00088",
+  "note": "the same verb as /d-n/, with the root written differently"
 }
