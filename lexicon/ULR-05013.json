@@ -1,31 +1,5 @@
 {
   "id": "ULR-05013",
-  "language": "ugaritic",
-  "lemma": "brd",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT brd): verb 1; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "(Fleisch) zerteilen",
-        "en": "to cut up (meat)",
-        "he": "לנתח",
-        "ru": "разделывать (мясо)",
-        "uk": "розбирати (м'ясо)"
-      },
-      "id": "ULR-05013-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "brd",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00060",
+  "note": "the same verb as /b-r-d/; KWU 26:6 describes it"
 }

@@ -1,31 +1,5 @@
 {
   "id": "ULR-05139",
-  "language": "ugaritic",
-  "lemma": "mrḫ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT mrḫ): verb 1; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "bestrichen sein",
-        "en": "to be smeared",
-        "he": "להימרח",
-        "ru": "быть намазанным",
-        "uk": "бути намащеним"
-      },
-      "id": "ULR-05139-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "mrḫ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00168",
+  "note": "the same verb as /m-r-ḫ/; KWU 77:13 describes it"
 }

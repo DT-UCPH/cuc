@@ -1,46 +1,5 @@
 {
-  "homonym": "I",
   "id": "ULR-05036",
-  "language": "ugaritic",
-  "lemma": "drʕ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT drˁ-I): verb 2; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "säen",
-        "en": "to sow",
-        "he": "לזרוע",
-        "ru": "сеять",
-        "uk": "сіяти"
-      },
-      "id": "ULR-05036-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 3.0,
-      "decided": "auto",
-      "evidence": "scored 3.00 vs 1.00",
-      "key": "drʿ",
-      "source": "huehnergard"
-    },
-    {
-      "confidence": 3.0,
-      "decided": "auto",
-      "evidence": "scored 3.00 vs 1.00",
-      "key": "drˁ-I",
-      "source": "lupt"
-    },
-    {
-      "confidence": 3.0,
-      "decided": "auto",
-      "evidence": "scored 3.00 vs 1.00",
-      "key": "drˁ-II",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00094",
+  "note": "the same verb as /d-r-ʕ/; KWU 31:9 describes it"
 }

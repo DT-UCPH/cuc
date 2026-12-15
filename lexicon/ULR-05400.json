@@ -1,31 +1,5 @@
 {
   "id": "ULR-05400",
-  "language": "ugaritic",
-  "lemma": "šʔl",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT šˀl): verb 1; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "fragen",
-        "en": "to ask",
-        "he": "לשאול",
-        "ru": "спрашивать",
-        "uk": "питати"
-      },
-      "id": "ULR-05400-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "šˀl",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00421",
+  "note": "the same verb as /š-ʔ-l/; KWU 116:3 describes it"
 }

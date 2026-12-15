@@ -1,31 +1,5 @@
 {
   "id": "ULR-05050",
-  "language": "ugaritic",
-  "lemma": "gly",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT gly): verb 8; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "losgehen",
-        "en": "to set out",
-        "he": "לגלות, ללכת",
-        "ru": "отправляться",
-        "uk": "вирушати"
-      },
-      "id": "ULR-05050-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "gly",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00100",
+  "note": "the same verb as /g-l-y/; KWU 35:1 describes it"
 }

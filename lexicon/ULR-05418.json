@@ -1,31 +1,5 @@
 {
   "id": "ULR-05418",
-  "language": "ugaritic",
-  "lemma": "ʔrš",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ˀrš): verb 6; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "wünschen",
-        "en": "to desire, request",
-        "he": "לבקש",
-        "ru": "желать, просить",
-        "uk": "бажати, просити"
-      },
-      "id": "ULR-05418-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ˀrš",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00440",
+  "note": "the same verb as /ʔ-r-š/; KWU 2:5 describes it"
 }

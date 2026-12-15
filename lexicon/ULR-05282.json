@@ -1,31 +1,5 @@
 {
   "id": "ULR-05282",
-  "language": "ugaritic",
-  "lemma": "spʔ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT spˀ): verb 7; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "füttern",
-        "en": "to feed",
-        "he": "להאכיל",
-        "ru": "кормить",
-        "uk": "годувати"
-      },
-      "id": "ULR-05282-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "spˀ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00311",
+  "note": "the same verb as /s-p-ʔ/; KWU 110:13 describes it"
 }

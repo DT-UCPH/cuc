@@ -1,39 +1,5 @@
 {
-  "homonym": "I",
   "id": "ULR-05106",
-  "language": "ugaritic",
-  "lemma": "lʔw",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT lˀw-I): verb 3; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "schwach sein",
-        "en": "to be weak",
-        "he": "להיחלש",
-        "ru": "быть бессильным",
-        "uk": "бути безсилим"
-      },
-      "id": "ULR-05106-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "lˀw-I",
-      "source": "lupt"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "lˀw-II",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00151",
+  "note": "the same verb as /l-ʔ-y/w/ (II); KWU 63:1 describes it"
 }

@@ -1,31 +1,5 @@
 {
   "id": "ULR-05461",
-  "language": "ugaritic",
-  "lemma": "ḥbq",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ḥbq): verb 4; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "umarmen",
-        "en": "to embrace",
-        "he": "לחבק",
-        "ru": "обнимать",
-        "uk": "обіймати"
-      },
-      "id": "ULR-05461-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ḥbq",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00499",
+  "note": "the same verb as /ḥ-b-q/; KWU 43:9 describes it"
 }

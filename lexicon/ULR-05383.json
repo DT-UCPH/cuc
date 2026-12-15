@@ -1,31 +1,5 @@
 {
   "id": "ULR-05383",
-  "language": "ugaritic",
-  "lemma": "šnʔ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT šnˀ): verb 1; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "hassen",
-        "en": "to hate",
-        "he": "לשנוא",
-        "ru": "ненавидеть",
-        "uk": "ненавидіти"
-      },
-      "id": "ULR-05383-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "šnˀ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00400",
+  "note": "the same verb as /š-n-ʔ/; KWU 121:4 describes it"
 }

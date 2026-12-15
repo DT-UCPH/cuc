@@ -1,31 +1,5 @@
 {
   "id": "ULR-05420",
-  "language": "ugaritic",
-  "lemma": "ʔtw",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ˀtw): verb 6; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "kommen",
-        "en": "to come",
-        "he": "לבוא",
-        "ru": "приходить",
-        "uk": "приходити"
-      },
-      "id": "ULR-05420-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ˀtw",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00444",
+  "note": "the same verb as /ʔ-t-w/; KWU 2:9 describes it"
 }

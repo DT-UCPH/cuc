@@ -1,31 +1,5 @@
 {
   "id": "ULR-05093",
-  "language": "ugaritic",
-  "lemma": "kšd",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT kšd): verb 1; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "anziehen, hinstreben",
-        "en": "to attract, approach",
-        "he": "להשיג",
-        "ru": "привлекать, стремиться",
-        "uk": "вабити, прямувати"
-      },
-      "id": "ULR-05093-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "kšd",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00138",
+  "note": "the same verb as /k-š-d/; KWU 60:12 describes it"
 }

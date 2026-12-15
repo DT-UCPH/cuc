@@ -1,31 +1,5 @@
 {
   "id": "ULR-05053",
-  "language": "ugaritic",
-  "lemma": "gry",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT gry): verb 2; gloss: Halayqa, LUPT",
-      "gloss": {
-        "de": "angreifen",
-        "en": "to attack",
-        "he": "להתגרות",
-        "ru": "нападать",
-        "uk": "нападати"
-      },
-      "id": "ULR-05053-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "gry",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00104",
+  "note": "the same verb as /g-r(-y)/; KWU 36:11 describes it"
 }

@@ -1,31 +1,5 @@
 {
   "id": "ULR-05501",
-  "language": "ugaritic",
-  "lemma": "ṣhl",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ṣhl): verb 1; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "glänzen",
-        "en": "to shine",
-        "he": "לזהור",
-        "ru": "сиять",
-        "uk": "сяяти"
-      },
-      "id": "ULR-05501-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ṣhl",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00549",
+  "note": "the same verb as /ṣ-h-l/; KWU 113:6 describes it"
 }

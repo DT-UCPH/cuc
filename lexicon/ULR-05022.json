@@ -1,31 +1,5 @@
 {
   "id": "ULR-05022",
-  "language": "ugaritic",
-  "lemma": "bġy",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT bġy): verb 3; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "offenbaren",
-        "en": "to reveal",
-        "he": "לגלות",
-        "ru": "открывать",
-        "uk": "відкривати"
-      },
-      "id": "ULR-05022-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "bġy",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00065",
+  "note": "the same verb as /b-ġ-y/; KWU 23:10 describes it"
 }

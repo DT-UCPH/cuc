@@ -1,31 +1,5 @@
 {
   "id": "ULR-05233",
-  "language": "ugaritic",
-  "lemma": "qrʔ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT qrˀ): verb 5; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "rufen",
-        "en": "to call",
-        "he": "לקרוא",
-        "ru": "звать",
-        "uk": "кликати"
-      },
-      "id": "ULR-05233-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "qrˀ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00274",
+  "note": "the same verb as /q-r-ʔ/; KWU 100:12 describes it"
 }

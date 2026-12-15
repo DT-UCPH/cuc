@@ -1,31 +1,5 @@
 {
   "id": "ULR-05234",
-  "language": "ugaritic",
-  "lemma": "qrṣ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT qrṣ): verb 1; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "(Ton) abkneifen",
-        "en": "to nip off (clay)",
-        "he": "לקרוץ",
-        "ru": "отщипывать (глину)",
-        "uk": "відщипувати (глину)"
-      },
-      "id": "ULR-05234-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "qrṣ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00275",
+  "note": "the same verb as /q-r-ṣ/; KWU 101:4 describes it"
 }

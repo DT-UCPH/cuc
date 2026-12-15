@@ -1,31 +1,5 @@
 {
   "id": "ULR-05365",
-  "language": "ugaritic",
-  "lemma": "ġẓy",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ġẓy): verb 5; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "beschenken",
-        "en": "to present gifts",
-        "he": "להעניק",
-        "ru": "одаривать",
-        "uk": "обдаровувати"
-      },
-      "id": "ULR-05365-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ġẓy",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00376",
+  "note": "the same verb as /ġ-ẓ-y/; KWU 39:13 describes it"
 }

@@ -1,31 +1,5 @@
 {
   "id": "ULR-05525",
-  "language": "ugaritic",
-  "lemma": "ṯpd",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ṯpd): verb 3; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "(die Füße) setzen",
-        "en": "to set (the feet)",
-        "he": "להניח",
-        "ru": "ставить (ноги)",
-        "uk": "ставити (ноги)"
-      },
-      "id": "ULR-05525-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ṯpd",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00582",
+  "note": "the same verb as /ṯ-p-d/; KWU 135:2 describes it"
 }

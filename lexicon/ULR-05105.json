@@ -1,31 +1,5 @@
 {
   "id": "ULR-05105",
-  "language": "ugaritic",
-  "lemma": "lʔk",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT lˀk): verb 7; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "senden",
-        "en": "to send",
-        "he": "לשלוח",
-        "ru": "посылать",
-        "uk": "посилати"
-      },
-      "id": "ULR-05105-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "lˀk",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00149",
+  "note": "the same verb as /l-ʔ-k/; KWU 62:9 describes it"
 }

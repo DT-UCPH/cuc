@@ -1,39 +1,5 @@
 {
-  "homonym": "I",
   "id": "ULR-05533",
-  "language": "ugaritic",
-  "lemma": "ṯʔr",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ṯˀr-I): verb 3; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "rächen",
-        "en": "to avenge",
-        "he": "לנקום",
-        "ru": "мстить",
-        "uk": "мститися"
-      },
-      "id": "ULR-05533-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ṯˀr-I",
-      "source": "lupt"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ṯˀr-II",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00590",
+  "note": "the same verb as /ṯ-ʔ-r/; KWU 131:2 describes it"
 }

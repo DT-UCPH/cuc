@@ -1,31 +1,5 @@
 {
   "id": "ULR-05219",
-  "language": "ugaritic",
-  "lemma": "pty",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT pty): verb 1; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "verführen",
-        "en": "to entice",
-        "he": "לפתות",
-        "ru": "соблазнять",
-        "uk": "спокушати"
-      },
-      "id": "ULR-05219-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "pty",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00254",
+  "note": "the same verb as /p-t(-y)/; KWU 97:10 describes it"
 }

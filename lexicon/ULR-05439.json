@@ -1,39 +1,5 @@
 {
-  "homonym": "I",
   "id": "ULR-05439",
-  "language": "ugaritic",
-  "lemma": "ʕny",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ˁny-I): verb 107; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "antworten",
-        "en": "to answer",
-        "he": "לענות",
-        "ru": "отвечать",
-        "uk": "відповідати"
-      },
-      "id": "ULR-05439-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ˁny-I",
-      "source": "lupt"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ˁny-II",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00472",
+  "note": "the same verb as /ʕ-n-y/ (I); KWU 18:11 describes it"
 }

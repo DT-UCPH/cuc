@@ -1,31 +1,5 @@
 {
   "id": "ULR-05435",
-  "language": "ugaritic",
-  "lemma": "ʕlw",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ˁlw): verb 22; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "hinaufsteigen",
-        "en": "to go up",
-        "he": "לעלות",
-        "ru": "подниматься",
-        "uk": "підніматися"
-      },
-      "id": "ULR-05435-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ˁlw",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00464",
+  "note": "the same verb as /ʕ-l-y/; KWU 17:12 describes it"
 }

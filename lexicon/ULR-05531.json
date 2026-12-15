@@ -1,31 +1,5 @@
 {
   "id": "ULR-05531",
-  "language": "ugaritic",
-  "lemma": "ṯwy",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ṯwy): verb 2; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "bleiben, bewirten",
-        "en": "to stay, host",
-        "he": "לשהות",
-        "ru": "оставаться, принимать",
-        "uk": "залишатися, приймати"
-      },
-      "id": "ULR-05531-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ṯwy",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00589",
+  "note": "the same verb as /ṯ-w-y/; KWU 136:8 describes it"
 }

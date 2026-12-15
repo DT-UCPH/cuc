@@ -1,31 +1,5 @@
 {
   "id": "ULR-05039",
-  "language": "ugaritic",
-  "lemma": "dwy",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT dwy): verb 3; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "krank sein",
-        "en": "to be sick",
-        "he": "לדווה",
-        "ru": "болеть",
-        "uk": "хворіти"
-      },
-      "id": "ULR-05039-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "dwy",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00095",
+  "note": "the same verb as /d-w-y/; KWU 32:6 describes it"
 }

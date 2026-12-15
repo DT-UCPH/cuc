@@ -1,39 +1,5 @@
 {
-  "homonym": "I",
   "id": "ULR-05218",
-  "language": "ugaritic",
-  "lemma": "prš",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT prš-II): verb 1; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "sich ausbreiten",
-        "en": "to spread out",
-        "he": "לפרוש",
-        "ru": "распространяться",
-        "uk": "розходитися"
-      },
-      "id": "ULR-05218-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "prš-I",
-      "source": "lupt"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "prš-II",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00252",
+  "note": "the same verb as /p-r-š/; KWU 97:1 describes it"
 }

@@ -1,31 +1,5 @@
 {
   "id": "ULR-05579",
-  "language": "ugaritic",
-  "lemma": "ksʔ",
-  "pos": "noun",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "Huehnergard",
-      "gloss": {
-        "de": "Thron",
-        "en": "seat, throne",
-        "he": "כסא",
-        "ru": "сиденье, трон",
-        "uk": "сидіння, трон"
-      },
-      "id": "ULR-05579-1",
-      "pos": "noun"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ksʾ",
-      "source": "huehnergard"
-    }
-  ]
+  "mergedInto": "ULR-01901",
+  "note": "Huehnergard's notation for ks/śủ; KWU 60:3 describes it"
 }

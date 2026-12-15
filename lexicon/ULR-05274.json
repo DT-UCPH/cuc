@@ -1,31 +1,5 @@
 {
   "id": "ULR-05274",
-  "language": "ugaritic",
-  "lemma": "rḫp",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT rḫp): verb 5; gloss: Halayqa, LUPT",
-      "gloss": {
-        "de": "schweben",
-        "en": "to hover",
-        "he": "לרחף",
-        "ru": "парить",
-        "uk": "ширяти"
-      },
-      "id": "ULR-05274-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "rḫp",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00305",
+  "note": "the same verb as /r-ḫ-p/; Halayqa 286:5 describes it"
 }

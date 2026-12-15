@@ -1,31 +1,5 @@
 {
   "id": "ULR-05402",
-  "language": "ugaritic",
-  "lemma": "šḥy",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT šḥy): verb 1; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "sich niederbücken",
-        "en": "to bow down",
-        "he": "להשתחוות",
-        "ru": "кланяться",
-        "uk": "вклонятися"
-      },
-      "id": "ULR-05402-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "šḥy",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00424",
+  "note": "the same verb as /š-ḥ-y/; KWU 118:15 describes it"
 }

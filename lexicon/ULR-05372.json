@@ -1,48 +1,5 @@
 {
-  "homonym": "I",
   "id": "ULR-05372",
-  "language": "ugaritic",
-  "lemma": "šib",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT šib-I): verb 2, noun 1; gloss: KWU, LUPT",
-      "gender": [
-        "m"
-      ],
-      "gloss": {
-        "de": "Wasserschöpfen",
-        "en": "drawing water",
-        "he": "שאיבת מים",
-        "ru": "черпание воды",
-        "uk": "черпання води"
-      },
-      "id": "ULR-05372-1",
-      "pos": "verb",
-      "uncertain": [
-        "pos"
-      ]
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 3.0,
-      "decided": "auto",
-      "evidence": "scored 3.00 vs 1.00",
-      "key": "šib-I",
-      "source": "lupt"
-    },
-    {
-      "confidence": 3.0,
-      "decided": "auto",
-      "evidence": "scored 3.00 vs 1.00",
-      "key": "šib-II",
-      "source": "lupt"
-    }
-  ],
-  "uncertain": [
-    "pos"
-  ]
+  "mergedInto": "ULR-00420",
+  "note": "the same verb as /š-ʔ-b/; Halayqa 316:3 describes it"
 }

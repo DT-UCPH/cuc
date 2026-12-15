@@ -1,31 +1,5 @@
 {
   "id": "ULR-05405",
-  "language": "ugaritic",
-  "lemma": "ʔdm",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ˀdm): verb 4; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "rot sein",
-        "en": "to be red",
-        "he": "להאדים",
-        "ru": "быть красным",
-        "uk": "бути червоним"
-      },
-      "id": "ULR-05405-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ˀdm",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00428",
+  "note": "the same verb as /ʔ-d-m/; KWU 1:2 describes it"
 }

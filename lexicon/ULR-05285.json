@@ -1,31 +1,5 @@
 {
   "id": "ULR-05285",
-  "language": "ugaritic",
-  "lemma": "sʔd",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT sˀd): verb 3; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "bedienen",
-        "en": "to serve (food)",
-        "he": "לשרת",
-        "ru": "прислуживать",
-        "uk": "прислуговувати"
-      },
-      "id": "ULR-05285-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "sˀd",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00314",
+  "note": "the same verb as /s-ʔ-d/; KWU 109:1 describes it"
 }

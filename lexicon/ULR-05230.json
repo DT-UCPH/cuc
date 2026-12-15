@@ -1,31 +1,5 @@
 {
   "id": "ULR-05230",
-  "language": "ugaritic",
-  "lemma": "qny",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT qny): verb 9; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "erwerben, erschaffen",
-        "en": "to acquire, create",
-        "he": "לקנות",
-        "ru": "приобретать, творить",
-        "uk": "набувати, творити"
-      },
-      "id": "ULR-05230-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "qny",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00270",
+  "note": "the same verb as /q-n-y/; KWU 100:10 describes it"
 }

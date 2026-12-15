@@ -1,31 +1,5 @@
 {
   "id": "ULR-05379",
-  "language": "ugaritic",
-  "lemma": "šmḫ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT šmḫ): verb 13; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "sich freuen",
-        "en": "to rejoice",
-        "he": "לשמוח",
-        "ru": "радоваться",
-        "uk": "радіти"
-      },
-      "id": "ULR-05379-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "šmḫ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00396",
+  "note": "the same verb as /š-m-ḫ/; KWU 120:9 describes it"
 }

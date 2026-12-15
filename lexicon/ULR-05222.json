@@ -1,31 +1,5 @@
 {
   "id": "ULR-05222",
-  "language": "ugaritic",
-  "lemma": "pʕr",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT pˁr): verb 7; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "ausrufen",
-        "en": "to proclaim",
-        "he": "להכריז",
-        "ru": "провозглашать",
-        "uk": "проголошувати"
-      },
-      "id": "ULR-05222-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "pˁr",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00258",
+  "note": "the same verb as /p-ʕ-r/; KWU 94:4 describes it"
 }

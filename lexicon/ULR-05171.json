@@ -1,31 +1,5 @@
 {
   "id": "ULR-05171",
-  "language": "ugaritic",
-  "lemma": "ngḥ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ngḥ): verb 1; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "stoßen",
-        "en": "to gore",
-        "he": "לנגוח",
-        "ru": "бодать",
-        "uk": "бодати"
-      },
-      "id": "ULR-05171-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ngḥ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00199",
+  "note": "the same verb as /n-g-ḥ/; KWU 86:9 describes it"
 }

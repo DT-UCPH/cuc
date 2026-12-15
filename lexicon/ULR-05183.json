@@ -1,39 +1,5 @@
 {
-  "homonym": "I",
   "id": "ULR-05183",
-  "language": "ugaritic",
-  "lemma": "nsʕ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT nsˁ-I): verb 2; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "herausziehen",
-        "en": "to pull out",
-        "he": "לעקור",
-        "ru": "вырывать",
-        "uk": "висмикувати"
-      },
-      "id": "ULR-05183-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "nsˁ-I",
-      "source": "lupt"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "nsˁ-II",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00215",
+  "note": "the same verb as /n-s-ʕ/ (I); KWU 90:7 describes it"
 }

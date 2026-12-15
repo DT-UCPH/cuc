@@ -1,31 +1,5 @@
 {
   "id": "ULR-05353",
-  "language": "ugaritic",
-  "lemma": "zbr",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT zbr): verb 2; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "beschneiden",
-        "en": "to prune",
-        "he": "לזמור",
-        "ru": "подрезать",
-        "uk": "обрізати"
-      },
-      "id": "ULR-05353-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "zbr",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00361",
+  "note": "the same verb as /z-b-r/; KWU 143:12 describes it"
 }

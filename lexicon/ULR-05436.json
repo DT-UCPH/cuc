@@ -1,34 +1,5 @@
 {
   "id": "ULR-05436",
-  "language": "ugaritic",
-  "lemma": "ʕmt",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ˁmt): verb 1; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "schlagen",
-        "en": "to strike",
-        "he": "להכות",
-        "ru": "бить",
-        "uk": "бити"
-      },
-      "id": "ULR-05436-1",
-      "pos": "verb",
-      "uncertain": [
-        "gloss"
-      ]
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ˁmt",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00470",
+  "note": "the same verb as /ʕ-m-t/; KWU 18:4 describes it"
 }

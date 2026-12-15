@@ -1,31 +1,5 @@
 {
   "id": "ULR-05793",
-  "language": "ugaritic",
-  "lemma": "/d-k(-k)/",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "the lemma is a verbal root; gloss: GlOS",
-      "gloss": {
-        "de": "zerstoßen",
-        "en": "to pound, crush",
-        "he": "לדוך",
-        "ru": "толочь, сокрушать",
-        "uk": "товкти, розчавлювати"
-      },
-      "id": "ULR-05793-1",
-      "pos": "root"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "1:|d-G(-G)| (1)#1",
-      "source": "glos"
-    }
-  ]
+  "mergedInto": "ULR-01201",
+  "note": "the same verb as d-k(-k)/; Halayqa 126:3 describes it"
 }

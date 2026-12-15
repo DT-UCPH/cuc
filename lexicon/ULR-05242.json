@@ -1,34 +1,5 @@
 {
   "id": "ULR-05242",
-  "language": "ugaritic",
-  "lemma": "qṭṭ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "LUPT",
-      "gloss": {
-        "de": "Lügen hervorbringen",
-        "en": "to utter lies",
-        "he": "לדבר שקר",
-        "ru": "изрекать ложь",
-        "uk": "говорити неправду"
-      },
-      "id": "ULR-05242-1",
-      "pos": "verb",
-      "uncertain": [
-        "gloss"
-      ]
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "qṭṭ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00278",
+  "note": "the same verb as /q-ṭ(-ṭ)/; KWU 102:12 describes it"
 }

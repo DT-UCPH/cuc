@@ -1,31 +1,5 @@
 {
   "id": "ULR-05452",
-  "language": "ugaritic",
-  "lemma": "ʕzz",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ˁzz): verb 7; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "stark sein",
-        "en": "to be strong",
-        "he": "לעוז",
-        "ru": "быть сильным",
-        "uk": "бути сильним"
-      },
-      "id": "ULR-05452-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ˁzz",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00490",
+  "note": "the same verb as /ʕ-z(-z)/; KWU 22:3 describes it"
 }

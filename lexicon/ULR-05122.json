@@ -1,31 +1,5 @@
 {
   "id": "ULR-05122",
-  "language": "ugaritic",
-  "lemma": "mlʔ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT mlˀ): verb 6; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "voll sein",
-        "en": "to be full",
-        "he": "למלא",
-        "ru": "быть полным",
-        "uk": "бути повним"
-      },
-      "id": "ULR-05122-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "mlˀ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00163",
+  "note": "the same verb as /m-l-ʔ/; KWU 72:9 describes it"
 }

@@ -1,31 +1,5 @@
 {
   "id": "ULR-05019",
-  "language": "ugaritic",
-  "lemma": "bwʔ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT bwˀ): verb 54; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "kommen, eintreten",
-        "en": "to come, enter",
-        "he": "לבוא",
-        "ru": "приходить, входить",
-        "uk": "приходити, входити"
-      },
-      "id": "ULR-05019-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "bwˀ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00069",
+  "note": "the same verb as /b-ʔ/; Halayqa 116:2 describes it"
 }

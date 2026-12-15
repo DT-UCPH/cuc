@@ -1,31 +1,5 @@
 {
   "id": "ULR-05498",
-  "language": "ugaritic",
-  "lemma": "ḫṣb",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ḫṣb): verb 4; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "kämpfen",
-        "en": "to fight",
-        "he": "להילחם",
-        "ru": "сражаться",
-        "uk": "битися"
-      },
-      "id": "ULR-05498-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ḫṣb",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00545",
+  "note": "the same verb as /ḫ-ṣ-b/; KWU 53:14 describes it"
 }

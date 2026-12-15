@@ -1,31 +1,5 @@
 {
   "id": "ULR-05370",
-  "language": "ugaritic",
-  "lemma": "šdw",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT šdw): verb 1; gloss: LUPT",
-      "gloss": {
-        "de": "ausgießen",
-        "en": "to pour out",
-        "he": "לשפוך",
-        "ru": "изливать",
-        "uk": "виливати"
-      },
-      "id": "ULR-05370-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "šdw",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00384",
+  "note": "the same verb as /š-d-y/; KWU 118:9 describes it"
 }

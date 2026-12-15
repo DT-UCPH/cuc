@@ -1,31 +1,5 @@
 {
   "id": "ULR-05158",
-  "language": "ugaritic",
-  "lemma": "mṯk",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT mṯk): verb 6; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "fassen",
-        "en": "to grasp (the hand)",
-        "he": "לאחוז",
-        "ru": "держать (за руку)",
-        "uk": "тримати (за руку)"
-      },
-      "id": "ULR-05158-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "mṯk",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00188",
+  "note": "the same verb as /m-ṯ-k/; KWU 83:5 describes it"
 }

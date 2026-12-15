@@ -1,31 +1,5 @@
 {
   "id": "ULR-05516",
-  "language": "ugaritic",
-  "lemma": "ṭll",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ṭll): verb 1; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "tauen",
-        "en": "to fall as dew",
-        "he": "לטלל",
-        "ru": "выпадать росой",
-        "uk": "випадати росою"
-      },
-      "id": "ULR-05516-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ṭll",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00564",
+  "note": "the same verb as /ṭ-l-l/; KWU 130:13 describes it"
 }

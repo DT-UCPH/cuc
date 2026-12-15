@@ -1,31 +1,5 @@
 {
   "id": "ULR-05381",
-  "language": "ugaritic",
-  "lemma": "šns",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT šns): verb 1; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "an den Gürtel binden",
-        "en": "to tie to the belt",
-        "he": "לחגור",
-        "ru": "привязывать к поясу",
-        "uk": "прив'язувати до пояса"
-      },
-      "id": "ULR-05381-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "šns",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00398",
+  "note": "the same verb as /š-n-s/; KWU 121:10 describes it"
 }

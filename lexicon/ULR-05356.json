@@ -1,31 +1,5 @@
 {
   "id": "ULR-05356",
-  "language": "ugaritic",
-  "lemma": "ġdd",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ġdd): verb 1; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "anschwellen",
-        "en": "to swell",
-        "he": "להתנפח",
-        "ru": "набухать",
-        "uk": "набухати"
-      },
-      "id": "ULR-05356-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ġdd",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00365",
+  "note": "the same verb as /ġ-d-d/; KWU 37:6 describes it"
 }

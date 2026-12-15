@@ -1,31 +1,5 @@
 {
   "id": "ULR-05486",
-  "language": "ugaritic",
-  "lemma": "ḫrṭ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ḫrṭ): verb 1; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "rupfen",
-        "en": "to pluck",
-        "he": "לתלוש",
-        "ru": "выщипывать",
-        "uk": "вищипувати"
-      },
-      "id": "ULR-05486-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ḫrṭ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00537",
+  "note": "the same verb as /ḫ-r-ṭ/; KWU 53:4 describes it"
 }

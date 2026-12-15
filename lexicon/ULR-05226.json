@@ -1,39 +1,5 @@
 {
-  "homonym": "I",
   "id": "ULR-05226",
-  "language": "ugaritic",
-  "lemma": "qlṣ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT qlṣ-I): verb 2; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "verhöhnen",
-        "en": "to scorn",
-        "he": "ללעוג",
-        "ru": "насмехаться",
-        "uk": "глузувати"
-      },
-      "id": "ULR-05226-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "qlṣ-I",
-      "source": "lupt"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "qlṣ-II",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00265",
+  "note": "the same verb as /q-l-ṣ/; KWU 99:15 describes it"
 }

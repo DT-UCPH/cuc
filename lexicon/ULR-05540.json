@@ -1,40 +1,5 @@
 {
   "id": "ULR-05540",
-  "language": "ugaritic",
-  "lemma": "/b-w-ʔ/",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "the lemma is a verbal root; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "kommen",
-        "en": "to come, enter",
-        "he": "לבוא",
-        "ru": "приходить, входить",
-        "uk": "приходити, входити"
-      },
-      "id": "ULR-05540-1",
-      "pos": "root"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "√bwʾ",
-      "source": "huehnergard"
-    },
-    {
-      "by": "claude-preliminary",
-      "confidence": 1.0,
-      "decided": "review",
-      "evidence": "only candidate for this lemma",
-      "key": "tbi",
-      "note": "LUPT lists tbi as a prefix form of the root bwʔ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00069",
+  "note": "the same verb as /b-ʔ/; Halayqa 116:2 describes it"
 }

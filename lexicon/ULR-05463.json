@@ -1,48 +1,5 @@
 {
-  "homonym": "I",
   "id": "ULR-05463",
-  "language": "ugaritic",
-  "lemma": "ḥdy",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ḥdy-I): verb 6; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "spähen",
-        "en": "to look, inspect",
-        "he": "לצפות",
-        "ru": "смотреть, осматривать",
-        "uk": "дивитися, оглядати"
-      },
-      "id": "ULR-05463-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ḥdy-I",
-      "source": "lupt"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ḥdy-II",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "44:7",
-      "label": "√ḥdy₁",
-      "page": "44",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00501",
+  "note": "the same verb as /ḥ-d-y/; Halayqa 155:4 describes it"
 }

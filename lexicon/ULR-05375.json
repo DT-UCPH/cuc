@@ -1,31 +1,5 @@
 {
   "id": "ULR-05375",
-  "language": "ugaritic",
-  "lemma": "šll",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "LUPT",
-      "gloss": {
-        "de": "plündern",
-        "en": "to plunder",
-        "he": "לשלול",
-        "ru": "грабить",
-        "uk": "грабувати"
-      },
-      "id": "ULR-05375-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "šll",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00390",
+  "note": "the same verb as /š-l(-l)/; KWU 119:8 describes it"
 }

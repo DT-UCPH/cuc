@@ -1,31 +1,5 @@
 {
   "id": "ULR-05416",
-  "language": "ugaritic",
-  "lemma": "ʔpy",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ˀpy): verb 2; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "backen",
-        "en": "to bake",
-        "he": "לאפות",
-        "ru": "печь",
-        "uk": "пекти"
-      },
-      "id": "ULR-05416-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ˀpy",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00438",
+  "note": "the same verb as /ʔ-p-y/; KWU 2:3 describes it"
 }

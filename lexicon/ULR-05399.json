@@ -1,31 +1,5 @@
 {
   "id": "ULR-05399",
-  "language": "ugaritic",
-  "lemma": "šʔb",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT šˀb): verb 2; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "Wasser schöpfen",
-        "en": "to draw water",
-        "he": "לשאוב",
-        "ru": "черпать воду",
-        "uk": "черпати воду"
-      },
-      "id": "ULR-05399-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "šˀb",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00420",
+  "note": "the same verb as /š-ʔ-b/; KWU 116:2 describes it"
 }

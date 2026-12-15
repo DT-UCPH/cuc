@@ -1,31 +1,5 @@
 {
   "id": "ULR-05199",
-  "language": "ugaritic",
-  "lemma": "nšʔ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT nšˀ): verb 67; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "(die Stimme) erheben",
-        "en": "to raise (the voice)",
-        "he": "לשאת (קול)",
-        "ru": "возвышать (голос)",
-        "uk": "підносити (голос)"
-      },
-      "id": "ULR-05199-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "nšˀ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00225",
+  "note": "the same verb as /n-š-ʔ/; KWU 91:5 describes it"
 }

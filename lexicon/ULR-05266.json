@@ -1,32 +1,5 @@
 {
-  "homonym": "I",
   "id": "ULR-05266",
-  "language": "ugaritic",
-  "lemma": "rġb",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT rġb-I): verb 4; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "hungern",
-        "en": "to be hungry",
-        "he": "לרעוב",
-        "ru": "голодать",
-        "uk": "голодувати"
-      },
-      "id": "ULR-05266-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "rġb-I",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00296",
+  "note": "the same verb as /r-ġ-b/; KWU 105:9 describes it"
 }

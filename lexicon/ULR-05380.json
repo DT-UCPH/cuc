@@ -1,31 +1,5 @@
 {
   "id": "ULR-05380",
-  "language": "ugaritic",
-  "lemma": "šnn",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT šnn): verb 2; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "mit den Zähnen knirschen",
-        "en": "to gnash the teeth",
-        "he": "לחרוק שן",
-        "ru": "скрежетать зубами",
-        "uk": "скреготати зубами"
-      },
-      "id": "ULR-05380-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "šnn",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00397",
+  "note": "the same verb as /š-n-n/; KWU 121:8 describes it"
 }

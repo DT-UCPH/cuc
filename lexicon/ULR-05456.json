@@ -1,31 +1,5 @@
 {
   "id": "ULR-05456",
-  "language": "ugaritic",
-  "lemma": "ʕšy",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ˁšy): verb 5; gloss: Halayqa, LUPT",
-      "gloss": {
-        "de": "machen",
-        "en": "to make, work",
-        "he": "לעשות",
-        "ru": "делать, обрабатывать",
-        "uk": "робити, обробляти"
-      },
-      "id": "ULR-05456-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ˁšy",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00493",
+  "note": "the same verb as /ʕ-š-y/; Halayqa 93:2 describes it"
 }

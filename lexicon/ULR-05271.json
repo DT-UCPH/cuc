@@ -1,31 +1,5 @@
 {
   "id": "ULR-05271",
-  "language": "ugaritic",
-  "lemma": "rḥṣ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT rḥṣ): verb 14; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "(sich) waschen",
-        "en": "to wash",
-        "he": "לרחוץ",
-        "ru": "мыть(ся)",
-        "uk": "мити(ся)"
-      },
-      "id": "ULR-05271-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "rḥṣ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00304",
+  "note": "the same verb as /r-ḥ-ṣ/; KWU 106:11 describes it"
 }

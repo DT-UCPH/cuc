@@ -1,31 +1,5 @@
 {
   "id": "ULR-05164",
-  "language": "ugaritic",
-  "lemma": "nbṭ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT nbṭ): verb 1; gloss: Halayqa, LUPT",
-      "gloss": {
-        "de": "erscheinen",
-        "en": "to appear",
-        "he": "להופיע",
-        "ru": "появляться",
-        "uk": "з'являтися"
-      },
-      "id": "ULR-05164-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "nbṭ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00190",
+  "note": "the same verb as /n-b-ṭ/; Halayqa 231:5 describes it"
 }

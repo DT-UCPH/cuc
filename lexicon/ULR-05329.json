@@ -1,31 +1,5 @@
 {
   "id": "ULR-05329",
-  "language": "ugaritic",
-  "lemma": "yqy",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT yqy): verb 4; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "beschützen",
-        "en": "to protect",
-        "he": "לשמור",
-        "ru": "охранять",
-        "uk": "оберігати"
-      },
-      "id": "ULR-05329-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "yqy",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00343",
+  "note": "the same verb as /y-q-y/; KWU 140:17 describes it"
 }

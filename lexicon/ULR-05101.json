@@ -1,31 +1,5 @@
 {
   "id": "ULR-05101",
-  "language": "ugaritic",
-  "lemma": "lqḥ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT lqḥ): verb 27; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "nehmen",
-        "en": "to take",
-        "he": "לקחת",
-        "ru": "брать",
-        "uk": "брати"
-      },
-      "id": "ULR-05101-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "lqḥ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00144",
+  "note": "the same verb as /l-q-ḥ/; KWU 65:16 describes it"
 }

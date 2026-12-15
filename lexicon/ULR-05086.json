@@ -1,31 +1,5 @@
 {
   "id": "ULR-05086",
-  "language": "ugaritic",
-  "lemma": "krkr",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT krkr): verb 1; gloss: Halayqa, LUPT",
-      "gloss": {
-        "de": "(mit den Fingern) spielen",
-        "en": "to twiddle (the fingers)",
-        "he": "לכרכר",
-        "ru": "перебирать (пальцами)",
-        "uk": "перебирати (пальцями)"
-      },
-      "id": "ULR-05086-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "krkr",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00131",
+  "note": "the same verb as /k-r-k-r/; Halayqa 190:1 describes it"
 }

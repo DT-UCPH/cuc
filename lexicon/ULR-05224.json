@@ -1,31 +1,5 @@
 {
   "id": "ULR-05224",
-  "language": "ugaritic",
-  "lemma": "qbb",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT qbb): verb 2; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "(den Bogen) spannen",
-        "en": "to bend (a bow)",
-        "he": "לכופף",
-        "ru": "сгибать (лук)",
-        "uk": "згинати (лук)"
-      },
-      "id": "ULR-05224-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "qbb",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00009",
+  "note": "the same verb as */q-b-b/; KWU 98:6 describes it"
 }

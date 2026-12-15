@@ -1,31 +1,5 @@
 {
   "id": "ULR-05410",
-  "language": "ugaritic",
-  "lemma": "ʔkl",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ˀkl): verb 4; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "essen",
-        "en": "to eat",
-        "he": "לאכול",
-        "ru": "есть",
-        "uk": "їсти"
-      },
-      "id": "ULR-05410-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ˀkl",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00433",
+  "note": "the same verb as /ʔ-k-l/; KWU 1:9 describes it"
 }

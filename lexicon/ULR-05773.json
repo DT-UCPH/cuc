@@ -1,30 +1,5 @@
 {
-  "homonym": "IV",
   "id": "ULR-05773",
-  "language": "ugaritic",
-  "lemma": "bn",
-  "pos": "verb",
-  "senses": [
-    {
-      "decided": "auto",
-      "gloss": {
-        "de": "verstehen",
-        "en": "to understand",
-        "he": "להבין",
-        "ru": "понимать",
-        "uk": "розуміти"
-      },
-      "id": "ULR-05773-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "by": "claude-review",
-      "decided": "reviewed",
-      "key": "bn-III",
-      "note": "'siehe (Wurzel) byn' — the root byn 'to understand'; DULAT's byn is a PN and it has no /b-y-n/",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00055",
+  "note": "the same verb as /b-n/; Halayqa 117:2 describes it"
 }

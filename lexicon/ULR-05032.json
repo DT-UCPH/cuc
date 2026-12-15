@@ -1,31 +1,5 @@
 {
   "id": "ULR-05032",
-  "language": "ugaritic",
-  "lemma": "dmʕ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT dmˁ): verb 7; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "weinen",
-        "en": "to weep",
-        "he": "לדמוע",
-        "ru": "плакать",
-        "uk": "плакати"
-      },
-      "id": "ULR-05032-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "dmˁ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00085",
+  "note": "the same verb as /d-m-ʕ/; KWU 30:9 describes it"
 }

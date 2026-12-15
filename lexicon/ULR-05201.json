@@ -1,38 +1,5 @@
 {
   "id": "ULR-05201",
-  "language": "ugaritic",
-  "lemma": "nḥt",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT nḥt): verb 3; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "hinabführen",
-        "en": "to bring down",
-        "he": "להנחית",
-        "ru": "опускать",
-        "uk": "опускати"
-      },
-      "id": "ULR-05201-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "nḥt",
-      "source": "lupt"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "nḥt-II",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00229",
+  "note": "the same verb as /n-ḥ-t/; KWU 87:13 describes it"
 }

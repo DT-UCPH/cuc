@@ -1,31 +1,5 @@
 {
   "id": "ULR-05197",
-  "language": "ugaritic",
-  "lemma": "nġṣ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT nġṣ): verb 6; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "zittern",
-        "en": "to tremble",
-        "he": "לרעוד",
-        "ru": "дрожать",
-        "uk": "тремтіти"
-      },
-      "id": "ULR-05197-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "nġṣ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00222",
+  "note": "the same verb as /n-ġ-ṣ/; KWU 87:3 describes it"
 }

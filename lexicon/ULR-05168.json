@@ -1,32 +1,5 @@
 {
-  "homonym": "I",
   "id": "ULR-05168",
-  "language": "ugaritic",
-  "lemma": "ndʔ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ndˀ-I): verb 2; gloss: Halayqa, LUPT",
-      "gloss": {
-        "de": "verscheuchen",
-        "en": "to scare off",
-        "he": "להבריח",
-        "ru": "отпугивать",
-        "uk": "відлякувати"
-      },
-      "id": "ULR-05168-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ndˀ-I",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00196",
+  "note": "the same verb as /n-d-ʔ/; Halayqa 231:6 describes it"
 }

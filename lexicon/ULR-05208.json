@@ -1,31 +1,5 @@
 {
   "id": "ULR-05208",
-  "language": "ugaritic",
-  "lemma": "nṭṭ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT nṭṭ): verb 4; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "wanken",
-        "en": "to totter",
-        "he": "להתמוטט",
-        "ru": "шататься",
-        "uk": "хитатися"
-      },
-      "id": "ULR-05208-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "nṭṭ",
-      "source": "lupt"
-    }
-  ]
+  "mergedInto": "ULR-00236",
+  "note": "the same verb as /n-ṭ-ṭ/; KWU 92:4 describes it"
 }
