@@ -140,7 +140,7 @@ python -m agent.lexicon link-books \
 
 `$BOOKS` is the reviewer app's `sources/books`. The index gives each article its key, headword and page.
 
-Both texts are OCR, and every dictionary numbers homonyms in its own way. So an article is compared with the DULAT article of each lexeme that has its spelling, by what both say independently:
+Both texts are OCR, and every dictionary numbers homonyms in its own way. So an article is compared with the DULAT article of each lexeme that has its spelling, by what both say independently. When no lemma has that spelling, the headwords of the linked LUPT and Huehnergard entries are tried, such as LUPT `rwẓ` for `/r-ẓ/`. What is compared:
 
 1. the page of DULAT that Halayqa cites, such as "DUL 890". It cites an earlier edition, so the program first learns how its pages map to ours from the articles that are sure;
 2. the KTU lines that the article and DULAT both cite;
@@ -154,7 +154,7 @@ Both texts are OCR, and every dictionary numbers homonyms in its own way. So an 
 | `undecidable` | several lexemes fit equally well |
 | `no-lexeme` | none fits |
 
-Running it again replaces its own links. It keeps every link and every check that a person made. The report lists what needs a person, and the merge candidates: lexemes without a DULAT article that an article shows to be the same word as one that has it.
+Running it again replaces its own links. It keeps every link and every check that a person made. The report lists what needs a person, and the merge candidates: lexemes without a DULAT article that an article shows to be the same word as one that has it. Numbered homonyms, variants and lexemes of another category are not candidates. A merge is decided by `mergeInto` in the preliminary decisions file, after which both commands are run again.
 
 ### The preliminary decisions file
 

@@ -213,7 +213,8 @@ def read_dulat_entries(cache: Path) -> dict[str, Dulat]:
 # Comparing words
 
 def _spellings(word: str) -> set[str]:
-    """A headword with its alternatives written out: ks/śm(n) is ksm, ksmn, śm, śmn."""
+    """A headword with its alternatives written out: ks/śm(n) is ksm, ksmn, kśm, kśmn. DULAT also writes s:ś."""
+    word = word.replace(":", "/")
     word = re.sub(r"[\s₀-₉\d*?!√/-]+$|^[\s√*?/]+", "", word.casefold())
     word = re.sub(r"[₀-₉*?√-]", "", word)
     found = {re.sub(r"\([^)]*\)", "", word), re.sub(r"[()]", "", word)}
@@ -290,7 +291,7 @@ class _Matcher:
     def __init__(self, documents: dict[str, dict], dulat: dict[str, Dulat]):
         self.documents, self.dulat = documents, dulat
         self.groups: dict[str, _Candidate] = {}
-        self.by_spelling, self.by_form = defaultdict(set), defaultdict(set)
+        self.by_spelling, self.by_headword, self.by_form = defaultdict(set), defaultdict(set), defaultdict(set)
         self.by_citation, self.by_page = defaultdict(set), defaultdict(set)
         self.consonants, self.exact = defaultdict(set), defaultdict(set)
         self.pages = page_map([])
@@ -307,6 +308,11 @@ class _Matcher:
                     self.exact[name] |= _exact(word)
                 for form in self.consonants[name]:
                     self.by_spelling[form].add(name)
+                # LUPT has rwẓ where DULAT has /r-ẓ/, and entries of its own for forms such as yqḥ.
+                for link in document["sources"]:
+                    if link["source"] in ("lupt", "huehnergard"):
+                        for form in _consonants(re.sub(r"(-+[IVX]+)?(~\d+)?$", "", link["key"])):
+                            self.by_headword[form].add(name)
         for name, group in self.groups.items():
             article = dulat.get(group.dulat)
             if article:
@@ -405,6 +411,13 @@ class _Matcher:
         """auto or review with the candidate; undecidable with the candidates; no-lexeme."""
         spelled = self._spelled(article, self.by_spelling)
         fitting = self._fitting(spelled, article)
+        spelling_only = "same spelling only"
+        if not fitting:
+            elsewhere = self._spelled(article, self.by_headword) - spelled
+            if elsewhere:
+                spelled |= elsewhere
+                spelling_only = "a headword of LUPT or Huehnergard only"
+            fitting = self._fitting(spelled, article)
         certain = bool(fitting)
         ranked = sorted((self.weigh(name, article) for name in fitting or sorted(spelled)),
                         key=lambda found: (-found.score, found.dulat is None, found.lexemes))
@@ -419,6 +432,7 @@ class _Matcher:
         if with_dulat and (with_dulat[0].evidence or not ranked[0].evidence):
             ranked = with_dulat
         best, *others = ranked
+        others = [found for found in others if found.lexemes != best.lexemes]
         margin = best.score - others[0].score if others else 9
         if margin == 0:
             return "undecidable", [found for found in ranked if found.score == best.score]
@@ -430,12 +444,11 @@ class _Matcher:
         if certain and not others and best.score == 1 and max(map(len, self.exact[name])) > 3:
             best.evidence = ["the only lexeme spelled so"]
             return "auto", self._settled(best, article)
+        best.evidence = best.evidence or [spelling_only]
         return "review", self._settled(best, article)
 
     def _settled(self, found: _Candidate, article: Article) -> _Candidate:
         found.lexemes = self._parts(found, article)
-        if not found.evidence:
-            found.evidence = ["same spelling only"]
         return found
 
     def _mended(self, article: Article) -> _Candidate | None:
@@ -456,12 +469,21 @@ class _Matcher:
         return best
 
     def duplicates(self, best: _Candidate, article: Article) -> list[str]:
-        """Lexemes without a DULAT article that this article shows to be the same word."""
+        """Lexemes without a DULAT article that this article shows to be the same word.
+
+        Numbered homonyms of one lemma, variants, and lexemes of different categories are separate on purpose.
+        """
         if not best.dulat:
             return []
+        word = self.documents[best.lexemes[0]]
+
+        def separate(other: dict) -> bool:
+            return (other.get("pos") != word.get("pos") or word["id"] in other.get("variants", [])
+                    or other["lemma"] == word["lemma"] and other.get("homonym") != word.get("homonym"))
+
         names = [name for name in self._fitting(self._spelled(article, self.by_spelling), article)
                  if self.groups[name].dulat is None]
-        return sorted(self._glossed(names, article))
+        return sorted(name for name in self._glossed(names, article) if not separate(self.documents[name]))
 
 
 def link_articles(documents: dict[str, dict], unlinked: dict, articles: list[Article], dulat: dict[str, Dulat]) -> Result:

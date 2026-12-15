@@ -212,6 +212,44 @@ def test_a_lexeme_without_a_dulat_article_is_a_merge_candidate_of_the_one_that_h
     assert result.merge_candidates == [("ULR-00002", "ULR-00001", "kwu 1:1")]
 
 
+def test_a_lexeme_is_also_known_by_the_headwords_of_its_other_dictionaries(tmp_path):
+    articles = book(tmp_path, "kwu", [entry("1:1", "√rwẓ"), entry("1:2", "√sbb")],
+                    ["1\n√rwẓ\n\n›laufen‹\n\n√sbb\n\n›sich wenden‹"])
+    documents = lexicon(lexeme("ULR-00001", "/r-ẓ/", "verb", "1", {"de": "laufen"}),
+                        lexeme("ULR-00002", "/s:ś-b-b/", "verb", "2", {"de": "sich wenden"}))
+    documents["ULR-00001"]["sources"].append({"source": "lupt", "key": "rwẓ-II", "decided": "review"})
+    link_articles(documents, {}, articles, dulat(_1={}, _2={}))
+    assert linked(documents) == {("ULR-00001", "1:1"): "auto", ("ULR-00002", "1:2"): "auto"}
+
+
+def test_the_headword_of_another_dictionary_gives_way_to_a_lemma(tmp_path):
+    articles = book(tmp_path, "kwu", [entry("1:1", "√pky")], ["1\n√pky\n\nx"])
+    documents = lexicon(lexeme("ULR-00001", "/p-k-y/", "verb", "1"), lexeme("ULR-00002", "/b-k-y/", "verb", "2"))
+    documents["ULR-00002"]["sources"].append({"source": "lupt", "key": "pky", "decided": "auto"})
+    link_articles(documents, {}, articles, dulat(_1={}, _2={}))
+    assert linked(documents) == {("ULR-00001", "1:1"): "review"}
+
+
+def test_a_lexeme_with_two_dulat_articles_does_not_compete_with_itself(tmp_path):
+    articles = book(tmp_path, "kwu", [entry("1:1", "ky")], ["1\nky\n\n›dass‹"])
+    documents = lexicon(lexeme("ULR-00001", "ky", "functor", "1", {"de": "dass"}))
+    documents["ULR-00001"]["sources"].append({"source": "dulat", "key": "2", "decided": "auto"})
+    link_articles(documents, {}, articles, dulat(_1={}, _2={}))
+    assert linked(documents) == {("ULR-00001", "1:1"): "auto"}
+
+
+def test_homonyms_variants_and_other_categories_are_no_merge_candidates(tmp_path):
+    articles = book(tmp_path, "kwu", [entry("1:1", "šnt₁")], ["1\nšnt₁\n\n›Jahr‹"])
+    year = {"de": "Jahr"}
+    documents = lexicon(lexeme("ULR-00001", "šnt", dulat="1", gloss=year, homonym="I", variants=["ULR-00003"]),
+                        lexeme("ULR-00002", "šnt", gloss=year, homonym="III"),
+                        lexeme("ULR-00003", "š-nt", gloss=year, variants=["ULR-00001"]),
+                        lexeme("ULR-00004", "šn-t", "adjective", gloss=year))
+    result = link_articles(documents, {}, articles, dulat(_1={}))
+    assert linked(documents) == {("ULR-00001", "1:1"): "auto"}
+    assert result.merge_candidates == []
+
+
 def test_a_second_run_changes_nothing_and_keeps_what_a_person_decided(tmp_path):
     articles = book(tmp_path, "kwu", [entry("1:1", "ky"), entry("1:2", "lḥ₂"), entry("1:3", "bd"), entry("1:4", "gt")],
                     ["1\nky\n\nx\n\nlḥ₂\n\nx\n\nbd\n\nx\n\ngt\n\nx"])
