@@ -8,8 +8,9 @@ from pathlib import Path
 import sys
 import tempfile
 
+from .books import BOOKS, link_articles, read_articles, read_dulat_entries, report as books_report
 from .evidence import read_dulat, read_eupt
-from .model import check_lexicon, format_lexeme, load_json
+from .model import UNLINKED, check_lexicon, format_lexeme, load_json, read_lexicon
 from .ulr_import import import_registry
 
 DEFAULT = Path("lexicon")
@@ -25,6 +26,26 @@ def write_new_directory(directory: Path, files: dict[str, str]):
         for name, text in files.items():
             (output / name).write_bytes(text.encode("utf-8"))
         output.rename(directory)
+
+
+def link_books(arguments) -> int:
+    issues = check_lexicon(arguments.directory)
+    if issues:
+        return print_issues(issues)
+    articles = [article for source in BOOKS if getattr(arguments, source)
+                for article in read_articles(source, *getattr(arguments, source))]
+    documents = read_lexicon(arguments.directory)
+    unlinked = arguments.directory / UNLINKED
+    entries = load_json(unlinked.read_text(encoding="utf-8")) if unlinked.is_file() else {}
+    result = link_articles(documents, entries, articles, read_dulat_entries(arguments.dulat_cache))
+    for identifier, document in documents.items():
+        (arguments.directory / f"{identifier}.json").write_bytes(format_lexeme(document).encode("utf-8"))
+    unlinked.write_bytes(format_lexeme({"entries": result.unlinked}).encode("utf-8"))
+    if arguments.report:
+        arguments.report.write_text(books_report(result, documents), encoding="utf-8")
+    for source, counts in result.counts.items():
+        print(f"{source}: " + ", ".join(f"{count} {outcome}" for outcome, count in counts.items()))
+    return print_issues(check_lexicon(arguments.directory))
 
 
 def print_issues(issues) -> int:
@@ -49,6 +70,13 @@ def main(argv=None) -> int:
     load.add_argument("--eupt-philology", type=Path, help="a directory of EUPT's *_philology.html pages")
     load.add_argument("--decisions", type=Path,
                       help="preliminary decisions for lexemes no source gives a category and senses no source glosses")
+    books = commands.add_parser("link-books", help="link the lexicon to the articles of KWU and Halayqa")
+    books.add_argument("directory", type=Path, nargs="?", default=DEFAULT)
+    books.add_argument("--dulat-cache", type=Path, required=True, help="DULAT's article cache (SQLite)")
+    for source in BOOKS:
+        books.add_argument(f"--{source}", type=Path, nargs=2, metavar=("INDEX", "TEXT"),
+                           help="the reviewer app's index of the scan, and the scan's text from pdftotext")
+    books.add_argument("--report", type=Path, help="write the counts and what a person has to look at here")
     arguments = parser.parse_args(argv)
 
     if arguments.command == "check":
@@ -61,6 +89,8 @@ def main(argv=None) -> int:
                 continue  # check_lexicon reports it
             path.write_bytes(data)
         return print_issues(check_lexicon(arguments.directory))
+    if arguments.command == "link-books":
+        return link_books(arguments)
     if bool(arguments.lupt_glossary) != bool(arguments.eupt_philology):
         parser.error("--lupt-glossary and --eupt-philology go together")
     files, report = import_registry(

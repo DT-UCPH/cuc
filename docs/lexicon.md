@@ -2,7 +2,8 @@
 
 `lexicon/` holds the corpus's own lexicon: one JSON file per lexeme. Analyses
 of the corpus will link to these lexemes (issue #58). The dictionaries link to
-them too: DULAT, GlOS, Richter, LUPT, Huehnergard and the CUC tagging lexicon.
+them too: DULAT, GlOS, Richter, LUPT, Huehnergard, KWU (Tropper's short
+dictionary), Halayqa and the CUC tagging lexicon.
 Wiktionary and the short Ukrainian glossary are not linked: they may suggest an
 annotation, but they are not authorities. One dictionary entry can name several
 lexemes, and one lexeme can have entries in several dictionaries. No single
@@ -75,9 +76,12 @@ The rules:
   A question mark is never a value. The check refuses one in any field.
 - **Spelling variants.** Each spelling of a word is its own lexeme, and the two lexemes name each other in `variants`.
 - **Merging.** When two lexemes turn out to be one, the file of the one that goes becomes a redirect: `{"id": "ULR-01065", "mergedInto": "ULR-01009"}`. A `note` can say why. Anything that still names it is led to the lexeme it was merged into. A redirect never leads to another redirect.
-- **Entries that name no lexeme** are in `lexicon/unlinked-entries.json`, so that a program does not link them again. An entry is there for one of two reasons:
+- **Entries that name no lexeme** are in `lexicon/unlinked-entries.json`, so that a program does not link them again. An entry is there for one of these reasons:
   - it is not a word: a letter, the word divider, a grammatical term;
-  - the sources do not say which lexeme it is.
+  - the sources do not say which lexeme it is;
+  - a program found no lexeme for it. The lexicon may lack the word, or the scan of the dictionary may be misread.
+
+  `by` says who decided. `link-books` decides its own entries anew on every run and leaves those of a person alone.
 
 ## Ids
 
@@ -119,6 +123,38 @@ The import splits a lexeme whose senses, or whose DULAT article, give two catego
 - each further category becomes a lexeme with an id derived from the old one.
 
 A program's link to the whole old lexeme, and the dictionary entry the lexeme was built from, go to every part. A person's link stays with the first part, is marked `review`, and is listed in the report.
+
+### Linking KWU and Halayqa
+
+After an import, or when the lexicon has changed, link it to the two scanned dictionaries:
+
+```sh
+pdftotext -enc UTF-8 "$BOOKS/kwu/kwu.pdf" /tmp/kwu.txt
+pdftotext -enc UTF-8 "$BOOKS/halayqa/halayqa.pdf" /tmp/halayqa.txt
+python -m agent.lexicon link-books \
+  --dulat-cache "$DULAT/app/data/dulat_cache.sqlite" \
+  --kwu "$BOOKS/kwu/kwu.index.json" /tmp/kwu.txt \
+  --halayqa "$BOOKS/halayqa/halayqa.index.json" /tmp/halayqa.txt \
+  --report /tmp/books.md
+```
+
+`$BOOKS` is the reviewer app's `sources/books`. The index gives each article its key, headword and page.
+
+Both texts are OCR, and every dictionary numbers homonyms in its own way. So an article is compared with the DULAT article of each lexeme that has its spelling, by what both say independently:
+
+1. the page of DULAT that Halayqa cites, such as "DUL 890". It cites an earlier edition, so the program first learns how its pages map to ours from the articles that are sure;
+2. the KTU lines that the article and DULAT both cite;
+3. words in common between the gloss and the lexeme's gloss;
+4. the part of speech.
+
+| result | when |
+|---|---|
+| link, `auto` | the evidence points to one lexeme, or it is a word of four letters or more that only one lexeme spells so |
+| link, `review` | only the spelling, or only the page, supports it; the part of speech differs; the spelling had to be corrected; or another homonym of the same dictionary fits the lexeme better |
+| `undecidable` | several lexemes fit equally well |
+| `no-lexeme` | none fits |
+
+Running it again replaces its own links. It keeps every link and every check that a person made. The report lists what needs a person, and the merge candidates: lexemes without a DULAT article that an article shows to be the same word as one that has it.
 
 ### The preliminary decisions file
 
