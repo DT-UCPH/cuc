@@ -5,7 +5,7 @@ from __future__ import annotations
 from uuid import UUID, uuid5
 
 from .comments import comment_form, edited_comments
-from .lexemes import dulat_label, edited_lexemes, recorded_references
+from .lexemes import default_lexicon, dulat_label, edited_lexemes, recorded_references
 from .legacy import FIELDS, analysis, legacy_id, legacy_range, range_tokens
 from .source import TabletSource, reviewed_surface
 from .validation import annotation_metadata, format_document
@@ -111,9 +111,14 @@ def updated_alternatives(item: dict, original: dict | None, forms: list[dict], i
             previous = previous_fields[identifier]
             if form["parallels"] == previous["parallels"]:
                 proposed["parallels"] = before[identifier]["parallels"]
+            old = before[identifier].get("lexemes", [])
+            # An editor looks up the DULAT entry of a label by itself. That is not an edit.
+            links = {source: link for source, link in form.get("links", {}).items()
+                     if source != "dulat" or not default_lexicon().says(old, source, link)}
             lexemes = edited_lexemes(
-                before[identifier].get("lexemes", []), proposed.pop("lexemes", []),
-                all(form.get(key, {}) == previous[key] for key in ("dulat", "glos", "links")),
+                old, proposed.pop("lexemes", []),
+                {"dulat": form["dulat"], "glos": form["glos"], "links": links}
+                == {key: previous[key] for key in ("dulat", "glos", "links")},
                 all(form[key] == previous[key] for key in ("pos", "gloss")))
             if lexemes:
                 proposed["lexemes"] = lexemes

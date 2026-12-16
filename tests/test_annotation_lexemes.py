@@ -85,9 +85,9 @@ def test_a_dulat_label_leads_to_lexemes_and_back(label, pos, gloss, expected):
     assert LEXICON.column(items, "dulat") == label
 
 
-def test_a_chosen_entry_leads_to_its_lexeme_and_is_kept():
+def test_a_chosen_entry_leads_to_its_lexeme_and_is_kept_if_the_lexicon_does_not_have_it():
     chosen = {"dulat": {"key": "5", "label": "yd (I)", "locator": "p. 1"}}
-    assert LEXICON.resolve("yd (I)", references=chosen) == [{"id": "ULR-5", "references": chosen}]
+    assert LEXICON.resolve("yd (I)", references=chosen) == [{"id": "ULR-5"}]
     # A number of another edition is not followed to another word.
     other = {"dulat": {"key": "5", "label": "w", "locator": "p. 1"}}
     assert LEXICON.resolve("w", references=other) == [{"id": "ULR-3", "references": other}]
@@ -131,6 +131,11 @@ def test_an_edit_keeps_the_lexemes_until_it_contradicts_them():
     item["alternatives"][0]["lexemes"] = chosen = [{"id": "ULR-5", "sense": "ULR-5-2"}]
     assert editor_fields(item["alternatives"][0])["dulat"] == "yd (I)"
     assert edited(item, analysis="yd/")["lexemes"] == chosen
+    # Reviewer sends the DULAT entry that it found for the label with every save.
+    found = {"dulat": {"key": "5", "label": "yd (I)", "locator": "p. 1"}}
+    assert edited(item, analysis="yd/", links=found)["lexemes"] == chosen
+    other = {"dulat": {"key": "77", "label": "yd (I)", "locator": "p. 9"}}
+    assert edited(item, links=other)["lexemes"] == [{"id": "ULR-5", "sense": "ULR-5-1", "references": other}]
     assert edited(item, dulat="w")["lexemes"] == [{"id": "ULR-3"}]
     assert "lexemes" not in edited(item, dulat="")
     assert edited(item, dulat="?")["lexemes"] == [{"unresolved": "unidentified"}]

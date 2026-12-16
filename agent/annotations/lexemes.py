@@ -151,11 +151,20 @@ class Lexicon:
                 kept.setdefault("dulat", {"label": label})
             return {"unresolved": "ambiguous" if found else "not-found", "references": kept}
         item = {"id": found[0]}
+        if self.says([item], "dulat", kept.get("dulat", {})):
+            del kept["dulat"]
         if sense := self.sense(found[0], pos, gloss):
             item["sense"] = sense
         if label and self.label(item, "dulat") != label:
             kept.setdefault("dulat", {"label": label})
         return item | ({"references": kept} if kept else {})
+
+    def says(self, items: list[dict], source: str, reference: dict) -> bool:
+        """Whether the lexicon itself links one of the lexemes to this entry of a dictionary."""
+        return "key" in reference and any(
+            (link["source"], link["key"], link.get("label")) == (source, reference["key"], reference["label"])
+            for item in items
+            for link in self.documents.get(self.current(item.get("id", "")), {}).get("sources", []))
 
     def label(self, item: dict, source: str) -> str:
         """The entry of a dictionary as a table prints it: the recorded reference, or the lexicon's link."""
