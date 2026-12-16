@@ -14,15 +14,14 @@
               ]
             }
           ],
-          "dulat": {
-            "label": "ʕšt(y)"
-          },
-          "glos": {
-            "label": ""
-          },
           "gloss": "one",
           "id": "12040d24-0e1b-5aed-a1cb-33403b1085b5",
           "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04272"
+            }
+          ],
           "parallels": [],
           "pos": "num. c.",
           "writingSystem": "alphabetic"
@@ -67,15 +66,14 @@
               ]
             }
           ],
-          "dulat": {
-            "label": "ʕšr (I)"
-          },
-          "glos": {
-            "label": ""
-          },
           "gloss": "ten",
           "id": "16ce88cd-fe79-58dd-b7d7-2c8517e1f555",
           "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04265"
+            }
+          ],
           "parallels": [],
           "pos": "num. m. sg.",
           "writingSystem": "alphabetic"
@@ -120,15 +118,14 @@
               ]
             }
           ],
-          "dulat": {
-            "label": "?"
-          },
-          "glos": {
-            "label": ""
-          },
           "gloss": "?",
           "id": "84a04a5b-dc59-5574-aa8a-4fb68627e9ef",
           "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
           "parallels": [],
           "pos": "?",
           "writingSystem": "alphabetic"
@@ -173,15 +170,14 @@
               ]
             }
           ],
-          "dulat": {
-            "label": "kst"
-          },
-          "glos": {
-            "label": ""
-          },
           "gloss": "a type of robe or cloak",
           "id": "9e134041-3999-5eab-a785-96a86bc5c74d",
           "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01914"
+            }
+          ],
           "parallels": [],
           "pos": "n. f. pl. abs.",
           "writingSystem": "alphabetic"
@@ -217,15 +213,14 @@
         {
           "analysis": "w",
           "comments": [],
-          "dulat": {
-            "label": "w"
-          },
-          "glos": {
-            "label": ""
-          },
           "gloss": "and",
           "id": "9fcdee64-94c6-5f47-a5e5-ab77e9602675",
           "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
           "parallels": [],
           "pos": "conj.",
           "writingSystem": "alphabetic"
@@ -270,15 +265,14 @@
               ]
             }
           ],
-          "dulat": {
-            "label": "?"
-          },
-          "glos": {
-            "label": ""
-          },
           "gloss": "?",
           "id": "329c42f0-b67b-584a-8fd6-ddfe5a6e01f3",
           "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
           "parallels": [],
           "pos": "?",
           "writingSystem": "alphabetic"
@@ -314,15 +308,14 @@
         {
           "analysis": "?",
           "comments": [],
-          "dulat": {
-            "label": "?"
-          },
-          "glos": {
-            "label": ""
-          },
           "gloss": "?",
           "id": "466f49c8-a8ba-533d-8569-97498d9fe27f",
           "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
           "parallels": [],
           "pos": "?",
           "writingSystem": "alphabetic"
@@ -359,6 +352,6 @@
     "tfVersion": "0.4.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "tablet": "KTU 2.27"
 }
