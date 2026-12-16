@@ -6,7 +6,7 @@ description: Turn automatic parsing output into hand-reviewed data for a Ugariti
 # Review Automatic Parsing
 
 The review pass is what converts parser output into gold data. It is the only
-step that touches `reviewed/**` token by token, and it is bounded by a column,
+step that touches `annotations/**` token by token, and it is bounded by a column,
 not a tablet — a column is roughly 150–270 tokens, which is one working unit.
 
 This skill covers the *workflow*. It does not restate the notation: column
@@ -27,7 +27,9 @@ to justify a decision. When reconciling expert comments, first read
 
 1. Decide whether the request is a review, an audit, or both. Do not edit for an
    audit-only request.
-2. `reviewed/**` is hand-curated — edit it directly. `auto_parsing/**` is
+2. `annotations/**` is curated by hand: edit it in CUC Reviewer, or edit the JSON and check it
+   with `python -m agent.annotations lint` (`agent/annotations/README.md`).
+   `auto_parsing/**` is
    generated: never hand-edit it. If the parser is wrong, fix the pipeline step
    and regenerate (`CLAUDE.md`, and the regenerate-automatic-parsing skill).
 3. Establish what is outstanding before touching anything, with
@@ -42,21 +44,13 @@ python3 <skill-dir>/scripts/review_status.py 1.14
 Columns flagged `<-` have rows still marked `SEEDED from auto-parse`, or `?` on
 a legible surface with no explanation. Both are unfinished work.
 
-## Seed the Column, If Needed
+## Start a New Column
 
-Only when the reviewed file does not yet cover the column:
-
-```bash
-cd agent && ./.venv/bin/python scripts/seed_reviewed_column_range.py 1.14 IV --dry-run
-```
-
-It appends auto-parse rows in the current 8-column reviewed layout, marks every
-one `## SEEDED from auto-parse; not yet hand-reviewed.`, and never rewrites rows
-already present. Drop `--dry-run` to write.
-
-The marker sits behind the `##` because it describes our workflow rather than
-the word, so it stays machine-detectable without reaching a reader. Seeding is
-not reviewing: a seeded column is a worklist, and the marker is what says so.
+`auto_parsing/<TF version>/KTU *.json` is the worklist for a column without
+annotations. CUC Reviewer shows its analyses beside each word and creates the
+annotation with the first save. Each word there has its `language`: the parser
+analyses every word as Ugaritic, so for a word of another language its analysis
+is only a proposal for the case that the label is wrong.
 
 ## Build the Worklist
 
@@ -76,7 +70,7 @@ python3 .agents/skills/audit-onomastic-encoding/scripts/eupt_align.py 1.14 IV
 python3 <skill-dir>/scripts/tropper_index.py lookup --ktu 1.14:IV
 
 # 4. The linter's own DULAT-backed checks.
-cd agent && ./.venv/bin/python linter/lint.py "../reviewed/KTU 1.14.tsv"
+cd agent && ./.venv/bin/python linter/lint.py "../annotations/KTU 1.14.json"
 ```
 
 Then, per contested token, everything the sources say about its line:
@@ -238,7 +232,7 @@ Escalate rather than improvise:
 python3 <skill-dir>/scripts/review_status.py 1.14          # column must be clean
 
 PYTHON="$PWD/agent/.venv/bin/python" \
-  bash .agents/skills/audit-onomastic-encoding/scripts/lint_diff.sh HEAD "KTU 1.14.tsv"
+  bash .agents/skills/audit-onomastic-encoding/scripts/lint_diff.sh HEAD "KTU 1.14.json"
 ```
 
 The column is done when `review_status.py` reports 0 seeded and 0

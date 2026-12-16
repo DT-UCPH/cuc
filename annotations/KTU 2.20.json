@@ -4,10 +4,14 @@
       "alternatives": [
         {
           "analysis": "tḥm/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Diplomatic heading: “Message of the king of Carchemish.”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Diplomatic heading: “Message of the king of Carchemish.”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -18,12 +22,13 @@
           },
           "gloss": "message",
           "id": "8cd2212f-82b3-5cdd-a980-57b0cc774f43",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "n. m. sg. cstr. nom."
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "52b6bf3a-0338-51d6-a5aa-ebc7679dcc87",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -46,14 +51,13 @@
           "surface": "tḥm",
           "tokenId": 214580
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "mlk(I)/",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "mlk (I)"
           },
@@ -62,12 +66,13 @@
           },
           "gloss": "king",
           "id": "d277a4aa-e350-5b63-ab14-97ea4f1d45f6",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "n. m. sg. cstr. gen."
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "d0b1123b-3a19-5c6a-b0a7-d5cc3baba7fa",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -90,17 +95,20 @@
           "surface": "mlk",
           "tokenId": 214581
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "grgmš/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT and the diplomatic heading support the territorial name."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT and the diplomatic heading support the territorial name."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -111,12 +119,13 @@
           },
           "gloss": "Carchemish",
           "id": "e7fe213a-5090-5dcd-b672-f32189b29b2d",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "TN sg. abs. gen."
+          "pos": "TN sg. abs. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "f301d0b9-ace2-50ce-9fdb-40410581b9b0",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -139,14 +148,13 @@
           "surface": "grgmš",
           "tokenId": 214582
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "l(I)",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "l (I)"
           },
@@ -155,12 +163,13 @@
           },
           "gloss": "to",
           "id": "a46c1c1c-8fbf-5094-9c65-ea29e7a6889f",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "prep."
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "824e3dad-2d3c-582c-aa93-a1d2fce47bbe",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -183,14 +192,13 @@
           "surface": "l",
           "tokenId": 214583
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -199,12 +207,13 @@
           },
           "gloss": "?",
           "id": "aa9a45f3-b7ee-5f41-a5f1-678be6a8bb71",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "fa5c941f-9656-5739-8393-ee0338d3bd73",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -227,17 +236,20 @@
           "surface": "xxxx",
           "tokenId": 214584
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "mlk(I)/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "“To [PN], king of Ugarit.”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“To [PN], king of Ugarit.”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -248,12 +260,13 @@
           },
           "gloss": "king",
           "id": "684353ab-fbbf-5faa-bf0d-ff9ea384909f",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "n. m. sg. cstr. gen."
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "c413fd26-16b4-5c26-b0ed-f43735d97613",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -276,14 +289,13 @@
           "surface": "mlk",
           "tokenId": 214585
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "ugrt/",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "ủgrt"
           },
@@ -292,12 +304,13 @@
           },
           "gloss": "Ugarit",
           "id": "dc5fcf77-c95c-5865-b8f5-d0becca3326a",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "TN sg. abs. gen."
+          "pos": "TN sg. abs. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "fdb74f81-18e4-55e2-a34e-136de74e06a1",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -320,17 +333,20 @@
           "surface": "ugrt",
           "tokenId": 214586
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "!!rgm[",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Epistolary directive introducing the message body; infinitive encoding is excluded by the standard address formula."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Epistolary directive introducing the message body; infinitive encoding is excluded by the standard address formula."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -341,12 +357,13 @@
           },
           "gloss": "to say",
           "id": "db14f657-35b9-509a-a4d3-20cbce3841d7",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "vb G impv. 2 m. sg."
+          "pos": "vb G impv. 2 m. sg.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "808df248-29d8-521d-bf42-70cddafeb99e",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -369,17 +386,20 @@
           "surface": "rgm",
           "tokenId": 214587
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "!y!šlm[",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Standard epistolary wish yšlm lk, “may it be well with you.”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Standard epistolary wish yšlm lk, “may it be well with you.”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -390,12 +410,13 @@
           },
           "gloss": "to be well",
           "id": "3d3baee7-6151-5aff-a98e-13169cbfb4e2",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg. juss."
+          "pos": "vb G prefc. 3 m. sg. juss.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "9d701223-6153-5816-8c50-4be408d5e960",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -418,17 +439,20 @@
           "surface": "yšlm",
           "tokenId": 214588
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "l(I)+k",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Pronominal complement in the greeting yšlm lk; recipient is masculine singular."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pronominal complement in the greeting yšlm lk; recipient is masculine singular."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -439,12 +463,13 @@
           },
           "gloss": "with you",
           "id": "3131ba77-1be5-5f74-a83e-2782a70b86be",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "prep. + 2 m. sg. suff."
+          "pos": "prep. + 2 m. sg. suff.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "ad7c5c04-bf1a-5a40-ade6-11a571e97f37",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -467,14 +492,13 @@
           "surface": "lk",
           "tokenId": 214589
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -483,12 +507,13 @@
           },
           "gloss": "?",
           "id": "c14d284f-77b8-5878-b4b4-411c0cbf5c17",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "91fedb30-678b-5f7a-9014-509197343364",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -511,17 +536,20 @@
           "surface": "xxxxxxxm",
           "tokenId": 214590
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "rgm/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT directly cites this attestation under sense 3, “voice.”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT directly cites this attestation under sense 3, “voice.”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -532,12 +560,13 @@
           },
           "gloss": "voice, utterance",
           "id": "269392f5-1af1-513b-bbb7-0ef6f0e91014",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "n. m. sg."
+          "pos": "n. m. sg.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "06eeeee3-e42b-5d05-88d9-7527ef153d9b",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -560,17 +589,20 @@
           "surface": "rgm",
           "tokenId": 214591
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT identifies šknt under /š-k-n/, “assign,” but does not account for the entire written sequence."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT identifies šknt under /š-k-n/, “assign,” but does not account for the entire written sequence."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -581,12 +613,13 @@
           },
           "gloss": "?",
           "id": "50032366-efa4-522d-814e-661bb5fdbcf5",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "8015465e-429a-525c-b0be-9d7f08f03e47",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -609,14 +642,13 @@
           "surface": "xxxxxxšknt",
           "tokenId": 214592
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -625,12 +657,13 @@
           },
           "gloss": "?",
           "id": "29431ecf-1c70-50f1-a2f8-4c507e52ce08",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "7a6bfe8f-2953-52e7-95e9-2f4bd399bf50",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -653,14 +686,13 @@
           "surface": "xxxxxxxxdy",
           "tokenId": 214593
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -669,12 +701,13 @@
           },
           "gloss": "?",
           "id": "f0a3a5fa-a54d-5121-94e2-1b045d1fbbaa",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "2925d53c-42d6-56f0-b557-1f310f4e89ad",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -697,14 +730,13 @@
           "surface": "xxxxxxxxxk",
           "tokenId": 214594
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -713,12 +745,13 @@
           },
           "gloss": "?",
           "id": "3c76af48-403a-54e2-ab76-2f9a7fbac7b2",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "bb21b888-3ddf-5f31-b714-ab8bbd04ba93",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -741,14 +774,13 @@
           "surface": "xxxxxxxxxm",
           "tokenId": 214595
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -757,12 +789,13 @@
           },
           "gloss": "?",
           "id": "c02638ea-9486-5ce6-9b82-250bd9a697c7",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "da915749-741b-5859-b3ca-7df5c37a736c",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -785,14 +818,13 @@
           "surface": "x",
           "tokenId": 214596
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -801,12 +833,13 @@
           },
           "gloss": "?",
           "id": "3172c00d-7a1f-54db-8eb3-9434978e2452",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "ce40f148-e844-5858-b6c7-68bd4d750d51",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -829,14 +862,13 @@
           "surface": "x",
           "tokenId": 214597
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -845,12 +877,13 @@
           },
           "gloss": "?",
           "id": "77421b0e-9a84-5716-813b-e88b1c05f25d",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "27ad6ff3-6937-55ad-833d-2fb5eea1f313",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -873,14 +906,13 @@
           "surface": "x",
           "tokenId": 214598
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -889,12 +921,13 @@
           },
           "gloss": "?",
           "id": "9653a81f-a486-5ce6-9214-b489d3095d71",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "82e8bdab-304f-5320-9824-e3d0c1dd23ea",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -917,17 +950,20 @@
           "surface": "x",
           "tokenId": 214599
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Not identified by DULAT; no independent line-level analysis is available."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Not identified by DULAT; no independent line-level analysis is available."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -938,12 +974,13 @@
           },
           "gloss": "?",
           "id": "8c27611d-c648-536c-9e44-3eb26c282911",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "cf34dc8a-b133-5a7d-aeb7-39b4a7cefdf0",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -966,14 +1003,13 @@
           "surface": "nl",
           "tokenId": 214600
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -982,12 +1018,13 @@
           },
           "gloss": "?",
           "id": "4b31669f-3b64-5d7e-802f-d78f3a6b9a50",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "eb8f0704-b722-5fee-bb2f-f04156060b5f",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1010,14 +1047,13 @@
           "surface": "x",
           "tokenId": 214601
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -1026,12 +1062,13 @@
           },
           "gloss": "?",
           "id": "e4c7abd4-c5cb-5f42-b245-9a56d1767558",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "d7b56c88-28a1-53ea-a9b6-3efa22274dbe",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1054,14 +1091,13 @@
           "surface": "x",
           "tokenId": 214602
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -1070,12 +1106,13 @@
           },
           "gloss": "?",
           "id": "d8488c5c-2980-5e33-8ceb-6634c0a79eaf",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "5a8b0fde-22a1-54fe-a9a3-56b07880504a",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1098,14 +1135,13 @@
           "surface": "yḥxxn",
           "tokenId": 214603
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "k(I)",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "k (I)"
           },
@@ -1114,12 +1150,14 @@
           },
           "gloss": "like",
           "id": "843cd6f8-aa75-5180-b51c-c2f9ac41523e",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "prep."
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
         },
         {
           "analysis": "k(II)",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "k (II)"
           },
@@ -1128,12 +1166,14 @@
           },
           "gloss": "yes, indeed",
           "id": "5099bf9a-2b74-5023-91e5-873173319cab",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "emph. functor"
+          "pos": "emph. functor",
+          "writingSystem": "alphabetic"
         },
         {
           "analysis": "k(III)",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "k (III)"
           },
@@ -1142,12 +1182,13 @@
           },
           "gloss": "that, when",
           "id": "7474f956-eab3-5996-ad46-0dc642ee1c13",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "subordinating or completive functor"
+          "pos": "subordinating or completive functor",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "63b1e5d8-e31f-5f28-bbf4-ce22a31b2177",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1170,14 +1211,13 @@
           "surface": "k",
           "tokenId": 214604
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -1186,12 +1226,13 @@
           },
           "gloss": "?",
           "id": "96966140-fe61-5b37-a763-dc8f7b37a5fc",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "d2437044-b2e0-5cd0-87f7-5875f6a3a388",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1214,14 +1255,13 @@
           "surface": "xx",
           "tokenId": 214605
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -1230,12 +1270,13 @@
           },
           "gloss": "?",
           "id": "02ab09c3-8980-548c-b201-8f73e62d0e89",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "19b02f4a-abc8-5564-a060-7075a7a13755",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1258,14 +1299,13 @@
           "surface": "x",
           "tokenId": 214606
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -1274,12 +1314,13 @@
           },
           "gloss": "?",
           "id": "9b0d35fd-5e03-5566-a302-1629c4d2b307",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "0f0b0866-5103-5281-a1b6-20d798ea356f",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1302,14 +1343,13 @@
           "surface": "x",
           "tokenId": 214607
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -1318,12 +1358,13 @@
           },
           "gloss": "?",
           "id": "1bb08cd1-1c59-5751-aa3f-e36558fbfc50",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "f088e698-81ff-5293-8d07-72499205351f",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1346,14 +1387,13 @@
           "surface": "x",
           "tokenId": 214608
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "w",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "w"
           },
@@ -1362,12 +1402,13 @@
           },
           "gloss": "and",
           "id": "9fc41ae2-c6da-5515-a5bd-d3f76c6be752",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "conj."
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "a5eedd24-af52-5fc7-9623-c7a909062b8c",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1390,14 +1431,13 @@
           "surface": "w",
           "tokenId": 214609
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -1406,12 +1446,13 @@
           },
           "gloss": "?",
           "id": "821f5dbf-692f-5cc6-89fd-f901e22a323d",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "b48f73bf-6615-5779-b1e3-99298dc8dc74",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1434,14 +1475,13 @@
           "surface": "x",
           "tokenId": 214610
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -1450,12 +1490,13 @@
           },
           "gloss": "?",
           "id": "d2c61d20-6927-5c1a-b0dd-30b48f6c5c36",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "4f8d3a1e-68a7-52fc-af12-49fbf0a23df8",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1478,14 +1519,13 @@
           "surface": "x",
           "tokenId": 214611
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -1494,12 +1534,13 @@
           },
           "gloss": "?",
           "id": "c528ba86-d45b-5f9e-99ca-7c927fffa148",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "b883a9aa-06ae-5ed6-9bdb-ba8fb2a305ce",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1522,14 +1563,13 @@
           "surface": "x",
           "tokenId": 214612
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -1538,12 +1578,13 @@
           },
           "gloss": "?",
           "id": "993040f0-67d6-5aff-91ff-797b94ddf322",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "e79561d5-81bb-5877-a688-fa3af03decaa",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1566,14 +1607,13 @@
           "surface": "x",
           "tokenId": 214613
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -1582,12 +1622,13 @@
           },
           "gloss": "?",
           "id": "dae62508-fe52-52e8-874f-b0b039504563",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "092627ac-ee6b-5c75-9bad-e5c2973166b6",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1610,14 +1651,13 @@
           "surface": "x",
           "tokenId": 214614
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -1626,12 +1666,13 @@
           },
           "gloss": "?",
           "id": "3858d3e8-d921-50f3-9c18-2664f005abfb",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "8c327c21-27ef-5135-ab99-d3cf403c45e5",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1654,14 +1695,13 @@
           "surface": "x",
           "tokenId": 214615
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -1670,12 +1710,13 @@
           },
           "gloss": "?",
           "id": "f0141663-ce98-5b1e-ad4b-8b7defc568b3",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "600aa416-9eb1-5eb0-9469-b7c255d20327",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1698,14 +1739,13 @@
           "surface": "r",
           "tokenId": 214616
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -1714,12 +1754,13 @@
           },
           "gloss": "?",
           "id": "698c1906-3e5c-5800-afb6-611606fcea74",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "60fc629a-f3a1-5951-9aef-cd2f2fe14a1a",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1742,14 +1783,13 @@
           "surface": "x",
           "tokenId": 214617
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "?",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "?"
           },
@@ -1758,12 +1798,13 @@
           },
           "gloss": "?",
           "id": "ec4f85e6-d031-5745-a8dd-278b6b8187f0",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "?"
+          "pos": "?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "89877d80-8b47-5d41-98f4-acf0be342394",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1786,8 +1827,7 @@
           "surface": "x",
           "tokenId": 214618
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     }
   ],
   "corpus": {
@@ -1795,6 +1835,6 @@
     "tfVersion": "0.4.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "tablet": "KTU 2.20"
 }

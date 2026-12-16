@@ -14,7 +14,6 @@ from pipeline.dulat_source_provenance import (
 )
 from pipeline.steps.base import TabletRow
 from pipeline.steps.dulat_source_provenance import DulatSourceProvenanceAnnotator
-from scripts.annotate_dulat_source_provenance import annotate_file
 
 
 def _database(path: Path) -> None:
@@ -99,39 +98,6 @@ class DulatSourceProvenanceTest(unittest.TestCase):
             self.assertIn(
                 "DULAT: NOT FOUND | LUPT lemma",
                 out_path.read_text(encoding="utf-8"),
-            )
-
-    def test_reviewed_eight_column_file_keeps_sign_span(self) -> None:
-        with tempfile.TemporaryDirectory() as tmp:
-            db_path = Path(tmp) / "dulat.sqlite"
-            reviewed_path = Path(tmp) / "KTU 1.1.tsv"
-            _database(db_path)
-            reviewed_path.write_text(
-                "1\tw\t[[w]]\tw\tw\tconj.\tund\tOld note.\n",
-                encoding="utf-8",
-            )
-            index = DulatSourceProvenanceIndex.from_sqlite(db_path)
-            self.assertEqual(annotate_file(reviewed_path, index), 1)
-            self.assertEqual(annotate_file(reviewed_path, index), 0)
-            self.assertEqual(
-                reviewed_path.read_text(encoding="utf-8"),
-                "1\tw\t[[w]]\tw\tw\tconj.\tund\tOld note. | LUPT lemma\n",
-            )
-
-    def test_reviewed_seven_column_file_is_annotated(self) -> None:
-        with tempfile.TemporaryDirectory() as tmp:
-            db_path = Path(tmp) / "dulat.sqlite"
-            reviewed_path = Path(tmp) / "KTU 1.1.tsv"
-            _database(db_path)
-            reviewed_path.write_text(
-                "1\tw\tw\tw\tconj.\tund\t\n",
-                encoding="utf-8",
-            )
-            index = DulatSourceProvenanceIndex.from_sqlite(db_path)
-            self.assertEqual(annotate_file(reviewed_path, index), 1)
-            self.assertEqual(
-                reviewed_path.read_text(encoding="utf-8"),
-                "1\tw\tw\tw\tconj.\tund\tLUPT lemma\n",
             )
 
     def test_append_supports_multiple_sources(self) -> None:

@@ -16,6 +16,12 @@ class LintRegressionTest(unittest.TestCase):
 
         self.assertEqual(find_new_issues(baseline, candidate), [])
 
+    def test_compares_a_json_table_with_its_former_tsv(self):
+        for parent in ("auto_parsing/0.4.0/", ""):
+            baseline = parse_lint_issues(f"ERROR /tmp/head/{parent}KTU 1.1.tsv:17 187675 r Broken")
+            candidate = parse_lint_issues(f"ERROR /tmp/stage/{parent}KTU 1.1.json:52 187675 r Broken")
+            self.assertEqual(find_new_issues(baseline, candidate), [])
+
     def test_ignores_mutable_references_inside_messages(self):
         baseline = parse_lint_issues(
             "ERROR /tmp/head/KTU.tsv:803 172717 tn Duplicate feature bundle; first seen on line 802"

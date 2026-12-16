@@ -45,9 +45,8 @@ def parse_args(argv: Sequence[str]) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "paths",
-        nargs="*",
-        default=["reviewed"],
-        help="Reviewed TSV files or directories to scan (default: reviewed)",
+        nargs="+",
+        help="Migrated row files or directories to scan",
     )
     parser.add_argument(
         "--before",

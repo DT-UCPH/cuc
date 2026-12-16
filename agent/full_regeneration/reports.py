@@ -12,8 +12,9 @@ from typing import Any
 from reviewed_evaluation import (
     EvaluationTargetResolver,
     MorphologyAgreementScorer,
-    MorphologyTsvLoader,
+    MorphologyLoader,
 )
+from tablet_json import tablet_name
 
 _SCORING_SUMMARY_KEYS = (
     "compared_ids",
@@ -68,7 +69,7 @@ class ScoringReportWriter:
 
     def __init__(self, reports_dir: Path) -> None:
         self.reports_dir = reports_dir
-        self._loader = MorphologyTsvLoader()
+        self._loader = MorphologyLoader()
         self._resolver = EvaluationTargetResolver()
         self._scorer = MorphologyAgreementScorer()
 
@@ -80,7 +81,8 @@ class ScoringReportWriter:
 
         pairs = self._resolver.resolve(reviewed_root, auto_root)
         if files:
-            pairs = [pair for pair in pairs if pair.label in files]
+            names = {tablet_name(name) for name in files}
+            pairs = [pair for pair in pairs if tablet_name(pair.label) in names]
         file_results = []
         for pair in pairs:
             reviewed = self._loader.load(pair.reviewed_path)

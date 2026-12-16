@@ -5,6 +5,7 @@ from __future__ import annotations
 from collections import defaultdict, deque
 from uuid import UUID, uuid5
 
+from .comments import PARSER, comment_parts, comment_text
 from .legacy import import_tablet
 from .linguistics import lint_morphology
 from .source import TabletSource
@@ -39,7 +40,43 @@ def preserve_alternatives(before: dict, after: dict) -> None:
         row["id"] = str(uuid5(UUID(after["id"]), f"review/{index}/{content_key(row)}"))
 
 
-def add_reviewers(document: dict, actions: list[dict]) -> None:
+def comment_key(comment: dict) -> tuple:
+    return " ".join(comment_text(comment["content"]).split()), bool(comment.get("internal"))
+
+
+def credit_comments(item: dict, before: dict | None, reviewer: str, offered: list[str]) -> None:
+    """Comments that a decision added to a word: the parser's when it offered them, else the reviewer's.
+
+    A decision of an older Reviewer has the comments of a word as one text, so the comments it
+    adds are those the word did not have before.
+    """
+    earlier = [comment for alt in (before or {}).get("alternatives", []) for comment in alt["comments"]]
+    known = {comment_key(comment) for comment in earlier}
+    parser = {" ".join(text.split()) for text in offered}
+
+    def credited(text, internal):
+        values = {"author": PARSER if text in parser else reviewer, "internal": internal}
+        return {key: value for key, value in values.items() if value} | {"content": comment_parts(text)}
+
+    for alternative in item["alternatives"]:
+        comments = []
+        for comment in alternative["comments"]:
+            text, internal = comment_key(comment)
+            if "author" in comment or (text, internal) in known:
+                comments.append(comment)
+                continue
+            # The text an older Reviewer saved begins with the word's comment when the reviewer added to it.
+            kept = next((item for item in earlier if comment_key(item)[1] == internal
+                         and text.startswith(comment_key(item)[0] + " ")), None)
+            if kept:
+                comments += [kept, credited(text[len(comment_key(kept)[0]):].strip(), internal)]
+            else:
+                comments.append(credited(text, internal))
+        alternative["comments"] = comments
+
+
+def add_reviewers(document: dict, actions: list[dict], before: dict | None = None) -> None:
+    previous = {item["id"]: item for item in (before or {}).get("annotations", [])}
     by_token = defaultdict(list)
     for item in document["annotations"]:
         for word in item.get("words", []):
@@ -60,6 +97,7 @@ def add_reviewers(document: dict, actions: list[dict]) -> None:
                     and all(word["tokenId"] in tokens for word in words)
                 ):
                     item["attribution"] = attribution
+                    credit_comments(item, previous.get(item["id"]), action["reviewer"], action.get("offered", []))
 
 
 def issue_key(issue: dict) -> tuple:
@@ -83,7 +121,7 @@ def preview_tablet(source: TabletSource, before: str, after: str, actions: list[
     new_by_id = {item["id"]: item for item in proposed["annotations"]}
     for identifier in old_by_id.keys() & new_by_id.keys():
         preserve_alternatives(old_by_id[identifier], new_by_id[identifier])
-    add_reviewers(proposed, actions)
+    add_reviewers(proposed, actions, old)
     return compare_documents(source, old, proposed, actions)
 
 

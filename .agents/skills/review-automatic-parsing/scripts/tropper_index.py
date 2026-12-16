@@ -25,9 +25,8 @@ ugaritic_ocr checkout found beside the repository. No path is hardcoded. See
 from __future__ import annotations
 
 import argparse
-import csv
-import glob
 import hashlib
+import json
 import re
 import shutil
 import sqlite3
@@ -93,14 +92,11 @@ def corpus_lines():
         return {}, None
     latest = vers[-1]
     out = defaultdict(set)
-    for f in glob.glob(str(latest / "*.tsv")):
-        with open(f, encoding="utf-8") as fh:
-            for row in csv.reader(fh, delimiter="\t"):
-                if not row:
-                    continue
-                m = CORPUS_HDR.match(row[0])
-                if m:
-                    out[m.group(1)].add((m.group(2) or "", m.group(3)))
+    for f in latest.glob("*.json"):
+        for line in json.loads(f.read_text(encoding="utf-8"))["lines"]:
+            m = CORPUS_HDR.match("# " + line["line"])
+            if m:
+                out[m.group(1)].add((m.group(2) or "", m.group(3)))
     return out, latest.name
 
 

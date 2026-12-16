@@ -12,7 +12,7 @@ restated in the public comment. `?` on an undamaged, legible surface with no
 comment is the defect class this reports as `undocumented`.
 
 Usage:
-    review_status.py                     # every reviewed/*.tsv
+    review_status.py                     # every annotations/*.json
     review_status.py 1.14 1.4            # named tablets
     review_status.py 1.14 --rows IV      # list the outstanding rows of a column
 
@@ -21,11 +21,16 @@ See ../SKILL.md.
 from __future__ import annotations
 
 import argparse
-import csv
 import re
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
+
+for parent in Path(__file__).resolve().parents:
+    if (parent / "agent" / "tablet_json.py").is_file():
+        sys.path.insert(0, str(parent / "agent"))
+        break
+from tablet_json import table_lines  # noqa: E402
 
 SEED_MARK = "SEEDED from auto-parse"
 
@@ -46,7 +51,7 @@ AUTO_IDX = {"id": 0, "surface": 1, "analysis": 2, "pos": 4, "comment": 6}
 
 def repo_root(start: Path) -> Path:
     for cand in [start, *start.parents]:
-        if (cand / "reviewed").is_dir() and (cand / "agent").is_dir():
+        if (cand / "annotations").is_dir() and (cand / "agent").is_dir():
             return cand
     raise SystemExit("run from inside the cuc-origin repo")
 
@@ -71,21 +76,18 @@ def is_broken(surface: str, sign_span: str = "") -> bool:
 
 def read_rows(path: Path):
     """Yield (column, row, idx) for data rows, tracking the current column."""
-    with path.open(encoding="utf-8") as fh:
-        reader = csv.reader(fh, delimiter="\t")
-        header = next(reader, None)
-        idx = REVIEWED_IDX if header and "sign span" in header else AUTO_IDX
-        column = None
-        for row in reader:
-            if not row:
-                continue
-            marker = HEADER_RE.match(row[0])
-            if marker:
-                column = marker.group(2) or "-"
-                continue
-            if not row[0].strip().isdigit():
-                continue
-            yield column, row, idx
+    reader = iter(row.split("\t") for row in table_lines(path) if row)
+    header = next(reader, None)
+    idx = REVIEWED_IDX if header and "sign span" in header else AUTO_IDX
+    column = None
+    for row in reader:
+        marker = HEADER_RE.match(row[0])
+        if marker:
+            column = marker.group(2) or "-"
+            continue
+        if not row[0].strip().isdigit():
+            continue
+        yield column, row, idx
 
 
 def scan(path: Path):
@@ -153,15 +155,15 @@ def main() -> int:
     args = ap.parse_args()
 
     root = repo_root(Path.cwd().resolve())
-    reviewed = root / "reviewed"
+    reviewed = root / "annotations"
 
     if args.tablets:
-        paths = [reviewed / f"KTU {t}.tsv" for t in args.tablets]
+        paths = [reviewed / f"KTU {t}.json" for t in args.tablets]
         missing = [p for p in paths if not p.exists()]
         if missing:
             raise SystemExit(f"no such reviewed file: {missing[0]}")
     else:
-        paths = sorted(reviewed.glob("*.tsv"))
+        paths = sorted(reviewed.glob("*.json"))
 
     all_clean = True
     for path in paths:

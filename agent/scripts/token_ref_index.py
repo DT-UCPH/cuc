@@ -11,6 +11,7 @@ if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
 from project_paths import get_project_paths  # noqa: E402
+from tablet_json import table_lines  # noqa: E402
 
 
 @dataclass
@@ -34,29 +35,27 @@ def parse_ref_header(raw: str) -> Optional[str]:
 
 def iter_token_refs(path: Path) -> Iterable[TokenRef]:
     current_ref = ""
-    with path.open("r", encoding="utf-8") as handle:
-        for idx, raw in enumerate(handle, start=1):
-            ref = parse_ref_header(raw)
-            if ref is not None:
-                current_ref = ref
-                continue
-            line = raw.rstrip("\n")
-            if not line:
-                continue
-            parts = line.split("\t")
-            if len(parts) < 2:
-                continue
-            line_id = (parts[0] or "").strip()
-            if not line_id.isdigit():
-                continue
-            surface = (parts[1] or "").strip()
-            yield TokenRef(
-                file=str(path),
-                line_no=idx,
-                line_id=line_id,
-                surface=surface,
-                ref=current_ref,
-            )
+    for idx, line in enumerate(table_lines(path), start=1):
+        ref = parse_ref_header(line)
+        if ref is not None:
+            current_ref = ref
+            continue
+        if not line:
+            continue
+        parts = line.split("\t")
+        if len(parts) < 2:
+            continue
+        line_id = (parts[0] or "").strip()
+        if not line_id.isdigit():
+            continue
+        surface = (parts[1] or "").strip()
+        yield TokenRef(
+            file=str(path),
+            line_no=idx,
+            line_id=line_id,
+            surface=surface,
+            ref=current_ref,
+        )
 
 
 def discover_files(explicit: List[str], glob_pattern: str) -> List[Path]:
@@ -68,12 +67,12 @@ def discover_files(explicit: List[str], glob_pattern: str) -> List[Path]:
 def main() -> None:
     paths = get_project_paths(REPO_ROOT)
     parser = argparse.ArgumentParser(
-        description="Index token IDs to KTU reference headers in TSV files."
+        description="Index token IDs to KTU references in tablet files."
     )
     parser.add_argument(
         "files",
         nargs="*",
-        help="TSV files to scan. If omitted, --glob is used.",
+        help="Tablet files to scan. If omitted, --glob is used.",
     )
     parser.add_argument(
         "--glob",

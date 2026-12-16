@@ -8,6 +8,7 @@ import unittest
 from pathlib import Path
 
 from full_regeneration.reports import RerunDeltaWriter, ScoringReportWriter
+from tablet_json import build_table, format_table, write_table
 
 
 class FullRegenerationReportsTest(unittest.TestCase):
@@ -18,15 +19,17 @@ class FullRegenerationReportsTest(unittest.TestCase):
             auto = root / "auto"
             reviewed.mkdir()
             auto.mkdir()
-            header = "id\tsurface form\tsign span\tmorphological parsing\tDULAT\tPOS\tgloss\tcomments\n"
-            (reviewed / "KTU 1.5.tsv").write_text(header + "1\tx\tx\t?\t?\t?\t?\t\n")
-            (reviewed / "KTU 2.10.tsv").write_text(header + "broken\n")
-            (auto / "KTU 1.5.tsv").write_text("1\tx\t?\t?\t?\t?\t\n")
-            result = ScoringReportWriter(root / "reports").generate(
-                reviewed_root=reviewed, auto_root=auto, files=("KTU 1.5.tsv",),
-            )
-            self.assertEqual(result.current["requested_files"], ["KTU 1.5.tsv"])
-            self.assertEqual([f["label"] for f in result.current["files"]], ["KTU 1.5.tsv"])
+            table = format_table(build_table(["# KTU 1.5 I:1", "1\tx\t?\t?\t?\t?\t"], "KTU 1.5", "0.4.0", None))
+            (reviewed / "KTU 1.5.json").write_text(table)
+            (reviewed / "KTU 2.10.json").write_text("broken")
+            (auto / "KTU 1.5.json").write_text(table)
+            for name in ("KTU 1.5", "KTU 1.5.json", "KTU 1.5.tsv"):
+                with self.subTest(name=name):
+                    result = ScoringReportWriter(root / "reports").generate(
+                        reviewed_root=reviewed, auto_root=auto, files=(name,),
+                    )
+                    self.assertEqual(result.current["requested_files"], [name])
+                    self.assertEqual([f["label"] for f in result.current["files"]], ["KTU 1.5.json"])
 
     def test_rerun_delta_writer_builds_lint_and_scoring_deltas(self) -> None:
         with tempfile.TemporaryDirectory() as tmp_dir:
@@ -65,7 +68,7 @@ class FullRegenerationReportsTest(unittest.TestCase):
                     },
                     "files": [
                         {
-                            "label": "KTU 1.3.tsv",
+                            "label": "KTU 1.3.json",
                             "summary": {
                                 "compared_ids": 50,
                                 "exact_set_accuracy": 0.5,
@@ -92,7 +95,7 @@ class FullRegenerationReportsTest(unittest.TestCase):
                     },
                     "files": [
                         {
-                            "label": "KTU 1.3.tsv",
+                            "label": "KTU 1.3.json",
                             "summary": {
                                 "compared_ids": 51,
                                 "exact_set_accuracy": 0.52,
@@ -109,7 +112,7 @@ class FullRegenerationReportsTest(unittest.TestCase):
             self.assertEqual(payload["lint_delta"]["by_severity"]["ERROR"], -2)
             self.assertEqual(payload["largest_problem_deltas"][0]["problem_type"], "A")
             self.assertAlmostEqual(payload["scoring_delta"]["macro_f1"], 0.01)
-            self.assertEqual(payload["per_file_scoring_delta"]["KTU 1.3.tsv"]["compared_ids"], 1)
+            self.assertEqual(payload["per_file_scoring_delta"]["KTU 1.3.json"]["compared_ids"], 1)
             self.assertTrue((reports_dir / "rerun_delta_summary.md").exists())
             self.assertTrue((reports_dir / "rerun_delta_summary.json").exists())
 
@@ -147,18 +150,10 @@ class FullRegenerationReportsTest(unittest.TestCase):
             auto_dir = repo_root / "auto"
             reviewed_dir.mkdir(parents=True)
             auto_dir.mkdir(parents=True)
-            reviewed_content = (
-                "id\tsurface form\tmorphological parsing\tDULAT\tPOS\tgloss\tcomments\n"
-                "# KTU 1.test I:1\t\t\t\t\t\t\n"
-                "1\tytn\t!y!(ytn[\t/y-t-n/\tvb\tto give\t\n"
-            )
-            auto_content = (
-                "id\tsurface form\tmorphological parsing\tDULAT\tPOS\tgloss\tcomments\n"
-                "# KTU 1.test I:1\t\t\t\t\t\t\n"
-                "1\tytn\t!y!(ytn[\t/y-t-n/\tvb\tto give\t\n"
-            )
-            (reviewed_dir / "KTU 1.test.tsv").write_text(reviewed_content, encoding="utf-8")
-            (auto_dir / "KTU 1.test.tsv").write_text(auto_content, encoding="utf-8")
+            table = build_table(
+                ["# KTU 1.test I:1", "1\tytn\t!y!(ytn[\t/y-t-n/\tvb\tto give\t"], "KTU 1.test", "0.4.0", None)
+            write_table(reviewed_dir / "KTU 1.test.json", table)
+            write_table(auto_dir / "KTU 1.test.json", table)
 
             writer = ScoringReportWriter(reports_dir)
             artifacts = writer.generate(reviewed_root=reviewed_dir, auto_root=auto_dir)
@@ -170,7 +165,7 @@ class FullRegenerationReportsTest(unittest.TestCase):
             delta_text = (reports_dir / "reviewed_morphology_report_delta.md").read_text(
                 encoding="utf-8"
             )
-            self.assertIn("KTU 1.test.tsv", delta_text)
+            self.assertIn("KTU 1.test.json", delta_text)
             self.assertEqual(artifacts.current["summary"]["compared_ids"], 1)
 
 

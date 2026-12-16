@@ -5,7 +5,6 @@ import unittest
 from pathlib import Path
 
 from linter.lint import lint_file
-from reviewed_evaluation.loader import MorphologyTsvLoader
 
 
 HEADER = "id\tsurface form\tsign span\tmorphological parsing\tDULAT\tPOS\tgloss\tcomments\n"
@@ -34,8 +33,6 @@ class ReviewedSchemaTest(unittest.TestCase):
                 # Header, not directory name, identifies this schema.
                 path = Path(tmp) / "expert.tsv"
                 path.write_text(HEADER + row + "\n", encoding="utf-8")
-                with self.assertRaisesRegex(ValueError, r"expert.tsv:2: Expected"):
-                    MorphologyTsvLoader().load(path)
                 issues = self.lint(path)
                 structural = [i for i in issues if i.message.startswith("Expected")]
                 self.assertEqual(len(structural), 1)
@@ -50,19 +47,7 @@ class ReviewedSchemaTest(unittest.TestCase):
                 + VALID.replace("qrd(I)/~m", "qrd(I)/m") + "\n"
                 + "158777\t\t\t?\t?\t?\t?\t\n", encoding="utf-8",
             )
-            dataset = MorphologyTsvLoader().load(path)
-            self.assertEqual(dataset.token_count, 2)
-            self.assertEqual(len(dataset.tokens_by_id["158776"].analyses), 2)
             self.assertFalse([i for i in self.lint(path) if i.message.startswith("Expected")])
-
-    def test_legacy_seven_column_loader_keeps_compatibility(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            path = Path(tmp) / "legacy.tsv"
-            path.write_text(
-                HEADER.replace("sign span\t", "")
-                + "1\tx\t?\t?\t?\t?\n", encoding="utf-8",
-            )
-            self.assertEqual(MorphologyTsvLoader().load(path).token_count, 1)
 
 
 if __name__ == "__main__":

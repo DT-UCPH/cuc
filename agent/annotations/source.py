@@ -5,8 +5,11 @@ from __future__ import annotations
 from collections import Counter
 from dataclasses import dataclass
 import hashlib
+from hashlib import sha256
 import json
 from pathlib import Path
+
+WORD_LANGUAGES_FILENAME = "word_languages.json"
 
 
 @dataclass(frozen=True)
@@ -25,7 +28,12 @@ class Word:
         return {"line": self.line, "occurrence": self.occurrence, "offset": self.offset + offset}
 
     def reference(self) -> dict:
-        return {"tokenId": self.token, "surface": self.surface, "signSpan": self.sign_span}
+        return {"tokenId": self.token, "surface": reviewed_surface(self.surface), "signSpan": self.sign_span}
+
+
+def reviewed_surface(surface: str) -> str:
+    """Spell ayin ˤ, as reviewed surfaces do; TF and the sign span print ʿ."""
+    return surface.translate(str.maketrans("ʿʕ", "ˤˤ"))
 
 
 def normalized_surface(surface: str) -> str:
@@ -149,6 +157,40 @@ class TabletSource:
         return self.absolute(target["start"]), self.absolute(target["end"]), annotation["id"]
 
 
+def read_object(path: Path) -> dict:
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise ValueError(f"Expected a JSON object in {path}")
+    return data
+
+
+def word_languages(directory: Path) -> dict | None:
+    """The words that TF does not label Ugaritic, by tablet: the Reviewer's export or the toolkit's own."""
+    reviewer = directory / "languages.json"
+    if reviewer.is_file():
+        return read_object(reviewer)["tablets"]
+    toolkit = directory / WORD_LANGUAGES_FILENAME
+    if not toolkit.is_file():
+        return None
+    names = {name: name.lower() for name in ("Ugaritic", "Hurrian", "Akkadian", "Sumerian", "Hittite", "Egyptian")}
+    names[None] = "unassigned"
+    manifest = read_object(toolkit)
+    # The manifest describes the files it was written with. A file exported again without it
+    # would get the languages of other words, so a stale manifest is refused.
+    for path in sorted(directory.glob("*.tsv")):
+        entry = manifest.get(path.name)
+        if entry is None or entry.get("sha256") != sha256(path.read_bytes()).hexdigest():
+            raise ValueError(f"{toolkit.name} does not describe {path.name} as it is now. Export the TF source again.")
+    result = {}
+    for filename, entry in manifest.items():
+        unknown = set(entry["skipped"].values()) - names.keys()
+        if unknown:
+            raise ValueError(f"Unknown TF language {sorted(map(str, unknown))[0]!r} in {toolkit}")
+        result[filename.removesuffix(".tsv")] = {
+            token: names[value] for token, value in entry["skipped"].items() if names[value] != "ugaritic"}
+    return result
+
+
 class SourceExport:
     """Read the existing raw TF export or the Reviewer's rich export."""
 
@@ -156,39 +198,13 @@ class SourceExport:
         self.directory = directory
         self.version = version
         manifest = directory.parent / "navigation.json"
-        if manifest.is_file() and self._read(manifest)["version"] != version:
+        if manifest.is_file() and read_object(manifest)["version"] != version:
             raise ValueError("Navigation export was generated from another TF version")
         readings_path = directory / "readings.json"
-        self.readings = self._read(readings_path) if readings_path.is_file() else None
+        self.readings = read_object(readings_path) if readings_path.is_file() else None
         boundaries_path = directory / "boundaries.json"
-        self.boundaries = self._read(boundaries_path) if boundaries_path.is_file() else {}
-        self.languages = self._languages(directory)
-
-    @classmethod
-    def _languages(cls, directory: Path) -> dict | None:
-        """Word languages by tablet: the Reviewer's export or the toolkit's own."""
-        reviewer = directory / "languages.json"
-        if reviewer.is_file():
-            return cls._read(reviewer)["tablets"]
-        toolkit = directory / "word_languages.json"
-        if not toolkit.is_file():
-            return None
-        names = {"Ugaritic": "ugaritic", "Hurrian": "hurrian", "Akkadian": "akkadian", None: "unassigned"}
-        result = {}
-        for filename, entry in cls._read(toolkit).items():
-            unknown = set(entry["skipped"].values()) - names.keys()
-            if unknown:
-                raise ValueError(f"Unknown TF language {sorted(map(str, unknown))[0]!r} in {toolkit}")
-            result[filename.removesuffix(".tsv")] = {
-                token: names[value] for token, value in entry["skipped"].items() if names[value] != "ugaritic"}
-        return result
-
-    @staticmethod
-    def _read(path: Path) -> dict:
-        data = json.loads(path.read_text(encoding="utf-8"))
-        if not isinstance(data, dict):
-            raise ValueError(f"Expected a JSON object in {path}")
-        return data
+        self.boundaries = read_object(boundaries_path) if boundaries_path.is_file() else {}
+        self.languages = word_languages(directory)
 
     def tablet(self, tablet: str) -> TabletSource:
         tsv = (self.directory / f"{tablet}.tsv").read_text(encoding="utf-8")

@@ -44,7 +44,7 @@ Examples:
   form, yielding `]n]ḫt(ʔ[&u`. The angle brackets themselves do not imply `]n]`.
 
 Validate the final analysis against the edited reading, not the pre-edit physical token and
-not the raw sign-span punctuation. Preserve the full sign span in reviewed TSVs.
+not the raw sign-span punctuation. Preserve the full sign span in annotations.
 
 ## Comment and Source Discipline
 
