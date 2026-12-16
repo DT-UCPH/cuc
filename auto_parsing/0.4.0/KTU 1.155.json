@@ -1,40 +1,40 @@
 {"schemaVersion": 1, "tablet": "KTU 1.155", "tfVersion": "0.4.0", "lines": [
  {"line": "KTU 1.155 1", "words": [
   {"tokenId": 212670, "surface": "kbd", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "kbd(II)/", "dulat": "kbd (II)", "pos": "n. m. sg. abs. nom.", "gloss": "total (quantity or price)", "comment": ""}
+   {"analysis": "kbd(II)/", "dulat": "kbd (II)", "pos": "n. m. sg. abs. nom.", "gloss": "total (quantity or price)", "comment": "", "lexemes": [{"id": "ULR-01744"}]}
   ]},
   {"tokenId": 212671, "surface": "ḥ", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "ḥ/", "dulat": "ḥ", "pos": "n. m. abs. nom.", "gloss": "life", "comment": ""}
+   {"analysis": "ḥ/", "dulat": "ḥ", "pos": "n. m. abs. nom.", "gloss": "life", "comment": "", "lexemes": [{"id": "ULR-04334"}]}
   ]}
  ]},
  {"line": "KTU 1.155 2", "words": [
   {"tokenId": 212672, "surface": "k", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "+k", "dulat": "-k (I)", "pos": "", "gloss": "", "comment": ""},
-   {"analysis": "~k", "dulat": "-k (II)", "pos": "", "gloss": "", "comment": ""},
-   {"analysis": "k(III)", "dulat": "k (III)", "pos": "Subordinating or completive functor", "gloss": "when", "comment": ""},
-   {"analysis": "k(I)", "dulat": "k (I)", "pos": "prep.", "gloss": "like", "comment": ""},
-   {"analysis": "k(II)", "dulat": "k (II)", "pos": "emph. functor", "gloss": "yes", "comment": ""}
+   {"analysis": "+k", "dulat": "-k (I)", "pos": "", "gloss": "", "comment": "", "lexemes": [{"id": "ULR-00032"}]},
+   {"analysis": "~k", "dulat": "-k (II)", "pos": "", "gloss": "", "comment": "", "lexemes": [{"id": "ULR-00033"}]},
+   {"analysis": "k(III)", "dulat": "k (III)", "pos": "Subordinating or completive functor", "gloss": "when", "comment": "", "lexemes": [{"id": "ULR-01734"}]},
+   {"analysis": "k(I)", "dulat": "k (I)", "pos": "prep.", "gloss": "like", "comment": "", "lexemes": [{"id": "ULR-01732"}]},
+   {"analysis": "k(II)", "dulat": "k (II)", "pos": "emph. functor", "gloss": "yes", "comment": "", "lexemes": [{"id": "ULR-01733"}]}
   ]},
   {"tokenId": 212673, "surface": "ymm", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "ym(I)/m", "dulat": "ym (I)", "pos": "n. m. pl. abs. nom.", "gloss": "1) day d) in conj. with (vb) expressions (when)", "comment": ""},
-   {"analysis": "ym(II)/~m", "dulat": "ym (II)", "pos": "n. m. sg. abs. nom.", "gloss": "sea", "comment": ""}
+   {"analysis": "ym(I)/m", "dulat": "ym (I)", "pos": "n. m. pl. abs. nom.", "gloss": "1) day d) in conj. with (vb) expressions (when)", "comment": "", "lexemes": [{"id": "ULR-03590"}]},
+   {"analysis": "ym(II)/~m", "dulat": "ym (II)", "pos": "n. m. sg. abs. nom.", "gloss": "sea", "comment": "", "lexemes": [{"id": "ULR-03591"}]}
   ]},
   {"tokenId": 212674, "surface": "x", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "", "lexemes": [{"unresolved": "not-found"}]}
   ]}
  ]},
  {"line": "KTU 1.155 3", "words": [
   {"tokenId": 212675, "surface": "ym", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "ym(I)/", "dulat": "ym (I)", "pos": "n. m. sg. cstr. nom.", "gloss": "day", "comment": ""},
-   {"analysis": "ym(I)/", "dulat": "ym (I)", "pos": "n. m. sg. abs. nom.", "gloss": "day", "comment": ""},
-   {"analysis": "ym(II)/", "dulat": "ym (II)", "pos": "DN m. sg. abs. nom.", "gloss": "Yammu/the god “Sea”", "comment": ""},
-   {"analysis": "ym(II)/", "dulat": "ym (II)", "pos": "n. m. sg. abs. nom.", "gloss": "sea", "comment": ""}
+   {"analysis": "ym(I)/", "dulat": "ym (I)", "pos": "n. m. sg. cstr. nom.", "gloss": "day", "comment": "", "lexemes": [{"id": "ULR-03590"}]},
+   {"analysis": "ym(I)/", "dulat": "ym (I)", "pos": "n. m. sg. abs. nom.", "gloss": "day", "comment": "", "lexemes": [{"id": "ULR-03590"}]},
+   {"analysis": "ym(II)/", "dulat": "ym (II)", "pos": "DN m. sg. abs. nom.", "gloss": "Yammu/the god “Sea”", "comment": "", "lexemes": [{"id": "ULR-kfdzhj"}]},
+   {"analysis": "ym(II)/", "dulat": "ym (II)", "pos": "n. m. sg. abs. nom.", "gloss": "sea", "comment": "", "lexemes": [{"id": "ULR-03591"}]}
   ]},
   {"tokenId": 212676, "surface": "šḥl", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT: NOT FOUND"}
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT: NOT FOUND", "lexemes": [{"unresolved": "not-found"}]}
   ]},
   {"tokenId": 212677, "surface": "", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "", "lexemes": [{"unresolved": "not-found"}]}
   ]}
  ]}
 ]}

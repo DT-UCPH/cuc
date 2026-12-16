@@ -1,106 +1,106 @@
 {"schemaVersion": 1, "tablet": "KTU 2.15", "tfVersion": "0.4.0", "lines": [
  {"line": "KTU 2.15 1", "words": [
   {"tokenId": 214449, "surface": "gnryn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT: NOT FOUND"}
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT: NOT FOUND", "lexemes": [{"unresolved": "not-found"}]}
   ]}
  ]},
  {"line": "KTU 2.15 2", "words": [
   {"tokenId": 214450, "surface": "l", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "l(I)", "dulat": "l (I)", "pos": "prep.", "gloss": "to", "comment": ""}
+   {"analysis": "l(I)", "dulat": "l (I)", "pos": "prep.", "gloss": "to", "comment": "", "lexemes": [{"id": "ULR-01983"}]}
   ]},
   {"tokenId": 214451, "surface": "mlkytn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "mlkytn/", "dulat": "mlkytn", "pos": "PN sg. abs. gen.", "gloss": "mlkytn", "comment": ""}
+   {"analysis": "mlkytn/", "dulat": "mlkytn", "pos": "PN sg. abs. gen.", "gloss": "mlkytn", "comment": "", "lexemes": [{"id": "ULR-02179"}]}
   ]}
  ]},
  {"line": "KTU 2.15 3", "words": [
   {"tokenId": 214452, "surface": "ḥnny", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "ḥnn[+y", "dulat": "/ḥ-n-n/", "pos": "vb G prefc.", "gloss": "to be / appear kind", "comment": ""},
-   {"analysis": "ḥnn[:d+y", "dulat": "/ḥ-n-n/", "pos": "vb D prefc.", "gloss": "1) to be / appear kind", "comment": ""}
+   {"analysis": "ḥnn[+y", "dulat": "/ḥ-n-n/", "pos": "vb G prefc.", "gloss": "to be / appear kind", "comment": "", "lexemes": [{"id": "ULR-00509"}]},
+   {"analysis": "ḥnn[:d+y", "dulat": "/ḥ-n-n/", "pos": "vb D prefc.", "gloss": "1) to be / appear kind", "comment": "", "lexemes": [{"id": "ULR-00509"}]}
   ]},
   {"tokenId": 214453, "surface": "l", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "l(I)", "dulat": "l (I)", "pos": "prep.", "gloss": "to", "comment": ""}
+   {"analysis": "l(I)", "dulat": "l (I)", "pos": "prep.", "gloss": "to", "comment": "", "lexemes": [{"id": "ULR-01983"}]}
   ]},
   {"tokenId": 214454, "surface": "pn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "pn(m/", "dulat": "pnm", "pos": "n. m. pl. tant. gen.", "gloss": "in front", "comment": ""}
+   {"analysis": "pn(m/", "dulat": "pnm", "pos": "n. m. pl. tant. gen.", "gloss": "in front", "comment": "", "lexemes": [{"id": "ULR-02726"}]}
   ]},
   {"tokenId": 214455, "surface": "mlk", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "mlk(I)/", "dulat": "mlk (I)", "pos": "n. m. sg. abs. nom.", "gloss": "1) king a) human sovereign in gen", "comment": ""}
+   {"analysis": "mlk(I)/", "dulat": "mlk (I)", "pos": "n. m. sg. abs. nom.", "gloss": "1) king a) human sovereign in gen", "comment": "", "lexemes": [{"id": "ULR-05771"}]}
   ]}
  ]},
  {"line": "KTU 2.15 4", "words": [
   {"tokenId": 214456, "surface": "šink", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "šin/+k", "dulat": "šỉn", "pos": "n. m. cstr. nom.", "gloss": "2) rim (?)", "comment": ""}
+   {"analysis": "šin/+k", "dulat": "šỉn", "pos": "n. m. cstr. nom.", "gloss": "2) rim (?)", "comment": "", "lexemes": [{"id": "ULR-03889"}]}
   ]},
   {"tokenId": 214457, "surface": "itn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "!(ʔ&i!(ytn[", "dulat": "/y-t-n/", "pos": "vb", "gloss": "1) to give", "comment": ""}
+   {"analysis": "!(ʔ&i!(ytn[", "dulat": "/y-t-n/", "pos": "vb", "gloss": "1) to give", "comment": "", "lexemes": [{"id": "ULR-00349"}]}
   ]}
  ]},
  {"line": "KTU 2.15 5", "words": [
   {"tokenId": 214458, "surface": "rˤy", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "rˤy(I)/", "dulat": "rʕy (I)", "pos": "n. m. du. cstr. nom.", "gloss": "shepherd", "comment": ""},
-   {"analysis": "rˤy(I)/", "dulat": "rʕy (I)", "pos": "n. m. sg. abs. nom.", "gloss": "shepherd", "comment": ""},
-   {"analysis": "rˤ/+y", "dulat": "rʕ", "pos": "n. m. sg. cstr. nom.", "gloss": "companion", "comment": ""}
+   {"analysis": "rˤy(I)/", "dulat": "rʕy (I)", "pos": "n. m. du. cstr. nom.", "gloss": "shepherd", "comment": "", "lexemes": [{"id": "ULR-03037"}]},
+   {"analysis": "rˤy(I)/", "dulat": "rʕy (I)", "pos": "n. m. sg. abs. nom.", "gloss": "shepherd", "comment": "", "lexemes": [{"id": "ULR-03037"}]},
+   {"analysis": "rˤ/+y", "dulat": "rʕ", "pos": "n. m. sg. cstr. nom.", "gloss": "companion", "comment": "", "lexemes": [{"id": "ULR-03034"}]}
   ]},
   {"tokenId": 214459, "surface": "šṣa", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT candidates (no reconstructable encoding): /y-ṣ-ʔ/ - to make (someone) leave, take out"}
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT candidates (no reconstructable encoding): /y-ṣ-ʔ/ - to make (someone) leave, take out", "lexemes": [{"unresolved": "not-found"}]}
   ]},
   {"tokenId": 214460, "surface": "idn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "idn/", "dulat": "ỉdn", "pos": "n. m. sg. abs. nom.", "gloss": "authorisation", "comment": ""}
+   {"analysis": "idn/", "dulat": "ỉdn", "pos": "n. m. sg. abs. nom.", "gloss": "authorisation", "comment": "", "lexemes": [{"id": "ULR-01535"}]}
   ]},
   {"tokenId": 214461, "surface": "ly", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "l(I)+y", "dulat": "l (I)", "pos": "prep.", "gloss": "4) introducing a complement of the addressee", "comment": ""}
+   {"analysis": "l(I)+y", "dulat": "l (I)", "pos": "prep.", "gloss": "4) introducing a complement of the addressee", "comment": "", "lexemes": [{"id": "ULR-01983"}]}
   ]}
  ]},
  {"line": "KTU 2.15 6", "words": [
   {"tokenId": 214462, "surface": "l", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "l(I)", "dulat": "l (I)", "pos": "prep.", "gloss": "to", "comment": ""}
+   {"analysis": "l(I)", "dulat": "l (I)", "pos": "prep.", "gloss": "to", "comment": "", "lexemes": [{"id": "ULR-01983"}]}
   ]},
   {"tokenId": 214463, "surface": "šmin", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "šmn(I)/", "dulat": "šmn (I)", "pos": "n. m. abs. gen.", "gloss": "oil", "comment": "Edited reading: šmn"}
+   {"analysis": "šmn(I)/", "dulat": "šmn (I)", "pos": "n. m. abs. gen.", "gloss": "oil", "comment": "Edited reading: šmn", "lexemes": [{"id": "ULR-03934", "sense": "ULR-03934-1"}]}
   ]},
   {"tokenId": 214464, "surface": "iṯr", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "(ʔ&iṯr[", "dulat": "/ʔ-ṯ-r/", "pos": "vb G impv. 2", "gloss": "to go, follow", "comment": ""}
+   {"analysis": "(ʔ&iṯr[", "dulat": "/ʔ-ṯ-r/", "pos": "vb G impv. 2", "gloss": "to go, follow", "comment": "", "lexemes": [{"id": "ULR-00452"}]}
   ]},
   {"tokenId": 214465, "surface": "hw", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "hw", "dulat": "hw", "pos": "pers. pn.", "gloss": "he", "comment": ""}
+   {"analysis": "hw", "dulat": "hw", "pos": "pers. pn.", "gloss": "he", "comment": "", "lexemes": [{"id": "ULR-01491", "sense": "ULR-01491-1"}]}
   ]}
  ]},
  {"line": "KTU 2.15 7", "words": [
   {"tokenId": 214466, "surface": "p", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "p(I)", "dulat": "p (I)", "pos": "conj. functor", "gloss": "and", "comment": ""},
-   {"analysis": "p(III)/", "dulat": "p (III)", "pos": "n. m.", "gloss": "mouth", "comment": ""},
-   {"analysis": "p(II)", "dulat": "p (II)", "pos": "adv.", "gloss": "here", "comment": ""}
+   {"analysis": "p(I)", "dulat": "p (I)", "pos": "conj. functor", "gloss": "and", "comment": "", "lexemes": [{"id": "ULR-02660"}]},
+   {"analysis": "p(III)/", "dulat": "p (III)", "pos": "n. m.", "gloss": "mouth", "comment": "", "lexemes": [{"id": "ULR-02662", "sense": "ULR-02662-1"}]},
+   {"analysis": "p(II)", "dulat": "p (II)", "pos": "adv.", "gloss": "here", "comment": "", "lexemes": [{"id": "ULR-02661"}]}
   ]},
   {"tokenId": 214467, "surface": "iḫdn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "(ʔ&iḫd[+n", "dulat": "/ʔ-ḫ-d(/ḏ)/", "pos": "vb G prefc.", "gloss": "to collect, to take (back), grasp, seize, hold", "comment": ""}
+   {"analysis": "(ʔ&iḫd[+n", "dulat": "/ʔ-ḫ-d(/ḏ)/", "pos": "vb G prefc.", "gloss": "to collect, to take (back), grasp, seize, hold", "comment": "", "lexemes": [{"id": "ULR-00447", "sense": "ULR-00447-1"}]}
   ]},
   {"tokenId": 214468, "surface": "gnryn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT: NOT FOUND"}
+   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT: NOT FOUND", "lexemes": [{"unresolved": "not-found"}]}
   ]}
  ]},
  {"line": "KTU 2.15 8", "words": [
   {"tokenId": 214469, "surface": "im", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "im", "dulat": "ỉm", "pos": "conj.", "gloss": "1) cond. conj. if", "comment": ""}
+   {"analysis": "im", "dulat": "ỉm", "pos": "conj.", "gloss": "1) cond. conj. if", "comment": "", "lexemes": [{"id": "ULR-01621"}]}
   ]},
   {"tokenId": 214470, "surface": "mlkytn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "mlkytn/", "dulat": "mlkytn", "pos": "PN sg. abs. nom.", "gloss": "mlkytn", "comment": ""}
+   {"analysis": "mlkytn/", "dulat": "mlkytn", "pos": "PN sg. abs. nom.", "gloss": "mlkytn", "comment": "", "lexemes": [{"id": "ULR-02179"}]}
   ]},
   {"tokenId": 214471, "surface": "yrgm", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "!y!rgm[", "dulat": "/r-g-m/", "pos": "vb G prefc. 3 m. sg.", "gloss": "to say, tell, announce, communicate, inform", "comment": ""},
-   {"analysis": "!y!rgm[:pass", "dulat": "/r-g-m/", "pos": "vb Gpass prefc. 3 m. sg.", "gloss": "to answer", "comment": ""}
+   {"analysis": "!y!rgm[", "dulat": "/r-g-m/", "pos": "vb G prefc. 3 m. sg.", "gloss": "to say, tell, announce, communicate, inform", "comment": "", "lexemes": [{"id": "ULR-00284", "sense": "ULR-00284-1"}]},
+   {"analysis": "!y!rgm[:pass", "dulat": "/r-g-m/", "pos": "vb Gpass prefc. 3 m. sg.", "gloss": "to answer", "comment": "", "lexemes": [{"id": "ULR-00284"}]}
   ]}
  ]},
  {"line": "KTU 2.15 9", "words": [
   {"tokenId": 214472, "surface": "aḫnnn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "!(ʔ&a!ḫnn[:d+n", "dulat": "/ḫ-n-n/", "pos": "vb D prefc. 1 c. sg.", "gloss": "to denature, make rancid, unsuitable for use", "comment": ""}
+   {"analysis": "!(ʔ&a!ḫnn[:d+n", "dulat": "/ḫ-n-n/", "pos": "vb D prefc. 1 c. sg.", "gloss": "to denature, make rancid, unsuitable for use", "comment": "", "lexemes": [{"id": "ULR-00530"}]}
   ]}
  ]},
  {"line": "KTU 2.15 10", "words": [
   {"tokenId": 214473, "surface": "w", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": ""}
+   {"analysis": "w", "dulat": "w", "pos": "conj.", "gloss": "and", "comment": "", "lexemes": [{"id": "ULR-03519"}]}
   ]},
   {"tokenId": 214474, "surface": "iḫd", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "(ʔ&iḫd[", "dulat": "/ʔ-ḫ-d(/ḏ)/", "pos": "vb G prefc.", "gloss": "to collect", "comment": ""}
+   {"analysis": "(ʔ&iḫd[", "dulat": "/ʔ-ḫ-d(/ḏ)/", "pos": "vb G prefc.", "gloss": "to collect", "comment": "", "lexemes": [{"id": "ULR-00447", "sense": "ULR-00447-1"}]}
   ]}
  ]}
 ]}
