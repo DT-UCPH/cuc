@@ -129,8 +129,8 @@ def test_a_range_credits_comments_like_a_word():
 def version_1(comment, **extra):
     document, _ = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "b/"), SOURCE)
     alternative = document["annotations"][0]["alternatives"][0]
-    del alternative["comments"]
-    alternative.update(comment=comment, **extra)
+    del alternative["comments"], alternative["lexemes"]
+    alternative.update(comment=comment, dulat={"label": "b"}, glos={"label": ""}, **extra)
     return {**document, "schemaVersion": 1}
 
 
@@ -190,7 +190,7 @@ def test_the_upgrade_command_rewrites_old_files_only(tmp_path):
     assert refused.returncode == 1 and "agent.annotations upgrade" in refused.stdout
     assert run("upgrade", old).returncode == 0
     document = json.loads(old.read_text(encoding="utf-8"))
-    assert document["schemaVersion"] == 2
+    assert document["schemaVersion"] == 3
     assert run("lint", old).returncode == 0
     assert run("upgrade", current).returncode == 2
     assert current.read_text(encoding="utf-8") == "{}"
@@ -199,7 +199,7 @@ def test_the_upgrade_command_rewrites_old_files_only(tmp_path):
 def test_several_parallels_stay_separate_items_after_an_edit():
     from agent.annotations.legacy import analysis
     fields = {key: "" for key in ("analysis", "dulat", "pos", "gloss", "comment", "glos", "parallels")}
-    stored = {"analysis": "b", "dulat": {"label": "b"}, "pos": "prep.", "gloss": "in", "glos": {"label": ""},
+    stored = {"analysis": "b", "lexemes": [{"id": "ULR-01018"}], "pos": "prep.", "gloss": "in",
               "comments": [], "parallels": ["KTU 1.3 II 5", "KTU 1.4 I 2"]}
     shown = editor_fields(stored)
     record = analysis({**fields, "analysis": "b", "dulat": "b", "pos": "prep.", "gloss": "in",

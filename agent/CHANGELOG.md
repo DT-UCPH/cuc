@@ -1,3 +1,15 @@
+## 2026-12-16
+
+- Annotation files have schema version 3. Each alternative names lexemes of
+  `lexicon/` in `lexemes`, in place of `dulat`, `glos` and `richter`. All files in
+  `annotations/` were converted with `python -m agent.annotations upgrade`. The
+  DULAT labels that the linter and the editor show are unchanged.
+- The parser writes `lexemes` for Ugaritic words. `auto_parsing/0.4.0` was
+  regenerated; nothing else in it changed. Tables of older TF versions do not
+  have the field.
+- `python -m agent.annotations lexemes` lists the analyses whose lexeme a person
+  has to decide.
+
 ## 2026-12-11
 
 - The automatic tables are JSON (`auto_parsing/<TF version>/KTU *.json`). Each

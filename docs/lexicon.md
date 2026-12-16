@@ -1,7 +1,7 @@
 # The CUC lexicon
 
 `lexicon/` holds the corpus's own lexicon: one JSON file per lexeme. Analyses
-of the corpus will link to these lexemes (issue #58). The dictionaries link to
+of the corpus link to these lexemes ([agent/annotations/README.md](../agent/annotations/README.md#lexemes)). The dictionaries link to
 them too: DULAT, GlOS, Richter, LUPT, Huehnergard, KWU (Tropper's short
 dictionary), Halayqa and the CUC tagging lexicon.
 Wiktionary and the short Ukrainian glossary are not linked: they may suggest an

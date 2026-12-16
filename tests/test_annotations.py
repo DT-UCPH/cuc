@@ -56,7 +56,7 @@ def test_links_and_citations_become_typed_fields():
         "kind": "citation", "text": "Tropper p. 602", "source": "tropper",
         "locator": {"book": "tropper", "page": "624"},
     }
-    assert alternative["dulat"]["locator"] == "p. 12"
+    assert alternative["lexemes"][0]["references"]["dulat"]["locator"] == "p. 12"
     assert alternative["parallels"] == ["KTU 1.2 I:1"]
     assert annotation["words"][0]["signSpan"] == "b  "
     assert "CUC-LINKS" not in format_document(document)
@@ -143,7 +143,7 @@ def test_blank_dulat_is_valid_but_morphology_is_still_checked():
     document, errors = import_tablet(legacy, source)
     assert errors == validate_document(document, source) == []
     alternative = document["annotations"][0]["alternatives"][0]
-    assert alternative["dulat"] == {"label": ""}
+    assert "lexemes" not in alternative
     assert not any(issue["severity"] == "error" for issue in lint_morphology(document))
 
     # Dictionary-dependent checks can be skipped while encoding and stem checks still run.
@@ -249,8 +249,8 @@ def test_validation_rejects_duplicate_ids_overlaps_and_unsupported_versions():
     messages = [issue["message"] for issue in validate_document(document, source)]
     assert "Primary annotations overlap" in messages
     assert any(message.startswith("Duplicate identifier") for message in messages)
-    document["schemaVersion"] = 3
-    assert validate_document(document, source) == [{"message": "Unsupported annotation schema version 3"}]
+    document["schemaVersion"] = 4
+    assert validate_document(document, source) == [{"message": "Unsupported annotation schema version 4"}]
     with pytest.raises(ValueError, match="Duplicate JSON key"):
         strict_json('{"schemaVersion":1,"schemaVersion":2}')
 
@@ -488,13 +488,13 @@ def test_a_word_can_be_linked_to_richters_hurrian_glossary():
     assert issues == validate_document(document, source) == []
     original = document["annotations"][0]
     alternative = original["alternatives"][0]
-    assert alternative["richter"] == RICHTER
+    assert alternative["lexemes"][0]["references"] == {"richter": RICHTER}
     form = editor_fields(alternative)
     assert form["links"] == {"richter": RICHTER}
     edited = edit_word(source, 12, original, [form], [alternative["id"]], {"reviewer": "Alex"})
-    assert edited["alternatives"][0]["richter"] == RICHTER
+    assert edited["alternatives"][0]["lexemes"] == alternative["lexemes"]
     unlinked = edit_word(source, 12, original, [{**form, "links": {}}], [alternative["id"]], {"reviewer": "Alex"})
-    assert "richter" not in unlinked["alternatives"][0]
+    assert "references" not in unlinked["alternatives"][0]["lexemes"][0]
 
 
 @pytest.mark.parametrize("link", [{"label": "eman"}, {**RICHTER, "label": ""}, {**RICHTER, "extra": "x"}])
@@ -504,7 +504,7 @@ def test_an_incomplete_richter_link_is_rejected(link):
     _, issues = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "?", suffix), source)
     assert "richter link does not match" in issues[0]["message"]
     document, _ = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "?"), source)
-    document["annotations"][0]["alternatives"][0]["richter"] = link
+    document["annotations"][0]["alternatives"][0]["lexemes"] = [{"unresolved": "unidentified", "references": {"richter": link}}]
     assert validate_document(document, source)
 
 def test_a_first_annotation_spells_ayin_as_the_reviewed_files_do():
@@ -514,7 +514,7 @@ def test_a_first_annotation_spells_ayin_as_the_reviewed_files_do():
     form = {"analysis": "?", "dulat": "?", "glos": "", "pos": "?", "gloss": "?", "parallels": "", "comments": [], "links": {}}
     word = edit_word(source, 10, None, [form], [None], {"reviewer": "Alex", "updated": "2026-01-01T00:00:00+00:00"})
     assert word["words"] == [{"tokenId": 10, "surface": "ˤṣrm", "signSpan": "ʿṣrm"}]
-    document = {"schemaVersion": 2, "tablet": TABLET, "corpus": source.corpus, "annotations": [word]}
+    document = {"schemaVersion": 3, "tablet": TABLET, "corpus": source.corpus, "annotations": [word]}
     assert validate_document(document, source) == []
     assert [issue for issue in lint_morphology(document) if issue["severity"] == "error"] == []
 
@@ -530,7 +530,7 @@ def test_part_of_a_word_spells_ayin_as_the_reviewed_files_do():
     def check(item):
         assert item["editedSurface"] == "ṭˤn"
         assert item["target"]["exact"] == "ṭʿn"
-        document = {"schemaVersion": 2, "tablet": TABLET, "corpus": source.corpus, "annotations": [item]}
+        document = {"schemaVersion": 3, "tablet": TABLET, "corpus": source.corpus, "annotations": [item]}
         assert validate_document(document, source) == []
         assert [issue for issue in lint_morphology(document) if issue["severity"] == "error"] == []
 

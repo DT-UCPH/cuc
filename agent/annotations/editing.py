@@ -5,6 +5,7 @@ from __future__ import annotations
 from uuid import UUID, uuid5
 
 from .comments import comment_form, edited_comments
+from .lexemes import dulat_label, edited_lexemes, recorded_references
 from .legacy import FIELDS, analysis, legacy_id, legacy_range, range_tokens
 from .source import TabletSource, reviewed_surface
 from .validation import annotation_metadata, format_document
@@ -17,13 +18,11 @@ def editor_fields(alternative: dict) -> dict:
         parallels="; ".join(alternative["parallels"]),
         links={},
     )
-    for key in ("dulat", "glos"):
-        reference = alternative[key]
-        fields[key] = reference["label"]
-        if "key" in reference:
-            fields["links"][key] = reference
-    if "richter" in alternative:
-        fields["links"]["richter"] = alternative["richter"]
+    # GlOS shows only what a reviewer entered. The lexicon's own links to it are not part of the analysis.
+    references = recorded_references(alternative.get("lexemes", []))
+    fields["dulat"] = dulat_label(alternative)
+    fields["glos"] = references.get("glos", {}).get("label", "")
+    fields["links"] = {source: reference for source, reference in references.items() if "key" in reference}
     return fields
 
 
@@ -109,8 +108,15 @@ def updated_alternatives(item: dict, original: dict | None, forms: list[dict], i
         proposed = {**annotation_metadata(before.get(identifier) or default, overrides=values), **proposed}
         if identifier is not None:
             used.add(identifier)
-            if form["parallels"] == previous_fields[identifier]["parallels"]:
+            previous = previous_fields[identifier]
+            if form["parallels"] == previous["parallels"]:
                 proposed["parallels"] = before[identifier]["parallels"]
+            lexemes = edited_lexemes(
+                before[identifier].get("lexemes", []), proposed.pop("lexemes", []),
+                all(form.get(key, {}) == previous[key] for key in ("dulat", "glos", "links")),
+                all(form[key] == previous[key] for key in ("pos", "gloss")))
+            if lexemes:
+                proposed["lexemes"] = lexemes
         else:
             matches = [key for key, old in previous_fields.items() if old == form]
             if len(matches) == 1:

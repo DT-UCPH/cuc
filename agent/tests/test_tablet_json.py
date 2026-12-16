@@ -5,6 +5,7 @@ from pathlib import Path
 
 import pytest
 
+from annotations.lexemes import Lexicon
 from tablet_json import build_table, format_table, labelled_rows, table_lines, tablet_files, write_table
 
 ROWS = [
@@ -34,6 +35,19 @@ def test_a_table_records_language_and_writing_system_for_each_word():
         ]}
     assert [word["language"] for line in table["lines"] for word in line["words"]] == [
         "ugaritic", "hurrian", "unassigned"]
+
+
+def test_the_parser_names_lexemes_of_the_corpus_lexicon():
+    lexicon = Lexicon([{"id": "ULR-1", "lemma": "bn", "homonym": "I", "pos": "noun",
+                        "senses": [{"id": "ULR-1-1", "gloss": {"en": "son"}}],
+                        "sources": [{"source": "dulat", "key": "1", "label": "bn (I)"}]}])
+    rows = [*ROWS, "13\tx\t?\t?\t?\t?\t"]
+    table = build_table(rows, "KTU 1.53", "0.4.0", LANGUAGES, lexicon)
+    found = {word["tokenId"]: [item.get("lexemes") for item in word["alternatives"]]
+             for line in table["lines"] for word in line["words"]}
+    # The parser does not look up words of other languages, and it cannot say that nobody knows a word.
+    assert found == {10: [[{"id": "ULR-1"}], [{"unresolved": "not-found"}]], 11: [None], 12: [None],
+                     13: [[{"unresolved": "not-found"}]]}
 
 
 def test_a_tf_version_without_word_languages_records_none():

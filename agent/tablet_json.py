@@ -16,6 +16,7 @@ import json
 from pathlib import Path
 import re
 
+from annotations.lexemes import Lexicon
 from annotations.linguistics import HEADER as ANNOTATION_HEADER, annotation_fields, row_text
 from numeric_tokens import is_numeric_surface
 
@@ -26,11 +27,13 @@ WRITING_SYSTEM = "alphabetic"
 _ANALYSIS_LINE_RE = re.compile(r'\s*\{?"analysis": ')
 
 
-def build_table(rows: Iterable[str], tablet: str, version: str, languages: dict[str, str] | None) -> dict:
+def build_table(rows: Iterable[str], tablet: str, version: str, languages: dict[str, str] | None,
+                lexicon: Lexicon | None = None) -> dict:
     """The JSON table for a tablet's seven-column rows.
 
     ``languages`` has the words that TF does not label Ugaritic (``annotations.source.word_languages``).
-    None means that the export has no word languages.
+    None means that the export has no word languages. ``lexicon`` adds the ``lexemes`` of each
+    analysis of a Ugaritic word, as in an annotation file. The label they come from is in ``dulat``.
     """
     lines: list[dict] = []
     seen: set[int] = set()
@@ -53,8 +56,20 @@ def build_table(rows: Iterable[str], tablet: str, version: str, languages: dict[
             if languages is not None:
                 word |= {"language": languages.get(fields[0], "ugaritic"), "writingSystem": WRITING_SYSTEM}
             words.append(word | {"alternatives": []})
-        words[-1]["alternatives"].append(dict(zip(FIELDS, fields[2:])))
+        alternative: dict = dict(zip(FIELDS, fields[2:]))
+        if lexicon is not None and words[-1].get("language", "ugaritic") == "ugaritic":
+            alternative |= parser_lexemes(alternative, lexicon)
+        words[-1]["alternatives"].append(alternative)
     return {"schemaVersion": 1, "tablet": tablet, "tfVersion": version, "lines": lines}
+
+
+def parser_lexemes(alternative: dict, lexicon: Lexicon) -> dict:
+    """What the parser says about the lexemes: it cannot call a word unidentified, it only has not found one."""
+    items = lexicon.resolve(alternative["dulat"], alternative["pos"], alternative["gloss"])
+    lexemes = [{"unresolved": "ambiguous" if item["unresolved"] == "ambiguous" else "not-found"}
+               if "unresolved" in item else {key: value for key, value in item.items() if key != "references"}
+               for item in items]
+    return {"lexemes": lexemes} if lexemes else {}
 
 
 def format_table(table: dict) -> str:

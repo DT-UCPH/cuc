@@ -9,6 +9,7 @@ from typing import Dict, List, Optional, Sequence
 
 import scripts.bootstrap_tablet_labeling as bootstrap
 import scripts.refine_results_mentions as refine
+from annotations.lexemes import default_lexicon
 from annotations.source import word_languages
 from lint_reports.generator import LintReportGenerator
 from held_token_rows import HeldTokenRow
@@ -567,7 +568,7 @@ class TabletParsingPipeline:
                 raise ValueError(f"The word languages of {self.config.source_dir} do not cover {src.name}.")
             tables[src] = build_table(
                 (self.work_dir / src.name).read_text(encoding="utf-8").splitlines(),
-                src.stem, version, None if languages is None else languages[src.stem],
+                src.stem, version, None if languages is None else languages[src.stem], default_lexicon(),
             )
         for src, table in tables.items():
             require_source_words(table, src.read_text(encoding="utf-8"))

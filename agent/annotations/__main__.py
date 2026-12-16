@@ -10,10 +10,12 @@ import sys
 import tempfile
 
 from .legacy import import_tablet
+from .lexeme_report import lexeme_report
+from .lexemes import default_lexicon
 from .linguistics import lint_morphology
 from .source import SourceExport
 from .upgrade import upgrade_document
-from .validation import format_document, strict_json, validate_document
+from .validation import format_document, outdated_lexemes, strict_json, validate_document
 
 
 def write_batch(directory: Path, files: dict[str, str]):
@@ -69,7 +71,9 @@ def lint(args) -> int:
                 problems.extend(validate_document(document, export.tablet(document["tablet"])))
             if raw != format_document(document):
                 problems.append({"message": "JSON formatting differs from the canonical representation"})
-        if args.morphology and not problems:
+        if not problems:
+            problems.extend(outdated_lexemes(document))
+        if args.morphology and not any(issue.get("severity", "error") == "error" for issue in problems):
             problems.extend(lint_morphology(document))
         results.append({"file": str(path), "issues": problems})
     print(json.dumps({"tablets": results}, ensure_ascii=False, indent=2))
@@ -100,6 +104,17 @@ def upgrade(args) -> int:
     return 0
 
 
+def report_lexemes(args) -> int:
+    documents = []
+    for path in args.files:
+        document = strict_json(path.read_bytes().decode("utf-8"))
+        if problems := validate_document(document):
+            raise ValueError(f"{path}: {problems[0]['message']}")
+        documents.append(document)
+    print(lexeme_report(documents, default_lexicon()), end="")
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(required=True)
@@ -118,6 +133,9 @@ def main() -> int:
     upgrader = commands.add_parser("upgrade", help="Convert files of an earlier schema version in place")
     upgrader.add_argument("files", type=Path, nargs="+")
     upgrader.set_defaults(run=upgrade, source_dir=None, tf_version=None)
+    reporter = commands.add_parser("lexemes", help="List the analyses whose lexeme a person has to decide")
+    reporter.add_argument("files", type=Path, nargs="+")
+    reporter.set_defaults(run=report_lexemes, source_dir=None, tf_version=None)
     args = parser.parse_args()
     if bool(args.source_dir) != bool(args.tf_version):
         parser.error("--source-dir and --tf-version must be used together")

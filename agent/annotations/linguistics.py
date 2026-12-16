@@ -5,6 +5,8 @@ from __future__ import annotations
 from pathlib import Path
 import sys
 
+from .lexemes import dulat_label
+
 
 HEADER = "id\tsurface form\tsign span\tmorphological parsing\tDULAT\tPOS\tgloss\tcomments"
 
@@ -31,7 +33,7 @@ def annotation_fields(annotation: dict, alternative: dict) -> list[str]:
         sign_span = "" if annotation.get("reconstruction") else "".join(word["signSpan"] for word in words)
     # Citation metadata is immaterial to linguistic checks. Retain its
     # printed label where it occurs in the prose.
-    return [surface, sign_span, alternative["analysis"], alternative["dulat"]["label"],
+    return [surface, sign_span, alternative["analysis"], dulat_label(alternative),
             alternative["pos"], alternative["gloss"], projected_comment(alternative)]
 
 
