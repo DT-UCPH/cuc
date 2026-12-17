@@ -39,8 +39,11 @@ class RegressionIssue:
 
 
 def normalize_issue_file(filename: str) -> str:
-    """Keep a stable logical path while discarding temporary checkout prefixes."""
-    normalized = filename.replace("\\", "/")
+    """The stable logical path, without temporary checkout prefixes and the file type.
+
+    Tables were TSV files until December 2026, and a baseline can still be one.
+    """
+    normalized = filename.replace("\\", "/").removesuffix(".json").removesuffix(".tsv")
     marker = "auto_parsing/"
     marker_index = normalized.find(marker)
     if marker_index != -1:

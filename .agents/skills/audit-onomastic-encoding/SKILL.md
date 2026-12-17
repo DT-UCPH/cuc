@@ -1,6 +1,6 @@
 ---
 name: audit-onomastic-encoding
-description: Audit and correct Ugaritic divine/personal/place-name (DN, PN, GN, TN) encodings in reviewed or automatic TSV files, and reconcile them against DULAT senses and external semantic catalogues such as the Burns cultic-vocabulary workbooks. Use when a deity reading is recorded only in the gloss and not the POS, when a gloss contradicts its own lexeme homonym or row comment, when an onomastic POS trips the linter's allowlist, or when an outside source claims a name reading the corpus does not. Do not promote a token to DN/PN/GN from a translation, an epithet, or a semantic catalogue alone.
+description: Audit and correct Ugaritic divine/personal/place-name (DN, PN, GN, TN) encodings in reviewed annotations or automatic tables, and reconcile them against DULAT senses and external semantic catalogues such as the Burns cultic-vocabulary workbooks. Use when a deity reading is recorded only in the gloss and not the POS, when a gloss contradicts its own lexeme homonym or row comment, when an onomastic POS trips the linter's allowlist, or when an outside source claims a name reading the corpus does not. Do not promote a token to DN/PN/GN from a translation, an epithet, or a semantic catalogue alone.
 ---
 
 # Audit Onomastic Encoding
@@ -16,7 +16,9 @@ homonym in column 4. They drift apart silently: nothing forces `ym (II)` glossed
    audit-only request.
 2. `lexicon_and_grammar/tagging_conventions_cuc.md` is authoritative when it
    differs from this skill.
-3. `reviewed/**` is hand-curated — edit it directly. `auto_parsing/**` is
+3. `annotations/**` is curated by hand: edit it in CUC Reviewer, or edit the JSON and check it
+   with `python -m agent.annotations lint` (`agent/annotations/README.md`).
+   `auto_parsing/**` is
    generated: never hand-edit it; fix the pipeline step and regenerate
    (see `CLAUDE.md`).
 4. DULAT is the arbiter of lexeme, homonym, and sense. A translation, an
@@ -25,7 +27,7 @@ homonym in column 4. They drift apart silently: nothing forces `ym (II)` glossed
 ## Run the Audit
 
 ```bash
-python3 <skill-dir>/scripts/audit_onomastic.py reviewed
+python3 <skill-dir>/scripts/audit_onomastic.py annotations
 ```
 
 It reports four classes, each with token ids and locations:
@@ -98,20 +100,10 @@ columns 4–8; cite the source in the comment.
 
 ## Verify
 
-Always lint-diff against a baseline. **The linter only drops the reviewed
-`sign span` column when the file's parent directory is literally named
-`reviewed`** (`file_has_reviewed_sign_span_column` in `agent/linter/lint.py`).
-Copying TSVs into a scratch directory with any other name silently shifts every
-column by one and invalidates the whole run.
+Always lint-diff against a baseline:
 
 ```bash
-python3 <skill-dir>/scripts/lint_diff.sh
-```
-
-or manually — note the `reviewed/` subdirectory in both trees:
-
-```bash
-mkdir -p "$TMP/base/reviewed" "$TMP/cur/reviewed"
+PYTHON="$PWD/agent/.venv/bin/python" bash <skill-dir>/scripts/lint_diff.sh
 ```
 
 Then compare `ERROR` counts, not raw totals, and normalise away file paths and

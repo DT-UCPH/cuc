@@ -130,7 +130,7 @@ class FullRegenerationRunnerTest(unittest.TestCase):
                 linter_path=self.paths.agent_root / "linter" / "lint.py",
             )
             score_instance.generate.assert_called_once_with(
-                reviewed_root=self.paths.repo_root / "reviewed",
+                reviewed_root=self.paths.repo_root / "annotations",
                 auto_root=config.out_dir,
             )
             delta_instance.write.assert_called_once_with(

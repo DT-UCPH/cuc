@@ -1,3 +1,29 @@
+## 2026-12-11
+
+- The automatic tables are JSON (`auto_parsing/<TF version>/KTU *.json`). Each
+  word has its `language` and `writingSystem` beside its alternatives. The
+  analyses of all four versions are unchanged.
+- The linter, the pre-commit hook, the reports and the audit scripts read these
+  tables and `annotations/KTU *.json`. The reviewed TSV files, their TSV export
+  and the scripts that wrote them are gone.
+- The linter applies the Ugaritic rules only to words whose `language` is
+  `ugaritic`, and in annotation files only to alternatives whose `language` is
+  `ugaritic`.
+- Annotation files have schema version 2. Each alternative has a list of
+  `comments`, each with its own author, in place of `comment` and `reviewNotes`.
+  All files in `annotations/` were converted with `python -m agent.annotations
+  upgrade`. Their texts and lint results are unchanged.
+- In annotation files each alternative has its own `language` and
+  `writingSystem`, so the analyses of one word can read it in different
+  languages. `upgrade` moves the fields of an annotation to its alternatives.
+- The language of a word is recorded only in its `language` field. The editing
+  code no longer looks for "No Ugaritic analysis (...)." comments.
+- `language` also accepts `sumerian`, `hittite` and `egyptian`, and
+  `writingSystem` accepts `alphabetic-short` and `hieroglyphic`.
+- The parser stops if the output directory belongs to another TF version than
+  the source. A table is replaced as a whole, never left half written.
+- The release test checks how many words of each language have an analysis.
+
 ## 2026-08-13
 
 - Added the source-backed KTU 2.18:5 Š-stem analysis of `yššil`

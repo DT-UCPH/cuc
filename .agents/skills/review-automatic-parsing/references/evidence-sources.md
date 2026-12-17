@@ -35,7 +35,7 @@ This is tablet-specific; never infer it from an author's name alone.
 
 | material | provenance consequence |
 |---|---|
-| KTU 1.2 reviewed TSV | Alex/agent review seeded from automatic 0.2.7; repository history explicitly says there is no human gold |
+| KTU 1.2 | Alex/agent review seeded from automatic 0.2.7; repository history explicitly says there is no human gold |
 | KTU 1.5, commits cb467e9 / 0dd3120 / 453fdbc | Tania comments on existing reviewed analyses; explicit rejections are evidence, and questions remain questions |
 | KTU 1.3 | Tania's blank-slate review; omissions are silence, while positive readings are independent evidence |
 | KTU 1.6 `origin/review/1.6-Kseniia` | Ksenia used automatic parsing, but the public branch head `248fa29` contains manual work only through V:9; column VI still matches its parser scaffold and is not an independent human review |
@@ -124,7 +124,7 @@ database is `dulat_search`, covered below.
 The linter's own DULAT-backed checks are the cheapest first pass:
 
 ```bash
-cd agent && ./.venv/bin/python linter/lint.py "../reviewed/KTU 1.5.tsv"
+cd agent && ./.venv/bin/python linter/lint.py "../annotations/KTU 1.5.json"
 ```
 
 The DB paths default correctly via `project_paths`. Passing `--udb` by hand is
@@ -228,6 +228,9 @@ and the citation format — read it before quoting him.
 python3 <skill-dir>/scripts/legacy_align.py 1.14 --columns IV,V,VI --seeded-only
 ```
 
+The legacy files are no longer in the working tree. The script reads them from
+the git history (`REVIEWED_ARCHIVE`).
+
 Aligns by `# KTU <tablet> <col>:<line>` marker and surface sequence, **not by
 token id** — the legacy ids are from an older Text-Fabric id space. An earlier
 id-based certification attempt was reverted for exactly this reason; do not
@@ -245,7 +248,7 @@ The current seeder retains one automatic candidate per token, so the ordinary
 comparison cannot reconstruct candidates deleted during the original human
 review. Use `--automatic-basis-ref <git-ref>` and, for versioned output,
 `--automatic-basis-path <path>` to compare the human review against the exact
-automatic TSV Ksenia, Elijah, or Alex edited. `--current-as-review` is valid only
+automatic table Ksenia, Elijah, or Alex edited. `--current-as-review` is valid only
 when that provenance is independently established. Tania's blank-slate review
 cannot establish rejected automatic alternatives. Do not compare against a newer
 parser version: an option added later was never available for the reviewer to
@@ -253,9 +256,9 @@ reject.
 
 Two cautions the script prints for you:
 
-- **Check the coverage line.** `reviewed/KTU 1.5.txt` covers 25% of its tablet;
+- **Check the coverage line.** The legacy file of KTU 1.5 covers 25% of its tablet;
   88% agreement over that slice says nothing about the other 75%.
-- **`reviewed/orig/*.txt` cannot be used.** Those are bare id dumps with no line
+- **The old `reviewed/orig/*.txt` cannot be used.** Those are bare id dumps with no line
   markers and an even older id space. The script detects this and says so.
 
 ### Burns (2003)

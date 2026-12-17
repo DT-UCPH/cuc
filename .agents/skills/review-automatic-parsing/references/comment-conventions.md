@@ -219,7 +219,7 @@ python3 <skill-dir>/scripts/audit_marker_layers.py --class dup
 Its classes, and what to do about each:
 
 - **ortho** — the aleph sign carrying a vowel (`(ʔ&a`). Legitimate, and 298 of
-  the 438 marks in `reviewed/`. One systematic rule, written out per token.
+  the 438 marks in `annotations/`. One systematic rule, written out per token.
 - **dup** — the sign span already brackets this letter as erased or excised, so
   the `&` restates an editorial act. Drop the mark, keep the reason in the
   comment.
@@ -305,7 +305,8 @@ file is the upstream report.
 
 ## The seed marker
 
-`seed_reviewed_column_range.py` writes exactly:
+Rows that were taken over in bulk from the parser carried exactly this (the review
+notes of an annotation hold the text after the `##`):
 
 ```
 ## SEEDED from auto-parse; not yet hand-reviewed.
@@ -314,7 +315,7 @@ file is the upstream report.
 behind the `##`, because it addresses us and not a reader: it says the row is
 unfinished, which is a fact about our workflow rather than about the word.
 
-**Clear it on every row you examine** — that is what "reviewed" means. But clear
+No annotation file has it at present. **Clear it on every row you examine** — that is what "reviewed" means. But clear
 it to *empty* when the row has nothing to record; do not invent a confirmation
 string to fill the space. 1.5 has no such convention, and a column of identical
 "reviewed and retained" comments is noise that makes the real notes harder to

@@ -5,101 +5,40 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from reviewed_evaluation.loader import EvaluationTargetResolver, MorphologyTsvLoader
+from reviewed_evaluation.loader import EvaluationTargetResolver, MorphologyLoader
 from reviewed_evaluation.scorer import MorphologyAgreementScorer
+from tablet_json import build_table, write_table
 
 
-class MorphologyTsvLoaderTest(unittest.TestCase):
-    def test_loads_fixture_and_groups_unique_analyses_by_id(self) -> None:
-        dataset = MorphologyTsvLoader().load(Path("tests/fixtures/reviewed_ktu_1_5_cases.tsv"))
+def write_rows(path: Path, *rows: str) -> None:
+    """Write an automatic table from token, surface and analysis."""
+    fields = [row.split("\t") for row in rows]
+    write_table(path, build_table(
+        ["# KTU 1.1 I:1", *("\t".join([*item, "", "", "", ""]) for item in fields)], path.stem, "0.4.0", None))
 
-        self.assertEqual(dataset.token_count, 11)
-        token = dataset.tokens_by_id["139782"]
-        self.assertEqual(token.surface, "tṯkḥ")
-        self.assertEqual(
-            token.analyses,
-            frozenset({"!t!ṯkḥ[:w", "!t!ṯkḥ["}),
-        )
 
-    def test_recovers_collapsed_surface_and_analysis_column(self) -> None:
+class MorphologyLoaderTest(unittest.TestCase):
+    def test_each_word_of_a_joined_annotation_has_its_analyses(self) -> None:
+        document = {"annotations": [{
+            "target": {"start": {"line": "KTU 1.1 II:19"}},
+            "words": [{"tokenId": 10, "surface": "ˤp"}, {"tokenId": 11, "surface": "rm"}],
+            "alternatives": [{"analysis": "ʿprm/"}, {"analysis": "ˤpr/m"}],
+        }]}
         with tempfile.TemporaryDirectory() as tmp_dir:
-            path = Path(tmp_dir) / "reviewed.txt"
-            path.write_text(
-                "id\tsurface form\tmorphological parsing\tDULAT\tPOS\tgloss\tcomments\n"
-                "139808\tyṯb yṯb[\t/y-ṯ-b/\tvb G suffc. 3 m. sg.\tto sit down\t\t\n"
-                "139808\tyṯb\t!y!(yṯb[\t/y-ṯ-b/\tvb G prefc. 3 m. sg.\tto sit down\t\n",
-                encoding="utf-8",
-            )
-
-            dataset = MorphologyTsvLoader().load(path)
-
-        token = dataset.tokens_by_id["139808"]
-        self.assertEqual(token.surface, "yṯb")
-        self.assertEqual(token.analyses, frozenset({"yṯb[", "!y!(yṯb["}))
-
-    def test_strips_inline_review_notes_from_analysis_column(self) -> None:
-        with tempfile.TemporaryDirectory() as tmp_dir:
-            path = Path(tmp_dir) / "reviewed.txt"
-            path.write_text(
-                "id\tsurface form\tmorphological parsing\tDULAT\tPOS\tgloss\tcomments\n"
-                "1\tlak\t!!l(ʔ&ak[ # imperative reading\t\t\t\t\n",
-                encoding="utf-8",
-            )
-
-            dataset = MorphologyTsvLoader().load(path)
-
-        token = dataset.tokens_by_id["1"]
-        self.assertEqual(token.analyses, frozenset({"!!l(ʔ&ak["}))
-
-    def test_strips_inline_review_notes_without_space_after_hash(self) -> None:
-        with tempfile.TemporaryDirectory() as tmp_dir:
-            path = Path(tmp_dir) / "reviewed.txt"
-            path.write_text(
-                "id\tsurface form\tmorphological parsing\tDULAT\tPOS\tgloss\tcomments\n"
-                "1\trgm\trgm/ #noun reading\t\t\t\t\n",
-                encoding="utf-8",
-            )
-
-            dataset = MorphologyTsvLoader().load(path)
-
-        token = dataset.tokens_by_id["1"]
-        self.assertEqual(token.analyses, frozenset({"rgm/"}))
-
-    def test_loads_reviewed_sign_span_column_without_treating_it_as_analysis(self) -> None:
-        with tempfile.TemporaryDirectory() as tmp_dir:
-            path = Path(tmp_dir) / "reviewed.tsv"
-            path.write_text(
-                "id\tsurface form\tsign span\tmorphological parsing\tDULAT\tPOS\tgloss\tcomments\n"
-                "154247\tbˤl\tbʿl\tbˤl/\t/b-ʿ-l/\tn m.\tlord\treviewed\n",
-                encoding="utf-8",
-            )
-
-            dataset = MorphologyTsvLoader().load(path)
-
-        token = dataset.tokens_by_id["154247"]
-        self.assertEqual(token.surface, "bˤl")
-        self.assertEqual(token.analyses, frozenset({"bˤl/"}))
+            path = Path(tmp_dir) / "KTU 1.1.json"
+            path.write_text(json.dumps(document, ensure_ascii=False), encoding="utf-8")
+            dataset = MorphologyLoader().load(path)
+        self.assertEqual([token.surface for token in dataset.tokens_by_id.values()], ["ˤp", "rm"])
+        for token in dataset.tokens_by_id.values():
+            self.assertEqual(token.ref, "KTU 1.1 II:19")
+            self.assertEqual(token.analyses, frozenset({"ˤprm/", "ˤpr/m"}))
 
     def test_normalizes_legacy_reviewed_analysis_notation(self) -> None:
         with tempfile.TemporaryDirectory() as tmp_dir:
-            path = Path(tmp_dir) / "reviewed.txt"
-            path.write_text(
-                "id\tsurface form\tmorphological parsing\tDULAT\tPOS\tgloss\tcomments\n"
-                "1\tl\tl\t\t\t\t\n"
-                "2\tlk\tl+k\t\t\t\t\n"
-                "3\taḫy\taḫ/(I)+y\t\t\t\t\n"
-                "4\trgm\t!!rgm[\t\t\t\t\n"
-                "5\tˤmy\tʿm(I)+y\t\t\t\t\n"
-                "6\tmlk\tmlk/\t\t\t\t\n"
-                "7\tkbd\t!!kbd[:d\t\t\t\t\n"
-                "8\tˤnt\tˤn/t\t\t\t\t\n"
-                "9\trgm\t!!rgm/\t\t\t\t\n"
-                "10\til\til/\t\t\t\t\n"
-                "11\tbn\tbn/\t\t\t\t\n",
-                encoding="utf-8",
-            )
+            path = Path(tmp_dir) / "KTU 1.1.json"
+            write_rows(path, "1\tl\tl", "2\tlk\tl+k", "3\taḫy\taḫ/(I)+y", "4\trgm\t!!rgm[", "5\tˤmy\tʿm(I)+y", "6\tmlk\tmlk/", "7\tkbd\t!!kbd[:d", "8\tˤnt\tˤn/t", "9\trgm\t!!rgm/", "10\til\til/", "11\tbn\tbn/")
 
-            dataset = MorphologyTsvLoader().load(path)
+            dataset = MorphologyLoader().load(path)
 
         self.assertEqual(dataset.tokens_by_id["1"].analyses, frozenset({"l(I)"}))
         self.assertEqual(dataset.tokens_by_id["2"].analyses, frozenset({"l(I)+k"}))
@@ -122,37 +61,15 @@ class EvaluationTargetResolverTest(unittest.TestCase):
             auto_dir = root / "auto"
             reviewed_dir.mkdir()
             auto_dir.mkdir()
-            (reviewed_dir / "KTU 1.1.tsv").write_text("", encoding="utf-8")
-            (reviewed_dir / "KTU 1.2.tsv").write_text("", encoding="utf-8")
-            (auto_dir / "KTU 1.1.tsv").write_text("", encoding="utf-8")
+            (reviewed_dir / "KTU 1.1.json").write_text("", encoding="utf-8")
+            (reviewed_dir / "KTU 1.2.json").write_text("", encoding="utf-8")
+            (auto_dir / "KTU 1.1.json").write_text("", encoding="utf-8")
 
             pairs = EvaluationTargetResolver().resolve(reviewed_dir, auto_dir)
 
-            self.assertEqual([pair.label for pair in pairs], ["KTU 1.1.tsv", "KTU 1.2.tsv"])
+            self.assertEqual([pair.label for pair in pairs], ["KTU 1.1.json", "KTU 1.2.json"])
             self.assertIsNotNone(pairs[0].auto_path)
             self.assertIsNone(pairs[1].auto_path)
-
-    def test_matches_reviewed_txt_files_to_auto_tsv_by_stem(self) -> None:
-        with tempfile.TemporaryDirectory() as tmp_dir:
-            root = Path(tmp_dir)
-            reviewed_dir = root / "reviewed"
-            auto_dir = root / "auto"
-            reviewed_dir.mkdir()
-            auto_dir.mkdir()
-            (reviewed_dir / "KTU 1.3.tsv").write_text("", encoding="utf-8")
-            (reviewed_dir / "KTU 1.5.txt").write_text("", encoding="utf-8")
-            (reviewed_dir / "KTU_1.3_original.txt").write_text("", encoding="utf-8")
-            (auto_dir / "KTU 1.3.tsv").write_text("", encoding="utf-8")
-            (auto_dir / "KTU 1.5.tsv").write_text("", encoding="utf-8")
-
-            pairs = EvaluationTargetResolver().resolve(reviewed_dir, auto_dir)
-
-            self.assertEqual(
-                [pair.label for pair in pairs],
-                ["KTU 1.3.tsv", "KTU 1.5.txt"],
-            )
-            self.assertEqual(pairs[0].auto_path, auto_dir / "KTU 1.3.tsv")
-            self.assertEqual(pairs[1].auto_path, auto_dir / "KTU 1.5.tsv")
 
 
 class MorphologyAgreementScorerTest(unittest.TestCase):
@@ -161,34 +78,15 @@ class MorphologyAgreementScorerTest(unittest.TestCase):
     def test_scores_unordered_option_sets_and_missing_auto_rows(self) -> None:
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            reviewed_path = root / "reviewed.tsv"
-            auto_path = root / "auto.tsv"
-            reviewed_path.write_text(
-                "id\tsurface form\tmorphological parsing\tDULAT\tPOS\tgloss\tcomments\n"
-                "# KTU 1.1 I:1\t\t\t\t\t\t\n"
-                "1\tab\ta1\t\t\t\t\n"
-                "1\tab\ta2\t\t\t\t\n"
-                "2\tcd\tb1\t\t\t\t\n"
-                "3\tef\tc1\t\t\t\t\n"
-                "3\tef\tc2\t\t\t\t\n",
-                encoding="utf-8",
-            )
-            auto_path.write_text(
-                "id\tsurface form\tmorphological parsing\tDULAT\tPOS\tgloss\tcomments\n"
-                "# KTU 1.1 I:1\t\t\t\t\t\t\n"
-                "1\tab\ta2\t\t\t\t\n"
-                "1\tab\ta1\t\t\t\t\n"
-                "1\tab\ta1\t\t\t\tduplicate\n"
-                "2\tcd\tb1\t\t\t\t\n"
-                "2\tcd\tb2\t\t\t\t\n"
-                "4\tgh\td1\t\t\t\t\n",
-                encoding="utf-8",
-            )
+            reviewed_path = root / "KTU 1.1.json"
+            auto_path = root / "auto.json"
+            write_rows(reviewed_path, "1\tab\ta1", "1\tab\ta2", "2\tcd\tb1", "3\tef\tc1", "3\tef\tc2")
+            write_rows(auto_path, "1\tab\ta2", "1\tab\ta1", "1\tab\ta1", "2\tcd\tb1", "2\tcd\tb2", "4\tgh\td1")
 
-            loader = MorphologyTsvLoader()
+            loader = MorphologyLoader()
             scorer = MorphologyAgreementScorer()
             result = scorer.score_file_pair(
-                label="KTU 1.1.tsv",
+                label="KTU 1.1.json",
                 reviewed=loader.load(reviewed_path),
                 auto=loader.load(auto_path),
             )
@@ -230,25 +128,21 @@ class MorphologyAgreementScorerTest(unittest.TestCase):
     def test_result_serializes_to_json_ready_payload(self) -> None:
         with tempfile.TemporaryDirectory() as tmp_dir:
             root = Path(tmp_dir)
-            reviewed_path = root / "reviewed.tsv"
-            reviewed_path.write_text(
-                "id\tsurface form\tmorphological parsing\tDULAT\tPOS\tgloss\tcomments\n"
-                "1\tab\ta1\t\t\t\t\n",
-                encoding="utf-8",
-            )
+            reviewed_path = root / "KTU 1.1.json"
+            write_rows(reviewed_path, "1\tab\ta1")
 
-            loader = MorphologyTsvLoader()
+            loader = MorphologyLoader()
             scorer = MorphologyAgreementScorer()
             result = scorer.score_file_pair(
-                label="reviewed.tsv",
+                label="reviewed.json",
                 reviewed=loader.load(reviewed_path),
-                auto=loader.empty("auto.tsv"),
+                auto=loader.empty("auto.json"),
             )
 
         payload = result.to_dict()
         encoded = json.dumps(payload, ensure_ascii=False)
 
-        self.assertIn('"label": "reviewed.tsv"', encoded)
+        self.assertIn('"label": "reviewed.json"', encoded)
         self.assertIn('"missing_auto_ids": ["1"]', encoded)
         self.assertIn('"micro_f1"', encoded)
 

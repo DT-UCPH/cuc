@@ -1,6 +1,6 @@
 ---
 name: parse-ugaritic-passive-participle
-description: Audit and correct Ugaritic G-stem passive-participle (`pass. ptcpl.`) encodings in reviewed or automatic TSV files. Use for firm passive-participle analyses, suspected parser over-generation on strong roots, III-ʔ case-aleph spellings, II-ʔ/III-y/geminate diagnostics, `-t`/`-m` endings, or del Olmo (DULAT) vs. Notarius disagreements over adjective/patient-noun vs. passive participle. Do not assert a passive participle from a bare consonantal skeleton or from a passive translation alone.
+description: Audit and correct Ugaritic G-stem passive-participle (`pass. ptcpl.`) encodings in reviewed annotations or automatic tables. Use for firm passive-participle analyses, suspected parser over-generation on strong roots, III-ʔ case-aleph spellings, II-ʔ/III-y/geminate diagnostics, `-t`/`-m` endings, or del Olmo (DULAT) vs. Notarius disagreements over adjective/patient-noun vs. passive participle. Do not assert a passive participle from a bare consonantal skeleton or from a passive translation alone.
 ---
 
 # Parse Ugaritic Passive Participles
@@ -10,7 +10,7 @@ The G passive participle is morphologically under-marked: on a strong root it is
 ## Establish the Analysis
 
 1. Read `references/passive-participle-encoding.md` completely.
-2. Inspect the full TSV row, the surrounding clause, comments, parallels, and the DULAT form/POS.
+2. Inspect every field of the analysis, the surrounding clause, comments, parallels, and the DULAT form/POS.
 3. Do **not** assign a firm `pass. ptcpl.` on the strength of a bare skeleton. On a strong triradical root, require a syntactic diagnostic (§2.3: attributive to a non-prominent antecedent, converb, predicative with `-u`/`d`/`l`/`ˁm`). Otherwise keep the competing noun/finite reading (there is no form-level `?` marker — do not write `pass. ptcpl.?`).
 4. Where orthography helps, apply the §2.2.2 grapheme diagnostics: II-ʔ middle vowel, III-ʔ case aleph (u=nom, i=gen, a=acc), retained III-y/w glide, plene geminate, `-t`/`-m` ending.
 5. Record voice/aspect semantics (present passive, resultative, optative) in the gloss/comment only, never in the morphological string.
@@ -22,7 +22,7 @@ Resolve this skill's directory from its `SKILL.md`, then run:
 ```bash
 python3 <skill-dir>/scripts/audit_passive_participle.py reviewed
 python3 <skill-dir>/scripts/audit_passive_participle.py auto_parsing/0.2.8
-python3 <skill-dir>/scripts/audit_passive_participle.py --id 154983 "reviewed/KTU 1.2.tsv"
+python3 <skill-dir>/scripts/audit_passive_participle.py --id 154983 "annotations/KTU 1.2.json"
 ```
 
 The audit reports two deterministic findings on firm `pass. ptcpl.` rows:
@@ -41,7 +41,7 @@ Neither finding decides a reading; each marks a row to confirm. The same III-ʔ 
 - For lexicalized patient-nouns (`mrủ`, `šbyn`), keep the DULAT noun reading and note participial origin in the comment only.
 - Encode a genuine researcher disagreement (DULAT adjective/noun vs. Notarius passive participle) as **alternative rows**, not a replacement; use `?` for the DULAT column and gloss of a reading with no DULAT lemma.
 - Preserve IDs, readings, alternatives, glosses, comments, and migration provenance.
-- Fix productive parser or linter defects at their source and add focused tests. Do not regenerate automatic TSVs or commit unless requested.
+- Fix productive parser or linter defects at their source and add focused tests. Do not regenerate automatic tables or commit unless requested.
 
 ## Validate
 

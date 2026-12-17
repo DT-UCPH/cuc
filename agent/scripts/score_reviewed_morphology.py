@@ -1,4 +1,4 @@
-"""Score morphology-column agreement against reviewed/ tablet files."""
+"""Score morphology-column agreement against the reviewed tablets in annotations/."""
 
 from __future__ import annotations
 
@@ -16,19 +16,19 @@ if str(AGENT_ROOT) not in sys.path:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         description=(
-            "Compare automatic morphology analyses against reviewed gold TSVs. "
+            "Compare automatic morphology analyses against the reviewed annotations. "
             "Scoring is per reviewed token id, using unordered sets of morphology options."
         )
     )
     parser.add_argument(
         "--reviewed",
-        default=str(REPO_ROOT / "reviewed"),
-        help="Reviewed TSV file or directory (default: reviewed/).",
+        default=str(REPO_ROOT / "annotations"),
+        help="Reviewed file or directory (default: annotations/).",
     )
     parser.add_argument(
         "--auto",
         default=None,
-        help="Auto TSV file or directory (defaults to latest auto_parsing/<version>/).",
+        help="Automatic table or directory (defaults to latest auto_parsing/<version>/).",
     )
     parser.add_argument(
         "--json",
@@ -53,14 +53,14 @@ def main() -> int:
     from reviewed_evaluation import (
         EvaluationTargetResolver,
         MorphologyAgreementScorer,
-        MorphologyTsvLoader,
+        MorphologyLoader,
     )
 
     args = build_parser().parse_args()
     reviewed_root = _resolve_repo_relative_path(args.reviewed)
     auto_root = _resolve_repo_relative_path(args.auto) if args.auto else _default_auto_root()
 
-    loader = MorphologyTsvLoader()
+    loader = MorphologyLoader()
     resolver = EvaluationTargetResolver()
     scorer = MorphologyAgreementScorer()
 
