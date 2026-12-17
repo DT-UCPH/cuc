@@ -1,0 +1,59 @@
+{
+  "id": "ULR-03102",
+  "language": "ugaritic",
+  "lemma": "slm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Treppe",
+        "en": "stairway",
+        "he": "סולם",
+        "ru": "лестница",
+        "uk": "сходи"
+      },
+      "id": "ULR-03102-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states slm",
+      "key": "slm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3772",
+      "label": "slm",
+      "page": "750–751",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|s-l-m| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 762, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "297:2",
+      "label": "slm",
+      "page": "297",
+      "source": "halayqa"
+    }
+  ]
+}

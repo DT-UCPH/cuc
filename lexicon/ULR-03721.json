@@ -1,0 +1,49 @@
+{
+  "id": "ULR-03721",
+  "language": "ugaritic",
+  "lemma": "yḥdh",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADV; gloss: DULAT, Halayqa, CUC lexicon",
+      "gloss": {
+        "de": "zusammen",
+        "en": "together",
+        "he": "יחדיו",
+        "ru": "вместе",
+        "uk": "разом"
+      },
+      "id": "ULR-03721-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yḥdh",
+      "key": "yḥdh",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4772",
+      "label": "yḥdh",
+      "page": "946",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 960, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "362:2",
+      "label": "yḥdh/w",
+      "page": "362",
+      "source": "halayqa"
+    }
+  ]
+}

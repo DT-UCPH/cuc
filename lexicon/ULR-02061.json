@@ -1,0 +1,59 @@
+{
+  "id": "ULR-02061",
+  "language": "ugaritic",
+  "lemma": "lẓpn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to lṭpn: ULR-02060; gloss: DULAT, LUPT",
+      "gloss": {
+        "de": "Laṭipan (Beiname Els)",
+        "en": "Latipan (epithet of El)",
+        "he": "לטפן (כינוי של אל)",
+        "ru": "Латипан (эпитет Илу)",
+        "uk": "Латіпан (епітет Ілу)"
+      },
+      "id": "ULR-02061-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lẓpn",
+      "key": "lẓpn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2544",
+      "label": "lẓpn",
+      "page": "503",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "lẓpn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "66:12",
+      "label": "lẓpn",
+      "page": "66",
+      "source": "kwu"
+    }
+  ],
+  "variants": [
+    "ULR-02060"
+  ]
+}

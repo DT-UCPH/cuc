@@ -1,0 +1,75 @@
+{
+  "homonym": "I",
+  "id": "ULR-00165",
+  "language": "ugaritic",
+  "lemma": "/m-r(-r)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "fortgehen",
+        "en": "to go away",
+        "he": "ללכת, לעזוב",
+        "ru": "уходить",
+        "uk": "відходити"
+      },
+      "id": "ULR-00165-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-r(-r)/ (I)",
+      "key": "/m-r(-r)/ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2842",
+      "label": "/m-r(-r)/ (I)",
+      "page": "569",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-r(-r)/ (I)",
+      "key": "2:|m-r(-r)| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "mrr-I",
+      "note": "the same verb as /m-r(-r)/ (I); KWU 78:4 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "mrr-II",
+      "note": "the same verb as /m-r(-r)/ (I); KWU 78:4 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "78:4",
+      "label": "√mrr₁",
+      "page": "78",
+      "source": "kwu"
+    }
+  ]
+}

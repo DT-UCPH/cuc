@@ -1,0 +1,40 @@
+{
+  "id": "ULR-01190",
+  "language": "ugaritic",
+  "lemma": "bṣry",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT",
+      "gloss": {
+        "de": "Gentilname",
+        "en": "gentilic (name of a people or clan)",
+        "he": "שם עם",
+        "ru": "этноним",
+        "uk": "етнонім"
+      },
+      "id": "ULR-01190-1",
+      "pos": "ethnonym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bṣry",
+      "key": "bṣry",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1298",
+      "label": "bṣry",
+      "page": "240",
+      "source": "dulat"
+    }
+  ]
+}

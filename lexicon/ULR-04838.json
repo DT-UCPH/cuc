@@ -1,0 +1,72 @@
+{
+  "homonym": "II",
+  "id": "ULR-04838",
+  "language": "ugaritic",
+  "lemma": "ṯmn",
+  "pos": "adjective",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "achter",
+        "en": "eighth",
+        "he": "שמיני",
+        "ru": "восьмой",
+        "uk": "восьмий"
+      },
+      "id": "ULR-04838-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯmn (II)",
+      "key": "ṯmn (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4553",
+      "label": "ṯmn (II)",
+      "page": "903",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "2:|θ-m-n-y|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯmn-II",
+      "note": "'achter' = DULAT ṯmn (II) 'eighth'",
+      "sense": "ULR-04838-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "134:2",
+      "label": "ṯmn₂",
+      "page": "134",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 916, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "349:4",
+      "label": "ṯmn / šm(w)n(y)",
+      "page": "349",
+      "source": "halayqa"
+    }
+  ]
+}

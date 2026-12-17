@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00362",
+  "language": "ugaritic",
+  "lemma": "/z-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "wallen, glühen",
+        "en": "to boil, burn with desire",
+        "he": "להזיד, לרתוח",
+        "ru": "кипеть, пылать страстью",
+        "uk": "кипіти, палати пристрастю"
+      },
+      "id": "ULR-00362-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /z-d/",
+      "key": "/z-d/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4952",
+      "label": "/z-d/",
+      "page": "983",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /z-d/",
+      "key": "2:|z-y-d|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 999, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "378:4",
+      "label": "z(y)d",
+      "page": "378",
+      "source": "halayqa"
+    }
+  ]
+}

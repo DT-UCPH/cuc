@@ -1,0 +1,54 @@
+{
+  "id": "ULR-04251",
+  "language": "ugaritic",
+  "lemma": "ʕtn",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to ʕnt; Huehnergard prefers a noun guard",
+      "gloss": {
+        "de": "jetzt",
+        "en": "now",
+        "he": "עתה",
+        "ru": "теперь",
+        "uk": "тепер"
+      },
+      "id": "ULR-04251-1",
+      "pos": "adverb",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕtn",
+      "key": "ʕtn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1074",
+      "label": "ʕtn",
+      "page": "189",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ʿtn",
+      "source": "huehnergard"
+    }
+  ],
+  "uncertain": [
+    "pos"
+  ]
+}

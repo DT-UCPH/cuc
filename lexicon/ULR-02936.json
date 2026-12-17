@@ -1,0 +1,66 @@
+{
+  "homonym": "I",
+  "id": "ULR-02936",
+  "language": "ugaritic",
+  "lemma": "qʕl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Höhe, Gipfel, Gebirge",
+        "en": "height, summit, mountain",
+        "he": "גובה, פסגה, הר",
+        "ru": "высота, вершина, гора",
+        "uk": "висота, вершина, гора"
+      },
+      "id": "ULR-02936-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qʕl (I)",
+      "key": "qʕl (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3442",
+      "label": "qʕl (I)",
+      "page": "681",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qʕl (I)",
+      "key": "1:|ḳ-ʕ-l| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "qˁl-I",
+      "note": "'Gebirge' = DULAT qʕl (I) 'height, summit', not vine blossom",
+      "sense": "ULR-02936-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "98:3",
+      "label": "qʿl",
+      "page": "98",
+      "source": "kwu"
+    }
+  ]
+}

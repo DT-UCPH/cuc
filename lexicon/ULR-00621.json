@@ -1,0 +1,59 @@
+{
+  "homonym": "I",
+  "id": "ULR-00621",
+  "language": "ugaritic",
+  "lemma": "ảbd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Untergang, Verderben",
+        "en": "ruin, destruction",
+        "he": "חורבן, אבדון",
+        "ru": "гибель, разорение",
+        "uk": "загибель, руїна"
+      },
+      "id": "ULR-00621-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảbd (I)",
+      "key": "abd (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "12",
+      "label": "ảbd (I)",
+      "page": "7–8",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "1:|ʔ-b-D| (1)#2",
+      "note": "'ruin' = DULAT ảbd (I) 'ruin, destruction', p.7-8 — the pages GlOS itself cites. GlOS's lemma field reads `ảd`, having lost the `b`: its sibling row #3 prints lemma `ảdy` while its own evidence line reads `abdy`, and DULAT's only `ảd` is 'father' at p.16. See the GlOS lemma-corruption issue",
+      "sense": "ULR-00621-1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 6, the page of the DULAT article; same gloss",
+      "key": "33:1",
+      "label": "(a)bd",
+      "page": "33",
+      "source": "halayqa"
+    }
+  ]
+}

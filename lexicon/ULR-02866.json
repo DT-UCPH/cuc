@@ -1,0 +1,75 @@
+{
+  "homonym": "II",
+  "id": "ULR-02866",
+  "language": "ugaritic",
+  "lemma": "ql",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Bote, Kurier",
+        "en": "courier, messenger",
+        "he": "שליח, רץ",
+        "ru": "гонец, вестник",
+        "uk": "гонець, вісник"
+      },
+      "id": "ULR-02866-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ql (II)",
+      "key": "ql (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3478",
+      "label": "ql (II)",
+      "page": "689",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ql (II)",
+      "key": "1:|ḳ-l-l|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ql-II",
+      "note": "'Sklave, Bote' = DULAT ql (II) 'swift (courier, messenger)'",
+      "sense": "ULR-02866-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "99:12",
+      "label": "ql₂",
+      "page": "99",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 700, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "267:4",
+      "label": "ql",
+      "page": "267",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00191",
+  "language": "ugaritic",
+  "lemma": "/n-b/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "überzogen sein",
+        "en": "to be coated, overlaid",
+        "he": "להיות מצופה",
+        "ru": "быть покрытым",
+        "uk": "бути покритим"
+      },
+      "id": "ULR-00191-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-b/",
+      "key": "/n-b/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3034",
+      "label": "/n-b/",
+      "page": "609",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-b/",
+      "key": "2:|n-w/y-b| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nwb",
+      "note": "the same verb as /n-b/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "92:10",
+      "label": "√nw/yb",
+      "page": "92",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "homonym": "I",
+  "id": "ULR-01720",
+  "language": "ugaritic",
+  "lemma": "ỉṯ",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Vorhandensein, Existenz; es gibt, sein",
+        "en": "presence, existence; there is, to be",
+        "he": "הימצאות, קיום; יש, להיות",
+        "ru": "наличие, существование; есть, быть",
+        "uk": "наявність, існування; є, бути"
+      },
+      "id": "ULR-01720-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉṯ (I)",
+      "key": "iṯ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "709",
+      "label": "ỉṯ (I)",
+      "page": "120–121",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉṯ (I)",
+      "key": "1:|ʔ/y-θ|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉṯ (I)",
+      "key": "1:|ʔ/y-θ|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ỉṯ",
+      "note": "CORRECTION of an auto-link to ULR-01721 (ỉṯ (II), a personal name): the particle 'there is/are' is DULAT ỉṯ (I)",
+      "sense": "ULR-01720-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "iṯ",
+      "note": "'es gibt' = DULAT ỉṯ (I)",
+      "sense": "ULR-01720-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "12:1",
+      "label": "iṯ",
+      "page": "12",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled ỉṯ in DULAT; 3 KTU lines in common with DULAT",
+      "key": "12:4",
+      "label": "iṯt",
+      "page": "12",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 124, the page of the DULAT article; 9 KTU lines in common with DULAT; same gloss",
+      "key": "71:4",
+      "label": "(i)ṯ / ’(y)š",
+      "page": "71",
+      "source": "halayqa"
+    }
+  ]
+}

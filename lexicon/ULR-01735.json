@@ -1,0 +1,80 @@
+{
+  "homonym": "IV",
+  "id": "ULR-01735",
+  "language": "ugaritic",
+  "lemma": "k",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "so, auf diese Weise",
+        "en": "thus, in this way",
+        "he": "כך, בדרך זו",
+        "ru": "так, таким образом",
+        "uk": "так, у такий спосіб"
+      },
+      "id": "ULR-01735-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states k (IV)",
+      "key": "k (IV)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2181",
+      "label": "k (IV)",
+      "page": "418–419",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states k (IV)",
+      "key": "1:|k| (5)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "k-III",
+      "note": "SHIFT: 'so' = DULAT k (IV) 'thus, in this way'",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "55:3",
+      "label": "k₂",
+      "page": "55",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "5 KTU lines in common with DULAT; same gloss",
+      "key": "180:1",
+      "label": "k(h/’)",
+      "page": "180",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 423, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "180:2",
+      "label": "k(h/’)",
+      "page": "180",
+      "source": "halayqa"
+    }
+  ]
+}

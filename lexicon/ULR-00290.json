@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00290",
+  "language": "ugaritic",
+  "lemma": "/r-n(-n)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "laut rufen",
+        "en": "to shout, cry aloud",
+        "he": "לרנן, לצעוק",
+        "ru": "кричать, восклицать",
+        "uk": "кричати, вигукувати"
+      },
+      "id": "ULR-00290-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-n(-n)/",
+      "key": "/r-n(-n)/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3664",
+      "label": "/r-n(-n)/",
+      "page": "731",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-n(-n)/",
+      "key": "2:|r-n-n|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "rnn",
+      "note": "the same verb as /r-n(-n)/; KWU 107:8 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "107:8",
+      "label": "√rnn",
+      "page": "107",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 742, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "288:1",
+      "label": "rn(n)",
+      "page": "288",
+      "source": "halayqa"
+    }
+  ]
+}

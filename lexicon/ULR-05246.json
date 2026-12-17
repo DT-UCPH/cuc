@@ -1,0 +1,42 @@
+{
+  "homonym": "I",
+  "id": "ULR-05246",
+  "language": "ugaritic",
+  "lemma": "rbb",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "EUPT (LUPT rbb-II): noun 9; gloss: KWU, Halayqa, LUPT",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Sprühregen",
+        "en": "drizzle, dew",
+        "he": "רביבים",
+        "ru": "морось, роса",
+        "uk": "мряка, роса"
+      },
+      "id": "ULR-05246-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "rbb-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "rbb-II",
+      "source": "lupt"
+    }
+  ]
+}

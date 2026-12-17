@@ -1,0 +1,79 @@
+{
+  "homonym": "I",
+  "id": "ULR-01759",
+  "language": "ugaritic",
+  "lemma": "kd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Krug, Amphore; Flüssigkeitsmaß",
+        "en": "jar, amphora; a liquid measure",
+        "he": "כד, אמפורה; מידת נוזלים",
+        "ru": "кувшин, амфора; мера жидкости",
+        "uk": "глек, амфора; міра рідини"
+      },
+      "id": "ULR-01759-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kd (I)",
+      "key": "kd (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2207",
+      "label": "kd (I)",
+      "page": "424–425",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kd (I)",
+      "key": "1:|k-d(-d)| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "kd-II",
+      "note": "Amphore, Krug = jar.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "kd-I",
+      "note": "'pitcher' = DULAT kd (I) 'jar'",
+      "sense": "ULR-01759-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "56:2",
+      "label": "kd₂",
+      "page": "56",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 429, the page of the DULAT article; 7 KTU lines in common with DULAT; same gloss",
+      "key": "188:1",
+      "label": "kd",
+      "page": "188",
+      "source": "halayqa"
+    }
+  ]
+}

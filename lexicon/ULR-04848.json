@@ -1,0 +1,57 @@
+{
+  "id": "ULR-04848",
+  "language": "ugaritic",
+  "lemma": "ṯmr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Fenchel",
+        "en": "fennel",
+        "he": "שומר",
+        "ru": "фенхель",
+        "uk": "фенхель"
+      },
+      "id": "ULR-04848-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯmr",
+      "key": "ṯmr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4562",
+      "label": "ṯmr",
+      "page": "904",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯmr",
+      "key": "2:|S-m-r| (3)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "2:|θ-m-n-y|#9",
+      "source": "glos"
+    }
+  ]
+}

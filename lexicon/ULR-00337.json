@@ -1,0 +1,113 @@
+{
+  "id": "ULR-00337",
+  "language": "ugaritic",
+  "lemma": "/y-l-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "gebären",
+        "en": "to give birth, bear",
+        "he": "ללדת",
+        "ru": "рожать, производить на свет",
+        "uk": "народжувати, приводити на світ"
+      },
+      "id": "ULR-00337-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "geboren werden",
+        "en": "to be born",
+        "he": "להיוולד",
+        "ru": "родиться",
+        "uk": "народжуватися"
+      },
+      "id": "ULR-00337-2",
+      "pos": "root",
+      "stem": "Gp"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "ein Kind zeugen",
+        "en": "to sire, beget a child",
+        "he": "להוליד ילד",
+        "ru": "зачать, породить ребёнка",
+        "uk": "зачати, породити дитину"
+      },
+      "id": "ULR-00337-3",
+      "pos": "root",
+      "stem": "Š"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "immer wieder gebären (LUPT-Deutung)",
+        "en": "to give birth repeatedly (LUPT interpretation)",
+        "he": "ללדת שוב ושוב (לפי LUPT)",
+        "ru": "рожать неоднократно (толкование LUPT)",
+        "uk": "народжувати неодноразово (тлумачення LUPT)"
+      },
+      "id": "ULR-00337-4",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-l-d/",
+      "key": "/y-l-d/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4791",
+      "label": "/y-l-d/",
+      "page": "948–949",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|w-l-d|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√yld",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "9 KTU lines in common with DULAT; same gloss",
+      "key": "139:8",
+      "label": "√yld",
+      "page": "139",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 962, the page of the DULAT article; 16 KTU lines in common with DULAT; same gloss",
+      "key": "362:4",
+      "label": "yld",
+      "page": "362",
+      "source": "halayqa"
+    }
+  ],
+  "variants": [
+    "ULR-02006"
+  ]
+}

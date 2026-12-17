@@ -1,0 +1,66 @@
+{
+  "id": "ULR-02057",
+  "language": "ugaritic",
+  "lemma": "lḫšt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Flüstern",
+        "en": "whisper",
+        "he": "לחש",
+        "ru": "шёпот",
+        "uk": "шепіт"
+      },
+      "id": "ULR-02057-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lḫšt",
+      "key": "lḫšt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2496",
+      "label": "lḫšt",
+      "page": "493",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lḫšt",
+      "key": "2:|l-x-s1|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "lḫšt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 497, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "204:4",
+      "label": "lḫ/ḥš(t)",
+      "page": "204",
+      "source": "halayqa"
+    }
+  ]
+}

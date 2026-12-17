@@ -1,0 +1,75 @@
+{
+  "id": "ULR-02900",
+  "language": "ugaritic",
+  "lemma": "qrảt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Gastmahl",
+        "en": "banquet",
+        "he": "משתה",
+        "ru": "пир",
+        "uk": "бенкет"
+      },
+      "id": "ULR-02900-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qrảt",
+      "key": "qrat",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3520",
+      "label": "qrảt",
+      "page": "698",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qrảt",
+      "key": "1:|ḳ-r-ʔ|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "qrat",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "100:13",
+      "label": "qrat",
+      "page": "100",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 708, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "270:1",
+      "label": "t qr’(a)t / qry’h",
+      "page": "270",
+      "source": "halayqa"
+    }
+  ]
+}

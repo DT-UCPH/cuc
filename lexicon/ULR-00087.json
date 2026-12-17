@@ -1,0 +1,47 @@
+{
+  "id": "ULR-00087",
+  "language": "ugaritic",
+  "lemma": "/d-n-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "sich nähern",
+        "en": "to approach",
+        "he": "להתקרב",
+        "ru": "приближаться",
+        "uk": "наближатися"
+      },
+      "id": "ULR-00087-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /d-n-y/",
+      "key": "/d-n-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1424",
+      "label": "/d-n-y/",
+      "page": "274",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|d-n-y| (1)#1",
+      "source": "glos"
+    }
+  ]
+}

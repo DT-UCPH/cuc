@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00058",
+  "language": "ugaritic",
+  "lemma": "/b-q-ṯ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "suchen",
+        "en": "to seek, search",
+        "he": "לבקש, לחפש",
+        "ru": "искать",
+        "uk": "шукати"
+      },
+      "id": "ULR-00058-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-q-ṯ/",
+      "key": "/b-q-ṯ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1257",
+      "label": "/b-q-ṯ/",
+      "page": "233",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-q-ṯ/",
+      "key": "1:|b-ḳ-θ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "bqṯ",
+      "note": "the same verb as /b-q-ṯ/; KWU 26:4 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "26:4",
+      "label": "√bqṯ",
+      "page": "26",
+      "source": "kwu"
+    }
+  ]
+}

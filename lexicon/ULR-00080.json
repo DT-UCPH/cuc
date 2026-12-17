@@ -1,0 +1,73 @@
+{
+  "homonym": "II",
+  "id": "ULR-00080",
+  "language": "ugaritic",
+  "lemma": "/d-b-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sprechen, reden",
+        "en": "to speak, talk",
+        "he": "לדבר",
+        "ru": "говорить, разговаривать",
+        "uk": "говорити, розмовляти"
+      },
+      "id": "ULR-00080-1",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /d-b-r/ (II)",
+      "key": "/d-b-r/ (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1355",
+      "label": "/d-b-r/ (II)",
+      "page": "261",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /d-b-r/ (II)",
+      "key": "1:|d-b-r| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "dbr-II",
+      "note": "D-stem 'sprechen, reden' = DULAT /d-b-r/ (II) 'to say, declare', not either noun dbr",
+      "sense": "ULR-00080-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "29:6",
+      "label": "√dbr₂",
+      "page": "29",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 263, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "120:3",
+      "label": "dbr",
+      "page": "120",
+      "source": "halayqa"
+    }
+  ]
+}

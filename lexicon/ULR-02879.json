@@ -1,0 +1,50 @@
+{
+  "id": "ULR-02879",
+  "language": "ugaritic",
+  "lemma": "qmm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT and GlOS",
+      "gloss": {
+        "de": "Schlund, Kehle",
+        "en": "gullet, throat",
+        "he": "לוע, גרון",
+        "ru": "глотка, горло",
+        "uk": "горлянка, горло"
+      },
+      "id": "ULR-02879-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qmm",
+      "key": "qmm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3496",
+      "label": "qmm",
+      "page": "693",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qmm",
+      "key": "1:|ḳ-m-m|#1",
+      "source": "glos"
+    }
+  ]
+}

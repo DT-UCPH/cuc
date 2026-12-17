@@ -1,0 +1,56 @@
+{
+  "id": "ULR-01548",
+  "language": "ugaritic",
+  "lemma": "ỉkmy",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: CONJ; gloss: DULAT, KWU, LUPT, CUC lexicon",
+      "gloss": {
+        "de": "wie dem auch sei",
+        "en": "however that may be",
+        "he": "איך שיהיה",
+        "ru": "как бы то ни было",
+        "uk": "хоч би як там було"
+      },
+      "id": "ULR-01548-1",
+      "pos": "conjunction"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉkmy",
+      "key": "ikmy",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "250",
+      "label": "ỉkmy",
+      "page": "43",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ikmy",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "9:12",
+      "label": "ikm(y)",
+      "page": "9",
+      "source": "kwu"
+    }
+  ]
+}

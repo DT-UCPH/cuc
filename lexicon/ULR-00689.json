@@ -1,0 +1,47 @@
+{
+  "id": "ULR-00689",
+  "language": "ugaritic",
+  "lemma": "ảgm",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to ảgm(y): ULR-00690; gloss: DULAT, GlOS",
+      "gloss": {
+        "de": "Personenname",
+        "en": "personal name",
+        "he": "שם פרטי",
+        "ru": "личное имя",
+        "uk": "особове ім'я"
+      },
+      "id": "ULR-00689-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảgm",
+      "key": "agm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "154",
+      "label": "ảgm",
+      "page": "25",
+      "source": "dulat"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "1:|ʔ-g-m|#2",
+      "source": "glos"
+    }
+  ]
+}

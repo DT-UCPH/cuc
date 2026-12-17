@@ -1,0 +1,104 @@
+{
+  "id": "ULR-00310",
+  "language": "ugaritic",
+  "lemma": "/s-p-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "zählen, rechnen",
+        "en": "to count, number",
+        "he": "לספור, למנות",
+        "ru": "считать, исчислять",
+        "uk": "рахувати, обчислювати"
+      },
+      "id": "ULR-00310-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "rezitieren",
+        "en": "to recite",
+        "he": "לדקלם",
+        "ru": "декламировать",
+        "uk": "декламувати"
+      },
+      "id": "ULR-00310-2",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "schreiben, schriftlich mitteilen",
+        "en": "to write, inform in writing",
+        "he": "לכתוב, להודיע בכתב",
+        "ru": "писать, извещать письменно",
+        "uk": "писати, сповіщати письмово"
+      },
+      "id": "ULR-00310-3",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /s-p-r/",
+      "key": "/s-p-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3804",
+      "label": "/s-p-r/",
+      "page": "755",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /s-p-r/",
+      "key": "2:|S-p-r| (1)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√spr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "spr-I",
+      "note": "CROSS-LEMMA: 'zählen, rezitieren, aufschreiben' is the VERB = DULAT /s-p-r/, not one of the four spr nouns",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "5 KTU lines in common with DULAT; same gloss",
+      "key": "111:2",
+      "label": "√spr",
+      "page": "111",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 766, the page of the DULAT article; 12 KTU lines in common with DULAT; same gloss",
+      "key": "299:1",
+      "label": "spr",
+      "page": "299",
+      "source": "halayqa"
+    }
+  ]
+}

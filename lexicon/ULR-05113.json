@@ -1,0 +1,46 @@
+{
+  "id": "ULR-05113",
+  "language": "ugaritic",
+  "lemma": "lẓr",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT refers lẓr to ẓr",
+      "gloss": {
+        "de": "auf",
+        "en": "upon, on top of",
+        "he": "על",
+        "ru": "на, поверх",
+        "uk": "на, поверх"
+      },
+      "id": "ULR-05113-1",
+      "pos": "preposition",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "lẓr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "66:13",
+      "label": "lẓr",
+      "page": "66",
+      "source": "kwu"
+    }
+  ],
+  "uncertain": [
+    "pos"
+  ]
+}

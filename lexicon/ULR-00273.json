@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00273",
+  "language": "ugaritic",
+  "lemma": "/q-r-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "begegnen",
+        "en": "to meet",
+        "he": "לקרוא לקראת, לפגוש",
+        "ru": "встречать",
+        "uk": "зустрічати"
+      },
+      "id": "ULR-00273-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-r-y/",
+      "key": "/q-r-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3545",
+      "label": "/q-r-y/",
+      "page": "703–704",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-r-y/",
+      "key": "1:|ḳ-r-y| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "101:6",
+      "label": "√qry",
+      "page": "101",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 714, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "272:2",
+      "label": "qry/h",
+      "page": "272",
+      "source": "halayqa"
+    }
+  ]
+}

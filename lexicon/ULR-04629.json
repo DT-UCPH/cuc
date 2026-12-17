@@ -1,0 +1,43 @@
+{
+  "id": "ULR-04629",
+  "language": "ugaritic",
+  "lemma": "ḫš",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT",
+      "gloss": {
+        "de": "Gottesname",
+        "en": "divine name",
+        "he": "שם אל",
+        "ru": "имя божества",
+        "uk": "ім'я божества"
+      },
+      "id": "ULR-04629-1",
+      "pos": "divine_name",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫš",
+      "key": "ḫš",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2142",
+      "label": "ḫš",
+      "page": "407",
+      "source": "dulat"
+    }
+  ]
+}

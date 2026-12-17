@@ -1,0 +1,66 @@
+{
+  "homonym": "I",
+  "id": "ULR-02639",
+  "language": "ugaritic",
+  "lemma": "nḫl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Wildbach, Wasserlauf, Wadi",
+        "en": "torrent, watercourse, wadi",
+        "he": "נחל, ערוץ מים",
+        "ru": "горный поток, водоток, вади",
+        "uk": "гірський потік, водотік, ваді"
+      },
+      "id": "ULR-02639-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nḫl (I)",
+      "key": "nḫl (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3099",
+      "label": "nḫl (I)",
+      "page": "621",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nḫl (I)",
+      "key": "2:|n-x-l|#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "nḫl-I",
+      "note": "'Bachtal, Wadi' = DULAT nḫl (I) 'torrent, water course'",
+      "sense": "ULR-02639-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 630, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "235:2",
+      "label": "nḫ/ḥl",
+      "page": "235",
+      "source": "halayqa"
+    }
+  ]
+}

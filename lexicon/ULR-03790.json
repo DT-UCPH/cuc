@@ -1,0 +1,110 @@
+{
+  "id": "ULR-03790",
+  "language": "ugaritic",
+  "lemma": "ġlm",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Junge, Jüngling",
+        "en": "boy, lad, youth",
+        "he": "נער, בחור",
+        "ru": "мальчик, юноша",
+        "uk": "хлопець, юнак"
+      },
+      "id": "ULR-03790-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Page, Diener oder Bote",
+        "en": "page, servant or messenger",
+        "he": "נער משרת, עבד או שליח",
+        "ru": "паж, слуга или посланник",
+        "uk": "паж, слуга або посланець"
+      },
+      "id": "ULR-03790-2",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Prinz, Adliger; Göttertitel",
+        "en": "prince, noble; divine title",
+        "he": "נסיך, אציל; תואר אלוהי",
+        "ru": "царевич, знатный человек; божественный титул",
+        "uk": "царевич, знатна людина; божественний титул"
+      },
+      "id": "ULR-03790-3",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġlm",
+      "key": "ġlm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1666",
+      "label": "ġlm",
+      "page": "315–316",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġlm",
+      "key": "1:|ɣ-l-m| (1)#5",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ġlm-II",
+      "note": "Huehnergard's second ġlm homonym is the boy/youth noun",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ġlm-II",
+      "note": "'junger Mann, Diener' belongs to the boy/youth/servant noun ġlm",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "37:12",
+      "label": "ġlm",
+      "page": "37",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 319, the page of the DULAT article; 16 KTU lines in common with DULAT; same gloss",
+      "key": "142:4",
+      "label": "ġ/lm",
+      "page": "142",
+      "source": "halayqa"
+    }
+  ]
+}

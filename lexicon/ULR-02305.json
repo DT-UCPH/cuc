@@ -1,0 +1,75 @@
+{
+  "id": "ULR-02305",
+  "language": "ugaritic",
+  "lemma": "mskt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Mischung",
+        "en": "mixture",
+        "he": "מסכה",
+        "ru": "смесь",
+        "uk": "суміш"
+      },
+      "id": "ULR-02305-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mskt",
+      "key": "mskt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2868",
+      "label": "mskt",
+      "page": "575",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-s-k|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mskt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "79:3",
+      "label": "mskt",
+      "page": "79",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "222:5",
+      "label": "mskt/h",
+      "page": "222",
+      "source": "halayqa"
+    }
+  ]
+}

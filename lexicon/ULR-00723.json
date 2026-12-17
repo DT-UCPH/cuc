@@ -1,0 +1,73 @@
+{
+  "homonym": "II",
+  "id": "ULR-00723",
+  "language": "ugaritic",
+  "lemma": "ảl",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "gewiss, fürwahr",
+        "en": "surely, indeed",
+        "he": "אכן, בוודאי",
+        "ru": "конечно, воистину",
+        "uk": "звісно, воістину"
+      },
+      "id": "ULR-00723-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảl (II)",
+      "key": "al (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "261",
+      "label": "ảl (II)",
+      "page": "45–46",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảl-II",
+      "note": "'indeed, certainly' = DULAT ảl (II) 'surely, yes'",
+      "sense": "ULR-00723-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "al-II",
+      "note": "'gewiss!, fürwahr!' = DULAT ảl (II)",
+      "sense": "ULR-00723-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "4:15",
+      "label": "al₂",
+      "page": "4",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 47, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "46:4",
+      "label": "ʾ(a)l",
+      "page": "46",
+      "source": "halayqa"
+    }
+  ]
+}

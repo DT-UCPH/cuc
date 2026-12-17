@@ -1,0 +1,64 @@
+{
+  "homonym": "II",
+  "id": "ULR-04157",
+  "language": "ugaritic",
+  "lemma": "ʕmn",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "mit, bei (Variante von ʕm)",
+        "en": "with, at (variant of ʕm)",
+        "he": "עם, אצל (וריאנט של ʕm)",
+        "ru": "с, у (вариант ʕm)",
+        "uk": "з, у (варіант ʕm)"
+      },
+      "id": "ULR-04157-1",
+      "pos": "preposition"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕmn (II)",
+      "key": "ʕmn (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "945",
+      "label": "ʕmn (II)",
+      "page": "161",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ʿmn",
+      "note": "the print reads 'ʿmn see ʿm(1)', and DULAT's ʕmn (II) is likewise a cross-reference to ʕm (I)",
+      "sense": "ULR-04157-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁmn",
+      "note": "'siehe ˁm II' = the same cross-reference",
+      "sense": "ULR-04157-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "17:19",
+      "label": "ʿmn",
+      "page": "17",
+      "source": "kwu"
+    }
+  ]
+}

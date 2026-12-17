@@ -1,0 +1,41 @@
+{
+  "homonym": "II",
+  "id": "ULR-01014",
+  "language": "ugaritic",
+  "lemma": "bbt",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, CUC lexicon",
+      "gloss": {
+        "de": "Schutzgöttin des Palastes",
+        "en": "a guardian goddess of the palace",
+        "he": "אלה שומרת הארמון",
+        "ru": "богиня-хранительница дворца",
+        "uk": "богиня-охоронниця палацу"
+      },
+      "id": "ULR-01014-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bbt (II)",
+      "key": "bbt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1153",
+      "label": "bbt (II)",
+      "page": "210",
+      "source": "dulat"
+    }
+  ]
+}

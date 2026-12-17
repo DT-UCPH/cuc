@@ -1,0 +1,75 @@
+{
+  "homonym": "II",
+  "id": "ULR-00981",
+  "language": "ugaritic",
+  "lemma": "ảḫ",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ufer; Sumpfgras, Ried",
+        "en": "shore, bank; marsh grass, reeds",
+        "he": "גדה, חוף; קני ביצה",
+        "ru": "берег; болотная трава, тростник",
+        "uk": "берег; болотна трава, очерет"
+      },
+      "id": "ULR-00981-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảḫ (II)",
+      "key": "aḫ (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "213",
+      "label": "ảḫ (II)",
+      "page": "35",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảḫ (II)",
+      "key": "1:|ʔ-x| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "aḫ-II",
+      "note": "'Sumpfgras, Ried' = DULAT ảḫ (II), which GlOS and DULAT read as 'shore'; one word, the bank or what grows on it",
+      "sense": "ULR-00981-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "4:6",
+      "label": "aḫ₂",
+      "page": "4",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 36, the page of the DULAT article; 1 KTU line in common with DULAT",
+      "key": "45:1",
+      "label": "ʾ(a)ḫ/ḥ(w)",
+      "page": "45",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ULR-04822",
+  "language": "ugaritic",
+  "lemma": "ṯlḫh",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, CUC lexicon",
+      "gloss": {
+        "de": "Mitgift (eine der Kotharat)",
+        "en": "Dowry (one of the Kotharat)",
+        "he": "שילוחים (מן הכושרות)",
+        "ru": "Приданое (одна из Кошарот)",
+        "uk": "Посаг (одна з Кошарот)"
+      },
+      "id": "ULR-04822-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯlḫh",
+      "key": "ṯlḫh",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4528",
+      "label": "ṯlḫh",
+      "page": "893",
+      "source": "dulat"
+    }
+  ]
+}

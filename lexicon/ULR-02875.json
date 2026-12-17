@@ -1,0 +1,47 @@
+{
+  "id": "ULR-02875",
+  "language": "ugaritic",
+  "lemma": "qlḥ",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "der vergöttlichte Kochtopf",
+        "en": "the deified cooking pot",
+        "he": "הסיר המאולה",
+        "ru": "обожествлённый котёл",
+        "uk": "обожнений казан"
+      },
+      "id": "ULR-02875-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qlḥ",
+      "key": "qlḥ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3481",
+      "label": "qlḥ",
+      "page": "690",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qlḥ",
+      "key": "1:|ḳ-l-ħ|#3",
+      "source": "glos"
+    }
+  ]
+}

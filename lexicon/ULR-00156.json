@@ -1,0 +1,83 @@
+{
+  "id": "ULR-00156",
+  "language": "ugaritic",
+  "lemma": "/l-ṭ-š/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "schärfen",
+        "en": "to sharpen",
+        "he": "ללטוש, להשחיז",
+        "ru": "точить",
+        "uk": "гострити"
+      },
+      "id": "ULR-00156-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /l-ṭ-š/",
+      "key": "/l-ṭ-š/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2537",
+      "label": "/l-ṭ-š/",
+      "page": "502–503",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /l-ṭ-š/",
+      "key": "2:|l-ṭ-s1|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "lṭš",
+      "note": "the same verb as /l-ṭ-š/, with the root written differently",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "lṭš",
+      "note": "the same verb as /l-ṭ-š/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "66:8",
+      "label": "lṭš",
+      "page": "66",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 507, the page of the DULAT article",
+      "key": "207:4",
+      "label": "lṭš",
+      "page": "207",
+      "source": "halayqa"
+    }
+  ]
+}

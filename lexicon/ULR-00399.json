@@ -1,0 +1,86 @@
+{
+  "id": "ULR-00399",
+  "language": "ugaritic",
+  "lemma": "/š-n-w/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "ändern; sich verändern oder entstellt werden",
+        "en": "to change; to be disfigured or transformed",
+        "he": "לשנות; להשתנות או להתעוות",
+        "ru": "менять; обезображиваться или преобразовываться",
+        "uk": "змінювати; спотворюватися або перетворюватися"
+      },
+      "id": "ULR-00399-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "den Ort wechseln, weggehen oder aufbrechen",
+        "en": "to change location, leave or depart",
+        "he": "לשנות מקום, לעזוב או לצאת",
+        "ru": "менять место, уходить или отправляться",
+        "uk": "змінювати місце, йти або вирушати"
+      },
+      "id": "ULR-00399-2",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-n-w/",
+      "key": "/š-n-w/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4113",
+      "label": "/š-n-w/",
+      "page": "822",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-n-w/",
+      "key": "2:|s1-n-w/y|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "šny",
+      "note": "the same verb as /š-n-w/; KWU 121:14 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "121:14",
+      "label": "√šny/w",
+      "page": "121",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 834, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "329:3",
+      "label": "Šnw/y/h",
+      "page": "329",
+      "source": "halayqa"
+    }
+  ]
+}

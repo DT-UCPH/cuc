@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00179",
+  "language": "ugaritic",
+  "lemma": "/m-š-ḥ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "salben",
+        "en": "to anoint",
+        "he": "למשוח",
+        "ru": "помазывать",
+        "uk": "помазувати"
+      },
+      "id": "ULR-00179-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-š-ḥ/",
+      "key": "/m-š-ḥ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2906",
+      "label": "/m-š-ḥ/",
+      "page": "582",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-š-ḥ/",
+      "key": "2:|m-s1-ħ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "80:16",
+      "label": "√mšḥ",
+      "page": "80",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 590, the page of the DULAT article",
+      "key": "223:2",
+      "label": "Šḥ",
+      "page": "223",
+      "source": "halayqa"
+    }
+  ]
+}

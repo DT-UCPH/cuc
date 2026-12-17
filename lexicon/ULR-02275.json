@@ -1,0 +1,57 @@
+{
+  "homonym": "III",
+  "id": "ULR-02275",
+  "language": "ugaritic",
+  "lemma": "mrrt",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, Halayqa, LUPT, CUC lexicon",
+      "gloss": {
+        "de": "Bestandteil eines Ortsnamens",
+        "en": "an element of a place name",
+        "he": "רכיב בשם מקום",
+        "ru": "элемент топонима",
+        "uk": "елемент топоніма"
+      },
+      "id": "ULR-02275-1",
+      "pos": "name_element"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mrrt (III)",
+      "key": "mrrt (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2846",
+      "label": "mrrt (III)",
+      "page": "570–571",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "mrrt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "78:6",
+      "label": "mrrt",
+      "page": "78",
+      "source": "kwu"
+    }
+  ]
+}

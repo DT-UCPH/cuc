@@ -1,0 +1,66 @@
+{
+  "id": "ULR-04102",
+  "language": "ugaritic",
+  "lemma": "ʕdmt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Elend",
+        "en": "desolation, misery",
+        "he": "שממה",
+        "ru": "разорение, нищета",
+        "uk": "руїна, злидні"
+      },
+      "id": "ULR-04102-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕdmt",
+      "key": "ʕdmt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "872",
+      "label": "ʕdmt",
+      "page": "146",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-d-m|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁdmt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "16:7",
+      "label": "ʿdmt",
+      "page": "16",
+      "source": "kwu"
+    }
+  ]
+}

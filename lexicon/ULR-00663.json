@@ -1,0 +1,82 @@
+{
+  "homonym": "I",
+  "id": "ULR-00663",
+  "language": "ugaritic",
+  "lemma": "ảdm",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Mensch; Menschheit, Leute",
+        "en": "man; mankind, people",
+        "he": "אדם; אנושות, בני אדם",
+        "ru": "человек; человечество, люди",
+        "uk": "людина; людство, люди"
+      },
+      "id": "ULR-00663-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảdm (I)",
+      "key": "adm (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "100",
+      "label": "ảdm (I)",
+      "page": "18",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảdm (I)",
+      "key": "1:|ʔ-d-m| (1)#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 1.00",
+      "key": "adm",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảdm",
+      "note": "'humanity' = DULAT ảdm (I) 'man, mankind'",
+      "sense": "ULR-00663-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "3:5",
+      "label": "adm",
+      "page": "3",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 17, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "35:3",
+      "label": "(a)dm",
+      "page": "35",
+      "source": "halayqa"
+    }
+  ]
+}

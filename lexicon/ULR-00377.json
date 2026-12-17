@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00377",
+  "language": "ugaritic",
+  "lemma": "/š-b-m/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "knebeln",
+        "en": "to muzzle",
+        "he": "לחסום",
+        "ru": "надевать намордник",
+        "uk": "надягати намордник"
+      },
+      "id": "ULR-00377-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-b-m/",
+      "key": "/š-b-m/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3980",
+      "label": "/š-b-m/",
+      "page": "793",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-b-m/",
+      "key": "2:|s2-b-m|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "118:1",
+      "label": "√šbm",
+      "page": "118",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "ULR-03454",
+  "language": "ugaritic",
+  "lemma": "ủpqt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Bachbett",
+        "en": "stream bed",
+        "he": "אפיק",
+        "ru": "русло потока",
+        "uk": "русло потоку"
+      },
+      "id": "ULR-03454-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ủpqt",
+      "key": "upqt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "508",
+      "label": "ủpqt",
+      "page": "88",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ủpqt",
+      "key": "1:|ʔ-p-ḳ| (1)#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "upqt",
+      "source": "lupt"
+    }
+  ]
+}

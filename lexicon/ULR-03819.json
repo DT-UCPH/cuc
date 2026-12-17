@@ -1,0 +1,93 @@
+{
+  "id": "ULR-03819",
+  "language": "ugaritic",
+  "lemma": "ġrm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Haufen",
+        "en": "heap",
+        "he": "ערימה",
+        "ru": "куча",
+        "uk": "купа"
+      },
+      "id": "ULR-03819-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġrm",
+      "key": "ġrm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1701",
+      "label": "ġrm",
+      "page": "322",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġrm",
+      "key": "1:|ɣ-r-m| (1)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ġrm",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ġrmn",
+      "note": "a form with -n of ġrm",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "38:13",
+      "label": "ġrm",
+      "page": "38",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "38:14",
+      "label": "ġrmn",
+      "page": "38",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 326, the page of the DULAT article; same gloss",
+      "key": "143:4",
+      "label": "ġ/rm/h",
+      "page": "143",
+      "source": "halayqa"
+    }
+  ]
+}

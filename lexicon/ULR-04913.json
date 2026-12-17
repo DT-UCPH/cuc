@@ -1,0 +1,48 @@
+{
+  "homonym": "II",
+  "id": "ULR-04913",
+  "language": "ugaritic",
+  "lemma": "ṯrmn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "Bestandteil eines Ortsnamens",
+        "en": "an element of a place name",
+        "he": "רכיב בשם מקום",
+        "ru": "элемент топонима",
+        "uk": "елемент топоніма"
+      },
+      "id": "ULR-04913-1",
+      "pos": "name_element"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯrmn (II)",
+      "key": "ṯrmn (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4636",
+      "label": "ṯrmn (II)",
+      "page": "918–919",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯrmn (II)",
+      "key": "2:|S-r-m-n|#2",
+      "source": "glos"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ULR-00465",
+  "language": "ugaritic",
+  "lemma": "/ʕ-l/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, CUC lexicon",
+      "gloss": {
+        "de": "säugen",
+        "en": "to suckle",
+        "he": "להיניק",
+        "ru": "вскармливать",
+        "uk": "вигодовувати"
+      },
+      "id": "ULR-00465-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-l/",
+      "key": "/ʕ-l/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "907",
+      "label": "/ʕ-l/",
+      "page": "151",
+      "source": "dulat"
+    }
+  ]
+}

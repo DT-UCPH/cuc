@@ -1,0 +1,81 @@
+{
+  "id": "ULR-71zf10",
+  "language": "ugaritic",
+  "lemma": "nhr",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Naharu, „Fluss“, Name oder Beiname des Wassergottes Jamm",
+        "en": "Naharu, “River”, name or epithet of the water god Yammu",
+        "he": "נהרו, „נהר“, שמו או כינויו של אל המים ימו",
+        "ru": "Нахару, «Река», имя или эпитет бога вод Ямму",
+        "uk": "Нагару, «Річка», ім'я або епітет бога вод Ямму"
+      },
+      "id": "ULR-71zf10-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nhr",
+      "key": "nhr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3086",
+      "label": "nhr",
+      "page": "618",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-h-r| (1)#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "nhr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "nhr-II",
+      "note": "'Göttername Naharu' is the water-god name/epithet sense",
+      "sense": "ULR-71zf10-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "87:6",
+      "label": "nhr",
+      "page": "87",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "87:7",
+      "label": "nhr",
+      "page": "87",
+      "source": "kwu"
+    }
+  ]
+}

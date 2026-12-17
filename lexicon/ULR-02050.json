@@ -1,0 +1,83 @@
+{
+  "homonym": "I",
+  "id": "ULR-02050",
+  "language": "ugaritic",
+  "lemma": "lḥ",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Wange, Backe",
+        "en": "cheek, jaw",
+        "he": "לחי",
+        "ru": "щека, челюсть",
+        "uk": "щока, щелепа"
+      },
+      "id": "ULR-02050-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lḥ (I)",
+      "key": "lḥ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2485",
+      "label": "lḥ (I)",
+      "page": "490",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lḥ (I)",
+      "key": "2:|l-ħ-y| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "lḥ-I",
+      "note": "'Wange, Backe' = DULAT lḥ (I) 'cheek'",
+      "sense": "ULR-02050-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "lḥt-I",
+      "note": "'Kinnlade' belongs with DULAT lḥ (I) 'cheek, jaw', not the cross-reference lḥt",
+      "sense": "ULR-02050-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "64:4",
+      "label": "lḥ*₁",
+      "page": "64",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 494, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "204:2",
+      "label": "lḥy",
+      "page": "204",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ULR-02064",
+  "language": "ugaritic",
+  "lemma": "m(ả/ỉ)ḫdy",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, CUC lexicon",
+      "gloss": {
+        "de": "Einwohner des Hafens (Maḫadu)",
+        "en": "man of the Port (Mahadu)",
+        "he": "איש הנמל (מחדו)",
+        "ru": "житель гавани (Махаду)",
+        "uk": "мешканець гавані (Махаду)"
+      },
+      "id": "ULR-02064-1",
+      "pos": "ethnonym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states m(ả/ỉ)ḫdy",
+      "key": "m(a/i)ḫdy",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2560",
+      "label": "m(ả/ỉ)ḫdy",
+      "page": "508–509",
+      "source": "dulat"
+    }
+  ]
+}

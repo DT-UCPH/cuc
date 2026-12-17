@@ -1,0 +1,54 @@
+{
+  "homonym": "I",
+  "id": "ULR-01079",
+  "language": "ugaritic",
+  "lemma": "bnn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "ein Luxusgegenstand",
+        "en": "a luxury item",
+        "he": "פריט מותרות",
+        "ru": "предмет роскоши",
+        "uk": "предмет розкоші"
+      },
+      "id": "ULR-01079-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bnn (I)",
+      "key": "bnn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1225",
+      "label": "bnn (I)",
+      "page": "226",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bnn (I)",
+      "key": "1:|b-n-n|#2",
+      "source": "glos"
+    }
+  ]
+}

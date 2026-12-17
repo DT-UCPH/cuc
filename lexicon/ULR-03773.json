@@ -1,0 +1,75 @@
+{
+  "id": "ULR-03773",
+  "language": "ugaritic",
+  "lemma": "ġbn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Wohlstand",
+        "en": "abundance",
+        "he": "שפע",
+        "ru": "изобилие",
+        "uk": "достаток"
+      },
+      "id": "ULR-03773-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġbn",
+      "key": "ġbn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1645",
+      "label": "ġbn",
+      "page": "312",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġbn",
+      "key": "1:|ʕ-b-y|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ġbn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "37:5",
+      "label": "ġbn**",
+      "page": "37",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 316, the page of the DULAT article; same gloss",
+      "key": "142:1",
+      "label": "ġ/b(n)",
+      "page": "142",
+      "source": "halayqa"
+    }
+  ]
+}

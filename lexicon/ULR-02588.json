@@ -1,0 +1,75 @@
+{
+  "id": "ULR-02588",
+  "language": "ugaritic",
+  "lemma": "ntb",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Pfad",
+        "en": "path",
+        "he": "נתיב",
+        "ru": "тропа",
+        "uk": "стежка"
+      },
+      "id": "ULR-02588-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ntb",
+      "key": "ntb",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3208",
+      "label": "ntb",
+      "page": "641–642",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-t-b| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ntb",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "91:12",
+      "label": "ntb",
+      "page": "91",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 651, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "244:4",
+      "label": "nt(y)b",
+      "page": "244",
+      "source": "halayqa"
+    }
+  ]
+}

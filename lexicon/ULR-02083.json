@@ -1,0 +1,75 @@
+{
+  "id": "ULR-02083",
+  "language": "ugaritic",
+  "lemma": "mdb",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Flut",
+        "en": "tide, flood",
+        "he": "זרם",
+        "ru": "прилив, поток",
+        "uk": "приплив, потік"
+      },
+      "id": "ULR-02083-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mdb",
+      "key": "mdb",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2602",
+      "label": "mdb",
+      "page": "519",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ð-w-b|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mdb",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "69:4",
+      "label": "mdb",
+      "page": "69",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 525, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "133:2",
+      "label": "md/zb",
+      "page": "133",
+      "source": "halayqa"
+    }
+  ]
+}

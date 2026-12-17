@@ -1,0 +1,65 @@
+{
+  "homonym": "I",
+  "id": "ULR-04103",
+  "language": "ugaritic",
+  "lemma": "ʕdn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Zeit, Jahreszeit, Termin",
+        "en": "time, season, appointed term",
+        "he": "זמן, עונה, מועד",
+        "ru": "время, срок",
+        "uk": "час, термін"
+      },
+      "id": "ULR-04103-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕdn (I)",
+      "key": "ʕdn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "874",
+      "label": "ʕdn (I)",
+      "page": "146–147",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕdn (I)",
+      "key": "1:|ʕ-d-n| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ˁdn-III",
+      "note": "Termin = time, season.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "16:10",
+      "label": "ʿdn₂",
+      "page": "16",
+      "source": "kwu"
+    }
+  ]
+}

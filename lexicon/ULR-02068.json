@@ -1,0 +1,57 @@
+{
+  "homonym": "I",
+  "id": "ULR-02068",
+  "language": "ugaritic",
+  "lemma": "mả/ỉḫd",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT: TN",
+      "gloss": {
+        "de": "Ortsname",
+        "en": "place name",
+        "he": "שם מקום",
+        "ru": "топоним",
+        "uk": "топонім"
+      },
+      "id": "ULR-02068-1",
+      "pos": "toponym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mả/ỉḫd (I)",
+      "key": "ma/iḫd (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2558",
+      "label": "mả/ỉḫd (I)",
+      "page": "508",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mả/ỉḫd (I)",
+      "key": "1:|ʔ-ɣ-z|#6",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "67:9",
+      "label": "miḫd",
+      "page": "67",
+      "source": "kwu"
+    }
+  ]
+}

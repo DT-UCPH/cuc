@@ -1,0 +1,51 @@
+{
+  "homonym": "II",
+  "id": "ULR-00773",
+  "language": "ugaritic",
+  "lemma": "ảmr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to ỉmr (I): ULR-01622; gloss: DULAT, KWU, Halayqa, LUPT",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Lamm",
+        "en": "lamb",
+        "he": "כבש",
+        "ru": "ягнёнок",
+        "uk": "ягня"
+      },
+      "id": "ULR-00773-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảmr (II)",
+      "key": "amr (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "412",
+      "label": "ảmr (II)",
+      "page": "69",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "amr-II",
+      "note": "'siehe imr' = DULAT ảmr (II), which is itself a cross-reference to ỉmr (I)",
+      "source": "lupt"
+    }
+  ]
+}

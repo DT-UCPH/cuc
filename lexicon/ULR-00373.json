@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00373",
+  "language": "ugaritic",
+  "lemma": "/ġ-t-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "anflehen, beten",
+        "en": "to implore, pray",
+        "he": "להעתיר, להתפלל",
+        "ru": "умолять, молиться",
+        "uk": "благати, молитися"
+      },
+      "id": "ULR-00373-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ġ-t-r/",
+      "key": "/ġ-t-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1713",
+      "label": "/ġ-t-r/",
+      "page": "323",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ġ-t-r/",
+      "key": "1:|ɣ-t-r|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "39:3",
+      "label": "√ġtr₁",
+      "page": "39",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "39:4",
+      "label": "√ġtr₂",
+      "page": "39",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 327, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "144:1",
+      "label": "ġ/ʿtr",
+      "page": "144",
+      "source": "halayqa"
+    }
+  ]
+}

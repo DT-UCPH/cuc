@@ -1,0 +1,82 @@
+{
+  "id": "ULR-04763",
+  "language": "ugaritic",
+  "lemma": "ṯbr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Bruch",
+        "en": "breaking",
+        "he": "שבר",
+        "ru": "пролом, разлом",
+        "uk": "пролом, розлом"
+      },
+      "id": "ULR-04763-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯbr",
+      "key": "ṯbr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4468",
+      "label": "ṯbr",
+      "page": "885",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯbr",
+      "key": "2:|θ-b-r|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯbr-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯbr-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "132:4",
+      "label": "ṯbr",
+      "page": "132",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled ṯbr in DULAT; 1 KTU line in common with DULAT; same gloss",
+      "key": "343:2",
+      "label": "ṯ/šbr",
+      "page": "343",
+      "source": "halayqa"
+    }
+  ]
+}

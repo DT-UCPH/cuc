@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00095",
+  "language": "ugaritic",
+  "lemma": "/d-w-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "krank sein",
+        "en": "to be ill",
+        "he": "לחלות",
+        "ru": "болеть",
+        "uk": "хворіти"
+      },
+      "id": "ULR-00095-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /d-w-y/",
+      "key": "/d-w-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1460",
+      "label": "/d-w-y/",
+      "page": "281–282",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|d-w-y|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "dwy",
+      "note": "the same verb as /d-w-y/; KWU 32:6 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "32:6",
+      "label": "√dwy",
+      "page": "32",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 284, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "127:4",
+      "label": "dwy/h",
+      "page": "127",
+      "source": "halayqa"
+    }
+  ]
+}

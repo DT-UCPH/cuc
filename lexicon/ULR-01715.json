@@ -1,0 +1,47 @@
+{
+  "id": "ULR-01715",
+  "language": "ugaritic",
+  "lemma": "ỉštš",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: meaning unknown; the form looks like a Gt prefix-conjugation verb",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
+      "id": "ULR-01715-1",
+      "pos": "verb",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉštš",
+      "key": "ištš",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "683",
+      "label": "ỉštš",
+      "page": "116",
+      "source": "dulat"
+    }
+  ],
+  "uncertain": [
+    "pos"
+  ]
+}

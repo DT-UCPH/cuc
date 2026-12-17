@@ -1,0 +1,57 @@
+{
+  "id": "ULR-04685",
+  "language": "ugaritic",
+  "lemma": "ṣmt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Vernichtung",
+        "en": "destruction",
+        "he": "כליה",
+        "ru": "уничтожение",
+        "uk": "знищення"
+      },
+      "id": "ULR-04685-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṣmt",
+      "key": "ṣmt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3902",
+      "label": "ṣmt",
+      "page": "775–776",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|ṣ-m-t| (1)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṣmt",
+      "source": "lupt"
+    }
+  ]
+}

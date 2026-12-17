@@ -1,0 +1,56 @@
+{
+  "id": "ULR-05002",
+  "language": "ugaritic",
+  "lemma": "aḥdh",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT; Wiktionary: an adverb",
+      "gloss": {
+        "de": "zusammen",
+        "en": "together",
+        "he": "יחדיו",
+        "ru": "вместе",
+        "uk": "разом"
+      },
+      "id": "ULR-05002-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "aḥdh",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "2:|w-ħ-d|#8",
+      "note": "the same word as aḥdh",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "4:1",
+      "label": "aḥdh",
+      "page": "4",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "41:1",
+      "label": "(a)ḥdy/h",
+      "page": "41",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00233",
+  "language": "ugaritic",
+  "lemma": "/n-ṣ-l/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "sich zurückziehen",
+        "en": "to withdraw, cease",
+        "he": "להינצל, לפרוש",
+        "ru": "отступать, прекращать",
+        "uk": "відступати, припиняти"
+      },
+      "id": "ULR-00233-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-ṣ-l/",
+      "key": "/n-ṣ-l/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3191",
+      "label": "/n-ṣ-l/",
+      "page": "638",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-ṣ-l|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nṣl",
+      "note": "the LUPT root nṣl is the root /n-ṣ-l/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "242:2",
+      "label": "nṣl",
+      "page": "242",
+      "source": "halayqa"
+    }
+  ]
+}

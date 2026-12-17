@@ -1,0 +1,54 @@
+{
+  "id": "ULR-mcm21x",
+  "language": "ugaritic",
+  "lemma": "dbḥ",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Dbḥ (Monatsname)",
+        "en": "Dbḥ (month name)",
+        "he": "דבח (שם חודש)",
+        "ru": "Дбх (название месяца)",
+        "uk": "Дбх (назва місяця)"
+      },
+      "id": "ULR-mcm21x-1",
+      "pos": "month_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dbḥ",
+      "key": "dbḥ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1351",
+      "label": "dbḥ",
+      "page": "259–260",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dbḥ",
+      "key": "1:|ð-b-ħ|#4",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "29:3",
+      "label": "dbḥ",
+      "page": "29",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "ULR-03720",
+  "language": "ugaritic",
+  "lemma": "yḥd",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "allein, einzig",
+        "en": "alone, only",
+        "he": "יחיד",
+        "ru": "единственный, одинокий",
+        "uk": "єдиний, самотній"
+      },
+      "id": "ULR-03720-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yḥd",
+      "key": "yḥd",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4771",
+      "label": "yḥd",
+      "page": "946",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yḥd",
+      "key": "2:|w-ħ-d|#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "yḥd",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "yḥd",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "139:4",
+      "label": "yḥd",
+      "page": "139",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 960, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "362:1",
+      "label": "yḥd",
+      "page": "362",
+      "source": "halayqa"
+    }
+  ]
+}

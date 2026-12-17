@@ -1,0 +1,98 @@
+{
+  "id": "ULR-04253",
+  "language": "ugaritic",
+  "lemma": "ʕwr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "blind",
+        "en": "blind",
+        "he": "עיוור",
+        "ru": "слепой",
+        "uk": "сліпий"
+      },
+      "id": "ULR-04253-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕwr",
+      "key": "ʕwr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1095",
+      "label": "ʕwr",
+      "page": "192",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-w-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ʿwr",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁwr-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁwr-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "21:11",
+      "label": "√ʿwr",
+      "page": "21",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "21:12",
+      "label": "ʿwr",
+      "page": "21",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 195, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "97:2",
+      "label": "wr",
+      "page": "97",
+      "source": "halayqa"
+    }
+  ]
+}

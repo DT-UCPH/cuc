@@ -1,0 +1,79 @@
+{
+  "homonym": "I",
+  "id": "ULR-04719",
+  "language": "ugaritic",
+  "lemma": "ṣġr",
+  "pos": "adjective",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "klein; jung",
+        "en": "small, little; young, of tender years",
+        "he": "קטן; צעיר",
+        "ru": "малый, маленький; юный",
+        "uk": "малий, маленький; юний"
+      },
+      "id": "ULR-04719-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṣġr (I)",
+      "key": "ṣġr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3877",
+      "label": "ṣġr (I)",
+      "page": "769",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṣġr (I)",
+      "key": "2:|ṣ-γ-r|#7",
+      "source": "glos"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 3.00",
+      "key": "ṣġr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṣġr",
+      "note": "'klein' = DULAT ṣġr (I) 'small, young'",
+      "sense": "ULR-04719-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "113:4",
+      "label": "ṣġr",
+      "page": "113",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 780, the page of the DULAT article; 2 KTU lines in common with DULAT",
+      "key": "303:3",
+      "label": "ṢŠ/T",
+      "page": "303",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "homonym": "II",
+  "id": "ULR-04414",
+  "language": "ugaritic",
+  "lemma": "ḥrš",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Zauberformel, Beschwörung",
+        "en": "magic spell, incantation",
+        "he": "לחש, כישוף",
+        "ru": "магическое заклинание",
+        "uk": "магічне закляття"
+      },
+      "id": "ULR-04414-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥrš (II)",
+      "key": "ḥrš (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1906",
+      "label": "ḥrš (II)",
+      "page": "367",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥrš (II)",
+      "key": "1:|ħ-r-s1|#5",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥrš-IV",
+      "note": "'magische Formel, Beschwörung' = DULAT ḥrš (II) 'magic spell'",
+      "sense": "ULR-04414-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "47:4",
+      "label": "ḥrš₃*",
+      "page": "47",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 371, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "162:5",
+      "label": "ḥrš",
+      "page": "162",
+      "source": "halayqa"
+    }
+  ]
+}

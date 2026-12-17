@@ -1,0 +1,50 @@
+{
+  "homonym": "I",
+  "id": "ULR-01785",
+  "language": "ugaritic",
+  "lemma": "kkb",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Stern",
+        "en": "star",
+        "he": "כוכב",
+        "ru": "звезда",
+        "uk": "зоря"
+      },
+      "id": "ULR-01785-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kkb (I)",
+      "key": "kkb (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2241",
+      "label": "kkb (I)",
+      "page": "429",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "kkb",
+      "note": "'Stern' = DULAT kkb (I), a cross-reference to kbkb 'star', not the personal name",
+      "sense": "ULR-01785-1",
+      "source": "lupt"
+    }
+  ]
+}

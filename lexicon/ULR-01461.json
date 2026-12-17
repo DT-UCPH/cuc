@@ -1,0 +1,107 @@
+{
+  "homonym": "I",
+  "id": "ULR-01461",
+  "language": "ugaritic",
+  "lemma": "hm",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sie, ihnen, ihr (3. Pl.)",
+        "en": "they, them, their (3rd person plural)",
+        "he": "הם, אותם, שלהם (גוף שלישי רבים)",
+        "ru": "они, их (3 л. мн.)",
+        "uk": "вони, їх (3 ос. мн.)"
+      },
+      "id": "ULR-01461-1",
+      "pos": "pronoun"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sie beide, ihr (3. Du.)",
+        "en": "both of them, their (3rd person dual)",
+        "he": "שניהם, שלהם (גוף שלישי זוגי)",
+        "ru": "оба они, их (3 л. дв.)",
+        "uk": "обидва вони, їх (3 ос. дв.)"
+      },
+      "id": "ULR-01461-2",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hm (I)",
+      "key": "hm (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1757",
+      "label": "hm (I)",
+      "page": "335",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hm (I)",
+      "key": "1:|h-w| (1)#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "hm-II",
+      "note": "pron. 'they (m)' = the plural",
+      "sense": "ULR-01461-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "hm-I",
+      "note": "'Pronominalsuffix 3.m.pl.' = the plural",
+      "sense": "ULR-01461-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "hm-V",
+      "note": "'sie (Personalpronomen 3.c.Pl.)' = the plural",
+      "sense": "ULR-01461-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "hm-II",
+      "note": "'Pronominalsuffix 3.c.du.' = the dual",
+      "sense": "ULR-01461-2",
+      "source": "lupt"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "hm-IV",
+      "note": "sie beide, 3.c.du. = the DUAL sense (sharpened from the lexeme, claude-review)",
+      "sense": "ULR-01461-2",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 341, the page of the DULAT article; 8 KTU lines in common with DULAT; same gloss",
+      "key": "149:2",
+      "label": "hm",
+      "page": "149",
+      "source": "halayqa"
+    }
+  ]
+}

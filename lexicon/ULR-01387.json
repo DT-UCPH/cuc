@@ -1,0 +1,74 @@
+{
+  "homonym": "I",
+  "id": "ULR-01387",
+  "language": "ugaritic",
+  "lemma": "gp",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ufer, Rand",
+        "en": "shore, edge",
+        "he": "חוף, שפה",
+        "ru": "берег, край",
+        "uk": "берег, край"
+      },
+      "id": "ULR-01387-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gp (I)",
+      "key": "gp (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1588",
+      "label": "gp (I)",
+      "page": "300–301",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gp (I)",
+      "key": "1:|g-p-p|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "gp-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "gp-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "35:10",
+      "label": "gp₁",
+      "page": "35",
+      "source": "kwu"
+    }
+  ]
+}

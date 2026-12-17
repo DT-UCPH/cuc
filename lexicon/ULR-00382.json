@@ -1,0 +1,60 @@
+{
+  "homonym": "I",
+  "id": "ULR-00382",
+  "language": "ugaritic",
+  "lemma": "/š-d-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "ziehen",
+        "en": "to draw off, pull taut",
+        "he": "למשוך",
+        "ru": "оттягивать, натягивать",
+        "uk": "відтягувати, натягати"
+      },
+      "id": "ULR-00382-1",
+      "pos": "verb",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-d-d/ (I)",
+      "key": "/š-d-d/ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3996",
+      "label": "/š-d-d/ (I)",
+      "page": "798–799",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-d-d/ (I)",
+      "key": "2:|S-d-d|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "šdd",
+      "note": "the LUPT root šdd is the root /š-d-d/; the homonym needs checking",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00247",
+  "language": "ugaritic",
+  "lemma": "/p-n-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, LUPT",
+      "gloss": {
+        "de": "sich wenden",
+        "en": "to turn",
+        "he": "לפנות",
+        "ru": "поворачиваться",
+        "uk": "повертатися"
+      },
+      "id": "ULR-00247-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-n-y/",
+      "key": "/p-n-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3340",
+      "label": "/p-n-y/",
+      "page": "666",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "pny",
+      "note": "the LUPT root pny is the root /p-n-y/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "95:15",
+      "label": "√pny",
+      "page": "95",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "257:2",
+      "label": "pny",
+      "page": "257",
+      "source": "halayqa"
+    }
+  ]
+}

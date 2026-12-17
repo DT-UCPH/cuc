@@ -1,0 +1,51 @@
+{
+  "homonym": "I",
+  "id": "ULR-04589",
+  "language": "ugaritic",
+  "lemma": "ḫršn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Berg",
+        "en": "mountain",
+        "he": "הר",
+        "ru": "гора",
+        "uk": "гора"
+      },
+      "id": "ULR-04589-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫršn (I)",
+      "key": "ḫršn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2121",
+      "label": "ḫršn (I)",
+      "page": "403",
+      "source": "dulat"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ḫršn",
+      "note": "The EUPT corpus forms /ḫuršāni/ in KTU 1.1 denote the divine mountain and attach to DULAT I; DULAT II is the personal name.",
+      "source": "lupt"
+    }
+  ]
+}

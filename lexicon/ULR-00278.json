@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00278",
+  "language": "ugaritic",
+  "lemma": "/q-ṭ(-ṭ)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "freveln",
+        "en": "to transgress",
+        "he": "לחטוא",
+        "ru": "грешить",
+        "uk": "грішити"
+      },
+      "id": "ULR-00278-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-ṭ(-ṭ)/",
+      "key": "/q-ṭ(-ṭ)/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3573",
+      "label": "/q-ṭ(-ṭ)/",
+      "page": "709–710",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-ṭ(-ṭ)/",
+      "key": "1:|ḳ-ṭ(-ṭ)|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "qṭṭ",
+      "note": "the same verb as /q-ṭ(-ṭ)/; KWU 102:12 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "102:12",
+      "label": "√qṭṭ",
+      "page": "102",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "277:2",
+      "label": "q(w)ṭ",
+      "page": "277",
+      "source": "halayqa"
+    }
+  ]
+}

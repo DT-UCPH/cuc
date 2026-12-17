@@ -1,0 +1,97 @@
+{
+  "id": "ULR-00270",
+  "language": "ugaritic",
+  "lemma": "/q-n-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "erwerben, erlangen oder behalten",
+        "en": "to acquire, obtain or keep",
+        "he": "לקנות, לרכוש או להחזיק",
+        "ru": "приобретать, получать или сохранять",
+        "uk": "набувати, здобувати або зберігати"
+      },
+      "id": "ULR-00270-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "erschaffen, gründen oder schmieden",
+        "en": "to create, establish or forge",
+        "he": "ליצור, לייסד או לחשל",
+        "ru": "создавать, основывать или ковать",
+        "uk": "створювати, засновувати або кувати"
+      },
+      "id": "ULR-00270-2",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "zeugen, Nachkommen hervorbringen",
+        "en": "to procreate, beget",
+        "he": "להוליד, להעמיד צאצאים",
+        "ru": "порождать, производить потомство",
+        "uk": "породжувати, давати потомство"
+      },
+      "id": "ULR-00270-3",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-n-y/",
+      "key": "/q-n-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3512",
+      "label": "/q-n-y/",
+      "page": "696",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-n-y/",
+      "key": "1:|ḳ-n-w/y| (2)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√qny",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "qny",
+      "note": "the same verb as /q-n-y/; KWU 100:10 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "6 KTU lines in common with DULAT; same gloss",
+      "key": "100:10",
+      "label": "√qny",
+      "page": "100",
+      "source": "kwu"
+    }
+  ]
+}

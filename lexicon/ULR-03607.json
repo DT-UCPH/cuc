@@ -1,0 +1,81 @@
+{
+  "id": "ULR-03607",
+  "language": "ugaritic",
+  "lemma": "yn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Wein",
+        "en": "wine",
+        "he": "יין",
+        "ru": "вино",
+        "uk": "вино"
+      },
+      "id": "ULR-03607-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yn",
+      "key": "yn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4814",
+      "label": "yn",
+      "page": "954–956",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "yn",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "yn",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "2:|w-y-n|#3",
+      "note": "'wine' is yn; the record's composite target field also mentions onomastic yny, but that does not change the headword or gloss",
+      "sense": "ULR-03607-1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "140:4",
+      "label": "yn",
+      "page": "140",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 968, the page of the DULAT article; 10 KTU lines in common with DULAT; same gloss",
+      "key": "376:2",
+      "label": "Y(Y)n",
+      "page": "376",
+      "source": "halayqa"
+    }
+  ]
+}

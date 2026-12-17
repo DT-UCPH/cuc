@@ -1,0 +1,40 @@
+{
+  "id": "ULR-01530",
+  "language": "ugaritic",
+  "lemma": "ỉbʕlt",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT",
+      "gloss": {
+        "de": "Monatsname",
+        "en": "month name",
+        "he": "שם חודש",
+        "ru": "название месяца",
+        "uk": "назва місяця"
+      },
+      "id": "ULR-01530-1",
+      "pos": "month_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉbʕlt",
+      "key": "ibʕlt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "8",
+      "label": "ỉbʕlt",
+      "page": "6–7",
+      "source": "dulat"
+    }
+  ]
+}

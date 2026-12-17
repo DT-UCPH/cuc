@@ -1,0 +1,75 @@
+{
+  "homonym": "I",
+  "id": "ULR-02902",
+  "language": "ugaritic",
+  "lemma": "qrd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Held, Krieger",
+        "en": "hero, warrior, powerful one",
+        "he": "גיבור, לוחם",
+        "ru": "герой, воин",
+        "uk": "герой, воїн"
+      },
+      "id": "ULR-02902-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qrd (I)",
+      "key": "qrd (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3523",
+      "label": "qrd (I)",
+      "page": "699–700",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qrd (I)",
+      "key": "1:|ḳ-r-d| (1)#5",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "qrd",
+      "note": "'Krieger, Held' = DULAT qrd (I) 'hero, warrior'",
+      "sense": "ULR-02902-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "101:1",
+      "label": "qrd",
+      "page": "101",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 709, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "271:1",
+      "label": "qrd",
+      "page": "271",
+      "source": "halayqa"
+    }
+  ]
+}

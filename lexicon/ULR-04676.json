@@ -1,0 +1,66 @@
+{
+  "id": "ULR-04676",
+  "language": "ugaritic",
+  "lemma": "ṣlt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Gebet",
+        "en": "prayer",
+        "he": "תפילה",
+        "ru": "молитва",
+        "uk": "молитва"
+      },
+      "id": "ULR-04676-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṣlt",
+      "key": "ṣlt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3892",
+      "label": "ṣlt",
+      "page": "772",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|ṣ-l-w/y|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṣlt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "113:12",
+      "label": "ṣlt",
+      "page": "113",
+      "source": "kwu"
+    }
+  ]
+}

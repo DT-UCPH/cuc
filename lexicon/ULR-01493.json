@@ -1,0 +1,77 @@
+{
+  "homonym": "I",
+  "id": "ULR-01493",
+  "language": "ugaritic",
+  "lemma": "hwt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Wort, Äußerung",
+        "en": "word, statement",
+        "he": "דבר, אמירה",
+        "ru": "слово, речь",
+        "uk": "слово, промова"
+      },
+      "id": "ULR-01493-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hwt (I)",
+      "key": "hwt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1795",
+      "label": "hwt (I)",
+      "page": "344–345",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hwt (I)",
+      "key": "1:|h-w| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "hwt-II",
+      "note": "'word' = DULAT hwt (I) (confirming the auto-link)",
+      "sense": "ULR-01493-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "hwt-I",
+      "note": "'Wort, Äußerung' = DULAT hwt (I)",
+      "sense": "ULR-01493-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 348, the page of the DULAT article",
+      "key": "145:2",
+      "label": "h’/wt",
+      "page": "145",
+      "source": "halayqa"
+    }
+  ],
+  "variants": [
+    "ULR-01442"
+  ]
+}

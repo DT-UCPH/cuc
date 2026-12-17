@@ -1,0 +1,66 @@
+{
+  "homonym": "II",
+  "id": "ULR-03082",
+  "language": "ugaritic",
+  "lemma": "sgr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Verschluss, Schloss, Riegel; Gewandfibel",
+        "en": "fastener, lock, bolt; garment clasp",
+        "he": "סוגר, מנעול, בריח; סיכת בגד",
+        "ru": "запор, замок, засов; застёжка для одежды",
+        "uk": "запор, замок, засув; застібка для одягу"
+      },
+      "id": "ULR-03082-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states sgr (II)",
+      "key": "sgr (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3735",
+      "label": "sgr (II)",
+      "page": "743",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states sgr (II)",
+      "key": "2:|s-G-r|#12",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "sgr-II",
+      "note": "'Verschluss, Schloss, Riegel; Gewandfibel' = DULAT sgr (II), the uncertain garment/fastener term",
+      "sense": "ULR-03082-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "109:9",
+      "label": "sgr",
+      "page": "109",
+      "source": "kwu"
+    }
+  ]
+}

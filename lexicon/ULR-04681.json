@@ -1,0 +1,50 @@
+{
+  "homonym": "II",
+  "id": "ULR-04681",
+  "language": "ugaritic",
+  "lemma": "ṣml",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Ṣamlu, ein mythisches Tier, die Mutteradlerin",
+        "en": "Ṣamlu, a mythical animal, the mother eagle",
+        "he": "צמלו, חיה מיתולוגית, אם הנשרים",
+        "ru": "Цамлу, мифическое животное, мать-орлица",
+        "uk": "Цамлу, міфічна тварина, мати-орлиця"
+      },
+      "id": "ULR-04681-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṣml (II)",
+      "key": "ṣml (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3897",
+      "label": "ṣml (II)",
+      "page": "775",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṣml",
+      "note": "'Ṣamlu' is the name, so DULAT ṣml (II), the mythical mother eagle — not ṣml (I), a commodity",
+      "sense": "ULR-04681-1",
+      "source": "lupt"
+    }
+  ]
+}

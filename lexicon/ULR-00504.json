@@ -1,0 +1,72 @@
+{
+  "id": "ULR-00504",
+  "language": "ugaritic",
+  "lemma": "/ḥ-k-m/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "weise sein",
+        "en": "to be wise",
+        "he": "לחכם",
+        "ru": "быть мудрым",
+        "uk": "бути мудрим"
+      },
+      "id": "ULR-00504-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-k-m/",
+      "key": "/ḥ-k-m/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1840",
+      "label": "/ḥ-k-m/",
+      "page": "353",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ħ-k-m|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ḥkm",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "44:11",
+      "label": "√ḥkm",
+      "page": "44",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 358, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "156:3",
+      "label": "ḥkm",
+      "page": "156",
+      "source": "halayqa"
+    }
+  ]
+}

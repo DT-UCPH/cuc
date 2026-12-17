@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00136",
+  "language": "ugaritic",
+  "lemma": "/k-s-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "sich bedecken, anziehen",
+        "en": "to cover oneself, dress",
+        "he": "להתכסות",
+        "ru": "покрываться, одеваться",
+        "uk": "покриватися, одягатися"
+      },
+      "id": "ULR-00136-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /k-s-y/",
+      "key": "/k-s-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2384",
+      "label": "/k-s-y/",
+      "page": "461–462",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /k-s-y/",
+      "key": "1:|k-s-w/y| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ksy",
+      "note": "the same verb as /k-s-y/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "60:10",
+      "label": "√ksy/w",
+      "page": "60",
+      "source": "kwu"
+    }
+  ]
+}

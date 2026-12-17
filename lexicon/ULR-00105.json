@@ -1,0 +1,63 @@
+{
+  "id": "ULR-00105",
+  "language": "ugaritic",
+  "lemma": "/g-r-d-š/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "zerbrechen",
+        "en": "to be ruined",
+        "he": "להיהרס",
+        "ru": "разрушаться",
+        "uk": "руйнуватися"
+      },
+      "id": "ULR-00105-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /g-r-d-š/",
+      "key": "/g-r-d-š/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1609",
+      "label": "/g-r-d-š/",
+      "page": "304",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|g-r-d-s1|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√grdš",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "36:4",
+      "label": "√grdš",
+      "page": "36",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "homonym": "II",
+  "id": "ULR-02369",
+  "language": "ugaritic",
+  "lemma": "mšr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Lied",
+        "en": "song",
+        "he": "שיר",
+        "ru": "песня",
+        "uk": "пісня"
+      },
+      "id": "ULR-02369-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mšr (II)",
+      "key": "mšr (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2928",
+      "label": "mšr (II)",
+      "page": "586",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mšr (II)",
+      "key": "2:|s1-y-r| (1)#7",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "mšr-III",
+      "note": "Lied = song.",
+      "source": "lupt"
+    }
+  ]
+}

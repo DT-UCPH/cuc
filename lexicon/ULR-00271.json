@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00271",
+  "language": "ugaritic",
+  "lemma": "/q-n-ṣ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "kreißen",
+        "en": "to crouch in labour",
+        "he": "לכרוע ללדת",
+        "ru": "корчиться в родах",
+        "uk": "корчитися в пологах"
+      },
+      "id": "ULR-00271-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-n-ṣ/",
+      "key": "/q-n-ṣ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3511",
+      "label": "/q-n-ṣ/",
+      "page": "695–696",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-n-ṣ/",
+      "key": "1:|G-L-ṣ|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "qnṣ",
+      "note": "the same verb as /q-n-ṣ/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "100:9",
+      "label": "√qnṣ",
+      "page": "100",
+      "source": "kwu"
+    }
+  ]
+}

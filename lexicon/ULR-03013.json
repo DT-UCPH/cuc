@@ -1,0 +1,67 @@
+{
+  "homonym": "I",
+  "id": "ULR-03013",
+  "language": "ugaritic",
+  "lemma": "rq",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "dünne Platte",
+        "en": "thin sheet",
+        "he": "רקע",
+        "ru": "тонкая пластина",
+        "uk": "тонка пластина"
+      },
+      "id": "ULR-03013-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rq (I)",
+      "key": "rq (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3679",
+      "label": "rq (I)",
+      "page": "733",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rq (I)",
+      "key": "2:|r-ḳ-ḳ| (1)#5",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "rq-II",
+      "note": "Platte, Blech = sheet.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "107:13",
+      "label": "rq₂",
+      "page": "107",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "ULR-03822",
+  "language": "ugaritic",
+  "lemma": "ġrpl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gewölk",
+        "en": "storm cloud",
+        "he": "ערפל",
+        "ru": "грозовая туча",
+        "uk": "грозова хмара"
+      },
+      "id": "ULR-03822-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġrpl",
+      "key": "ġrpl",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1704",
+      "label": "ġrpl",
+      "page": "322",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġrpl",
+      "key": "1:|ɣ-r-p-l|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ġrpl",
+      "source": "lupt"
+    }
+  ]
+}

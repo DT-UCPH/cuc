@@ -1,0 +1,50 @@
+{
+  "id": "ULR-03847",
+  "language": "ugaritic",
+  "lemma": "śst",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Wagenboden",
+        "en": "chariot floor",
+        "he": "רצפת מרכבה",
+        "ru": "днище колесницы",
+        "uk": "днище колісниці"
+      },
+      "id": "ULR-03847-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states śst",
+      "key": "śst",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3830",
+      "label": "śst",
+      "page": "760",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states śst",
+      "key": "2:|S-s-s|#2",
+      "source": "glos"
+    }
+  ]
+}

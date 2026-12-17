@@ -1,0 +1,50 @@
+{
+  "id": "ULR-02487",
+  "language": "ugaritic",
+  "lemma": "mẓr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Regen",
+        "en": "rain",
+        "he": "מטר",
+        "ru": "дождь",
+        "uk": "дощ"
+      },
+      "id": "ULR-02487-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mẓr",
+      "key": "mẓr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3005",
+      "label": "mẓr",
+      "page": "601–602",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mẓr",
+      "key": "2:|m-ṭ‒r|#4",
+      "source": "glos"
+    }
+  ]
+}

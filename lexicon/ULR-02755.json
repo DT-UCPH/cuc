@@ -1,0 +1,54 @@
+{
+  "homonym": "I",
+  "id": "ULR-02755",
+  "language": "ugaritic",
+  "lemma": "prs",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Stange",
+        "en": "pole",
+        "he": "מוט",
+        "ru": "шест",
+        "uk": "жердина"
+      },
+      "id": "ULR-02755-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states prs (I)",
+      "key": "prs (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3378",
+      "label": "prs (I)",
+      "page": "671",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states prs (I)",
+      "key": "2:|p-r-s| (1)#1",
+      "source": "glos"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "ULR-01240",
+  "language": "ugaritic",
+  "lemma": "dlq",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to ảld: ULR-00727; gloss: DULAT",
+      "gloss": {
+        "de": "Gottesname",
+        "en": "divine name",
+        "he": "שם אל",
+        "ru": "имя божества",
+        "uk": "ім'я божества"
+      },
+      "id": "ULR-01240-1",
+      "pos": "divine_name",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dlq",
+      "key": "dlq",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1391",
+      "label": "dlq",
+      "page": "269",
+      "source": "dulat"
+    }
+  ],
+  "variants": [
+    "ULR-00727"
+  ]
+}

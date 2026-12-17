@@ -1,0 +1,66 @@
+{
+  "id": "ULR-03723",
+  "language": "ugaritic",
+  "lemma": "yḥmr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Rehbock",
+        "en": "roebuck",
+        "he": "יחמור",
+        "ru": "косуля",
+        "uk": "козуля"
+      },
+      "id": "ULR-03723-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yḥmr",
+      "key": "yḥmr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4775",
+      "label": "yḥmr",
+      "page": "947",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yḥmr",
+      "key": "1:|ħ-m-r| (2)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "yḥmr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "139:6",
+      "label": "yḥmr*",
+      "page": "139",
+      "source": "kwu"
+    }
+  ]
+}

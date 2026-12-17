@@ -1,0 +1,56 @@
+{
+  "id": "ULR-01470",
+  "language": "ugaritic",
+  "lemma": "hndh",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PART; gloss: DULAT, KWU, LUPT, CUC lexicon",
+      "gloss": {
+        "de": "hierher",
+        "en": "hither",
+        "he": "הנה",
+        "ru": "сюда",
+        "uk": "сюди"
+      },
+      "id": "ULR-01470-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hndh",
+      "key": "hndh",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1768",
+      "label": "hndh",
+      "page": "339",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "hndh",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "41:17",
+      "label": "hndh",
+      "page": "41",
+      "source": "kwu"
+    }
+  ]
+}

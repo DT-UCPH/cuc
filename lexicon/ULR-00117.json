@@ -1,0 +1,81 @@
+{
+  "id": "ULR-00117",
+  "language": "ugaritic",
+  "lemma": "/h-p-k/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "umstürzen, wenden",
+        "en": "to overturn, turn",
+        "he": "להפוך",
+        "ru": "опрокидывать, поворачивать",
+        "uk": "перевертати, повертати"
+      },
+      "id": "ULR-00117-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /h-p-k/",
+      "key": "/h-p-k/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1778",
+      "label": "/h-p-k/",
+      "page": "340–341",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|h-p-k|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√hpk",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "hpk",
+      "note": "the same verb as /h-p-k/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "42:7",
+      "label": "√hpk",
+      "page": "42",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 345, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "151:3",
+      "label": "hpk",
+      "page": "151",
+      "source": "halayqa"
+    }
+  ]
+}

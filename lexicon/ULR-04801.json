@@ -1,0 +1,59 @@
+{
+  "id": "ULR-04801",
+  "language": "ugaritic",
+  "lemma": "ṯkmt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "die auf den Schultern Trägt",
+        "en": "she who carries on the shoulders",
+        "he": "נושאת על שכמה",
+        "ru": "несущая на плечах",
+        "uk": "та, що несе на плечах"
+      },
+      "id": "ULR-04801-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯkmt",
+      "key": "ṯkmt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4509",
+      "label": "ṯkmt",
+      "page": "890–891",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯkmt",
+      "key": "2:|θ-k-m|#4",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 903, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "346:4",
+      "label": "ṯ/škm",
+      "page": "346",
+      "source": "halayqa"
+    }
+  ]
+}

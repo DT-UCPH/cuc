@@ -1,0 +1,55 @@
+{
+  "id": "ULR-00600",
+  "language": "ugaritic",
+  "lemma": "ả/ỉr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Licht, Beleuchtung",
+        "en": "light, illumination",
+        "he": "אור, תאורה",
+        "ru": "свет, освещение",
+        "uk": "світло, освітлення"
+      },
+      "id": "ULR-00600-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ả/ỉr",
+      "key": "a/ir",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "525",
+      "label": "ả/ỉr",
+      "page": "91–92",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ả/ỉr",
+      "key": "1:|ʔ-w/y-r|#5",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "review",
+      "key": "ar",
+      "note": "LUPT's paired 'Göttername; Licht' senses belong with ả/ỉr 'light', not the unrelated place name ảr selected by spelling alone",
+      "source": "lupt"
+    }
+  ]
+}

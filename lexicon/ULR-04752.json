@@ -1,0 +1,47 @@
+{
+  "id": "ULR-04752",
+  "language": "ugaritic",
+  "lemma": "ṭḫṣʕṯ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: uncertain context; Watson reads two words",
+      "gloss": {
+        "de": "Motte",
+        "en": "moth",
+        "he": "עש",
+        "ru": "моль",
+        "uk": "міль"
+      },
+      "id": "ULR-04752-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṭḫṣʕṯ",
+      "key": "ṭḫṣʕṯ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4420",
+      "label": "ṭḫṣʕṯ",
+      "page": "876",
+      "source": "dulat"
+    }
+  ],
+  "uncertain": [
+    "pos"
+  ]
+}

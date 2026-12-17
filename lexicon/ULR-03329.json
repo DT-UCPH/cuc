@@ -1,0 +1,50 @@
+{
+  "id": "ULR-03329",
+  "language": "ugaritic",
+  "lemma": "trḥ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Flasche",
+        "en": "flask, jar",
+        "he": "כד, צלוחית",
+        "ru": "фляга, кувшин",
+        "uk": "фляга, глек"
+      },
+      "id": "ULR-03329-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states trḥ",
+      "key": "trḥ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4362",
+      "label": "trḥ",
+      "page": "865",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states trḥ",
+      "key": "2:|t-r-ħ|#1",
+      "source": "glos"
+    }
+  ]
+}

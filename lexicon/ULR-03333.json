@@ -1,0 +1,57 @@
+{
+  "id": "ULR-03333",
+  "language": "ugaritic",
+  "lemma": "trẓẓ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Eile",
+        "en": "speed, haste",
+        "he": "מהירות",
+        "ru": "быстрота",
+        "uk": "швидкість"
+      },
+      "id": "ULR-03333-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states trẓẓ",
+      "key": "trẓẓ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4379",
+      "label": "trẓẓ",
+      "page": "867–868",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states trẓẓ",
+      "key": "2:|r-w-θ̣|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "trẓẓ",
+      "source": "lupt"
+    }
+  ]
+}

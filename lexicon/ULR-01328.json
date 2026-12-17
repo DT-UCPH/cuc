@@ -1,0 +1,57 @@
+{
+  "homonym": "I",
+  "id": "ULR-01328",
+  "language": "ugaritic",
+  "lemma": "gdlt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Stück Rindvieh, Opferkuh",
+        "en": "head of cattle, cow for sacrifice",
+        "he": "ראש בקר, פרה לקורבן",
+        "ru": "голова скота, корова для жертвы",
+        "uk": "голова худоби, корова для жертви"
+      },
+      "id": "ULR-01328-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gdlt (I)",
+      "key": "gdlt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1522",
+      "label": "gdlt (I)",
+      "page": "291",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gdlt (I)",
+      "key": "1:|g-d-l|#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gdlt-I",
+      "note": "'dickes Brot (als Opfermaterie)' vs DULAT 'cow for sacrifice' — the SAME sacrificial term, read differently (both < gdl 'be big'). One lexeme; the disagreement is about meaning, not identity",
+      "sense": "ULR-01328-1",
+      "source": "lupt"
+    }
+  ]
+}

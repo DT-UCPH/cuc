@@ -1,0 +1,99 @@
+{
+  "id": "ULR-00223",
+  "language": "ugaritic",
+  "lemma": "/n-š-q/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "küssen",
+        "en": "to kiss",
+        "he": "לנשק",
+        "ru": "целовать",
+        "uk": "цілувати"
+      },
+      "id": "ULR-00223-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-š-q/",
+      "key": "/n-š-q/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3204",
+      "label": "/n-š-q/",
+      "page": "640–641",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-š-q/",
+      "key": "2:|n-s1-ḳ| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√nšq",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nšq-I",
+      "note": "the same verb as /n-š-q/; KWU 91:8 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nšq-II",
+      "note": "the same verb as /n-š-q/; KWU 91:8 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "91:8",
+      "label": "√nšq₁",
+      "page": "91",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; kwu 91:8 fits better",
+      "key": "91:9",
+      "label": "√nšq₂",
+      "page": "91",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 650, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "244:1",
+      "label": "nšq",
+      "page": "244",
+      "source": "halayqa"
+    }
+  ]
+}

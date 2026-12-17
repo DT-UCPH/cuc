@@ -1,0 +1,63 @@
+{
+  "homonym": "I",
+  "id": "ULR-01931",
+  "language": "ugaritic",
+  "lemma": "ktt",
+  "pos": "adjective",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "gemahlen, zerstoßen",
+        "en": "ground, powdered; beaten small",
+        "he": "טחון, כתוש",
+        "ru": "молотый, толчёный",
+        "uk": "мелений, товчений"
+      },
+      "id": "ULR-01931-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ktt (I)",
+      "key": "ktt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2412",
+      "label": "ktt (I)",
+      "page": "465–466",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ktt (I)",
+      "key": "1:|k-t-t|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ktt",
+      "note": "'klein, in Stücke geschlagen' = DULAT ktt (I) 'ground, powdered'",
+      "sense": "ULR-01931-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "61:7",
+      "label": "ktt",
+      "page": "61",
+      "source": "kwu"
+    }
+  ]
+}

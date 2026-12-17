@@ -1,0 +1,75 @@
+{
+  "id": "ULR-03458",
+  "language": "ugaritic",
+  "lemma": "ủrk",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Länge",
+        "en": "length",
+        "he": "אורך",
+        "ru": "длина",
+        "uk": "довжина"
+      },
+      "id": "ULR-03458-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ủrk",
+      "key": "urk",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "563",
+      "label": "ủrk",
+      "page": "99",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-r-k|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "urk",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "14:5",
+      "label": "urk",
+      "page": "14",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 102, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "60:2",
+      "label": "(u)rk",
+      "page": "60",
+      "source": "halayqa"
+    }
+  ]
+}

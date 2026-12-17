@@ -1,0 +1,73 @@
+{
+  "homonym": "I",
+  "id": "ULR-04983",
+  "language": "ugaritic",
+  "lemma": "ẓr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Rücken; Oberseite, Gipfel",
+        "en": "back; top, summit",
+        "he": "גב; פסגה",
+        "ru": "спина; вершина",
+        "uk": "спина; вершина"
+      },
+      "id": "ULR-04983-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ẓr (I)",
+      "key": "ẓr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4986",
+      "label": "ẓr (I)",
+      "page": "988",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ẓr (I)",
+      "key": "2:|θ̣-h-r|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ẓr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ẓr-I",
+      "note": "'Rücken, Oberseite' = DULAT ẓr (I) 'back'",
+      "sense": "ULR-04983-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "145:4",
+      "label": "ẓr",
+      "page": "145",
+      "source": "kwu"
+    }
+  ]
+}

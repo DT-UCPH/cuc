@@ -1,0 +1,66 @@
+{
+  "homonym": "III",
+  "id": "ULR-02081",
+  "language": "ugaritic",
+  "lemma": "md",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Dauer, Zeitraum; während",
+        "en": "duration, period; during",
+        "he": "משך, תקופה; במשך",
+        "ru": "длительность, срок; в течение",
+        "uk": "тривалість, строк; протягом"
+      },
+      "id": "ULR-02081-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states md (III)",
+      "key": "md (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2599",
+      "label": "md (III)",
+      "page": "519",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states md (III)",
+      "key": "2:|m-d-d| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "md-III",
+      "note": "'Periode, Länge' = DULAT md (III) 'duration, time measure'",
+      "sense": "ULR-02081-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "69:2",
+      "label": "md₃",
+      "page": "69",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "ULR-02846",
+  "language": "ugaritic",
+  "lemma": "qbṣt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Versammlung",
+        "en": "assembly",
+        "he": "קבוצה, אסיפה",
+        "ru": "собрание",
+        "uk": "збори"
+      },
+      "id": "ULR-02846-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qbṣt",
+      "key": "qbṣt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3455",
+      "label": "qbṣt",
+      "page": "683",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qbṣt",
+      "key": "1:|ḳ-b-ṣ́|#3",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 693, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "263:4",
+      "label": "qbṣt/h",
+      "page": "263",
+      "source": "halayqa"
+    }
+  ]
+}

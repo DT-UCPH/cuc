@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00232",
+  "language": "ugaritic",
+  "lemma": "/n-ṣ-b/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "aufstellen",
+        "en": "to set up, erect",
+        "he": "להציב",
+        "ru": "ставить, воздвигать",
+        "uk": "ставити, споруджувати"
+      },
+      "id": "ULR-00232-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-ṣ-b/",
+      "key": "/n-ṣ-b/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3186",
+      "label": "/n-ṣ-b/",
+      "page": "637",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-ṣ-b/",
+      "key": "2:|n-ṣ-b| Cf |w-ṣ-b|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nṣb",
+      "note": "the same verb as /n-ṣ-b/; KWU 90:13 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "90:13",
+      "label": "√nṣb",
+      "page": "90",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "241:2",
+      "label": "nṣb",
+      "page": "241",
+      "source": "halayqa"
+    }
+  ]
+}

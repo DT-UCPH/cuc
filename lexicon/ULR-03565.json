@@ -1,0 +1,73 @@
+{
+  "id": "ULR-03565",
+  "language": "ugaritic",
+  "lemma": "ydt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Vertreiberin",
+        "en": "she who expels",
+        "he": "המגרשת",
+        "ru": "изгоняющая",
+        "uk": "та, що виганяє"
+      },
+      "id": "ULR-03565-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ydt",
+      "key": "ydt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4754",
+      "label": "ydt",
+      "page": "944",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|w-d-y| (1)#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ydt-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ydt-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "138:11",
+      "label": "ydt",
+      "page": "138",
+      "source": "kwu"
+    }
+  ]
+}

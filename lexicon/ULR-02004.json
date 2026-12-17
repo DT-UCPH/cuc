@@ -1,0 +1,104 @@
+{
+  "id": "ULR-02004",
+  "language": "ugaritic",
+  "lemma": "lbš",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kleidung, Gewand",
+        "en": "clothing, garment",
+        "he": "לבוש, בגד",
+        "ru": "одежда, одеяние",
+        "uk": "одяг, вбрання"
+      },
+      "id": "ULR-02004-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kleidersatz, Garderobe",
+        "en": "set of clothes, wardrobe",
+        "he": "מערכת בגדים, מלתחה",
+        "ru": "комплект одежды, гардероб",
+        "uk": "комплект одягу, гардероб"
+      },
+      "id": "ULR-02004-2",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Segel (mögliche nautische Bedeutung)",
+        "en": "sails (possible nautical sense)",
+        "he": "מפרשים (משמעות ימית אפשרית)",
+        "ru": "паруса (возможное морское значение)",
+        "uk": "вітрила (можливе морське значення)"
+      },
+      "id": "ULR-02004-3",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lbš",
+      "key": "lbš",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2476",
+      "label": "lbš",
+      "page": "488–489",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|l-b-s1|#3",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "lbš-II",
+      "note": "'Kleidung, Gewand' is the clothing noun lbš",
+      "sense": "ULR-02004-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "64:1",
+      "label": "lbš",
+      "page": "64",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 492, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "202:2",
+      "label": "lbš",
+      "page": "202",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "ULR-00206",
+  "language": "ugaritic",
+  "lemma": "/n-p-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "vertrieben, verstoßen werden",
+        "en": "to be driven away, expelled, banished",
+        "he": "להיות מגורש, מסולק",
+        "ru": "быть отогнанным, изгнанным",
+        "uk": "бути відігнаним, вигнаним"
+      },
+      "id": "ULR-00206-1",
+      "pos": "root",
+      "stem": "Gp"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "vertrieben, verstoßen werden",
+        "en": "to be driven away, expelled, banished",
+        "he": "להיות מגורש, מסולק",
+        "ru": "быть отогнанным, изгнанным",
+        "uk": "бути відігнаним, вигнаним"
+      },
+      "id": "ULR-00206-2",
+      "pos": "root",
+      "stem": "N"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Getreide sieben (LUPT-Deutung)",
+        "en": "to sieve grain (LUPT interpretation)",
+        "he": "לנפות דגן (לפי LUPT)",
+        "ru": "просеивать зерно (толкование LUPT)",
+        "uk": "просіювати зерно (тлумачення LUPT)"
+      },
+      "id": "ULR-00206-3",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-p-y/",
+      "key": "/n-p-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3151",
+      "label": "/n-p-y/",
+      "page": "629–630",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-p-y| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "tp-III",
+      "note": "explicit cross-reference 'siehe (Wurzel) npw/y' = DULAT /n-p-y/, not either tp noun; the pointer does not select a stem",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "npy-I",
+      "note": "the verbal '(Getreide) sieben' is a competing interpretation of /n-p-y/, not the noun npy selected by spelling alone",
+      "sense": "ULR-00206-3",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "89:7",
+      "label": "√npw/y",
+      "page": "89",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "89:8",
+      "label": "√npy",
+      "page": "89",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "238:1",
+      "label": "npw/y / nwp",
+      "page": "238",
+      "source": "halayqa"
+    }
+  ]
+}

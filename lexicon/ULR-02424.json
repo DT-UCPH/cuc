@@ -1,0 +1,75 @@
+{
+  "id": "ULR-02424",
+  "language": "ugaritic",
+  "lemma": "mḫlpt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Haarflechte",
+        "en": "braid",
+        "he": "מחלפה",
+        "ru": "коса",
+        "uk": "коса"
+      },
+      "id": "ULR-02424-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mḫlpt",
+      "key": "mḫlpt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2677",
+      "label": "mḫlpt",
+      "page": "533",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mḫlpt",
+      "key": "1:|x-l-p| (2)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mḫlpt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "71:7",
+      "label": "mḫlpt",
+      "page": "71",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 539, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "170:2",
+      "label": "mḫ/ḥlpt/h",
+      "page": "170",
+      "source": "halayqa"
+    }
+  ]
+}

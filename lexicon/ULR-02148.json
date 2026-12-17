@@ -1,0 +1,127 @@
+{
+  "id": "ULR-02148",
+  "language": "ugaritic",
+  "lemma": "mkr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Händler, Handelsvertreter oder Läufer",
+        "en": "merchant, commercial agent or runner",
+        "he": "סוחר, סוכן מסחרי או שליח",
+        "ru": "торговец, коммерческий агент или посыльный",
+        "uk": "торговець, комерційний агент або посильний"
+      },
+      "id": "ULR-02148-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Verkauf, Handel",
+        "en": "sale, trade",
+        "he": "מכירה, מסחר",
+        "ru": "продажа, торговля",
+        "uk": "продаж, торгівля"
+      },
+      "id": "ULR-02148-2",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ware, Handelsgut",
+        "en": "merchandise, trade goods",
+        "he": "סחורה, טובין",
+        "ru": "товар, торговые товары",
+        "uk": "товар, торговельні товари"
+      },
+      "id": "ULR-02148-3",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mkr",
+      "key": "mkr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2700",
+      "label": "mkr",
+      "page": "537–538",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-k-r|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-k-r|#4",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "mkr-III",
+      "note": "the sale and merchandise senses belong to the commercial noun mkr",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "mkr-II",
+      "note": "'Händler, Kaufmann' is the merchant sense of mkr",
+      "sense": "ULR-02148-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "72:6",
+      "label": "mkr₁",
+      "page": "72",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "72:7",
+      "label": "mkr₂",
+      "page": "72",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 544, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "214:4",
+      "label": "mkr",
+      "page": "214",
+      "source": "halayqa"
+    }
+  ]
+}

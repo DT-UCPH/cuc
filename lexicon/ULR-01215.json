@@ -1,0 +1,76 @@
+{
+  "homonym": "II",
+  "id": "ULR-01215",
+  "language": "ugaritic",
+  "lemma": "dd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Kessel; Hohlmaß",
+        "en": "cauldron; a dry measure",
+        "he": "קדרה; מידת יבש",
+        "ru": "котёл; мера сыпучих тел",
+        "uk": "казан; міра сипких тіл"
+      },
+      "id": "ULR-01215-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dd (II)",
+      "key": "dd (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1360",
+      "label": "dd (II)",
+      "page": "262–263",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "1:|d-d|#1",
+      "note": "'cauldron(ful)' = DULAT dd (II)",
+      "sense": "ULR-01215-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dd-II",
+      "note": "'(tiefer) Topf, Hohlmaß' = DULAT dd (II) 'cauldronful'",
+      "sense": "ULR-01215-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "29:9",
+      "label": "dd₂",
+      "page": "29",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 265, the page of the DULAT article; 9 KTU lines in common with DULAT; same gloss",
+      "key": "126:2",
+      "label": "d(w)d",
+      "page": "126",
+      "source": "halayqa"
+    }
+  ],
+  "variants": [
+    "ULR-01252"
+  ]
+}

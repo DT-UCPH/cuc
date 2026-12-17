@@ -1,0 +1,73 @@
+{
+  "id": "ULR-01096",
+  "language": "ugaritic",
+  "lemma": "bny",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Architekt, Baumeister; Schöpfer",
+        "en": "architect, builder; maker or creator",
+        "he": "אדריכל, בנאי; יוצר או בורא",
+        "ru": "архитектор, строитель; создатель или творец",
+        "uk": "архітектор, будівничий; майстер або творець"
+      },
+      "id": "ULR-01096-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bny",
+      "key": "bny",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1246",
+      "label": "bny",
+      "page": "231",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|b-n-w/y|#7",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "bny-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "25:15",
+      "label": "bny",
+      "page": "25",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 234, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "110:2",
+      "label": "bny/h",
+      "page": "110",
+      "source": "halayqa"
+    }
+  ]
+}

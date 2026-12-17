@@ -1,0 +1,68 @@
+{
+  "id": "ULR-02486",
+  "language": "ugaritic",
+  "lemma": "mẓmủ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "durstig",
+        "en": "thirsty",
+        "he": "צמא",
+        "ru": "жаждущий",
+        "uk": "спраглий"
+      },
+      "id": "ULR-02486-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mẓmủ",
+      "key": "mẓmu",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3004",
+      "label": "mẓmủ",
+      "page": "600–601",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|θ̣-m-ʔ|#4",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "84:7",
+      "label": "mẓma",
+      "page": "84",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 609, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "380:6",
+      "label": "(m)ẓ/ṣma(’)",
+      "page": "380",
+      "source": "halayqa"
+    }
+  ]
+}

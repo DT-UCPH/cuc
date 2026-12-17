@@ -1,0 +1,72 @@
+{
+  "id": "ULR-00443",
+  "language": "ugaritic",
+  "lemma": "/ʔ-s-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "binden, anschirren",
+        "en": "to bind, harness",
+        "he": "לאסור",
+        "ru": "связывать, запрягать",
+        "uk": "зв'язувати, запрягати"
+      },
+      "id": "ULR-00443-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʔ-s-r/",
+      "key": "/ʔ-s-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "644",
+      "label": "/ʔ-s-r/",
+      "page": "110–111",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-s-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ʾsr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˀsr",
+      "note": "the same verb as /ʔ-s-r/; KWU 2:7 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "2:7",
+      "label": "√ʾsr",
+      "page": "2",
+      "source": "kwu"
+    }
+  ]
+}

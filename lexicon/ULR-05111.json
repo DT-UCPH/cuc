@@ -1,0 +1,55 @@
+{
+  "id": "ULR-05111",
+  "language": "ugaritic",
+  "lemma": "lḫš",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT refers to mlḫš",
+      "gloss": {
+        "de": "flüstern, beschwören",
+        "en": "to whisper, charm",
+        "he": "ללחוש",
+        "ru": "шептать, заклинать",
+        "uk": "шепотіти, заклинати"
+      },
+      "id": "ULR-05111-1",
+      "pos": "verb",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "lḫš",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "65:2",
+      "label": "√lḫš",
+      "page": "65",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "204:3",
+      "label": "lḫ/ḥš",
+      "page": "204",
+      "source": "halayqa"
+    }
+  ],
+  "uncertain": [
+    "pos"
+  ]
+}

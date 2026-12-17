@@ -1,0 +1,53 @@
+{
+  "homonym": "I",
+  "id": "ULR-05770",
+  "language": "ugaritic",
+  "lemma": "ltn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Litanu, das mythische Meeresungeheuer",
+        "en": "Litanu, the mythical sea monster",
+        "he": "לתן, מפלצת הים המיתולוגית",
+        "ru": "Литану, мифический морской змей",
+        "uk": "Літану, міфічний морський змій"
+      },
+      "id": "ULR-05770-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ltn (I)",
+      "key": "ltn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2533",
+      "label": "ltn (I)",
+      "page": "502",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ltn (I)",
+      "key": "2:|l-w-y|#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ltn",
+      "note": "'Name eines Meeresungeheuers (Leviatan)' = DULAT ltn (I), the mythical monster",
+      "source": "lupt"
+    }
+  ]
+}

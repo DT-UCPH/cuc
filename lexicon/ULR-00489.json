@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00489",
+  "language": "ugaritic",
+  "lemma": "/ʕ-t-q/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "vergehen, alt werden",
+        "en": "to pass, grow old",
+        "he": "לעבור, להזדקן",
+        "ru": "проходить, стареть",
+        "uk": "минати, старіти"
+      },
+      "id": "ULR-00489-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-t-q/",
+      "key": "/ʕ-t-q/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1076",
+      "label": "/ʕ-t-q/",
+      "page": "189",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-t-q/",
+      "key": "1:|ʕ-t-ḳ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "21:3",
+      "label": "√ʿtq₁",
+      "page": "21",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "21:4",
+      "label": "√ʿtq₂",
+      "page": "21",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "ULR-01416",
+  "language": "ugaritic",
+  "lemma": "gt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Weinkelter oder Ölpresse",
+        "en": "winepress or olive press",
+        "he": "גת יין או בית בד",
+        "ru": "виноградный пресс или маслодавильня",
+        "uk": "виноградний прес або олійниця"
+      },
+      "id": "ULR-01416-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Gehöft, landwirtschaftliches Gut",
+        "en": "farmstead, agricultural estate",
+        "he": "חווה, אחוזה חקלאית",
+        "ru": "усадьба, сельскохозяйственное имение",
+        "uk": "садиба, сільськогосподарський маєток"
+      },
+      "id": "ULR-01416-2",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Krongut, königliches Gehöft",
+        "en": "crown estate, royal farmstead",
+        "he": "אחוזת כתר, חווה מלכותית",
+        "ru": "коронное имение, царская усадьба",
+        "uk": "коронний маєток, царська садиба"
+      },
+      "id": "ULR-01416-3",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gt",
+      "key": "gt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1624",
+      "label": "gt",
+      "page": "307–310",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "gt",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "1:|g-n-n| (2)#8",
+      "note": "'farm' = the extended farmstead or agricultural-estate sense of gt",
+      "sense": "ULR-01416-2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "gt",
+      "note": "'Krongut' = the crown-estate sense of gt",
+      "sense": "ULR-01416-3",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "36:13",
+      "label": "gt",
+      "page": "36",
+      "source": "kwu"
+    }
+  ]
+}

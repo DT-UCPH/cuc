@@ -1,0 +1,81 @@
+{
+  "id": "ULR-00180",
+  "language": "ugaritic",
+  "lemma": "/m-ʔ-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "zahlreich sein, vermehren",
+        "en": "to be many, multiply",
+        "he": "להרבות",
+        "ru": "быть многочисленным, умножать",
+        "uk": "бути численним, примножувати"
+      },
+      "id": "ULR-00180-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-ʔ-d/",
+      "key": "/m-ʔ-d/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2549",
+      "label": "/m-ʔ-d/",
+      "page": "506",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-ʔ-d|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√mʾd",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "mˀd",
+      "note": "the LUPT root mʔd is the root /m-ʔ-d/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "67:2",
+      "label": "√mʾd",
+      "page": "67",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 511, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "209:1",
+      "label": "mʾd",
+      "page": "209",
+      "source": "halayqa"
+    }
+  ]
+}

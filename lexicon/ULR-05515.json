@@ -1,0 +1,37 @@
+{
+  "id": "ULR-05515",
+  "language": "ugaritic",
+  "lemma": "ṭbq",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "variant of ULR-04733; gloss: KWU, LUPT",
+      "gloss": {
+        "de": "Ortsname",
+        "en": "place name",
+        "he": "שם מקום",
+        "ru": "топоним",
+        "uk": "топонім"
+      },
+      "id": "ULR-05515-1",
+      "pos": "toponym",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "ṭbq",
+      "source": "lupt"
+    }
+  ],
+  "variants": [
+    "ULR-04733"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "ULR-01635",
+  "language": "ugaritic",
+  "lemma": "ỉpdrḏ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "eine Maßeinheit",
+        "en": "a unit of measure",
+        "he": "יחידת מידה",
+        "ru": "единица меры",
+        "uk": "одиниця міри"
+      },
+      "id": "ULR-01635-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉpdrḏ",
+      "key": "ipdrḏ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "497",
+      "label": "ỉpdrḏ",
+      "page": "86",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉpdrḏ",
+      "key": "2:|p-D-r| (2)#2",
+      "source": "glos"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "ULR-00447",
+  "language": "ugaritic",
+  "lemma": "/ʔ-ḫ-d(/ḏ)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sammeln, nehmen, greifen, ergreifen, besitzen; heiraten",
+        "en": "to collect, take, grasp, seize, possess; to marry",
+        "he": "לאסוף, לקחת, לאחוז, לתפוס, להחזיק; להתחתן",
+        "ru": "собирать, брать, хватать, овладевать; жениться",
+        "uk": "збирати, брати, хапати, заволодівати; одружуватися"
+      },
+      "id": "ULR-00447-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "überziehen, einlegen, fassen",
+        "en": "to overlay, inlay, mount",
+        "he": "לצפות, לשבץ, להרכיב",
+        "ru": "обкладывать, инкрустировать, оправлять",
+        "uk": "обкладати, інкрустувати, оправляти"
+      },
+      "id": "ULR-00447-2",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʔ-ḫ-d(/ḏ)/",
+      "key": "/ʔ-ḫ-d(/ḏ)/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "215",
+      "label": "/ʔ-ḫ-d(/ḏ)/",
+      "page": "35–37",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "√ʾḫd",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "1:|ʔ-x-ð|#1",
+      "note": "'to hold, seize, grasp, possess; marry; overlay/inlay' = DULAT /ʔ-ḫ-d(/ḏ)/; the target field normalizes the final radical differently",
+      "sense": "ULR-00447-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "uḫd",
+      "note": "LUPT lists uḫd as an imperative of the root ʔḫd",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "yuḫd",
+      "note": "LUPT lists yuḫd as a prefix form of the root ʔḫd",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˀḫd",
+      "note": "the same verb as /ʔ-ḫ-d(/ḏ)/; KWU 1:7 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "5 KTU lines in common with DULAT; same gloss",
+      "key": "1:7",
+      "label": "√ʾḫd/ḏ",
+      "page": "1",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "13:6",
+      "label": "uḫd",
+      "page": "13",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "137:4",
+      "label": "yuḫd(m)",
+      "page": "137",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled /ʔ-ḫ-d(/ḏ)/ in DULAT; cites DUL 36, the page of the DULAT article; 18 KTU lines in common with DULAT; same gloss",
+      "key": "42:2",
+      "label": "ḫd/(ḏ) / ’ḥz",
+      "page": "42",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 38, the page of the DULAT article; 3 KTU lines in common with DULAT",
+      "key": "43:1",
+      "label": "ʾḫd / ʾḥz",
+      "page": "43",
+      "source": "halayqa"
+    }
+  ]
+}

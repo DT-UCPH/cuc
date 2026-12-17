@@ -1,0 +1,68 @@
+{
+  "homonym": "I",
+  "id": "ULR-02823",
+  "language": "ugaritic",
+  "lemma": "pḫr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Versammlung, Rat; Gruppe, Familie",
+        "en": "assembly, council; group, family",
+        "he": "אספה, מועצה; קבוצה, משפחה",
+        "ru": "собрание, совет; группа, род",
+        "uk": "зібрання, рада; група, рід"
+      },
+      "id": "ULR-02823-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pḫr (I)",
+      "key": "pḫr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3299",
+      "label": "pḫr (I)",
+      "page": "659",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pḫr (I)",
+      "key": "2:|p-x-r| (2)#7",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "pḫr",
+      "note": "'assembly' (confirming the auto-link)",
+      "sense": "ULR-02823-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "pḫr-I",
+      "note": "'Versammlung' = assembly",
+      "sense": "ULR-02823-1",
+      "source": "lupt"
+    }
+  ],
+  "variants": [
+    "ULR-02694"
+  ]
+}

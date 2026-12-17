@@ -1,0 +1,47 @@
+{
+  "id": "ULR-00077",
+  "language": "ugaritic",
+  "lemma": "/b-ṯ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "sich schämen",
+        "en": "to be ashamed",
+        "he": "להתבייש",
+        "ru": "стыдиться",
+        "uk": "соромитися"
+      },
+      "id": "ULR-00077-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-ṯ/",
+      "key": "/b-ṯ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1322",
+      "label": "/b-ṯ/",
+      "page": "249–250",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-ṯ/",
+      "key": "1:|b-w/h-θ|#1",
+      "source": "glos"
+    }
+  ]
+}

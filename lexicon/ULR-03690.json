@@ -1,0 +1,46 @@
+{
+  "id": "ULR-03690",
+  "language": "ugaritic",
+  "lemma": "yw",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Yw, alternativer Name des Meeresgottes Yammu",
+        "en": "Yw, an alternative name of the sea god Yammu",
+        "he": "יו, שם חלופי של אל הים ימו",
+        "ru": "Йу, альтернативное имя морского бога Ямму",
+        "uk": "Йу, альтернативне ім'я морського бога Ямму"
+      },
+      "id": "ULR-03690-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yw",
+      "key": "yw",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4939",
+      "label": "yw",
+      "page": "980–981",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|y-m-m|#4",
+      "note": "'Sea (?), DN' = DULAT yw, the alternative name of the sea god Yammu; GlOS's target field says only 'altern.'",
+      "sense": "ULR-03690-1",
+      "source": "glos"
+    }
+  ]
+}

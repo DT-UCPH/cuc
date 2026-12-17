@@ -1,0 +1,44 @@
+{
+  "homonym": "II",
+  "id": "ULR-02274",
+  "language": "ugaritic",
+  "lemma": "mrrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Myrrhe",
+        "en": "myrrh",
+        "he": "מור",
+        "ru": "мирра",
+        "uk": "мирра"
+      },
+      "id": "ULR-02274-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mrrt (II)",
+      "key": "mrrt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2845",
+      "label": "mrrt (II)",
+      "page": "570",
+      "source": "dulat"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "ULR-02422",
+  "language": "ugaritic",
+  "lemma": "mḫ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Mark, Gehirn",
+        "en": "marrow, brain",
+        "he": "מוח",
+        "ru": "костный мозг, мозг",
+        "uk": "кістковий мозок, мозок"
+      },
+      "id": "ULR-02422-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mḫ",
+      "key": "mḫ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2675",
+      "label": "mḫ",
+      "page": "533",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mḫ",
+      "key": "2:|m-x-x|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mḫ",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mḫ-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mḫ-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "71:5",
+      "label": "mḫ₁",
+      "page": "71",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "71:6",
+      "label": "mḫ₂",
+      "page": "71",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 538, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "213:3",
+      "label": "mḫ/ḥ",
+      "page": "213",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 539, the page of the DULAT article",
+      "key": "213:4",
+      "label": "mḫ/ḥ",
+      "page": "213",
+      "source": "halayqa"
+    }
+  ]
+}

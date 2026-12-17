@@ -1,0 +1,59 @@
+{
+  "id": "ULR-03293",
+  "language": "ugaritic",
+  "lemma": "tpnr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Beauftragter",
+        "en": "commissioner",
+        "he": "ממונה",
+        "ru": "уполномоченный",
+        "uk": "уповноважений"
+      },
+      "id": "ULR-03293-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tpnr",
+      "key": "tpnr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4337",
+      "label": "tpnr",
+      "page": "862",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|D-B|#2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled tpnr in DULAT; cites DUL 875, the page of the DULAT article",
+      "key": "338:5",
+      "label": "trnr",
+      "page": "338",
+      "source": "halayqa"
+    }
+  ]
+}

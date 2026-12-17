@@ -1,0 +1,82 @@
+{
+  "homonym": "I",
+  "id": "ULR-04337",
+  "language": "ugaritic",
+  "lemma": "ḥbr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gefährte, Genosse, Freund",
+        "en": "companion, associate, friend",
+        "he": "חבר, רע, ידיד",
+        "ru": "товарищ, сотоварищ, друг",
+        "uk": "товариш, спільник, друг"
+      },
+      "id": "ULR-04337-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥbr (I)",
+      "key": "ḥbr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1812",
+      "label": "ḥbr (I)",
+      "page": "348",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "1:|H-b-r| (2)#8",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ḥbr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ḥbr-I",
+      "note": "'Genosse, Freund' = DULAT ḥbr (I) 'companion, associate'",
+      "sense": "ULR-04337-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "43:10",
+      "label": "ḥbr₁",
+      "page": "43",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 353, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "153:3",
+      "label": "ḥbr",
+      "page": "153",
+      "source": "halayqa"
+    }
+  ]
+}

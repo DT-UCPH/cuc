@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00260",
+  "language": "ugaritic",
+  "lemma": "/p-ẓ-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "befreien",
+        "en": "to set free, loosen",
+        "he": "לשחרר",
+        "ru": "освобождать",
+        "uk": "звільняти"
+      },
+      "id": "ULR-00260-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-ẓ-r/",
+      "key": "/p-ẓ-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3441",
+      "label": "/p-ẓ-r/",
+      "page": "679–681",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-ẓ-r/",
+      "key": "2:|p-ṭ-r|#2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "261:4",
+      "label": "P//ṭr",
+      "page": "261",
+      "source": "halayqa"
+    }
+  ]
+}

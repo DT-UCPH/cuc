@@ -1,0 +1,132 @@
+{
+  "id": "ULR-01819",
+  "language": "ugaritic",
+  "lemma": "km",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "wie, entsprechend, gemäß",
+        "en": "like, as, according to",
+        "he": "כמו, כ־, לפי",
+        "ru": "как, подобно, согласно",
+        "uk": "як, подібно до, згідно з"
+      },
+      "id": "ULR-01819-1",
+      "pos": "preposition"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "als, wenn, während; denn, da",
+        "en": "when, as, while; for, since",
+        "he": "כאשר, בעת ש־, בעוד; כי, מכיוון ש־",
+        "ru": "когда, как, пока; ибо, поскольку",
+        "uk": "коли, як, поки; бо, оскільки"
+      },
+      "id": "ULR-01819-2",
+      "pos": "conjunction"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "so, auf diese Weise, ebenso; wie?",
+        "en": "thus, in this way, likewise; how?",
+        "he": "כך, באופן זה, כמו כן; איך?",
+        "ru": "так, таким образом, точно так же; как?",
+        "uk": "так, таким чином, так само; як?"
+      },
+      "id": "ULR-01819-3",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states km",
+      "key": "km",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2279",
+      "label": "km",
+      "page": "438–440",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states km",
+      "key": "1:|k| (2)#7",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states km",
+      "key": "1:|k| (3)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states km",
+      "key": "1:|k| (5)#4",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "km",
+      "note": "Huehnergard's single entry covers the prepositional, conjunctional, and adverbial km senses, not either pronominal suffix homonym",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "km-III",
+      "note": "'wie, entsprechend' = the prepositional sense 'like, according to'",
+      "sense": "ULR-01819-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "km-IV",
+      "note": "'wenn, als' = the conjunctional sense 'when, as'",
+      "sense": "ULR-01819-2",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "km-V",
+      "note": "'so, auf diese Weise' = the adverbial sense 'thus, in this way'",
+      "sense": "ULR-01819-3",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "58:4",
+      "label": "km₃",
+      "page": "58",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 443, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "180:3",
+      "label": "km₁",
+      "page": "180",
+      "source": "halayqa"
+    }
+  ]
+}

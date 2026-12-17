@@ -1,0 +1,75 @@
+{
+  "homonym": "II",
+  "id": "ULR-atdx0r",
+  "language": "ugaritic",
+  "lemma": "mt",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Motu, der Gott des Todes",
+        "en": "Motu, the god of death",
+        "he": "מותו, אל המוות",
+        "ru": "Моту, бог смерти",
+        "uk": "Моту, бог смерті"
+      },
+      "id": "ULR-atdx0r-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mt (II)",
+      "key": "mt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2940",
+      "label": "mt (II)",
+      "page": "589–590",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mt (II)",
+      "key": "2:|m-w-t|#6",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mt-V",
+      "note": "'Göttername Môtu (= Tod)' = the deity sense; DULAT numbers it '2: DN' under mt (II), and mt (V) is a PN, not the god",
+      "sense": "ULR-atdx0r-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "81:14",
+      "label": "mt",
+      "page": "81",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "226:3",
+      "label": "m(W)t",
+      "page": "226",
+      "source": "halayqa"
+    }
+  ]
+}

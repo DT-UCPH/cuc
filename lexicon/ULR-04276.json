@@ -1,0 +1,66 @@
+{
+  "id": "ULR-04276",
+  "language": "ugaritic",
+  "lemma": "ʕḏrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Hilfe",
+        "en": "help",
+        "he": "עזרה",
+        "ru": "помощь",
+        "uk": "допомога"
+      },
+      "id": "ULR-04276-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕḏrt",
+      "key": "ʕḏrt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "891",
+      "label": "ʕḏrt",
+      "page": "149",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-ð-r|#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁḏrt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "16:18",
+      "label": "ʿḏrt",
+      "page": "16",
+      "source": "kwu"
+    }
+  ]
+}

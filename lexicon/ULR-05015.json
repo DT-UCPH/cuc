@@ -1,0 +1,44 @@
+{
+  "id": "ULR-05015",
+  "language": "ugaritic",
+  "lemma": "brkt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "variant of ULR-01118; gloss: KWU, LUPT, GlOS",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Teich",
+        "en": "pool",
+        "he": "בריכה",
+        "ru": "пруд",
+        "uk": "ставок"
+      },
+      "id": "ULR-05015-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 2.00",
+      "key": "1:|b-r-k| (3)#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "brkt",
+      "source": "lupt"
+    }
+  ],
+  "variants": [
+    "ULR-01118"
+  ]
+}

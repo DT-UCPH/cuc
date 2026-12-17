@@ -1,0 +1,80 @@
+{
+  "id": "ULR-02782",
+  "language": "ugaritic",
+  "lemma": "prṯt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Geheimnis",
+        "en": "secret",
+        "he": "סוד",
+        "ru": "тайна",
+        "uk": "таємниця"
+      },
+      "id": "ULR-02782-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Stück oder Portion Fleisch (alternative Deutung)",
+        "en": "piece or portion of meat (alternate interpretation)",
+        "he": "נתח או מנת בשר (פירוש חלופי)",
+        "ru": "кусок или порция мяса (альтернативное толкование)",
+        "uk": "шматок або порція м'яса (альтернативне тлумачення)"
+      },
+      "id": "ULR-02782-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states prṯt",
+      "key": "prṯt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3397",
+      "label": "prṯt",
+      "page": "674",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "prṯt",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|p-r-θ|#2",
+      "note": "'a piece or portion (of meat)' is GlOS's competing interpretation of the sole prṯt lexeme that DULAT/LUPT read as 'secret'",
+      "sense": "ULR-02782-2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "97:4",
+      "label": "prṯt",
+      "page": "97",
+      "source": "kwu"
+    }
+  ]
+}

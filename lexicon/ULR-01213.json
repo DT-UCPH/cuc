@@ -1,0 +1,50 @@
+{
+  "id": "ULR-01213",
+  "language": "ugaritic",
+  "lemma": "dbḥt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Opferung",
+        "en": "slaughter, sacrifice",
+        "he": "זביחה",
+        "ru": "заклание, жертвоприношение",
+        "uk": "заклання, жертвоприношення"
+      },
+      "id": "ULR-01213-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dbḥt",
+      "key": "dbḥt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1352",
+      "label": "dbḥt",
+      "page": "260–261",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dbḥt",
+      "key": "1:|ð-b-ħ|#5",
+      "source": "glos"
+    }
+  ]
+}

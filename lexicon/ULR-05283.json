@@ -1,0 +1,40 @@
+{
+  "id": "ULR-05283",
+  "language": "ugaritic",
+  "lemma": "sr",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT",
+      "gloss": {
+        "de": "falsch",
+        "en": "false",
+        "he": "כוזב",
+        "ru": "ложный",
+        "uk": "хибний"
+      },
+      "id": "ULR-05283-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "sr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "111:9",
+      "label": "sr**",
+      "page": "111",
+      "source": "kwu"
+    }
+  ]
+}

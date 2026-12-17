@@ -1,0 +1,48 @@
+{
+  "homonym": "IV",
+  "id": "ULR-04106",
+  "language": "ugaritic",
+  "lemma": "ʕdn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT: PN",
+      "gloss": {
+        "de": "Personenname",
+        "en": "personal name",
+        "he": "שם פרטי",
+        "ru": "личное имя",
+        "uk": "особове ім'я"
+      },
+      "id": "ULR-04106-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕdn (IV)",
+      "key": "ʕdn (IV)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "877",
+      "label": "ʕdn (IV)",
+      "page": "147",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕdn (IV)",
+      "key": "1:|ʕ-d-n| (3)#4",
+      "source": "glos"
+    }
+  ]
+}

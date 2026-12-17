@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00557",
+  "language": "ugaritic",
+  "lemma": "/ṣ-ġ-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "schreiten",
+        "en": "to stride",
+        "he": "לצעוד",
+        "ru": "шествовать",
+        "uk": "крокувати"
+      },
+      "id": "ULR-00557-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṣ-ġ-d/",
+      "key": "/ṣ-ġ-d/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3876",
+      "label": "/ṣ-ġ-d/",
+      "page": "769",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṣ-ġ-d/",
+      "key": "2:|ṣ-γ-d|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṣġd",
+      "note": "the same verb as /ṣ-ġ-d/; KWU 113:3 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "113:3",
+      "label": "√ṣġd",
+      "page": "113",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 780, the page of the DULAT article",
+      "key": "303:2",
+      "label": "ṣġ/d",
+      "page": "303",
+      "source": "halayqa"
+    }
+  ]
+}

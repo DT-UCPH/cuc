@@ -1,0 +1,75 @@
+{
+  "homonym": "I",
+  "id": "ULR-04554",
+  "language": "ugaritic",
+  "lemma": "ḫp",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ufer, Strand",
+        "en": "shore, beach",
+        "he": "חוף, שפת ים",
+        "ru": "берег, пляж",
+        "uk": "берег, пляж"
+      },
+      "id": "ULR-04554-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫp (I)",
+      "key": "ḫp (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2078",
+      "label": "ḫp (I)",
+      "page": "395",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "1:|H-p(-p)|#5",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ḫp",
+      "note": "'Ufer, Strand' = DULAT ḫp (I) 'shore', not the measure object",
+      "sense": "ULR-04554-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "51:15",
+      "label": "ḫp",
+      "page": "51",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "173:4",
+      "label": "ḫ/ḥ(w)p",
+      "page": "173",
+      "source": "halayqa"
+    }
+  ]
+}

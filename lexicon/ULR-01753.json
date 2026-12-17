@@ -1,0 +1,53 @@
+{
+  "id": "ULR-01753",
+  "language": "ugaritic",
+  "lemma": "kbm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kultraum",
+        "en": "a cult room",
+        "he": "חדר פולחן",
+        "ru": "культовое помещение",
+        "uk": "культове приміщення"
+      },
+      "id": "ULR-01753-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kbm",
+      "key": "kbm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2200",
+      "label": "kbm",
+      "page": "423",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kbm",
+      "key": "1:|k-m-m|#4",
+      "source": "glos"
+    }
+  ]
+}

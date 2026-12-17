@@ -1,0 +1,56 @@
+{
+  "id": "ULR-02496",
+  "language": "ugaritic",
+  "lemma": "nbl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: meaning disputed",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
+      "id": "ULR-02496-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nbl",
+      "key": "nbl",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3039",
+      "label": "nbl",
+      "page": "609–610",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "231:3",
+      "label": "nbl",
+      "page": "231",
+      "source": "halayqa"
+    }
+  ],
+  "uncertain": [
+    "pos"
+  ]
+}

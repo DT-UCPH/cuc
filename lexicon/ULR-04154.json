@@ -1,0 +1,56 @@
+{
+  "id": "ULR-04154",
+  "language": "ugaritic",
+  "lemma": "ʕmm",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to ʕm (I): ULR-04150; gloss: DULAT, KWU, LUPT",
+      "gloss": {
+        "de": "mit",
+        "en": "with",
+        "he": "עם",
+        "ru": "с",
+        "uk": "з"
+      },
+      "id": "ULR-04154-1",
+      "pos": "preposition"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕmm",
+      "key": "ʕmm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "942",
+      "label": "ʕmm",
+      "page": "161",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁmm-I",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "17:18",
+      "label": "ʿmm",
+      "page": "17",
+      "source": "kwu"
+    }
+  ]
+}

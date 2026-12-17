@@ -1,0 +1,85 @@
+{
+  "id": "ULR-00481",
+  "language": "ugaritic",
+  "lemma": "/ʕ-r-k/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "vorbereiten, anordnen",
+        "en": "to prepare, arrange",
+        "he": "להכין, לערוך",
+        "ru": "готовить, устраивать",
+        "uk": "готувати, впорядковувати"
+      },
+      "id": "ULR-00481-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "aufgestellt, angeordnet werden",
+        "en": "to be set up, arranged",
+        "he": "להיות מוצב, ערוך",
+        "ru": "быть установленным, расставленным",
+        "uk": "бути встановленим, розставленим"
+      },
+      "id": "ULR-00481-2",
+      "pos": "root",
+      "stem": "Gp"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-r-k/",
+      "key": "/ʕ-r-k/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1024",
+      "label": "/ʕ-r-k/",
+      "page": "179–180",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-r-k|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ˁrk-I",
+      "note": "'hin-, aufgestellt werden' is the passive verbal sense of root /ʕ-r-k/, not either nominal ʕrk homonym",
+      "sense": "ULR-00481-2",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "19:13",
+      "label": "√ʿrk",
+      "page": "19",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled /ʕ-r-k/ in DULAT; cites DUL 182, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "90:1",
+      "label": "ʿrk",
+      "page": "90",
+      "source": "halayqa"
+    }
+  ]
+}

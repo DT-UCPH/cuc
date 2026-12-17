@@ -1,0 +1,43 @@
+{
+  "id": "ULR-00403",
+  "language": "ugaritic",
+  "lemma": "/š-q-b/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
+      "id": "ULR-00403-1",
+      "pos": "verb",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-q-b/",
+      "key": "/š-q-b/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4128",
+      "label": "/š-q-b/",
+      "page": "827",
+      "source": "dulat"
+    }
+  ]
+}

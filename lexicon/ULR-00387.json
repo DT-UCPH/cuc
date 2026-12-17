@@ -1,0 +1,64 @@
+{
+  "homonym": "I",
+  "id": "ULR-00387",
+  "language": "ugaritic",
+  "lemma": "/š-k-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "mieten, dingen",
+        "en": "to hire",
+        "he": "לשכור",
+        "ru": "нанимать",
+        "uk": "наймати"
+      },
+      "id": "ULR-00387-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-k-r/ (I)",
+      "key": "/š-k-r/ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4029",
+      "label": "/š-k-r/ (I)",
+      "page": "804",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "2:|s2-k-r| (2)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "√škr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "119:2",
+      "label": "√škr",
+      "page": "119",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "ULR-04549",
+  "language": "ugaritic",
+  "lemma": "ḫnqt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Würgerin",
+        "en": "strangler (female)",
+        "he": "חונקת",
+        "ru": "душительница",
+        "uk": "душителька"
+      },
+      "id": "ULR-04549-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫnqt",
+      "key": "ḫnqt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2073",
+      "label": "ḫnqt",
+      "page": "394",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫnqt",
+      "key": "1:|x-n-ḳ|#3",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 399, the page of the DULAT article; same gloss",
+      "key": "173:3",
+      "label": "ḫ/ḥnḏt",
+      "page": "173",
+      "source": "halayqa"
+    }
+  ]
+}

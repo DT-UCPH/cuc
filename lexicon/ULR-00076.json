@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00076",
+  "language": "ugaritic",
+  "lemma": "/b-ṣ-ʕ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, LUPT, GlOS",
+      "gloss": {
+        "de": "abschneiden",
+        "en": "to cut off",
+        "he": "לבצוע",
+        "ru": "отрезать",
+        "uk": "відрізати"
+      },
+      "id": "ULR-00076-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-ṣ-ʕ/",
+      "key": "/b-ṣ-ʕ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1289",
+      "label": "/b-ṣ-ʕ/",
+      "page": "238–239",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-ṣ-ʕ/",
+      "key": "1:|b-ṣ́-ʕ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "bṣˁ",
+      "note": "the LUPT root bṣʕ is the root /b-ṣ-ʕ/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "27:4",
+      "label": "√bṣʿ",
+      "page": "27",
+      "source": "kwu"
+    }
+  ]
+}

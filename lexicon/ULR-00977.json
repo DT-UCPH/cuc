@@ -1,0 +1,72 @@
+{
+  "id": "ULR-00977",
+  "language": "ugaritic",
+  "lemma": "ảḥl",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PART; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "ach!, wenn doch!",
+        "en": "alas!, if only!",
+        "he": "אחלי!, הוי!",
+        "ru": "увы!, о если бы!",
+        "uk": "на жаль!, о якби!"
+      },
+      "id": "ULR-00977-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảḥl",
+      "key": "aḥl",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "207",
+      "label": "ảḥl",
+      "page": "33",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảḥl",
+      "key": "1:|ʔ-ħ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "aḥl",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "4:3",
+      "label": "aḥl",
+      "page": "4",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 34, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "41:2",
+      "label": "ʾ(a)ḥl(y)",
+      "page": "41",
+      "source": "halayqa"
+    }
+  ]
+}

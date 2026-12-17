@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00197",
+  "language": "ugaritic",
+  "lemma": "/n-g(-y)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "fortgehen, entkommen",
+        "en": "to depart, escape",
+        "he": "ללכת, להימלט",
+        "ru": "уходить, спасаться",
+        "uk": "відходити, рятуватися"
+      },
+      "id": "ULR-00197-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-g(-y)/",
+      "key": "/n-g(-y)/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3074",
+      "label": "/n-g(-y)/",
+      "page": "615–616",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-g(-y)/",
+      "key": "2:|n-g-w/y|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ngw",
+      "note": "the same verb as /n-g(-y)/; KWU 86:14 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "86:14",
+      "label": "√ngw/y",
+      "page": "86",
+      "source": "kwu"
+    }
+  ]
+}

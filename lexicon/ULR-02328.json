@@ -1,0 +1,73 @@
+{
+  "id": "ULR-02328",
+  "language": "ugaritic",
+  "lemma": "mtrn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Überschuss, Rest",
+        "en": "surplus, remainder",
+        "he": "יתרה",
+        "ru": "излишек, остаток",
+        "uk": "надлишок, залишок"
+      },
+      "id": "ULR-02328-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mtrn",
+      "key": "mtrn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2960",
+      "label": "mtrn",
+      "page": "593–594",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|w-t-r| (2)#14",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mtrn",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mtrn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "82:9",
+      "label": "mtrn",
+      "page": "82",
+      "source": "kwu"
+    }
+  ]
+}

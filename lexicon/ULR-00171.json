@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00171",
+  "language": "ugaritic",
+  "lemma": "/m-s-s(/ś)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "schmelzen",
+        "en": "to melt, dissolve",
+        "he": "להימס",
+        "ru": "таять, растворяться",
+        "uk": "танути, розчинятися"
+      },
+      "id": "ULR-00171-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-s-s(/ś)/",
+      "key": "/m-s-s(/ś)/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2872",
+      "label": "/m-s-s(/ś)/",
+      "page": "576",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-s-s(/ś)/",
+      "key": "2:|m-S-S/w/y| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "the only lexeme spelled so",
+      "key": "79:7",
+      "label": "√mss",
+      "page": "79",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "homonym": "III",
+  "id": "ULR-03142",
+  "language": "ugaritic",
+  "lemma": "spr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Zahl, Anzahl",
+        "en": "number, count",
+        "he": "מספר, ספירה",
+        "ru": "число, счёт",
+        "uk": "число, лік"
+      },
+      "id": "ULR-03142-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states spr (III)",
+      "key": "spr (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3807",
+      "label": "spr (III)",
+      "page": "757",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states spr (III)",
+      "key": "2:|S-p-r| (1)#8",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "spr-II",
+      "note": "Aufzählung, Zahl = number/inventory.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "111:3",
+      "label": "spr₁",
+      "page": "111",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 769, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "300:1",
+      "label": "(m)spr",
+      "page": "300",
+      "source": "halayqa"
+    }
+  ]
+}

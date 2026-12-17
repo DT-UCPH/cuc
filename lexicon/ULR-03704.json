@@ -1,0 +1,56 @@
+{
+  "id": "ULR-03704",
+  "language": "ugaritic",
+  "lemma": "yʕbdr",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, LUPT, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "Jaʿbdar (Beiname der Arṣay)",
+        "en": "Yaabdar (epithet of Arsay)",
+        "he": "יעבדר (כינוי של ארצי)",
+        "ru": "Яабдар (эпитет Арсай)",
+        "uk": "Яабдар (епітет Арсай)"
+      },
+      "id": "ULR-03704-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yʕbdr",
+      "key": "yʕbdr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4697",
+      "label": "yʕbdr",
+      "page": "932–933",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "yˁbdr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "137:5",
+      "label": "yʿbdr",
+      "page": "137",
+      "source": "kwu"
+    }
+  ]
+}

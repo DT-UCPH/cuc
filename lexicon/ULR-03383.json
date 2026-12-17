@@ -1,0 +1,115 @@
+{
+  "id": "ULR-03383",
+  "language": "ugaritic",
+  "lemma": "ủ",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "oder",
+        "en": "or",
+        "he": "או",
+        "ru": "или",
+        "uk": "або"
+      },
+      "id": "ULR-03383-1",
+      "pos": "conjunction"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "und, auch, sogar, ja; hinsichtlich",
+        "en": "and, also, even, indeed; regarding",
+        "he": "ו־, גם, אפילו, אכן; בנוגע ל־",
+        "ru": "и, также, даже, воистину; что касается",
+        "uk": "і, також, навіть, справді; щодо"
+      },
+      "id": "ULR-03383-2",
+      "pos": "conjunction"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "oder etwa ...?",
+        "en": "or is it that ...?",
+        "he": "או שמא ...?",
+        "ru": "или разве ...?",
+        "uk": "або чи не ...?"
+      },
+      "id": "ULR-03383-3",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ủ",
+      "key": "u",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2",
+      "label": "ủ",
+      "page": "3–4",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "ủ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "1:|ʔ-w|#3",
+      "note": "'or' = the conjunction ủ, not LUPT's source-only interjection homonym",
+      "sense": "ULR-03383-1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "u-I",
+      "note": "'oder' = the conjunction ủ 'or', not the newly separated interjection u",
+      "sense": "ULR-03383-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "12:8",
+      "label": "u₁",
+      "page": "12",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "12:9",
+      "label": "u₂",
+      "page": "12",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 2, the page of the DULAT article; 11 KTU lines in common with DULAT; same gloss",
+      "key": "67:3",
+      "label": "(u)W",
+      "page": "67",
+      "source": "halayqa"
+    }
+  ],
+  "variants": [
+    "ULR-03482"
+  ]
+}

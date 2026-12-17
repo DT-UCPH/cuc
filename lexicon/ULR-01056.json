@@ -1,0 +1,59 @@
+{
+  "id": "ULR-01056",
+  "language": "ugaritic",
+  "lemma": "bln",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Mischfutter",
+        "en": "mixed fodder",
+        "he": "בליל",
+        "ru": "смешанный корм",
+        "uk": "змішаний корм"
+      },
+      "id": "ULR-01056-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bln",
+      "key": "bln",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1197",
+      "label": "bln",
+      "page": "220",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|b-l-l|#7",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 223, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "106:6",
+      "label": "bln/l",
+      "page": "106",
+      "source": "halayqa"
+    }
+  ]
+}

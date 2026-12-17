@@ -1,0 +1,53 @@
+{
+  "id": "ULR-02378",
+  "language": "ugaritic",
+  "lemma": "mšḥ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "ein Beruf",
+        "en": "an occupation",
+        "he": "בעל מלאכה",
+        "ru": "род занятий",
+        "uk": "рід занять"
+      },
+      "id": "ULR-02378-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mšḥ",
+      "key": "mšḥ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2907",
+      "label": "mšḥ",
+      "page": "582",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mšḥ",
+      "source": "lupt"
+    }
+  ]
+}

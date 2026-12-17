@@ -1,0 +1,43 @@
+{
+  "id": "ULR-03482",
+  "language": "ugaritic",
+  "lemma": "ủy",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to ủ: ULR-03383; gloss: DULAT, KWU, Halayqa",
+      "gloss": {
+        "de": "oder",
+        "en": "or",
+        "he": "או",
+        "ru": "или",
+        "uk": "або"
+      },
+      "id": "ULR-03482-1",
+      "pos": "conjunction"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ủy",
+      "key": "uy",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "770",
+      "label": "ủy",
+      "page": "130",
+      "source": "dulat"
+    }
+  ],
+  "variants": [
+    "ULR-03383"
+  ]
+}

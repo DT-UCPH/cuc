@@ -1,0 +1,63 @@
+{
+  "homonym": "I",
+  "id": "ULR-01835",
+  "language": "ugaritic",
+  "lemma": "kn",
+  "pos": "adjective",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "fest, unwandelbar; vollständig, in Ordnung",
+        "en": "fixed, immutable; complete, in order",
+        "he": "קבוע, יציב; שלם, מסודר",
+        "ru": "прочный, неизменный; полный",
+        "uk": "міцний, незмінний; повний"
+      },
+      "id": "ULR-01835-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kn (I)",
+      "key": "kn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2299",
+      "label": "kn (I)",
+      "page": "443",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kn (I)",
+      "key": "1:|k-w-n|#6",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "kn-III",
+      "note": "'fest (stehend), fest verankert' = DULAT kn (I) 'fixed, immutable'",
+      "sense": "ULR-01835-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 448, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "196:1",
+      "label": "kn",
+      "page": "196",
+      "source": "halayqa"
+    }
+  ]
+}

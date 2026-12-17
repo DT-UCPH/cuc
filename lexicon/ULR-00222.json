@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00222",
+  "language": "ugaritic",
+  "lemma": "/n-ġ-ṣ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "wanken, zittern",
+        "en": "to shake, buckle",
+        "he": "לרעוד",
+        "ru": "дрожать, подгибаться",
+        "uk": "тремтіти, підгинатися"
+      },
+      "id": "ULR-00222-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-ġ-ṣ/",
+      "key": "/n-ġ-ṣ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3079",
+      "label": "/n-ġ-ṣ/",
+      "page": "617",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-ġ-ṣ/",
+      "key": "2:|n-ɣ-ṣ́|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nġṣ",
+      "note": "the same verb as /n-ġ-ṣ/; KWU 87:3 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "87:3",
+      "label": "√nġṣ",
+      "page": "87",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "ULR-03200",
+  "language": "ugaritic",
+  "lemma": "tdgly",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N;PROP; gloss: DULAT",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "ein Beruf",
+        "en": "a profession",
+        "he": "מקצוע",
+        "ru": "профессия",
+        "uk": "професія"
+      },
+      "id": "ULR-03200-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tdgly",
+      "key": "tdgly",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4229",
+      "label": "tdgly",
+      "page": "846",
+      "source": "dulat"
+    }
+  ]
+}

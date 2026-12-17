@@ -1,0 +1,75 @@
+{
+  "id": "ULR-01903",
+  "language": "ugaritic",
+  "lemma": "ksản",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schemel",
+        "en": "stool",
+        "he": "שרפרף",
+        "ru": "табурет",
+        "uk": "ослінчик"
+      },
+      "id": "ULR-01903-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ksản",
+      "key": "ksan",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2371",
+      "label": "ksản",
+      "page": "456",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ksản",
+      "key": "1:|k-S-ʔ|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ksan",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "60:2",
+      "label": "ksan",
+      "page": "60",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 461, the page of the DULAT article; same gloss",
+      "key": "191:3",
+      "label": "ks(’)an",
+      "page": "191",
+      "source": "halayqa"
+    }
+  ]
+}

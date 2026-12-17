@@ -1,0 +1,122 @@
+{
+  "id": "ULR-00193",
+  "language": "ugaritic",
+  "lemma": "/n-d-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "gehen, sich bewegen; aufstehen",
+        "en": "to go, move; to arise",
+        "he": "ללכת, לנוע; לקום",
+        "ru": "идти, двигаться; вставать",
+        "uk": "йти, рухатися; вставати"
+      },
+      "id": "ULR-00193-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "entkommen, fliehen, verschwinden, erlöschen",
+        "en": "to escape, flee, disappear, be extinguished",
+        "he": "להימלט, לברוח, להיעלם, לכבות",
+        "ru": "спасаться бегством, исчезать, угасать",
+        "uk": "утікати, зникати, згасати"
+      },
+      "id": "ULR-00193-2",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-d-d/",
+      "key": "/n-d-d/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3052",
+      "label": "/n-d-d/",
+      "page": "611–612",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ydd-II",
+      "note": "CROSS-LEMMA: 'siehe (Wurzel) ndd II' points at the root; DULAT has one /n-d-d/ 'to go, move'",
+      "sense": "ULR-00193-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|n-d-d| (1)#1",
+      "note": "'to move, escape, flee' = the flight sense of DULAT /n-d-d/",
+      "sense": "ULR-00193-2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ndd-I",
+      "note": "the same verb as /n-d-d/; KWU 86:2 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ndd-II",
+      "note": "the same verb as /n-d-d/; KWU 86:2 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "tdd",
+      "note": "LUPT lists tdd as a form of the root ndd",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "86:2",
+      "label": "√ndd₁",
+      "page": "86",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "5 KTU lines in common with DULAT; kwu 86:2 fits better",
+      "key": "86:3",
+      "label": "√ndd₂",
+      "page": "86",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "126:10",
+      "label": "tdd",
+      "page": "126",
+      "source": "kwu"
+    }
+  ]
+}

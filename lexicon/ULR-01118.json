@@ -1,0 +1,74 @@
+{
+  "id": "ULR-01118",
+  "language": "ugaritic",
+  "lemma": "brkt/y",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Teich",
+        "en": "pool",
+        "he": "בריכה",
+        "ru": "пруд, водоём",
+        "uk": "ставок, водойма"
+      },
+      "id": "ULR-01118-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states brkt/y",
+      "key": "brkt/y",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1269",
+      "label": "brkt/y",
+      "page": "235",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "26:15",
+      "label": "brkt",
+      "page": "26",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "26:16",
+      "label": "brky",
+      "page": "26",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 238, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "113:3",
+      "label": "brky/t/h",
+      "page": "113",
+      "source": "halayqa"
+    }
+  ],
+  "variants": [
+    "ULR-05015",
+    "ULR-05016"
+  ]
+}

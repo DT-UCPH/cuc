@@ -1,0 +1,84 @@
+{
+  "homonym": "I",
+  "id": "ULR-02469",
+  "language": "ugaritic",
+  "lemma": "mṯ",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Säugling, kleiner Junge",
+        "en": "infant, baby boy",
+        "he": "תינוק, ילד",
+        "ru": "младенец, мальчик",
+        "uk": "немовля, хлопчик"
+      },
+      "id": "ULR-02469-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṯ (I)",
+      "key": "mṯ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2972",
+      "label": "mṯ (I)",
+      "page": "595–596",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṯ (I)",
+      "key": "2:|m-θ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mṯ",
+      "note": "'Junge' = DULAT mṯ (I) 'infant, baby boy'",
+      "sense": "ULR-02469-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "83:1",
+      "label": "mṯ",
+      "page": "83",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "224:2",
+      "label": "mṯ/šk(t)",
+      "page": "224",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "225:2",
+      "label": "mṯ/š(h)",
+      "page": "225",
+      "source": "halayqa"
+    }
+  ]
+}

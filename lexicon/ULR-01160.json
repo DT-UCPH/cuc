@@ -1,0 +1,95 @@
+{
+  "id": "ULR-01160",
+  "language": "ugaritic",
+  "lemma": "bʕd",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "hinter; nach",
+        "en": "behind, after",
+        "he": "מאחורי, אחרי",
+        "ru": "позади, за; после",
+        "uk": "позаду, за; після"
+      },
+      "id": "ULR-01160-1",
+      "pos": "preposition"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bʕd",
+      "key": "bʕd",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1122",
+      "label": "bʕd",
+      "page": "202",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|b-ʕ-d|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "bʿd",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "bˁd",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "bˁdn",
+      "note": "a form with enclitic -n of bʕd",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "22:9",
+      "label": "bʿd",
+      "page": "22",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; kwu 22:9 fits better",
+      "key": "22:10",
+      "label": "bʿdn",
+      "page": "22",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 204, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "102:3",
+      "label": "bʿd",
+      "page": "102",
+      "source": "halayqa"
+    }
+  ]
+}

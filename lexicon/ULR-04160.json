@@ -1,0 +1,73 @@
+{
+  "homonym": "I",
+  "id": "ULR-04160",
+  "language": "ugaritic",
+  "lemma": "ʕmq",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Tal, Niederung",
+        "en": "valley, low ground",
+        "he": "עמק, שפלה",
+        "ru": "долина, низина",
+        "uk": "долина, низина"
+      },
+      "id": "ULR-04160-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕmq (I)",
+      "key": "ʕmq (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "948",
+      "label": "ʕmq (I)",
+      "page": "162",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕmq (I)",
+      "key": "1:|ʕ-m-ḳ| (1)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ʿmq",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁmq-I",
+      "note": "'Tal' = DULAT ʕmq (I) 'valley'",
+      "sense": "ULR-04160-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "17:20",
+      "label": "ʿmq₁*",
+      "page": "17",
+      "source": "kwu"
+    }
+  ]
+}

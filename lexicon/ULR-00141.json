@@ -1,0 +1,75 @@
+{
+  "id": "ULR-00141",
+  "language": "ugaritic",
+  "lemma": "/l-b-š/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "(sich) kleiden, tragen oder anziehen",
+        "en": "to dress oneself, wear or put on clothing",
+        "he": "ללבוש, להתלבש",
+        "ru": "одеваться, носить или надевать одежду",
+        "uk": "одягатися, носити або надягати одяг"
+      },
+      "id": "ULR-00141-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "jemanden kleiden, bekleiden",
+        "en": "to dress or clothe someone",
+        "he": "להלביש",
+        "ru": "одевать кого-либо",
+        "uk": "одягати когось"
+      },
+      "id": "ULR-00141-2",
+      "pos": "root",
+      "stem": "Š"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /l-b-š/",
+      "key": "/l-b-š/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2475",
+      "label": "/l-b-š/",
+      "page": "488",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /l-b-š/",
+      "key": "2:|l-b-s1|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "lbš-I",
+      "note": "the verbal 'sich bekleiden' belongs to /l-b-š/, not clothing noun lbš selected by spelling alone",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "5 KTU lines in common with DULAT; same gloss",
+      "key": "202:1",
+      "label": "lbš",
+      "page": "202",
+      "source": "halayqa"
+    }
+  ]
+}

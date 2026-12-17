@@ -1,0 +1,74 @@
+{
+  "homonym": "I",
+  "id": "ULR-00665",
+  "language": "ugaritic",
+  "lemma": "ảdn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Herr; Vater, Patron",
+        "en": "lord, master; father, patron",
+        "he": "אדון; אב, פטרון",
+        "ru": "господин, владыка; отец, покровитель",
+        "uk": "пан, владика; батько, покровитель"
+      },
+      "id": "ULR-00665-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảdn (I)",
+      "key": "adn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "107",
+      "label": "ảdn (I)",
+      "page": "19–20",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảdn (I)",
+      "key": "1:|ʔ-d|#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảdn",
+      "note": "'father, lord' (confirming the auto-link)",
+      "sense": "ULR-00665-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "adn",
+      "note": "'Herr, Patron, Vater, Gebieter' = DULAT ảdn (I)",
+      "sense": "ULR-00665-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "3:7",
+      "label": "adn",
+      "page": "3",
+      "source": "kwu"
+    }
+  ]
+}

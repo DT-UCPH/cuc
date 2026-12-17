@@ -1,0 +1,59 @@
+{
+  "id": "ULR-04024",
+  "language": "ugaritic",
+  "lemma": "ššr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Mennige",
+        "en": "red ochre",
+        "he": "ששר",
+        "ru": "сурик",
+        "uk": "сурик"
+      },
+      "id": "ULR-04024-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ššr",
+      "key": "ššr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4171",
+      "label": "ššr",
+      "page": "834–835",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ššr",
+      "key": "2:|s1-r-s1-r| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 848, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "333:2",
+      "label": "ššr",
+      "page": "333",
+      "source": "halayqa"
+    }
+  ]
+}

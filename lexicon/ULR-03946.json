@@ -1,0 +1,66 @@
+{
+  "homonym": "I",
+  "id": "ULR-03946",
+  "language": "ugaritic",
+  "lemma": "šmtr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schneiden, Abschneiden",
+        "en": "cutting, cutting off",
+        "he": "חיתוך, כריתה",
+        "ru": "отрезание, отсечение",
+        "uk": "відрізання, відсікання"
+      },
+      "id": "ULR-03946-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šmtr (I)",
+      "key": "šmtr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4095",
+      "label": "šmtr (I)",
+      "page": "819",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šmtr (I)",
+      "key": "2:|m-t-r|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "šmtr",
+      "note": "'Abschneiden' = DULAT šmtr (I) 'cutting', not the personal name",
+      "sense": "ULR-03946-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "121:3",
+      "label": "šmtr",
+      "page": "121",
+      "source": "kwu"
+    }
+  ]
+}

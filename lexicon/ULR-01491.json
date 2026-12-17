@@ -1,0 +1,104 @@
+{
+  "id": "ULR-01491",
+  "language": "ugaritic",
+  "lemma": "hw",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "er, es",
+        "en": "he, it",
+        "he": "הוא, זה",
+        "ru": "он, оно",
+        "uk": "він, воно"
+      },
+      "id": "ULR-01491-1",
+      "pos": "pronoun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "dieser, jener",
+        "en": "this, that one",
+        "he": "זה, ההוא",
+        "ru": "этот, тот",
+        "uk": "цей, той"
+      },
+      "id": "ULR-01491-2",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hw",
+      "key": "hw",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1793",
+      "label": "hw",
+      "page": "343–344",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|h-w| (1)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "hw",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "hw",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "42:18",
+      "label": "hw",
+      "page": "42",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "3 KTU lines in common with DULAT; halayqa 145:3 fits better",
+      "key": "145:1",
+      "label": "h’/w",
+      "page": "145",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 348, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "145:3",
+      "label": "h’/w",
+      "page": "145",
+      "source": "halayqa"
+    }
+  ]
+}

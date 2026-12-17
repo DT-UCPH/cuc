@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00228",
+  "language": "ugaritic",
+  "lemma": "/n-ḥ(-y/w)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "sich wenden zu",
+        "en": "to go towards",
+        "he": "לפנות, ללכת אל",
+        "ru": "направляться",
+        "uk": "прямувати"
+      },
+      "id": "ULR-00228-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-ḥ(-y/w)/",
+      "key": "/n-ḥ(-y/w)/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3096",
+      "label": "/n-ḥ(-y/w)/",
+      "page": "620",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-ḥ(-y/w)/",
+      "key": "2:|n-ħ-w/y|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nḥw",
+      "note": "the same verb as /n-ḥ(-y/w)/; KWU 87:14 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "87:14",
+      "label": "√nḥw/y",
+      "page": "87",
+      "source": "kwu"
+    }
+  ]
+}

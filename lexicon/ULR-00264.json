@@ -1,0 +1,72 @@
+{
+  "id": "ULR-00264",
+  "language": "ugaritic",
+  "lemma": "/q-d-š/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "weihen, opfern",
+        "en": "to consecrate, offer as sacrifice",
+        "he": "לקדש, להקריב",
+        "ru": "освящать, приносить в жертву",
+        "uk": "освячувати, приносити в жертву"
+      },
+      "id": "ULR-00264-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-d-š/",
+      "key": "/q-d-š/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3468",
+      "label": "/q-d-š/",
+      "page": "685",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-d-š/",
+      "key": "1:|ḳ-d-s1| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "qdš-I",
+      "note": "CROSS-LEMMA: 'weihen, opfern' is the VERB = DULAT /q-d-š/, not any qdš noun",
+      "sense": "ULR-00264-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "99:1",
+      "label": "√qdš",
+      "page": "99",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 695, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "264:6",
+      "label": "qdš",
+      "page": "264",
+      "source": "halayqa"
+    }
+  ]
+}

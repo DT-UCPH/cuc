@@ -1,0 +1,81 @@
+{
+  "id": "ULR-00422",
+  "language": "ugaritic",
+  "lemma": "/š-ʔ-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "übrig bleiben",
+        "en": "to remain",
+        "he": "להישאר",
+        "ru": "оставаться",
+        "uk": "залишатися"
+      },
+      "id": "ULR-00422-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-ʔ-r/",
+      "key": "/š-ʔ-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3955",
+      "label": "/š-ʔ-r/",
+      "page": "786",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-ʔ-r/",
+      "key": "2:|s1-ʔ-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√šʾr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "šˀr",
+      "note": "the same verb as /š-ʔ-r/; KWU 116:4 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "116:4",
+      "label": "√šʾr",
+      "page": "116",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "317:4",
+      "label": "š’r",
+      "page": "317",
+      "source": "halayqa"
+    }
+  ]
+}

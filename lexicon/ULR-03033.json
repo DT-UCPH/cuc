@@ -1,0 +1,73 @@
+{
+  "id": "ULR-03033",
+  "language": "ugaritic",
+  "lemma": "ršʕ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Frevler",
+        "en": "wicked person",
+        "he": "רשע",
+        "ru": "нечестивец",
+        "uk": "нечестивець"
+      },
+      "id": "ULR-03033-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ršʕ",
+      "key": "ršʕ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3694",
+      "label": "ršʕ",
+      "page": "736",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ršʕ",
+      "key": "2:|r-s1-ʕ|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ršˁ-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ršˁ-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "108:3",
+      "label": "ršʿ",
+      "page": "108",
+      "source": "kwu"
+    }
+  ]
+}

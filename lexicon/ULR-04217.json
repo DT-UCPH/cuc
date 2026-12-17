@@ -1,0 +1,83 @@
+{
+  "homonym": "I",
+  "id": "ULR-04217",
+  "language": "ugaritic",
+  "lemma": "ʕr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Stadt",
+        "en": "city, town",
+        "he": "עיר",
+        "ru": "город",
+        "uk": "місто"
+      },
+      "id": "ULR-04217-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕr (I)",
+      "key": "ʕr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1013",
+      "label": "ʕr (I)",
+      "page": "175",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕr (I)",
+      "key": "1:|ʕ-y-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ʿr",
+      "note": "'city' (confirming the auto-link)",
+      "sense": "ULR-04217-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁr-I",
+      "note": "'Stadt, Wohnort' = city",
+      "sense": "ULR-04217-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "19:7",
+      "label": "ʿr₁",
+      "page": "19",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 178, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "99:1",
+      "label": "(y)r",
+      "page": "99",
+      "source": "halayqa"
+    }
+  ]
+}

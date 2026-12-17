@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00100",
+  "language": "ugaritic",
+  "lemma": "/g-l-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "sich begeben, gehen",
+        "en": "to set off, go",
+        "he": "לצאת, ללכת",
+        "ru": "отправляться, идти",
+        "uk": "вирушати, йти"
+      },
+      "id": "ULR-00100-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /g-l-y/",
+      "key": "/g-l-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1558",
+      "label": "/g-l-y/",
+      "page": "296",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "gly",
+      "note": "the same verb as /g-l-y/; KWU 35:1 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "35:1",
+      "label": "√gly/w",
+      "page": "35",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 299, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "137:1",
+      "label": "gly/h",
+      "page": "137",
+      "source": "halayqa"
+    }
+  ]
+}

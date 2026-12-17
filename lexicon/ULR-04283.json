@@ -1,0 +1,62 @@
+{
+  "id": "ULR-04283",
+  "language": "ugaritic",
+  "lemma": "ʕṭ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Raubvogel",
+        "en": "bird of prey",
+        "he": "עיט",
+        "ru": "хищная птица",
+        "uk": "хижий птах"
+      },
+      "id": "ULR-04283-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕṭ",
+      "key": "ʕṭ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1078",
+      "label": "ʕṭ",
+      "page": "189",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-ṭ|#2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 192, the page of the DULAT article; 2 KTU lines in common with DULAT",
+      "key": "99:2",
+      "label": "ʿ(y)ṭ",
+      "page": "99",
+      "source": "halayqa"
+    }
+  ]
+}

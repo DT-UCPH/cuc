@@ -1,0 +1,82 @@
+{
+  "homonym": "II",
+  "id": "ULR-02312",
+  "language": "ugaritic",
+  "lemma": "mt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Tod",
+        "en": "death",
+        "he": "מוות",
+        "ru": "смерть",
+        "uk": "смерть"
+      },
+      "id": "ULR-02312-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mt (II)",
+      "key": "mt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2940",
+      "label": "mt (II)",
+      "page": "589–590",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mt (II)",
+      "key": "2:|m-w-t|#6",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "review",
+      "key": "mt-I",
+      "note": "Tod = death.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mt-II",
+      "note": "'death, plague' = the noun sense",
+      "sense": "ULR-02312-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "81:10",
+      "label": "mt₁",
+      "page": "81",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "226:3",
+      "label": "m(W)t",
+      "page": "226",
+      "source": "halayqa"
+    }
+  ]
+}

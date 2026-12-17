@@ -1,0 +1,91 @@
+{
+  "id": "ULR-03180",
+  "language": "ugaritic",
+  "lemma": "tả/ủnt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Seufzen, Gespräch",
+        "en": "sighing, conversation",
+        "he": "אנחה, שיחה",
+        "ru": "стенание, беседа",
+        "uk": "стогін, бесіда"
+      },
+      "id": "ULR-03180-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tả/ủnt",
+      "key": "ta/unt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4197",
+      "label": "tả/ủnt",
+      "page": "842",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tả/ủnt",
+      "key": "1:|(ʔ-)n-H|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "tant",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "tunt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "125:1",
+      "label": "tant",
+      "page": "125",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "the only lexeme spelled so; kwu 125:1 fits better",
+      "key": "125:5",
+      "label": "tunt",
+      "page": "125",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 855, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "57:1",
+      "label": "t(a/’u)nt / t’n(yy)h",
+      "page": "57",
+      "source": "halayqa"
+    }
+  ]
+}

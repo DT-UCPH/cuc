@@ -1,0 +1,102 @@
+{
+  "id": "ULR-01009",
+  "language": "ugaritic",
+  "lemma": "b",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "in, innerhalb, unter; bei, auf; durch, mit; aus",
+        "en": "in, within, among; at, on; by, through, with; from",
+        "he": "ב־, בתוך, בין; אצל, על; באמצעות, דרך, עם; מן",
+        "ru": "в, внутри, среди; у, на; посредством, через, с; из",
+        "uk": "у, всередині, серед; при, на; за допомогою, через, з; із"
+      },
+      "id": "ULR-01009-1",
+      "pos": "preposition"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states b",
+      "key": "b",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1111",
+      "label": "b",
+      "page": "196–200",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states b",
+      "key": "1:|b|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "b",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "b",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "bm",
+      "note": "DULAT bm is only a cross-reference to preposition b, and Wiktionary likewise calls it an alternative form",
+      "sense": "ULR-01009-1",
+      "source": "cuc-lexicon"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "bm",
+      "note": "'in, bei; siehe Präp. b' is an alternative form of preposition b",
+      "sense": "ULR-01009-1",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1207",
+      "label": "b",
+      "page": "221",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "22:8",
+      "label": "b",
+      "page": "22",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 201, the page of the DULAT article; 38 KTU lines in common with DULAT; same gloss",
+      "key": "101:1",
+      "label": "b",
+      "page": "101",
+      "source": "halayqa"
+    }
+  ]
+}

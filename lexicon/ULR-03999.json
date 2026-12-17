@@ -1,0 +1,75 @@
+{
+  "homonym": "I",
+  "id": "ULR-03999",
+  "language": "ugaritic",
+  "lemma": "šrš",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Wurzel, Spross; Nachkomme",
+        "en": "root, shoot; offspring",
+        "he": "שורש, נצר; צאצא",
+        "ru": "корень, побег; потомок",
+        "uk": "корінь, пагін; нащадок"
+      },
+      "id": "ULR-03999-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šrš (I)",
+      "key": "šrš (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4156",
+      "label": "šrš (I)",
+      "page": "832",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šrš (I)",
+      "key": "2:|s2-r-s1|#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šrš",
+      "note": "'Wurzel, Nachkomme' = DULAT šrš (I) 'root, offspring'",
+      "sense": "ULR-03999-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "123:11",
+      "label": "šrš",
+      "page": "123",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 845, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "332:3",
+      "label": "ŠTŠ",
+      "page": "332",
+      "source": "halayqa"
+    }
+  ]
+}

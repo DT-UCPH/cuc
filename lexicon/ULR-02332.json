@@ -1,0 +1,75 @@
+{
+  "id": "ULR-02332",
+  "language": "ugaritic",
+  "lemma": "mtḥ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Länge, Spanne",
+        "en": "length, span",
+        "he": "מותח, אורך",
+        "ru": "длина, пядь",
+        "uk": "довжина, п'ядь"
+      },
+      "id": "ULR-02332-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mtḥ",
+      "key": "mtḥ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2946",
+      "label": "mtḥ",
+      "page": "591–592",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-t-ħ|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mtḥ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "81:16",
+      "label": "mtḥ",
+      "page": "81",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 599, the page of the DULAT article; same gloss",
+      "key": "224:4",
+      "label": "mtḥ(h)",
+      "page": "224",
+      "source": "halayqa"
+    }
+  ]
+}

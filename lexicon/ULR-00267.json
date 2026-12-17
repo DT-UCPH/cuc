@@ -1,0 +1,71 @@
+{
+  "id": "ULR-00267",
+  "language": "ugaritic",
+  "lemma": "/q-m-ṣ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sich krümmen, beugen, niedersinken",
+        "en": "to curl up, bend, sink down",
+        "he": "להתכווץ, לכוף, לצנוח",
+        "ru": "сжиматься, сгибаться, оседать",
+        "uk": "стискатися, згинатися, осідати"
+      },
+      "id": "ULR-00267-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-m-ṣ/",
+      "key": "/q-m-ṣ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3499",
+      "label": "/q-m-ṣ/",
+      "page": "693",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-m-ṣ/",
+      "key": "1:|G-L-ṣ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "qmṣ",
+      "note": "CROSS-LEMMA: 'to curl up' is the VERB = DULAT /q-m-ṣ/, not either qmṣ noun",
+      "sense": "ULR-00267-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "qmṣ-I",
+      "note": "CROSS-LEMMA: 'niedersinken' is the same root /q-m-ṣ/",
+      "sense": "ULR-00267-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "100:3",
+      "label": "√qmṣ",
+      "page": "100",
+      "source": "kwu"
+    }
+  ]
+}

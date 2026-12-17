@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00268",
+  "language": "ugaritic",
+  "lemma": "/q-m/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "aufstehen",
+        "en": "to stand up, rise",
+        "he": "לקום",
+        "ru": "вставать",
+        "uk": "вставати"
+      },
+      "id": "ULR-00268-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-m/",
+      "key": "/q-m/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3492",
+      "label": "/q-m/",
+      "page": "692",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-m/",
+      "key": "1:|ḳ-w-m|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "qwm",
+      "note": "the same verb as /q-m/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "√qwm",
+      "note": "the same verb as /q-m/, with the root written differently",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "103:2",
+      "label": "√qwm",
+      "page": "103",
+      "source": "kwu"
+    }
+  ]
+}

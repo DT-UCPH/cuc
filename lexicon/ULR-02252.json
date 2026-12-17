@@ -1,0 +1,56 @@
+{
+  "homonym": "V",
+  "id": "ULR-02252",
+  "language": "ugaritic",
+  "lemma": "mr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Sohn",
+        "en": "son",
+        "he": "בן",
+        "ru": "сын",
+        "uk": "син"
+      },
+      "id": "ULR-02252-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mr (V)",
+      "key": "mr (V)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2808",
+      "label": "mr (V)",
+      "page": "562",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mr (V)",
+      "key": "2:|m-r-ʔ| (1)#4",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "mr-IV",
+      "note": "Sohn = son.",
+      "source": "lupt"
+    }
+  ]
+}

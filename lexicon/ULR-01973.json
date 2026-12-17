@@ -1,0 +1,83 @@
+{
+  "homonym": "II",
+  "id": "ULR-01973",
+  "language": "ugaritic",
+  "lemma": "kṯr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kraft, gute Gesundheit",
+        "en": "vigour, good health",
+        "he": "מרץ, בריאות טובה",
+        "ru": "бодрость, здоровье",
+        "uk": "бадьорість, здоров'я"
+      },
+      "id": "ULR-01973-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kṯr (II)",
+      "key": "kṯr (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2424",
+      "label": "kṯr (II)",
+      "page": "467",
+      "source": "dulat"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 3.00",
+      "key": "1:|k-θ-r|#5",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "kṯr-I",
+      "note": "/kuṯru/ 'vigor, good health' (confirming the auto-link)",
+      "sense": "ULR-01973-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "kṯr",
+      "note": "'guter Zustand, Gesundheit, Erfolg' = DULAT kṯr (II)",
+      "sense": "ULR-01973-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "61:9",
+      "label": "kṯr",
+      "page": "61",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 471, the page of the DULAT article; same gloss",
+      "key": "194:5",
+      "label": "kṯšr",
+      "page": "194",
+      "source": "halayqa"
+    }
+  ]
+}

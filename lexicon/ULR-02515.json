@@ -1,0 +1,66 @@
+{
+  "id": "ULR-02515",
+  "language": "ugaritic",
+  "lemma": "ngr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Herold",
+        "en": "herald",
+        "he": "כרוז",
+        "ru": "глашатай",
+        "uk": "глашатай"
+      },
+      "id": "ULR-02515-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ngr",
+      "key": "ngr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3068",
+      "label": "ngr",
+      "page": "614–615",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-g-r|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ngr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "86:10",
+      "label": "ngr",
+      "page": "86",
+      "source": "kwu"
+    }
+  ]
+}

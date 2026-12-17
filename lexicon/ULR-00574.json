@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00574",
+  "language": "ugaritic",
+  "lemma": "/ṯ-k-p/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, LUPT, GlOS",
+      "gloss": {
+        "de": "zurückstoßen",
+        "en": "to push back",
+        "he": "להדוף",
+        "ru": "отталкивать",
+        "uk": "відштовхувати"
+      },
+      "id": "ULR-00574-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-k-p/",
+      "key": "/ṯ-k-p/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4512",
+      "label": "/ṯ-k-p/",
+      "page": "891",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-k-p/",
+      "key": "2:|θ-k-p|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯkp",
+      "note": "the LUPT root ṯkp is the root /ṯ-k-p/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "133:2",
+      "label": "√ṯkp",
+      "page": "133",
+      "source": "kwu"
+    }
+  ]
+}

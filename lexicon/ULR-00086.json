@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00086",
+  "language": "ugaritic",
+  "lemma": "/d-m/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "still sein, schweigen",
+        "en": "to be still, silent",
+        "he": "לדום",
+        "ru": "замирать, молчать",
+        "uk": "завмирати, мовчати"
+      },
+      "id": "ULR-00086-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /d-m/",
+      "key": "/d-m/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1396",
+      "label": "/d-m/",
+      "page": "269–270",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /d-m/",
+      "key": "1:|d-m(-m)| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "dmm-I",
+      "note": "the same verb as /d-m/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "dmm-II",
+      "note": "the same verb as /d-m/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 272, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "126:4",
+      "label": "d(w)m",
+      "page": "126",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ULR-02225",
+  "language": "ugaritic",
+  "lemma": "mnủ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: meaning unknown; proposal by Hebrew cognate",
+      "gloss": {
+        "de": "Anteile",
+        "en": "portions",
+        "he": "מנות",
+        "ru": "доли, порции",
+        "uk": "частки, порції"
+      },
+      "id": "ULR-02225-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mnủ",
+      "key": "mnu",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2766",
+      "label": "mnủ",
+      "page": "554",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "220:2",
+      "label": "mn’(u) / mnh",
+      "page": "220",
+      "source": "halayqa"
+    }
+  ]
+}

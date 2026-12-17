@@ -1,0 +1,75 @@
+{
+  "id": "ULR-02242",
+  "language": "ugaritic",
+  "lemma": "mqdšt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Heiligtum",
+        "en": "sanctuary",
+        "he": "מקדש",
+        "ru": "святилище",
+        "uk": "святилище"
+      },
+      "id": "ULR-02242-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mqdšt",
+      "key": "mqdšt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2797",
+      "label": "mqdšt",
+      "page": "560",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mqdšt",
+      "key": "1:|ḳ-d-s1| (1)#13",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mqdšt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "76:3",
+      "label": "mqdšt",
+      "page": "76",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 568, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "266:2",
+      "label": "mqdš(t)",
+      "page": "266",
+      "source": "halayqa"
+    }
+  ]
+}

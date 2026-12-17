@@ -1,0 +1,105 @@
+{
+  "homonym": "I",
+  "id": "ULR-00154",
+  "language": "ugaritic",
+  "lemma": "/l-ḥ-m/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "essen",
+        "en": "to eat",
+        "he": "לאכול",
+        "ru": "есть",
+        "uk": "їсти"
+      },
+      "id": "ULR-00154-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "füttern",
+        "en": "to feed",
+        "he": "להאכיל",
+        "ru": "кормить",
+        "uk": "годувати"
+      },
+      "id": "ULR-00154-2",
+      "pos": "root",
+      "stem": "D"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "zu essen geben, essen lassen; mästen",
+        "en": "to give food, cause to eat; to fatten",
+        "he": "לתת אוכל, לגרום לאכול; לפטם",
+        "ru": "давать еду, заставлять есть; откармливать",
+        "uk": "давати їжу, спонукати їсти; відгодовувати"
+      },
+      "id": "ULR-00154-3",
+      "pos": "root",
+      "stem": "Š"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /l-ḥ-m/ (I)",
+      "key": "/l-ḥ-m/ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2489",
+      "label": "/l-ḥ-m/ (I)",
+      "page": "491–492",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /l-ḥ-m/ (I)",
+      "key": "2:|l-ħ-m| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "√lḥm",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "lḥm-I",
+      "note": "the verbal 'essen ... zu essen geben' entry belongs to the eating/feeding root /l-ḥ-m/ (I), not the noun lḥm selected by spelling alone",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "64:8",
+      "label": "√lḥm₁",
+      "page": "64",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "9 KTU lines in common with DULAT; same gloss",
+      "key": "203:2",
+      "label": "(lḥm",
+      "page": "203",
+      "source": "halayqa"
+    }
+  ]
+}

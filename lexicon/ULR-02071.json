@@ -1,0 +1,66 @@
+{
+  "homonym": "I",
+  "id": "ULR-02071",
+  "language": "ugaritic",
+  "lemma": "mảdt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "große Menge, Menschenmasse",
+        "en": "great quantity, many people, crowd",
+        "he": "כמות גדולה, המון אנשים, קהל",
+        "ru": "большое количество, множество людей, толпа",
+        "uk": "велика кількість, безліч людей, натовп"
+      },
+      "id": "ULR-02071-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mảdt (I)",
+      "key": "madt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2555",
+      "label": "mảdt (I)",
+      "page": "507",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mảdt (I)",
+      "key": "2:|m-ʔ-d|#5",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "madt",
+      "note": "'(Pl.) Menge(n)/Masse (an Menschen)' = DULAT mảdt (I) 'great quantity, crowd', not the personal name",
+      "sense": "ULR-02071-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "67:4",
+      "label": "madt",
+      "page": "67",
+      "source": "kwu"
+    }
+  ]
+}

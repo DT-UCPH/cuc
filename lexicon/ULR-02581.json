@@ -1,0 +1,75 @@
+{
+  "homonym": "I",
+  "id": "ULR-02581",
+  "language": "ugaritic",
+  "lemma": "nrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Leuchte, Lampe",
+        "en": "lantern, lamp",
+        "he": "נר, מנורה",
+        "ru": "светильник, лампада",
+        "uk": "світильник, лампада"
+      },
+      "id": "ULR-02581-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nrt (I)",
+      "key": "nrt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3171",
+      "label": "nrt (I)",
+      "page": "634",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "2:|n-w-r|#11",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "nrt-I",
+      "note": "'Lampe, (Himmels-)Leuchte' = DULAT nrt (I) 'lantern, lamp'",
+      "sense": "ULR-02581-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "90:5",
+      "label": "nrt₁",
+      "page": "90",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 643, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "248:3",
+      "label": "n(y)rt",
+      "page": "248",
+      "source": "halayqa"
+    }
+  ]
+}

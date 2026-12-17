@@ -1,0 +1,74 @@
+{
+  "id": "ULR-02304",
+  "language": "ugaritic",
+  "lemma": "msk",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Mischung, Würzzusatz; Mischwein, Mischgetränk, Met",
+        "en": "mixture, spice additive; mixed wine, mixed drink, mead",
+        "he": "תערובת, תוספת תבלינים; יין ממוסך, משקה מעורב, תמד",
+        "ru": "смесь, пряная добавка; смешанное вино, смешанный напиток, медовуха",
+        "uk": "суміш, пряна домішка; змішане вино, змішаний напій, медовуха"
+      },
+      "id": "ULR-02304-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states msk",
+      "key": "msk",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2867",
+      "label": "msk",
+      "page": "575",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-s-k|#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "msk-II",
+      "note": "'Würzzusatz (für Wein), Mischung' = the noun msk 'mixture, mixed wine'",
+      "sense": "ULR-02304-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "79:2",
+      "label": "msk",
+      "page": "79",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 582, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "222:4",
+      "label": "mSK",
+      "page": "222",
+      "source": "halayqa"
+    }
+  ]
+}

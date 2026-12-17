@@ -1,0 +1,92 @@
+{
+  "homonym": "I",
+  "id": "ULR-03964",
+  "language": "ugaritic",
+  "lemma": "šnt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Jahr",
+        "en": "year",
+        "he": "שנה",
+        "ru": "год",
+        "uk": "рік"
+      },
+      "id": "ULR-03964-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šnt (I)",
+      "key": "šnt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4111",
+      "label": "šnt (I)",
+      "page": "821–822",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šnt (I)",
+      "key": "2:|s1-n| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šnt-I",
+      "note": "/šan(a)tu/ 'year' (confirming the auto-link)",
+      "sense": "ULR-03964-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šnt-I",
+      "note": "'Jahr' = year",
+      "sense": "ULR-03964-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "121:11",
+      "label": "šnt₁",
+      "page": "121",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; kwu 121:11 fits better",
+      "key": "121:13",
+      "label": "šnt₃",
+      "page": "121",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT; same gloss",
+      "key": "329:2",
+      "label": "šnt/h",
+      "page": "329",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "ULR-04529",
+  "language": "ugaritic",
+  "lemma": "ḫm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Zelt",
+        "en": "tent, pavilion",
+        "he": "אוהל",
+        "ru": "шатёр",
+        "uk": "намет"
+      },
+      "id": "ULR-04529-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫm",
+      "key": "ḫm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2048",
+      "label": "ḫm",
+      "page": "389–390",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫm",
+      "key": "1:|x-y-m|#1",
+      "source": "glos"
+    }
+  ]
+}

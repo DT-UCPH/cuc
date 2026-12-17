@@ -1,0 +1,57 @@
+{
+  "id": "ULR-02993",
+  "language": "ugaritic",
+  "lemma": "rks",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Band, Gürtel",
+        "en": "band, belt",
+        "he": "רכס, חגורה",
+        "ru": "пояс, перевязь",
+        "uk": "пояс, перев'язь"
+      },
+      "id": "ULR-02993-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rks",
+      "key": "rks",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3653",
+      "label": "rks",
+      "page": "729",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|r-k-S|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "rks",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ULR-05010",
+  "language": "ugaritic",
+  "lemma": "bnm",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT",
+      "gloss": {
+        "de": "genau zu diesem Zeitpunkt",
+        "en": "at that very moment",
+        "he": "באותו רגע",
+        "ru": "именно в этот момент",
+        "uk": "саме в цю мить"
+      },
+      "id": "ULR-05010-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "bnm",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "25:6",
+      "label": "bnm",
+      "page": "25",
+      "source": "kwu"
+    }
+  ]
+}

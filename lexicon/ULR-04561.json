@@ -1,0 +1,66 @@
+{
+  "id": "ULR-04561",
+  "language": "ugaritic",
+  "lemma": "ḫptr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kochtopf",
+        "en": "cooking pot",
+        "he": "סיר",
+        "ru": "котёл",
+        "uk": "казан"
+      },
+      "id": "ULR-04561-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫptr",
+      "key": "ḫptr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2087",
+      "label": "ḫptr",
+      "page": "396",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫptr",
+      "key": "1:|x-B-r-| (2)#8",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫptr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "52:1",
+      "label": "ḫptr",
+      "page": "52",
+      "source": "kwu"
+    }
+  ]
+}

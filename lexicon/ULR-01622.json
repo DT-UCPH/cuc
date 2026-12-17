@@ -1,0 +1,83 @@
+{
+  "homonym": "I",
+  "id": "ULR-01622",
+  "language": "ugaritic",
+  "lemma": "ỉmr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Lamm, Schaf",
+        "en": "lamb, sheep",
+        "he": "טלה, כבש",
+        "ru": "ягнёнок, овца",
+        "uk": "ягня, вівця"
+      },
+      "id": "ULR-01622-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉmr (I)",
+      "key": "imr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "414",
+      "label": "ỉmr (I)",
+      "page": "70",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉmr (I)",
+      "key": "1:|ʔ-m-r| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ỉmr",
+      "note": "'sheep' = DULAT ỉmr (I) 'lamb'",
+      "sense": "ULR-01622-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "imr",
+      "note": "'Lamm' = lamb",
+      "sense": "ULR-01622-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "10:8",
+      "label": "imr",
+      "page": "10",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 72, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "52:2",
+      "label": "ʾ(i)mr",
+      "page": "52",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "ULR-02052",
+  "language": "ugaritic",
+  "lemma": "lḥm",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Getreide; Brot, Speise",
+        "en": "grain; bread, food",
+        "he": "דגן; לחם, מזון",
+        "ru": "зерно; хлеб, пища",
+        "uk": "зерно; хліб, їжа"
+      },
+      "id": "ULR-02052-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lḥm",
+      "key": "lḥm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2491",
+      "label": "lḥm",
+      "page": "492–493",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lḥm",
+      "key": "2:|l-ħ-m| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "lḥm-II",
+      "note": "'Brot, Speise' is the grain/bread/food noun lḥm",
+      "sense": "ULR-02052-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "64:10",
+      "label": "lḥm",
+      "page": "64",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 496, the page of the DULAT article; 7 KTU lines in common with DULAT; same gloss",
+      "key": "203:3",
+      "label": "lḥm",
+      "page": "203",
+      "source": "halayqa"
+    }
+  ]
+}

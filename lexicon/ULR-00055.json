@@ -1,0 +1,102 @@
+{
+  "id": "ULR-00055",
+  "language": "ugaritic",
+  "lemma": "/b-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "verstehen",
+        "en": "to understand",
+        "he": "להבין",
+        "ru": "понимать",
+        "uk": "розуміти"
+      },
+      "id": "ULR-00055-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "aufmerksam betrachten, prüfen, erkennen",
+        "en": "to observe intently, scrutinize, recognize",
+        "he": "להתבונן היטב, לבחון, לזהות",
+        "ru": "внимательно наблюдать, исследовать, узнавать",
+        "uk": "уважно спостерігати, досліджувати, упізнавати"
+      },
+      "id": "ULR-00055-2",
+      "pos": "root",
+      "stem": "Lt"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-n/",
+      "key": "/b-n/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1210",
+      "label": "/b-n/",
+      "page": "222",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-n/",
+      "key": "1:|b-y-n| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "√byn-I",
+      "note": "the same verb as /b-n/, with the root written differently",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "√byn-II",
+      "note": "the same verb as /b-n/, with the root written differently",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "bn-III",
+      "note": "the same verb as /b-n/; Halayqa 117:2 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "28:1",
+      "label": "√byn",
+      "page": "28",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "5 KTU lines in common with DULAT; same gloss",
+      "key": "117:2",
+      "label": "b(y)n",
+      "page": "117",
+      "source": "halayqa"
+    }
+  ]
+}

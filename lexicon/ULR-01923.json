@@ -1,0 +1,52 @@
+{
+  "id": "ULR-01923",
+  "language": "ugaritic",
+  "lemma": "ktm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: meaning unknown; proposal by Hebrew cognate",
+      "gloss": {
+        "de": "Gold",
+        "en": "gold",
+        "he": "כתם, זהב",
+        "ru": "золото",
+        "uk": "золото"
+      },
+      "id": "ULR-01923-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ktm",
+      "key": "ktm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2403",
+      "label": "ktm",
+      "page": "464",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "194:1",
+      "label": "ktṯ",
+      "page": "194",
+      "source": "halayqa"
+    }
+  ]
+}

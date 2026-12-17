@@ -1,0 +1,54 @@
+{
+  "homonym": "II",
+  "id": "ULR-br780e",
+  "language": "ugaritic",
+  "lemma": "bʕl",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Baʕlu, der Wettergott",
+        "en": "Baʕlu, the storm god",
+        "he": "בעל, אל הסערה",
+        "ru": "Баалу, бог грозы",
+        "uk": "Баалу, бог грози"
+      },
+      "id": "ULR-br780e-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bʕl (II)",
+      "key": "bʕl (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1126",
+      "label": "bʕl (II)",
+      "page": "203–206",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bʕl (II)",
+      "key": "1:|b-ʕ-l| (2)#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bˁl-IV",
+      "note": "'Gott Baˁlu' = the deity sense of DULAT bʕl (II), whose pos is 'n. m., DN'",
+      "sense": "ULR-br780e-1",
+      "source": "lupt"
+    }
+  ]
+}

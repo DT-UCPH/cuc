@@ -1,0 +1,47 @@
+{
+  "id": "ULR-02035",
+  "language": "ugaritic",
+  "lemma": "lt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: meaning unknown; two proposals by Akkadian cognates",
+      "gloss": {
+        "de": "Kuh; Gefäß",
+        "en": "cow; vessel",
+        "he": "פרה; כלי",
+        "ru": "корова; сосуд",
+        "uk": "корова; посудина"
+      },
+      "id": "ULR-02035-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lt",
+      "key": "lt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2529",
+      "label": "lt",
+      "page": "501",
+      "source": "dulat"
+    }
+  ],
+  "uncertain": [
+    "pos"
+  ]
+}

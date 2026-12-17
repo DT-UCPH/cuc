@@ -1,0 +1,62 @@
+{
+  "id": "ULR-03970",
+  "language": "ugaritic",
+  "lemma": "špr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Horn",
+        "en": "horn",
+        "he": "שופר",
+        "ru": "рог",
+        "uk": "ріг"
+      },
+      "id": "ULR-03970-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states špr",
+      "key": "špr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4119",
+      "label": "špr",
+      "page": "824",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states špr",
+      "key": "2:|s1-p(-p)-r|#2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 836, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "330:4",
+      "label": "špr",
+      "page": "330",
+      "source": "halayqa"
+    }
+  ]
+}

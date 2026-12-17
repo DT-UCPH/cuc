@@ -1,0 +1,71 @@
+{
+  "homonym": "I",
+  "id": "ULR-01162",
+  "language": "ugaritic",
+  "lemma": "bʕl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Arbeiter; Handwerker, Hersteller",
+        "en": "labourer; craftsman, maker",
+        "he": "פועל; אומן, יוצר",
+        "ru": "работник; ремесленник",
+        "uk": "робітник; ремісник"
+      },
+      "id": "ULR-01162-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bʕl (I)",
+      "key": "bʕl (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1125",
+      "label": "bʕl (I)",
+      "page": "203",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bʕl (I)",
+      "key": "2:|p-ʕ-l|#4",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "bˁl-III",
+      "note": "Arbeiter = labourer.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "22:13",
+      "label": "bʿl₂",
+      "page": "22",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "8 KTU lines in common with DULAT; same gloss",
+      "key": "251:1",
+      "label": "p/bʿl₁",
+      "page": "251",
+      "source": "halayqa"
+    }
+  ]
+}

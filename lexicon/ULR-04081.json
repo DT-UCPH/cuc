@@ -1,0 +1,50 @@
+{
+  "id": "ULR-04081",
+  "language": "ugaritic",
+  "lemma": "ʕbk",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "eine Pflanze (Binse)",
+        "en": "a plant (rush)",
+        "he": "צמח (סוף)",
+        "ru": "растение (ситник)",
+        "uk": "рослина (ситник)"
+      },
+      "id": "ULR-04081-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕbk",
+      "key": "ʕbk",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "846",
+      "label": "ʕbk",
+      "page": "141",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-b-k|#1",
+      "source": "glos"
+    }
+  ]
+}

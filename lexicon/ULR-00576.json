@@ -1,0 +1,105 @@
+{
+  "id": "ULR-00576",
+  "language": "ugaritic",
+  "lemma": "/ṯ-k-ḥ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "brennen, entflammen; sexuell entflammt, erregt sein",
+        "en": "to burn, inflame; to become sexually inflamed, excited",
+        "he": "לבעור, להלהיט; להתלהט, להתרגש",
+        "ru": "гореть, воспламенять; возбуждаться",
+        "uk": "горіти, запалювати; збуджуватися"
+      },
+      "id": "ULR-00576-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sich vergessen (alternative Deutung)",
+        "en": "to forget oneself (alternate interpretation)",
+        "he": "לשכוח את עצמו (פירוש חלופי)",
+        "ru": "забываться (альтернативное толкование)",
+        "uk": "забуватися (альтернативне тлумачення)"
+      },
+      "id": "ULR-00576-2",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-k-ḥ/",
+      "key": "/ṯ-k-ḥ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4504",
+      "label": "/ṯ-k-ḥ/",
+      "page": "889–890",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|θ-k-ħ|#1",
+      "note": "'to forget oneself' is an explicitly recorded alternate interpretation of DULAT /ṯ-k-ḥ/, otherwise 'burn, become inflamed/excited'",
+      "sense": "ULR-00576-2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯkḥ-I",
+      "note": "the same verb as /ṯ-k-ḥ/; KWU 132:13 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯkḥ-II",
+      "note": "the same verb as /ṯ-k-ḥ/; KWU 132:13 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "132:13",
+      "label": "√ṯkḥ₁",
+      "page": "132",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "132:14",
+      "label": "√ṯkḥ₂",
+      "page": "132",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 902, the page of the DULAT article; 2 KTU lines in common with DULAT",
+      "key": "345:3",
+      "label": "ṯ/škḥ",
+      "page": "345",
+      "source": "halayqa"
+    }
+  ]
+}

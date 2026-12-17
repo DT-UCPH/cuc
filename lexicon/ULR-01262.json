@@ -1,0 +1,66 @@
+{
+  "homonym": "II",
+  "id": "ULR-01262",
+  "language": "ugaritic",
+  "lemma": "dn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gefäß, Bottich",
+        "en": "vessel, vat",
+        "he": "כלי, גיגית",
+        "ru": "сосуд, чан",
+        "uk": "посудина, чан"
+      },
+      "id": "ULR-01262-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dn (II)",
+      "key": "dn (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1416",
+      "label": "dn (II)",
+      "page": "273",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dn (II)",
+      "key": "1:|d-n-n| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dn-II",
+      "note": "'Gefäß' = DULAT dn (II) 'vessel'",
+      "sense": "ULR-01262-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "31:1",
+      "label": "dn₂",
+      "page": "31",
+      "source": "kwu"
+    }
+  ]
+}

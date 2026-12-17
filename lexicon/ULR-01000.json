@@ -1,0 +1,59 @@
+{
+  "homonym": "I",
+  "id": "ULR-01000",
+  "language": "ugaritic",
+  "lemma": "ảṯry",
+  "pos": "gentilic",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Assyrer",
+        "en": "Assyrian, man from Assyria",
+        "he": "אשורי, איש אשור",
+        "ru": "ассириец, житель Ассирии",
+        "uk": "ассирієць, мешканець Ассирії"
+      },
+      "id": "ULR-01000-1",
+      "pos": "gentilic"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảṯry (I)",
+      "key": "aṯry (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "730",
+      "label": "ảṯry (I)",
+      "page": "125",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "aṯry",
+      "note": "'Assyrer' = DULAT ảṯry (I), the Assyrian gentilic, not the personal name",
+      "sense": "ULR-01000-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "8:5",
+      "label": "aṯry*",
+      "page": "8",
+      "source": "kwu"
+    }
+  ]
+}

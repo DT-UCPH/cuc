@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00453",
+  "language": "ugaritic",
+  "lemma": "/ʕ-b-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "arbeiten, bebauen; dienen",
+        "en": "to work, cultivate; to serve",
+        "he": "לעבוד, לעבד; לשרת",
+        "ru": "работать, возделывать; служить",
+        "uk": "працювати, обробляти; служити"
+      },
+      "id": "ULR-00453-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-b-d/",
+      "key": "/ʕ-b-d/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "811",
+      "label": "/ʕ-b-d/",
+      "page": "136",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁbd-I",
+      "note": "CORRECTION of an auto-link: this is the VERB 'bedienen, arbeiten' = DULAT /ʕ-b-d/ p.136, not the noun ʕbd (I)",
+      "sense": "ULR-00453-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "15:2",
+      "label": "√ʿbd",
+      "page": "15",
+      "source": "kwu"
+    }
+  ]
+}

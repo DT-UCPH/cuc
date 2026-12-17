@@ -1,0 +1,50 @@
+{
+  "id": "ULR-03861",
+  "language": "ugaritic",
+  "lemma": "šbny",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, reviewed CUC",
+      "gloss": {
+        "de": "Šubaniter",
+        "en": "Shubanite",
+        "he": "שובני",
+        "ru": "шубанец",
+        "uk": "шубанець"
+      },
+      "id": "ULR-03861-1",
+      "pos": "ethnonym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šbny",
+      "key": "šbny",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3985",
+      "label": "šbny",
+      "page": "794",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "šbny",
+      "source": "huehnergard"
+    }
+  ],
+  "variants": [
+    "ULR-03860"
+  ]
+}

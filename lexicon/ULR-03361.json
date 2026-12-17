@@ -1,0 +1,50 @@
+{
+  "id": "ULR-03361",
+  "language": "ugaritic",
+  "lemma": "tšlm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Zahlung",
+        "en": "payment",
+        "he": "תשלום",
+        "ru": "уплата",
+        "uk": "сплата"
+      },
+      "id": "ULR-03361-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tšlm",
+      "key": "tšlm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4384",
+      "label": "tšlm",
+      "page": "869",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tšlm",
+      "key": "2:|s1-l-m|#19",
+      "source": "glos"
+    }
+  ]
+}

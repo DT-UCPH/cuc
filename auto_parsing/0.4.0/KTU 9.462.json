@@ -1,21 +1,21 @@
 {"schemaVersion": 1, "tablet": "KTU 9.462", "tfVersion": "0.4.0", "lines": [
  {"line": "KTU 9.462 1", "words": [
   {"tokenId": 189988, "surface": "l", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "l(I)", "dulat": "l (I)", "pos": "prep.", "gloss": "to", "comment": ""},
-   {"analysis": "l(II)", "dulat": "l (II)", "pos": "adv.", "gloss": "no", "comment": ""},
-   {"analysis": "l(III)", "dulat": "l (III)", "pos": "functor", "gloss": "certainly", "comment": ""}
+   {"analysis": "l(I)", "dulat": "l (I)", "pos": "prep.", "gloss": "to", "comment": "", "lexemes": [{"id": "ULR-01983"}]},
+   {"analysis": "l(II)", "dulat": "l (II)", "pos": "adv.", "gloss": "no", "comment": "", "lexemes": [{"id": "ULR-01984"}]},
+   {"analysis": "l(III)", "dulat": "l (III)", "pos": "functor", "gloss": "certainly", "comment": "", "lexemes": [{"id": "ULR-01985"}]}
   ]},
   {"tokenId": 189989, "surface": "ˤšr", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "ˤšr(I)", "dulat": "ʕšr (I)", "pos": "num.", "gloss": "ten", "comment": ""},
-   {"analysis": "ˤšr[:d", "dulat": "/ʕ-š-r/", "pos": "vb D suffc. 3 m. sg.", "gloss": "to invite", "comment": ""},
-   {"analysis": "ˤšr[:d:w", "dulat": "/ʕ-š-r/", "pos": "vb D suffc. 3 m. pl.", "gloss": "to invite", "comment": ""},
-   {"analysis": "ˤšr[:d:pass", "dulat": "/ʕ-š-r/", "pos": "vb Dpass suffc.", "gloss": "a banquet to be given, held", "comment": ""},
-   {"analysis": "ˤšr(I)/", "dulat": "ʕšr(t) (I)", "pos": "n. m. sg. abs. nom.", "gloss": "banquet", "comment": ""}
+   {"analysis": "ˤšr(I)", "dulat": "ʕšr (I)", "pos": "num.", "gloss": "ten", "comment": "", "lexemes": [{"id": "ULR-04265"}]},
+   {"analysis": "ˤšr[:d", "dulat": "/ʕ-š-r/", "pos": "vb D suffc. 3 m. sg.", "gloss": "to invite", "comment": "", "lexemes": [{"id": "ULR-00492"}]},
+   {"analysis": "ˤšr[:d:w", "dulat": "/ʕ-š-r/", "pos": "vb D suffc. 3 m. pl.", "gloss": "to invite", "comment": "", "lexemes": [{"id": "ULR-00492"}]},
+   {"analysis": "ˤšr[:d:pass", "dulat": "/ʕ-š-r/", "pos": "vb Dpass suffc.", "gloss": "a banquet to be given, held", "comment": "", "lexemes": [{"id": "ULR-00492"}]},
+   {"analysis": "ˤšr(I)/", "dulat": "ʕšr(t) (I)", "pos": "n. m. sg. abs. nom.", "gloss": "banquet", "comment": "", "lexemes": [{"id": "ULR-04267"}]}
   ]}
  ]},
  {"line": "KTU 9.462 2", "words": [
   {"tokenId": 189990, "surface": "rbˤ", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "rbˤ/", "dulat": "rbʕ", "pos": "num.", "gloss": "fourth", "comment": ""}
+   {"analysis": "rbˤ/", "dulat": "rbʕ", "pos": "num.", "gloss": "fourth", "comment": "", "lexemes": [{"id": "ULR-02970"}]}
   ]}
  ]}
 ]}

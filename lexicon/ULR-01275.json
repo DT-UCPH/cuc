@@ -1,0 +1,59 @@
+{
+  "id": "ULR-01275",
+  "language": "ugaritic",
+  "lemma": "dqr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Topf, Pfanne",
+        "en": "pot, pan",
+        "he": "סיר, מחבת",
+        "ru": "горшок, сковорода",
+        "uk": "горщик, пательня"
+      },
+      "id": "ULR-01275-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dqr",
+      "key": "dqr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1431",
+      "label": "dqr",
+      "page": "276",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|d-G-r| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 278, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "124:4",
+      "label": "dqr",
+      "page": "124",
+      "source": "halayqa"
+    }
+  ]
+}

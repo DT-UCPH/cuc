@@ -1,0 +1,95 @@
+{
+  "id": "ULR-00252",
+  "language": "ugaritic",
+  "lemma": "/p-r-š/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "ausbreiten",
+        "en": "to spread out",
+        "he": "לפרוש",
+        "ru": "расстилать, распространять",
+        "uk": "розстеляти, поширювати"
+      },
+      "id": "ULR-00252-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-r-š/",
+      "key": "/p-r-š/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3388",
+      "label": "/p-r-š/",
+      "page": "672–673",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|p-r-s2|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "prš-I",
+      "note": "the same verb as /p-r-š/; KWU 97:1 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "prš-II",
+      "note": "the same verb as /p-r-š/; KWU 97:1 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "97:1",
+      "label": "√prš",
+      "page": "97",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; kwu 97:1 fits better",
+      "key": "97:2",
+      "label": "√prš(ʾ)",
+      "page": "97",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "259:2",
+      "label": "prš/ś",
+      "page": "259",
+      "source": "halayqa"
+    }
+  ],
+  "variants": [
+    "ULR-00024"
+  ]
+}

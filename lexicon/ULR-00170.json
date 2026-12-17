@@ -1,0 +1,72 @@
+{
+  "id": "ULR-00170",
+  "language": "ugaritic",
+  "lemma": "/m-s-k/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "mischen, verbinden; Wein mit Zusätzen mischen",
+        "en": "to mix, combine; to mix wine with additives",
+        "he": "לערבב, לשלב; למזוג יין בתוספות",
+        "ru": "смешивать, соединять; смешивать вино с добавками",
+        "uk": "змішувати, поєднувати; змішувати вино з домішками"
+      },
+      "id": "ULR-00170-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-s-k/",
+      "key": "/m-s-k/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2866",
+      "label": "/m-s-k/",
+      "page": "575",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-s-k|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "msk-I",
+      "note": "'(Wein mit Zusätzen) mischen' is the verb/root /m-s-k/ 'to mix', not the noun msk 'mixture'",
+      "sense": "ULR-00170-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "79:1",
+      "label": "√msk",
+      "page": "79",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 582, the page of the DULAT article; same gloss",
+      "key": "222:3",
+      "label": "ms/šk",
+      "page": "222",
+      "source": "halayqa"
+    }
+  ]
+}

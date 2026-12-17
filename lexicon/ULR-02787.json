@@ -1,0 +1,62 @@
+{
+  "id": "ULR-02787",
+  "language": "ugaritic",
+  "lemma": "psm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schleier",
+        "en": "veil, gauze",
+        "he": "רעלה",
+        "ru": "покрывало, газ",
+        "uk": "покривало, газ"
+      },
+      "id": "ULR-02787-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states psm",
+      "key": "psm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3406",
+      "label": "psm",
+      "page": "675",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|p-s-m|#2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 685, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "260:2",
+      "label": "psm",
+      "page": "260",
+      "source": "halayqa"
+    }
+  ]
+}

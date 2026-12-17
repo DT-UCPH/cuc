@@ -1,0 +1,38 @@
+{
+  "id": "ULR-02751",
+  "language": "ugaritic",
+  "lemma": "prn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Purranu (Personenname)",
+        "en": "Purranu (personal name)",
+        "he": "פורנו (שם פרטי)",
+        "ru": "Пуррану (личное имя)",
+        "uk": "Пуррану (особове ім'я)"
+      },
+      "id": "ULR-02751-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states prn",
+      "key": "prn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3371",
+      "label": "prn",
+      "page": "670",
+      "source": "dulat"
+    }
+  ]
+}

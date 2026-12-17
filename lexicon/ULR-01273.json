@@ -1,0 +1,83 @@
+{
+  "homonym": "I",
+  "id": "ULR-01273",
+  "language": "ugaritic",
+  "lemma": "dqn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Bart; Kinn",
+        "en": "beard; chin",
+        "he": "זקן; סנטר",
+        "ru": "борода; подбородок",
+        "uk": "борода; підборіддя"
+      },
+      "id": "ULR-01273-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dqn (I)",
+      "key": "dqn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1429",
+      "label": "dqn (I)",
+      "page": "275–276",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dqn (I)",
+      "key": "1:|ð-ḳ-n|#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dqn",
+      "note": "'beard' (confirming the auto-link)",
+      "sense": "ULR-01273-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dqn",
+      "note": "'Bart, Kinn' = DULAT dqn (I)",
+      "sense": "ULR-01273-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "31:5",
+      "label": "dqn",
+      "page": "31",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 278, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "132:5",
+      "label": "d/zqn",
+      "page": "132",
+      "source": "halayqa"
+    }
+  ]
+}

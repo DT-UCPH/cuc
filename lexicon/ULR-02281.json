@@ -1,0 +1,68 @@
+{
+  "id": "ULR-02281",
+  "language": "ugaritic",
+  "lemma": "mrym",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gipfel",
+        "en": "summit, height",
+        "he": "מרום",
+        "ru": "вершина",
+        "uk": "вершина"
+      },
+      "id": "ULR-02281-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mrym",
+      "key": "mrym",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2857",
+      "label": "mrym",
+      "page": "572",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mrym",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "78:10",
+      "label": "mrym*",
+      "page": "78",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 579, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "292:5",
+      "label": "mry/wm",
+      "page": "292",
+      "source": "halayqa"
+    }
+  ]
+}

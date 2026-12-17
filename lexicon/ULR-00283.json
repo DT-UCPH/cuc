@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00283",
+  "language": "ugaritic",
+  "lemma": "/r-b-ṣ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "sich lagern",
+        "en": "to lie down, rest",
+        "he": "לרבוץ",
+        "ru": "лежать, отдыхать",
+        "uk": "лежати, відпочивати"
+      },
+      "id": "ULR-00283-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-b-ṣ/",
+      "key": "/r-b-ṣ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3615",
+      "label": "/r-b-ṣ/",
+      "page": "720",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|r-b-ṣ́|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "104:16",
+      "label": "√rbṣ",
+      "page": "104",
+      "source": "kwu"
+    }
+  ]
+}

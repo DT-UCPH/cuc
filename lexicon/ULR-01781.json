@@ -1,0 +1,43 @@
+{
+  "id": "ULR-01781",
+  "language": "ugaritic",
+  "lemma": "khdn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to kỉ/hdn: ULR-01784; gloss: DULAT",
+      "gloss": {
+        "de": "Personenname",
+        "en": "personal name",
+        "he": "שם פרטי",
+        "ru": "личное имя",
+        "uk": "особове ім'я"
+      },
+      "id": "ULR-01781-1",
+      "pos": "personal_name",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states khdn",
+      "key": "khdn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2234",
+      "label": "khdn",
+      "page": "428",
+      "source": "dulat"
+    }
+  ]
+}

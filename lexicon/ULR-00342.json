@@ -1,0 +1,90 @@
+{
+  "id": "ULR-00342",
+  "language": "ugaritic",
+  "lemma": "/y-p-ʕ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "hinaufgehen, sich erheben; sich erheben gegen",
+        "en": "to go up, rise; to rise against",
+        "he": "לעלות; לקום נגד",
+        "ru": "подниматься; восставать",
+        "uk": "підійматися; повставати"
+      },
+      "id": "ULR-00342-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-p-ʕ/",
+      "key": "/y-p-ʕ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4824",
+      "label": "/y-p-ʕ/",
+      "page": "958",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-p-ʕ/",
+      "key": "2:|y-p-ʕ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ypˁ",
+      "note": "CROSS-LEMMA: 'sich (gegen jmdn.) erheben' is the VERB = DULAT /y-p-ʕ/ p.958; both DULAT ypʕ entries are proper names",
+      "sense": "ULR-00342-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ynpˁ",
+      "note": "LUPT refers this form to /y-p-ʕ/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same gloss",
+      "key": "140:5",
+      "label": "ynpʿ",
+      "page": "140",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT; same gloss",
+      "key": "140:10",
+      "label": "√ypʿ",
+      "page": "140",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 972, the page of the DULAT article; 7 KTU lines in common with DULAT; same gloss",
+      "key": "364:2",
+      "label": "ypʿ",
+      "page": "364",
+      "source": "halayqa"
+    }
+  ]
+}

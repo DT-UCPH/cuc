@@ -1,0 +1,71 @@
+{
+  "homonym": "I",
+  "id": "ULR-02383",
+  "language": "ugaritic",
+  "lemma": "mʕ",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "bitte!; fürwahr",
+        "en": "please!; indeed",
+        "he": "אנא!; אכן",
+        "ru": "пожалуйста!; воистину",
+        "uk": "будь ласка!; воістину"
+      },
+      "id": "ULR-02383-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mʕ (I)",
+      "key": "mʕ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2571",
+      "label": "mʕ (I)",
+      "page": "513–514",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mʕ (I)",
+      "key": "2:|m-ʕ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mʿ",
+      "note": "'indeed' = DULAT mʕ (I), the entreaty/emphatic particle, not the adverb 'together'",
+      "sense": "ULR-02383-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mˁ-II",
+      "note": "'doch!, bitte!' = DULAT mʕ (I) 'please!'",
+      "sense": "ULR-02383-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "68:6",
+      "label": "mʿ₂",
+      "page": "68",
+      "source": "kwu"
+    }
+  ]
+}

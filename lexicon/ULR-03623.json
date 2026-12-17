@@ -1,0 +1,66 @@
+{
+  "homonym": "I",
+  "id": "ULR-03623",
+  "language": "ugaritic",
+  "lemma": "ypt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Kuh, einjähriges Kalb",
+        "en": "cow, yearling calf",
+        "he": "פרה, עגלה בת שנה",
+        "ru": "корова, годовалая тёлка",
+        "uk": "корова, однорічна телиця"
+      },
+      "id": "ULR-03623-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ypt (I)",
+      "key": "ypt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4841",
+      "label": "ypt (I)",
+      "page": "960",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ypt (I)",
+      "key": "2:|y-p-n|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ypt",
+      "note": "'(junge) Kuh' = DULAT ypt (I) 'cow, yearling calf', not the personal name",
+      "sense": "ULR-03623-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "140:13",
+      "label": "ypt",
+      "page": "140",
+      "source": "kwu"
+    }
+  ]
+}

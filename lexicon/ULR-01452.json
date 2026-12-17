@@ -1,0 +1,79 @@
+{
+  "id": "ULR-01452",
+  "language": "ugaritic",
+  "lemma": "hl",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PART; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "siehe!",
+        "en": "behold!",
+        "he": "הנה!",
+        "ru": "вот!",
+        "uk": "ось!"
+      },
+      "id": "ULR-01452-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hl",
+      "key": "hl",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1745",
+      "label": "hl",
+      "page": "331",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hl",
+      "key": "1:|h-n-n|#9",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "hl",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "hl",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "40:14",
+      "label": "hl",
+      "page": "40",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 336, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "147:1",
+      "label": "hl(m)",
+      "page": "147",
+      "source": "halayqa"
+    }
+  ]
+}

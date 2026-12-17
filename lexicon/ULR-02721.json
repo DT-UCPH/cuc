@@ -1,0 +1,94 @@
+{
+  "id": "ULR-02721",
+  "language": "ugaritic",
+  "lemma": "pn",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "damit nicht; tu es nicht!",
+        "en": "lest; don't!",
+        "he": "פן; אל נא!",
+        "ru": "чтобы не; не смей!",
+        "uk": "щоб не; не смій!"
+      },
+      "id": "ULR-02721-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pn",
+      "key": "pn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3328",
+      "label": "pn",
+      "page": "663",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "pn-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "pn-II",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "pn-III",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "2:|p-n|#2",
+      "note": "'don’t!; stop it!' = DULAT pn, the functor 'lest'; GlOS's stated target is the word 'negative', not a label",
+      "sense": "ULR-02721-1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "95:11",
+      "label": "pn₂",
+      "page": "95",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "95:12",
+      "label": "pn₃",
+      "page": "95",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 674, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "256:1",
+      "label": "pn",
+      "page": "256",
+      "source": "halayqa"
+    }
+  ]
+}

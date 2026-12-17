@@ -1,0 +1,66 @@
+{
+  "id": "ULR-03370",
+  "language": "ugaritic",
+  "lemma": "tʕrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Scheide",
+        "en": "sheath",
+        "he": "תער",
+        "ru": "ножны",
+        "uk": "піхви"
+      },
+      "id": "ULR-03370-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tʕrt",
+      "key": "tʕrt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4210",
+      "label": "tʕrt",
+      "page": "844",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-r| (?)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "tˁrt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "126:2",
+      "label": "tʿrt",
+      "page": "126",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "homonym": "I",
+  "id": "ULR-04225",
+  "language": "ugaritic",
+  "lemma": "ʕrk",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Abrechnung, Liste, fiskalische Bewertung",
+        "en": "account, list, fiscal valuation",
+        "he": "חשבון, רשימה, שומה כספית",
+        "ru": "счёт, список, фискальная оценка",
+        "uk": "рахунок, список, фіскальна оцінка"
+      },
+      "id": "ULR-04225-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Opferzurüster (alternative Deutung)",
+        "en": "sacrificial preparer (alternate interpretation)",
+        "he": "מכין קורבנות (פירוש חלופי)",
+        "ru": "приготовитель жертвоприношения (альтернативное толкование)",
+        "uk": "готувач жертвопринесення (альтернативне тлумачення)"
+      },
+      "id": "ULR-04225-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕrk (I)",
+      "key": "ʕrk (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1025",
+      "label": "ʕrk (I)",
+      "page": "180",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕrk (I)",
+      "key": "1:|ʕ-r-k|#3",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ˁrk-II",
+      "note": "'(Opfer-)Zurüster' is the alternate interpretation recorded in DULAT under ʕrk (I)'s same attestation, not ʕrk (II) 'offering'",
+      "sense": "ULR-04225-2",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "19:14",
+      "label": "ʿrk*",
+      "page": "19",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 182, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "90:2",
+      "label": "ʿrk/th",
+      "page": "90",
+      "source": "halayqa"
+    }
+  ]
+}

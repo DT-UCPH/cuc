@@ -1,0 +1,65 @@
+{
+  "id": "ULR-03074",
+  "language": "ugaritic",
+  "lemma": "sbrdn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Hersteller von Bronzespeeren, Bronzeschmied; Lanzenträger",
+        "en": "maker of bronze spears, bronze-smith; lancer, spear-bearer",
+        "he": "יצרן חניתות ארד, חרש ארד; נושא חנית",
+        "ru": "изготовитель бронзовых копий, бронзовщик; копейщик",
+        "uk": "виробник бронзових списів, бронзівник; списоносець"
+      },
+      "id": "ULR-03074-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states sbrdn",
+      "key": "sbrdn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3722",
+      "label": "sbrdn",
+      "page": "741–742",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "sbrdn",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|s-p-r| (2)#3",
+      "note": "'lancer, spear-bearer / maker' and its explicit DULAT comparison to 'bronze-smith' describe the sole sbrdn occupational lexeme",
+      "sense": "ULR-03074-1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "109:6",
+      "label": "sbrdn",
+      "page": "109",
+      "source": "kwu"
+    }
+  ]
+}

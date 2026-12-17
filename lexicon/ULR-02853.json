@@ -1,0 +1,59 @@
+{
+  "id": "ULR-02853",
+  "language": "ugaritic",
+  "lemma": "qdmy",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "uralt",
+        "en": "ancient",
+        "he": "קדמוני",
+        "ru": "древний",
+        "uk": "давній"
+      },
+      "id": "ULR-02853-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qdmy",
+      "key": "qdmy",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3464",
+      "label": "qdmy",
+      "page": "684",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qdmy",
+      "key": "1:|ḳ-d-m|#13",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 694, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "264:4",
+      "label": "qdm(y)",
+      "page": "264",
+      "source": "halayqa"
+    }
+  ]
+}

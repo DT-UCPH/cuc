@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00586",
+  "language": "ugaritic",
+  "lemma": "/ṯ-r-p/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "antreiben",
+        "en": "to spur on",
+        "he": "לדרבן",
+        "ru": "погонять",
+        "uk": "поганяти"
+      },
+      "id": "ULR-00586-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-r-p/",
+      "key": "/ṯ-r-p/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4641",
+      "label": "/ṯ-r-p/",
+      "page": "919",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-r-p/",
+      "key": "2:|θ-p-r|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯrp",
+      "note": "the LUPT root ṯrp is the root /ṯ-r-p/",
+      "source": "lupt"
+    }
+  ]
+}

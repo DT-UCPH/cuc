@@ -1,0 +1,74 @@
+{
+  "homonym": "I",
+  "id": "ULR-04256",
+  "language": "ugaritic",
+  "lemma": "ʕz",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kraft, Stärke",
+        "en": "strength, force",
+        "he": "כוח, עוצמה",
+        "ru": "сила, мощь",
+        "uk": "сила, міць"
+      },
+      "id": "ULR-04256-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕz (I)",
+      "key": "ʕz (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1098",
+      "label": "ʕz (I)",
+      "page": "192–193",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕz (I)",
+      "key": "1:|ʕ-z-z|#7",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ˁz-II",
+      "note": "Stärke = strength.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "22:1",
+      "label": "ʿz₂",
+      "page": "22",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 195, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "99:4",
+      "label": "z",
+      "page": "99",
+      "source": "halayqa"
+    }
+  ]
+}

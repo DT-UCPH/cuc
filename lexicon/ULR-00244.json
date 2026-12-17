@@ -1,0 +1,68 @@
+{
+  "id": "ULR-00244",
+  "language": "ugaritic",
+  "lemma": "/p-l-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "auszeichnen",
+        "en": "to distinguish",
+        "he": "להפלות",
+        "ru": "отличать",
+        "uk": "вирізняти"
+      },
+      "id": "ULR-00244-1",
+      "pos": "verb",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-l-y/",
+      "key": "/p-l-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3323",
+      "label": "/p-l-y/",
+      "page": "663",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-l-y/",
+      "key": "2:|p-l-l| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "95:8",
+      "label": "√ply",
+      "page": "95",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 673, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "255:4",
+      "label": "ply/h/’",
+      "page": "255",
+      "source": "halayqa"
+    }
+  ]
+}

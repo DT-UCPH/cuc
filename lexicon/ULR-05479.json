@@ -1,0 +1,43 @@
+{
+  "id": "ULR-05479",
+  "language": "ugaritic",
+  "lemma": "ḥẓy",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT refers ḥẓy to ḥwy (I)",
+      "gloss": {
+        "de": "sehen",
+        "en": "to see",
+        "he": "לראות",
+        "ru": "видеть",
+        "uk": "бачити"
+      },
+      "id": "ULR-05479-1",
+      "pos": "verb",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥẓy",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "49:9",
+      "label": "ḥẓy",
+      "page": "49",
+      "source": "kwu"
+    }
+  ]
+}

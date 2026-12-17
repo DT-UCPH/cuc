@@ -1,0 +1,66 @@
+{
+  "homonym": "II",
+  "id": "ULR-04951",
+  "language": "ugaritic",
+  "lemma": "ṯʕ",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Held, Edler; Herr, Herrscher",
+        "en": "Hero, Noble; lord, ruler",
+        "he": "גיבור, אציל; אדון, שליט",
+        "ru": "Герой, Благородный; господин",
+        "uk": "Герой, Шляхетний; володар"
+      },
+      "id": "ULR-04951-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯʕ (II)",
+      "key": "ṯʕ (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4444",
+      "label": "ṯʕ (II)",
+      "page": "879–880",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯʕ (II)",
+      "key": "2:|θ-w-ʕ|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯˁ-II",
+      "note": "'edel, vornehm, der Edle; Herr(scher), König' = DULAT ṯʕ (II) 'Hero, Noble'",
+      "sense": "ULR-04951-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "131:10",
+      "label": "ṯʿ₂",
+      "page": "131",
+      "source": "kwu"
+    }
+  ]
+}

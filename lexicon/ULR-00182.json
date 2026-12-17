@@ -1,0 +1,47 @@
+{
+  "id": "ULR-00182",
+  "language": "ugaritic",
+  "lemma": "/m-ḫ-š/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "zerschlagen",
+        "en": "to crush, strike",
+        "he": "למחוץ",
+        "ru": "сокрушать, бить",
+        "uk": "розбивати, бити"
+      },
+      "id": "ULR-00182-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-ḫ-š/",
+      "key": "/m-ḫ-š/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2687",
+      "label": "/m-ḫ-š/",
+      "page": "536",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-ḫ-š/",
+      "key": "2:|m-x-ṣ́|#4",
+      "source": "glos"
+    }
+  ]
+}

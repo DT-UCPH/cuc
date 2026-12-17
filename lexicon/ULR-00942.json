@@ -1,0 +1,66 @@
+{
+  "homonym": "I",
+  "id": "ULR-00942",
+  "language": "ugaritic",
+  "lemma": "ảylt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Hinde",
+        "en": "hind, doe",
+        "he": "איילה",
+        "ru": "лань",
+        "uk": "лань"
+      },
+      "id": "ULR-00942-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảylt (I)",
+      "key": "aylt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "781",
+      "label": "ảylt (I)",
+      "page": "131",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảylt (I)",
+      "key": "1:|ʔ-y-l| (2)#5",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "aylt",
+      "note": "'Hinde' = DULAT ảylt (I) 'hind'",
+      "sense": "ULR-00942-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "8:11",
+      "label": "aylt",
+      "page": "8",
+      "source": "kwu"
+    }
+  ]
+}

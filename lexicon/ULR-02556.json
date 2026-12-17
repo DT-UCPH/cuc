@@ -1,0 +1,66 @@
+{
+  "homonym": "I",
+  "id": "ULR-02556",
+  "language": "ugaritic",
+  "lemma": "npr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Flieger, Vogel",
+        "en": "flyer, bird",
+        "he": "מעופף, עוף",
+        "ru": "летающее существо, птица",
+        "uk": "літун, птах"
+      },
+      "id": "ULR-02556-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states npr (I)",
+      "key": "npr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3141",
+      "label": "npr (I)",
+      "page": "626–627",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states npr (I)",
+      "key": "2:|n-p-r| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "npr-II",
+      "note": "'Vogel' = DULAT npr (I) 'flyer, bird', not the personal name",
+      "sense": "ULR-02556-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "89:3",
+      "label": "npr",
+      "page": "89",
+      "source": "kwu"
+    }
+  ]
+}

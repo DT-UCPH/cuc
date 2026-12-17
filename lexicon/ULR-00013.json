@@ -1,0 +1,43 @@
+{
+  "id": "ULR-00013",
+  "language": "ugaritic",
+  "lemma": "*/s-k(-k)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "the lemma is a verbal root; gloss: DULAT",
+      "gloss": {
+        "de": "bedecken, schützen",
+        "en": "to cover, shelter",
+        "he": "לסוכך",
+        "ru": "покрывать, укрывать",
+        "uk": "покривати, укривати"
+      },
+      "id": "ULR-00013-1",
+      "pos": "root",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states */s-k(-k)/",
+      "key": "*/s-k(-k)/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3751",
+      "label": "*/s-k(-k)/",
+      "page": "745",
+      "source": "dulat"
+    }
+  ]
+}

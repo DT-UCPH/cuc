@@ -1,0 +1,40 @@
+{
+  "id": "ULR-05184",
+  "language": "ugaritic",
+  "lemma": "nsḫ",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "EUPT (LUPT nsḫ): verb 1; gloss: KWU, LUPT",
+      "gloss": {
+        "de": "herausreißen",
+        "en": "to tear out",
+        "he": "לנסוח",
+        "ru": "вырывать",
+        "uk": "виривати"
+      },
+      "id": "ULR-05184-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "nsḫ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "90:8",
+      "label": "√nsḫ",
+      "page": "90",
+      "source": "kwu"
+    }
+  ]
+}

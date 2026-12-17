@@ -1,0 +1,59 @@
+{
+  "id": "ULR-02852",
+  "language": "ugaritic",
+  "lemma": "qdmt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Vorderseite",
+        "en": "front",
+        "he": "קדמה",
+        "ru": "перед",
+        "uk": "перед"
+      },
+      "id": "ULR-02852-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qdmt",
+      "key": "qdmt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3463",
+      "label": "qdmt",
+      "page": "684",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qdmt",
+      "key": "1:|ḳ-d-m|#11",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 694, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "264:3",
+      "label": "qdmt/h",
+      "page": "264",
+      "source": "halayqa"
+    }
+  ]
+}

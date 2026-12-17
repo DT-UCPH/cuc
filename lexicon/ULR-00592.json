@@ -1,0 +1,77 @@
+{
+  "id": "ULR-00592",
+  "language": "ugaritic",
+  "lemma": "/ṯ-ʕ-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "opfern, darbringen",
+        "en": "to offer, sacrifice",
+        "he": "להקריב, לזבוח",
+        "ru": "приносить в жертву",
+        "uk": "приносити в жертву"
+      },
+      "id": "ULR-00592-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "suchen, genau prüfen; die Eingeweide untersuchen",
+        "en": "to search, scrutinize; to examine the entrails",
+        "he": "לחפש, לבחון בקפידה; לבדוק קרביים",
+        "ru": "искать, тщательно исследовать; осматривать внутренности",
+        "uk": "шукати, ретельно досліджувати; оглядати нутрощі"
+      },
+      "id": "ULR-00592-2",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-ʕ-y/",
+      "key": "/ṯ-ʕ-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4453",
+      "label": "/ṯ-ʕ-y/",
+      "page": "881",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯˁy-I",
+      "note": "CROSS-LEMMA: 'ein ṯˁ-Opfer darbringen' is the VERB = DULAT /ṯ-ʕ-y/ 'to offer, sacrifice'",
+      "sense": "ULR-00592-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|θ-ʕ-y|#1",
+      "note": "'search, scrutinize; examine the exta' is GlOS's divinatory interpretation of DULAT /ṯ-ʕ-y/, otherwise 'offer, sacrifice'",
+      "sense": "ULR-00592-2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "132:1",
+      "label": "√ṯʿy",
+      "page": "132",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "homonym": "III",
+  "id": "ULR-02126",
+  "language": "ugaritic",
+  "lemma": "mhr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Brautgeld, Mitgift",
+        "en": "bride-price, dowry",
+        "he": "מוהר, נדוניה",
+        "ru": "выкуп за невесту, вено",
+        "uk": "викуп за наречену, віно"
+      },
+      "id": "ULR-02126-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mhr (III)",
+      "key": "mhr (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2660",
+      "label": "mhr (III)",
+      "page": "530–531",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mhr (III)",
+      "key": "2:|m-h-r| (2)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "mhr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mhr-III",
+      "note": "'Brautgeld, Hochzeitsgabe' = DULAT mhr (III) 'bride-price'",
+      "sense": "ULR-02126-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "70:13",
+      "label": "mhr₃",
+      "page": "70",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 536, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "213:1",
+      "label": "mhr",
+      "page": "213",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "homonym": "IV",
+  "id": "ULR-01986",
+  "language": "ugaritic",
+  "lemma": "l",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "o! (Anrede)",
+        "en": "oh! (vocative)",
+        "he": "הוי! (פנייה)",
+        "ru": "о! (звательная)",
+        "uk": "о! (кличний)"
+      },
+      "id": "ULR-01986-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states l (IV)",
+      "key": "l (IV)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2452",
+      "label": "l (IV)",
+      "page": "481–482",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states l (IV)",
+      "key": "2:|l| (3)#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "l-III",
+      "note": "SWAP: 'o! (Vokativpartikel)' = DULAT l (IV) 'oh!', not l (III)",
+      "source": "lupt"
+    }
+  ]
+}

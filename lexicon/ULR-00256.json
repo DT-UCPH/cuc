@@ -1,0 +1,52 @@
+{
+  "id": "ULR-00256",
+  "language": "ugaritic",
+  "lemma": "/p-š/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT",
+      "gloss": {
+        "de": "springen",
+        "en": "to jump",
+        "he": "לקפוץ",
+        "ru": "прыгать",
+        "uk": "стрибати"
+      },
+      "id": "ULR-00256-1",
+      "pos": "verb",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-š/",
+      "key": "/p-š/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3410",
+      "label": "/p-š/",
+      "page": "675",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 686, the page of the DULAT article",
+      "key": "260:3",
+      "label": "pšʿ",
+      "page": "260",
+      "source": "halayqa"
+    }
+  ]
+}

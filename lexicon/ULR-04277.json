@@ -1,0 +1,98 @@
+{
+  "id": "ULR-04277",
+  "language": "ugaritic",
+  "lemma": "ʕṣ",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Baum, Pflanze, Weinstock",
+        "en": "tree, plant, vine stock",
+        "he": "עץ, צמח, גפן",
+        "ru": "дерево, растение, виноградный куст",
+        "uk": "дерево, рослина, виноградний кущ"
+      },
+      "id": "ULR-04277-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Holz; Stamm, Balken oder Schaft",
+        "en": "wood; log, beam or shaft",
+        "he": "עץ; בול עץ, קורה או מוט",
+        "ru": "дерево, древесина; бревно, балка или древко",
+        "uk": "дерево, деревина; колода, балка або древко"
+      },
+      "id": "ULR-04277-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕṣ",
+      "key": "ʕṣ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1048",
+      "label": "ʕṣ",
+      "page": "183",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-ṣ́|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕṣ",
+      "key": "1:|ʕ-ṣ-ṣ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁṣ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "20:6",
+      "label": "ʿṣ",
+      "page": "20",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 187, the page of the DULAT article; 10 KTU lines in common with DULAT; same gloss",
+      "key": "98:1",
+      "label": "(y)ṣ",
+      "page": "98",
+      "source": "halayqa"
+    }
+  ],
+  "variants": [
+    "ULR-04240"
+  ]
+}

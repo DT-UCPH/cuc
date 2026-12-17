@@ -1,0 +1,66 @@
+{
+  "id": "ULR-02466",
+  "language": "ugaritic",
+  "lemma": "mṭʕt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Pflanzung",
+        "en": "plantation",
+        "he": "מטע",
+        "ru": "насаждение",
+        "uk": "насадження"
+      },
+      "id": "ULR-02466-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṭʕt",
+      "key": "mṭʕt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2964",
+      "label": "mṭʕt",
+      "page": "594",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-ṭ-ʕ|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mṭˁt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "82:12",
+      "label": "mṭʿt",
+      "page": "82",
+      "source": "kwu"
+    }
+  ]
+}

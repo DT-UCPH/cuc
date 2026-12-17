@@ -1,0 +1,57 @@
+{
+  "id": "ULR-03150",
+  "language": "ugaritic",
+  "lemma": "srn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Fürst",
+        "en": "prince",
+        "he": "סרן",
+        "ru": "правитель",
+        "uk": "правитель"
+      },
+      "id": "ULR-03150-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states srn",
+      "key": "srn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3815",
+      "label": "srn",
+      "page": "759",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 1.00",
+      "key": "2:|S-r-n| (2)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "srn",
+      "source": "lupt"
+    }
+  ]
+}

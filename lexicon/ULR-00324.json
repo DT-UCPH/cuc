@@ -1,0 +1,101 @@
+{
+  "id": "ULR-00324",
+  "language": "ugaritic",
+  "lemma": "/t-ʕ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "angreifen",
+        "en": "to attack, shake",
+        "he": "לתקוף",
+        "ru": "нападать, сотрясать",
+        "uk": "нападати, трясти"
+      },
+      "id": "ULR-00324-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /t-ʕ/",
+      "key": "/t-ʕ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4203",
+      "label": "/t-ʕ/",
+      "page": "843",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /t-ʕ/",
+      "key": "2:|n-w-ʕ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nwˁ",
+      "note": "the same verb as /t-ʕ/ in KTU 1.6 VI 16; LUPT and KWU derive it from the root nwʕ",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "tˁˁ",
+      "note": "the same verb as /t-ʕ/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ytˁn",
+      "note": "the same verb as /t-ʕ/ in KTU 1.6 VI 16; LUPT refers it to the root nwʕ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "92:9",
+      "label": "√nwʿ",
+      "page": "92",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "125:6",
+      "label": "√tʿʿ",
+      "page": "125",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "142:15",
+      "label": "ytʿn",
+      "page": "142",
+      "source": "kwu"
+    }
+  ]
+}

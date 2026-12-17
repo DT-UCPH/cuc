@@ -1,0 +1,66 @@
+{
+  "homonym": "II",
+  "id": "ULR-02563",
+  "language": "ugaritic",
+  "lemma": "npš",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "rote Wolle",
+        "en": "red wool",
+        "he": "צמר אדום",
+        "ru": "красная шерсть",
+        "uk": "червона вовна"
+      },
+      "id": "ULR-02563-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states npš (II)",
+      "key": "npš (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3146",
+      "label": "npš (II)",
+      "page": "629",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states npš (II)",
+      "key": "2:|n-B-S|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "npš-II",
+      "note": "'rote Wolle' = DULAT npš (II) 'red wool'",
+      "sense": "ULR-02563-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "89:6",
+      "label": "npš₂",
+      "page": "89",
+      "source": "kwu"
+    }
+  ]
+}

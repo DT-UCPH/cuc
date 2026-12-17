@@ -1,0 +1,63 @@
+{
+  "id": "ULR-00205",
+  "language": "ugaritic",
+  "lemma": "/n-p-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "fliegen, auffliegen, fortfliegen",
+        "en": "to fly, take flight, leave",
+        "he": "לעוף, להמריא, לעזוב",
+        "ru": "лететь, взлетать, удаляться",
+        "uk": "летіти, злітати, відлітати"
+      },
+      "id": "ULR-00205-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-p-r/",
+      "key": "/n-p-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3140",
+      "label": "/n-p-r/",
+      "page": "626",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-p-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "npr-I",
+      "note": "'fliehen, davonfliegen (Vögel)' is the verbal root /n-p-r/, not either npr noun",
+      "sense": "ULR-00205-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "89:2",
+      "label": "√npr",
+      "page": "89",
+      "source": "kwu"
+    }
+  ]
+}

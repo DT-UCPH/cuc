@@ -1,0 +1,57 @@
+{
+  "homonym": "II",
+  "id": "ULR-04218",
+  "language": "ugaritic",
+  "lemma": "ʕr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Esel",
+        "en": "donkey, ass",
+        "he": "חמור",
+        "ru": "осёл",
+        "uk": "осел"
+      },
+      "id": "ULR-04218-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕr (II)",
+      "key": "ʕr (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1014",
+      "label": "ʕr (II)",
+      "page": "175–176",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕr (II)",
+      "key": "1:|ʕ-y-r| (2)#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁr-II",
+      "note": "'Eselhengst' = DULAT ʕr (II) 'donkey'",
+      "sense": "ULR-04218-1",
+      "source": "lupt"
+    }
+  ]
+}

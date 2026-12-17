@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00357",
+  "language": "ugaritic",
+  "lemma": "/y-ṯ-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "alt werden",
+        "en": "to grow old",
+        "he": "להזדקן",
+        "ru": "стареть",
+        "uk": "старіти"
+      },
+      "id": "ULR-00357-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-ṯ-n/",
+      "key": "/y-ṯ-n/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4934",
+      "label": "/y-ṯ-n/",
+      "page": "980",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-ṯ-n/",
+      "key": "2:|y-θ-n|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "143:3",
+      "label": "√yṯn",
+      "page": "143",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 996, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "375:1",
+      "label": "yṯ/šn",
+      "page": "375",
+      "source": "halayqa"
+    }
+  ]
+}

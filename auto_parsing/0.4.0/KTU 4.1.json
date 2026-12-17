@@ -1,12 +1,12 @@
 {"schemaVersion": 1, "tablet": "KTU 4.1", "tfVersion": "0.4.0", "lines": [
  {"line": "KTU 4.1 1", "words": [
   {"tokenId": 220306, "surface": "ar", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "ar/", "dulat": "ả/ỉr", "pos": "n. m. sg. abs. nom.", "gloss": "light", "comment": ""}
+   {"analysis": "ar/", "dulat": "ả/ỉr", "pos": "n. m. sg. abs. nom.", "gloss": "light", "comment": "", "lexemes": [{"id": "ULR-00600"}]}
   ]}
  ]},
  {"line": "KTU 4.1 2", "words": [
   {"tokenId": 220307, "surface": "bd", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "b&d", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""}
+   {"analysis": "b&d", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": "", "lexemes": [{"id": "ULR-01009"}]}
   ]},
   {"tokenId": 220308, "surface": "t", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
    {"analysis": "/t, /t=", "dulat": "", "pos": "", "gloss": "", "comment": "DULAT: NOT FOUND"}
@@ -14,26 +14,26 @@
  ]},
  {"line": "KTU 4.1 3", "words": [
   {"tokenId": 220309, "surface": "šd", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "šd(I)/", "dulat": "šd (I)", "pos": "n. m. sg. cstr. nom.", "gloss": "open field", "comment": ""},
-   {"analysis": "šd(I)/", "dulat": "šd (I)", "pos": "n. m. sg. abs. nom.", "gloss": "open field", "comment": ""},
-   {"analysis": "šd(II)/", "dulat": "šd (II)", "pos": "n. m. sg. abs. nom.", "gloss": "a strip", "comment": ""}
+   {"analysis": "šd(I)/", "dulat": "šd (I)", "pos": "n. m. sg. cstr. nom.", "gloss": "open field", "comment": "", "lexemes": [{"id": "ULR-03874"}]},
+   {"analysis": "šd(I)/", "dulat": "šd (I)", "pos": "n. m. sg. abs. nom.", "gloss": "open field", "comment": "", "lexemes": [{"id": "ULR-03874"}]},
+   {"analysis": "šd(II)/", "dulat": "šd (II)", "pos": "n. m. sg. abs. nom.", "gloss": "a strip", "comment": "", "lexemes": [{"id": "ULR-03875"}]}
   ]},
   {"tokenId": 220310, "surface": "x", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+   {"analysis": "", "dulat": "", "pos": "", "gloss": "", "comment": "", "lexemes": [{"unresolved": "not-found"}]}
   ]}
  ]},
  {"line": "KTU 4.1 4", "words": [
   {"tokenId": 220311, "surface": "x", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+   {"analysis": "", "dulat": "", "pos": "", "gloss": "", "comment": "", "lexemes": [{"unresolved": "not-found"}]}
   ]},
   {"tokenId": 220312, "surface": "x", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+   {"analysis": "", "dulat": "", "pos": "", "gloss": "", "comment": "", "lexemes": [{"unresolved": "not-found"}]}
   ]},
   {"tokenId": 220313, "surface": "x", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+   {"analysis": "", "dulat": "", "pos": "", "gloss": "", "comment": "", "lexemes": [{"unresolved": "not-found"}]}
   ]},
   {"tokenId": 220314, "surface": "d", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "d", "dulat": "d", "pos": "det. or rel. functor", "gloss": "the one(s) of", "comment": ""}
+   {"analysis": "d", "dulat": "d", "pos": "det. or rel. functor", "gloss": "the one(s) of", "comment": "", "lexemes": [{"id": "ULR-01200"}]}
   ]}
  ]}
 ]}

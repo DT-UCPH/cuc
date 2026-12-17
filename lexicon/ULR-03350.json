@@ -1,0 +1,69 @@
+{
+  "id": "ULR-03350",
+  "language": "ugaritic",
+  "lemma": "tzġ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Opferfleisch",
+        "en": "a sacrificial meat",
+        "he": "בשר זבח",
+        "ru": "жертвенное мясо",
+        "uk": "жертовне м'ясо"
+      },
+      "id": "ULR-03350-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tzġ",
+      "key": "tzġ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4403",
+      "label": "tzġ",
+      "page": "871–872",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tzġ",
+      "key": "2:|t-S|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "tzġ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT",
+      "key": "130:3",
+      "label": "tzġ",
+      "page": "130",
+      "source": "kwu"
+    }
+  ]
+}

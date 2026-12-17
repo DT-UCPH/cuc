@@ -1,0 +1,66 @@
+{
+  "id": "ULR-02819",
+  "language": "ugaritic",
+  "lemma": "pḥlt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Stute",
+        "en": "mare",
+        "he": "סוסה",
+        "ru": "кобыла",
+        "uk": "кобила"
+      },
+      "id": "ULR-02819-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pḥlt",
+      "key": "pḥlt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3295",
+      "label": "pḥlt",
+      "page": "657",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pḥlt",
+      "key": "2:|p-ħ-l|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "pḥlt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "94:16",
+      "label": "pḥlt",
+      "page": "94",
+      "source": "kwu"
+    }
+  ]
+}

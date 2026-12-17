@@ -1,0 +1,66 @@
+{
+  "id": "ULR-02371",
+  "language": "ugaritic",
+  "lemma": "mšrr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Zünglein der Waage",
+        "en": "pointer of the balance",
+        "he": "לשון המאזניים",
+        "ru": "стрелка весов",
+        "uk": "стрілка терезів"
+      },
+      "id": "ULR-02371-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mšrr",
+      "key": "mšrr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2930",
+      "label": "mšrr",
+      "page": "586–587",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mšrr",
+      "key": "2:|s1-r-r| (2)#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mšrr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "81:4",
+      "label": "mšrr*",
+      "page": "81",
+      "source": "kwu"
+    }
+  ]
+}

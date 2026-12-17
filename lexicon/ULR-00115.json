@@ -1,0 +1,142 @@
+{
+  "id": "ULR-00115",
+  "language": "ugaritic",
+  "lemma": "/h-l-k/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "gehen; fließen",
+        "en": "to go, walk; to flow",
+        "he": "ללכת; לזרום",
+        "ru": "идти, ходить; течь",
+        "uk": "йти, ходити; текти"
+      },
+      "id": "ULR-00115-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /h-l-k/",
+      "key": "/h-l-k/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1747",
+      "label": "/h-l-k/",
+      "page": "331–332",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|h-l-k|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√hlk-I",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "hlk-I",
+      "note": "CROSS-LEMMA: 'gehen, fließen' is the VERB = DULAT /h-l-k/, not the noun hlk (I)",
+      "sense": "ULR-00115-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "lk",
+      "note": "LUPT refers this form to /h-l-k/",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "lkt",
+      "note": "the infinitive of /h-l-k/",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ylk",
+      "note": "LUPT lists ylk as a prefix form of the root hlk",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ytlk",
+      "note": "LUPT lists ytlk as a Gt form of the root hlk",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "65:3",
+      "label": "lk",
+      "page": "65",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same gloss",
+      "key": "65:4",
+      "label": "lkt",
+      "page": "65",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "139:10",
+      "label": "ylk",
+      "page": "139",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "142:17",
+      "label": "ytlk",
+      "page": "142",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "14 KTU lines in common with DULAT; same gloss",
+      "key": "147:3",
+      "label": "hlk",
+      "page": "147",
+      "source": "halayqa"
+    }
+  ]
+}

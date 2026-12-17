@@ -1,0 +1,72 @@
+{
+  "id": "ULR-00410",
+  "language": "ugaritic",
+  "lemma": "/š-r-p/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "brennen, verbrennen",
+        "en": "to burn",
+        "he": "לשרוף",
+        "ru": "жечь, сжигать",
+        "uk": "палити, спалювати"
+      },
+      "id": "ULR-00410-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-r-p/",
+      "key": "/š-r-p/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4153",
+      "label": "/š-r-p/",
+      "page": "831",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-r-p/",
+      "key": "2:|s2-r-p|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "šrp-I",
+      "note": "the verbal 'verbrennen' entry belongs to /š-r-p/, not the burnt-offering noun selected by spelling alone",
+      "sense": "ULR-00410-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "123:8",
+      "label": "√šrp",
+      "page": "123",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 844, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "315:1",
+      "label": "š/śrp",
+      "page": "315",
+      "source": "halayqa"
+    }
+  ]
+}

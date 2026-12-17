@@ -1,0 +1,81 @@
+{
+  "id": "ULR-02524",
+  "language": "ugaritic",
+  "lemma": "nhr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Fluss, Strom",
+        "en": "river, stream",
+        "he": "נהר, נחל",
+        "ru": "река, поток",
+        "uk": "річка, потік"
+      },
+      "id": "ULR-02524-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nhr",
+      "key": "nhr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3086",
+      "label": "nhr",
+      "page": "618",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-h-r| (1)#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "nhr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "nhr-I",
+      "note": "'Fluss, Strom' is the common-noun river sense",
+      "sense": "ULR-02524-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "87:6",
+      "label": "nhr",
+      "page": "87",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 626, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "234:3",
+      "label": "nhr",
+      "page": "234",
+      "source": "halayqa"
+    }
+  ]
+}

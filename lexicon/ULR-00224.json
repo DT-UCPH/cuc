@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00224",
+  "language": "ugaritic",
+  "lemma": "/n-š-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "vergessen",
+        "en": "to forget",
+        "he": "לשכוח",
+        "ru": "забывать",
+        "uk": "забувати"
+      },
+      "id": "ULR-00224-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-š-y/",
+      "key": "/n-š-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3206",
+      "label": "/n-š-y/",
+      "page": "641",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-s1-y| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "91:11",
+      "label": "√nšy",
+      "page": "91",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 650, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "244:3",
+      "label": "nšy/h",
+      "page": "244",
+      "source": "halayqa"
+    }
+  ]
+}

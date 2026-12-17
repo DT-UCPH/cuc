@@ -1,0 +1,155 @@
+{
+  "id": "ULR-00144",
+  "language": "ugaritic",
+  "lemma": "/l-q-ḥ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "nehmen, ergreifen, empfangen, annehmen, sammeln, halten, wählen",
+        "en": "to take, grasp, receive, accept, collect, hold, choose",
+        "he": "לקחת, לאחוז, לקבל, לאסוף, להחזיק, לבחור",
+        "ru": "брать, хватать, получать, принимать, собирать, держать, выбирать",
+        "uk": "брати, хапати, отримувати, приймати, збирати, тримати, вибирати"
+      },
+      "id": "ULR-00144-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "erlangen, erreichen; ergreifen, erobern, festhalten; pachten oder gegen Zahlung erwerben",
+        "en": "to obtain, attain; to seize, conquer, detain; to lease or acquire by payment",
+        "he": "להשיג; לתפוס, לכבוש, לעצור; לחכור או לרכוש בתשלום",
+        "ru": "добывать, достигать; захватывать, завоёвывать, задерживать; арендовать или приобретать за плату",
+        "uk": "здобувати, досягати; захоплювати, завойовувати, затримувати; орендувати або набувати за плату"
+      },
+      "id": "ULR-00144-2",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "heimführen, heiraten",
+        "en": "to take home, marry",
+        "he": "לקחת הביתה, לשאת לאישה",
+        "ru": "брать в дом, жениться",
+        "uk": "брати додому, одружуватися"
+      },
+      "id": "ULR-00144-3",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "gesammelt oder empfangen werden",
+        "en": "to be collected or received",
+        "he": "להיאסף או להתקבל",
+        "ru": "быть собранным или полученным",
+        "uk": "бути зібраним або отриманим"
+      },
+      "id": "ULR-00144-4",
+      "pos": "root",
+      "stem": "N"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /l-q-ḥ/",
+      "key": "/l-q-ḥ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2515",
+      "label": "/l-q-ḥ/",
+      "page": "496–499",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|l-ḳ-ħ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√lqḥ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "lqḥ",
+      "note": "the same verb as /l-q-ḥ/; KWU 65:16 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "qḥ",
+      "note": "LUPT refers this form to /l-q-ḥ/",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "yqḥ",
+      "note": "LUPT lists yqḥ as a prefix form of the root lqḥ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "65:16",
+      "label": "√lqḥ",
+      "page": "65",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "99:10",
+      "label": "qḥ",
+      "page": "99",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "140:15",
+      "label": "yqḥ",
+      "page": "140",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 501, the page of the DULAT article; 21 KTU lines in common with DULAT; same gloss",
+      "key": "205:3",
+      "label": "lqḥ",
+      "page": "205",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "homonym": "I",
+  "id": "ULR-03267",
+  "language": "ugaritic",
+  "lemma": "tmn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Rahmen, Gestalt, Form",
+        "en": "frame, shape, form",
+        "he": "מסגרת, צורה, תבנית",
+        "ru": "каркас, облик, форма",
+        "uk": "каркас, обрис, форма"
+      },
+      "id": "ULR-03267-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tmn (I)",
+      "key": "tmn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4309",
+      "label": "tmn (I)",
+      "page": "858",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tmn (I)",
+      "key": "2:|m-w/y-n| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "tmn",
+      "note": "'Gestalt' = DULAT tmn (I) 'frame, form', not the personal name",
+      "sense": "ULR-03267-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "128:1",
+      "label": "tmn",
+      "page": "128",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "225:5",
+      "label": "tmn(h)",
+      "page": "225",
+      "source": "halayqa"
+    }
+  ]
+}

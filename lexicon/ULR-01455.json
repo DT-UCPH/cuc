@@ -1,0 +1,70 @@
+{
+  "homonym": "II",
+  "id": "ULR-01455",
+  "language": "ugaritic",
+  "lemma": "hlk",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "siehe!",
+        "en": "behold!",
+        "he": "הנה!",
+        "ru": "вот!, смотри!",
+        "uk": "ось!, дивись!"
+      },
+      "id": "ULR-01455-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hlk (II)",
+      "key": "hlk (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1749",
+      "label": "hlk (II)",
+      "page": "333",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hlk (II)",
+      "key": "1:|k| (1)#3",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "hlk-III",
+      "note": "siehe! = behold!",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "hlk-II",
+      "note": "the print reads 'hlk(2) see hl', the deictic; DULAT's hlk (II) is the particle 'behold!'",
+      "sense": "ULR-01455-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "41:2",
+      "label": "hlk₂",
+      "page": "41",
+      "source": "kwu"
+    }
+  ]
+}

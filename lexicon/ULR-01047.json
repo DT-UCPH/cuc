@@ -1,0 +1,80 @@
+{
+  "homonym": "I",
+  "id": "ULR-01047",
+  "language": "ugaritic",
+  "lemma": "bl",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "nicht",
+        "en": "no, not",
+        "he": "לא",
+        "ru": "не, нет",
+        "uk": "не, ні"
+      },
+      "id": "ULR-01047-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bl (I)",
+      "key": "bl (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1186",
+      "label": "bl (I)",
+      "page": "218–219",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bl (I)",
+      "key": "1:|b-l-y| (2)#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bl",
+      "note": "adv. 'not' (confirming the auto-link)",
+      "sense": "ULR-01047-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bl-I",
+      "note": "'negation sowie Satznegation' = DULAT bl (I) 'no, not'",
+      "sense": "ULR-01047-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 221, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "107:1",
+      "label": "bl",
+      "page": "107",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "107:2",
+      "label": "bl",
+      "page": "107",
+      "source": "halayqa"
+    }
+  ]
+}

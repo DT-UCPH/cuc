@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00531",
+  "language": "ugaritic",
+  "lemma": "/ḫ-n-p/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "ruchlos handeln",
+        "en": "to act perversely",
+        "he": "להחניף",
+        "ru": "поступать нечестиво",
+        "uk": "чинити нечестиво"
+      },
+      "id": "ULR-00531-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-n-p/",
+      "key": "/ḫ-n-p/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2069",
+      "label": "/ḫ-n-p/",
+      "page": "393",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-n-p/",
+      "key": "1:|x-n-p|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "51:12",
+      "label": "√ḫnp",
+      "page": "51",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 398, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "173:1",
+      "label": "ḫ/ḥnp",
+      "page": "173",
+      "source": "halayqa"
+    }
+  ]
+}

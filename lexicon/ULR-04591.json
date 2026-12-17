@@ -1,0 +1,53 @@
+{
+  "id": "ULR-04591",
+  "language": "ugaritic",
+  "lemma": "ḫršḫ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Räucherschale",
+        "en": "incense bowl",
+        "he": "מחתה",
+        "ru": "курильная чаша",
+        "uk": "курильна чаша"
+      },
+      "id": "ULR-04591-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫršḫ",
+      "key": "ḫršḫ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2120",
+      "label": "ḫršḫ",
+      "page": "403",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫršḫ",
+      "key": "1:|x-r-S-x|#1",
+      "source": "glos"
+    }
+  ]
+}

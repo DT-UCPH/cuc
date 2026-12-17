@@ -1,0 +1,55 @@
+{
+  "homonym": "III",
+  "id": "ULR-04271",
+  "language": "ugaritic",
+  "lemma": "ʕšrt",
+  "pos": "numeral",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "zehn (feminin)",
+        "en": "ten (feminine)",
+        "he": "עשר (נקבה)",
+        "ru": "десять (жен.)",
+        "uk": "десять (жін.)"
+      },
+      "id": "ULR-04271-1",
+      "pos": "numeral"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕšrt (III)",
+      "key": "ʕšrt (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1064",
+      "label": "ʕšrt (III)",
+      "page": "187",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁšrt-I",
+      "note": "'zehn (f.)' = DULAT ʕšrt (III), printed as 'ʕšrt (III), cf. ʕšr (I)'",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "20:16",
+      "label": "ʿšrt₁",
+      "page": "20",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "ULR-02446",
+  "language": "ugaritic",
+  "lemma": "mṣmt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Vertrag",
+        "en": "treaty",
+        "he": "חוזה, ברית",
+        "ru": "договор",
+        "uk": "угода"
+      },
+      "id": "ULR-02446-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṣmt",
+      "key": "mṣmt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2888",
+      "label": "mṣmt",
+      "page": "579",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|ṣ́-m-d|#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mṣmt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "80:5",
+      "label": "mṣmt",
+      "page": "80",
+      "source": "kwu"
+    }
+  ]
+}

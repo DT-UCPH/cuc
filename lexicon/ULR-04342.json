@@ -1,0 +1,75 @@
+{
+  "homonym": "I",
+  "id": "ULR-04342",
+  "language": "ugaritic",
+  "lemma": "ḥbš",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Sattelgurt, Gürtel, Gurt",
+        "en": "cinch, belt, girdle",
+        "he": "חגורת אוכף, חגורה, אבנט",
+        "ru": "подпруга, ремень, пояс",
+        "uk": "попруга, ремінь, пояс"
+      },
+      "id": "ULR-04342-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥbš (I)",
+      "key": "ḥbš (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1815",
+      "label": "ḥbš (I)",
+      "page": "348–349",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥbš (I)",
+      "key": "1:|ħ-b-S|#8",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ḥbš",
+      "note": "'Gurt, Gürtel, Gürteltasche' = DULAT ḥbš (I) 'cinch, belt', not the place name",
+      "sense": "ULR-04342-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "6 KTU lines in common with DULAT; same gloss",
+      "key": "43:12",
+      "label": "ḥbš",
+      "page": "43",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled ḥbš in DULAT; cites DUL 353, the page of the DULAT article; 5 KTU lines in common with DULAT",
+      "key": "153:4",
+      "label": "ḥbr",
+      "page": "153",
+      "source": "halayqa"
+    }
+  ]
+}

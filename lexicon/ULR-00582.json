@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00582",
+  "language": "ugaritic",
+  "lemma": "/ṯ-p-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "(die Füße) setzen",
+        "en": "to set (the feet), rest",
+        "he": "להניח (רגליים)",
+        "ru": "ставить (ноги), опирать",
+        "uk": "ставити (ноги), спирати"
+      },
+      "id": "ULR-00582-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-p-d/",
+      "key": "/ṯ-p-d/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4592",
+      "label": "/ṯ-p-d/",
+      "page": "911",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-p-d/",
+      "key": "2:|θ-n-y|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯpd",
+      "note": "the same verb as /ṯ-p-d/; KWU 135:2 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "135:2",
+      "label": "√ṯpd",
+      "page": "135",
+      "source": "kwu"
+    }
+  ]
+}

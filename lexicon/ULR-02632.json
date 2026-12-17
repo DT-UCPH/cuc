@@ -1,0 +1,66 @@
+{
+  "id": "ULR-02632",
+  "language": "ugaritic",
+  "lemma": "nḥ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Fett",
+        "en": "fat, lard",
+        "he": "שומן",
+        "ru": "жир",
+        "uk": "жир"
+      },
+      "id": "ULR-02632-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nḥ",
+      "key": "nḥ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3088",
+      "label": "nḥ",
+      "page": "618",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nḥ",
+      "key": "2:|n-ħ(-ħ)|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "nḥ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "87:8",
+      "label": "nḥ",
+      "page": "87",
+      "source": "kwu"
+    }
+  ]
+}

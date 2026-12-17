@@ -1,0 +1,59 @@
+{
+  "id": "ULR-02303",
+  "language": "ugaritic",
+  "lemma": "msgr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "geschlossenes Gebäude",
+        "en": "closed building",
+        "he": "מסגר",
+        "ru": "закрытое здание",
+        "uk": "закрита будівля"
+      },
+      "id": "ULR-02303-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states msgr",
+      "key": "msgr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2865",
+      "label": "msgr",
+      "page": "574–575",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|s-G-r|#17",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 582, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "295:5",
+      "label": "mSgr",
+      "page": "295",
+      "source": "halayqa"
+    }
+  ]
+}

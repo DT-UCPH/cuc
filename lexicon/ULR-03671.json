@@ -1,0 +1,57 @@
+{
+  "id": "ULR-03671",
+  "language": "ugaritic",
+  "lemma": "ysmsmt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Schönheit",
+        "en": "beauty",
+        "he": "יופי",
+        "ru": "красота",
+        "uk": "краса"
+      },
+      "id": "ULR-03671-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ysmsmt",
+      "key": "ysmsmt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4888",
+      "label": "ysmsmt",
+      "page": "969",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|w-s-m|#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ysmsmt",
+      "source": "lupt"
+    }
+  ]
+}

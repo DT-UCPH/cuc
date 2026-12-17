@@ -1,0 +1,89 @@
+{
+  "id": "ULR-00345",
+  "language": "ugaritic",
+  "lemma": "/y-r-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "herabsteigen, hinabsteigen",
+        "en": "to go or come down, descend",
+        "he": "לרדת",
+        "ru": "спускаться, сходить вниз",
+        "uk": "спускатися, сходити вниз"
+      },
+      "id": "ULR-00345-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-r-d/",
+      "key": "/y-r-d/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4854",
+      "label": "/y-r-d/",
+      "page": "962–963",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|w-r-d| (2)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√yrd",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "yrd",
+      "note": "the same verb as /y-r-d/; KWU 141:3 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "141:3",
+      "label": "√yrd",
+      "page": "141",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "365:7",
+      "label": "yrd",
+      "page": "365",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 978, the page of the DULAT article; 3 KTU lines in common with DULAT",
+      "key": "366:1",
+      "label": "yrd",
+      "page": "366",
+      "source": "halayqa"
+    }
+  ]
+}

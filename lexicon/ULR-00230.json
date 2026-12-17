@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00230",
+  "language": "ugaritic",
+  "lemma": "/n-ḥ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "stöhnen, klagen",
+        "en": "to moan, lament",
+        "he": "להיאנח",
+        "ru": "стонать, причитать",
+        "uk": "стогнати, голосити"
+      },
+      "id": "ULR-00230-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-ḥ/",
+      "key": "/n-ḥ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3087",
+      "label": "/n-ḥ/",
+      "page": "618",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-ḥ/",
+      "key": "1:|(ʔ-)n-H|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nwḥ",
+      "note": "the same verb as /n-ḥ/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "92:11",
+      "label": "√nwḥ",
+      "page": "92",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 627, the page of the DULAT article; same gloss",
+      "key": "246:2",
+      "label": "n(w)ḥ",
+      "page": "246",
+      "source": "halayqa"
+    }
+  ]
+}

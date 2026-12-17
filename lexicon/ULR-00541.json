@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00541",
+  "language": "ugaritic",
+  "lemma": "/ḫ-t(-t)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "brechen, nachgeben",
+        "en": "to break, yield",
+        "he": "להישבר",
+        "ru": "ломаться, сдаваться",
+        "uk": "ламатися, здаватися"
+      },
+      "id": "ULR-00541-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-t(-t)/",
+      "key": "/ḫ-t(-t)/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2152",
+      "label": "/ḫ-t(-t)/",
+      "page": "409",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-t(-t)/",
+      "key": "1:|x-t(-t)|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "54:4",
+      "label": "√ḫtt",
+      "page": "54",
+      "source": "kwu"
+    }
+  ]
+}

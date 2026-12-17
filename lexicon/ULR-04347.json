@@ -1,0 +1,82 @@
+{
+  "id": "ULR-04347",
+  "language": "ugaritic",
+  "lemma": "ḥdr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kammer",
+        "en": "room, chamber",
+        "he": "חדר",
+        "ru": "комната",
+        "uk": "кімната"
+      },
+      "id": "ULR-04347-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥdr",
+      "key": "ḥdr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1823",
+      "label": "ḥdr",
+      "page": "350",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥdr",
+      "key": "1:|H-d-r| (1)#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥdr",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥdr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "44:2",
+      "label": "ḥdr",
+      "page": "44",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled ḥdr in DULAT; cites DUL 355, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "154:2",
+      "label": "(ḥdr(t)",
+      "page": "154",
+      "source": "halayqa"
+    }
+  ]
+}

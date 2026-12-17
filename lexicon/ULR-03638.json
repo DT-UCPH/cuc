@@ -1,0 +1,82 @@
+{
+  "id": "ULR-03638",
+  "language": "ugaritic",
+  "lemma": "yr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Frühregen",
+        "en": "early rain",
+        "he": "יורה",
+        "ru": "ранний дождь",
+        "uk": "ранній дощ"
+      },
+      "id": "ULR-03638-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yr",
+      "key": "yr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4851",
+      "label": "yr",
+      "page": "961–962",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|w-r-y| (1)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "yr",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "yr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "141:1",
+      "label": "yr",
+      "page": "141",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 977, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "368:4",
+      "label": "y(w)r/h",
+      "page": "368",
+      "source": "halayqa"
+    }
+  ]
+}

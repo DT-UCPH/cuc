@@ -1,0 +1,117 @@
+{
+  "id": "ULR-00356",
+  "language": "ugaritic",
+  "lemma": "/y-ṯ-b/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sich setzen, Platz nehmen, sich inthronisieren, wohnen",
+        "en": "to sit down, take a seat, enthrone oneself, reside",
+        "he": "לשבת, להתיישב, לשבת על כס המלוכה, להתגורר",
+        "ru": "садиться, восседать, воцаряться, жить",
+        "uk": "сідати, воссідати, воцарятися, жити"
+      },
+      "id": "ULR-00356-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "verweilen, anhalten, sich beruhigen",
+        "en": "to linger, stop, calm down",
+        "he": "להתמהמה, לעצור, להירגע",
+        "ru": "задерживаться, останавливаться, успокаиваться",
+        "uk": "затримуватися, зупинятися, заспокоюватися"
+      },
+      "id": "ULR-00356-2",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "jemanden setzen lassen; einsetzen, inthronisieren",
+        "en": "to make someone sit; to seat, install, enthrone",
+        "he": "להושיב; להציב, להמליך",
+        "ru": "усаживать; возводить на трон, назначать",
+        "uk": "садовити; возводити на трон, призначати"
+      },
+      "id": "ULR-00356-3",
+      "pos": "root",
+      "stem": "Š"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "gesetzt, eingesetzt oder inthronisiert werden",
+        "en": "to be seated, installed, enthroned",
+        "he": "להיות מושב, ממונה או מומלך",
+        "ru": "быть усаженным, назначенным, возведённым на трон",
+        "uk": "бути посадженим, призначеним, зведеним на трон"
+      },
+      "id": "ULR-00356-4",
+      "pos": "root",
+      "stem": "Šp"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-ṯ-b/",
+      "key": "/y-ṯ-b/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4931",
+      "label": "/y-ṯ-b/",
+      "page": "978–980",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|w-θ-b|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√yṯb",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "yṯb",
+      "note": "'sich setzen, sitzen; gesetzt, inthronisiert werden' belongs to the verbal root /y-ṯ-b/, not the occupational noun yṯb",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "143:2",
+      "label": "√yṯb",
+      "page": "143",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 994, the page of the DULAT article; 10 KTU lines in common with DULAT; same gloss",
+      "key": "373:5",
+      "label": "vṯ/Šb",
+      "page": "373",
+      "source": "halayqa"
+    }
+  ]
+}

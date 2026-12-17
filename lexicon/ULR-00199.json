@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00199",
+  "language": "ugaritic",
+  "lemma": "/n-g-ḥ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "stoßen",
+        "en": "to butt, gore",
+        "he": "לנגוח",
+        "ru": "бодать",
+        "uk": "буцати"
+      },
+      "id": "ULR-00199-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-g-ḥ/",
+      "key": "/n-g-ḥ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3066",
+      "label": "/n-g-ḥ/",
+      "page": "614",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-g-ḥ/",
+      "key": "2:|n-g-ħ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ngḥ",
+      "note": "the same verb as /n-g-ḥ/; KWU 86:9 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "86:9",
+      "label": "√ngḥ",
+      "page": "86",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 622, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "233:4",
+      "label": "ngḥ",
+      "page": "233",
+      "source": "halayqa"
+    }
+  ]
+}

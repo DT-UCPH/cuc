@@ -1,0 +1,118 @@
+{
+  "homonym": "II",
+  "id": "ULR-02051",
+  "language": "ugaritic",
+  "lemma": "lḥ",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Tafel, besonders Brieftafel; Schreiben, Botschaft",
+        "en": "tablet, especially a letter tablet; missive, message",
+        "he": "לוח, במיוחד לוח מכתב; איגרת, הודעה",
+        "ru": "табличка, особенно письмо на табличке; послание, сообщение",
+        "uk": "табличка, особливо лист на табличці; послання, повідомлення"
+      },
+      "id": "ULR-02051-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lḥ (II)",
+      "key": "lḥ (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2486",
+      "label": "lḥ (II)",
+      "page": "490–491",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "lḥt",
+      "note": "DULAT lḥt is a cross-reference to lḥ (II), not a separate lexeme",
+      "sense": "ULR-02051-1",
+      "source": "cuc-lexicon"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "lḥ",
+      "note": "explicit cross-reference '*lḥ see lḥt'; lḥt is the tablet word, so DULAT lḥ (II), not 'cheek'",
+      "sense": "ULR-02051-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "lḥt",
+      "note": "'tablet' belongs to lḥ (II), to which DULAT lḥt redirects",
+      "sense": "ULR-02051-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "lḥ-II",
+      "note": "'(Brief-)Tafel (Pl.)' = DULAT lḥ (II) 'missive, message'",
+      "sense": "ULR-02051-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "lḥt-II",
+      "note": "the cross-reference to lḥ II belongs to the letter-tablet/message noun",
+      "sense": "ULR-02051-1",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2494",
+      "label": "lḥ (II)",
+      "page": "493",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "64:5",
+      "label": "lḥ*₂",
+      "page": "64",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "65:1",
+      "label": "lḥt",
+      "page": "65",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 495, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "207:5",
+      "label": "l(w)ḥ",
+      "page": "207",
+      "source": "halayqa"
+    }
+  ]
+}

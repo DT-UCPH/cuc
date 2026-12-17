@@ -1,0 +1,47 @@
+{
+  "id": "ULR-02710",
+  "language": "ugaritic",
+  "lemma": "pls/śbʕl",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT: PN",
+      "gloss": {
+        "de": "Personenname",
+        "en": "personal name",
+        "he": "שם פרטי",
+        "ru": "личное имя",
+        "uk": "особове ім'я"
+      },
+      "id": "ULR-02710-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pls/śbʕl",
+      "key": "pls/śbʕl",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3316",
+      "label": "pls/śbʕl",
+      "page": "662",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pls/śbʕl",
+      "key": "2:|p-l-s|#1",
+      "source": "glos"
+    }
+  ]
+}

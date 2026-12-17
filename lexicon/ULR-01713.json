@@ -1,0 +1,46 @@
+{
+  "id": "ULR-01713",
+  "language": "ugaritic",
+  "lemma": "ỉštnm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Zunftmitglied",
+        "en": "a guild member",
+        "he": "חבר אגודה",
+        "ru": "член корпорации",
+        "uk": "член корпорації"
+      },
+      "id": "ULR-01713-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉštnm",
+      "key": "ištnm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "681",
+      "label": "ỉštnm",
+      "page": "116",
+      "source": "dulat"
+    }
+  ]
+}

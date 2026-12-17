@@ -1,0 +1,56 @@
+{
+  "id": "ULR-03047",
+  "language": "ugaritic",
+  "lemma": "rḥmy",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, KWU, LUPT",
+      "gloss": {
+        "de": "Raḥmay (die Barmherzige)",
+        "en": "Rahmay (the Merciful)",
+        "he": "רחמי",
+        "ru": "Рахмай (Милосердная)",
+        "uk": "Рахмай (Милосердна)"
+      },
+      "id": "ULR-03047-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rḥmy",
+      "key": "rḥmy",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3639",
+      "label": "rḥmy",
+      "page": "726",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "rḥmy",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT",
+      "key": "106:8",
+      "label": "rḥmy",
+      "page": "106",
+      "source": "kwu"
+    }
+  ]
+}

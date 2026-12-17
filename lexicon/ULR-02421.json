@@ -1,0 +1,53 @@
+{
+  "id": "ULR-02421",
+  "language": "ugaritic",
+  "lemma": "mḥṯ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ausguss",
+        "en": "spout (of a cup)",
+        "he": "זרבובית",
+        "ru": "носик (чаши)",
+        "uk": "носик (чаші)"
+      },
+      "id": "ULR-02421-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mḥṯ",
+      "key": "mḥṯ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2672",
+      "label": "mḥṯ",
+      "page": "532",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mḥṯ",
+      "key": "1:|ħ-S-w/y|#2",
+      "source": "glos"
+    }
+  ]
+}

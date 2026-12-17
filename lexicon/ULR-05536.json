@@ -1,0 +1,49 @@
+{
+  "id": "ULR-05536",
+  "language": "ugaritic",
+  "lemma": "ẓmʔ",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "EUPT (LUPT ẓmˀ): verb 2; gloss: KWU, LUPT",
+      "gloss": {
+        "de": "durstig sein",
+        "en": "to be thirsty",
+        "he": "לצמוא",
+        "ru": "жаждать",
+        "uk": "відчувати спрагу"
+      },
+      "id": "ULR-05536-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ẓmˀ",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "mẓma",
+      "note": "LUPT refers this form to ẓmʔ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "145:2",
+      "label": "√ẓmʾ",
+      "page": "145",
+      "source": "kwu"
+    }
+  ]
+}

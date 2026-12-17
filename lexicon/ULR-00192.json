@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00192",
+  "language": "ugaritic",
+  "lemma": "/n-d(-y)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "werfen",
+        "en": "to throw, cast off",
+        "he": "להשליך",
+        "ru": "бросать, сбрасывать",
+        "uk": "кидати, скидати"
+      },
+      "id": "ULR-00192-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-d(-y)/",
+      "key": "/n-d(-y)/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3059",
+      "label": "/n-d(-y)/",
+      "page": "613",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-d(-y)/",
+      "key": "2:|n-d-y|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "86:7",
+      "label": "√ndy",
+      "page": "86",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled /n-d(-y)/ in DULAT; cites DUL 621, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "233:2",
+      "label": "nd(y)/h",
+      "page": "233",
+      "source": "halayqa"
+    }
+  ]
+}

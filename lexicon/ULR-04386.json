@@ -1,0 +1,59 @@
+{
+  "id": "ULR-04386",
+  "language": "ugaritic",
+  "lemma": "ḥmṯ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Bauch",
+        "en": "belly",
+        "he": "בטן",
+        "ru": "живот",
+        "uk": "живіт"
+      },
+      "id": "ULR-04386-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥmṯ",
+      "key": "ḥmṯ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1872",
+      "label": "ḥmṯ",
+      "page": "360",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥmṯ",
+      "key": "1:|ħ-m-θ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 365, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "160:3",
+      "label": "ḥmṯ/š",
+      "page": "160",
+      "source": "halayqa"
+    }
+  ]
+}

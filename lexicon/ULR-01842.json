@@ -1,0 +1,73 @@
+{
+  "id": "ULR-01842",
+  "language": "ugaritic",
+  "lemma": "knp",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Flügel",
+        "en": "wing",
+        "he": "כנף",
+        "ru": "крыло",
+        "uk": "крило"
+      },
+      "id": "ULR-01842-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states knp",
+      "key": "knp",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2309",
+      "label": "knp",
+      "page": "445",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|k-n-p|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "knp",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "58:15",
+      "label": "knp",
+      "page": "58",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT; same gloss",
+      "key": "188:2",
+      "label": "knp",
+      "page": "188",
+      "source": "halayqa"
+    }
+  ]
+}

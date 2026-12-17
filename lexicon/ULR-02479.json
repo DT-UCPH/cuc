@@ -1,0 +1,59 @@
+{
+  "id": "ULR-02479",
+  "language": "ugaritic",
+  "lemma": "mṯpṭ/ẓ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Rechtsspruch, Gewalt",
+        "en": "judgement, authority",
+        "he": "משפט",
+        "ru": "суд, власть",
+        "uk": "суд, влада"
+      },
+      "id": "ULR-02479-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṯpṭ/ẓ",
+      "key": "mṯpṭ/ẓ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2982",
+      "label": "mṯpṭ/ẓ",
+      "page": "597–598",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṯpṭ/ẓ",
+      "key": "2:|θ-p-ṭ|#10",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 606, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "352:5",
+      "label": "(mṯpṭ/ẓ / mšpṭ",
+      "page": "352",
+      "source": "halayqa"
+    }
+  ]
+}

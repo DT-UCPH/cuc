@@ -1,0 +1,50 @@
+{
+  "id": "ULR-02502",
+  "language": "ugaritic",
+  "lemma": "nbšt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Lebewesen",
+        "en": "living beings",
+        "he": "בעלי חיים",
+        "ru": "живые существа",
+        "uk": "живі істоти"
+      },
+      "id": "ULR-02502-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nbšt",
+      "key": "nbšt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3043",
+      "label": "nbšt",
+      "page": "610",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nbšt",
+      "key": "2:|n-p-S|#7",
+      "source": "glos"
+    }
+  ]
+}

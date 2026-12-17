@@ -1,0 +1,66 @@
+{
+  "homonym": "II",
+  "id": "ULR-04338",
+  "language": "ugaritic",
+  "lemma": "ḥbr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Beschwörer, Exorzist, Magier",
+        "en": "exorcist, conjurer, magician",
+        "he": "מגרש שדים, מכשף",
+        "ru": "заклинатель, экзорцист, маг",
+        "uk": "заклинач, екзорцист, маг"
+      },
+      "id": "ULR-04338-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥbr (II)",
+      "key": "ḥbr (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1813",
+      "label": "ḥbr (II)",
+      "page": "348",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥbr (II)",
+      "key": "1:|H-b-r| (3)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ḥbr-II",
+      "note": "'Beschwörer, Magier' = DULAT ḥbr (II) 'exorcist'",
+      "sense": "ULR-04338-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "43:11",
+      "label": "ḥbr₂*",
+      "page": "43",
+      "source": "kwu"
+    }
+  ]
+}

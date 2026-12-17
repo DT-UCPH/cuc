@@ -1,0 +1,47 @@
+{
+  "id": "ULR-00299",
+  "language": "ugaritic",
+  "lemma": "/r-š-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "erhalten, haben",
+        "en": "to receive, have",
+        "he": "לקבל",
+        "ru": "получать, иметь",
+        "uk": "отримувати, мати"
+      },
+      "id": "ULR-00299-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-š-y/",
+      "key": "/r-š-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3700",
+      "label": "/r-š-y/",
+      "page": "737",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-š-y/",
+      "key": "2:|r-S-y|#2",
+      "source": "glos"
+    }
+  ]
+}

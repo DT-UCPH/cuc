@@ -1,0 +1,77 @@
+{
+  "id": "ULR-00384",
+  "language": "ugaritic",
+  "lemma": "/š-d-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "gießen, einschenken",
+        "en": "to pour",
+        "he": "לשפוך, למזוג",
+        "ru": "лить, наливать",
+        "uk": "лити, наливати"
+      },
+      "id": "ULR-00384-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "gegossen, eingeschenkt werden",
+        "en": "to be poured",
+        "he": "להישפך, להימזג",
+        "ru": "быть вылитым, налитым",
+        "uk": "бути вилитим, налитим"
+      },
+      "id": "ULR-00384-2",
+      "pos": "root",
+      "stem": "Gp"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-d-y/",
+      "key": "/š-d-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4000",
+      "label": "/š-d-y/",
+      "page": "799",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-d-y/",
+      "key": "2:|s1-d-y|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "šdw",
+      "note": "the same verb as /š-d-y/; KWU 118:9 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "118:9",
+      "label": "√šdy/w",
+      "page": "118",
+      "source": "kwu"
+    }
+  ]
+}

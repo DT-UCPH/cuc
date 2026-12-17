@@ -1,0 +1,83 @@
+{
+  "homonym": "I",
+  "id": "ULR-04862",
+  "language": "ugaritic",
+  "lemma": "ṯnn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Bogenschütze, besonders Streitwagenbogenschütze",
+        "en": "archer, especially a chariot archer",
+        "he": "קשת, במיוחד קשת מרכבה",
+        "ru": "лучник, особенно колесничный лучник",
+        "uk": "лучник, особливо колісничний лучник"
+      },
+      "id": "ULR-04862-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯnn (I)",
+      "key": "ṯnn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4580",
+      "label": "ṯnn (I)",
+      "page": "909",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯnn (I)",
+      "key": "2:|θ-n-n|Cf. |θ-n|#3",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ṯnn",
+      "note": "'archer' = DULAT ṯnn (I), not the personal name",
+      "sense": "ULR-04862-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ṯnn",
+      "note": "'Streitwagen-Bogenschütze' = DULAT ṯnn (I), not the personal name",
+      "sense": "ULR-04862-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "134:14",
+      "label": "ṯnn",
+      "page": "134",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 922, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "351:2",
+      "label": "ṯnn / šn(’)n",
+      "page": "351",
+      "source": "halayqa"
+    }
+  ]
+}

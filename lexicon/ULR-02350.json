@@ -1,0 +1,73 @@
+{
+  "id": "ULR-02350",
+  "language": "ugaritic",
+  "lemma": "mšbʕt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "siebte (Frau)",
+        "en": "seventh (wife)",
+        "he": "השביעית",
+        "ru": "седьмая (жена)",
+        "uk": "сьома (дружина)"
+      },
+      "id": "ULR-02350-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mšbʕt",
+      "key": "mšbʕt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2904",
+      "label": "mšbʕt",
+      "page": "582",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mšbʕt",
+      "key": "2:|s1-b-ʕ|#11",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mšbʿt",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mšbˁt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "80:14",
+      "label": "mšbʿt*",
+      "page": "80",
+      "source": "kwu"
+    }
+  ]
+}

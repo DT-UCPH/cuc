@@ -1,34 +1,34 @@
 {"schemaVersion": 1, "tablet": "KTU 9.509", "tfVersion": "0.4.0", "lines": [
  {"line": "KTU 9.509 1", "words": [
   {"tokenId": 189906, "surface": "n", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "~n", "dulat": "-n (I)", "pos": "encl. morph.", "gloss": "", "comment": ""},
-   {"analysis": "+n", "dulat": "-n (IV)", "pos": "contracted suff. pn. morph. used with a vb", "gloss": "him/her/it", "comment": ""}
+   {"analysis": "~n", "dulat": "-n (I)", "pos": "encl. morph.", "gloss": "", "comment": "", "lexemes": [{"id": "ULR-00038"}]},
+   {"analysis": "+n", "dulat": "-n (IV)", "pos": "contracted suff. pn. morph. used with a vb", "gloss": "him/her/it", "comment": "", "lexemes": [{"id": "ULR-00041"}]}
   ]}
  ]},
  {"line": "KTU 9.509 2", "words": [
   {"tokenId": 189907, "surface": "x", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+   {"analysis": "", "dulat": "", "pos": "", "gloss": "", "comment": "", "lexemes": [{"unresolved": "not-found"}]}
   ]},
   {"tokenId": 189908, "surface": "bn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "b+n", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": ""},
-   {"analysis": "bn(I)/", "dulat": "bn (I)", "pos": "n. m. sg. cstr. nom.", "gloss": "son", "comment": ""},
-   {"analysis": "bn(I)/", "dulat": "bn (I)", "pos": "n. m. sg. abs. nom.", "gloss": "son", "comment": ""},
-   {"analysis": "bn(II)", "dulat": "bn (II)", "pos": "prep.", "gloss": "between", "comment": ""},
-   {"analysis": "bn[", "dulat": "/b-n/", "pos": "vb G suffc. 3 m. sg.", "gloss": "to understand", "comment": ""},
-   {"analysis": "bn[", "dulat": "/b-n/", "pos": "vb G impv. 2", "gloss": "to understand", "comment": ""}
+   {"analysis": "b+n", "dulat": "b", "pos": "prep.", "gloss": "in", "comment": "", "lexemes": [{"id": "ULR-01009"}]},
+   {"analysis": "bn(I)/", "dulat": "bn (I)", "pos": "n. m. sg. cstr. nom.", "gloss": "son", "comment": "", "lexemes": [{"id": "ULR-01068"}]},
+   {"analysis": "bn(I)/", "dulat": "bn (I)", "pos": "n. m. sg. abs. nom.", "gloss": "son", "comment": "", "lexemes": [{"id": "ULR-01068"}]},
+   {"analysis": "bn(II)", "dulat": "bn (II)", "pos": "prep.", "gloss": "between", "comment": "", "lexemes": [{"id": "ULR-01069"}]},
+   {"analysis": "bn[", "dulat": "/b-n/", "pos": "vb G suffc. 3 m. sg.", "gloss": "to understand", "comment": "", "lexemes": [{"id": "ULR-00055", "sense": "ULR-00055-1"}]},
+   {"analysis": "bn[", "dulat": "/b-n/", "pos": "vb G impv. 2", "gloss": "to understand", "comment": "", "lexemes": [{"id": "ULR-00055", "sense": "ULR-00055-1"}]}
   ]},
   {"tokenId": 189909, "surface": "ḫx", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT: NOT FOUND"}
+   {"analysis": "", "dulat": "", "pos": "", "gloss": "", "comment": "DULAT: NOT FOUND", "lexemes": [{"unresolved": "not-found"}]}
   ]}
  ]},
  {"line": "KTU 9.509 3", "words": [
   {"tokenId": 189910, "surface": "xṭx", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT: NOT FOUND"}
+   {"analysis": "", "dulat": "", "pos": "", "gloss": "", "comment": "DULAT: NOT FOUND", "lexemes": [{"unresolved": "not-found"}]}
   ]}
  ]},
  {"line": "KTU 9.509 4", "words": [
   {"tokenId": 189911, "surface": "xx", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+   {"analysis": "", "dulat": "", "pos": "", "gloss": "", "comment": "", "lexemes": [{"unresolved": "not-found"}]}
   ]}
  ]}
 ]}

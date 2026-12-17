@@ -1,0 +1,43 @@
+{
+  "id": "ULR-02326",
+  "language": "ugaritic",
+  "lemma": "mtqt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Süßbrot",
+        "en": "sweet cake",
+        "he": "עוגה מתוקה",
+        "ru": "сладкая лепёшка",
+        "uk": "солодкий корж"
+      },
+      "id": "ULR-02326-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mtqt",
+      "key": "mtqt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2957",
+      "label": "mtqt",
+      "page": "593",
+      "source": "dulat"
+    }
+  ]
+}

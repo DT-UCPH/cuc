@@ -1,0 +1,47 @@
+{
+  "id": "ULR-00533",
+  "language": "ugaritic",
+  "lemma": "/ḫ-r(-r)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "Krämpfe haben",
+        "en": "to have spasms",
+        "he": "להתכווץ",
+        "ru": "страдать спазмами",
+        "uk": "мати спазми"
+      },
+      "id": "ULR-00533-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-r(-r)/",
+      "key": "/ḫ-r(-r)/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2114",
+      "label": "/ḫ-r(-r)/",
+      "page": "401",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|x-r-r| (3)#1",
+      "source": "glos"
+    }
+  ]
+}

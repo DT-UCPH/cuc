@@ -1,0 +1,82 @@
+{
+  "id": "ULR-00838",
+  "language": "ugaritic",
+  "lemma": "ảps",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ende, Rand",
+        "en": "end, edge",
+        "he": "אפס, קצה",
+        "ru": "конец, край",
+        "uk": "кінець, край"
+      },
+      "id": "ULR-00838-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảps",
+      "key": "aps",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "509",
+      "label": "ảps",
+      "page": "88",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-p-s|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ảps",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "aps",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "6:12",
+      "label": "aps",
+      "page": "6",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 91, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "59:2",
+      "label": "(a)ps",
+      "page": "59",
+      "source": "halayqa"
+    }
+  ]
+}

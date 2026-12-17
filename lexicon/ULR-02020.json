@@ -1,0 +1,53 @@
+{
+  "id": "ULR-02020",
+  "language": "ugaritic",
+  "lemma": "llḫ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Teil des Geschirrs",
+        "en": "part of a harness",
+        "he": "חלק מרתמה",
+        "ru": "часть сбруи",
+        "uk": "частина збруї"
+      },
+      "id": "ULR-02020-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states llḫ",
+      "key": "llḫ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2503",
+      "label": "llḫ",
+      "page": "494",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states llḫ",
+      "key": "2:|l-l-x|#1",
+      "source": "glos"
+    }
+  ]
+}

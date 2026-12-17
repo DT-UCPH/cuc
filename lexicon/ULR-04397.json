@@ -1,0 +1,59 @@
+{
+  "id": "ULR-04397",
+  "language": "ugaritic",
+  "lemma": "ḥq",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT; DULAT: meaning unknown",
+      "gloss": {
+        "de": "Schoß",
+        "en": "lap, bosom",
+        "he": "חיק",
+        "ru": "лоно, колени",
+        "uk": "лоно, коліна"
+      },
+      "id": "ULR-04397-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥq",
+      "key": "ḥq",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1885",
+      "label": "ḥq",
+      "page": "362",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥq",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "46:9",
+      "label": "ḥq**",
+      "page": "46",
+      "source": "kwu"
+    }
+  ]
+}

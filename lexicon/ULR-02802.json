@@ -1,0 +1,50 @@
+{
+  "id": "ULR-02802",
+  "language": "ugaritic",
+  "lemma": "pġ(n)dr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Decke, Mantel",
+        "en": "blanket, cloak",
+        "he": "שמיכה, גלימה",
+        "ru": "одеяло, плащ",
+        "uk": "ковдра, плащ"
+      },
+      "id": "ULR-02802-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pġ(n)dr",
+      "key": "pġ(n)dr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3286",
+      "label": "pġ(n)dr",
+      "page": "655",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pġ(n)dr",
+      "key": "2:|p-γ-(n-)d-r|#2",
+      "source": "glos"
+    }
+  ]
+}

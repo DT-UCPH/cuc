@@ -1,0 +1,66 @@
+{
+  "id": "ULR-01830",
+  "language": "ugaritic",
+  "lemma": "kmsk",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Stückchen",
+        "en": "small piece",
+        "he": "פירור",
+        "ru": "кусочек",
+        "uk": "шматочок"
+      },
+      "id": "ULR-01830-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kmsk",
+      "key": "kmsk",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2293",
+      "label": "kmsk",
+      "page": "441–442",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|k-m-s-k|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "kmsk",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "the only lexeme spelled so",
+      "key": "58:10",
+      "label": "kmsk",
+      "page": "58",
+      "source": "kwu"
+    }
+  ]
+}

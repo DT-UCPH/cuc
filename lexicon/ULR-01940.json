@@ -1,0 +1,56 @@
+{
+  "id": "ULR-01940",
+  "language": "ugaritic",
+  "lemma": "ky",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to k (II): ULR-01733; gloss: DULAT, LUPT",
+      "gloss": {
+        "de": "dass, denn",
+        "en": "that, because",
+        "he": "כי",
+        "ru": "что, ибо",
+        "uk": "що, бо"
+      },
+      "id": "ULR-01940-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ky",
+      "key": "ky",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2439",
+      "label": "ky",
+      "page": "469",
+      "source": "dulat"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "ky",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "62:3",
+      "label": "ky",
+      "page": "62",
+      "source": "kwu"
+    }
+  ]
+}

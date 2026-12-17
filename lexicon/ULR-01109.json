@@ -1,0 +1,41 @@
+{
+  "homonym": "II",
+  "id": "ULR-01109",
+  "language": "ugaritic",
+  "lemma": "bqʕt",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT: TN",
+      "gloss": {
+        "de": "Ortsname",
+        "en": "place name",
+        "he": "שם מקום",
+        "ru": "топоним",
+        "uk": "топонім"
+      },
+      "id": "ULR-01109-1",
+      "pos": "toponym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bqʕt (II)",
+      "key": "bqʕt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1250",
+      "label": "bqʕt (II)",
+      "page": "232",
+      "source": "dulat"
+    }
+  ]
+}

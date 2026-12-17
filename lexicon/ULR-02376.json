@@ -1,0 +1,77 @@
+{
+  "id": "ULR-02376",
+  "language": "ugaritic",
+  "lemma": "mštʕlt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Geweihte",
+        "en": "consecrated woman",
+        "he": "מוקדשת",
+        "ru": "посвящённая женщина",
+        "uk": "присвячена жінка"
+      },
+      "id": "ULR-02376-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mštʕlt",
+      "key": "mštʕlt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2936",
+      "label": "mštʕlt",
+      "page": "587–588",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mštʕlt",
+      "key": "1:|ʕ-l-y|#14",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "mštˁltm",
+      "note": "the dual of mštʕlt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "81:8",
+      "label": "mštʿltm",
+      "page": "81",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled mštʕlt in DULAT; cites DUL 595, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "81:1",
+      "label": "m(št)ʿlh",
+      "page": "81",
+      "source": "halayqa"
+    }
+  ]
+}

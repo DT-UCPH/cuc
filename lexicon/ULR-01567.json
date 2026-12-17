@@ -1,0 +1,50 @@
+{
+  "homonym": "I",
+  "id": "ULR-01567",
+  "language": "ugaritic",
+  "lemma": "ỉlỉb",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ilʔibu, der Ahnen- bzw. Vatergott",
+        "en": "Ilʔibu, the ancestral/father god",
+        "he": "אִלאִבֻ, אל האבות",
+        "ru": "Илибу, бог-предок",
+        "uk": "Ілібу, бог-предок"
+      },
+      "id": "ULR-01567-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉlỉb (I)",
+      "key": "ilib (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "266",
+      "label": "ỉlỉb (I)",
+      "page": "50",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ilib",
+      "note": "'Göttername' = DULAT ỉlỉb (I), the father god",
+      "sense": "ULR-01567-1",
+      "source": "lupt"
+    }
+  ]
+}

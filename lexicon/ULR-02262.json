@@ -1,0 +1,50 @@
+{
+  "id": "ULR-02262",
+  "language": "ugaritic",
+  "lemma": "mrdt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Teppich",
+        "en": "rug, tapestry",
+        "he": "שטיח",
+        "ru": "ковёр",
+        "uk": "килим"
+      },
+      "id": "ULR-02262-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mrdt",
+      "key": "mrdt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2826",
+      "label": "mrdt",
+      "page": "566",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-r-d-D|#3",
+      "source": "glos"
+    }
+  ]
+}

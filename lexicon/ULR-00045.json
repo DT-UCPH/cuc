@@ -1,0 +1,47 @@
+{
+  "homonym": "I",
+  "id": "ULR-00045",
+  "language": "ugaritic",
+  "lemma": "-y",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "mein; mich, mir",
+        "en": "my, mine; me, for me",
+        "he": "שלי; אותי, לי",
+        "ru": "мой; меня, мне",
+        "uk": "мій; мене, мені"
+      },
+      "id": "ULR-00045-1",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states -y (I)",
+      "key": "-y (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4692",
+      "label": "-y (I)",
+      "page": "931",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "y-II",
+      "note": "'Pronominalsuffix 1.c.sg.' is the first-person singular suffix -y, not the vocative y selected by spelling alone",
+      "sense": "ULR-00045-1",
+      "source": "lupt"
+    }
+  ]
+}

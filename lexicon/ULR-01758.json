@@ -1,0 +1,62 @@
+{
+  "id": "ULR-01758",
+  "language": "ugaritic",
+  "lemma": "kbs/ś",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Walker",
+        "en": "fuller",
+        "he": "כובס",
+        "ru": "сукновал",
+        "uk": "сукновал"
+      },
+      "id": "ULR-01758-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kbs/ś",
+      "key": "kbs/ś",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2206",
+      "label": "kbs/ś",
+      "page": "424",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kbs/ś",
+      "key": "1:|k-B-S| (1)#7",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 429, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "183:4",
+      "label": "kbS",
+      "page": "183",
+      "source": "halayqa"
+    }
+  ],
+  "variants": [
+    "ULR-05079"
+  ]
+}

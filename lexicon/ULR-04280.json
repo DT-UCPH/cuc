@@ -1,0 +1,74 @@
+{
+  "homonym": "I",
+  "id": "ULR-04280",
+  "language": "ugaritic",
+  "lemma": "ʕṣr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Vogel; Hausgeflügel",
+        "en": "bird; domestic fowl",
+        "he": "ציפור; עוף בית",
+        "ru": "птица; домашняя птица",
+        "uk": "птах; свійська птиця"
+      },
+      "id": "ULR-04280-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕṣr (I)",
+      "key": "ʕṣr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1051",
+      "label": "ʕṣr (I)",
+      "page": "184",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕṣr (I)",
+      "key": "1:|ʕ-ṣ-r|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ʿṣr",
+      "note": "'bird' (confirming the auto-link)",
+      "sense": "ULR-04280-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁṣr",
+      "note": "'Vogel' = bird",
+      "sense": "ULR-04280-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "20:7",
+      "label": "ʿṣr",
+      "page": "20",
+      "source": "kwu"
+    }
+  ]
+}

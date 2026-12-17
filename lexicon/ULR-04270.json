@@ -1,0 +1,78 @@
+{
+  "homonym": "II",
+  "id": "ULR-04270",
+  "language": "ugaritic",
+  "lemma": "ʕšrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Zehnergruppe",
+        "en": "a group of ten",
+        "he": "עשירייה",
+        "ru": "десяток",
+        "uk": "десяток"
+      },
+      "id": "ULR-04270-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕšrt (II)",
+      "key": "ʕšrt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1063",
+      "label": "ʕšrt (II)",
+      "page": "187",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕšrt (II)",
+      "key": "1:|ʕ-s2-r| (2)#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁšr-III",
+      "note": "CROSS-LEMMA: 'Zehnzahl' = DULAT ʕšrt (II) n. 'group of ten' p.187, not ʕšr (I) 'ten' which is ˁšr-II",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁšrt-II",
+      "note": "'Zehnergruppe' = DULAT ʕšrt (II) 'group of ten'",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "20:17",
+      "label": "ʿšrt₂",
+      "page": "20",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "5 KTU lines in common with DULAT; same gloss",
+      "key": "93:1",
+      "label": "ʿš/śrt/h",
+      "page": "93",
+      "source": "halayqa"
+    }
+  ]
+}

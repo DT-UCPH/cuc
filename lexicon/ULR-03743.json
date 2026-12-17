@@ -1,0 +1,82 @@
+{
+  "id": "ULR-03743",
+  "language": "ugaritic",
+  "lemma": "yṯn",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "alt, ranzig",
+        "en": "old, rancid",
+        "he": "ישן",
+        "ru": "старый, прогорклый",
+        "uk": "старий, згірклий"
+      },
+      "id": "ULR-03743-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yṯn",
+      "key": "yṯn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4935",
+      "label": "yṯn",
+      "page": "980",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yṯn",
+      "key": "2:|y-θ-n|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "yṯn-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "yṯn-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "143:4",
+      "label": "yṯn*",
+      "page": "143",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 996, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "375:2",
+      "label": "yṯ/šn",
+      "page": "375",
+      "source": "halayqa"
+    }
+  ]
+}

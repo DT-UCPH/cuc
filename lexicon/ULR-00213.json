@@ -1,0 +1,117 @@
+{
+  "id": "ULR-00213",
+  "language": "ugaritic",
+  "lemma": "/n-s-k/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "gießen, ausgießen, verschütten",
+        "en": "to pour out, spill",
+        "he": "לצקת, לשפוך",
+        "ru": "лить, выливать, проливать",
+        "uk": "лити, виливати, проливати"
+      },
+      "id": "ULR-00213-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "ausgegossen werden",
+        "en": "to be poured out",
+        "he": "להישפך",
+        "ru": "быть вылитым",
+        "uk": "бути вилитим"
+      },
+      "id": "ULR-00213-2",
+      "pos": "root",
+      "stem": "Gp"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "ein Trankopfer ausgießen",
+        "en": "to pour a libation",
+        "he": "לנסוך נסך",
+        "ru": "совершать возлияние",
+        "uk": "здійснювати узливання"
+      },
+      "id": "ULR-00213-3",
+      "pos": "root",
+      "stem": "D"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "fließen lassen",
+        "en": "to make run or flow",
+        "he": "להזרים",
+        "ru": "заставлять течь",
+        "uk": "змушувати текти"
+      },
+      "id": "ULR-00213-4",
+      "pos": "root",
+      "stem": "Š"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-s-k/",
+      "key": "/n-s-k/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3178",
+      "label": "/n-s-k/",
+      "page": "635",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-s-k/",
+      "key": "2:|n-s-k|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "nsk-I",
+      "note": "the G/Gp/D verbal entry 'ausgießen' belongs to /n-s-k/, not the metalworker noun selected by spelling alone",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "sk-III",
+      "note": "the same verb as /n-s-k/; Halayqa 240:1 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "90:9",
+      "label": "√nsk",
+      "page": "90",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 644, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "240:1",
+      "label": "nsk",
+      "page": "240",
+      "source": "halayqa"
+    }
+  ]
+}

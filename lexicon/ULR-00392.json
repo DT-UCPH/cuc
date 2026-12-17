@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00392",
+  "language": "ugaritic",
+  "lemma": "/š-l-w/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "ruhig sein",
+        "en": "to be at rest",
+        "he": "לשלות",
+        "ru": "быть спокойным",
+        "uk": "бути спокійним"
+      },
+      "id": "ULR-00392-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-l-w/",
+      "key": "/š-l-w/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4054",
+      "label": "/š-l-w/",
+      "page": "810",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-l-w/",
+      "key": "2:|s1-l-w|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "šlw",
+      "note": "the same verb as /š-l-w/; KWU 120:2 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "120:2",
+      "label": "√šlw",
+      "page": "120",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 821, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "325:4",
+      "label": "šlw/h",
+      "page": "325",
+      "source": "halayqa"
+    }
+  ]
+}

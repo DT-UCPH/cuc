@@ -1,0 +1,47 @@
+{
+  "id": "ULR-04842",
+  "language": "ugaritic",
+  "lemma": "ṯmnỉd",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADV; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "achtmal",
+        "en": "eight times",
+        "he": "שמונה פעמים",
+        "ru": "восемь раз",
+        "uk": "вісім разів"
+      },
+      "id": "ULR-04842-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯmnỉd",
+      "key": "ṯmnid",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4555",
+      "label": "ṯmnỉd",
+      "page": "903",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯmnỉd",
+      "key": "2:|θ-m-n-y|#5",
+      "source": "glos"
+    }
+  ]
+}

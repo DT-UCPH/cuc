@@ -1,0 +1,57 @@
+{
+  "id": "ULR-00130",
+  "language": "ugaritic",
+  "lemma": "/k-r-b/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS",
+      "gloss": {
+        "de": "krümmen",
+        "en": "to twist, bend",
+        "he": "לפתל",
+        "ru": "скручивать, сгибать",
+        "uk": "скручувати, згинати"
+      },
+      "id": "ULR-00130-1",
+      "pos": "verb",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /k-r-b/",
+      "key": "/k-r-b/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2334",
+      "label": "/k-r-b/",
+      "page": "450",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /k-r-b/",
+      "key": "1:|k-r-b| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|k-r-b| (2)#1",
+      "source": "glos"
+    }
+  ]
+}

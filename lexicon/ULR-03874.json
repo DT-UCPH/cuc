@@ -1,0 +1,78 @@
+{
+  "homonym": "I",
+  "id": "ULR-03874",
+  "language": "ugaritic",
+  "lemma": "šd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Feld, Grundstück",
+        "en": "field, plot of land",
+        "he": "שדה, חלקת אדמה",
+        "ru": "поле, участок",
+        "uk": "поле, ділянка"
+      },
+      "id": "ULR-03874-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šd (I)",
+      "key": "šd (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3993",
+      "label": "šd (I)",
+      "page": "795–797",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šd (I)",
+      "key": "2:|s2-d-w|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šd",
+      "note": "'field, plot, land, farm'",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šd-I",
+      "note": "'Feld, Gefilde' = DULAT šd (I) 'open field'",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "118:5",
+      "label": "šd₁",
+      "page": "118",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 808, the page of the DULAT article; 28 KTU lines in common with DULAT; same gloss",
+      "key": "312:1",
+      "label": "š/śd",
+      "page": "312",
+      "source": "halayqa"
+    }
+  ]
+}

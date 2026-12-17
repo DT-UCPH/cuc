@@ -1,0 +1,75 @@
+{
+  "homonym": "I",
+  "id": "ULR-02257",
+  "language": "ugaritic",
+  "lemma": "mrbd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Bettdecke, Tagesdecke",
+        "en": "bedspread, coverlet, counterpane",
+        "he": "כיסוי מיטה",
+        "ru": "покрывало, покрытие для кровати",
+        "uk": "покривало, покриття для ліжка"
+      },
+      "id": "ULR-02257-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mrbd (I)",
+      "key": "mrbd (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2823",
+      "label": "mrbd (I)",
+      "page": "565–566",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mrbd (I)",
+      "key": "2:|r-b-d|#3",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "mrbd",
+      "note": "'Decke' = DULAT mrbd (I) 'bedspread, counterpane', not the personal name",
+      "sense": "ULR-02257-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "77:5",
+      "label": "mrbd",
+      "page": "77",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 573, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "282:1",
+      "label": "mrbd",
+      "page": "282",
+      "source": "halayqa"
+    }
+  ]
+}

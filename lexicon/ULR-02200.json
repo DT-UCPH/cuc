@@ -1,0 +1,44 @@
+{
+  "homonym": "II",
+  "id": "ULR-02200",
+  "language": "ugaritic",
+  "lemma": "mm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to mh/y: ULR-02120; gloss: DULAT",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Wasser",
+        "en": "water",
+        "he": "מים",
+        "ru": "вода",
+        "uk": "вода"
+      },
+      "id": "ULR-02200-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mm (II)",
+      "key": "mm (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2754",
+      "label": "mm (II)",
+      "page": "552",
+      "source": "dulat"
+    }
+  ]
+}

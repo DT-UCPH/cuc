@@ -1,0 +1,66 @@
+{
+  "id": "ULR-04375",
+  "language": "ugaritic",
+  "lemma": "ḥmdrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "verdorrtes Land",
+        "en": "parched field",
+        "he": "שדה צחיח",
+        "ru": "иссохшее поле",
+        "uk": "висохле поле"
+      },
+      "id": "ULR-04375-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥmdrt",
+      "key": "ḥmdrt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1860",
+      "label": "ḥmdrt",
+      "page": "357",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ħ-m-d-r|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥmdrt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "45:7",
+      "label": "ḥmdrt",
+      "page": "45",
+      "source": "kwu"
+    }
+  ]
+}

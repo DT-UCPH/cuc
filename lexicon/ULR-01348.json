@@ -1,0 +1,40 @@
+{
+  "id": "ULR-01348",
+  "language": "ugaritic",
+  "lemma": "glbt(y)",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT: TN",
+      "gloss": {
+        "de": "Ortsname",
+        "en": "place name",
+        "he": "שם מקום",
+        "ru": "топоним",
+        "uk": "топонім"
+      },
+      "id": "ULR-01348-1",
+      "pos": "toponym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states glbt(y)",
+      "key": "glbt(y)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1545",
+      "label": "glbt(y)",
+      "page": "294–295",
+      "source": "dulat"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "homonym": "I",
+  "id": "ULR-03067",
+  "language": "ugaritic",
+  "lemma": "s:śkn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Präfekt, Statthalter; Verwalter",
+        "en": "prefect, governor; manager, administrator",
+        "he": "נציב, מושל; מנהל",
+        "ru": "префект, наместник; управитель",
+        "uk": "префект, намісник; управитель"
+      },
+      "id": "ULR-03067-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states s:śkn (I)",
+      "key": "s:śkn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3753",
+      "label": "s:śkn (I)",
+      "page": "746–747",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states s:śkn (I)",
+      "key": "2:|s1-k-n|#12",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "skn",
+      "note": "'prefect' = DULAT s:śkn (I)",
+      "sense": "ULR-03067-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "skn-II",
+      "note": "'(hoher) Verwaltungsbeamter, Präfekt' = DULAT s:śkn (I)",
+      "sense": "ULR-03067-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT; same gloss",
+      "key": "110:5",
+      "label": "skn₁",
+      "page": "110",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 757, the page of the DULAT article; 7 KTU lines in common with DULAT; same gloss",
+      "key": "296:2",
+      "label": "s/śkn",
+      "page": "296",
+      "source": "halayqa"
+    }
+  ]
+}

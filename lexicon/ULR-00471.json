@@ -1,0 +1,94 @@
+{
+  "id": "ULR-00471",
+  "language": "ugaritic",
+  "lemma": "/ʕ-n-w/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "erniedrigt, unterwürfig oder bedrückt sein oder bleiben",
+        "en": "to be or remain humbled, submissive, depressed",
+        "he": "להיות או להישאר מושפל, כנוע, מדוכא",
+        "ru": "быть или оставаться смиренным, покорным, угнетённым",
+        "uk": "бути або залишатися смиренним, покірним, пригніченим"
+      },
+      "id": "ULR-00471-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "erniedrigen, unterwerfen, niederschlagen",
+        "en": "to humble, subjugate, knock down",
+        "he": "להשפיל, לשעבד, להפיל",
+        "ru": "унижать, подчинять, сбивать с ног",
+        "uk": "принижувати, підкоряти, збивати з ніг"
+      },
+      "id": "ULR-00471-2",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-n-w/",
+      "key": "/ʕ-n-w/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "982",
+      "label": "/ʕ-n-w/",
+      "page": "168–169",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ʿnw",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "1:|ʕ-n-w|#1",
+      "note": "'to be submissive/humbled; subjugate, knock down' = the sole /ʕ-n-w/ root",
+      "sense": "ULR-00471-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁnw",
+      "note": "the same verb as /ʕ-n-w/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "18:10",
+      "label": "√ʿnw/y",
+      "page": "18",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 172, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "85:1",
+      "label": "ʿnw/y/h",
+      "page": "85",
+      "source": "halayqa"
+    }
+  ]
+}

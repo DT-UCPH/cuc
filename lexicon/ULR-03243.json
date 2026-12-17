@@ -1,0 +1,53 @@
+{
+  "id": "ULR-03243",
+  "language": "ugaritic",
+  "lemma": "tkyġ",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "eine Art Geschirr",
+        "en": "a kind of harness",
+        "he": "סוג רתמה",
+        "ru": "вид сбруи",
+        "uk": "вид збруї"
+      },
+      "id": "ULR-03243-1",
+      "pos": "adjective",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tkyġ",
+      "key": "tkyġ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4283",
+      "label": "tkyġ",
+      "page": "855",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tkyġ",
+      "key": "2:|t-k-k| (1)#2",
+      "source": "glos"
+    }
+  ]
+}

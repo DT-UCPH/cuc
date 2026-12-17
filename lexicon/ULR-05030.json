@@ -1,0 +1,40 @@
+{
+  "id": "ULR-05030",
+  "language": "ugaritic",
+  "lemma": "dlw",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT",
+      "gloss": {
+        "de": "sich anbieten, beitragen",
+        "en": "to offer oneself, contribute",
+        "he": "להציע עצמו, לתרום",
+        "ru": "предлагать себя, вносить свою долю",
+        "uk": "пропонувати себе, робити внесок"
+      },
+      "id": "ULR-05030-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "dlw",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "30:6",
+      "label": "√dlw",
+      "page": "30",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ULR-04933",
+  "language": "ugaritic",
+  "lemma": "ṯtqt",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, GlOS",
+      "gloss": {
+        "de": "eine der Kotharat",
+        "en": "one of the Kotharat",
+        "he": "אחת הכושרות",
+        "ru": "одна из Кошарот",
+        "uk": "одна з Кошарот"
+      },
+      "id": "ULR-04933-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯtqt",
+      "key": "ṯtqt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4659",
+      "label": "ṯtqt",
+      "page": "922",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|θ-t-ḳ|#1",
+      "source": "glos"
+    }
+  ]
+}

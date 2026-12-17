@@ -1,0 +1,50 @@
+{
+  "id": "ULR-01051",
+  "language": "ugaritic",
+  "lemma": "blbl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT: a noun; DULAT refers to (ỉ)blbl",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Träger, Tributpflichtiger",
+        "en": "tribute bearer",
+        "he": "נושא מס",
+        "ru": "носитель дани, данник",
+        "uk": "носій данини, данник"
+      },
+      "id": "ULR-01051-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states blbl",
+      "key": "blbl",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1191",
+      "label": "blbl",
+      "page": "219",
+      "source": "dulat"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "blbl",
+      "source": "lupt"
+    }
+  ]
+}

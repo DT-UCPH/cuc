@@ -1,0 +1,46 @@
+{
+  "id": "ULR-02001",
+  "language": "ugaritic",
+  "lemma": "lbt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Reif, Rand",
+        "en": "hoop, rim",
+        "he": "חישוק",
+        "ru": "обруч, обод",
+        "uk": "обруч, обідок"
+      },
+      "id": "ULR-02001-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lbt",
+      "key": "lbt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2477",
+      "label": "lbt",
+      "page": "489",
+      "source": "dulat"
+    }
+  ]
+}

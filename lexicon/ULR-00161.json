@@ -1,0 +1,91 @@
+{
+  "id": "ULR-00161",
+  "language": "ugaritic",
+  "lemma": "/m-l-k/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "herrschen, regieren",
+        "en": "to reign, rule",
+        "he": "למלוך, לשלוט",
+        "ru": "царствовать, править",
+        "uk": "царювати, правити"
+      },
+      "id": "ULR-00161-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "zum König machen, inthronisieren",
+        "en": "to enthrone, make king",
+        "he": "להמליך",
+        "ru": "возводить на престол",
+        "uk": "зводити на престол"
+      },
+      "id": "ULR-00161-2",
+      "pos": "root",
+      "stem": "Š"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-l-k/",
+      "key": "/m-l-k/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2726",
+      "label": "/m-l-k/",
+      "page": "543–544",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-l-k/",
+      "key": "2:|m-l-k|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√mlk",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mlk-I",
+      "note": "'König sein, regieren; zum König machen' = DULAT /m-l-k/ vb 'to reign, rule; to enthrone' p.543. Cross-lemma: the scorer cannot reach it, LUPT's headword is mlk and DULAT's is the root",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "5 KTU lines in common with DULAT; same gloss",
+      "key": "73:9",
+      "label": "√mlk",
+      "page": "73",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 549, the page of the DULAT article; 9 KTU lines in common with DULAT; same gloss",
+      "key": "216:3",
+      "label": "mlk",
+      "page": "216",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "homonym": "II",
+  "id": "ULR-01105",
+  "language": "ugaritic",
+  "lemma": "bqr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to mqr",
+      "gloss": {
+        "de": "Quelle, Brunnen",
+        "en": "spring, well",
+        "he": "מעיין, באר",
+        "ru": "источник, колодец",
+        "uk": "джерело, криниця"
+      },
+      "id": "ULR-01105-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bqr (II)",
+      "key": "bqr (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1255",
+      "label": "bqr (II)",
+      "page": "233",
+      "source": "dulat"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "homonym": "I",
+  "id": "ULR-02199",
+  "language": "ugaritic",
+  "lemma": "mm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Winter, Frost",
+        "en": "winter, frost",
+        "he": "חורף, כפור",
+        "ru": "зима, мороз",
+        "uk": "зима, мороз"
+      },
+      "id": "ULR-02199-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mm (I)",
+      "key": "mm (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2753",
+      "label": "mm (I)",
+      "page": "552",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mm (I)",
+      "key": "2:|m-m-m| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "74:1",
+      "label": "mm",
+      "page": "74",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00376",
+  "language": "ugaritic",
+  "lemma": "/ġ-ẓ-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "beschenken, gewinnen",
+        "en": "to present gifts, win over",
+        "he": "לשחד, לפייס",
+        "ru": "одаривать, склонять",
+        "uk": "обдаровувати, схиляти"
+      },
+      "id": "ULR-00376-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ġ-ẓ-y/",
+      "key": "/ġ-ẓ-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1724",
+      "label": "/ġ-ẓ-y/",
+      "page": "325–326",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ġ-ẓ-y/",
+      "key": "1:|ɣ-ś ̣-y|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ġẓy",
+      "note": "the same verb as /ġ-ẓ-y/; KWU 39:13 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "39:13",
+      "label": "√ġẓy/w",
+      "page": "39",
+      "source": "kwu"
+    }
+  ]
+}

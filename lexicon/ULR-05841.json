@@ -1,0 +1,41 @@
+{
+  "homonym": "A",
+  "id": "ULR-05841",
+  "language": "ugaritic",
+  "lemma": "/ḥ-l-l/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "the lemma is a verbal root; gloss: KWU, Halayqa, GlOS",
+      "gloss": {
+        "de": "entweihen, reinigen",
+        "en": "to purify, desecrate",
+        "he": "לחלל",
+        "ru": "очищать, осквернять",
+        "uk": "очищати, оскверняти"
+      },
+      "id": "ULR-05841-1",
+      "pos": "root"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ħ-l-l| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "45:1",
+      "label": "√ḥll",
+      "page": "45",
+      "source": "kwu"
+    }
+  ]
+}

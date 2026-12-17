@@ -1,77 +1,77 @@
 {"schemaVersion": 1, "tablet": "KTU 9.500", "tfVersion": "0.4.0", "lines": [
  {"line": "KTU 9.500 1", "words": [
   {"tokenId": 189991, "surface": "ṯlṯ", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "ṯlṯ(I)/", "dulat": "ṯlṯ (I)", "pos": "num.", "gloss": "three", "comment": ""},
-   {"analysis": "ṯlṯ(V)/", "dulat": "ṯlṯ (V)", "pos": "n. m. sg. abs. nom.", "gloss": "copper", "comment": ""},
-   {"analysis": "ṯlṯ(II)/", "dulat": "ṯlṯ (II)", "pos": "adj. m. sg. abs. nom.", "gloss": "third", "comment": ""}
+   {"analysis": "ṯlṯ(I)/", "dulat": "ṯlṯ (I)", "pos": "num.", "gloss": "three", "comment": "", "lexemes": [{"id": "ULR-04824"}]},
+   {"analysis": "ṯlṯ(V)/", "dulat": "ṯlṯ (V)", "pos": "n. m. sg. abs. nom.", "gloss": "copper", "comment": "", "lexemes": [{"id": "ULR-04828"}]},
+   {"analysis": "ṯlṯ(II)/", "dulat": "ṯlṯ (II)", "pos": "adj. m. sg. abs. nom.", "gloss": "third", "comment": "", "lexemes": [{"id": "ULR-04825"}]}
   ]},
   {"tokenId": 189992, "surface": "al", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "al(I)", "dulat": "ảl (I)", "pos": "neg. functor", "gloss": "no", "comment": ""},
-   {"analysis": "al(II)", "dulat": "ảl (II)", "pos": "pos. functor", "gloss": "surely", "comment": ""}
+   {"analysis": "al(I)", "dulat": "ảl (I)", "pos": "neg. functor", "gloss": "no", "comment": "", "lexemes": [{"id": "ULR-00722"}]},
+   {"analysis": "al(II)", "dulat": "ảl (II)", "pos": "pos. functor", "gloss": "surely", "comment": "", "lexemes": [{"id": "ULR-00723"}]}
   ]}
  ]},
  {"line": "KTU 9.500 2", "words": [
   {"tokenId": 189993, "surface": "šbˤ", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "šbˤ(I)/", "dulat": "šbʕ (I)", "pos": "num.", "gloss": "seven", "comment": ""}
+   {"analysis": "šbˤ(I)/", "dulat": "šbʕ (I)", "pos": "num.", "gloss": "seven", "comment": "", "lexemes": [{"id": "ULR-03867"}]}
   ]},
   {"tokenId": 189994, "surface": "m", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "m", "dulat": "m(h)", "pos": "pers. pn.", "gloss": "what?", "comment": ""}
+   {"analysis": "m", "dulat": "m(h)", "pos": "pers. pn.", "gloss": "what?", "comment": "", "lexemes": [{"id": "ULR-02065", "sense": "ULR-02065-1"}]}
   ]}
  ]},
  {"line": "KTU 9.500 3", "words": [
   {"tokenId": 189995, "surface": "ḫmš", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "ḫmš(I)/", "dulat": "ḫmš (I)", "pos": "num.", "gloss": "five", "comment": ""}
+   {"analysis": "ḫmš(I)/", "dulat": "ḫmš (I)", "pos": "num.", "gloss": "five", "comment": "", "lexemes": [{"id": "ULR-04538"}]}
   ]},
   {"tokenId": 189996, "surface": "d", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "d", "dulat": "d", "pos": "det. or rel. functor", "gloss": "the one(s) of", "comment": ""}
+   {"analysis": "d", "dulat": "d", "pos": "det. or rel. functor", "gloss": "the one(s) of", "comment": "", "lexemes": [{"id": "ULR-01200"}]}
   ]}
  ]},
  {"line": "KTU 9.500 4", "words": [
   {"tokenId": 189997, "surface": "kbd", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "kbd(II)/", "dulat": "kbd (II)", "pos": "n. m. sg. abs. nom.", "gloss": "total (quantity or price)", "comment": ""}
+   {"analysis": "kbd(II)/", "dulat": "kbd (II)", "pos": "n. m. sg. abs. nom.", "gloss": "total (quantity or price)", "comment": "", "lexemes": [{"id": "ULR-01744"}]}
   ]},
   {"tokenId": 189998, "surface": "k", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "+k", "dulat": "-k (I)", "pos": "", "gloss": "", "comment": ""},
-   {"analysis": "~k", "dulat": "-k (II)", "pos": "", "gloss": "", "comment": ""},
-   {"analysis": "k(III)", "dulat": "k (III)", "pos": "Subordinating or completive functor", "gloss": "when", "comment": ""},
-   {"analysis": "k(I)", "dulat": "k (I)", "pos": "prep.", "gloss": "like", "comment": ""},
-   {"analysis": "k(II)", "dulat": "k (II)", "pos": "emph. functor", "gloss": "yes", "comment": ""}
+   {"analysis": "+k", "dulat": "-k (I)", "pos": "", "gloss": "", "comment": "", "lexemes": [{"id": "ULR-00032"}]},
+   {"analysis": "~k", "dulat": "-k (II)", "pos": "", "gloss": "", "comment": "", "lexemes": [{"id": "ULR-00033"}]},
+   {"analysis": "k(III)", "dulat": "k (III)", "pos": "Subordinating or completive functor", "gloss": "when", "comment": "", "lexemes": [{"id": "ULR-01734"}]},
+   {"analysis": "k(I)", "dulat": "k (I)", "pos": "prep.", "gloss": "like", "comment": "", "lexemes": [{"id": "ULR-01732"}]},
+   {"analysis": "k(II)", "dulat": "k (II)", "pos": "emph. functor", "gloss": "yes", "comment": "", "lexemes": [{"id": "ULR-01733"}]}
   ]}
  ]},
  {"line": "KTU 9.500 5", "words": [
   {"tokenId": 189999, "surface": "ṯlṯ", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "ṯlṯ(I)/", "dulat": "ṯlṯ (I)", "pos": "num.", "gloss": "three", "comment": ""},
-   {"analysis": "ṯlṯ(V)/", "dulat": "ṯlṯ (V)", "pos": "n. m. sg. abs. nom.", "gloss": "copper", "comment": ""},
-   {"analysis": "ṯlṯ(II)/", "dulat": "ṯlṯ (II)", "pos": "adj. m. sg. abs. nom.", "gloss": "third", "comment": ""}
+   {"analysis": "ṯlṯ(I)/", "dulat": "ṯlṯ (I)", "pos": "num.", "gloss": "three", "comment": "", "lexemes": [{"id": "ULR-04824"}]},
+   {"analysis": "ṯlṯ(V)/", "dulat": "ṯlṯ (V)", "pos": "n. m. sg. abs. nom.", "gloss": "copper", "comment": "", "lexemes": [{"id": "ULR-04828"}]},
+   {"analysis": "ṯlṯ(II)/", "dulat": "ṯlṯ (II)", "pos": "adj. m. sg. abs. nom.", "gloss": "third", "comment": "", "lexemes": [{"id": "ULR-04825"}]}
   ]},
   {"tokenId": 190000, "surface": "", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+   {"analysis": "", "dulat": "", "pos": "", "gloss": "", "comment": "", "lexemes": [{"unresolved": "not-found"}]}
   ]}
  ]},
  {"line": "KTU 9.500 6", "words": [
   {"tokenId": 190001, "surface": "", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+   {"analysis": "", "dulat": "", "pos": "", "gloss": "", "comment": "", "lexemes": [{"unresolved": "not-found"}]}
   ]},
   {"tokenId": 190002, "surface": "x", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+   {"analysis": "", "dulat": "", "pos": "", "gloss": "", "comment": "", "lexemes": [{"unresolved": "not-found"}]}
   ]}
  ]},
  {"line": "KTU 9.500 7", "words": [
   {"tokenId": 190003, "surface": "xx", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+   {"analysis": "", "dulat": "", "pos": "", "gloss": "", "comment": "", "lexemes": [{"unresolved": "not-found"}]}
   ]}
  ]},
  {"line": "KTU 9.500 8", "words": [
   {"tokenId": 190004, "surface": "xd", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT: NOT FOUND"}
+   {"analysis": "", "dulat": "", "pos": "", "gloss": "", "comment": "DULAT: NOT FOUND", "lexemes": [{"unresolved": "not-found"}]}
   ]},
   {"tokenId": 190005, "surface": "x", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+   {"analysis": "", "dulat": "", "pos": "", "gloss": "", "comment": "", "lexemes": [{"unresolved": "not-found"}]}
   ]}
  ]},
  {"line": "KTU 9.500 9", "words": [
   {"tokenId": 190006, "surface": "xdlx", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": "DULAT: NOT FOUND"}
+   {"analysis": "", "dulat": "", "pos": "", "gloss": "", "comment": "DULAT: NOT FOUND", "lexemes": [{"unresolved": "not-found"}]}
   ]}
  ]}
 ]}

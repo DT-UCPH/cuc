@@ -1,0 +1,50 @@
+{
+  "homonym": "I",
+  "id": "ULR-02240",
+  "language": "ugaritic",
+  "lemma": "mqd",
+  "pos": "adjective",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "versengt, angebrannt",
+        "en": "scorched, singed",
+        "he": "חרוך, צרוב",
+        "ru": "обожжённый, опалённый",
+        "uk": "обпалений, обгорілий"
+      },
+      "id": "ULR-02240-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mqd (I)",
+      "key": "mqd (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2795",
+      "label": "mqd (I)",
+      "page": "560",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "mqd-II",
+      "note": "the remaining LUPT homonym, of uncertain meaning beside wood/reeds/wool, corresponds to DULAT mqd (I) 'scorched, singed', said of wood; LUPT mqd-I is already reviewed as DULAT mqd (II) grazing tax",
+      "sense": "ULR-02240-1",
+      "source": "lupt"
+    }
+  ]
+}

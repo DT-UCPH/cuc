@@ -1,0 +1,97 @@
+{
+  "id": "ULR-00149",
+  "language": "ugaritic",
+  "lemma": "/l-ʔ-k/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "eine Nachricht oder einen Boten senden",
+        "en": "to send a message or messenger",
+        "he": "לשלוח הודעה או שליח",
+        "ru": "посылать сообщение или посланника",
+        "uk": "надсилати повідомлення або посланця"
+      },
+      "id": "ULR-00149-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "gesandt werden",
+        "en": "to be sent",
+        "he": "להישלח",
+        "ru": "быть посланным",
+        "uk": "бути посланим"
+      },
+      "id": "ULR-00149-2",
+      "pos": "root",
+      "stem": "Gp"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "wiederholt Nachrichten senden",
+        "en": "to send messages repeatedly",
+        "he": "לשלוח הודעות שוב ושוב",
+        "ru": "неоднократно посылать сообщения",
+        "uk": "неодноразово надсилати повідомлення"
+      },
+      "id": "ULR-00149-3",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /l-ʔ-k/",
+      "key": "/l-ʔ-k/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2454",
+      "label": "/l-ʔ-k/",
+      "page": "482–483",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|l-ʔ-k|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√lʾk",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "lˀk",
+      "note": "the same verb as /l-ʔ-k/; KWU 62:9 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "62:9",
+      "label": "√lʾk",
+      "page": "62",
+      "source": "kwu"
+    }
+  ]
+}

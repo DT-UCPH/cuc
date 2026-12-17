@@ -1,0 +1,81 @@
+{
+  "id": "ULR-02970",
+  "language": "ugaritic",
+  "lemma": "rbʕ",
+  "pos": "numeral",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "vierter",
+        "en": "fourth",
+        "he": "רביעי",
+        "ru": "четвёртый",
+        "uk": "четвертий"
+      },
+      "id": "ULR-02970-1",
+      "pos": "numeral"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rbʕ",
+      "key": "rbʕ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3609",
+      "label": "rbʕ",
+      "page": "718",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|r-ʕ-y| (2)#9",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "rbʿ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "rbˁ-III",
+      "note": "'vierter' is the ordinal numeral rbʕ 'fourth'",
+      "sense": "ULR-02970-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "104:10",
+      "label": "rbʿ",
+      "page": "104",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 729, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "281:2",
+      "label": "rbʿ(y)",
+      "page": "281",
+      "source": "halayqa"
+    }
+  ]
+}

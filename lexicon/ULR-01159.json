@@ -1,0 +1,75 @@
+{
+  "id": "ULR-01159",
+  "language": "ugaritic",
+  "lemma": "bšrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "frohe Botschaft",
+        "en": "good news",
+        "he": "בשורה",
+        "ru": "добрая весть",
+        "uk": "добра звістка"
+      },
+      "id": "ULR-01159-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bšrt",
+      "key": "bšrt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1304",
+      "label": "bšrt",
+      "page": "241",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bšrt",
+      "key": "1:|b-s2-r| (1)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "bšrt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "27:10",
+      "label": "bšrt",
+      "page": "27",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 243, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "115:2",
+      "label": "bš/śrt/h",
+      "page": "115",
+      "source": "halayqa"
+    }
+  ]
+}

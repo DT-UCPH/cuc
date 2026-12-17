@@ -1,0 +1,72 @@
+{
+  "id": "ULR-00277",
+  "language": "ugaritic",
+  "lemma": "/q-ṣ-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "kurz sein",
+        "en": "to be short",
+        "he": "להיות קצר",
+        "ru": "быть коротким",
+        "uk": "бути коротким"
+      },
+      "id": "ULR-00277-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-ṣ-r/",
+      "key": "/q-ṣ-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3556",
+      "label": "/q-ṣ-r/",
+      "page": "706",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-ṣ-r/",
+      "key": "1:|ḳ-ṣ-r|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "qṣr-I",
+      "note": "'kurz sein' is the verb/root /q-ṣ-r/ 'to be short', not either nominal qṣr homonym",
+      "sense": "ULR-00277-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "102:2",
+      "label": "√qṣr",
+      "page": "102",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 716, the page of the DULAT article",
+      "key": "273:3",
+      "label": "qṣr",
+      "page": "273",
+      "source": "halayqa"
+    }
+  ]
+}

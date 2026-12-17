@@ -1,0 +1,73 @@
+{
+  "id": "ULR-00824",
+  "language": "ugaritic",
+  "lemma": "ảnḫr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Wal",
+        "en": "whale, dolphin",
+        "he": "לווייתן, דולפין",
+        "ru": "кит, дельфин",
+        "uk": "кит, дельфін"
+      },
+      "id": "ULR-00824-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảnḫr",
+      "key": "anḫr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "447",
+      "label": "ảnḫr",
+      "page": "76",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảnḫr",
+      "key": "2:|n-x-r|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ảnḫr",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "anḫr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "5:18",
+      "label": "anḫr",
+      "page": "5",
+      "source": "kwu"
+    }
+  ]
+}

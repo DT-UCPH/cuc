@@ -1,0 +1,68 @@
+{
+  "id": "ULR-01990",
+  "language": "ugaritic",
+  "lemma": "lbdm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to bd (II): ULR-01017; gloss: DULAT, KWU, Halayqa, LUPT",
+      "gloss": {
+        "de": "allein",
+        "en": "alone",
+        "he": "לבדם",
+        "ru": "одни, только",
+        "uk": "самі, лише"
+      },
+      "id": "ULR-01990-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lbdm",
+      "key": "lbdm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2464",
+      "label": "lbdm",
+      "page": "486",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "lbdm",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "63:8",
+      "label": "lbdm",
+      "page": "63",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 490, the page of the DULAT article",
+      "key": "103:5",
+      "label": "lbd(m)",
+      "page": "103",
+      "source": "halayqa"
+    }
+  ],
+  "variants": [
+    "ULR-01017"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "homonym": "I",
+  "id": "ULR-03677",
+  "language": "ugaritic",
+  "lemma": "ytn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Tempeldiener",
+        "en": "temple servants",
+        "he": "נתינים",
+        "ru": "храмовые служители",
+        "uk": "храмові служителі"
+      },
+      "id": "ULR-03677-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ytn (I)",
+      "key": "ytn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4915",
+      "label": "ytn (I)",
+      "page": "977",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ytn (I)",
+      "key": "2:|n/w/y-D-n|#18",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 992, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "373:2",
+      "label": "y/nt(y)n",
+      "page": "373",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "ULR-00002",
+  "language": "ugaritic",
+  "lemma": "(ỉ)blbl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Träger, Bote",
+        "en": "messenger, bearer",
+        "he": "נושא, שליח",
+        "ru": "носильщик, посыльный",
+        "uk": "носій, посланець"
+      },
+      "id": "ULR-00002-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states (ỉ)blbl",
+      "key": "(i)blbl",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "28",
+      "label": "(ỉ)blbl",
+      "page": "9",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 1.00",
+      "key": "2:|w-b-l| (1)#11",
+      "source": "glos"
+    }
+  ]
+}

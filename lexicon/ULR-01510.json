@@ -1,0 +1,83 @@
+{
+  "homonym": "I",
+  "id": "ULR-01510",
+  "language": "ugaritic",
+  "lemma": "ỉb",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Feind",
+        "en": "enemy",
+        "he": "אויב",
+        "ru": "враг",
+        "uk": "ворог"
+      },
+      "id": "ULR-01510-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉb (I)",
+      "key": "ib (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "5",
+      "label": "ỉb (I)",
+      "page": "5–6",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉb (I)",
+      "key": "1:|ʔ-y-b|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ỉb",
+      "note": "'enemy' (confirming the auto-link)",
+      "sense": "ULR-01510-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ib-I",
+      "note": "'Feind' = enemy",
+      "sense": "ULR-01510-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "8:17",
+      "label": "ib₁",
+      "page": "8",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 4, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "70:3",
+      "label": "(i)b",
+      "page": "70",
+      "source": "halayqa"
+    }
+  ]
+}

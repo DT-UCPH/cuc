@@ -1,0 +1,73 @@
+{
+  "homonym": "I",
+  "id": "ULR-03890",
+  "language": "ugaritic",
+  "lemma": "šỉr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Fleisch",
+        "en": "flesh, meat",
+        "he": "בשר",
+        "ru": "плоть, мясо",
+        "uk": "плоть, м'ясо"
+      },
+      "id": "ULR-03890-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šỉr (I)",
+      "key": "šir (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3956",
+      "label": "šỉr (I)",
+      "page": "786",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šỉr (I)",
+      "key": "2:|s1-ʔ-r| (2)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "šỉr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šir-I",
+      "note": "'Fleisch' = flesh",
+      "sense": "ULR-03890-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 797, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "317:5",
+      "label": "šʾ(i)r",
+      "page": "317",
+      "source": "halayqa"
+    }
+  ]
+}

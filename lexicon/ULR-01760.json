@@ -1,0 +1,79 @@
+{
+  "homonym": "II",
+  "id": "ULR-01760",
+  "language": "ugaritic",
+  "lemma": "kd",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "weil, da; wenn, falls",
+        "en": "because, since; when, if",
+        "he": "כי, מאחר ש־; כאשר, אם",
+        "ru": "потому что, так как; если",
+        "uk": "бо, оскільки; якщо"
+      },
+      "id": "ULR-01760-1",
+      "pos": "conjunction"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kd (II)",
+      "key": "kd (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2208",
+      "label": "kd (II)",
+      "page": "425–426",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kd (II)",
+      "key": "1:|k| (3)#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "kd-I",
+      "note": "denn, weil = since/as.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "kd-II",
+      "note": "conj. 'because' = DULAT kd (II)",
+      "sense": "ULR-01760-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "56:1",
+      "label": "kd₁",
+      "page": "56",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 430, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "129:1",
+      "label": "kd/z(h)",
+      "page": "129",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "homonym": "II",
+  "id": "ULR-01997",
+  "language": "ugaritic",
+  "lemma": "lbnn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: element; gloss: DULAT, KWU",
+      "gloss": {
+        "de": "Bestandteil von Personennamen",
+        "en": "an element of personal names",
+        "he": "רכיב בשמות פרטיים",
+        "ru": "элемент личных имён",
+        "uk": "елемент особових імен"
+      },
+      "id": "ULR-01997-1",
+      "pos": "name_element"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lbnn (II)",
+      "key": "lbnn (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2471",
+      "label": "lbnn (II)",
+      "page": "487",
+      "source": "dulat"
+    }
+  ]
+}

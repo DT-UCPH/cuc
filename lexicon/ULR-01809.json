@@ -1,0 +1,63 @@
+{
+  "id": "ULR-01809",
+  "language": "ugaritic",
+  "lemma": "klny",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADV; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "wir alle zusammen",
+        "en": "all of us together",
+        "he": "כולנו יחד",
+        "ru": "все мы вместе",
+        "uk": "усі ми разом"
+      },
+      "id": "ULR-01809-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states klny",
+      "key": "klny",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2268",
+      "label": "klny",
+      "page": "436",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|k-l-l| (1)#10",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "klny",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "the only lexeme spelled so",
+      "key": "57:10",
+      "label": "klny-",
+      "page": "57",
+      "source": "kwu"
+    }
+  ]
+}

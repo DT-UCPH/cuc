@@ -1,0 +1,56 @@
+{
+  "id": "ULR-02269",
+  "language": "ugaritic",
+  "lemma": "mrmr",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT; DULAT refers to the root /m-r(-r)/ (II)",
+      "gloss": {
+        "de": "schütteln, schwingen",
+        "en": "to shake, brandish",
+        "he": "לנענע, להניף",
+        "ru": "трясти, размахивать",
+        "uk": "трясти, розмахувати"
+      },
+      "id": "ULR-02269-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mrmr",
+      "key": "mrmr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2838",
+      "label": "mrmr",
+      "page": "569",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mrmr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "78:1",
+      "label": "√mrmr",
+      "page": "78",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "ULR-03640",
+  "language": "ugaritic",
+  "lemma": "yrdt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Stufe",
+        "en": "step, stair",
+        "he": "מורד, מדרגה",
+        "ru": "ступень",
+        "uk": "сходинка"
+      },
+      "id": "ULR-03640-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yrdt",
+      "key": "yrdt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4855",
+      "label": "yrdt",
+      "page": "963",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|w-r-d| (2)#4",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 978, the page of the DULAT article; same gloss",
+      "key": "366:2",
+      "label": "yrdt/n",
+      "page": "366",
+      "source": "halayqa"
+    }
+  ]
+}

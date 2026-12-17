@@ -1,0 +1,100 @@
+{
+  "id": "ULR-01135",
+  "language": "ugaritic",
+  "lemma": "brḥ",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "flüchtig",
+        "en": "fleeing",
+        "he": "בריח",
+        "ru": "бегущий",
+        "uk": "втікаючий"
+      },
+      "id": "ULR-01135-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states brḥ",
+      "key": "brḥ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1265",
+      "label": "brḥ",
+      "page": "234",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states brḥ",
+      "key": "1:|b-r-ħ|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "brḥ-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "brḥ-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "26:8",
+      "label": "√brḥ",
+      "page": "26",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "26:9",
+      "label": "brḥ",
+      "page": "26",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "112:2",
+      "label": "brḥ",
+      "page": "112",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 236, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "112:3",
+      "label": "brḥ",
+      "page": "112",
+      "source": "halayqa"
+    }
+  ]
+}

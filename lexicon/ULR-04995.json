@@ -1,0 +1,47 @@
+{
+  "id": "ULR-04995",
+  "language": "ugaritic",
+  "lemma": "arbʕtm",
+  "pos": "numeral",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "GlOS and LUPT",
+      "gloss": {
+        "de": "viermal, vierfach",
+        "en": "four times, fourfold",
+        "he": "ארבעתיים",
+        "ru": "четырежды, вчетверо",
+        "uk": "чотири рази, вчетверо"
+      },
+      "id": "ULR-04995-1",
+      "pos": "numeral"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|r-ʕ-y| (2)#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "arbˁtm",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "6:18",
+      "label": "arbʿtm",
+      "page": "6",
+      "source": "kwu"
+    }
+  ]
+}

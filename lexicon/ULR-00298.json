@@ -1,0 +1,58 @@
+{
+  "id": "ULR-00298",
+  "language": "ugaritic",
+  "lemma": "/r-š(-š)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "ruiniert sein",
+        "en": "to be ruined",
+        "he": "להתרושש",
+        "ru": "быть разорённым",
+        "uk": "бути зруйнованим"
+      },
+      "id": "ULR-00298-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-š(-š)/",
+      "key": "/r-š(-š)/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3699",
+      "label": "/r-š(-š)/",
+      "page": "737",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 3.0,
+      "decided": "review",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "√ršš",
+      "note": "the same verb as /r-š(-š)/, with the root written differently",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 749, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "290:3",
+      "label": "ršʿ",
+      "page": "290",
+      "source": "halayqa"
+    }
+  ]
+}

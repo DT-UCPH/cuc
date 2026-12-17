@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00147",
+  "language": "ugaritic",
+  "lemma": "/l-š-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "verleumden",
+        "en": "to slander",
+        "he": "להלשין",
+        "ru": "клеветать",
+        "uk": "обмовляти"
+      },
+      "id": "ULR-00147-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /l-š-n/",
+      "key": "/l-š-n/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2527",
+      "label": "/l-š-n/",
+      "page": "501",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /l-š-n/",
+      "key": "2:|l-s1-n|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "66:4",
+      "label": "√l.šn",
+      "page": "66",
+      "source": "kwu"
+    }
+  ]
+}

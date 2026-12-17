@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00340",
+  "language": "ugaritic",
+  "lemma": "/y-n-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "im Wert gemindert werden",
+        "en": "to be reduced in value",
+        "he": "לרדת בערכו",
+        "ru": "обесцениваться",
+        "uk": "знецінюватися"
+      },
+      "id": "ULR-00340-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-n-y/",
+      "key": "/y-n-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4819",
+      "label": "/y-n-y/",
+      "page": "957",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|w-n-y|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 972, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "364:1",
+      "label": "yny/h",
+      "page": "364",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "ULR-00466",
+  "language": "ugaritic",
+  "lemma": "/ʕ-m-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, reviewed CUC",
+      "gloss": {
+        "de": "stehen, sich stützen",
+        "en": "to stand, lean on",
+        "he": "לעמוד, להישען",
+        "ru": "стоять, опираться",
+        "uk": "стояти, спиратися"
+      },
+      "id": "ULR-00466-1",
+      "pos": "verb",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-m-d/",
+      "key": "/ʕ-m-d/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "934",
+      "label": "/ʕ-m-d/",
+      "page": "160",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-m-d|#1",
+      "source": "glos"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "ULR-01849",
+  "language": "ugaritic",
+  "lemma": "knyt",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "verehrt, edel",
+        "en": "honoured, noble",
+        "he": "נכבדה",
+        "ru": "почитаемая, знатная",
+        "uk": "шанована, шляхетна"
+      },
+      "id": "ULR-01849-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states knyt",
+      "key": "knyt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2316",
+      "label": "knyt",
+      "page": "446–447",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states knyt",
+      "key": "1:|k-n-w/y|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "knyt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "58:17",
+      "label": "knyt",
+      "page": "58",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "ULR-02509",
+  "language": "ugaritic",
+  "lemma": "ndr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gelübde",
+        "en": "vow",
+        "he": "נדר",
+        "ru": "обет",
+        "uk": "обітниця"
+      },
+      "id": "ULR-02509-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ndr",
+      "key": "ndr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3056",
+      "label": "ndr",
+      "page": "613",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-ð-r|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ndr-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ndr-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "86:6",
+      "label": "ndr",
+      "page": "86",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 621, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "233:1",
+      "label": "nd/zr",
+      "page": "233",
+      "source": "halayqa"
+    }
+  ]
+}

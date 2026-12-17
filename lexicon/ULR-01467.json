@@ -1,0 +1,116 @@
+{
+  "id": "ULR-01467",
+  "language": "ugaritic",
+  "lemma": "hn",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "siehe!, schau!; so",
+        "en": "behold!, look!; thus",
+        "he": "הנה!, ראה!; כך",
+        "ru": "вот!, смотри!; так, таким образом",
+        "uk": "ось!, дивись!; так, таким чином"
+      },
+      "id": "ULR-01467-1",
+      "pos": "functor"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "hier, hierher",
+        "en": "here, hither",
+        "he": "כאן, לכאן",
+        "ru": "здесь, сюда",
+        "uk": "тут, сюди"
+      },
+      "id": "ULR-01467-2",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hn",
+      "key": "hn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1765",
+      "label": "hn",
+      "page": "337–339",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hn",
+      "key": "1:|h-n-n|#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "hn-III",
+      "note": "'see; here is/are; now (then)' spans DULAT's deictic-particle and adverbial senses",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "hn-II",
+      "note": "'siehe!' = the deictic-particle sense 'behold!, look!'",
+      "sense": "ULR-01467-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "hn-II",
+      "note": "'here, hither' = the adverbial sense of DULAT hn",
+      "sense": "ULR-01467-2",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "41:13",
+      "label": "hn₁",
+      "page": "41",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "41:14",
+      "label": "hn₂",
+      "page": "41",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 342, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "150:1",
+      "label": "hn",
+      "page": "150",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 342, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "150:4",
+      "label": "hn",
+      "page": "150",
+      "source": "halayqa"
+    }
+  ]
+}

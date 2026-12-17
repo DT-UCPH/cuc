@@ -1,0 +1,81 @@
+{
+  "id": "ULR-00339",
+  "language": "ugaritic",
+  "lemma": "/y-n-q/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "saugen",
+        "en": "to suck",
+        "he": "לינוק",
+        "ru": "сосать",
+        "uk": "ссати"
+      },
+      "id": "ULR-00339-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-n-q/",
+      "key": "/y-n-q/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4817",
+      "label": "/y-n-q/",
+      "page": "957",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|y-n-ḳ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-n-q/",
+      "key": "2:|y-n-ḳ|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ynq",
+      "note": "the same verb as /y-n-q/; KWU 140:7 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "140:7",
+      "label": "√ynq",
+      "page": "140",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 971, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "363:4",
+      "label": "ynq",
+      "page": "363",
+      "source": "halayqa"
+    }
+  ]
+}

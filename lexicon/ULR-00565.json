@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00565",
+  "language": "ugaritic",
+  "lemma": "/ṭ-r-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "vertreiben",
+        "en": "to drive away",
+        "he": "לגרש",
+        "ru": "прогонять",
+        "uk": "проганяти"
+      },
+      "id": "ULR-00565-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṭ-r-d/",
+      "key": "/ṭ-r-d/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4428",
+      "label": "/ṭ-r-d/",
+      "page": "876–877",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṭ-r-d/",
+      "key": "2:|ṭ-r-d|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "130:15",
+      "label": "√ṭrd",
+      "page": "130",
+      "source": "kwu"
+    }
+  ]
+}

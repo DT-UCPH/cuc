@@ -1,0 +1,66 @@
+{
+  "id": "ULR-02135",
+  "language": "ugaritic",
+  "lemma": "mỉnš",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Lager",
+        "en": "encampment",
+        "he": "מחנה",
+        "ru": "стан, лагерь",
+        "uk": "табір"
+      },
+      "id": "ULR-02135-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mỉnš",
+      "key": "minš",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2563",
+      "label": "mỉnš",
+      "page": "509",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mỉnš",
+      "key": "1:|(ʔ-)n-s1| (2)#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "minš",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "67:10",
+      "label": "minš",
+      "page": "67",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "homonym": "I",
+  "id": "ULR-00939",
+  "language": "ugaritic",
+  "lemma": "ảyl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Hirsch",
+        "en": "deer, stag",
+        "he": "אייל",
+        "ru": "олень",
+        "uk": "олень"
+      },
+      "id": "ULR-00939-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảyl (I)",
+      "key": "ayl (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "778",
+      "label": "ảyl (I)",
+      "page": "131",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảyl (I)",
+      "key": "1:|ʔ-y-l| (2)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ảyl",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ayl",
+      "note": "'Hirsch' = DULAT ảyl (I) 'deer', not the personal name",
+      "sense": "ULR-00939-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "8:10",
+      "label": "ayl*",
+      "page": "8",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 134, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "70:4",
+      "label": "(a)yl",
+      "page": "70",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "homonym": "II",
+  "id": "ULR-03422",
+  "language": "ugaritic",
+  "lemma": "ủlly",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT: PN",
+      "gloss": {
+        "de": "Personenname",
+        "en": "personal name",
+        "he": "שם פרטי",
+        "ru": "личное имя",
+        "uk": "особове ім'я"
+      },
+      "id": "ULR-03422-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ủlly (II)",
+      "key": "ully (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "313",
+      "label": "ủlly (II)",
+      "page": "55",
+      "source": "dulat"
+    }
+  ]
+}

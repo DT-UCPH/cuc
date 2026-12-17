@@ -1,0 +1,75 @@
+{
+  "id": "ULR-02149",
+  "language": "ugaritic",
+  "lemma": "mks",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Decke",
+        "en": "cover, blanket",
+        "he": "מכסה",
+        "ru": "покрывало",
+        "uk": "покривало"
+      },
+      "id": "ULR-02149-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mks",
+      "key": "mks",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2701",
+      "label": "mks",
+      "page": "538",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|k-s-w/y| (1)#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mks",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "72:8",
+      "label": "mks",
+      "page": "72",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 544, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "193:2",
+      "label": "mks(t/h)",
+      "page": "193",
+      "source": "halayqa"
+    }
+  ]
+}

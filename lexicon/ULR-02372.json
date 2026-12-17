@@ -1,0 +1,75 @@
+{
+  "id": "ULR-02372",
+  "language": "ugaritic",
+  "lemma": "mšspdt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Klagefrau",
+        "en": "mourning woman",
+        "he": "מקוננת",
+        "ru": "плакальщица",
+        "uk": "плакальниця"
+      },
+      "id": "ULR-02372-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mšspdt",
+      "key": "mšspdt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2931",
+      "label": "mšspdt",
+      "page": "587",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mšspdt",
+      "key": "2:|s-p-d|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mšspdt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "the only lexeme spelled so",
+      "key": "81:5",
+      "label": "mšspdt",
+      "page": "81",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 594, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "298:3",
+      "label": "mš/spd(t) / spd",
+      "page": "298",
+      "source": "halayqa"
+    }
+  ]
+}

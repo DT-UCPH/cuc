@@ -1,0 +1,83 @@
+{
+  "homonym": "II",
+  "id": "ULR-01247",
+  "language": "ugaritic",
+  "lemma": "dm",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Blut; (roter) Saft",
+        "en": "blood; (red) juice",
+        "he": "דם; מיץ (אדום)",
+        "ru": "кровь; (красный) сок",
+        "uk": "кров; (червоний) сік"
+      },
+      "id": "ULR-01247-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dm (II)",
+      "key": "dm (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1398",
+      "label": "dm (II)",
+      "page": "270",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dm (II)",
+      "key": "1:|d-m| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dm",
+      "note": "'blood' (confirming the auto-link)",
+      "sense": "ULR-01247-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dm-II",
+      "note": "'Blut, (roter) Saft' = DULAT dm (II)",
+      "sense": "ULR-01247-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "30:8",
+      "label": "dm₂",
+      "page": "30",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 272, the page of the DULAT article; 9 KTU lines in common with DULAT; same gloss",
+      "key": "123:2",
+      "label": "dm",
+      "page": "123",
+      "source": "halayqa"
+    }
+  ]
+}

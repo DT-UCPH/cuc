@@ -1,0 +1,82 @@
+{
+  "id": "ULR-04571",
+  "language": "ugaritic",
+  "lemma": "ḫrb",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "trocken",
+        "en": "dry",
+        "he": "חרב, יבש",
+        "ru": "сухой",
+        "uk": "сухий"
+      },
+      "id": "ULR-04571-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫrb",
+      "key": "ḫrb",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2099",
+      "label": "ḫrb",
+      "page": "398",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫrb",
+      "key": "1:|x-r-b|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫrb-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫrb-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "52:10",
+      "label": "ḫrb",
+      "page": "52",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "174:1",
+      "label": "ḫ/ḥrb",
+      "page": "174",
+      "source": "halayqa"
+    }
+  ]
+}

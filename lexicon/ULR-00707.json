@@ -1,0 +1,50 @@
+{
+  "id": "ULR-00707",
+  "language": "ugaritic",
+  "lemma": "ảgzry",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "gefräßig, Vielfraß",
+        "en": "ravenous, glutton",
+        "he": "זולל",
+        "ru": "прожорливый, обжора",
+        "uk": "ненажерливий, ненажера"
+      },
+      "id": "ULR-00707-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảgzry",
+      "key": "agzry",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "181",
+      "label": "ảgzry",
+      "page": "28–29",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|g-z-r|#8",
+      "source": "glos"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "ULR-00818",
+  "language": "ugaritic",
+  "lemma": "ảny(t)",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Schiff; Flotte",
+        "en": "ship; fleet",
+        "he": "אונייה; צי",
+        "ru": "корабль; флот",
+        "uk": "корабель; флот"
+      },
+      "id": "ULR-00818-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảny(t)",
+      "key": "any(t)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "488",
+      "label": "ảny(t)",
+      "page": "82–83",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 1.00",
+      "key": "1:|ʔ-n-y| (1)#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ảny",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "any",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "6:3",
+      "label": "any",
+      "page": "6",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 86, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "57:2",
+      "label": "(a)ny",
+      "page": "57",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ULR-03385",
+  "language": "ugaritic",
+  "lemma": "ủ/ỉtml",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADV; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "gestern",
+        "en": "yesterday",
+        "he": "תמול",
+        "ru": "вчера",
+        "uk": "учора"
+      },
+      "id": "ULR-03385-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ủ/ỉtml",
+      "key": "u/itml",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "696",
+      "label": "ủ/ỉtml",
+      "page": "119",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ủ/ỉtml",
+      "key": "2:|t-m-l|#2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 122, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "65:3",
+      "label": "ʾ(i)tml",
+      "page": "65",
+      "source": "halayqa"
+    }
+  ]
+}

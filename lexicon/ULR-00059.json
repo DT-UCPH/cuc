@@ -1,0 +1,71 @@
+{
+  "id": "ULR-00059",
+  "language": "ugaritic",
+  "lemma": "/b-r(-r)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "rein, sauber oder frei sein oder bleiben",
+        "en": "to be or remain pure, clean, free",
+        "he": "להיות או להישאר טהור, נקי, חופשי",
+        "ru": "быть или оставаться чистым, свободным",
+        "uk": "бути або залишатися чистим, вільним"
+      },
+      "id": "ULR-00059-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-r(-r)/",
+      "key": "/b-r(-r)/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1277",
+      "label": "/b-r(-r)/",
+      "page": "237",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-r(-r)/",
+      "key": "1:|b-r-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "√brr",
+      "note": "'to be pure, free (from service)' = DULAT /b-r(-r)/; the exact /b-r-r/ source-only spelling is not a separate root",
+      "sense": "ULR-00059-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "brr-I",
+      "note": "the G verb 'frei, rein sein' belongs to /b-r(-r)/, not adjective brr selected by spelling alone",
+      "sense": "ULR-00059-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 239, the page of the DULAT article; same gloss",
+      "key": "114:2",
+      "label": "brr",
+      "page": "114",
+      "source": "halayqa"
+    }
+  ]
+}

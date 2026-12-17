@@ -1,0 +1,75 @@
+{
+  "id": "ULR-04708",
+  "language": "ugaritic",
+  "lemma": "ṣrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Feindschaft, Feind",
+        "en": "enmity, enemy",
+        "he": "צרה, צר",
+        "ru": "вражда, враг",
+        "uk": "ворожнеча, ворог"
+      },
+      "id": "ULR-04708-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṣrt",
+      "key": "ṣrt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3929",
+      "label": "ṣrt",
+      "page": "780–781",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|ṣ́-r-r|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṣrt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "115:8",
+      "label": "ṣrt",
+      "page": "115",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 792, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "308:7",
+      "label": "ṣr(t)",
+      "page": "308",
+      "source": "halayqa"
+    }
+  ]
+}

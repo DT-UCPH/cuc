@@ -1,0 +1,66 @@
+{
+  "homonym": "I",
+  "id": "ULR-03287",
+  "language": "ugaritic",
+  "lemma": "tnqt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Schrei, lautes Geschrei",
+        "en": "scream, loud cry",
+        "he": "צעקה, צרחה רמה",
+        "ru": "крик, громкий вопль",
+        "uk": "крик, гучний зойк"
+      },
+      "id": "ULR-03287-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tnqt (I)",
+      "key": "tnqt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4329",
+      "label": "tnqt (I)",
+      "page": "861",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tnqt (I)",
+      "key": "2:|n-w-ḳ|#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "tnqt",
+      "note": "'(lautes) Geschrei' = DULAT tnqt (I) 'scream', not tnqt (II) 'lactation, nursing'",
+      "sense": "ULR-03287-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "128:7",
+      "label": "tnqt",
+      "page": "128",
+      "source": "kwu"
+    }
+  ]
+}

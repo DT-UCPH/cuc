@@ -1,0 +1,47 @@
+{
+  "id": "ULR-04974",
+  "language": "ugaritic",
+  "lemma": "ẓỉ",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to /y-ṣ-ʔ/: ULR-00355; gloss: DULAT, LUPT",
+      "gloss": {
+        "de": "hinausgehen",
+        "en": "to go out",
+        "he": "לצאת",
+        "ru": "выходить",
+        "uk": "виходити"
+      },
+      "id": "ULR-04974-1",
+      "pos": "root"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ẓỉ",
+      "key": "ẓi",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4969",
+      "label": "ẓỉ",
+      "page": "986",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ẓi",
+      "source": "lupt"
+    }
+  ]
+}

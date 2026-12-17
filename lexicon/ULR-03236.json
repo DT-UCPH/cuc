@@ -1,0 +1,60 @@
+{
+  "homonym": "I",
+  "id": "ULR-03236",
+  "language": "ugaritic",
+  "lemma": "tkn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Prüfer",
+        "en": "inspector",
+        "he": "בוחן",
+        "ru": "проверяющий",
+        "uk": "перевіряльник"
+      },
+      "id": "ULR-03236-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tkn (I)",
+      "key": "tkn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4277",
+      "label": "tkn (I)",
+      "page": "854",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "2:|t-k/ḳ-n|#5",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 867, the page of the DULAT article",
+      "key": "337:2",
+      "label": "tkn",
+      "page": "337",
+      "source": "halayqa"
+    }
+  ]
+}

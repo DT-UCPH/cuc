@@ -1,0 +1,47 @@
+{
+  "id": "ULR-00121",
+  "language": "ugaritic",
+  "lemma": "/h-w-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "wünschen",
+        "en": "to wish",
+        "he": "לחפוץ",
+        "ru": "желать",
+        "uk": "бажати"
+      },
+      "id": "ULR-00121-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /h-w-y/",
+      "key": "/h-w-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1797",
+      "label": "/h-w-y/",
+      "page": "345",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|h-w/y-y|#1",
+      "source": "glos"
+    }
+  ]
+}

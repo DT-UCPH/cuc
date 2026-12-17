@@ -1,0 +1,94 @@
+{
+  "id": "ULR-00322",
+  "language": "ugaritic",
+  "lemma": "/t-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "durchstreifen, erkunden",
+        "en": "to roam, explore",
+        "he": "לתור",
+        "ru": "странствовать, разведывать",
+        "uk": "мандрувати, розвідувати"
+      },
+      "id": "ULR-00322-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /t-r/",
+      "key": "/t-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4343",
+      "label": "/t-r/",
+      "page": "862–863",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "twr-I",
+      "note": "the same verb as /t-r/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "twr-II",
+      "note": "the same verb as /t-r/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|t-w-r|#2",
+      "note": "the same verb as /t-r/, with the root written differently",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT",
+      "key": "129:18",
+      "label": "√twr₁",
+      "page": "129",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "129:19",
+      "label": "√twr₂",
+      "page": "129",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 875, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "340:3",
+      "label": "t(w)r",
+      "page": "340",
+      "source": "halayqa"
+    }
+  ]
+}

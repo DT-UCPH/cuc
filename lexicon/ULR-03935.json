@@ -1,0 +1,62 @@
+{
+  "homonym": "II",
+  "id": "ULR-03935",
+  "language": "ugaritic",
+  "lemma": "šmn",
+  "pos": "adjective",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "fett, Mastvieh",
+        "en": "fat, fatling",
+        "he": "שמן, מפוטם",
+        "ru": "жирный, откормленный",
+        "uk": "жирний, годований"
+      },
+      "id": "ULR-03935-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šmn (II)",
+      "key": "šmn (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4080",
+      "label": "šmn (II)",
+      "page": "817",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šmn (II)",
+      "key": "2:|s1-m-n|#7",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "šmn-III",
+      "note": "fett = fat/fatling.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 829, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "327:3",
+      "label": "šmn",
+      "page": "327",
+      "source": "halayqa"
+    }
+  ]
+}

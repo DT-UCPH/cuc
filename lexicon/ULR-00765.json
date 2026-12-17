@@ -1,0 +1,63 @@
+{
+  "id": "ULR-00765",
+  "language": "ugaritic",
+  "lemma": "ảmd",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADV; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "immer",
+        "en": "always",
+        "he": "תמיד",
+        "ru": "всегда",
+        "uk": "завжди"
+      },
+      "id": "ULR-00765-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảmd",
+      "key": "amd",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "398",
+      "label": "ảmd",
+      "page": "68",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-m-d| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "amd",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 70, the page of the DULAT article; same gloss",
+      "key": "210:1",
+      "label": "ʾ(a)/tmd",
+      "page": "210",
+      "source": "halayqa"
+    }
+  ]
+}

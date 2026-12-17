@@ -1,0 +1,48 @@
+{
+  "id": "ULR-02560",
+  "language": "ugaritic",
+  "lemma": "npy",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Reinigung, Läuterung",
+        "en": "purification, cleansing, expurgation",
+        "he": "טיהור, ניקוי",
+        "ru": "очищение, очистка",
+        "uk": "очищення, очистка"
+      },
+      "id": "ULR-02560-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states npy",
+      "key": "npy",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3152",
+      "label": "npy",
+      "page": "630",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "2:|n-p-y| (1)#4",
+      "source": "glos"
+    }
+  ]
+}

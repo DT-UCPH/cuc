@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00946",
+  "language": "ugaritic",
+  "lemma": "ảymr",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, LUPT, reviewed CUC",
+      "gloss": {
+        "de": "Ajjamur (göttliche Keule)",
+        "en": "Ayyamur (a divine mace)",
+        "he": "איימר (אלה של אל)",
+        "ru": "Айямур (божественная булава)",
+        "uk": "Айямур (божественна булава)"
+      },
+      "id": "ULR-00946-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảymr",
+      "key": "aymr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "785",
+      "label": "ảymr",
+      "page": "131",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "aymr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "the only lexeme spelled so",
+      "key": "8:12",
+      "label": "aymr",
+      "page": "8",
+      "source": "kwu"
+    }
+  ]
+}

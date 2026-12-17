@@ -1,0 +1,58 @@
+{
+  "id": "ULR-00330",
+  "language": "ugaritic",
+  "lemma": "/y-b-m/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, CUC lexicon",
+      "gloss": {
+        "de": "die Schwagerehe vollziehen",
+        "en": "to perform levirate marriage",
+        "he": "לייבם",
+        "ru": "вступать в левиратный брак",
+        "uk": "вступати в левіратний шлюб"
+      },
+      "id": "ULR-00330-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-b-m/",
+      "key": "/y-b-m/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4721",
+      "label": "/y-b-m/",
+      "page": "937",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "138:1",
+      "label": "√ybm",
+      "page": "138",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 950, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "358:2",
+      "label": "ybm",
+      "page": "358",
+      "source": "halayqa"
+    }
+  ]
+}

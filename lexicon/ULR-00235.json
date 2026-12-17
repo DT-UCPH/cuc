@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00235",
+  "language": "ugaritic",
+  "lemma": "/n-ṣ-ṣ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "wegfliegen",
+        "en": "to fly off",
+        "he": "לעוף",
+        "ru": "улетать",
+        "uk": "відлітати"
+      },
+      "id": "ULR-00235-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-ṣ-ṣ/",
+      "key": "/n-ṣ-ṣ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3194",
+      "label": "/n-ṣ-ṣ/",
+      "page": "638–639",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-ṣ-ṣ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nṣṣ",
+      "note": "the same verb as /n-ṣ-ṣ/; KWU 91:3 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "91:3",
+      "label": "√nṣṣ",
+      "page": "91",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 648, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "242:4",
+      "label": "nṣṣ",
+      "page": "242",
+      "source": "halayqa"
+    }
+  ]
+}

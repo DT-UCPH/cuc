@@ -1,0 +1,66 @@
+{
+  "id": "ULR-03838",
+  "language": "ugaritic",
+  "lemma": "ġṣb",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Auswuchs",
+        "en": "swelling",
+        "he": "גבנון",
+        "ru": "нарост",
+        "uk": "наріст"
+      },
+      "id": "ULR-03838-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġṣb",
+      "key": "ġṣb",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1710",
+      "label": "ġṣb",
+      "page": "323",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġṣb",
+      "key": "1:|ɣ-ś ̣-b|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ġṣb",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "39:1",
+      "label": "ġṣb",
+      "page": "39",
+      "source": "kwu"
+    }
+  ]
+}

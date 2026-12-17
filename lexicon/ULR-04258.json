@@ -1,0 +1,53 @@
+{
+  "homonym": "III",
+  "id": "ULR-04258",
+  "language": "ugaritic",
+  "lemma": "ʕz",
+  "pos": "adjective",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "stark, mächtig; der Starke",
+        "en": "strong, powerful; the strong one",
+        "he": "חזק, אדיר; החזק",
+        "ru": "сильный, могучий",
+        "uk": "сильний, могутній"
+      },
+      "id": "ULR-04258-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕz (III)",
+      "key": "ʕz (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1100",
+      "label": "ʕz (III)",
+      "page": "193",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕz (III)",
+      "key": "1:|ʕ-z-z|#6",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ˁz-I",
+      "note": "stark, der Starke = strong, powerful.",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "ULR-02382",
+  "language": "ugaritic",
+  "lemma": "mšṣṣ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Verscheucher",
+        "en": "one who drives away",
+        "he": "מבריח",
+        "ru": "прогоняющий",
+        "uk": "той, що проганяє"
+      },
+      "id": "ULR-02382-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mšṣṣ",
+      "key": "mšṣṣ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2933",
+      "label": "mšṣṣ",
+      "page": "587",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mšṣṣ",
+      "key": "2:|n-ṣ-ṣ|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mšṣṣ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "the only lexeme spelled so",
+      "key": "81:6",
+      "label": "mšṣṣ",
+      "page": "81",
+      "source": "kwu"
+    }
+  ]
+}

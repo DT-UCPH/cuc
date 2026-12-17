@@ -1,0 +1,62 @@
+{
+  "id": "ULR-01041",
+  "language": "ugaritic",
+  "lemma": "bỉšt",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, GlOS",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "übelriechend",
+        "en": "foul-smelling",
+        "he": "מבאיש",
+        "ru": "зловонный",
+        "uk": "смердючий"
+      },
+      "id": "ULR-01041-1",
+      "pos": "adjective",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bỉšt",
+      "key": "bišt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1121",
+      "label": "bỉšt",
+      "page": "202",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bỉšt",
+      "key": "1:|b-ʔ-s1|#3",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 204, the page of the DULAT article; same gloss",
+      "key": "102:2",
+      "label": "b’(i)š(t)",
+      "page": "102",
+      "source": "halayqa"
+    }
+  ]
+}

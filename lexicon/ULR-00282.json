@@ -1,0 +1,104 @@
+{
+  "id": "ULR-00282",
+  "language": "ugaritic",
+  "lemma": "/r-b-ʕ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "zum vierten Mal tun",
+        "en": "to do for the fourth time",
+        "he": "לעשות בפעם הרביעית",
+        "ru": "делать в четвёртый раз",
+        "uk": "робити вчетверте"
+      },
+      "id": "ULR-00282-1",
+      "pos": "root",
+      "stem": "D"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "vervierfachen",
+        "en": "to quadruplicate, make fourfold",
+        "he": "להגדיל פי ארבעה",
+        "ru": "увеличивать вчетверо, учетверять",
+        "uk": "збільшувати вчетверо"
+      },
+      "id": "ULR-00282-2",
+      "pos": "root",
+      "stem": "Š"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "hoch erhoben tragen; alternativ als Geschenk bringen",
+        "en": "to carry raised high; alternatively, to bring as a gift",
+        "he": "לשאת מורם; לחלופין, להביא כמתנה",
+        "ru": "нести высоко поднятым; иначе — приносить в дар",
+        "uk": "нести високо піднятим; інакше — приносити як дар"
+      },
+      "id": "ULR-00282-3",
+      "pos": "root",
+      "stem": "Š"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-b-ʕ/",
+      "key": "/r-b-ʕ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3608",
+      "label": "/r-b-ʕ/",
+      "page": "718",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|r-ʕ-y| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "rbˁ-I",
+      "note": "the D-stem 'do for the fourth time' belongs to /r-b-ʕ/, not the ordinal numeral",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "rbˁ-II",
+      "note": "the raised-carry/gift/quadruplicate interpretations belong to the verbal root /r-b-ʕ/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "104:8",
+      "label": "√rbʿ₁",
+      "page": "104",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "104:9",
+      "label": "√rbʿ₂",
+      "page": "104",
+      "source": "kwu"
+    }
+  ]
+}

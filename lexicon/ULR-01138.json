@@ -1,0 +1,81 @@
+{
+  "homonym": "I",
+  "id": "ULR-01138",
+  "language": "ugaritic",
+  "lemma": "bt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Tochter",
+        "en": "daughter",
+        "he": "בת",
+        "ru": "дочь",
+        "uk": "донька"
+      },
+      "id": "ULR-01138-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bt (I)",
+      "key": "bt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1306",
+      "label": "bt (I)",
+      "page": "241–243",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bt (I)",
+      "key": "1:|b-n|#5",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bt-I",
+      "note": "'daughter' = DULAT bt (I); HUEH agrees with DULAT here, LUPT does not",
+      "source": "huehnergard"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "bt-II",
+      "note": "Tochter = daughter.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "27:12",
+      "label": "bt₂",
+      "page": "27",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 244, the page of the DULAT article; 10 KTU lines in common with DULAT; same gloss",
+      "key": "109:2",
+      "label": "bt",
+      "page": "109",
+      "source": "halayqa"
+    }
+  ]
+}

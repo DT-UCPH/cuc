@@ -1,0 +1,52 @@
+{
+  "id": "ULR-03182",
+  "language": "ugaritic",
+  "lemma": "tảr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Pracht",
+        "en": "splendour",
+        "he": "תואר, הדר",
+        "ru": "великолепие",
+        "uk": "пишнота"
+      },
+      "id": "ULR-03182-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tảr",
+      "key": "tar",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4199",
+      "label": "tảr",
+      "page": "842",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 855, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "336:1",
+      "label": "(t’(a)r",
+      "page": "336",
+      "source": "halayqa"
+    }
+  ]
+}

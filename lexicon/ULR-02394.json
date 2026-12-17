@@ -1,0 +1,48 @@
+{
+  "homonym": "II",
+  "id": "ULR-02394",
+  "language": "ugaritic",
+  "lemma": "mʕnt",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT: PN",
+      "gloss": {
+        "de": "Personenname",
+        "en": "personal name",
+        "he": "שם פרטי",
+        "ru": "личное имя",
+        "uk": "особове ім'я"
+      },
+      "id": "ULR-02394-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mʕnt (II)",
+      "key": "mʕnt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2582",
+      "label": "mʕnt (II)",
+      "page": "515",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mʕnt (II)",
+      "key": "1:|ʕ-n-y| (1)#5",
+      "source": "glos"
+    }
+  ]
+}

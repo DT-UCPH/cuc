@@ -1,0 +1,75 @@
+{
+  "homonym": "I",
+  "id": "ULR-04556",
+  "language": "ugaritic",
+  "lemma": "ḫpn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Mantel, Umhang; Satteldecke",
+        "en": "cloak, mantle; saddlecloth",
+        "he": "מעיל, גלימה; מרדעת",
+        "ru": "плащ, накидка; попона",
+        "uk": "плащ, накидка; попона"
+      },
+      "id": "ULR-04556-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫpn (I)",
+      "key": "ḫpn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2081",
+      "label": "ḫpn (I)",
+      "page": "395–396",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫpn (I)",
+      "key": "1:|x-p-y|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḫpn",
+      "note": "'Mantel, Umhang, Satteldecke' = DULAT ḫpn (I), 'a garment or accessory'",
+      "sense": "ULR-04556-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "51:16",
+      "label": "ḫpn",
+      "page": "51",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 400, the page of the DULAT article; 7 KTU lines in common with DULAT; same gloss",
+      "key": "173:5",
+      "label": "ḫ/ḥpn(h)",
+      "page": "173",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "ULR-04385",
+  "language": "ugaritic",
+  "lemma": "ḥmṣ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Essig",
+        "en": "vinegar",
+        "he": "חומץ",
+        "ru": "уксус",
+        "uk": "оцет"
+      },
+      "id": "ULR-04385-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥmṣ",
+      "key": "ḥmṣ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1868",
+      "label": "ḥmṣ",
+      "page": "359–360",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥmṣ",
+      "key": "1:|ħ-m-ṣ́|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥmṣ-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥmṣ-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "45:14",
+      "label": "ḥmṣ",
+      "page": "45",
+      "source": "kwu"
+    }
+  ]
+}

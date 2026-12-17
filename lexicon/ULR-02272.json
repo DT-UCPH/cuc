@@ -1,0 +1,75 @@
+{
+  "id": "ULR-02272",
+  "language": "ugaritic",
+  "lemma": "mrqd",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kastagnetten",
+        "en": "castanets",
+        "he": "ערמוניות",
+        "ru": "кастаньеты",
+        "uk": "кастаньєти"
+      },
+      "id": "ULR-02272-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mrqd",
+      "key": "mrqd",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2841",
+      "label": "mrqd",
+      "page": "569",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mrqd",
+      "key": "2:|r-ḳ-d|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mrqd",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "78:3",
+      "label": "mrqd*",
+      "page": "78",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 576, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "289:2",
+      "label": "mrqd?",
+      "page": "289",
+      "source": "halayqa"
+    }
+  ]
+}

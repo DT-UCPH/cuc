@@ -1,0 +1,66 @@
+{
+  "homonym": "I",
+  "id": "ULR-02841",
+  "language": "ugaritic",
+  "lemma": "qbr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Grab, Gruft",
+        "en": "grave, tomb",
+        "he": "קבר, אחוזת קבר",
+        "ru": "могила, гробница",
+        "uk": "могила, гробниця"
+      },
+      "id": "ULR-02841-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qbr (I)",
+      "key": "qbr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3452",
+      "label": "qbr (I)",
+      "page": "682",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qbr (I)",
+      "key": "1:|ḳ-b-r|#3",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "qbr-II",
+      "note": "'Grab' = DULAT qbr (I) 'grave, tomb', not the personal name",
+      "sense": "ULR-02841-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT; same gloss",
+      "key": "263:2",
+      "label": "qbr",
+      "page": "263",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "homonym": "I",
+  "id": "ULR-04329",
+  "language": "ugaritic",
+  "lemma": "ḏrʕ",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Arm, Unterarm",
+        "en": "arm, forearm",
+        "he": "זרוע, אמה",
+        "ru": "рука, предплечье",
+        "uk": "рука, передпліччя"
+      },
+      "id": "ULR-04329-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḏrʕ (I)",
+      "key": "ḏrʕ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1486",
+      "label": "ḏrʕ (I)",
+      "page": "285",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ḏrʿ-II",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ḏrˁ-I",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "1:|ð-r-ʕ| (1)#2",
+      "note": "'arm' = DULAT ḏrʕ (I)",
+      "sense": "ULR-04329-1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "33:4",
+      "label": "ḏrʿ",
+      "page": "33",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 288, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "132:6",
+      "label": "ḏ/zr(w)ʿ",
+      "page": "132",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "homonym": "I",
+  "id": "ULR-c40p9d",
+  "language": "ugaritic",
+  "lemma": "nrt",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Leuchte (der Götter), ein Titel Šapšus",
+        "en": "Lamp (of the gods), a title of Šapšu",
+        "he": "מאור (האלים), תואר של שפשֻ",
+        "ru": "Светоч (богов), титул Шапшу",
+        "uk": "Світоч (богів), титул Шапшу"
+      },
+      "id": "ULR-c40p9d-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nrt (I)",
+      "key": "nrt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3171",
+      "label": "nrt (I)",
+      "page": "634",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "2:|n-w-r|#11",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "90:5",
+      "label": "nrt₁",
+      "page": "90",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "ULR-00064",
+  "language": "ugaritic",
+  "lemma": "/b-t/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "übernachten, Herberge nehmen",
+        "en": "to stay the night, lodge",
+        "he": "ללון, להתאכסן",
+        "ru": "ночевать, останавливаться на ночлег",
+        "uk": "ночувати, зупинятися на нічліг"
+      },
+      "id": "ULR-00064-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-t/",
+      "key": "/b-t/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1305",
+      "label": "/b-t/",
+      "page": "241",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-t/",
+      "key": "1:|b-y-t|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "byt",
+      "note": "the same verb as /b-t/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "28:2",
+      "label": "√byt",
+      "page": "28",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 244, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "117:3",
+      "label": "b(y)t",
+      "page": "117",
+      "source": "halayqa"
+    }
+  ]
+}

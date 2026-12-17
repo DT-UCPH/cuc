@@ -1,0 +1,66 @@
+{
+  "id": "ULR-03020",
+  "language": "ugaritic",
+  "lemma": "rqt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Schläfe",
+        "en": "temple (of the head)",
+        "he": "רקה",
+        "ru": "висок",
+        "uk": "скроня"
+      },
+      "id": "ULR-03020-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rqt",
+      "key": "rqt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3690",
+      "label": "rqt",
+      "page": "735",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rqt",
+      "key": "2:|r-ḳ-ḳ| (1)#11",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "rqt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 747, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "290:2",
+      "label": "t rqt/h",
+      "page": "290",
+      "source": "halayqa"
+    }
+  ]
+}

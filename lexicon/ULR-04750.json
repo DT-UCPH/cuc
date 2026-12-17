@@ -1,0 +1,57 @@
+{
+  "id": "ULR-04750",
+  "language": "ugaritic",
+  "lemma": "ṭt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schlamm, Lehm",
+        "en": "mud, clay",
+        "he": "טיט",
+        "ru": "грязь, глина",
+        "uk": "болото, глина"
+      },
+      "id": "ULR-04750-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṭt",
+      "key": "ṭt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4432",
+      "label": "ṭt",
+      "page": "877–878",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|ṭ-y-n|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṭt",
+      "source": "lupt"
+    }
+  ]
+}

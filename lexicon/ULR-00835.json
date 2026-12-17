@@ -1,0 +1,41 @@
+{
+  "homonym": "III",
+  "id": "ULR-00835",
+  "language": "ugaritic",
+  "lemma": "ảpn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT: PN",
+      "gloss": {
+        "de": "Personenname",
+        "en": "personal name",
+        "he": "שם פרטי",
+        "ru": "личное имя",
+        "uk": "особове ім'я"
+      },
+      "id": "ULR-00835-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảpn (III)",
+      "key": "apn (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "504",
+      "label": "ảpn (III)",
+      "page": "87",
+      "source": "dulat"
+    }
+  ]
+}

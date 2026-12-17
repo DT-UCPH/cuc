@@ -1,0 +1,68 @@
+{
+  "id": "ULR-03121",
+  "language": "ugaritic",
+  "lemma": "smm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Duftstoffe",
+        "en": "perfume, spices",
+        "he": "סמים",
+        "ru": "благовония",
+        "uk": "пахощі"
+      },
+      "id": "ULR-03121-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states smm",
+      "key": "smm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3782",
+      "label": "smm",
+      "page": "751–752",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states smm",
+      "key": "2:|s-m-m|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "sm",
+      "note": "the same word as smm",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "110:9",
+      "label": "sm*",
+      "page": "110",
+      "source": "kwu"
+    }
+  ]
+}

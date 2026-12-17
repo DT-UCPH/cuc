@@ -1,0 +1,50 @@
+{
+  "id": "ULR-03862",
+  "language": "ugaritic",
+  "lemma": "šbr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Stab",
+        "en": "staff",
+        "he": "שבט",
+        "ru": "посох",
+        "uk": "посох"
+      },
+      "id": "ULR-03862-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šbr",
+      "key": "šbr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3986",
+      "label": "šbr",
+      "page": "794",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šbr",
+      "key": "2:|s1-b-r| (1)#1",
+      "source": "glos"
+    }
+  ]
+}

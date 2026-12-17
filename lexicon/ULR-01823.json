@@ -1,0 +1,57 @@
+{
+  "homonym": "I",
+  "id": "ULR-01823",
+  "language": "ugaritic",
+  "lemma": "kmn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "ein Flächenmaß",
+        "en": "acre, a measure of area",
+        "he": "מידת שטח",
+        "ru": "акр, мера площади",
+        "uk": "акр, міра площі"
+      },
+      "id": "ULR-01823-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kmn (I)",
+      "key": "kmn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2285",
+      "label": "kmn (I)",
+      "page": "440–441",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kmn (I)",
+      "key": "1:|k-m-n| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "kmn-I",
+      "note": "'ein Flächen- bzw. Längenmaß' = DULAT kmn (I) 'acre'",
+      "sense": "ULR-01823-1",
+      "source": "lupt"
+    }
+  ]
+}

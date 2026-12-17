@@ -1,0 +1,62 @@
+{
+  "id": "ULR-02960",
+  "language": "ugaritic",
+  "lemma": "rả",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "GlOS: the root /r-ʔ-y/; DULAT: meaning unknown",
+      "gloss": {
+        "de": "sehen",
+        "en": "to see",
+        "he": "לראות",
+        "ru": "видеть",
+        "uk": "бачити"
+      },
+      "id": "ULR-02960-1",
+      "pos": "verb",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rả",
+      "key": "ra",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3585",
+      "label": "rả",
+      "page": "712",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rả",
+      "key": "2:|r-ʔ-y|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 723, the page of the DULAT article; 1 KTU line in common with DULAT",
+      "key": "279:2",
+      "label": "r(’)y/h",
+      "page": "279",
+      "source": "halayqa"
+    }
+  ],
+  "uncertain": [
+    "pos"
+  ]
+}

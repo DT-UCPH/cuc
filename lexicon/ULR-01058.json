@@ -1,0 +1,65 @@
+{
+  "id": "ULR-01058",
+  "language": "ugaritic",
+  "lemma": "blt",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to bl (I): ULR-01047; gloss: DULAT, KWU, Halayqa, LUPT, CUC lexicon",
+      "gloss": {
+        "de": "nicht, außer",
+        "en": "not, except",
+        "he": "בלתי",
+        "ru": "не, кроме",
+        "uk": "не, крім"
+      },
+      "id": "ULR-01058-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states blt",
+      "key": "blt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1202",
+      "label": "blt",
+      "page": "221",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "blt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "24:15",
+      "label": "blt",
+      "page": "24",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 223, the page of the DULAT article",
+      "key": "107:3",
+      "label": "(blt/(y)",
+      "page": "107",
+      "source": "halayqa"
+    }
+  ]
+}

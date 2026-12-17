@@ -1,0 +1,89 @@
+{
+  "id": "ULR-02635",
+  "language": "ugaritic",
+  "lemma": "nḥl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Lehnsmann, Teilpächter, Konzessionär, Pächter",
+        "en": "feudatory, sharecropper, concessionaire, lessee",
+        "he": "בעל נחלה כפוף, אריס, בעל זיכיון, חוכר",
+        "ru": "зависимый землевладелец, испольщик, концессионер, арендатор",
+        "uk": "залежний землевласник, здольник, концесіонер, орендар"
+      },
+      "id": "ULR-02635-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Erbe (Deutung von LUPT und Wiktionary)",
+        "en": "heir (LUPT and Wiktionary interpretation)",
+        "he": "יורש (לפי הפירוש של LUPT וויקימילון)",
+        "ru": "наследник (толкование LUPT и Wiktionary)",
+        "uk": "спадкоємець (тлумачення LUPT і Wiktionary)"
+      },
+      "id": "ULR-02635-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nḥl",
+      "key": "nḥl",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3091",
+      "label": "nḥl",
+      "page": "619",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nḥl",
+      "key": "2:|n-ħ-l|#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "nḥl",
+      "note": "'Erbe, Erb(sohn)' is the source's heir interpretation, kept distinct from DULAT/GlOS 'feudatory, sharecropper'",
+      "sense": "ULR-02635-2",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "87:9",
+      "label": "nḥl",
+      "page": "87",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 627, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "234:4",
+      "label": "nḥl",
+      "page": "234",
+      "source": "halayqa"
+    }
+  ]
+}

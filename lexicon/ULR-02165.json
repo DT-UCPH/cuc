@@ -1,0 +1,75 @@
+{
+  "id": "ULR-02165",
+  "language": "ugaritic",
+  "lemma": "mlỉt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Fülle",
+        "en": "fullness",
+        "he": "מלאות",
+        "ru": "полнота",
+        "uk": "повнота"
+      },
+      "id": "ULR-02165-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mlỉt",
+      "key": "mlit",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2711",
+      "label": "mlỉt",
+      "page": "541",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-l-ʔ|#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mlit",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "72:13",
+      "label": "mlit",
+      "page": "72",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "215:5",
+      "label": "ml’(i)t/h",
+      "page": "215",
+      "source": "halayqa"
+    }
+  ]
+}

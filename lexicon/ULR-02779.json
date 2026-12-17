@@ -1,0 +1,50 @@
+{
+  "id": "ULR-02779",
+  "language": "ugaritic",
+  "lemma": "prṣ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Bresche",
+        "en": "breach",
+        "he": "פרץ",
+        "ru": "пролом",
+        "uk": "пролом"
+      },
+      "id": "ULR-02779-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states prṣ",
+      "key": "prṣ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3387",
+      "label": "prṣ",
+      "page": "672",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|p-r-ṣ|#1",
+      "source": "glos"
+    }
+  ]
+}

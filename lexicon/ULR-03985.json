@@ -1,0 +1,75 @@
+{
+  "homonym": "II",
+  "id": "ULR-03985",
+  "language": "ugaritic",
+  "lemma": "šr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Sänger, Musiker",
+        "en": "singer, musician",
+        "he": "זמר, נגן",
+        "ru": "певец, музыкант",
+        "uk": "співець, музикант"
+      },
+      "id": "ULR-03985-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šr (II)",
+      "key": "šr (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4140",
+      "label": "šr (II)",
+      "page": "828–829",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šr (II)",
+      "key": "2:|s1-y-r| (1)#6",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šr-II",
+      "note": "'Sänger' = singer",
+      "sense": "ULR-03985-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT; same gloss",
+      "key": "122:14",
+      "label": "šr₂",
+      "page": "122",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 841, the page of the DULAT article; 7 KTU lines in common with DULAT; same gloss",
+      "key": "334:7",
+      "label": "šr",
+      "page": "334",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "homonym": "I",
+  "id": "ULR-03810",
+  "language": "ugaritic",
+  "lemma": "ġr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Berg, Bergland",
+        "en": "mountain, hill country",
+        "he": "הר, אזור הררי",
+        "ru": "гора, нагорье",
+        "uk": "гора, нагір'я"
+      },
+      "id": "ULR-03810-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġr (I)",
+      "key": "ġr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1691",
+      "label": "ġr (I)",
+      "page": "319–320",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġr (I)",
+      "key": "2:|θ̣-w-r|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ġr",
+      "note": "'mountain' (confirming the auto-link)",
+      "sense": "ULR-03810-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ġr-I",
+      "note": "'Berg' = mountain",
+      "sense": "ULR-03810-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "38:9",
+      "label": "ġr₁",
+      "page": "38",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 324, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "380:7",
+      "label": "(ġ/ṣ(w)r",
+      "page": "380",
+      "source": "halayqa"
+    }
+  ]
+}

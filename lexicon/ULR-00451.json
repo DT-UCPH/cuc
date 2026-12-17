@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00451",
+  "language": "ugaritic",
+  "lemma": "/ʔ-ṯ-m/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "schuldig sein",
+        "en": "to be guilty, be in debt",
+        "he": "לאשום",
+        "ru": "быть виновным, в долгу",
+        "uk": "бути винним, у боргу"
+      },
+      "id": "ULR-00451-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʔ-ṯ-m/",
+      "key": "/ʔ-ṯ-m/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "718",
+      "label": "/ʔ-ṯ-m/",
+      "page": "122",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-θ-m|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˀṯm",
+      "note": "the LUPT root ʔṯm is the root /ʔ-ṯ-m/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "2:11",
+      "label": "√ʾṯm",
+      "page": "2",
+      "source": "kwu"
+    }
+  ]
+}

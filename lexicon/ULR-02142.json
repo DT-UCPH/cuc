@@ -1,0 +1,70 @@
+{
+  "homonym": "II",
+  "id": "ULR-02142",
+  "language": "ugaritic",
+  "lemma": "mk",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "siehe!; dann, schließlich",
+        "en": "behold!, see!; then, finally",
+        "he": "הנה!, ראה!; אז, לבסוף",
+        "ru": "вот!, смотри!; тогда",
+        "uk": "ось!, дивись!; тоді"
+      },
+      "id": "ULR-02142-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mk (II)",
+      "key": "mk (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2691",
+      "label": "mk (II)",
+      "page": "536",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mk (II)",
+      "key": "2:|m| (2)#6",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "mk-I",
+      "note": "siehe! = behold!",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mk",
+      "note": "adv. 'then' = DULAT mk (II), the particle; LUPT's mk-I glosses it 'dann, schließlich; siehe!' the same way",
+      "sense": "ULR-02142-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "71:17",
+      "label": "mk₁",
+      "page": "71",
+      "source": "kwu"
+    }
+  ]
+}

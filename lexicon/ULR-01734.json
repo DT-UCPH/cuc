@@ -1,0 +1,60 @@
+{
+  "homonym": "III",
+  "id": "ULR-01734",
+  "language": "ugaritic",
+  "lemma": "k",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "als, wenn, weil, dass",
+        "en": "when, if, because, that",
+        "he": "כאשר, אם, כי, ש־",
+        "ru": "когда, если, потому что, что",
+        "uk": "коли, якщо, тому що, що"
+      },
+      "id": "ULR-01734-1",
+      "pos": "conjunction"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states k (III)",
+      "key": "k (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2180",
+      "label": "k (III)",
+      "page": "417–418",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states k (III)",
+      "key": "1:|k| (3)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "k-II",
+      "note": "SHIFT: conj. 'when, since, that' = DULAT k (III), not k (II)",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "k-V",
+      "note": "SHIFT: 'denn, weil, dass, wenn' = DULAT k (III) conj.",
+      "source": "lupt"
+    }
+  ]
+}

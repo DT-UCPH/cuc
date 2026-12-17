@@ -1,0 +1,83 @@
+{
+  "id": "ULR-02585",
+  "language": "ugaritic",
+  "lemma": "nsk",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Metallgießer, Metallarbeiter, Schmied",
+        "en": "metal caster, metalworker, smith",
+        "he": "יוצק מתכת, עובד מתכת, נפח",
+        "ru": "литейщик, металлообработчик, кузнец",
+        "uk": "ливарник, металообробник, коваль"
+      },
+      "id": "ULR-02585-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nsk",
+      "key": "nsk",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3179",
+      "label": "nsk",
+      "page": "635–636",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-s-k|#4",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "nsk-II",
+      "note": "'Metallgießer, -arbeiter, Schmied' is the occupational noun nsk",
+      "sense": "ULR-02585-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "90:10",
+      "label": "nsk",
+      "page": "90",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 644, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "240:2",
+      "label": "nsk",
+      "page": "240",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled nsk in DULAT; cites DUL 645, the page of the DULAT article",
+      "key": "241:1",
+      "label": "nss",
+      "page": "241",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ULR-03617",
+  "language": "ugaritic",
+  "lemma": "ypn",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: perhaps from *pny",
+      "gloss": {
+        "de": "sich wenden",
+        "en": "to turn",
+        "he": "לפנות",
+        "ru": "поворачиваться",
+        "uk": "повертатися"
+      },
+      "id": "ULR-03617-1",
+      "pos": "verb",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ypn",
+      "key": "ypn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4833",
+      "label": "ypn",
+      "page": "959",
+      "source": "dulat"
+    }
+  ]
+}

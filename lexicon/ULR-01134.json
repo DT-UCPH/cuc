@@ -1,0 +1,75 @@
+{
+  "id": "ULR-01134",
+  "language": "ugaritic",
+  "lemma": "brḏl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Eisen",
+        "en": "iron",
+        "he": "ברזל",
+        "ru": "железо",
+        "uk": "залізо"
+      },
+      "id": "ULR-01134-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states brḏl",
+      "key": "brḏl",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1264",
+      "label": "brḏl",
+      "page": "234",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states brḏl",
+      "key": "1:|B-r-D/S-l|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "brḏl",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "26:7",
+      "label": "brḏl",
+      "page": "26",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 236, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "112:1",
+      "label": "(brḏ/zl",
+      "page": "112",
+      "source": "halayqa"
+    }
+  ]
+}

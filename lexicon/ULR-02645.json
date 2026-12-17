@@ -1,0 +1,66 @@
+{
+  "homonym": "I",
+  "id": "ULR-02645",
+  "language": "ugaritic",
+  "lemma": "nṣ",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Vogel, Wildvogel; Falke",
+        "en": "bird, wild bird; falcon",
+        "he": "ציפור, עוף בר; נץ",
+        "ru": "птица, дикая птица; сокол",
+        "uk": "птах, дикий птах; сокіл"
+      },
+      "id": "ULR-02645-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nṣ (I)",
+      "key": "nṣ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3184",
+      "label": "nṣ (I)",
+      "page": "637",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nṣ (I)",
+      "key": "2:|n-ṣ-ṣ|#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "nṣ",
+      "note": "'Falke' = DULAT nṣ (I) 'bird, wild bird'",
+      "sense": "ULR-02645-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "90:12",
+      "label": "nṣ",
+      "page": "90",
+      "source": "kwu"
+    }
+  ]
+}

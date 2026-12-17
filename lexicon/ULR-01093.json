@@ -1,0 +1,49 @@
+{
+  "homonym": "IV",
+  "id": "ULR-01093",
+  "language": "ugaritic",
+  "lemma": "bnt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Töchter (Pl. von bt)",
+        "en": "daughters (plural of bt)",
+        "he": "בנות (רבים של bt)",
+        "ru": "дочери (мн. от bt)",
+        "uk": "доньки (мн. від bt)"
+      },
+      "id": "ULR-01093-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bnt (IV)",
+      "key": "bnt (IV)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1241",
+      "label": "bnt (IV)",
+      "page": "230",
+      "source": "dulat"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "bnt-III",
+      "note": "The LUPT cross-reference corresponds to DULAT's cross-reference homonym.",
+      "source": "lupt"
+    }
+  ]
+}

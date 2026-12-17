@@ -1,0 +1,47 @@
+{
+  "id": "ULR-02219",
+  "language": "ugaritic",
+  "lemma": "mnn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Mnn (Personenname)",
+        "en": "Mnn (personal name)",
+        "he": "מנן (שם פרטי)",
+        "ru": "Mnn (личное имя)",
+        "uk": "Mnn (особове ім'я)"
+      },
+      "id": "ULR-02219-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mnn",
+      "key": "mnn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2780",
+      "label": "mnn",
+      "page": "557",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "75:7",
+      "label": "mnn",
+      "page": "75",
+      "source": "kwu"
+    }
+  ]
+}

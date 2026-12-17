@@ -1,0 +1,72 @@
+{
+  "id": "ULR-02450",
+  "language": "ugaritic",
+  "lemma": "mṣr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schluchzen",
+        "en": "sob",
+        "he": "יבבה",
+        "ru": "рыдание",
+        "uk": "ридання"
+      },
+      "id": "ULR-02450-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṣr",
+      "key": "mṣr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2893",
+      "label": "mṣr",
+      "page": "580",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-ṣ-r|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mṣr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "80:8",
+      "label": "mṣr",
+      "page": "80",
+      "source": "kwu"
+    }
+  ],
+  "variants": [
+    "ULR-02453"
+  ]
+}

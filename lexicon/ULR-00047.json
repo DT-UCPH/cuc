@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00047",
+  "language": "ugaritic",
+  "lemma": "/b-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "improvisieren, anstimmen",
+        "en": "to improvise, intone (a song)",
+        "he": "לאלתר, לפצוח בשיר",
+        "ru": "импровизировать, запевать",
+        "uk": "імпровізувати, заспівувати"
+      },
+      "id": "ULR-00047-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-d/",
+      "key": "/b-d/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1155",
+      "label": "/b-d/",
+      "page": "210–211",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-d/",
+      "key": "1:|b-d-y(?)|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "72:2",
+      "label": "(bd",
+      "page": "72",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 213, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "104:1",
+      "label": "bdy/’",
+      "page": "104",
+      "source": "halayqa"
+    }
+  ]
+}

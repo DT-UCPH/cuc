@@ -1,0 +1,91 @@
+{
+  "homonym": "I",
+  "id": "ULR-04047",
+  "language": "ugaritic",
+  "lemma": "ʕbd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Diener, Sklave",
+        "en": "servant, slave",
+        "he": "עבד, משרת",
+        "ru": "слуга, раб",
+        "uk": "слуга, раб"
+      },
+      "id": "ULR-04047-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕbd (I)",
+      "key": "ʕbd (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "812",
+      "label": "ʕbd (I)",
+      "page": "136–138",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕbd (I)",
+      "key": "1:|ʕ-b-d|#3",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ˁbd-II",
+      "note": "Diener, Sklave = servant, slave.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ʿbd",
+      "note": "'slave, servant' (confirming the auto-link)",
+      "sense": "ULR-04047-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "15:3",
+      "label": "ʿbd₁",
+      "page": "15",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; kwu 15:3 fits better",
+      "key": "15:4",
+      "label": "ʿbd₂",
+      "page": "15",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 139, the page of the DULAT article; 14 KTU lines in common with DULAT; same gloss",
+      "key": "73:1",
+      "label": "bd",
+      "page": "73",
+      "source": "halayqa"
+    }
+  ]
+}

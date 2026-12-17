@@ -1,0 +1,73 @@
+{
+  "homonym": "I",
+  "id": "ULR-00215",
+  "language": "ugaritic",
+  "lemma": "/n-s-ʕ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "herausreißen",
+        "en": "to pull out",
+        "he": "לעקור",
+        "ru": "вырывать",
+        "uk": "виривати"
+      },
+      "id": "ULR-00215-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-s-ʕ/ (I)",
+      "key": "/n-s-ʕ/ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3176",
+      "label": "/n-s-ʕ/ (I)",
+      "page": "634",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-s-ʕ/ (I)",
+      "key": "2:|n-S-ʕ/x|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 2.00",
+      "key": "√nsʿ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nsˁ-I",
+      "note": "the same verb as /n-s-ʕ/ (I); KWU 90:7 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nsˁ-II",
+      "note": "the same verb as /n-s-ʕ/ (I); KWU 90:7 describes it",
+      "source": "lupt"
+    }
+  ]
+}

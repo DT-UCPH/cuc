@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00581",
+  "language": "ugaritic",
+  "lemma": "/ṯ-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "urinieren",
+        "en": "to urinate",
+        "he": "להשתין",
+        "ru": "мочиться",
+        "uk": "мочитися"
+      },
+      "id": "ULR-00581-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-n/",
+      "key": "/ṯ-n/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4569",
+      "label": "/ṯ-n/",
+      "page": "905",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-n/",
+      "key": "2:|θ-y-n|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 918, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "355:3",
+      "label": "ṯš(y)n",
+      "page": "355",
+      "source": "halayqa"
+    }
+  ]
+}

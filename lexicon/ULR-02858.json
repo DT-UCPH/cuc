@@ -1,0 +1,74 @@
+{
+  "homonym": "II",
+  "id": "ULR-02858",
+  "language": "ugaritic",
+  "lemma": "qdš",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Heiligtum; heiliger, tabuisierter Ort",
+        "en": "sanctuary; sacred, taboo place",
+        "he": "מקדש; מקום קדוש, אסור",
+        "ru": "святилище; священное место",
+        "uk": "святилище; священне місце"
+      },
+      "id": "ULR-02858-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qdš (II)",
+      "key": "qdš (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3470",
+      "label": "qdš (II)",
+      "page": "686",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "1:|ḳ-d-s1| (1)#3",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "qdš-III",
+      "note": "Heiligtum = sanctuary.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "99:3",
+      "label": "qdš₂",
+      "page": "99",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT; same gloss",
+      "key": "265:1",
+      "label": "QdŠ",
+      "page": "265",
+      "source": "halayqa"
+    }
+  ]
+}

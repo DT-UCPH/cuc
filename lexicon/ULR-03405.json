@@ -1,0 +1,75 @@
+{
+  "id": "ULR-03405",
+  "language": "ugaritic",
+  "lemma": "ủdr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Adel, Pracht",
+        "en": "nobility, splendour",
+        "he": "אדרת, הדר",
+        "ru": "знатность, великолепие",
+        "uk": "шляхетність, пишнота"
+      },
+      "id": "ULR-03405-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ủdr",
+      "key": "udr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "122",
+      "label": "ủdr",
+      "page": "22",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-d-r| (1)#8",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "udr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "13:2",
+      "label": "udr",
+      "page": "13",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 22, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "38:2",
+      "label": "(u)dr",
+      "page": "38",
+      "source": "halayqa"
+    }
+  ]
+}

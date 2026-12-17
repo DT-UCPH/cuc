@@ -1,0 +1,63 @@
+{
+  "id": "ULR-00463",
+  "language": "ugaritic",
+  "lemma": "/ʕ-l-m/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "verborgen sein; beachten",
+        "en": "to be hidden; to take notice",
+        "he": "להיעלם; לשים לב",
+        "ru": "быть скрытым; замечать",
+        "uk": "бути прихованим; помічати"
+      },
+      "id": "ULR-00463-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-l-m/",
+      "key": "/ʕ-l-m/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "917",
+      "label": "/ʕ-l-m/",
+      "page": "154–155",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-l-m| (2)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ʿlm-I",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled /ʕ-l-m/ in DULAT; cites DUL 158, the page of the DULAT article; same gloss",
+      "key": "79:3",
+      "label": "ʿlm",
+      "page": "79",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ULR-00023",
+  "language": "ugaritic",
+  "lemma": "*p-ṭ-r",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "a root DULAT postulates; DULAT refers to pẓr",
+      "gloss": {
+        "de": "spalten, freilassen",
+        "en": "to split open, set free",
+        "he": "לבקוע, לשחרר",
+        "ru": "раскалывать, освобождать",
+        "uk": "розколювати, звільняти"
+      },
+      "id": "ULR-00023-1",
+      "pos": "root",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states *p-ṭ-r",
+      "key": "*p-ṭ-r",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3421",
+      "label": "*p-ṭ-r",
+      "page": "677",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|p-ṭ-r|#1",
+      "note": "the same verb as *p-ṭ-r, with the root written differently",
+      "source": "glos"
+    }
+  ]
+}

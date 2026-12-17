@@ -1,0 +1,75 @@
+{
+  "homonym": "I",
+  "id": "ULR-01271",
+  "language": "ugaritic",
+  "lemma": "dq",
+  "pos": "adjective",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "dünn, klein, fein, schwach",
+        "en": "thin, small, fine, weak",
+        "he": "דק, קטן, עדין, חלש",
+        "ru": "тонкий, маленький, мелкий, слабый",
+        "uk": "тонкий, малий, дрібний, слабкий"
+      },
+      "id": "ULR-01271-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dq (I)",
+      "key": "dq (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1427",
+      "label": "dq (I)",
+      "page": "275",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dq (I)",
+      "key": "1:|d-G(-G)| (1)#5",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "dq",
+      "note": "'dünn, klein, fein, schwach' = DULAT dq (I), the adjective 'tiny, fine', not the personal name",
+      "sense": "ULR-01271-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "31:4",
+      "label": "dq",
+      "page": "31",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 277, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "124:2",
+      "label": "dq",
+      "page": "124",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "ULR-02908",
+  "language": "ugaritic",
+  "lemma": "qrps",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to grbz: ULR-01402; gloss: DULAT",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Helm",
+        "en": "helmet",
+        "he": "קובע",
+        "ru": "шлем",
+        "uk": "шолом"
+      },
+      "id": "ULR-02908-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qrps",
+      "key": "qrps",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3530",
+      "label": "qrps",
+      "page": "701",
+      "source": "dulat"
+    }
+  ],
+  "variants": [
+    "ULR-01402"
+  ]
+}

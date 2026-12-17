@@ -1,0 +1,98 @@
+{
+  "id": "ULR-04419",
+  "language": "ugaritic",
+  "lemma": "ḥrṯ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Pflüger",
+        "en": "ploughman",
+        "he": "חורש",
+        "ru": "пахарь",
+        "uk": "орач"
+      },
+      "id": "ULR-04419-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥrṯ",
+      "key": "ḥrṯ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1910",
+      "label": "ḥrṯ",
+      "page": "367–368",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥrṯ",
+      "key": "1:|ħ-r-θ|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥrṯ-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥrṯ-II",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥrṯ-III",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "47:6",
+      "label": "ḥrṯ₁",
+      "page": "47",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "47:7",
+      "label": "ḥrṯ₂",
+      "page": "47",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 372, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "163:2",
+      "label": "ḥrṯ/š",
+      "page": "163",
+      "source": "halayqa"
+    }
+  ]
+}

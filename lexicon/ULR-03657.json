@@ -1,0 +1,43 @@
+{
+  "id": "ULR-03657",
+  "language": "ugaritic",
+  "lemma": "yrt",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to yrṯ (II): ULR-03665; gloss: DULAT",
+      "gloss": {
+        "de": "Personenname",
+        "en": "personal name",
+        "he": "שם פרטי",
+        "ru": "личное имя",
+        "uk": "особове ім'я"
+      },
+      "id": "ULR-03657-1",
+      "pos": "personal_name",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yrt",
+      "key": "yrt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4876",
+      "label": "yrt",
+      "page": "967",
+      "source": "dulat"
+    }
+  ]
+}

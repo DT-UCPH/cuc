@@ -1,0 +1,58 @@
+{
+  "id": "ULR-05262",
+  "language": "ugaritic",
+  "lemma": "ru",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT",
+      "gloss": {
+        "de": "Aussehen",
+        "en": "appearance",
+        "he": "מראה",
+        "ru": "вид, облик",
+        "uk": "вигляд, обличчя"
+      },
+      "id": "ULR-05262-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ru",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ri",
+      "note": "LUPT refers ri to ru, appearance",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "103:8",
+      "label": "ri",
+      "page": "103",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "104:1",
+      "label": "ru*",
+      "page": "104",
+      "source": "kwu"
+    }
+  ]
+}

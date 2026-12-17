@@ -1,0 +1,66 @@
+{
+  "id": "ULR-02485",
+  "language": "ugaritic",
+  "lemma": "mẓll",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Obdach",
+        "en": "shelter",
+        "he": "מחסה, צל",
+        "ru": "кров, убежище",
+        "uk": "притулок"
+      },
+      "id": "ULR-02485-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mẓll",
+      "key": "mẓll",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3003",
+      "label": "mẓll",
+      "page": "600",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mẓll",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mẓll",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "84:6",
+      "label": "mẓll",
+      "page": "84",
+      "source": "kwu"
+    }
+  ]
+}

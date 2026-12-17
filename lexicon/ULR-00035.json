@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00035",
+  "language": "ugaritic",
+  "lemma": "-kn",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PRON; gloss: DULAT, CUC lexicon",
+      "gloss": {
+        "de": "euer (fem.)",
+        "en": "your (fem. pl.)",
+        "he": "שלכן",
+        "ru": "ваш (жен. мн.)",
+        "uk": "ваш (жін. мн.)"
+      },
+      "id": "ULR-00035-1",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states -kn",
+      "key": "-kn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2297",
+      "label": "-kn",
+      "page": "442",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|k| (1)#10",
+      "note": "the same word as -kn",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "kn-I",
+      "note": "the same word as -kn",
+      "source": "lupt"
+    }
+  ]
+}

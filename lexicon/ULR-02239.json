@@ -1,0 +1,62 @@
+{
+  "id": "ULR-02239",
+  "language": "ugaritic",
+  "lemma": "mqb/p",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Hammer",
+        "en": "hammer",
+        "he": "מקבת",
+        "ru": "молот",
+        "uk": "молот"
+      },
+      "id": "ULR-02239-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mqb/p",
+      "key": "mqb/p",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2794",
+      "label": "mqb/p",
+      "page": "559–560",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mqb/p",
+      "key": "2:|n-ḳ-b|#4",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 567, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "239:1",
+      "label": "mqb",
+      "page": "239",
+      "source": "halayqa"
+    }
+  ],
+  "variants": [
+    "ULR-05126"
+  ]
+}

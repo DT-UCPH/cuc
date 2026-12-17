@@ -1,0 +1,57 @@
+{
+  "homonym": "II",
+  "id": "ULR-00388",
+  "language": "ugaritic",
+  "lemma": "/š-k-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "sich betrinken",
+        "en": "to get drunk",
+        "he": "להשתכר",
+        "ru": "опьянеть",
+        "uk": "сп'яніти"
+      },
+      "id": "ULR-00388-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-k-r/ (II)",
+      "key": "/š-k-r/ (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4030",
+      "label": "/š-k-r/ (II)",
+      "page": "804",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-k-r/ (II)",
+      "key": "2:|s1-k-r| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 816, the page of the DULAT article; same gloss",
+      "key": "322:3",
+      "label": "škr",
+      "page": "322",
+      "source": "halayqa"
+    }
+  ]
+}

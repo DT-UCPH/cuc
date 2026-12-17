@@ -1,0 +1,82 @@
+{
+  "id": "ULR-02474",
+  "language": "ugaritic",
+  "lemma": "mṯlṯt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "dritte (Frau)",
+        "en": "third (wife)",
+        "he": "השלישית",
+        "ru": "третья (жена)",
+        "uk": "третя (дружина)"
+      },
+      "id": "ULR-02474-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṯlṯt",
+      "key": "mṯlṯt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2978",
+      "label": "mṯlṯt",
+      "page": "597",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṯlṯt",
+      "key": "2:|s2-l-θ|#10",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mṯlṯt",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mṯlṯt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "83:7",
+      "label": "mṯlṯt",
+      "page": "83",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled mṯlṯt in DULAT; 1 KTU line in common with DULAT; same gloss",
+      "key": "348:2",
+      "label": "t mṯlṯ(t) / mŠlš",
+      "page": "348",
+      "source": "halayqa"
+    }
+  ]
+}

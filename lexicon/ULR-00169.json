@@ -1,0 +1,63 @@
+{
+  "id": "ULR-00169",
+  "language": "ugaritic",
+  "lemma": "/m-r-ṣ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "krank sein",
+        "en": "to be ill",
+        "he": "לחלות",
+        "ru": "болеть",
+        "uk": "хворіти"
+      },
+      "id": "ULR-00169-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-r-ṣ/",
+      "key": "/m-r-ṣ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2847",
+      "label": "/m-r-ṣ/",
+      "page": "571",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-r-ṣ/",
+      "key": "2:|m-r-ṣ́|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√mrṣ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "78:7",
+      "label": "√mrṣ",
+      "page": "78",
+      "source": "kwu"
+    }
+  ]
+}

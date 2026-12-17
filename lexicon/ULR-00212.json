@@ -1,0 +1,48 @@
+{
+  "homonym": "I",
+  "id": "ULR-00212",
+  "language": "ugaritic",
+  "lemma": "/n-s(-y)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "versuchen",
+        "en": "to try, test",
+        "he": "לנסות",
+        "ru": "пытаться, испытывать",
+        "uk": "намагатися, випробовувати"
+      },
+      "id": "ULR-00212-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-s(-y)/ (I)",
+      "key": "/n-s(-y)/ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3182",
+      "label": "/n-s(-y)/ (I)",
+      "page": "636",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-s(-y)/ (I)",
+      "key": "2:|n-s-y| (1)#1",
+      "source": "glos"
+    }
+  ]
+}

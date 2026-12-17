@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00575",
+  "language": "ugaritic",
+  "lemma": "/ṯ-k-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "abliefern",
+        "en": "to deliver (tribute)",
+        "he": "למסור (מס)",
+        "ru": "сдавать (дань)",
+        "uk": "здавати (данину)"
+      },
+      "id": "ULR-00575-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-k-r/",
+      "key": "/ṯ-k-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4513",
+      "label": "/ṯ-k-r/",
+      "page": "891",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-k-r/",
+      "key": "2:|θ-k-r|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯkr",
+      "note": "the same verb as /ṯ-k-r/; KWU 133:3 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "133:3",
+      "label": "√ṯkr",
+      "page": "133",
+      "source": "kwu"
+    }
+  ]
+}

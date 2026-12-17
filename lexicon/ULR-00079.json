@@ -1,0 +1,87 @@
+{
+  "homonym": "I",
+  "id": "ULR-00079",
+  "language": "ugaritic",
+  "lemma": "/d-b-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "den Rücken zukehren; zurückweichen, fliehen",
+        "en": "to turn one's back; to retreat, flee",
+        "he": "להפנות עורף; לסגת, לברוח",
+        "ru": "поворачиваться спиной; отступать, бежать",
+        "uk": "повертатися спиною; відступати, тікати"
+      },
+      "id": "ULR-00079-1",
+      "pos": "root",
+      "stem": "D"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "abwenden, vertreiben",
+        "en": "to turn aside, drive away",
+        "he": "להסיט, לגרש",
+        "ru": "отворачивать, прогонять",
+        "uk": "відвертати, проганяти"
+      },
+      "id": "ULR-00079-2",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /d-b-r/ (I)",
+      "key": "/d-b-r/ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1354",
+      "label": "/d-b-r/ (I)",
+      "page": "261",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "dbr-I",
+      "note": "D-stem 'den Rücken zuwenden, zurückweichen, fliehen' = DULAT /d-b-r/ (I) 'drive away', not either noun dbr",
+      "sense": "ULR-00079-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "1:|d-b-r| (1)#1",
+      "note": "'to turn aside, drive away' = /d-b-r/ (I), not /d-b-r/ (II) 'to say'",
+      "sense": "ULR-00079-2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "29:5",
+      "label": "√dbr₁",
+      "page": "29",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 263, the page of the DULAT article; 1 KTU line in common with DULAT",
+      "key": "120:1",
+      "label": "dbr",
+      "page": "120",
+      "source": "halayqa"
+    }
+  ]
+}

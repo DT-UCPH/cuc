@@ -1,0 +1,79 @@
+{
+  "id": "ULR-00583",
+  "language": "ugaritic",
+  "lemma": "/ṯ-p-ṭ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "richten, Recht sprechen",
+        "en": "to judge, pass judgment",
+        "he": "לשפוט, לדון",
+        "ru": "судить, вершить суд",
+        "uk": "судити, чинити суд"
+      },
+      "id": "ULR-00583-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-p-ṭ/",
+      "key": "/ṯ-p-ṭ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4600",
+      "label": "/ṯ-p-ṭ/",
+      "page": "912",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-p-ṭ/",
+      "key": "2:|θ-p-ṭ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ṯpṭ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯpṭ-I",
+      "note": "CROSS-LEMMA: 'Recht sprechen, richten' is the VERB = DULAT /ṯ-p-ṭ/, not either ṯpṭ noun",
+      "sense": "ULR-00583-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "135:3",
+      "label": "√ṯpṭ",
+      "page": "135",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 926, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "352:2",
+      "label": "ṯ/špṭ",
+      "page": "352",
+      "source": "halayqa"
+    }
+  ]
+}

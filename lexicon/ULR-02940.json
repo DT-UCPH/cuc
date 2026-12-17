@@ -1,0 +1,57 @@
+{
+  "id": "ULR-02940",
+  "language": "ugaritic",
+  "lemma": "qṣm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Heuschrecke",
+        "en": "grasshopper",
+        "he": "חגב",
+        "ru": "кузнечик",
+        "uk": "коник"
+      },
+      "id": "ULR-02940-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qṣm",
+      "key": "qṣm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3554",
+      "label": "qṣm",
+      "page": "705",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qṣm",
+      "key": "1:|ḳ-ṣ-m|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "qṣm",
+      "source": "lupt"
+    }
+  ]
+}

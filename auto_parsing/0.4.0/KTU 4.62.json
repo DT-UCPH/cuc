@@ -1,35 +1,35 @@
 {"schemaVersion": 1, "tablet": "KTU 4.62", "tfVersion": "0.4.0", "lines": [
  {"line": "KTU 4.62 1", "words": [
   {"tokenId": 222016, "surface": "yn", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "yn/", "dulat": "yn", "pos": "n. m. sg. abs. nom.", "gloss": "wine", "comment": ""}
+   {"analysis": "yn/", "dulat": "yn", "pos": "n. m. sg. abs. nom.", "gloss": "wine", "comment": "", "lexemes": [{"id": "ULR-03607"}]}
   ]},
   {"tokenId": 222017, "surface": "š", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "š/", "dulat": "š", "pos": "n. m. sg. abs. nom.", "gloss": "ram", "comment": ""}
+   {"analysis": "š/", "dulat": "š", "pos": "n. m. sg. abs. nom.", "gloss": "ram", "comment": "", "lexemes": [{"id": "ULR-03850"}]}
   ]},
   {"tokenId": 222018, "surface": "aḥd", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "aḥd/", "dulat": "ảḥd", "pos": "adj. m. sg. abs. nom.", "gloss": "one", "comment": ""},
-   {"analysis": "aḥd(II)/", "dulat": "ảḥd (II)", "pos": "subst./adj. sg.", "gloss": "only one", "comment": ""}
+   {"analysis": "aḥd/", "dulat": "ảḥd", "pos": "adj. m. sg. abs. nom.", "gloss": "one", "comment": "", "lexemes": [{"id": "ULR-00975"}]},
+   {"analysis": "aḥd(II)/", "dulat": "ảḥd (II)", "pos": "subst./adj. sg.", "gloss": "only one", "comment": "", "lexemes": [{"id": "ULR-00976"}]}
   ]}
  ]},
  {"line": "KTU 4.62 2", "words": [
   {"tokenId": 222019, "surface": "š", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "š/", "dulat": "š", "pos": "n. m. sg. abs. nom.", "gloss": "ram", "comment": ""}
+   {"analysis": "š/", "dulat": "š", "pos": "n. m. sg. abs. nom.", "gloss": "ram", "comment": "", "lexemes": [{"id": "ULR-03850"}]}
   ]},
   {"tokenId": 222020, "surface": "nṣ", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "nṣ(I)/", "dulat": "nṣ (I)", "pos": "n. m. sg. abs. nom.", "gloss": "bird", "comment": ""}
+   {"analysis": "nṣ(I)/", "dulat": "nṣ (I)", "pos": "n. m. sg. abs. nom.", "gloss": "bird", "comment": "", "lexemes": [{"id": "ULR-02645"}]}
   ]},
   {"tokenId": 222021, "surface": "xal", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "xal(I)", "dulat": "ảl (I)", "pos": "neg. functor", "gloss": "no", "comment": "Edited reading: al"},
-   {"analysis": "xal(II)", "dulat": "ảl (II)", "pos": "pos. functor", "gloss": "surely", "comment": "Edited reading: al"},
-   {"analysis": "al(III)/", "dulat": "ảl (III)", "pos": "n. m. abs. nom.", "gloss": "ram (of superior quality)", "comment": "Edited reading: al"}
+   {"analysis": "xal(I)", "dulat": "ảl (I)", "pos": "neg. functor", "gloss": "no", "comment": "Edited reading: al", "lexemes": [{"id": "ULR-00722"}]},
+   {"analysis": "xal(II)", "dulat": "ảl (II)", "pos": "pos. functor", "gloss": "surely", "comment": "Edited reading: al", "lexemes": [{"id": "ULR-00723"}]},
+   {"analysis": "al(III)/", "dulat": "ảl (III)", "pos": "n. m. abs. nom.", "gloss": "ram (of superior quality)", "comment": "Edited reading: al", "lexemes": [{"id": "ULR-00724"}]}
   ]}
  ]},
  {"line": "KTU 4.62 3", "words": [
   {"tokenId": 222022, "surface": "m", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "m", "dulat": "m(h)", "pos": "pers. pn.", "gloss": "what?", "comment": ""}
+   {"analysis": "m", "dulat": "m(h)", "pos": "pers. pn.", "gloss": "what?", "comment": "", "lexemes": [{"id": "ULR-02065", "sense": "ULR-02065-1"}]}
   ]},
   {"tokenId": 222023, "surface": "xxx", "language": "ugaritic", "writingSystem": "alphabetic", "alternatives": [
-   {"analysis": "?", "dulat": "?", "pos": "?", "gloss": "?", "comment": ""}
+   {"analysis": "", "dulat": "", "pos": "", "gloss": "", "comment": "", "lexemes": [{"unresolved": "not-found"}]}
   ]}
  ]}
 ]}

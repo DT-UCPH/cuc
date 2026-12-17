@@ -1,0 +1,53 @@
+{
+  "id": "ULR-03211",
+  "language": "ugaritic",
+  "lemma": "tdġl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Handwerker",
+        "en": "a craftsman",
+        "he": "אומן",
+        "ru": "ремесленник",
+        "uk": "ремісник"
+      },
+      "id": "ULR-03211-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tdġl",
+      "key": "tdġl",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4231",
+      "label": "tdġl",
+      "page": "846",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tdġl",
+      "key": "1:|D-D(-w)|#1",
+      "source": "glos"
+    }
+  ]
+}

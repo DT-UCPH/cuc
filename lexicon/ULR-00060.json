@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00060",
+  "language": "ugaritic",
+  "lemma": "/b-r-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "teilen, zerteilen",
+        "en": "to divide, cut up",
+        "he": "לבתר, להפריד",
+        "ru": "разделять, разрезать",
+        "uk": "розділяти, розрізати"
+      },
+      "id": "ULR-00060-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-r-d/",
+      "key": "/b-r-d/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1261",
+      "label": "/b-r-d/",
+      "page": "233",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|p-r-d| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "brd",
+      "note": "the same verb as /b-r-d/; KWU 26:6 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "26:6",
+      "label": "√brd",
+      "page": "26",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 236, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "258:1",
+      "label": "b/prd",
+      "page": "258",
+      "source": "halayqa"
+    }
+  ]
+}

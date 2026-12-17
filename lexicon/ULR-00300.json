@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00300",
+  "language": "ugaritic",
+  "lemma": "/r-š-ʕ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "freveln, schaden",
+        "en": "to do wrong, harm",
+        "he": "להרשיע",
+        "ru": "поступать нечестиво, вредить",
+        "uk": "чинити неправедно, шкодити"
+      },
+      "id": "ULR-00300-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-š-ʕ/",
+      "key": "/r-š-ʕ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3693",
+      "label": "/r-š-ʕ/",
+      "page": "736",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-š-ʕ/",
+      "key": "2:|r-s1-ʕ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "108:2",
+      "label": "√ršʿ",
+      "page": "108",
+      "source": "kwu"
+    }
+  ]
+}

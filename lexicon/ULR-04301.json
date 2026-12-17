@@ -1,0 +1,67 @@
+{
+  "homonym": "III",
+  "id": "ULR-04301",
+  "language": "ugaritic",
+  "lemma": "ʕẓm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Stärke",
+        "en": "strength",
+        "he": "עוצמה",
+        "ru": "сила",
+        "uk": "сила"
+      },
+      "id": "ULR-04301-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕẓm (III)",
+      "key": "ʕẓm (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1108",
+      "label": "ʕẓm (III)",
+      "page": "194–195",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕẓm (III)",
+      "key": "1:|ʕ-θ̣-m| (2)#3",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ˁẓm-II",
+      "note": "Stärke, Kraft = power, excellence.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled ʕẓm in DULAT; cites DUL 197, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "100:3",
+      "label": "ʿẓ/ṣm",
+      "page": "100",
+      "source": "halayqa"
+    }
+  ]
+}

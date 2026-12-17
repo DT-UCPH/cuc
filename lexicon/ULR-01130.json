@@ -1,0 +1,62 @@
+{
+  "id": "ULR-01130",
+  "language": "ugaritic",
+  "lemma": "brt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Vorzeichen; Reinheit",
+        "en": "omen; purity",
+        "he": "אות; טוהר",
+        "ru": "предзнаменование; чистота",
+        "uk": "знамення; чистота"
+      },
+      "id": "ULR-01130-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states brt",
+      "key": "brt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1283",
+      "label": "brt",
+      "page": "238",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "brt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "27:3",
+      "label": "brt",
+      "page": "27",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "ULR-00444",
+  "language": "ugaritic",
+  "lemma": "/ʔ-t-w/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "kommen",
+        "en": "to come",
+        "he": "לבוא, לאתות",
+        "ru": "приходить",
+        "uk": "приходити"
+      },
+      "id": "ULR-00444-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʔ-t-w/",
+      "key": "/ʔ-t-w/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "704",
+      "label": "/ʔ-t-w/",
+      "page": "119–120",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-t-w/y|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ʾtw",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˀtw",
+      "note": "the same verb as /ʔ-t-w/; KWU 2:9 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "2:9",
+      "label": "√ʾtw/y",
+      "page": "2",
+      "source": "kwu"
+    }
+  ]
+}

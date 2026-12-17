@@ -1,0 +1,72 @@
+{
+  "id": "ULR-00239",
+  "language": "ugaritic",
+  "lemma": "/p-d-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "loskaufen, auslösen",
+        "en": "to redeem, ransom",
+        "he": "לפדות",
+        "ru": "выкупать",
+        "uk": "викуповувати"
+      },
+      "id": "ULR-00239-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-d-y/",
+      "key": "/p-d-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3271",
+      "label": "/p-d-y/",
+      "page": "653",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√pdy",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "pdy",
+      "note": "CROSS-LEMMA: 'loskaufen, auslösen' is the VERB = DULAT /p-d-y/ 'to redeem, ransom'; both DULAT pdy entries are proper names",
+      "sense": "ULR-00239-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "94:9",
+      "label": "√pdy",
+      "page": "94",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 663, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "253:2",
+      "label": "pdy/h",
+      "page": "253",
+      "source": "halayqa"
+    }
+  ]
+}

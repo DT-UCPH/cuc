@@ -1,0 +1,88 @@
+{
+  "id": "ULR-02406",
+  "language": "ugaritic",
+  "lemma": "mʕṣd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Sichel oder Sense",
+        "en": "sickle or scythe",
+        "he": "מגל או חרמש",
+        "ru": "серп или коса",
+        "uk": "серп або коса"
+      },
+      "id": "ULR-02406-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Hackmesser oder Handbeil (Deutung von LUPT)",
+        "en": "chopping knife or hand axe (LUPT interpretation)",
+        "he": "סכין קיצוץ או גרזן יד (לפי LUPT)",
+        "ru": "рубящий нож или ручной топор (толкование LUPT)",
+        "uk": "рубальний ніж або ручна сокира (тлумачення LUPT)"
+      },
+      "id": "ULR-02406-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mʕṣd",
+      "key": "mʕṣd",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2593",
+      "label": "mʕṣd",
+      "page": "517",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-ṣ́-d|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mˁṣd",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "68:12",
+      "label": "mʿṣd",
+      "page": "68",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "91:4",
+      "label": "mʿṣd",
+      "page": "91",
+      "source": "halayqa"
+    }
+  ]
+}

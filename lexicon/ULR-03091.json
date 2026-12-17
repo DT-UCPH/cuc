@@ -1,0 +1,75 @@
+{
+  "homonym": "I",
+  "id": "ULR-03091",
+  "language": "ugaritic",
+  "lemma": "sk",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Decke, Umhang",
+        "en": "coverlet, cloak",
+        "he": "כיסוי, גלימה",
+        "ru": "покрывало, плащ",
+        "uk": "покривало, плащ"
+      },
+      "id": "ULR-03091-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states sk (I)",
+      "key": "sk (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3749",
+      "label": "sk (I)",
+      "page": "745",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states sk (I)",
+      "key": "2:|s-k-k| (1)#4",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "sk-I",
+      "note": "'ein Kleidungstyp' = DULAT sk (I) 'coverlet, cloak'",
+      "sense": "ULR-03091-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "110:2",
+      "label": "sk₁",
+      "page": "110",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 756, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "295:6",
+      "label": "sk",
+      "page": "295",
+      "source": "halayqa"
+    }
+  ]
+}

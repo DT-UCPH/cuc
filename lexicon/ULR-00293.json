@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00293",
+  "language": "ugaritic",
+  "lemma": "/r-p-ʔ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "heilen",
+        "en": "to heal",
+        "he": "לרפא",
+        "ru": "лечить",
+        "uk": "лікувати"
+      },
+      "id": "ULR-00293-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-p-ʔ/",
+      "key": "/r-p-ʔ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3667",
+      "label": "/r-p-ʔ/",
+      "page": "731",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-p-ʔ/",
+      "key": "2:|r-p-ʔ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "rpˀ",
+      "note": "the LUPT root rpʔ is the root /r-p-ʔ/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "107:9",
+      "label": "√rpʾ",
+      "page": "107",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "288:2",
+      "label": "rp’",
+      "page": "288",
+      "source": "halayqa"
+    }
+  ]
+}

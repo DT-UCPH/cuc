@@ -1,0 +1,52 @@
+{
+  "id": "ULR-02270",
+  "language": "ugaritic",
+  "lemma": "mrmt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to mrm: ULR-02268; gloss: DULAT, KWU",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Höhen",
+        "en": "heights",
+        "he": "מרומים",
+        "ru": "высоты",
+        "uk": "висоти"
+      },
+      "id": "ULR-02270-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mrmt",
+      "key": "mrmt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2839",
+      "label": "mrmt",
+      "page": "569",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "78:2",
+      "label": "mrmt",
+      "page": "78",
+      "source": "kwu"
+    }
+  ]
+}

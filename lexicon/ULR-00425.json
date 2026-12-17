@@ -1,0 +1,90 @@
+{
+  "id": "ULR-00425",
+  "language": "ugaritic",
+  "lemma": "/š-ḫ-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "heiß sein",
+        "en": "to be hot, feverish",
+        "he": "לחום",
+        "ru": "быть горячим, в жару",
+        "uk": "бути гарячим, в гарячці"
+      },
+      "id": "ULR-00425-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-ḫ-n/",
+      "key": "/š-ḫ-n/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4014",
+      "label": "/š-ḫ-n/",
+      "page": "801–802",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-ḫ-n/",
+      "key": "2:|s1-x-n|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√šḫn",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "išḫn",
+      "note": "LUPT lists išḫn as an imperative of the root šḫn",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "šḫn",
+      "note": "the LUPT root šḫn is the root /š-ḫ-n/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "11:11",
+      "label": "išḫn",
+      "page": "11",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "118:16",
+      "label": "√šḫn",
+      "page": "118",
+      "source": "kwu"
+    }
+  ]
+}

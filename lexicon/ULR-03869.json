@@ -1,0 +1,73 @@
+{
+  "id": "ULR-03869",
+  "language": "ugaritic",
+  "lemma": "šbʕ(ỉ)d",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "siebenmal",
+        "en": "seven times",
+        "he": "שבע פעמים",
+        "ru": "семь раз",
+        "uk": "сім разів"
+      },
+      "id": "ULR-03869-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šbʕ(ỉ)d",
+      "key": "šbʕ(i)d",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3974",
+      "label": "šbʕ(ỉ)d",
+      "page": "792",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šbʕ(ỉ)d",
+      "key": "2:|s1-b-ʕ|#9",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "šbˁid",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "117:15",
+      "label": "šbʿid",
+      "page": "117",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "the only lexeme spelled so; kwu 117:15 fits better",
+      "key": "117:16",
+      "label": "šbʿd",
+      "page": "117",
+      "source": "kwu"
+    }
+  ],
+  "variants": [
+    "ULR-05367"
+  ]
+}

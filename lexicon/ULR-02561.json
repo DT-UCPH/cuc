@@ -1,0 +1,66 @@
+{
+  "id": "ULR-02561",
+  "language": "ugaritic",
+  "lemma": "npyn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gewand",
+        "en": "tunic",
+        "he": "כתונת",
+        "ru": "туника",
+        "uk": "туніка"
+      },
+      "id": "ULR-02561-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states npyn",
+      "key": "npyn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3153",
+      "label": "npyn",
+      "page": "630",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-p-y| (2)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "npyn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "the only lexeme spelled so",
+      "key": "89:10",
+      "label": "npyn",
+      "page": "89",
+      "source": "kwu"
+    }
+  ]
+}

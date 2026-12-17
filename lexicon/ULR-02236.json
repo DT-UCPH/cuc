@@ -1,0 +1,59 @@
+{
+  "id": "ULR-02236",
+  "language": "ugaritic",
+  "lemma": "mptẖ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schlüssel",
+        "en": "key",
+        "he": "מפתח",
+        "ru": "ключ",
+        "uk": "ключ"
+      },
+      "id": "ULR-02236-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mptẖ",
+      "key": "mptẖ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2793",
+      "label": "mptẖ",
+      "page": "559",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mptẖ",
+      "key": "2:|p-t-ħ|#10",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled mptẖ in DULAT; 1 KTU line in common with DULAT; same gloss",
+      "key": "261:2",
+      "label": "mptḥ",
+      "page": "261",
+      "source": "halayqa"
+    }
+  ]
+}

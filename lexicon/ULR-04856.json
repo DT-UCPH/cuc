@@ -1,0 +1,78 @@
+{
+  "homonym": "II",
+  "id": "ULR-04856",
+  "language": "ugaritic",
+  "lemma": "ṯn",
+  "pos": "adjective",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "zweiter; anderer",
+        "en": "second; other",
+        "he": "שני; אחר",
+        "ru": "второй; другой",
+        "uk": "другий; інший"
+      },
+      "id": "ULR-04856-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯn (II)",
+      "key": "ṯn (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4571",
+      "label": "ṯn (II)",
+      "page": "907–908",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯn (II)",
+      "key": "2:|θ-n|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "review",
+      "key": "ṯn-II",
+      "note": "'zweiter, nächster' = DULAT ṯn (II) 'second'",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "review",
+      "key": "ṯn-III",
+      "note": "'anderer' = DULAT ṯn (II), whose senses include '(an)other'",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "134:9",
+      "label": "ṯn₂",
+      "page": "134",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "134:10",
+      "label": "ṯn₃",
+      "page": "134",
+      "source": "kwu"
+    }
+  ]
+}

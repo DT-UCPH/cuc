@@ -1,0 +1,49 @@
+{
+  "id": "ULR-00578",
+  "language": "ugaritic",
+  "lemma": "/ṯ-m-m/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "entsetzt sein",
+        "en": "to be appalled",
+        "he": "להשתומם",
+        "ru": "ужасаться",
+        "uk": "жахатися"
+      },
+      "id": "ULR-00578-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-m-m/",
+      "key": "/ṯ-m-m/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4549",
+      "label": "/ṯ-m-m/",
+      "page": "901",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 914, the page of the DULAT article; 2 KTU lines in common with DULAT",
+      "key": "350:1",
+      "label": "ṯ/šmm",
+      "page": "350",
+      "source": "halayqa"
+    }
+  ]
+}

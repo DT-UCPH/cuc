@@ -1,0 +1,75 @@
+{
+  "id": "ULR-02030",
+  "language": "ugaritic",
+  "lemma": "lrmn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Granatapfel",
+        "en": "pomegranate",
+        "he": "רימון",
+        "ru": "гранат",
+        "uk": "гранат"
+      },
+      "id": "ULR-02030-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lrmn",
+      "key": "lrmn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2518",
+      "label": "lrmn",
+      "page": "499",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|l-r-m-n|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "lrmn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "65:18",
+      "label": "lrmn*",
+      "page": "65",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 504, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "287:6",
+      "label": "lrmn / rm(w)n",
+      "page": "287",
+      "source": "halayqa"
+    }
+  ]
+}

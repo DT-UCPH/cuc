@@ -1,0 +1,68 @@
+{
+  "id": "ULR-03889",
+  "language": "ugaritic",
+  "lemma": "šỉn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Sandale",
+        "en": "sandal",
+        "he": "סנדל",
+        "ru": "сандалия",
+        "uk": "сандалія"
+      },
+      "id": "ULR-03889-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šỉn",
+      "key": "šin",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3953",
+      "label": "šỉn",
+      "page": "785–786",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šỉn",
+      "key": "2:|S-ʔ-n| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT",
+      "key": "116:10",
+      "label": "šin*",
+      "page": "116",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 796, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "317:3",
+      "label": "š/s’(i)in",
+      "page": "317",
+      "source": "halayqa"
+    }
+  ]
+}

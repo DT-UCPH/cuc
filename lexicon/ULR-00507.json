@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00507",
+  "language": "ugaritic",
+  "lemma": "/ḥ-m-m/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "erhitzen",
+        "en": "to heat, be hot",
+        "he": "לחמם",
+        "ru": "нагревать, быть горячим",
+        "uk": "нагрівати, бути гарячим"
+      },
+      "id": "ULR-00507-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-m-m/",
+      "key": "/ḥ-m-m/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1862",
+      "label": "/ḥ-m-m/",
+      "page": "358",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-m-m/",
+      "key": "1:|ħ-m-m|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "45:10",
+      "label": "√ḥmm",
+      "page": "45",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 363, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "158:5",
+      "label": "ḥmm",
+      "page": "158",
+      "source": "halayqa"
+    }
+  ]
+}

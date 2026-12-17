@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00462",
+  "language": "ugaritic",
+  "lemma": "/ʕ-l-g/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "stammeln",
+        "en": "to stammer",
+        "he": "לגמגם",
+        "ru": "заикаться",
+        "uk": "заїкатися"
+      },
+      "id": "ULR-00462-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-l-g/",
+      "key": "/ʕ-l-g/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "913",
+      "label": "/ʕ-l-g/",
+      "page": "154",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-l-g|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁlg",
+      "note": "the LUPT root ʕlg is the root /ʕ-l-g/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "17:7",
+      "label": "√ʿlg",
+      "page": "17",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 158, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "79:1",
+      "label": "t ʿlg",
+      "page": "79",
+      "source": "halayqa"
+    }
+  ]
+}

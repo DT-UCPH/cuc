@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00138",
+  "language": "ugaritic",
+  "lemma": "/k-š-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "erreichen, ankommen",
+        "en": "to reach, arrive",
+        "he": "להגיע",
+        "ru": "достигать, прибывать",
+        "uk": "досягати, прибувати"
+      },
+      "id": "ULR-00138-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /k-š-d/",
+      "key": "/k-š-d/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2390",
+      "label": "/k-š-d/",
+      "page": "462",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /k-š-d/",
+      "key": "1:|k-S-d| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "kšd",
+      "note": "the same verb as /k-š-d/; KWU 60:12 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "60:12",
+      "label": "√kšd",
+      "page": "60",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "ULR-04209",
+  "language": "ugaritic",
+  "lemma": "ʕqb",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ferse",
+        "en": "heel",
+        "he": "עקב",
+        "ru": "пята",
+        "uk": "п'ята"
+      },
+      "id": "ULR-04209-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕqb",
+      "key": "ʕqb",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1003",
+      "label": "ʕqb",
+      "page": "173–174",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕqb",
+      "key": "1:|ʕ-ḳ-b|#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁqb-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁqb-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "19:2",
+      "label": "ʿqb*",
+      "page": "19",
+      "source": "kwu"
+    }
+  ]
+}

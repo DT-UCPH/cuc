@@ -1,0 +1,75 @@
+{
+  "id": "ULR-00728",
+  "language": "ugaritic",
+  "lemma": "ảlgbṯ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Steatit",
+        "en": "steatite (a stone)",
+        "he": "אבן סטאטיט",
+        "ru": "стеатит (камень)",
+        "uk": "стеатит (камінь)"
+      },
+      "id": "ULR-00728-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảlgbṯ",
+      "key": "algbṯ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "288",
+      "label": "ảlgbṯ",
+      "page": "52",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảlgbṯ",
+      "key": "1:|(ʔ-l-)G-B-S|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "algbṯ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "4:18",
+      "label": "algbṯ",
+      "page": "4",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 54, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "48:1",
+      "label": "ʾ(a)lgbṯ/š",
+      "page": "48",
+      "source": "halayqa"
+    }
+  ]
+}

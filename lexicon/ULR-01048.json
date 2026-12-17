@@ -1,0 +1,65 @@
+{
+  "homonym": "II",
+  "id": "ULR-01048",
+  "language": "ugaritic",
+  "lemma": "bl",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "ohne",
+        "en": "without",
+        "he": "בלי, ללא",
+        "ru": "без",
+        "uk": "без"
+      },
+      "id": "ULR-01048-1",
+      "pos": "preposition"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bl (II)",
+      "key": "bl (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1187",
+      "label": "bl (II)",
+      "page": "219",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bl-II",
+      "note": "'Nichtsein' = non-existence, DULAT's bl (II) prep. 'without'",
+      "sense": "ULR-01048-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "24:9",
+      "label": "bl₂",
+      "page": "24",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 222, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "107:4",
+      "label": "bl(y)",
+      "page": "107",
+      "source": "halayqa"
+    }
+  ]
+}

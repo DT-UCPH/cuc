@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00099",
+  "language": "ugaritic",
+  "lemma": "/d-ṯ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "dreschen, zerstampfen",
+        "en": "to thresh, crush",
+        "he": "לדוש",
+        "ru": "молотить, дробить",
+        "uk": "молотити, дробити"
+      },
+      "id": "ULR-00099-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /d-ṯ/",
+      "key": "/d-ṯ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1455",
+      "label": "/d-ṯ/",
+      "page": "280–281",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /d-ṯ/",
+      "key": "1:|d-w/y-s1|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "dwṯ",
+      "note": "the same verb as /d-ṯ/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "32:5",
+      "label": "√dwṯ",
+      "page": "32",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 283, the page of the DULAT article; 1 KTU line in common with DULAT",
+      "key": "127:2",
+      "label": "d(w)ṯ/š",
+      "page": "127",
+      "source": "halayqa"
+    }
+  ]
+}

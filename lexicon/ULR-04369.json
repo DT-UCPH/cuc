@@ -1,0 +1,78 @@
+{
+  "id": "ULR-04369",
+  "language": "ugaritic",
+  "lemma": "ḥln",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Fenster",
+        "en": "window",
+        "he": "חלון",
+        "ru": "окно",
+        "uk": "вікно"
+      },
+      "id": "ULR-04369-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥln",
+      "key": "ḥln",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1853",
+      "label": "ḥln",
+      "page": "356",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥln",
+      "key": "1:|ħ-l-n|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥln",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "45:3",
+      "label": "ḥln",
+      "page": "45",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 361, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "157:4",
+      "label": "ḥln",
+      "page": "157",
+      "source": "halayqa"
+    }
+  ],
+  "variants": [
+    "ULR-04518"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "homonym": "I",
+  "id": "ULR-01910",
+  "language": "ugaritic",
+  "lemma": "ksn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: meaning unknown; proposal by Akkadian cognate",
+      "gloss": {
+        "de": "Ledersack",
+        "en": "leather bag",
+        "he": "שק עור",
+        "ru": "кожаный мешок",
+        "uk": "шкіряний мішок"
+      },
+      "id": "ULR-01910-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ksn (I)",
+      "key": "ksn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2379",
+      "label": "ksn (I)",
+      "page": "458",
+      "source": "dulat"
+    }
+  ],
+  "uncertain": [
+    "pos"
+  ]
+}

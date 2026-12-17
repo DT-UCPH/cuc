@@ -1,0 +1,73 @@
+{
+  "id": "ULR-02018",
+  "language": "ugaritic",
+  "lemma": "llủ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Zicklein",
+        "en": "suckling kid or lamb",
+        "he": "גדי יונק",
+        "ru": "сосунок (козлёнок, ягнёнок)",
+        "uk": "ссунець (козеня, ягня)"
+      },
+      "id": "ULR-02018-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states llủ",
+      "key": "llu",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2501",
+      "label": "llủ",
+      "page": "494",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|l-l-ʔ|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "llủ",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "llu",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "65:6",
+      "label": "llu",
+      "page": "65",
+      "source": "kwu"
+    }
+  ]
+}

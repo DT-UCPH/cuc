@@ -1,0 +1,40 @@
+{
+  "id": "ULR-03412",
+  "language": "ugaritic",
+  "lemma": "ủgrty",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT",
+      "gloss": {
+        "de": "Ugariter",
+        "en": "Ugaritian",
+        "he": "אוגריתי",
+        "ru": "угаритянин",
+        "uk": "угаритянин"
+      },
+      "id": "ULR-03412-1",
+      "pos": "ethnonym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ủgrty",
+      "key": "ugrty",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "172",
+      "label": "ủgrty",
+      "page": "28",
+      "source": "dulat"
+    }
+  ]
+}

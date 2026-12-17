@@ -1,0 +1,40 @@
+{
+  "id": "ULR-02324",
+  "language": "ugaritic",
+  "lemma": "mtny",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT",
+      "gloss": {
+        "de": "Gentilname",
+        "en": "gentilic (name of a people or clan)",
+        "he": "שם עם",
+        "ru": "этноним",
+        "uk": "етнонім"
+      },
+      "id": "ULR-02324-1",
+      "pos": "ethnonym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mtny",
+      "key": "mtny",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2955",
+      "label": "mtny",
+      "page": "593",
+      "source": "dulat"
+    }
+  ]
+}

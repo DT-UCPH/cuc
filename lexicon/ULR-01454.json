@@ -1,0 +1,74 @@
+{
+  "homonym": "I",
+  "id": "ULR-01454",
+  "language": "ugaritic",
+  "lemma": "hlk",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gehen, Gang; Bewegung",
+        "en": "walk, going, course; movement",
+        "he": "הליכה, מהלך; תנועה",
+        "ru": "хождение, ход; движение",
+        "uk": "ходіння, хід; рух"
+      },
+      "id": "ULR-01454-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hlk (I)",
+      "key": "hlk (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1748",
+      "label": "hlk (I)",
+      "page": "332–333",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hlk (I)",
+      "key": "1:|h-l-k|#4",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "hlk-II",
+      "note": "Gehen, Schreiten = walk, course.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "41:1",
+      "label": "hlk₁",
+      "page": "41",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 338, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "148:1",
+      "label": "hlk",
+      "page": "148",
+      "source": "halayqa"
+    }
+  ]
+}

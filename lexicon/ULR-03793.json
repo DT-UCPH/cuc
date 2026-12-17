@@ -1,0 +1,66 @@
+{
+  "homonym": "I",
+  "id": "ULR-03793",
+  "language": "ugaritic",
+  "lemma": "ġlmt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Mädchen, Jungfrau; Fürstin",
+        "en": "damsel, girl; Damsel, Princess",
+        "he": "עלמה, נערה; הנסיכה",
+        "ru": "девица; Дева, Царевна",
+        "uk": "дівчина; Діва, Царівна"
+      },
+      "id": "ULR-03793-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġlmt (I)",
+      "key": "ġlmt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1669",
+      "label": "ġlmt (I)",
+      "page": "316",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġlmt (I)",
+      "key": "1:|ɣ-l-m| (1)#6",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ġlmt-I",
+      "note": "'Mädchen' = DULAT ġlmt (I) 'damsel'",
+      "sense": "ULR-03793-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 320, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "142:5",
+      "label": "ġ/lmt/h",
+      "page": "142",
+      "source": "halayqa"
+    }
+  ]
+}

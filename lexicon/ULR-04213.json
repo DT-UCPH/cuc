@@ -1,0 +1,66 @@
+{
+  "id": "ULR-04213",
+  "language": "ugaritic",
+  "lemma": "ʕqrb",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Skorpion",
+        "en": "scorpion",
+        "he": "עקרב",
+        "ru": "скорпион",
+        "uk": "скорпіон"
+      },
+      "id": "ULR-04213-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕqrb",
+      "key": "ʕqrb",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1008",
+      "label": "ʕqrb",
+      "page": "174",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕqrb",
+      "key": "1:|ʕ-ḳ-r-b|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁqrb",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "19:4",
+      "label": "ʿqrb",
+      "page": "19",
+      "source": "kwu"
+    }
+  ]
+}

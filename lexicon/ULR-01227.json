@@ -1,0 +1,59 @@
+{
+  "homonym": "II",
+  "id": "ULR-01227",
+  "language": "ugaritic",
+  "lemma": "dgn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Dagan, Vater Baʕlus",
+        "en": "Dagan, father of Baʕlu",
+        "he": "דגן, אבי בעל",
+        "ru": "Даган, отец Ваала",
+        "uk": "Даган, батько Ваала"
+      },
+      "id": "ULR-01227-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dgn (II)",
+      "key": "dgn (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1373",
+      "label": "dgn (II)",
+      "page": "265",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dgn",
+      "note": "'Göttername Gott Dagān, Vater des Baˁlu' = DULAT dgn (II)",
+      "sense": "ULR-01227-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "29:12",
+      "label": "dgn",
+      "page": "29",
+      "source": "kwu"
+    }
+  ]
+}

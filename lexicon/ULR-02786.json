@@ -1,0 +1,68 @@
+{
+  "homonym": "II",
+  "id": "ULR-02786",
+  "language": "ugaritic",
+  "lemma": "pslt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Skulptur, behauener Stein, Holzbildnis",
+        "en": "sculpture, hewn stone, wooden image",
+        "he": "פסל, אבן מסותתת, צלם עץ",
+        "ru": "скульптура, тёсаный камень, деревянный идол",
+        "uk": "скульптура, тесаний камінь, дерев'яний ідол"
+      },
+      "id": "ULR-02786-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pslt (II)",
+      "key": "pslt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3405",
+      "label": "pslt (II)",
+      "page": "674–675",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "pslt",
+      "note": "'behauener Stein; Holzbildnis' = DULAT pslt (II) 'sculpture', not pslt (I) 'braid'",
+      "sense": "ULR-02786-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "97:6",
+      "label": "pslt",
+      "page": "97",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 685, the page of the DULAT article; same gloss",
+      "key": "260:1",
+      "label": "(psl(t)",
+      "page": "260",
+      "source": "halayqa"
+    }
+  ]
+}

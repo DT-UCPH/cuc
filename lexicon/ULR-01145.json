@@ -1,0 +1,51 @@
+{
+  "homonym": "I",
+  "id": "ULR-01145",
+  "language": "ugaritic",
+  "lemma": "btn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Hausinneres",
+        "en": "inside of the house",
+        "he": "פנים הבית",
+        "ru": "внутренность дома",
+        "uk": "нутро дому"
+      },
+      "id": "ULR-01145-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states btn (I)",
+      "key": "btn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1313",
+      "label": "btn (I)",
+      "page": "248",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states btn (I)",
+      "key": "1:|b-y-t|#6",
+      "source": "glos"
+    }
+  ]
+}

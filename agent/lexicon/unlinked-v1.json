@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/DT-UCPH/cuc/agent/lexicon/unlinked-v1.json",
+  "title": "CUC lexicon: dictionary entries that link to no lexeme",
+  "description": "Entries that name no lexeme, or of which it cannot be told which one they name. A program must not link again what a person decided; it may decide anew what it decided itself.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["entries"],
+  "properties": {
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["source", "key", "decision", "by"],
+        "properties": {
+          "source": {"enum": ["dulat", "glos", "richter", "lupt", "huehnergard", "kwu", "halayqa", "cuc-lexicon"]},
+          "key": {"type": "string", "minLength": 1},
+          "label": {"type": "string", "minLength": 1},
+          "page": {"type": "string", "minLength": 1},
+          "decision": {
+            "description": "not-a-lexeme: the entry names no word, e.g. a letter of the alphabet. undecidable: the sources do not say which lexeme it is. no-lexeme: a program found no lexeme for it; the lexicon may lack the word.",
+            "enum": ["not-a-lexeme", "undecidable", "no-lexeme"]
+          },
+          "by": {"type": "string", "minLength": 1},
+          "note": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  }
+}

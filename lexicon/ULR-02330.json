@@ -1,0 +1,82 @@
+{
+  "id": "ULR-02330",
+  "language": "ugaritic",
+  "lemma": "mtrḫt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Gattin",
+        "en": "wife",
+        "he": "רעיה",
+        "ru": "жена",
+        "uk": "дружина"
+      },
+      "id": "ULR-02330-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mtrḫt",
+      "key": "mtrḫt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2959",
+      "label": "mtrḫt",
+      "page": "593",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|t-r-x| (1)#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mtrḫt",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mtrḫt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "82:8",
+      "label": "mtrḫt",
+      "page": "82",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 601, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "339:2",
+      "label": "mtrḫ/ḥt",
+      "page": "339",
+      "source": "halayqa"
+    }
+  ]
+}

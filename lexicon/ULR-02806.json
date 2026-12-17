@@ -1,0 +1,65 @@
+{
+  "id": "ULR-02806",
+  "language": "ugaritic",
+  "lemma": "pġt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Mädchen, junge Frau; Prinzessin",
+        "en": "girl, young woman; princess",
+        "he": "ילדה, נערה; נסיכה",
+        "ru": "девочка, девушка; царевна",
+        "uk": "дівчина, молода жінка; царівна"
+      },
+      "id": "ULR-02806-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pġt",
+      "key": "pġt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3288",
+      "label": "pġt",
+      "page": "656",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pġt",
+      "key": "2:|p-γ-y|#3",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "pġt-I",
+      "note": "'Mädchen' is the common-noun girl sense",
+      "sense": "ULR-02806-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "94:11",
+      "label": "pġt",
+      "page": "94",
+      "source": "kwu"
+    }
+  ]
+}

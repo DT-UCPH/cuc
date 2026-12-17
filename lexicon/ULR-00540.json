@@ -1,0 +1,95 @@
+{
+  "id": "ULR-00540",
+  "language": "ugaritic",
+  "lemma": "/ḫ-s-s/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sich erinnern, gedenken",
+        "en": "to remember, commemorate",
+        "he": "לזכור, להנציח",
+        "ru": "помнить, вспоминать, поминать",
+        "uk": "пам'ятати, згадувати, поминати"
+      },
+      "id": "ULR-00540-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "erinnern; erregen, anregen",
+        "en": "to remind; to arouse or excite",
+        "he": "להזכיר; לעורר",
+        "ru": "напоминать; возбуждать, пробуждать",
+        "uk": "нагадувати; збуджувати, пробуджувати"
+      },
+      "id": "ULR-00540-2",
+      "pos": "root",
+      "stem": "D"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "erinnern; erregen, anregen",
+        "en": "to remind; to arouse or excite",
+        "he": "להזכיר; לעורר",
+        "ru": "напоминать; возбуждать, пробуждать",
+        "uk": "нагадувати; збуджувати, пробуджувати"
+      },
+      "id": "ULR-00540-3",
+      "pos": "root",
+      "stem": "L"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-s-s/",
+      "key": "/ḫ-s-s/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2131",
+      "label": "/ḫ-s-s/",
+      "page": "405",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:H-s-s|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ḫss",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ḫss-I",
+      "note": "the verbal entry 'sich erinnern, gedenken' belongs to /ḫ-s-s/, not the divine-name element selected by spelling alone",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "53:12",
+      "label": "√ḫss",
+      "page": "53",
+      "source": "kwu"
+    }
+  ]
+}

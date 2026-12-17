@@ -1,0 +1,57 @@
+{
+  "id": "ULR-02795",
+  "language": "ugaritic",
+  "lemma": "pwt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Krapp",
+        "en": "madder",
+        "he": "פואה",
+        "ru": "марена",
+        "uk": "марена"
+      },
+      "id": "ULR-02795-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pwt",
+      "key": "pwt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3431",
+      "label": "pwt",
+      "page": "678",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|p-w(-t)|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "pwt",
+      "source": "lupt"
+    }
+  ]
+}

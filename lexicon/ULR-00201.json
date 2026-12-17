@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00201",
+  "language": "ugaritic",
+  "lemma": "/n-k-t/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "schlachten oder ein Schlachtopfer darbringen",
+        "en": "to immolate, slaughter or offer a slaughtered sacrifice",
+        "he": "לשחוט, להקריב או להעלות קורבן שחוט",
+        "ru": "закалывать, убивать или приносить кровавую жертву",
+        "uk": "заколювати, забивати або приносити криваву жертву"
+      },
+      "id": "ULR-00201-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-k-t/",
+      "key": "/n-k-t/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3110",
+      "label": "/n-k-t/",
+      "page": "623",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-k-t|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "nkt-I",
+      "note": "the G-stem verb 'immolate, slaughter' belongs to /n-k-t/, not the noun nkt 'immolation'",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "88:8",
+      "label": "√nkt",
+      "page": "88",
+      "source": "kwu"
+    }
+  ],
+  "variants": [
+    "ULR-03240"
+  ]
+}

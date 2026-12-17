@@ -1,0 +1,81 @@
+{
+  "id": "ULR-00137",
+  "language": "ugaritic",
+  "lemma": "/k-t-b/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "schreiben",
+        "en": "to write",
+        "he": "לכתוב",
+        "ru": "писать",
+        "uk": "писати"
+      },
+      "id": "ULR-00137-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /k-t-b/",
+      "key": "/k-t-b/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2398",
+      "label": "/k-t-b/",
+      "page": "463",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|k-t-b|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ktb",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ktb",
+      "note": "the LUPT root ktb is the root /k-t-b/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "61:3",
+      "label": "√ktb",
+      "page": "61",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 468, the page of the DULAT article; same gloss",
+      "key": "193:4",
+      "label": "ktb",
+      "page": "193",
+      "source": "halayqa"
+    }
+  ]
+}

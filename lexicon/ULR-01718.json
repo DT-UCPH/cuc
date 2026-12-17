@@ -1,0 +1,59 @@
+{
+  "id": "ULR-01718",
+  "language": "ugaritic",
+  "lemma": "ỉḫ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to ảḫ (I): ULR-00980; gloss: DULAT, KWU, Halayqa, LUPT",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Bruder",
+        "en": "brother",
+        "he": "אח",
+        "ru": "брат",
+        "uk": "брат"
+      },
+      "id": "ULR-01718-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉḫ",
+      "key": "iḫ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "214",
+      "label": "ỉḫ",
+      "page": "35",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "iḫ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "9:9",
+      "label": "iḫ",
+      "page": "9",
+      "source": "kwu"
+    }
+  ]
+}

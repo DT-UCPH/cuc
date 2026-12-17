@@ -1,0 +1,75 @@
+{
+  "id": "ULR-04238",
+  "language": "ugaritic",
+  "lemma": "ʕrʕr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Tamariske",
+        "en": "tamarisk",
+        "he": "ערער",
+        "ru": "тамариск",
+        "uk": "тамариск"
+      },
+      "id": "ULR-04238-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕrʕr",
+      "key": "ʕrʕr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1015",
+      "label": "ʕrʕr",
+      "page": "176",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-r-ʕ-r|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁrˁr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "19:9",
+      "label": "ʿrʿr",
+      "page": "19",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 178, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "88:2",
+      "label": "ʿrʿr",
+      "page": "88",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "homonym": "I",
+  "id": "ULR-01871",
+  "language": "ugaritic",
+  "lemma": "krk",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Spitzhacke, Hacke",
+        "en": "pick, mattock, hoe",
+        "he": "מכוש, טוריה",
+        "ru": "кирка, мотыга",
+        "uk": "кирка, сапа"
+      },
+      "id": "ULR-01871-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states krk (I)",
+      "key": "krk (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2339",
+      "label": "krk (I)",
+      "page": "450",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states krk (I)",
+      "key": "1:|k-r-k|#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "krk",
+      "note": "'ein Gerät, viell. Spitzhacke, Haue' = DULAT krk (I) 'pick'",
+      "sense": "ULR-01871-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "59:7",
+      "label": "krk",
+      "page": "59",
+      "source": "kwu"
+    }
+  ]
+}

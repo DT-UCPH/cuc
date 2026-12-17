@@ -1,0 +1,76 @@
+{
+  "homonym": "II",
+  "id": "ULR-04868",
+  "language": "ugaritic",
+  "lemma": "ṯnt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Urin",
+        "en": "urine",
+        "he": "שתן",
+        "ru": "моча",
+        "uk": "сеча"
+      },
+      "id": "ULR-04868-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯnt (II)",
+      "key": "ṯnt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4586",
+      "label": "ṯnt (II)",
+      "page": "910",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯnt (II)",
+      "key": "2:|θ-y-n|#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ṯnt-I",
+      "note": "Urin = urine.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "134:16",
+      "label": "ṯnt₁",
+      "page": "134",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "355:4",
+      "label": "ṯnt / šyn",
+      "page": "355",
+      "source": "halayqa"
+    }
+  ]
+}

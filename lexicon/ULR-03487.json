@@ -1,0 +1,66 @@
+{
+  "id": "ULR-03487",
+  "language": "ugaritic",
+  "lemma": "ủzʕrt",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "kleinste",
+        "en": "smallest",
+        "he": "זעירה",
+        "ru": "наименьшая",
+        "uk": "найменша"
+      },
+      "id": "ULR-03487-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ủzʕrt",
+      "key": "uzʕrt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "794",
+      "label": "ủzʕrt",
+      "page": "132–133",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ủzʕrt",
+      "key": "2:|z-ʕ-r|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "uzˁrt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "15:1",
+      "label": "uzʿrt",
+      "page": "15",
+      "source": "kwu"
+    }
+  ]
+}

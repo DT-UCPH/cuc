@@ -1,0 +1,58 @@
+# The CUC lexicon
+
+`lexicon/` is the corpus's own lexicon of Ugaritic. Each file describes one
+lexeme: its spelling, its part of speech, its meanings, and where the
+dictionaries treat it.
+
+```json
+{
+  "id": "ULR-01163",
+  "language": "ugaritic",
+  "lemma": "bʕl",
+  "homonym": "II",
+  "pos": "noun",
+  "senses": [
+    {"id": "ULR-01163-1", "pos": "noun", "gender": ["m"], "decided": "auto",
+     "gloss": {"en": "lord, owner, master", "de": "Herr, Besitzer"}}
+  ],
+  "sources": [
+    {"source": "dulat", "key": "1126", "label": "bʕl (II)", "page": "203–206", "decided": "auto"}
+  ]
+}
+```
+
+## What counts as a lexeme
+
+- Homonyms are separate lexemes, told apart by `homonym`.
+- A name is a different lexeme from the common noun it comes from. The DULAT
+  entry `bʕl (II)` therefore leads to two lexemes: *bʕl* "lord" and the god
+  *Baʕlu*.
+- All stems of a verb belong to one lexeme. A sense can name its stem.
+- Each spelling is its own lexeme. The spellings of one word name each other in
+  `variants`.
+
+## Meanings and dictionary links
+
+- Every lexeme has at least one sense. The glosses are the project's own
+  wording, not quotations from a dictionary.
+- `sources` names the dictionary entries for the lexeme, with the page where it
+  is known. An entry can lead to several lexemes.
+- `decided` says how far to trust a sense or a link: `auto` was decided by a
+  program, `reviewed` by a person, and `review` has to be looked at again.
+- `uncertain` names the fields that are a guess, for example `gloss`.
+- `checked` records that the lexeme was looked up in a dictionary and is not
+  there.
+
+## Changing the lexicon
+
+- An id is never used again. When two lexemes turn out to be one, the file of
+  one of them stays and points to the other: `"mergedInto": "ULR-01009"`.
+- Dictionary entries that belong to no lexeme are listed in
+  `lexicon/unlinked-entries.json`.
+
+`agent/lexicon/schema-v1.json` describes every field. Check the files after a
+change:
+
+```sh
+python -m agent.lexicon check
+```

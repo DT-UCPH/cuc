@@ -1,0 +1,74 @@
+{
+  "homonym": "I",
+  "id": "ULR-00779",
+  "language": "ugaritic",
+  "lemma": "ảmt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Magd, Sklavin",
+        "en": "female slave, maidservant",
+        "he": "אמה, שפחה",
+        "ru": "рабыня, служанка",
+        "uk": "рабиня, служниця"
+      },
+      "id": "ULR-00779-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảmt (I)",
+      "key": "amt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "423",
+      "label": "ảmt (I)",
+      "page": "71",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảmt (I)",
+      "key": "1:|ʔ-m| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảmt-I",
+      "note": "'female slave' (confirming the auto-link)",
+      "sense": "ULR-00779-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "amt-I",
+      "note": "'Magd' = maidservant",
+      "sense": "ULR-00779-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "5:10",
+      "label": "amt₁",
+      "page": "5",
+      "source": "kwu"
+    }
+  ]
+}

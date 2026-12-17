@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00200",
+  "language": "ugaritic",
+  "lemma": "/n-g-ṯ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sich auf den Weg machen, suchen, untersuchen",
+        "en": "to make one's way, search, examine",
+        "he": "לעשות את הדרך, לחפש, לבדוק",
+        "ru": "пробираться, искать, исследовать",
+        "uk": "пробиратися, шукати, досліджувати"
+      },
+      "id": "ULR-00200-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-g-ṯ/",
+      "key": "/n-g-ṯ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3072",
+      "label": "/n-g-ṯ/",
+      "page": "615",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|n-g-θ|#1",
+      "note": "'to search, examine' = DULAT /n-g-ṯ/ 'make one's way; go in search of'",
+      "sense": "ULR-00200-1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "86:13",
+      "label": "√ngṯ",
+      "page": "86",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 624, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "234:1",
+      "label": "ngṯ/š",
+      "page": "234",
+      "source": "halayqa"
+    }
+  ]
+}

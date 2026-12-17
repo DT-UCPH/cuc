@@ -1,0 +1,40 @@
+{
+  "id": "ULR-01967",
+  "language": "ugaritic",
+  "lemma": "kṯky",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, CUC lexicon",
+      "gloss": {
+        "de": "Kaskäer",
+        "en": "Kaskaean",
+        "he": "כשקי",
+        "ru": "каскеец",
+        "uk": "каскієць"
+      },
+      "id": "ULR-01967-1",
+      "pos": "ethnonym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kṯky",
+      "key": "kṯky",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2418",
+      "label": "kṯky",
+      "page": "466–467",
+      "source": "dulat"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "homonym": "III",
+  "id": "ULR-02859",
+  "language": "ugaritic",
+  "lemma": "qdš",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "der Heilige, Beiname des Gottes Ilu",
+        "en": "the Holy One, epithet of the god Ilu",
+        "he": "הקדוש, כינוי לאל אִלֻ",
+        "ru": "Святой, эпитет бога Илу",
+        "uk": "Святий, епітет бога Ілу"
+      },
+      "id": "ULR-02859-1",
+      "pos": "divine_name"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Qudšu aus dem Doppelnamen qdš-w-amrr, Diener Aṯiratus",
+        "en": "Qudšu of the double name qdš-w-amrr, attendant of Athirat",
+        "he": "קֻדשֻ מן השם הכפול qdš-w-amrr, משרת אתירת",
+        "ru": "Кудшу из двойного имени qdš-w-amrr, слуга Атирату",
+        "uk": "Кудшу з подвійного імені qdš-w-amrr, слуга Атірату"
+      },
+      "id": "ULR-02859-2",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qdš (III)",
+      "key": "qdš (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3471",
+      "label": "qdš (III)",
+      "page": "686–687",
+      "source": "dulat"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "qdš-V",
+      "note": "Göttername der Heilige (Beiname des Gottes Ilu) = the epithet sense (sharpened, claude-review)",
+      "sense": "ULR-02859-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "qdš-VI",
+      "note": "'Teil des Doppelnamens qdš w amrr, Diener der Aṯirat' = the attendant sense",
+      "sense": "ULR-02859-2",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "99:5",
+      "label": "qdš₁",
+      "page": "99",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "99:6",
+      "label": "qdš₂",
+      "page": "99",
+      "source": "kwu"
+    }
+  ]
+}

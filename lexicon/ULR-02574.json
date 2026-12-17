@@ -1,0 +1,71 @@
+{
+  "id": "ULR-02574",
+  "language": "ugaritic",
+  "lemma": "nqp(n)t",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Kreislauf, Jahreswende",
+        "en": "cycle, (year's) turn",
+        "he": "תקופה",
+        "ru": "круговорот (года)",
+        "uk": "коловорот (року)"
+      },
+      "id": "ULR-02574-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nqp(n)t",
+      "key": "nqp(n)t",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3162",
+      "label": "nqp(n)t",
+      "page": "632",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nqp(n)t",
+      "key": "2:|n-ḳ-p|#2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "90:2",
+      "label": "nqpnt",
+      "page": "90",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "90:3",
+      "label": "nqpt",
+      "page": "90",
+      "source": "kwu"
+    }
+  ],
+  "variants": [
+    "ULR-05181"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00591",
+  "language": "ugaritic",
+  "lemma": "/ṯ-ʕ-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "(den Tisch) decken",
+        "en": "to set (the table)",
+        "he": "לערוך (שולחן)",
+        "ru": "накрывать (стол)",
+        "uk": "накривати (стіл)"
+      },
+      "id": "ULR-00591-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-ʕ-r/",
+      "key": "/ṯ-ʕ-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4450",
+      "label": "/ṯ-ʕ-r/",
+      "page": "880",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-ʕ-r/",
+      "key": "2:|θ-ʕ-r|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "131:11",
+      "label": "√ṯʿr",
+      "page": "131",
+      "source": "kwu"
+    }
+  ]
+}

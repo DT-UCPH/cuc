@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00292",
+  "language": "ugaritic",
+  "lemma": "/r-p-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "erschlaffen",
+        "en": "to slacken, go limp",
+        "he": "להתרפות",
+        "ru": "ослабевать",
+        "uk": "слабнути"
+      },
+      "id": "ULR-00292-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-p-y/",
+      "key": "/r-p-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3678",
+      "label": "/r-p-y/",
+      "page": "733",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|r-p-y|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 744, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "289:1",
+      "label": "rpy/h",
+      "page": "289",
+      "source": "halayqa"
+    }
+  ]
+}

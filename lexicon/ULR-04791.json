@@ -1,0 +1,74 @@
+{
+  "id": "ULR-04791",
+  "language": "ugaritic",
+  "lemma": "ṯh",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Nachbar; Nachbarschaft oder Umgebung",
+        "en": "neighbour; neighbourhood or vicinity",
+        "he": "שכן; שכונה או סביבה",
+        "ru": "сосед; соседство или окрестность",
+        "uk": "сусід; сусідство або околиця"
+      },
+      "id": "ULR-04791-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4433",
+      "label": "ṯh",
+      "page": "878",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯh",
+      "key": "ṯh",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4501",
+      "label": "ṯh",
+      "page": "889",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯh",
+      "key": "2:|θ-h|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ṯ",
+      "note": "DULAT ṯ is only a cross-reference to ṯh, not a separate lexeme",
+      "sense": "ULR-04791-1",
+      "source": "cuc-lexicon"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 892, the page of the DULAT article",
+      "key": "354:3",
+      "label": "ṯ/š(w)ʿ",
+      "page": "354",
+      "source": "halayqa"
+    }
+  ]
+}

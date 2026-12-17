@@ -1,0 +1,55 @@
+{
+  "id": "ULR-00331",
+  "language": "ugaritic",
+  "lemma": "/y-d-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU",
+      "gloss": {
+        "de": "(ein Tier) antreiben",
+        "en": "to goad (an animal)",
+        "he": "לדרבן",
+        "ru": "погонять (животное)",
+        "uk": "поганяти (тварину)"
+      },
+      "id": "ULR-00331-1",
+      "pos": "verb",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-d-n/",
+      "key": "/y-d-n/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4748",
+      "label": "/y-d-n/",
+      "page": "943",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "138:10",
+      "label": "√ydn",
+      "page": "138",
+      "source": "kwu"
+    }
+  ],
+  "variants": [
+    "ULR-03561"
+  ]
+}

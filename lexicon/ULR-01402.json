@@ -1,0 +1,53 @@
+{
+  "id": "ULR-01402",
+  "language": "ugaritic",
+  "lemma": "grbz",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Helm",
+        "en": "helmet",
+        "he": "קובע",
+        "ru": "шлем",
+        "uk": "шолом"
+      },
+      "id": "ULR-01402-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states grbz",
+      "key": "grbz",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1606",
+      "label": "grbz",
+      "page": "303",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|g-r-b-S|#2",
+      "source": "glos"
+    }
+  ],
+  "variants": [
+    "ULR-02908"
+  ]
+}

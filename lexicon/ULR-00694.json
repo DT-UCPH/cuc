@@ -1,0 +1,41 @@
+{
+  "homonym": "I",
+  "id": "ULR-00694",
+  "language": "ugaritic",
+  "lemma": "ảgny",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT: TN",
+      "gloss": {
+        "de": "Ortsname",
+        "en": "place name",
+        "he": "שם מקום",
+        "ru": "топоним",
+        "uk": "топонім"
+      },
+      "id": "ULR-00694-1",
+      "pos": "toponym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảgny (I)",
+      "key": "agny (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "160",
+      "label": "ảgny (I)",
+      "page": "26",
+      "source": "dulat"
+    }
+  ]
+}

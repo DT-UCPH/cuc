@@ -1,0 +1,57 @@
+{
+  "id": "ULR-04207",
+  "language": "ugaritic",
+  "lemma": "ʕq",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Pupille",
+        "en": "pupil (of the eye)",
+        "he": "אישון",
+        "ru": "зрачок",
+        "uk": "зіниця"
+      },
+      "id": "ULR-04207-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕq",
+      "key": "ʕq",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1001",
+      "label": "ʕq",
+      "page": "173",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕq",
+      "key": "1:|ʕ-ḳ-ḳ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "ˁq",
+      "source": "lupt"
+    }
+  ]
+}

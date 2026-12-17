@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00516",
+  "language": "ugaritic",
+  "lemma": "/ḥ-s-p/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "schöpfen",
+        "en": "to draw (water)",
+        "he": "לחשוף, לשאוב",
+        "ru": "черпать",
+        "uk": "черпати"
+      },
+      "id": "ULR-00516-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-s-p/",
+      "key": "/ḥ-s-p/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1918",
+      "label": "/ḥ-s-p/",
+      "page": "368–369",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-s-p/",
+      "key": "1:|ħ-S-p| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "47:10",
+      "label": "√ḥsp",
+      "page": "47",
+      "source": "kwu"
+    }
+  ]
+}

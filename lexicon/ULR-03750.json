@@ -1,0 +1,74 @@
+{
+  "homonym": "II",
+  "id": "ULR-03750",
+  "language": "ugaritic",
+  "lemma": "zbl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Fürstentum, Fürstenwürde",
+        "en": "principality, princeship",
+        "he": "נסיכות, נשיאות",
+        "ru": "княжество, княжеский сан",
+        "uk": "князівство, князівський сан"
+      },
+      "id": "ULR-03750-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states zbl (II)",
+      "key": "zbl (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4947",
+      "label": "zbl (II)",
+      "page": "982",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states zbl (II)",
+      "key": "2:|S-b-l|#10",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "zbl-II",
+      "note": "'princeship' = DULAT zbl (II) 'principality'",
+      "sense": "ULR-03750-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "zbl-II",
+      "note": "'Fürstentum' = principality",
+      "sense": "ULR-03750-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "143:9",
+      "label": "zbl₂",
+      "page": "143",
+      "source": "kwu"
+    }
+  ]
+}

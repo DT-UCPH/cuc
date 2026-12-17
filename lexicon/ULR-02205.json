@@ -1,0 +1,75 @@
+{
+  "id": "ULR-02205",
+  "language": "ugaritic",
+  "lemma": "mmʕ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Eingeweide",
+        "en": "entrails",
+        "he": "מעיים",
+        "ru": "внутренности",
+        "uk": "нутрощі"
+      },
+      "id": "ULR-02205-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mmʕ",
+      "key": "mmʕ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2756",
+      "label": "mmʕ",
+      "page": "552–553",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-ʕ-y| (2)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mmˁ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT; same gloss",
+      "key": "74:2",
+      "label": "mmʿ",
+      "page": "74",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 559, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "218:2",
+      "label": "m(m)ʿ/h",
+      "page": "218",
+      "source": "halayqa"
+    }
+  ]
+}

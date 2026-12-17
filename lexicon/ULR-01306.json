@@ -1,0 +1,82 @@
+{
+  "id": "ULR-01306",
+  "language": "ugaritic",
+  "lemma": "gản",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Hochmut",
+        "en": "arrogance, pride",
+        "he": "גאון, גאווה",
+        "ru": "гордыня",
+        "uk": "гординя"
+      },
+      "id": "ULR-01306-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gản",
+      "key": "gan",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1495",
+      "label": "gản",
+      "page": "287",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|g-ʔ-y| (1)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "gản",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "gan",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "33:9",
+      "label": "gan",
+      "page": "33",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 290, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "133:3",
+      "label": "g’(a/w)n",
+      "page": "133",
+      "source": "halayqa"
+    }
+  ]
+}

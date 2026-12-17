@@ -1,0 +1,47 @@
+{
+  "homonym": "III",
+  "id": "ULR-02442",
+  "language": "ugaritic",
+  "lemma": "mṣd",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Muṣadu, der Wohnort des Gottes Hôrānu",
+        "en": "Muṣadu, the dwelling of the god Ḥôrānu",
+        "he": "מוצדו, משכן האל חורנו",
+        "ru": "Мусаду, жилище бога Хорану",
+        "uk": "Мусаду, житло бога Хорану"
+      },
+      "id": "ULR-02442-1",
+      "pos": "toponym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṣd (III)",
+      "key": "mṣd (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2882",
+      "label": "mṣd (III)",
+      "page": "578",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mṣd-II",
+      "note": "'Festung (Wohnort des Gottes Hôrānu)' = DULAT mṣd (III), that dwelling — not mṣd (II), the palace structure",
+      "sense": "ULR-02442-1",
+      "source": "lupt"
+    }
+  ]
+}

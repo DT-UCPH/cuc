@@ -1,0 +1,77 @@
+{
+  "id": "ULR-02233",
+  "language": "ugaritic",
+  "lemma": "mnḫ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ruhe",
+        "en": "rest, calm",
+        "he": "מנוחה",
+        "ru": "покой",
+        "uk": "спокій"
+      },
+      "id": "ULR-02233-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mnḫ",
+      "key": "mnḫ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2776",
+      "label": "mnḫ",
+      "page": "556",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mnḫ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "75:1",
+      "label": "mnḫ",
+      "page": "75",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 562, the page of the DULAT article",
+      "key": "219:1",
+      "label": "mnḥ/h",
+      "page": "219",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "247:1",
+      "label": "mnḫ/ḥ(h)",
+      "page": "247",
+      "source": "halayqa"
+    }
+  ]
+}

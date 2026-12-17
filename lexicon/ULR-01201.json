@@ -1,0 +1,105 @@
+{
+  "id": "ULR-01201",
+  "language": "ugaritic",
+  "lemma": "d-k(-k)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "zerstampft, zerkleinert, zermahlen werden",
+        "en": "to be pounded, crushed, ground",
+        "he": "להיכתש, להימחץ, להיטחן",
+        "ru": "быть истолчённым, раздробленным, размолотым",
+        "uk": "бути потовченим, роздробленим, змеленим"
+      },
+      "id": "ULR-01201-1",
+      "pos": "root",
+      "stem": "Gp"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states d-k(-k)/",
+      "key": "d-k(-k)/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1380",
+      "label": "d-k(-k)/",
+      "page": "267",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "√dwk",
+      "note": "the same verb as d-k(-k)/, with the root written differently",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "dkk",
+      "note": "the same verb as d-k(-k)/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "dwk",
+      "note": "the same verb as d-k(-k)/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|d-G(-G)| (1)#1",
+      "note": "the same verb as d-k(-k)/; Halayqa 126:3 describes it",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "29:17",
+      "label": "dk(k)",
+      "page": "29",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "32:4",
+      "label": "√dwk",
+      "page": "32",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 269, the page of the DULAT article; 5 KTU lines in common with DULAT",
+      "key": "126:3",
+      "label": "d(w)k(k)",
+      "page": "126",
+      "source": "halayqa"
+    }
+  ],
+  "variants": [
+    "ULR-01235"
+  ]
+}

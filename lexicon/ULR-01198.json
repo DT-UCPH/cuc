@@ -1,0 +1,50 @@
+{
+  "id": "ULR-01198",
+  "language": "ugaritic",
+  "lemma": "bṯy",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Übeltäter, Zauberer",
+        "en": "evildoer, sorcerer",
+        "he": "רשע, מכשף",
+        "ru": "злодей, колдун",
+        "uk": "лиходій, чаклун"
+      },
+      "id": "ULR-01198-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bṯy",
+      "key": "bṯy",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1326",
+      "label": "bṯy",
+      "page": "250–251",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bṯy",
+      "key": "1:|b-w/h-θ|#8",
+      "source": "glos"
+    }
+  ]
+}

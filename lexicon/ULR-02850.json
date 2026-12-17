@@ -1,0 +1,62 @@
+{
+  "homonym": "II",
+  "id": "ULR-02850",
+  "language": "ugaritic",
+  "lemma": "qdm",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "vor, gegenüber",
+        "en": "in front of, before",
+        "he": "לפני, מול",
+        "ru": "перед, впереди",
+        "uk": "перед, попереду"
+      },
+      "id": "ULR-02850-1",
+      "pos": "preposition"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qdm (II)",
+      "key": "qdm (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3461",
+      "label": "qdm (II)",
+      "page": "684",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qdm (II)",
+      "key": "1:|ḳ-d-m|#4",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "qdm-III",
+      "note": "vor = in front of.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "98:13",
+      "label": "qdm₂",
+      "page": "98",
+      "source": "kwu"
+    }
+  ]
+}

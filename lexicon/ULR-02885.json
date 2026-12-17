@@ -1,0 +1,65 @@
+{
+  "homonym": "I",
+  "id": "ULR-02885",
+  "language": "ugaritic",
+  "lemma": "qmṣ",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Haufen, Stapel; Handvoll",
+        "en": "heap, pile; handful",
+        "he": "ערימה, גל; חופן",
+        "ru": "куча, груда; горсть",
+        "uk": "купа, стос; жменя"
+      },
+      "id": "ULR-02885-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qmṣ (I)",
+      "key": "qmṣ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3500",
+      "label": "qmṣ (I)",
+      "page": "693–694",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qmṣ (I)",
+      "key": "1:|G-L-ṣ|#4",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "qmṣ-II",
+      "note": "Haufen, Stapel = heap, pile; DULAT II is a measure of length.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 704, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "268:1",
+      "label": "qmṣ",
+      "page": "268",
+      "source": "halayqa"
+    }
+  ]
+}

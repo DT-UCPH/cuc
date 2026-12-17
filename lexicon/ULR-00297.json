@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00297",
+  "language": "ugaritic",
+  "lemma": "/r-ġ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "toben, schäumen",
+        "en": "to rage, foam",
+        "he": "לזעום, לקצוף",
+        "ru": "яриться, пениться",
+        "uk": "лютувати, пінитися"
+      },
+      "id": "ULR-00297-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-ġ/",
+      "key": "/r-ġ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3627",
+      "label": "/r-ġ/",
+      "page": "723–724",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-ġ/",
+      "key": "2:|r-γ-w|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "285:1",
+      "label": "f rġ/ m",
+      "page": "285",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "ULR-01252",
+  "language": "ugaritic",
+  "lemma": "dmr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to dd (II): ULR-01215; gloss: DULAT",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Stärke, Schutz",
+        "en": "strength, protection",
+        "he": "זמרה, עוז",
+        "ru": "сила, защита",
+        "uk": "сила, захист"
+      },
+      "id": "ULR-01252-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dmr",
+      "key": "dmr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1406",
+      "label": "dmr",
+      "page": "271",
+      "source": "dulat"
+    }
+  ],
+  "variants": [
+    "ULR-01215"
+  ]
+}

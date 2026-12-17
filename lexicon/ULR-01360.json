@@ -1,0 +1,55 @@
+{
+  "homonym": "I",
+  "id": "ULR-01360",
+  "language": "ugaritic",
+  "lemma": "gm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to g: ULR-01305; gloss: DULAT, Halayqa, LUPT",
+      "gloss": {
+        "de": "auch",
+        "en": "also",
+        "he": "גם",
+        "ru": "также",
+        "uk": "також"
+      },
+      "id": "ULR-01360-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gm (I)",
+      "key": "gm (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1560",
+      "label": "gm (I)",
+      "page": "296",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gm",
+      "note": "the print reads 'gm see g', and DULAT's gm (I) is likewise a cross-reference to g",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gm",
+      "note": "'siehe g' = the same cross-reference",
+      "source": "lupt"
+    }
+  ]
+}

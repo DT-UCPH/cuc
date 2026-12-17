@@ -1,0 +1,66 @@
+{
+  "homonym": "II",
+  "id": "ULR-02401",
+  "language": "ugaritic",
+  "lemma": "mʕrb",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Sonnenuntergang",
+        "en": "sunset",
+        "he": "שקיעה",
+        "ru": "закат",
+        "uk": "захід сонця"
+      },
+      "id": "ULR-02401-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mʕrb (II)",
+      "key": "mʕrb (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2589",
+      "label": "mʕrb (II)",
+      "page": "516–517",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mʕrb (II)",
+      "key": "1:|ɣ-r-b| (1)#6",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mˁrb",
+      "note": "'(Sonnen-)Untergang' = DULAT mʕrb (II) 'sunset'",
+      "sense": "ULR-02401-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "68:11",
+      "label": "mʿrb",
+      "page": "68",
+      "source": "kwu"
+    }
+  ]
+}

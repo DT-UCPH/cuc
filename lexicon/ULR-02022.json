@@ -1,0 +1,87 @@
+{
+  "homonym": "II",
+  "id": "ULR-02022",
+  "language": "ugaritic",
+  "lemma": "lm",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "warum?, wozu?",
+        "en": "why?, what for?",
+        "he": "למה?, לשם מה?",
+        "ru": "почему?, зачем?",
+        "uk": "чому?, навіщо?"
+      },
+      "id": "ULR-02022-1",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lm (II)",
+      "key": "lm (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2506",
+      "label": "lm (II)",
+      "page": "494–495",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "2:|l| (1)#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "2:|m| (2)#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "lm",
+      "note": "'why?' = DULAT lm (II) (confirming the auto-link)",
+      "sense": "ULR-02022-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "lm-I",
+      "note": "'warum?' = DULAT lm (II), the interrogative",
+      "sense": "ULR-02022-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "65:7",
+      "label": "lm₁",
+      "page": "65",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 499, the page of the DULAT article; 5 KTU lines in common with DULAT",
+      "key": "212:2",
+      "label": "lm(h)",
+      "page": "212",
+      "source": "halayqa"
+    }
+  ]
+}

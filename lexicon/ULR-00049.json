@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00049",
+  "language": "ugaritic",
+  "lemma": "/b-k-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "das Erstgeburtsrecht verleihen",
+        "en": "to grant the birthright",
+        "he": "להבכיר",
+        "ru": "давать право первородства",
+        "uk": "давати право первородства"
+      },
+      "id": "ULR-00049-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-k-r/",
+      "key": "/b-k-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1181",
+      "label": "/b-k-r/",
+      "page": "217",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|b-k-r|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "24:3",
+      "label": "√bkr",
+      "page": "24",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "105:4",
+      "label": "bkr",
+      "page": "105",
+      "source": "halayqa"
+    }
+  ]
+}

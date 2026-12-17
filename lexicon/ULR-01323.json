@@ -1,0 +1,83 @@
+{
+  "homonym": "II",
+  "id": "ULR-01323",
+  "language": "ugaritic",
+  "lemma": "gd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Sehne",
+        "en": "sinew, tendon",
+        "he": "גיד, מיתר",
+        "ru": "жила, сухожилие",
+        "uk": "жила, сухожилля"
+      },
+      "id": "ULR-01323-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gd (II)",
+      "key": "gd (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1517",
+      "label": "gd (II)",
+      "page": "290–291",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gd (II)",
+      "key": "1:|g-y-d| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "gd-I",
+      "note": "Sehne = sinew, tendon.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "34:3",
+      "label": "gd₁*",
+      "page": "34",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 295, the page of the DULAT article",
+      "key": "135:4",
+      "label": "gdy",
+      "page": "135",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 294, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "141:1",
+      "label": "g(y)d",
+      "page": "141",
+      "source": "halayqa"
+    }
+  ]
+}

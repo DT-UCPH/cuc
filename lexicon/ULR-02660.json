@@ -1,0 +1,71 @@
+{
+  "homonym": "I",
+  "id": "ULR-02660",
+  "language": "ugaritic",
+  "lemma": "p",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "und, und dann; also, fürwahr",
+        "en": "and, and then; thus, in fact",
+        "he": "ו־, ואז; אכן",
+        "ru": "и, и затем; итак",
+        "uk": "і, і потім; отже"
+      },
+      "id": "ULR-02660-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states p (I)",
+      "key": "p (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3234",
+      "label": "p (I)",
+      "page": "646–647",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states p (I)",
+      "key": "2:|p| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "p-I",
+      "note": "conj. 'and (so, then)' (confirming the auto-link)",
+      "sense": "ULR-02660-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "p-I",
+      "note": "'und, dann; aber, etwa? (in Fragen)' = DULAT p (I)",
+      "sense": "ULR-02660-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "93:3",
+      "label": "p₁",
+      "page": "93",
+      "source": "kwu"
+    }
+  ]
+}

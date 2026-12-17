@@ -1,0 +1,51 @@
+{
+  "homonym": "I",
+  "id": "ULR-02776",
+  "language": "ugaritic",
+  "lemma": "prẖ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N;PROP; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Knospe, Blüte",
+        "en": "bud, blossom",
+        "he": "פרח",
+        "ru": "бутон, цветок",
+        "uk": "бутон, квітка"
+      },
+      "id": "ULR-02776-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states prẖ (I)",
+      "key": "prẖ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3365",
+      "label": "prẖ (I)",
+      "page": "669",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states prẖ (I)",
+      "key": "2:|p-r-x|#3",
+      "source": "glos"
+    }
+  ]
+}

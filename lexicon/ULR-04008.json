@@ -1,0 +1,65 @@
+{
+  "homonym": "IV",
+  "id": "ULR-04008",
+  "language": "ugaritic",
+  "lemma": "št",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Dame, Herrin",
+        "en": "lady, dame",
+        "he": "גברת",
+        "ru": "госпожа, дама",
+        "uk": "пані, дама"
+      },
+      "id": "ULR-04008-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states št (IV)",
+      "key": "št (IV)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4178",
+      "label": "št (IV)",
+      "page": "838",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states št (IV)",
+      "key": "2:|s1-y-d|#1",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "št-II",
+      "note": "Dame = lady.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "124:6",
+      "label": "št₂",
+      "page": "124",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "homonym": "I",
+  "id": "ULR-02079",
+  "language": "ugaritic",
+  "lemma": "md",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Umhang, Bedeckung",
+        "en": "cape, covering, outer garment",
+        "he": "גלימה, כיסוי",
+        "ru": "накидка, покров",
+        "uk": "накидка, покрив"
+      },
+      "id": "ULR-02079-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states md (I)",
+      "key": "md (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2597",
+      "label": "md (I)",
+      "page": "518",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "2:|m-d(-d/w)| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "md-I",
+      "note": "'(Ober-)Gewand' = DULAT md (I) 'cape, covering'",
+      "sense": "ULR-02079-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "210:4",
+      "label": "md",
+      "page": "210",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00172",
+  "language": "ugaritic",
+  "lemma": "/m-t-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "warten",
+        "en": "to wait",
+        "he": "לחכות",
+        "ru": "ждать",
+        "uk": "чекати"
+      },
+      "id": "ULR-00172-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-t-n/",
+      "key": "/m-t-n/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2948",
+      "label": "/m-t-n/",
+      "page": "592",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mtn-III",
+      "note": "CROSS-LEMMA: 'warten' is the VERB = DULAT /m-t-n/ 'to wait' p.592",
+      "sense": "ULR-00172-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "82:4",
+      "label": "√mtn",
+      "page": "82",
+      "source": "kwu"
+    }
+  ]
+}

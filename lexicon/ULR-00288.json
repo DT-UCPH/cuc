@@ -1,0 +1,47 @@
+{
+  "id": "ULR-00288",
+  "language": "ugaritic",
+  "lemma": "/r-m-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "werfen, schießen",
+        "en": "to throw, shoot",
+        "he": "לירות",
+        "ru": "бросать, стрелять",
+        "uk": "кидати, стріляти"
+      },
+      "id": "ULR-00288-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-m-y/",
+      "key": "/r-m-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3661",
+      "label": "/r-m-y/",
+      "page": "730–731",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|r-m-y|#1",
+      "source": "glos"
+    }
+  ]
+}

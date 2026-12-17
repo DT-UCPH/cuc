@@ -1,0 +1,43 @@
+{
+  "id": "ULR-02329",
+  "language": "ugaritic",
+  "lemma": "mtrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Wagen",
+        "en": "chariot",
+        "he": "מרכבה",
+        "ru": "колесница",
+        "uk": "колісниця"
+      },
+      "id": "ULR-02329-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mtrt",
+      "key": "mtrt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2961",
+      "label": "mtrt",
+      "page": "594",
+      "source": "dulat"
+    }
+  ]
+}

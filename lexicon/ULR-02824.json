@@ -1,0 +1,66 @@
+{
+  "homonym": "II",
+  "id": "ULR-02824",
+  "language": "ugaritic",
+  "lemma": "pḫr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Töpfer",
+        "en": "potter",
+        "he": "קדר",
+        "ru": "гончар",
+        "uk": "гончар"
+      },
+      "id": "ULR-02824-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pḫr (II)",
+      "key": "pḫr (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3300",
+      "label": "pḫr (II)",
+      "page": "659",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pḫr (II)",
+      "key": "2:|p-x-r| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "pḫr-II",
+      "note": "'Töpfer' = DULAT pḫr (II) 'potter'",
+      "sense": "ULR-02824-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "254:4",
+      "label": "pḫ/ḥr",
+      "page": "254",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "ULR-02698",
+  "language": "ugaritic",
+  "lemma": "pỉt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Seite",
+        "en": "side",
+        "he": "פאה",
+        "ru": "сторона",
+        "uk": "бік"
+      },
+      "id": "ULR-02698-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pỉt",
+      "key": "pit",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3243",
+      "label": "pỉt",
+      "page": "649",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pỉt",
+      "key": "2:|p-ʔ|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "pit",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "93:8",
+      "label": "pat",
+      "page": "93",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT",
+      "key": "94:1",
+      "label": "pit",
+      "page": "94",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 659, the page of the DULAT article; 7 KTU lines in common with DULAT; same gloss",
+      "key": "249:3",
+      "label": "p’(a)t/h",
+      "page": "249",
+      "source": "halayqa"
+    }
+  ]
+}

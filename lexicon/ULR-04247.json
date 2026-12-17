@@ -1,0 +1,63 @@
+{
+  "homonym": "I",
+  "id": "ULR-04247",
+  "language": "ugaritic",
+  "lemma": "ʕtk",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "ʕtk, ein von Anat getötetes Ungeheuer",
+        "en": "ʕtk, a monster slain by Anat",
+        "he": "ʕtk, מפלצת שענת הרגה",
+        "ru": "ʕtk, чудовище, убитое Анат",
+        "uk": "ʕtk, потвора, вбита Анат"
+      },
+      "id": "ULR-04247-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕtk (I)",
+      "key": "ʕtk (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1071",
+      "label": "ʕtk (I)",
+      "page": "188",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕtk (I)",
+      "key": "1:|ʕ-t-k|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ˁtk-II",
+      "note": "'Göttername (von ˁAnatu getötetes Ungeheuer)' = DULAT ʕtk (I), the divine/monster name, not ʕtk (II) 'anchored'",
+      "sense": "ULR-04247-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "21:2",
+      "label": "ʿtk",
+      "page": "21",
+      "source": "kwu"
+    }
+  ]
+}

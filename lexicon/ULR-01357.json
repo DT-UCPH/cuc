@@ -1,0 +1,46 @@
+{
+  "id": "ULR-01357",
+  "language": "ugaritic",
+  "lemma": "glyn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "glyn (unsicherer Personenname)",
+        "en": "glyn (uncertain personal name)",
+        "he": "glyn (שם פרטי לא ודאי)",
+        "ru": "glyn (предположительное личное имя)",
+        "uk": "glyn (непевне особове ім'я)"
+      },
+      "id": "ULR-01357-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1559",
+      "label": "glyn",
+      "page": "296",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states glyn",
+      "key": "1:|g-l-y|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "glyn (?)",
+      "note": "CUC's `glyn (?)` denotes DULAT's sole uncertain personal name glyn",
+      "sense": "ULR-01357-1",
+      "source": "cuc-lexicon"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "ULR-04463",
+  "language": "ugaritic",
+  "lemma": "ḥṯbn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Abrechnung",
+        "en": "account, balance",
+        "he": "חשבון",
+        "ru": "счёт, баланс",
+        "uk": "рахунок, баланс"
+      },
+      "id": "ULR-04463-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥṯbn",
+      "key": "ḥṯbn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1950",
+      "label": "ḥṯbn",
+      "page": "373",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥṯbn",
+      "key": "1:|ħ-S-b|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥṯbn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "48:6",
+      "label": "ḥṯbn",
+      "page": "48",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 377, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "165:4",
+      "label": "ḥṯ/šb(n)",
+      "page": "165",
+      "source": "halayqa"
+    }
+  ]
+}

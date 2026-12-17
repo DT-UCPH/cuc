@@ -1,0 +1,40 @@
+{
+  "id": "ULR-04833",
+  "language": "ugaritic",
+  "lemma": "ṯmg",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT",
+      "gloss": {
+        "de": "Šimige (hurritischer Sonnengott)",
+        "en": "Shimige (Hurrian sun god)",
+        "he": "שימיגה (אל השמש החורי)",
+        "ru": "Шимиге (хурритский бог солнца)",
+        "uk": "Шіміге (хурритський бог сонця)"
+      },
+      "id": "ULR-04833-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯmg",
+      "key": "ṯmg",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4545",
+      "label": "ṯmg",
+      "page": "900–901",
+      "source": "dulat"
+    }
+  ]
+}

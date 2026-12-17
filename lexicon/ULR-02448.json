@@ -1,0 +1,75 @@
+{
+  "id": "ULR-02448",
+  "language": "ugaritic",
+  "lemma": "mṣpt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Warte",
+        "en": "watchtower",
+        "he": "מצפה",
+        "ru": "дозорная башня",
+        "uk": "сторожова вежа"
+      },
+      "id": "ULR-02448-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṣpt",
+      "key": "mṣpt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2890",
+      "label": "mṣpt",
+      "page": "580",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|ṣ-p-y| (2)#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mṣpt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "80:6",
+      "label": "mṣpt",
+      "page": "80",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "308:1",
+      "label": "mṣpt/h",
+      "page": "308",
+      "source": "halayqa"
+    }
+  ]
+}

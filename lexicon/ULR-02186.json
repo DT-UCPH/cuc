@@ -1,0 +1,66 @@
+{
+  "id": "ULR-02186",
+  "language": "ugaritic",
+  "lemma": "mlủ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "volles Maß",
+        "en": "full measure",
+        "he": "מלוא",
+        "ru": "полная мера",
+        "uk": "повна міра"
+      },
+      "id": "ULR-02186-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mlủ",
+      "key": "mlu",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2707",
+      "label": "mlủ",
+      "page": "539–540",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-l-ʔ|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mlu",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 546, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "215:3",
+      "label": "ml(w)’(u)",
+      "page": "215",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00088",
+  "language": "ugaritic",
+  "lemma": "/d-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "richten",
+        "en": "to judge",
+        "he": "לדון, לשפוט",
+        "ru": "судить",
+        "uk": "судити"
+      },
+      "id": "ULR-00088-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /d-n/",
+      "key": "/d-n/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1414",
+      "label": "/d-n/",
+      "page": "272–273",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /d-n/",
+      "key": "1:|d-y-n|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "dyn",
+      "note": "the same verb as /d-n/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "32:7",
+      "label": "√dyn",
+      "page": "32",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "77:1",
+      "label": "ʿdn",
+      "page": "77",
+      "source": "halayqa"
+    }
+  ]
+}

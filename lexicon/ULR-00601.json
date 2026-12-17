@@ -1,0 +1,82 @@
+{
+  "id": "ULR-00601",
+  "language": "ugaritic",
+  "lemma": "ả/ỉrgmn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Tribut",
+        "en": "tribute",
+        "he": "מס",
+        "ru": "дань",
+        "uk": "данина"
+      },
+      "id": "ULR-00601-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ả/ỉrgmn",
+      "key": "a/irgmn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "548",
+      "label": "ả/ỉrgmn",
+      "page": "96–97",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ả/ỉrgmn",
+      "key": "1:|ʔ-r-g-m-n|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ảrgmn",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "argmn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "7:1",
+      "label": "argmn",
+      "page": "7",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 100, the page of the DULAT article; 7 KTU lines in common with DULAT; same gloss",
+      "key": "59:4",
+      "label": "ʾ(a/i)rgmn",
+      "page": "59",
+      "source": "halayqa"
+    }
+  ]
+}

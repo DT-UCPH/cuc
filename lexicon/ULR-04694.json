@@ -1,0 +1,53 @@
+{
+  "homonym": "I",
+  "id": "ULR-04694",
+  "language": "ugaritic",
+  "lemma": "ṣpr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Vogel",
+        "en": "bird",
+        "he": "ציפור",
+        "ru": "птица",
+        "uk": "птах"
+      },
+      "id": "ULR-04694-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṣpr (I)",
+      "key": "ṣpr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3911",
+      "label": "ṣpr (I)",
+      "page": "777–778",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "114:9",
+      "label": "ṣpr",
+      "page": "114",
+      "source": "kwu"
+    }
+  ]
+}

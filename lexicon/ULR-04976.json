@@ -1,0 +1,82 @@
+{
+  "homonym": "I",
+  "id": "ULR-04976",
+  "language": "ugaritic",
+  "lemma": "ẓl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schatten; Widerschein, Glanz; Geist",
+        "en": "shade, shadow; reflection, sheen; spirit",
+        "he": "צל; בבואה, זוהר; רוח",
+        "ru": "тень; отблеск, сияние; дух",
+        "uk": "тінь; відблиск, сяйво; дух"
+      },
+      "id": "ULR-04976-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ẓl (I)",
+      "key": "ẓl (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4978",
+      "label": "ẓl (I)",
+      "page": "986–987",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ẓl (I)",
+      "key": "2:|θ̣-l-l|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ẓl",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ẓl",
+      "note": "'Schatten; Reflexion, Schimmer, Glanz' = DULAT ẓl (I)",
+      "sense": "ULR-04976-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "144:12",
+      "label": "ẓl",
+      "page": "144",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 1003, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "380:2",
+      "label": "ẓ/ṣl",
+      "page": "380",
+      "source": "halayqa"
+    }
+  ]
+}

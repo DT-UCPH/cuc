@@ -1,0 +1,43 @@
+{
+  "id": "ULR-01544",
+  "language": "ugaritic",
+  "lemma": "ỉhbt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to ảhbt: ULR-00708; gloss: DULAT, KWU, Halayqa",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
+      "id": "ULR-01544-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉhbt",
+      "key": "ihbt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "201",
+      "label": "ỉhbt",
+      "page": "31",
+      "source": "dulat"
+    }
+  ]
+}

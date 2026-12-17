@@ -1,0 +1,43 @@
+{
+  "id": "ULR-05141",
+  "language": "ugaritic",
+  "lemma": "mtdb",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Spender",
+        "en": "donor",
+        "he": "תורם",
+        "ru": "даритель",
+        "uk": "дарувальник"
+      },
+      "id": "ULR-05141-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mtdb",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "81:15",
+      "label": "mtdb*",
+      "page": "81",
+      "source": "kwu"
+    }
+  ]
+}

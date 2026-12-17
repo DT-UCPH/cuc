@@ -1,0 +1,54 @@
+{
+  "homonym": "I",
+  "id": "ULR-04680",
+  "language": "ugaritic",
+  "lemma": "ṣml",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "getrocknet",
+        "en": "dried (barley)",
+        "he": "צמוק",
+        "ru": "сушёный (ячмень)",
+        "uk": "сушений (ячмінь)"
+      },
+      "id": "ULR-04680-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṣml (I)",
+      "key": "ṣml (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3896",
+      "label": "ṣml (I)",
+      "page": "774–775",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṣml (I)",
+      "key": "2:|ṣ-m-l|#1",
+      "source": "glos"
+    }
+  ],
+  "variants": [
+    "ULR-04682"
+  ]
+}

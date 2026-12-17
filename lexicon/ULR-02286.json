@@ -1,0 +1,93 @@
+{
+  "id": "ULR-02286",
+  "language": "ugaritic",
+  "lemma": "mrzḥ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kultverein",
+        "en": "cultic association",
+        "he": "מרזח",
+        "ru": "культовое сообщество",
+        "uk": "культова спільнота"
+      },
+      "id": "ULR-02286-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mrzḥ",
+      "key": "mrzḥ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2862",
+      "label": "mrzḥ",
+      "page": "574",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mrzḥ",
+      "key": "2:|m-r-z-ħ|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mrzḥ",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "mrzˁ",
+      "note": "LUPT refers mrzʕ to mrzḥ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "78:12",
+      "label": "mrzʿ",
+      "page": "78",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "78:13",
+      "label": "mrzḥ",
+      "page": "78",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 581, the page of the DULAT article; 7 KTU lines in common with DULAT; same gloss",
+      "key": "293:3",
+      "label": "mrzḥ/ʿ",
+      "page": "293",
+      "source": "halayqa"
+    }
+  ]
+}

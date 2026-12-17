@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00397",
+  "language": "ugaritic",
+  "lemma": "/š-n-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "mit den Zähnen knirschen",
+        "en": "to gnash the teeth",
+        "he": "לחרוק שן",
+        "ru": "скрежетать зубами",
+        "uk": "скреготати зубами"
+      },
+      "id": "ULR-00397-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-n-n/",
+      "key": "/š-n-n/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4108",
+      "label": "/š-n-n/",
+      "page": "821",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-n-n/",
+      "key": "2:|s1-n-n|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "šnn",
+      "note": "the same verb as /š-n-n/; KWU 121:8 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "121:8",
+      "label": "√šnn",
+      "page": "121",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 833, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "328:3",
+      "label": "šnn",
+      "page": "328",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "ULR-01896",
+  "language": "ugaritic",
+  "lemma": "krʕ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT, GlOS and LUPT: a body part",
+      "gloss": {
+        "de": "Unterschenkel; Knöchel, Schlüsselbein",
+        "en": "lower leg; knuckle, clavicle",
+        "he": "שוק; פרק, עצם הבריח",
+        "ru": "голень; сустав, ключица",
+        "uk": "гомілка; суглоб, ключиця"
+      },
+      "id": "ULR-01896-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states krʕ",
+      "key": "krʕ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2333",
+      "label": "krʕ",
+      "page": "449–450",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|k-r-ʕ|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "krˁ-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "krˁ-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "59:5",
+      "label": "krʿ",
+      "page": "59",
+      "source": "kwu"
+    }
+  ]
+}

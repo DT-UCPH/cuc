@@ -1,0 +1,62 @@
+{
+  "id": "ULR-00492",
+  "language": "ugaritic",
+  "lemma": "/ʕ-š-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "einladen; ein Gastmahl geben",
+        "en": "to invite; to give a banquet",
+        "he": "להזמין; לערוך משתה",
+        "ru": "приглашать; устраивать пир",
+        "uk": "запрошувати; влаштовувати бенкет"
+      },
+      "id": "ULR-00492-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-š-r/",
+      "key": "/ʕ-š-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1057",
+      "label": "/ʕ-š-r/",
+      "page": "185",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-š-r/",
+      "key": "1:|ʕ-s2-r| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁšr-I",
+      "note": "CROSS-LEMMA: 'zu einem Mahl einladen, bewirten' = DULAT /ʕ-š-r/ vb 'to invite, to give a banquet' p.185, not any ʕšr noun",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "20:9",
+      "label": "√ʿšr",
+      "page": "20",
+      "source": "kwu"
+    }
+  ]
+}

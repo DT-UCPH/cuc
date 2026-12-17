@@ -1,0 +1,50 @@
+{
+  "homonym": "I",
+  "id": "ULR-03948",
+  "language": "ugaritic",
+  "lemma": "šmym",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Himmel",
+        "en": "sky, heaven, heavens",
+        "he": "שמים",
+        "ru": "небо, небеса",
+        "uk": "небо, небеса"
+      },
+      "id": "ULR-03948-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šmym (I)",
+      "key": "šmym (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4097",
+      "label": "šmym (I)",
+      "page": "819",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "šmym",
+      "note": "cross-reference to šmm 'sky, heaven(s)' = DULAT's cross-reference šmym (I), not the personal name",
+      "sense": "ULR-03948-1",
+      "source": "huehnergard"
+    }
+  ]
+}

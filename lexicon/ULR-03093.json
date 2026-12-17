@@ -1,0 +1,65 @@
+{
+  "homonym": "II",
+  "id": "ULR-03093",
+  "language": "ugaritic",
+  "lemma": "skn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Stele",
+        "en": "stela",
+        "he": "מצבה",
+        "ru": "стела",
+        "uk": "стела"
+      },
+      "id": "ULR-03093-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states skn (II)",
+      "key": "skn (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3754",
+      "label": "skn (II)",
+      "page": "747–748",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states skn (II)",
+      "key": "2:|s-k-k| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "skn-III",
+      "note": "Kultstele = stela.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "110:6",
+      "label": "skn₂",
+      "page": "110",
+      "source": "kwu"
+    }
+  ]
+}

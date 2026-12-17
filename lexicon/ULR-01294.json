@@ -1,0 +1,50 @@
+{
+  "id": "ULR-01294",
+  "language": "ugaritic",
+  "lemma": "dġ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Treber, Rückstände",
+        "en": "draff, pulp",
+        "he": "שמרים, פסולת",
+        "ru": "отжимки, жмых",
+        "uk": "вичавки, макуха"
+      },
+      "id": "ULR-01294-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dġ",
+      "key": "dġ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1376",
+      "label": "dġ",
+      "page": "266",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|D-H|#1",
+      "source": "glos"
+    }
+  ]
+}

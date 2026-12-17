@@ -1,0 +1,54 @@
+{
+  "id": "ULR-04305",
+  "language": "ugaritic",
+  "lemma": "ḏ/ṯrm",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Ḏ/ṯrm (Personenname)",
+        "en": "Ḏ/ṯrm (personal name)",
+        "he": "דֿ/תֿרם (שם פרטי)",
+        "ru": "Ḏ/ṯrm (личное имя)",
+        "uk": "Ḏ/ṯrm (особове ім'я)"
+      },
+      "id": "ULR-04305-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḏ/ṯrm",
+      "key": "ḏ/ṯrm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ṯrm",
+      "note": "DULAT ṯrm is only a cross-reference to the personal name ḏ/ṯrm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1489",
+      "label": "ḏ/ṯrm",
+      "page": "285",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4632",
+      "label": "ḏ/ṯrm",
+      "page": "918",
+      "source": "dulat"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00067",
+  "language": "ugaritic",
+  "lemma": "/b-š-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "gute Nachricht bringen",
+        "en": "to bring good news",
+        "he": "לבשר",
+        "ru": "приносить добрую весть",
+        "uk": "приносити добру звістку"
+      },
+      "id": "ULR-00067-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-š-r/",
+      "key": "/b-š-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1302",
+      "label": "/b-š-r/",
+      "page": "240–241",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-š-r/",
+      "key": "1:|b-s2-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "27:8",
+      "label": "√bšr",
+      "page": "27",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 243, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "115:1",
+      "label": "bš/śr",
+      "page": "115",
+      "source": "halayqa"
+    }
+  ]
+}

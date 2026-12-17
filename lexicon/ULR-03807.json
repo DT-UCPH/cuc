@@ -1,0 +1,75 @@
+{
+  "id": "ULR-03807",
+  "language": "ugaritic",
+  "lemma": "ġnb",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Trauben",
+        "en": "grapes",
+        "he": "ענבים",
+        "ru": "виноград",
+        "uk": "виноград"
+      },
+      "id": "ULR-03807-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġnb",
+      "key": "ġnb",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1685",
+      "label": "ġnb",
+      "page": "318",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġnb",
+      "key": "1:|ʕ-n-b|#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ġnb",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "38:8",
+      "label": "ġnb*",
+      "page": "38",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "143:2",
+      "label": "ġ/ʿnb",
+      "page": "143",
+      "source": "halayqa"
+    }
+  ]
+}

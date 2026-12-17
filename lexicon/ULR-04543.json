@@ -1,0 +1,50 @@
+{
+  "id": "ULR-04543",
+  "language": "ugaritic",
+  "lemma": "ḫndrṯ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "ein Obstbaum",
+        "en": "a fruit tree (apricot, apple)",
+        "he": "עץ פרי",
+        "ru": "плодовое дерево (абрикос, яблоня)",
+        "uk": "плодове дерево (абрикоса, яблуня)"
+      },
+      "id": "ULR-04543-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫndrṯ",
+      "key": "ḫndrṯ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2065",
+      "label": "ḫndrṯ",
+      "page": "393",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫndrṯ",
+      "key": "1:|x-n-ð-r|#2",
+      "source": "glos"
+    }
+  ]
+}

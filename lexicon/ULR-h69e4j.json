@@ -1,0 +1,72 @@
+{
+  "homonym": "I",
+  "id": "ULR-h69e4j",
+  "language": "ugaritic",
+  "lemma": "yd",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "mit, zusammen mit",
+        "en": "with, together with",
+        "he": "עם, יחד עם",
+        "ru": "с, вместе с",
+        "uk": "з, разом з"
+      },
+      "id": "ULR-h69e4j-1",
+      "pos": "preposition"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yd (I)",
+      "key": "yd (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4732",
+      "label": "yd (I)",
+      "page": "938–941",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yd (I)",
+      "key": "2:|y-d|#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "yd-II",
+      "note": "'neben, nebst' = the PREPOSITIONAL use DULAT lists under yd (I) ('with, together with'), not a separate homonym",
+      "sense": "ULR-h69e4j-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; kwu 138:4 fits better",
+      "key": "138:5",
+      "label": "yd₂",
+      "page": "138",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 952, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "359:1",
+      "label": "yd",
+      "page": "359",
+      "source": "halayqa"
+    }
+  ]
+}

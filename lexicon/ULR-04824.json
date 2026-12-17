@@ -1,0 +1,103 @@
+{
+  "homonym": "I",
+  "id": "ULR-04824",
+  "language": "ugaritic",
+  "lemma": "ṯlṯ",
+  "pos": "numeral",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "drei; Dreiergruppe",
+        "en": "three; a set of three",
+        "he": "שלוש; שלישייה",
+        "ru": "три; тройка",
+        "uk": "три; трійка"
+      },
+      "id": "ULR-04824-1",
+      "pos": "numeral"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯlṯ (I)",
+      "key": "ṯlṯ (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4536",
+      "label": "ṯlṯ (I)",
+      "page": "894–897",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯlṯ (I)",
+      "key": "2:|s2-l-θ|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯlṯ-I",
+      "note": "num. 'three'",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯlṯ-II",
+      "note": "SHIFT: 'drei' = DULAT ṯlṯ (I) 'three', not ṯlṯ (II)",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯlṯ-IV",
+      "note": "'Dreizahl, Triade' = DULAT ṯlṯ (I), whose senses include 'set of three, tercet, trio'",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "133:8",
+      "label": "ṯlṯ₁",
+      "page": "133",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled ṯlṯ in DULAT; 2 KTU lines in common with DULAT",
+      "key": "133:14",
+      "label": "ṯlṯt₁",
+      "page": "133",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 907, the page of the DULAT article; 18 KTU lines in common with DULAT; same gloss",
+      "key": "347:2",
+      "label": "ṯlṯ / šlšy",
+      "page": "347",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled ṯlṯ in DULAT; cites DUL 907, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "347:3",
+      "label": "ṯlṯt / šlšt",
+      "page": "347",
+      "source": "halayqa"
+    }
+  ]
+}

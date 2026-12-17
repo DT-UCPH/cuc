@@ -1,0 +1,50 @@
+{
+  "id": "ULR-02365",
+  "language": "ugaritic",
+  "lemma": "mšnqt",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to /y-n-q/: ULR-00339; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Amme",
+        "en": "wet nurse",
+        "he": "מינקת",
+        "ru": "кормилица",
+        "uk": "годувальниця"
+      },
+      "id": "ULR-02365-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mšnqt",
+      "key": "mšnqt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2923",
+      "label": "mšnqt",
+      "page": "585",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mšnqt",
+      "key": "2:|y-n-ḳ|#5",
+      "source": "glos"
+    }
+  ]
+}

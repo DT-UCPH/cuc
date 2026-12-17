@@ -1,0 +1,75 @@
+{
+  "id": "ULR-02812",
+  "language": "ugaritic",
+  "lemma": "pʕl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Arbeit",
+        "en": "work",
+        "he": "פועל",
+        "ru": "труд",
+        "uk": "праця"
+      },
+      "id": "ULR-02812-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pʕl",
+      "key": "pʕl",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3247",
+      "label": "pʕl",
+      "page": "649–650",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|p-ʕ-l|#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "pˁl",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "94:2",
+      "label": "pʿl*",
+      "page": "94",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled pʕl in DULAT; cites DUL 660, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "252:1",
+      "label": "b/pʿl(t)",
+      "page": "252",
+      "source": "halayqa"
+    }
+  ]
+}

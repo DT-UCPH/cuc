@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00296",
+  "language": "ugaritic",
+  "lemma": "/r-ġ-b/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "hungern",
+        "en": "to be hungry",
+        "he": "לרעוב",
+        "ru": "голодать",
+        "uk": "голодувати"
+      },
+      "id": "ULR-00296-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-ġ-b/",
+      "key": "/r-ġ-b/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3628",
+      "label": "/r-ġ-b/",
+      "page": "724",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-ġ-b/",
+      "key": "2:|r-γ-b|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "rġb-I",
+      "note": "the same verb as /r-ġ-b/; KWU 105:9 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "105:9",
+      "label": "√rġb",
+      "page": "105",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "105:10",
+      "label": "rġb",
+      "page": "105",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "homonym": "II",
+  "id": "ULR-03811",
+  "language": "ugaritic",
+  "lemma": "ġr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "eine Anlage des Totenkults",
+        "en": "an installation for the funerary cult",
+        "he": "מתקן לפולחן המתים",
+        "ru": "сооружение погребального культа",
+        "uk": "споруда поховального культу"
+      },
+      "id": "ULR-03811-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġr (II)",
+      "key": "ġr (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1692",
+      "label": "ġr (II)",
+      "page": "320",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġr (II)",
+      "key": "1:|ɣ-w-r| (2)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 3.00",
+      "key": "2:|θ̣-w-r|#4",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ġr-III",
+      "note": "Niederung, Senke corresponds to DULAT II.",
+      "source": "lupt"
+    }
+  ]
+}

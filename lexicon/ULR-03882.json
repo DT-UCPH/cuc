@@ -1,0 +1,75 @@
+{
+  "homonym": "I",
+  "id": "ULR-03882",
+  "language": "ugaritic",
+  "lemma": "šgr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Nachwuchs von Rindern oder Kleinvieh",
+        "en": "offspring of cattle or small livestock",
+        "he": "ולדות בקר או צאן",
+        "ru": "приплод крупного или мелкого скота",
+        "uk": "приплід великої або дрібної худоби"
+      },
+      "id": "ULR-03882-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šgr (I)",
+      "key": "šgr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4005",
+      "label": "šgr (I)",
+      "page": "800",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šgr (I)",
+      "key": "2:|s1-g-r| (2)#3",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "šgr",
+      "note": "'Wurf, Nachwuchs (von Kleinvieh)' = DULAT šgr (I) 'offspring of cattle', not the divine name",
+      "sense": "ULR-03882-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "118:10",
+      "label": "šgr",
+      "page": "118",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 812, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "320:3",
+      "label": "šgr",
+      "page": "320",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "ULR-05809",
+  "language": "ugaritic",
+  "lemma": "/m-l-ḥ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "ziehen, eine Waffe zücken",
+        "en": "to pull out, draw (a weapon)",
+        "he": "לשלוף, להוציא נשק",
+        "ru": "вытаскивать, обнажать оружие",
+        "uk": "витягати, оголювати зброю"
+      },
+      "id": "ULR-05809-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-l-x| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "mlḥ-I",
+      "note": "'gezogen, gezückt (Messer)' is the passive participle of /m-l-ḥ/ 'to pull out, draw', not mlḥ (I) 'beauty'",
+      "sense": "ULR-05809-1",
+      "source": "lupt"
+    }
+  ]
+}

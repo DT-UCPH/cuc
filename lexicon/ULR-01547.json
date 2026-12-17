@@ -1,0 +1,75 @@
+{
+  "id": "ULR-01547",
+  "language": "ugaritic",
+  "lemma": "ỉkl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Essen, Mahl",
+        "en": "eating, meal",
+        "he": "אכילה, סעודה",
+        "ru": "еда, трапеза",
+        "uk": "їжа, трапеза"
+      },
+      "id": "ULR-01547-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉkl",
+      "key": "ikl",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "247",
+      "label": "ỉkl",
+      "page": "43",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-k-l|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ikl",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "9:11",
+      "label": "ikl",
+      "page": "9",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 45, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "46:2",
+      "label": "ʾ(i)kl",
+      "page": "46",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "ULR-00317",
+  "language": "ugaritic",
+  "lemma": "/s:ś-b-b/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sich drehen oder herumgehen; sich zuwenden; sich verwandeln",
+        "en": "to turn or go around; to turn toward; to transform",
+        "he": "להסתובב או להקיף; לפנות אל; להשתנות",
+        "ru": "поворачиваться или обходить; обращаться к; превращаться",
+        "uk": "повертатися або обходити; звертатися до; перетворюватися"
+      },
+      "id": "ULR-00317-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3718",
+      "label": "/s:ś-b-b/",
+      "page": "740–741",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /s:ś-b-b/",
+      "key": "2:|s-b-b| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "/s:ś-b-b/",
+      "note": "CUC's root differs from DULAT /s:ś-b-b/ only by target-field whitespace",
+      "sense": "ULR-00317-1",
+      "source": "cuc-lexicon"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "√sbb",
+      "note": "'to turn around' = DULAT /s:ś-b-b/; the previously minted exact /s-b-b/ source spelling is a duplicate",
+      "sense": "ULR-00317-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "sbb",
+      "note": "the same verb as /s:ś-b-b/; Halayqa 294:1 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT; same gloss",
+      "key": "109:4",
+      "label": "√sbb",
+      "page": "109",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 752, the page of the DULAT article; 8 KTU lines in common with DULAT; same gloss",
+      "key": "294:1",
+      "label": "s/śbb",
+      "page": "294",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "ULR-04416",
+  "language": "ugaritic",
+  "lemma": "ḥrḥrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Karmesin",
+        "en": "crimson",
+        "he": "ארגמן",
+        "ru": "багрянец",
+        "uk": "багрянець"
+      },
+      "id": "ULR-04416-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥrḥrt",
+      "key": "ḥrḥrt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1891",
+      "label": "ḥrḥrt",
+      "page": "363",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥrḥrt",
+      "key": "1:|ħ-r-r| (1)#7",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 367, the page of the DULAT article; same gloss",
+      "key": "162:3",
+      "label": "ḥrḥr(t)",
+      "page": "162",
+      "source": "halayqa"
+    }
+  ]
+}

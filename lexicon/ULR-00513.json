@@ -1,0 +1,47 @@
+{
+  "id": "ULR-00513",
+  "language": "ugaritic",
+  "lemma": "/ḥ-r-ṣ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "schneiden",
+        "en": "to cut, bite",
+        "he": "לחרוץ",
+        "ru": "резать, кусать",
+        "uk": "різати, кусати"
+      },
+      "id": "ULR-00513-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-r-ṣ/",
+      "key": "/ḥ-r-ṣ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1901",
+      "label": "/ḥ-r-ṣ/",
+      "page": "364–365",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-r-ṣ/",
+      "key": "1:|ħ-r-ṣ|#1",
+      "source": "glos"
+    }
+  ]
+}

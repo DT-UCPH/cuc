@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00365",
+  "language": "ugaritic",
+  "lemma": "/ġ-d-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "anschwellen",
+        "en": "to swell",
+        "he": "להתנפח",
+        "ru": "набухать",
+        "uk": "набухати"
+      },
+      "id": "ULR-00365-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ġ-d-d/",
+      "key": "/ġ-d-d/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1649",
+      "label": "/ġ-d-d/",
+      "page": "313",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ġ-d-d/",
+      "key": "1:|ɣ-d-d|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ġdd",
+      "note": "the same verb as /ġ-d-d/; KWU 37:6 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "37:6",
+      "label": "√ġdd",
+      "page": "37",
+      "source": "kwu"
+    }
+  ]
+}

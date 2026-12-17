@@ -1,0 +1,92 @@
+{
+  "homonym": "I",
+  "id": "ULR-00772",
+  "language": "ugaritic",
+  "lemma": "ảmr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Befehl, Forderung; Rede, Wort",
+        "en": "order, demand; speech, word",
+        "he": "צו, דרישה; אמירה, דבר",
+        "ru": "приказ, требование; речь, слово",
+        "uk": "наказ, вимога; мовлення, слово"
+      },
+      "id": "ULR-00772-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảmr (I)",
+      "key": "amr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "411",
+      "label": "ảmr (I)",
+      "page": "69",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảmr (I)",
+      "key": "1:|ʔ-m-r| (1)#5",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảmr",
+      "note": "'perhaps G infin. /ʾamāru/, speech, utterance' = DULAT ảmr (I), whose senses are 'order, demand' and 'word(?)'",
+      "sense": "ULR-00772-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "amr-I",
+      "note": "'Kunde' = message, news; DULAT ảmr (I)",
+      "sense": "ULR-00772-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "5:7",
+      "label": "amr",
+      "page": "5",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "5:8",
+      "label": "amr",
+      "page": "5",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled ảmr in DULAT; cites DUL 72, the page of the DULAT article; 1 KTU line in common with DULAT",
+      "key": "52:1",
+      "label": "ʾ(a)mr",
+      "page": "52",
+      "source": "halayqa"
+    }
+  ]
+}

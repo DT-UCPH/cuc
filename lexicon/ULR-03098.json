@@ -1,0 +1,46 @@
+{
+  "id": "ULR-03098",
+  "language": "ugaritic",
+  "lemma": "skt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to sk (II): ULR-03092; gloss: DULAT",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Decke",
+        "en": "a covering",
+        "he": "סוכה, כיסוי",
+        "ru": "покров",
+        "uk": "покров"
+      },
+      "id": "ULR-03098-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states skt",
+      "key": "skt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3760",
+      "label": "skt",
+      "page": "749",
+      "source": "dulat"
+    }
+  ]
+}

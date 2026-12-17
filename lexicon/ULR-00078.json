@@ -1,0 +1,43 @@
+{
+  "id": "ULR-00078",
+  "language": "ugaritic",
+  "lemma": "/d-b-b/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa",
+      "gloss": {
+        "de": "beschwören",
+        "en": "to speak (spells)",
+        "he": "ללחוש (לחשים)",
+        "ru": "произносить (заклинания)",
+        "uk": "вимовляти (закляття)"
+      },
+      "id": "ULR-00078-1",
+      "pos": "verb",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /d-b-b/",
+      "key": "/d-b-b/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1346",
+      "label": "/d-b-b/",
+      "page": "258",
+      "source": "dulat"
+    }
+  ]
+}

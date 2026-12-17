@@ -1,0 +1,89 @@
+{
+  "id": "ULR-02063",
+  "language": "ugaritic",
+  "lemma": "m(ả/ỉ)šmn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Siegel",
+        "en": "seal",
+        "he": "חותם",
+        "ru": "печать",
+        "uk": "печатка"
+      },
+      "id": "ULR-02063-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states m(ả/ỉ)šmn",
+      "key": "m(a/i)šmn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2565",
+      "label": "m(ả/ỉ)šmn",
+      "page": "509",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states m(ả/ỉ)šmn",
+      "key": "1:|ʔ/w-s1-m|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mỉšmn",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mašmn",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mišmn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "the only lexeme spelled so; kwu 67:12 fits better",
+      "key": "67:5",
+      "label": "mašmn",
+      "page": "67",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "67:12",
+      "label": "mišmn",
+      "page": "67",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "ULR-01282",
+  "language": "ugaritic",
+  "lemma": "drk",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Händler; Weg",
+        "en": "trader; path",
+        "he": "סוחר; דרך",
+        "ru": "торговец; путь",
+        "uk": "торговець; шлях"
+      },
+      "id": "ULR-01282-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states drk",
+      "key": "drk",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1442",
+      "label": "drk",
+      "page": "279",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|D-r-G|#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "drk-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "drk-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "31:12",
+      "label": "drk*",
+      "page": "31",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 281, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "125:1",
+      "label": "drk",
+      "page": "125",
+      "source": "halayqa"
+    }
+  ]
+}

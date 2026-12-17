@@ -1,0 +1,81 @@
+{
+  "homonym": "II",
+  "id": "ULR-01163",
+  "language": "ugaritic",
+  "lemma": "bʕl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Herr, Besitzer",
+        "en": "lord, owner, master",
+        "he": "אדון, בעל",
+        "ru": "господин, владелец",
+        "uk": "володар, власник"
+      },
+      "id": "ULR-01163-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bʕl (II)",
+      "key": "bʕl (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1126",
+      "label": "bʕl (II)",
+      "page": "203–206",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bʕl (II)",
+      "key": "1:|b-ʕ-l| (2)#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "review",
+      "key": "bʿl",
+      "note": "'lord, master'",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "review",
+      "key": "bˁl-II",
+      "note": "'Herr, Besitzer' = DULAT bʕl (II) 'lord, owner'",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "22:12",
+      "label": "bʿl₁",
+      "page": "22",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "8 KTU lines in common with DULAT; same gloss",
+      "key": "251:2",
+      "label": "p/bʿl₂",
+      "page": "251",
+      "source": "halayqa"
+    }
+  ]
+}

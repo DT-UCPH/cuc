@@ -1,0 +1,74 @@
+{
+  "id": "ULR-02793",
+  "language": "ugaritic",
+  "lemma": "ptḥ",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Eingang, Türöffnung, Tür",
+        "en": "entrance, doorway, door",
+        "he": "כניסה, פתח, דלת",
+        "ru": "вход, дверной проём, дверь",
+        "uk": "вхід, дверний отвір, двері"
+      },
+      "id": "ULR-02793-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ptḥ",
+      "key": "ptḥ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3414",
+      "label": "ptḥ",
+      "page": "676",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ptḥ",
+      "key": "2:|p-t-ħ|#7",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ptḥ-II",
+      "note": "'Tür, Öffnung' is the door/entrance noun ptḥ",
+      "sense": "ULR-02793-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "97:9",
+      "label": "ptḥ",
+      "page": "97",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 686, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "261:1",
+      "label": "ptḥ",
+      "page": "261",
+      "source": "halayqa"
+    }
+  ]
+}

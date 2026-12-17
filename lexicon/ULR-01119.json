@@ -1,0 +1,66 @@
+{
+  "id": "ULR-01119",
+  "language": "ugaritic",
+  "lemma": "brlt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Gier, Lebenskraft",
+        "en": "appetite, life force",
+        "he": "תאווה, נפש",
+        "ru": "аппетит, жизненная сила",
+        "uk": "апетит, життєва сила"
+      },
+      "id": "ULR-01119-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states brlt",
+      "key": "brlt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1270",
+      "label": "brlt",
+      "page": "235–236",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|b-r(-l)|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "brlt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "26:17",
+      "label": "brlt",
+      "page": "26",
+      "source": "kwu"
+    }
+  ]
+}

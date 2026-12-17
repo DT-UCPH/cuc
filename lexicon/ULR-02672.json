@@ -1,0 +1,66 @@
+{
+  "id": "ULR-02672",
+  "language": "ugaritic",
+  "lemma": "pdd",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "abgenutzt",
+        "en": "worn out",
+        "he": "בלוי",
+        "ru": "изношенный",
+        "uk": "зношений"
+      },
+      "id": "ULR-02672-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pdd",
+      "key": "pdd",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3259",
+      "label": "pdd",
+      "page": "652",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|p-w/y-d| (2), |p-d-d|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "pdd",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "94:6",
+      "label": "pdd",
+      "page": "94",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "ULR-03207",
+  "language": "ugaritic",
+  "lemma": "tdrq",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schreiten",
+        "en": "march, step",
+        "he": "צעידה",
+        "ru": "шаг, поступь",
+        "uk": "хода, крок"
+      },
+      "id": "ULR-03207-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tdrq",
+      "key": "tdrq",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4238",
+      "label": "tdrq",
+      "page": "847",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tdrq",
+      "key": "1:|D-r-G|#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "tdrq",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT",
+      "key": "126:13",
+      "label": "tdrq",
+      "page": "126",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "125:4",
+      "label": "(t)drq",
+      "page": "125",
+      "source": "halayqa"
+    }
+  ]
+}

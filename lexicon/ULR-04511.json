@@ -1,0 +1,53 @@
+{
+  "id": "ULR-04511",
+  "language": "ugaritic",
+  "lemma": "ḫll",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "ein großes Tuch",
+        "en": "a large cloth",
+        "he": "יריעה",
+        "ru": "большой кусок ткани",
+        "uk": "великий шматок тканини"
+      },
+      "id": "ULR-04511-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫll",
+      "key": "ḫll",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2031",
+      "label": "ḫll",
+      "page": "387",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫll",
+      "key": "1:|x-l-l| (5)#1",
+      "source": "glos"
+    }
+  ]
+}

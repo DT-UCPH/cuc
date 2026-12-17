@@ -1,0 +1,59 @@
+{
+  "id": "ULR-02878",
+  "language": "ugaritic",
+  "lemma": "qm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Widersacher",
+        "en": "adversary",
+        "he": "קם, יריב",
+        "ru": "противник",
+        "uk": "супротивник"
+      },
+      "id": "ULR-02878-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qm",
+      "key": "qm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3493",
+      "label": "qm",
+      "page": "692",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qm",
+      "key": "1:|ḳ-w-m|#6",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "276:1",
+      "label": "q(y)m",
+      "page": "276",
+      "source": "halayqa"
+    }
+  ]
+}

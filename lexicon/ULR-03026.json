@@ -1,0 +1,53 @@
+{
+  "id": "ULR-03026",
+  "language": "ugaritic",
+  "lemma": "rủš",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "am Kopf erkrankt",
+        "en": "having head disease",
+        "he": "נגוע ראש",
+        "ru": "страдающий болезнью головы",
+        "uk": "хворий на голову"
+      },
+      "id": "ULR-03026-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rủš",
+      "key": "ruš",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3595",
+      "label": "rủš",
+      "page": "715",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rủš",
+      "key": "2:|r-ʔ-s1|#6",
+      "source": "glos"
+    }
+  ]
+}

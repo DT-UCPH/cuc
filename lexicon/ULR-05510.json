@@ -1,0 +1,49 @@
+{
+  "id": "ULR-05510",
+  "language": "ugaritic",
+  "lemma": "ṣyd",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT",
+      "gloss": {
+        "de": "verproviantieren",
+        "en": "to provision, feed",
+        "he": "לצייד",
+        "ru": "снабжать провизией, кормить",
+        "uk": "постачати провіант, годувати"
+      },
+      "id": "ULR-05510-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṣyd",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "115:11",
+      "label": "√ṣw/yd",
+      "page": "115",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "115:14",
+      "label": "√ṣyd",
+      "page": "115",
+      "source": "kwu"
+    }
+  ]
+}

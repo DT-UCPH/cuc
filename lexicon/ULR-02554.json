@@ -1,0 +1,50 @@
+{
+  "id": "ULR-02554",
+  "language": "ugaritic",
+  "lemma": "npk",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to nb/pk: ULR-02492; gloss: DULAT, LUPT",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Quelle",
+        "en": "spring",
+        "he": "מעיין",
+        "ru": "источник",
+        "uk": "джерело"
+      },
+      "id": "ULR-02554-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states npk",
+      "key": "npk",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3136",
+      "label": "npk",
+      "page": "626",
+      "source": "dulat"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "npk",
+      "source": "lupt"
+    }
+  ]
+}

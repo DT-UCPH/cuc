@@ -1,0 +1,69 @@
+{
+  "id": "ULR-01443",
+  "language": "ugaritic",
+  "lemma": "hbṭn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "eine Klasse königlicher Bediensteter",
+        "en": "a class of royal dependants",
+        "he": "מעמד משרתי המלך",
+        "ru": "сословие царских служащих",
+        "uk": "стан царських службовців"
+      },
+      "id": "ULR-01443-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hbṭn",
+      "key": "hbṭn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1734",
+      "label": "hbṭn",
+      "page": "328–329",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|h-b-ṭ|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "hbṭn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "the only lexeme spelled so",
+      "key": "40:4",
+      "label": "hbṭn*",
+      "page": "40",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00901",
+  "language": "ugaritic",
+  "lemma": "ảrš",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, KWU, LUPT, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "Aršu (Meeresungeheuer)",
+        "en": "Arshu (a sea monster)",
+        "he": "ארשו (מפלצת ים)",
+        "ru": "Аршу (морское чудовище)",
+        "uk": "Аршу (морське чудовисько)"
+      },
+      "id": "ULR-00901-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảrš",
+      "key": "arš",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "603",
+      "label": "ảrš",
+      "page": "105",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "arš",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "7:7",
+      "label": "arš",
+      "page": "7",
+      "source": "kwu"
+    }
+  ]
+}

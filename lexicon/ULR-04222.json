@@ -1,0 +1,54 @@
+{
+  "homonym": "I",
+  "id": "ULR-04222",
+  "language": "ugaritic",
+  "lemma": "ʕrgz",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Wacholderbeeren; Walnüsse",
+        "en": "juniper berries; walnuts",
+        "he": "גרגרי ערער; אגוזי מלך",
+        "ru": "ягоды можжевельника; грецкие орехи",
+        "uk": "ягоди ялівцю; волоські горіхи"
+      },
+      "id": "ULR-04222-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕrgz (I)",
+      "key": "ʕrgz (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1021",
+      "label": "ʕrgz (I)",
+      "page": "179",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕrgz (I)",
+      "key": "1:|ʕ-r-g-z|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁrgz",
+      "note": "'(Wacholder-)beeren, (Wal-)nüsse' = DULAT ʕrgz (I) 'juniper berries (?)'",
+      "sense": "ULR-04222-1",
+      "source": "lupt"
+    }
+  ]
+}

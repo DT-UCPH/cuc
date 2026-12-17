@@ -36,13 +36,13 @@ def _lint_rows(rows: list[str]) -> list:
 class LinterStructuralCellsTest(unittest.TestCase):
     def test_empty_analysis_cell_is_error(self) -> None:
         issues = _lint_rows(["1\tn\t\t-n (IV)\tcontracted suff. pn.\thim\t"])
-        hits = [(x.level, x.message) for x in issues if "Empty morphological parsing" in x.message]
+        hits = [(x.level, x.message) for x in issues if "analysis is empty" in x.message]
         self.assertEqual(len(hits), 1)
         self.assertEqual(hits[0][0], "error")
 
     def test_placeholder_analysis_cell_is_not_empty_error(self) -> None:
         issues = _lint_rows(["1\txxxk\t?\t?\t?\t?\t"])
-        hits = [x for x in issues if "Empty morphological parsing" in x.message]
+        hits = [x for x in issues if "analysis is empty" in x.message]
         self.assertFalse(hits)
 
     def test_comma_packed_analysis_cell_is_error(self) -> None:
@@ -56,7 +56,7 @@ class LinterStructuralCellsTest(unittest.TestCase):
         hits = [
             x
             for x in issues
-            if "Comma-packed" in x.message or "Empty morphological parsing" in x.message
+            if "Comma-packed" in x.message or "analysis is empty" in x.message
         ]
         self.assertFalse(hits)
 

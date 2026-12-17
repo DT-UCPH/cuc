@@ -1,0 +1,73 @@
+{
+  "id": "ULR-04434",
+  "language": "ugaritic",
+  "lemma": "ḥtṯ",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Silber",
+        "en": "silver",
+        "he": "כסף",
+        "ru": "серебро",
+        "uk": "срібло"
+      },
+      "id": "ULR-04434-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥtṯ",
+      "key": "ḥtṯ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1941",
+      "label": "ḥtṯ",
+      "page": "372",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ḥtṯ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "1:|x-t(-θ)|#1",
+      "note": "'silver' is DULAT ḥtṯ, confirmed independently by Huehnergard and LUPT; GlOS's stated target ḥtṯ (II) is a target-field error because that homonym is a personal name",
+      "sense": "ULR-04434-1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ḥtṯ",
+      "note": "'Silber' = the unnumbered DULAT ḥtṯ 'silver', not ḥtṯ (II), a personal name",
+      "sense": "ULR-04434-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "48:2",
+      "label": "ḥtṯ",
+      "page": "48",
+      "source": "kwu"
+    }
+  ]
+}

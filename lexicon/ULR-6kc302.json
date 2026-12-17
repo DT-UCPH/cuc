@@ -1,0 +1,66 @@
+{
+  "homonym": "I",
+  "id": "ULR-6kc302",
+  "language": "ugaritic",
+  "lemma": "dd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Liebe",
+        "en": "love",
+        "he": "אהבה",
+        "ru": "любовь",
+        "uk": "любов"
+      },
+      "id": "ULR-6kc302-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dd (I)",
+      "key": "dd (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1359",
+      "label": "dd (I)",
+      "page": "262",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "1:|d-w/y-d|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dd-I",
+      "note": "'Liebe' = the noun sense of DULAT dd (I) 'love, loved one'",
+      "sense": "ULR-6kc302-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "29:8",
+      "label": "dd₁",
+      "page": "29",
+      "source": "kwu"
+    }
+  ]
+}

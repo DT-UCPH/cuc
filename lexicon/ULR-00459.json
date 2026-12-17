@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00459",
+  "language": "ugaritic",
+  "lemma": "/ʕ-d-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "angenehm machen, reichlich machen",
+        "en": "to make pleasant, abundant",
+        "he": "להנעים, להשפיע בשפע",
+        "ru": "делать приятным, обильным",
+        "uk": "робити приємним, рясним"
+      },
+      "id": "ULR-00459-1",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-d-n/",
+      "key": "/ʕ-d-n/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "873",
+      "label": "/ʕ-d-n/",
+      "page": "146",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁdn-I",
+      "note": "CROSS-LEMMA: 'angenehm, üppig machen' is the VERB = DULAT /ʕ-d-n/, not any ʕdn noun",
+      "sense": "ULR-00459-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "16:8",
+      "label": "√ʿdn",
+      "page": "16",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "ULR-02231",
+  "language": "ugaritic",
+  "lemma": "mnḥt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Gabe, Opfer",
+        "en": "gift, offering",
+        "he": "מנחה",
+        "ru": "дар, приношение",
+        "uk": "дар, приношення"
+      },
+      "id": "ULR-02231-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mnḥt",
+      "key": "mnḥt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2774",
+      "label": "mnḥt",
+      "page": "556",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mnḥt",
+      "key": "2:|m-n-ħ|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mnḥt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "219:2",
+      "label": "mnḥt/h",
+      "page": "219",
+      "source": "halayqa"
+    }
+  ]
+}

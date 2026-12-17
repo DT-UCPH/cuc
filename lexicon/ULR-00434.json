@@ -1,0 +1,98 @@
+{
+  "id": "ULR-00434",
+  "language": "ugaritic",
+  "lemma": "/ʔ-m-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "gesehen werden, erscheinen; anschauen",
+        "en": "to be seen, appear; to look at",
+        "he": "להיראות, להופיע; להביט",
+        "ru": "быть увиденным, являться; смотреть",
+        "uk": "бути побаченим, з'являтися; дивитися"
+      },
+      "id": "ULR-00434-1",
+      "pos": "root",
+      "stem": "Gt"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʔ-m-r/",
+      "key": "/ʔ-m-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "410",
+      "label": "/ʔ-m-r/",
+      "page": "69",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-m-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ʾmr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "yitmr",
+      "note": "LUPT lists yitmr as a Gt form of the root ʔmr",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ytmr",
+      "note": "LUPT lists ytmr as a Gt form of the root ʔmr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "1:11",
+      "label": "√ʾmr₂",
+      "page": "1",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "137:3",
+      "label": "yitmr",
+      "page": "137",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "142:19",
+      "label": "ytmr",
+      "page": "142",
+      "source": "kwu"
+    }
+  ]
+}

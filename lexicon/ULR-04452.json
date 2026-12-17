@@ -1,0 +1,57 @@
+{
+  "id": "ULR-04452",
+  "language": "ugaritic",
+  "lemma": "ḥṣ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kies",
+        "en": "gravel",
+        "he": "חצץ",
+        "ru": "гравий",
+        "uk": "гравій"
+      },
+      "id": "ULR-04452-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥṣ",
+      "key": "ḥṣ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1922",
+      "label": "ḥṣ",
+      "page": "369",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥṣ",
+      "key": "1:|ħ-ṣ-ṣ| (2)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥṣ",
+      "source": "lupt"
+    }
+  ]
+}

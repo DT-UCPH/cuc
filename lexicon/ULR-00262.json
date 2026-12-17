@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00262",
+  "language": "ugaritic",
+  "lemma": "/q-b-ʔ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "herbeirufen",
+        "en": "to summon",
+        "he": "לקרוא, לזמן",
+        "ru": "призывать",
+        "uk": "скликати"
+      },
+      "id": "ULR-00262-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-b-ʔ/",
+      "key": "/q-b-ʔ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3445",
+      "label": "/q-b-ʔ/",
+      "page": "681",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-b-ʔ/",
+      "key": "1:|ḳ-b-ʔ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "qbˀ",
+      "note": "the LUPT root qbʔ is the root /q-b-ʔ/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "98:4",
+      "label": "√qbʾ",
+      "page": "98",
+      "source": "kwu"
+    }
+  ]
+}

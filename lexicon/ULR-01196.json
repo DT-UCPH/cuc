@@ -1,0 +1,66 @@
+{
+  "homonym": "I",
+  "id": "ULR-01196",
+  "language": "ugaritic",
+  "lemma": "bṯt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Schande; Schamlosigkeit",
+        "en": "shame; shamelessness",
+        "he": "בושה; חוסר בושה",
+        "ru": "стыд; бесстыдство",
+        "uk": "сором; безсоромність"
+      },
+      "id": "ULR-01196-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bṯt (I)",
+      "key": "bṯt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1324",
+      "label": "bṯt (I)",
+      "page": "250",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bṯt (I)",
+      "key": "1:|b-w/h-θ|#7",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bṯt",
+      "note": "'Schande' = DULAT bṯt (I) 'shame'",
+      "sense": "ULR-01196-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "27:15",
+      "label": "bṯt",
+      "page": "27",
+      "source": "kwu"
+    }
+  ]
+}

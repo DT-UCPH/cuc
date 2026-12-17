@@ -1,0 +1,109 @@
+{
+  "id": "ULR-00054",
+  "language": "ugaritic",
+  "lemma": "/b-n-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "bauen, errichten, schaffen; wiederaufbauen",
+        "en": "to build, construct, create; to rebuild",
+        "he": "לבנות, להקים, ליצור; לבנות מחדש",
+        "ru": "строить, сооружать, создавать; перестраивать",
+        "uk": "будувати, споруджувати, створювати; перебудовувати"
+      },
+      "id": "ULR-00054-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "gebaut werden",
+        "en": "to be built",
+        "he": "להיבנות",
+        "ru": "быть построенным",
+        "uk": "бути збудованим"
+      },
+      "id": "ULR-00054-2",
+      "pos": "root",
+      "stem": "N"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-n-y/",
+      "key": "/b-n-y/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1245",
+      "label": "/b-n-y/",
+      "page": "230–231",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-n-y/",
+      "key": "1:|b-n-w/y|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√bny",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "bny-I",
+      "note": "the cross-reference to /b-n-w/y/ belongs to the verbal root, not the builder noun selected by spelling alone",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "bnw",
+      "note": "the same verb as /b-n-y/; KWU 25:11 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "25:11",
+      "label": "√bnw/y",
+      "page": "25",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "25:14",
+      "label": "√bny",
+      "page": "25",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 233, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "110:1",
+      "label": "bny/h",
+      "page": "110",
+      "source": "halayqa"
+    }
+  ]
+}

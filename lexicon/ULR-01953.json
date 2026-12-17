@@ -1,0 +1,66 @@
+{
+  "id": "ULR-01953",
+  "language": "ugaritic",
+  "lemma": "kšp",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Zauberer",
+        "en": "sorcerer",
+        "he": "מכשף",
+        "ru": "колдун",
+        "uk": "чаклун"
+      },
+      "id": "ULR-01953-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kšp",
+      "key": "kšp",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2391",
+      "label": "kšp",
+      "page": "462",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kšp",
+      "key": "1:|k-θ-p|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "kšp",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 467, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "193:3",
+      "label": "kšp",
+      "page": "193",
+      "source": "halayqa"
+    }
+  ]
+}

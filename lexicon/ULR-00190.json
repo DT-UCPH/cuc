@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00190",
+  "language": "ugaritic",
+  "lemma": "/n-b-ṭ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "erscheinen, leuchten",
+        "en": "to appear, shine",
+        "he": "להופיע, לזרוח",
+        "ru": "появляться, сиять",
+        "uk": "з'являтися, сяяти"
+      },
+      "id": "ULR-00190-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-b-ṭ/",
+      "key": "/n-b-ṭ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3045",
+      "label": "/n-b-ṭ/",
+      "page": "610–611",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-b-ṭ/",
+      "key": "2:|n-b-ṭ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nbṭ",
+      "note": "the same verb as /n-b-ṭ/; Halayqa 231:5 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 619, the page of the DULAT article; same gloss",
+      "key": "231:5",
+      "label": "nbṭ",
+      "page": "231",
+      "source": "halayqa"
+    }
+  ]
+}

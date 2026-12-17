@@ -1,0 +1,115 @@
+{
+  "id": "ULR-00174",
+  "language": "ugaritic",
+  "lemma": "/m-t/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sterben",
+        "en": "to die",
+        "he": "למות",
+        "ru": "умирать",
+        "uk": "помирати"
+      },
+      "id": "ULR-00174-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "bewegungsunfähig bleiben; auf Grund laufen (?)",
+        "en": "to remain immobilized; to run aground (?)",
+        "he": "להישאר ללא תנועה; לעלות על שרטון (?)",
+        "ru": "оставаться неподвижным; сесть на мель (?)",
+        "uk": "залишатися нерухомим; сісти на мілину (?)"
+      },
+      "id": "ULR-00174-2",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-t/",
+      "key": "/m-t/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2938",
+      "label": "/m-t/",
+      "page": "588–589",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "mwt",
+      "note": "the same verb as /m-t/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-w-t|#1",
+      "note": "the same verb as /m-t/, with the root written differently",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "√mwt",
+      "note": "the same verb as /m-t/, with the root written differently",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "mtt",
+      "note": "the same verb as /m-t/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "82:10",
+      "label": "mtt",
+      "page": "82",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "83:14",
+      "label": "√mwt",
+      "page": "83",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 595, the page of the DULAT article; 2 KTU lines in common with DULAT",
+      "key": "226:1",
+      "label": "m(W)t",
+      "page": "226",
+      "source": "halayqa"
+    }
+  ]
+}

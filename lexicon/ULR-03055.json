@@ -1,0 +1,66 @@
+{
+  "id": "ULR-03055",
+  "language": "ugaritic",
+  "lemma": "rṯ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schmutz",
+        "en": "mud, dirt",
+        "he": "רפש",
+        "ru": "грязь",
+        "uk": "бруд"
+      },
+      "id": "ULR-03055-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rṯ",
+      "key": "rṯ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3706",
+      "label": "rṯ",
+      "page": "738",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rṯ",
+      "key": "2:|r-w-θ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "rṯ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "108:6",
+      "label": "rṯ",
+      "page": "108",
+      "source": "kwu"
+    }
+  ]
+}

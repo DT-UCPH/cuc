@@ -1,0 +1,43 @@
+{
+  "id": "ULR-00051",
+  "language": "ugaritic",
+  "lemma": "/b-l-t/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, CUC lexicon",
+      "gloss": {
+        "de": "weit öffnen",
+        "en": "to open wide",
+        "he": "לפעור",
+        "ru": "широко раскрывать",
+        "uk": "широко розкривати"
+      },
+      "id": "ULR-00051-1",
+      "pos": "verb",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-l-t/",
+      "key": "/b-l-t/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1201",
+      "label": "/b-l-t/",
+      "page": "221",
+      "source": "dulat"
+    }
+  ]
+}

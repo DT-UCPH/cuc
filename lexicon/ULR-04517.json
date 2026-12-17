@@ -1,0 +1,50 @@
+{
+  "id": "ULR-04517",
+  "language": "ugaritic",
+  "lemma": "ḫlmẓ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schlange, Eidechse",
+        "en": "snake, lizard",
+        "he": "נחש, לטאה",
+        "ru": "змея, ящерица",
+        "uk": "змія, ящірка"
+      },
+      "id": "ULR-04517-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫlmẓ",
+      "key": "ḫlmẓ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2037",
+      "label": "ḫlmẓ",
+      "page": "387",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫlmẓ",
+      "key": "1:|x-m-ṭ| (2)#1",
+      "source": "glos"
+    }
+  ]
+}

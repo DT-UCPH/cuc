@@ -1,0 +1,74 @@
+{
+  "id": "ULR-01749",
+  "language": "ugaritic",
+  "lemma": "kbkb",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Stern, Himmelskörper",
+        "en": "star, heavenly body",
+        "he": "כוכב, גוף שמימי",
+        "ru": "звезда, небесное тело",
+        "uk": "зоря, небесне тіло"
+      },
+      "id": "ULR-01749-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kbkb",
+      "key": "kbkb",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2196",
+      "label": "kbkb",
+      "page": "422–423",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "kbkb",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "1:|k-b-k-b|#2",
+      "note": "CORRECTION of an auto-link to ULR-01786 (kkb (II), a proper name): the headword is kbkb 'star' (sg. kbkb, du./pl. kbkbm, kbkbt, kkbm), DULAT kbkb (pp. 422f.). GlOS names kkb (II) only in the entry's onomastic line",
+      "sense": "ULR-01749-1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "55:10",
+      "label": "kbkb",
+      "page": "55",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 427, the page of the DULAT article; 7 KTU lines in common with DULAT; same gloss",
+      "key": "183:1",
+      "label": "kbkb / k(w)kb",
+      "page": "183",
+      "source": "halayqa"
+    }
+  ]
+}

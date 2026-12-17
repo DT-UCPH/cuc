@@ -1,0 +1,46 @@
+{
+  "homonym": "III",
+  "id": "ULR-00040",
+  "language": "ugaritic",
+  "lemma": "-n",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "unser; uns",
+        "en": "our; us",
+        "he": "שלנו; אותנו, לנו",
+        "ru": "наш; нас, нам",
+        "uk": "наш; нас, нам"
+      },
+      "id": "ULR-00040-1",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states -n (III)",
+      "key": "-n (III)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3008",
+      "label": "-n (III)",
+      "page": "603",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "2:|n| (2)#6",
+      "note": "the same word as -n (III)",
+      "source": "glos"
+    }
+  ]
+}

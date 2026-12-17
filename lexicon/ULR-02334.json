@@ -1,0 +1,87 @@
+{
+  "homonym": "I",
+  "id": "ULR-02334",
+  "language": "ugaritic",
+  "lemma": "my",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PRON; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "wer?",
+        "en": "who?",
+        "he": "מי?",
+        "ru": "кто?",
+        "uk": "хто?"
+      },
+      "id": "ULR-02334-1",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states my (I)",
+      "key": "my (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2989",
+      "label": "my (I)",
+      "page": "598–599",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states my (I)",
+      "key": "2:|m| (2)#28",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states my (I)",
+      "key": "2:|m| (2)#29",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "my",
+      "source": "huehnergard"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "my-II",
+      "note": "wer? = who?",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "83:16",
+      "label": "my₂",
+      "page": "83",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 607, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "227:2",
+      "label": "my",
+      "page": "227",
+      "source": "halayqa"
+    }
+  ]
+}

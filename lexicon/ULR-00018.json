@@ -1,0 +1,43 @@
+{
+  "id": "ULR-00018",
+  "language": "ugaritic",
+  "lemma": "*/ṣ/ḍ-b-ṭ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "the lemma is a verbal root; gloss: DULAT",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
+      "id": "ULR-00018-1",
+      "pos": "root",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states */ṣ/ḍ-b-ṭ/",
+      "key": "*/ṣ/ḍ-b-ṭ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3860",
+      "label": "*/ṣ/ḍ-b-ṭ/",
+      "page": "767",
+      "source": "dulat"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00203",
+  "language": "ugaritic",
+  "lemma": "/n-p(-p)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "sich besprengen",
+        "en": "to sprinkle oneself",
+        "he": "להזות על עצמו",
+        "ru": "окропляться",
+        "uk": "окроплюватися"
+      },
+      "id": "ULR-00203-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-p(-p)/",
+      "key": "/n-p(-p)/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3139",
+      "label": "/n-p(-p)/",
+      "page": "626",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-p-p|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "npp",
+      "note": "the same verb as /n-p(-p)/; KWU 89:1 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "89:1",
+      "label": "√npp",
+      "page": "89",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled /n-p(-p)/ in DULAT; cites DUL 635, the page of the DULAT article; same gloss",
+      "key": "237:1",
+      "label": "np(p)",
+      "page": "237",
+      "source": "halayqa"
+    }
+  ]
+}

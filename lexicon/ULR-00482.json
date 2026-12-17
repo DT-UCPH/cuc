@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00482",
+  "language": "ugaritic",
+  "lemma": "/ʕ-r-s/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "sich freuen, feiern",
+        "en": "to rejoice, celebrate",
+        "he": "לעלוז",
+        "ru": "радоваться, праздновать",
+        "uk": "радіти, святкувати"
+      },
+      "id": "ULR-00482-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-r-s/",
+      "key": "/ʕ-r-s/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1036",
+      "label": "/ʕ-r-s/",
+      "page": "181",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-r-s|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁrs",
+      "note": "the same verb as /ʕ-r-s/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "20:3",
+      "label": "√ʿrs",
+      "page": "20",
+      "source": "kwu"
+    }
+  ]
+}

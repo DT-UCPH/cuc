@@ -1,0 +1,90 @@
+{
+  "homonym": "II",
+  "id": "ULR-01139",
+  "language": "ugaritic",
+  "lemma": "bt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Haus, Haushalt",
+        "en": "house, household",
+        "he": "בית, משק בית",
+        "ru": "дом, домохозяйство",
+        "uk": "дім, домогосподарство"
+      },
+      "id": "ULR-01139-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bt (II)",
+      "key": "bt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1307",
+      "label": "bt (II)",
+      "page": "243–247",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bt (II)",
+      "key": "1:|b-y-t|#5",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bt-II",
+      "note": "'house' = DULAT bt (II)",
+      "source": "huehnergard"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "bt-I",
+      "note": "Haus = house.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "bhtm",
+      "note": "LUPT refers this form to bt (II)",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "23:13",
+      "label": "bhtm",
+      "page": "23",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "27:11",
+      "label": "bt₁",
+      "page": "27",
+      "source": "kwu"
+    }
+  ]
+}

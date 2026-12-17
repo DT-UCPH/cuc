@@ -1,0 +1,59 @@
+{
+  "id": "ULR-04528",
+  "language": "ugaritic",
+  "lemma": "ḫlṣ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Pressrückstand",
+        "en": "squeezings, draff",
+        "he": "סחיטה",
+        "ru": "выжимки",
+        "uk": "вичавки"
+      },
+      "id": "ULR-04528-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫlṣ",
+      "key": "ḫlṣ",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2044",
+      "label": "ḫlṣ",
+      "page": "389",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫlṣ",
+      "key": "1:|x-l-ṣ| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 394, the page of the DULAT article; 1 KTU line in common with DULAT",
+      "key": "170:3",
+      "label": "ḫ/ḥlṣ",
+      "page": "170",
+      "source": "halayqa"
+    }
+  ]
+}

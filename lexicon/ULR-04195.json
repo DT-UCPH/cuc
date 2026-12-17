@@ -1,0 +1,59 @@
+{
+  "id": "ULR-04195",
+  "language": "ugaritic",
+  "lemma": "ʕp/bs/ś",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Grenzstein",
+        "en": "boundary stone",
+        "he": "אבן גבול",
+        "ru": "межевой камень",
+        "uk": "межовий камінь"
+      },
+      "id": "ULR-04195-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕp/bs/ś",
+      "key": "ʕp/bs/ś",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "994",
+      "label": "ʕp/bs/ś",
+      "page": "172",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕp/bs/ś",
+      "key": "1:|ʕ-B-S|#2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 175, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "87:3",
+      "label": "ʿp/bs",
+      "page": "87",
+      "source": "halayqa"
+    }
+  ]
+}

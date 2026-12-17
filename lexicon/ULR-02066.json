@@ -1,0 +1,66 @@
+{
+  "homonym": "II",
+  "id": "ULR-02066",
+  "language": "ugaritic",
+  "lemma": "m-r(-r)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, CUC lexicon",
+      "gloss": {
+        "de": "stärken",
+        "en": "to strengthen",
+        "he": "לחזק",
+        "ru": "укреплять",
+        "uk": "зміцнювати"
+      },
+      "id": "ULR-02066-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states m-r(-r)/ (II)",
+      "key": "m-r(-r)/ (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2843",
+      "label": "m-r(-r)/ (II)",
+      "page": "569–570",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "2:|m-r(-r)| (2)#1",
+      "note": "the same verb as m-r(-r)/ (II); KWU 78:5 describes it",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "78:5",
+      "label": "√mrr₂",
+      "page": "78",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 577, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "221:3",
+      "label": "mrr",
+      "page": "221",
+      "source": "halayqa"
+    }
+  ]
+}

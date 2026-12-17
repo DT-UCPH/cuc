@@ -1,0 +1,81 @@
+{
+  "id": "ULR-00545",
+  "language": "ugaritic",
+  "lemma": "/ḫ-ṣ-b/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "kämpfen",
+        "en": "to fight",
+        "he": "להילחם",
+        "ru": "сражаться",
+        "uk": "битися"
+      },
+      "id": "ULR-00545-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-ṣ-b/",
+      "key": "/ḫ-ṣ-b/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2138",
+      "label": "/ḫ-ṣ-b/",
+      "page": "406",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|x-ṣ-b|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ḫṣb",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫṣb",
+      "note": "the same verb as /ḫ-ṣ-b/; KWU 53:14 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "53:14",
+      "label": "√ḫṣb",
+      "page": "53",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "176:1",
+      "label": "t ḫ/ḥṣb",
+      "page": "176",
+      "source": "halayqa"
+    }
+  ]
+}

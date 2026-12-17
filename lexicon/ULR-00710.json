@@ -1,0 +1,40 @@
+{
+  "id": "ULR-00710",
+  "language": "ugaritic",
+  "lemma": "ảhn",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to ảphn: ULR-00831; gloss: DULAT",
+      "gloss": {
+        "de": "dann",
+        "en": "then",
+        "he": "אזי",
+        "ru": "затем",
+        "uk": "потім"
+      },
+      "id": "ULR-00710-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảhn",
+      "key": "ahn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "203",
+      "label": "ảhn",
+      "page": "31",
+      "source": "dulat"
+    }
+  ]
+}

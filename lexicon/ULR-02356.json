@@ -1,0 +1,51 @@
+{
+  "homonym": "I",
+  "id": "ULR-02356",
+  "language": "ugaritic",
+  "lemma": "mškrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Schlauch",
+        "en": "skin (bag)",
+        "he": "נאד",
+        "ru": "мех (бурдюк)",
+        "uk": "міх (бурдюк)"
+      },
+      "id": "ULR-02356-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mškrt (I)",
+      "key": "mškrt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2914",
+      "label": "mškrt (I)",
+      "page": "584",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mškrt (I)",
+      "key": "2:|s1-k-r| (2)#6",
+      "source": "glos"
+    }
+  ]
+}

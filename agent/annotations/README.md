@@ -51,7 +51,14 @@ edited-reading rules. The import puts project-only remarks after the old
 Each alternative has its own `language`, `writingSystem` and list of
 `comments`, so one word can have an Ugaritic and a Hurrian analysis. A comment
 can name its author. `internal` marks a comment that is not meant for users of
-the corpus. `schema-v2.json` lists the accepted values.
+the corpus. `schema-v3.json` lists the accepted values.
+
+`lexemes` names the lexemes of the analysis in the corpus's own
+[lexicon](../../docs/lexicon.md). When a lexeme cannot be given, `unresolved`
+says why: `unidentified` (a reviewer could not identify the word), `not-found`
+or `ambiguous`. Without `lexemes` nobody has checked the word yet.
+
+A field is empty when nothing is known. A lone `?` is refused.
 
 ## Versions
 

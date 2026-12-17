@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00506",
+  "language": "ugaritic",
+  "lemma": "/ḥ-m-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "begehren",
+        "en": "to desire",
+        "he": "לחמוד",
+        "ru": "желать",
+        "uk": "жадати"
+      },
+      "id": "ULR-00506-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-m-d/",
+      "key": "/ḥ-m-d/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1859",
+      "label": "/ḥ-m-d/",
+      "page": "357",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-m-d/",
+      "key": "1:|ħ-m-d|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥmd",
+      "note": "the LUPT root ḥmd is the root /ḥ-m-d/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "45:6",
+      "label": "√ḥmd",
+      "page": "45",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 362, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "158:2",
+      "label": "ḥmd",
+      "page": "158",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "ULR-04565",
+  "language": "ugaritic",
+  "lemma": "ḫpṯt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Freiheit",
+        "en": "freedom",
+        "he": "חופש",
+        "ru": "свобода",
+        "uk": "свобода"
+      },
+      "id": "ULR-04565-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫpṯt",
+      "key": "ḫpṯt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2090",
+      "label": "ḫpṯt",
+      "page": "397",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫpṯt",
+      "key": "1:|x-B-θ|#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫpṯt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "52:3",
+      "label": "ḫpṯt",
+      "page": "52",
+      "source": "kwu"
+    }
+  ]
+}

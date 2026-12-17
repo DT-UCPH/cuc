@@ -1,0 +1,94 @@
+{
+  "id": "ULR-00546",
+  "language": "ugaritic",
+  "lemma": "/ḫ-ṭ-ʔ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "einen Fehler machen, irren, sündigen",
+        "en": "to make a mistake, err, sin",
+        "he": "לטעות, לחטוא",
+        "ru": "ошибаться, заблуждаться, грешить",
+        "uk": "помилятися, хибити, грішити"
+      },
+      "id": "ULR-00546-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "schaden, Böses tun, irreführen",
+        "en": "to harm, do evil, lead astray",
+        "he": "להזיק, להרע, להטעות",
+        "ru": "вредить, творить зло, вводить в заблуждение",
+        "uk": "шкодити, чинити зло, вводити в оману"
+      },
+      "id": "ULR-00546-2",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-ṭ-ʔ/",
+      "key": "/ḫ-ṭ-ʔ/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2161",
+      "label": "/ḫ-ṭ-ʔ/",
+      "page": "410–411",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ḫṭʾ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "1:|x-ṭ-ʔ/y|#1",
+      "note": "'to make a mistake' = DULAT /ḫ-ṭ-ʔ/ 'err, sin'",
+      "sense": "ULR-00546-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫṭˀ",
+      "note": "the LUPT root ḫṭʔ is the root /ḫ-ṭ-ʔ/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "54:7",
+      "label": "√ḫṭʾ",
+      "page": "54",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same gloss",
+      "key": "177:1",
+      "label": "ḫ/hṭ’(h)",
+      "page": "177",
+      "source": "halayqa"
+    }
+  ]
+}

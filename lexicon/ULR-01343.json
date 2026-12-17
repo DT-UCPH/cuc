@@ -1,0 +1,73 @@
+{
+  "homonym": "II",
+  "id": "ULR-01343",
+  "language": "ugaritic",
+  "lemma": "gl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schale, Becher",
+        "en": "cup, bowl",
+        "he": "גביע, קערה",
+        "ru": "чаша, кубок",
+        "uk": "чаша, келих"
+      },
+      "id": "ULR-01343-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gl (II)",
+      "key": "gl (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1541",
+      "label": "gl (II)",
+      "page": "294",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gl (II)",
+      "key": "1:|g-l-l|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "gl",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gl",
+      "note": "'Schale, Becher' = DULAT gl (II) 'cup', not the shout",
+      "sense": "ULR-01343-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 297, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "136:4",
+      "label": "gl(h)",
+      "page": "136",
+      "source": "halayqa"
+    }
+  ]
+}

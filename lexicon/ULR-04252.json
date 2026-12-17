@@ -1,0 +1,98 @@
+{
+  "id": "ULR-04252",
+  "language": "ugaritic",
+  "lemma": "ʕtq",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "dauerhaft, alt",
+        "en": "durable, old",
+        "he": "עתיק",
+        "ru": "долговечный, старый",
+        "uk": "довговічний, старий"
+      },
+      "id": "ULR-04252-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕtq",
+      "key": "ʕtq",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1077",
+      "label": "ʕtq",
+      "page": "189",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕtq",
+      "key": "1:|ʕ-t-ḳ|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁtq-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁtq-II",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁtq-III",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "21:5",
+      "label": "ʿtq",
+      "page": "21",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 192, the page of the DULAT article; same gloss",
+      "key": "94:2",
+      "label": "ʿtq",
+      "page": "94",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; halayqa 94:2 fits better",
+      "key": "94:3",
+      "label": "t ʿtq",
+      "page": "94",
+      "source": "halayqa"
+    }
+  ]
+}

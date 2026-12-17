@@ -1,0 +1,47 @@
+{
+  "id": "ULR-00313",
+  "language": "ugaritic",
+  "lemma": "/s-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "sich innerlich freuen",
+        "en": "to rejoice inwardly",
+        "he": "לשמוח בלב",
+        "ru": "втайне радоваться",
+        "uk": "потай радіти"
+      },
+      "id": "ULR-00313-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /s-r/",
+      "key": "/s-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3812",
+      "label": "/s-r/",
+      "page": "758",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /s-r/",
+      "key": "2:|s-r-r| (3)|#1",
+      "source": "glos"
+    }
+  ]
+}

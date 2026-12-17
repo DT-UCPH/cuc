@@ -1,0 +1,83 @@
+{
+  "id": "ULR-00385",
+  "language": "ugaritic",
+  "lemma": "/š-k-b/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "sich niederlegen",
+        "en": "to lie down",
+        "he": "לשכב",
+        "ru": "ложиться",
+        "uk": "лягати"
+      },
+      "id": "ULR-00385-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-k-b/",
+      "key": "/š-k-b/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4018",
+      "label": "/š-k-b/",
+      "page": "802–803",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-k-b/",
+      "key": "2:|s1-k-b|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "škb",
+      "note": "the same verb as /š-k-b/; KWU 118:18 describes it",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "škb",
+      "note": "the same verb as /š-k-b/; KWU 118:18 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "118:18",
+      "label": "√škb",
+      "page": "118",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 814, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "321:2",
+      "label": "škb",
+      "page": "321",
+      "source": "halayqa"
+    }
+  ]
+}

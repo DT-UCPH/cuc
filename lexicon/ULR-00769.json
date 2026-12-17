@@ -1,0 +1,41 @@
+{
+  "homonym": "I",
+  "id": "ULR-00769",
+  "language": "ugaritic",
+  "lemma": "ảmn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, Halayqa, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "Amun",
+        "en": "Amun",
+        "he": "אמון",
+        "ru": "Амон",
+        "uk": "Амон"
+      },
+      "id": "ULR-00769-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảmn (I)",
+      "key": "amn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "407",
+      "label": "ảmn (I)",
+      "page": "68",
+      "source": "dulat"
+    }
+  ]
+}

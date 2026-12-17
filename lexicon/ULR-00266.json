@@ -1,0 +1,121 @@
+{
+  "id": "ULR-00266",
+  "language": "ugaritic",
+  "lemma": "/q-l/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "fallen",
+        "en": "to fall down",
+        "he": "לנפול",
+        "ru": "падать",
+        "uk": "падати"
+      },
+      "id": "ULR-00266-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "gefällt oder geopfert werden",
+        "en": "to be felled or sacrificed",
+        "he": "להיות מופל או מוקרב לקורבן",
+        "ru": "быть поваленным или принесённым в жертву",
+        "uk": "бути зваленим або принесеним у жертву"
+      },
+      "id": "ULR-00266-2",
+      "pos": "root",
+      "stem": "Gp"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "zu Fall bringen, hinabwerfen, fällen, niederschlagen",
+        "en": "to cause to fall, throw down, fell, knock down",
+        "he": "להפיל, להשליך, להכות ארצה",
+        "ru": "ронять, бросать вниз, валить, сбивать",
+        "uk": "ронити, кидати вниз, валити, збивати"
+      },
+      "id": "ULR-00266-3",
+      "pos": "root",
+      "stem": "Š"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "hinabgehen, sich begeben, erreichen, eintreten",
+        "en": "to go down, make for, reach, enter",
+        "he": "לרדת, לפנות אל, להגיע, להיכנס",
+        "ru": "спускаться, направляться, достигать, входить",
+        "uk": "спускатися, прямувати, досягати, входити"
+      },
+      "id": "ULR-00266-4",
+      "pos": "root",
+      "stem": "Št"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-l/",
+      "key": "/q-l/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3476",
+      "label": "/q-l/",
+      "page": "687–688",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-l/",
+      "key": "1:|ḳ-y-l|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "qyl",
+      "note": "the same verb as /q-l/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "√qyl",
+      "note": "the same verb as /q-l/, with the root written differently",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "5 KTU lines in common with DULAT; same gloss",
+      "key": "103:4",
+      "label": "√qyl",
+      "page": "103",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 699, the page of the DULAT article",
+      "key": "267:3",
+      "label": "qll",
+      "page": "267",
+      "source": "halayqa"
+    }
+  ]
+}

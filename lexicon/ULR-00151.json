@@ -1,0 +1,83 @@
+{
+  "homonym": "II",
+  "id": "ULR-00151",
+  "language": "ugaritic",
+  "lemma": "/l-ʔ-y/w/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Kraft verlieren, schwächer werden, erschöpft sein",
+        "en": "to lose strength, weaken, be drained",
+        "he": "לאבד כוח, להיחלש, להתרוקן",
+        "ru": "терять силу, слабеть, истощаться",
+        "uk": "втрачати силу, слабшати, виснажуватися"
+      },
+      "id": "ULR-00151-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /l-ʔ-y/w/ (II)",
+      "key": "/l-ʔ-y/w/ (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2459",
+      "label": "/l-ʔ-y/w/ (II)",
+      "page": "485",
+      "source": "dulat"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "2:|l-ʔ-w/y| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "lˀw-I",
+      "note": "the same verb as /l-ʔ-y/w/ (II); KWU 63:1 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "lˀw-II",
+      "note": "the same verb as /l-ʔ-y/w/ (II); KWU 63:1 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "63:1",
+      "label": "√lʾw₂",
+      "page": "63",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 488, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "200:2",
+      "label": "l’y(/h)",
+      "page": "200",
+      "source": "halayqa"
+    }
+  ]
+}

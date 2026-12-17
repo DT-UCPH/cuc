@@ -1,0 +1,66 @@
+{
+  "homonym": "I",
+  "id": "ULR-02931",
+  "language": "ugaritic",
+  "lemma": "qym",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Assistent, Helfer",
+        "en": "assistant, helper",
+        "he": "עוזר, מסייע",
+        "ru": "помощник",
+        "uk": "помічник"
+      },
+      "id": "ULR-02931-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qym (I)",
+      "key": "qym (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3580",
+      "label": "qym (I)",
+      "page": "710",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "1:|ḳ-w-m|#7",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "qym",
+      "note": "'Assistent, Helfer' = DULAT qym (I) 'assistant', not qym (II) 'regular, stable'",
+      "sense": "ULR-02931-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "103:5",
+      "label": "qym",
+      "page": "103",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ULR-04587",
+  "language": "ugaritic",
+  "lemma": "ḫry",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, KWU, LUPT, CUC lexicon",
+      "gloss": {
+        "de": "Hurriter",
+        "en": "Hurrian",
+        "he": "חורי",
+        "ru": "хуррит",
+        "uk": "хурит"
+      },
+      "id": "ULR-04587-1",
+      "pos": "ethnonym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫry",
+      "key": "ḫry",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2125",
+      "label": "ḫry",
+      "page": "404",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫry",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "53:5",
+      "label": "ḫry",
+      "page": "53",
+      "source": "kwu"
+    }
+  ]
+}

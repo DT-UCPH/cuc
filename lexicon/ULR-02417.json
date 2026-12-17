@@ -1,0 +1,91 @@
+{
+  "id": "ULR-02417",
+  "language": "ugaritic",
+  "lemma": "mḥrṯt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Ackerland",
+        "en": "ploughed land",
+        "he": "שדה חרוש",
+        "ru": "пашня",
+        "uk": "рілля"
+      },
+      "id": "ULR-02417-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mḥrṯt",
+      "key": "mḥrṯt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2668",
+      "label": "mḥrṯt",
+      "page": "531–532",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mḥrṯt",
+      "key": "1:|ħ-r-θ|#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mḥrṯt-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mḥrṯt-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "71:1",
+      "label": "mḥrṯt₁",
+      "page": "71",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "71:2",
+      "label": "mḥrṯt₂",
+      "page": "71",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 537, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "163:3",
+      "label": "mḥrṯt / mḥršh",
+      "page": "163",
+      "source": "halayqa"
+    }
+  ]
+}

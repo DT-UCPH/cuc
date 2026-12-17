@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00198",
+  "language": "ugaritic",
+  "lemma": "/n-g-š/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "sich nähern",
+        "en": "to approach",
+        "he": "לגשת",
+        "ru": "подходить",
+        "uk": "підходити"
+      },
+      "id": "ULR-00198-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-g-š/",
+      "key": "/n-g-š/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3071",
+      "label": "/n-g-š/",
+      "page": "615",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-g-s1|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ngš",
+      "note": "the same verb as /n-g-š/; KWU 86:12 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "86:12",
+      "label": "√ngš",
+      "page": "86",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 623, the page of the DULAT article; 3 KTU lines in common with DULAT",
+      "key": "233:5",
+      "label": "t ngš/ś",
+      "page": "233",
+      "source": "halayqa"
+    }
+  ]
+}

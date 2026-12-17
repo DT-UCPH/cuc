@@ -1,0 +1,51 @@
+{
+  "homonym": "I",
+  "id": "ULR-h03r4q",
+  "language": "ugaritic",
+  "lemma": "šdy",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ;N; gloss: DULAT, KWU, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Landmann",
+        "en": "countryman",
+        "he": "כפרי",
+        "ru": "сельский житель",
+        "uk": "селянин"
+      },
+      "id": "ULR-h03r4q-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šdy (I)",
+      "key": "šdy (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4001",
+      "label": "šdy (I)",
+      "page": "799",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šdy (I)",
+      "key": "2:|s2-d-w|#3",
+      "source": "glos"
+    }
+  ]
+}

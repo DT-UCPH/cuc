@@ -1,0 +1,75 @@
+{
+  "homonym": "IV",
+  "id": "ULR-03987",
+  "language": "ugaritic",
+  "lemma": "šr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Nabel, Nabelschnur",
+        "en": "navel, umbilical cord",
+        "he": "טבור, חבל הטבור",
+        "ru": "пуп, пуповина",
+        "uk": "пуп, пуповина"
+      },
+      "id": "ULR-03987-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šr (IV)",
+      "key": "šr (IV)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4142",
+      "label": "šr (IV)",
+      "page": "829–830",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šr (IV)",
+      "key": "2:|s1-r-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šr-IV",
+      "note": "'Nabel(strang)' = DULAT šr (IV) 'navel'",
+      "sense": "ULR-03987-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "122:16",
+      "label": "šr₄",
+      "page": "122",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 842, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "332:2",
+      "label": "š(w)r",
+      "page": "332",
+      "source": "halayqa"
+    }
+  ]
+}

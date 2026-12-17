@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00468",
+  "language": "ugaritic",
+  "lemma": "/ʕ-m-m/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "verdunkelt sein",
+        "en": "to be dark, covered",
+        "he": "להתעמם",
+        "ru": "быть тёмным, покрытым",
+        "uk": "бути темним, покритим"
+      },
+      "id": "ULR-00468-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-m-m/",
+      "key": "/ʕ-m-m/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "941",
+      "label": "/ʕ-m-m/",
+      "page": "161",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ɣ-m-m|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "17:17",
+      "label": "√ʿmm",
+      "page": "17",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ULR-00285",
+  "language": "ugaritic",
+  "lemma": "/r-k(-k)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, CUC lexicon",
+      "gloss": {
+        "de": "nachgeben",
+        "en": "to relent, weaken",
+        "he": "לרכך",
+        "ru": "смягчаться, слабеть",
+        "uk": "пом'якшуватися, слабнути"
+      },
+      "id": "ULR-00285-1",
+      "pos": "verb",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-k(-k)/",
+      "key": "/r-k(-k)/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3646",
+      "label": "/r-k(-k)/",
+      "page": "728",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "107:1",
+      "label": "rk",
+      "page": "107",
+      "source": "kwu"
+    }
+  ]
+}

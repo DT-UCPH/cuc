@@ -1,0 +1,56 @@
+{
+  "homonym": "I",
+  "id": "ULR-01981",
+  "language": "ugaritic",
+  "lemma": "kṯy",
+  "pos": "gentilic",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "kassitisch, Kassit",
+        "en": "Kassite",
+        "he": "כשי",
+        "ru": "касситский, касит",
+        "uk": "каситський, касит"
+      },
+      "id": "ULR-01981-1",
+      "pos": "gentilic"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kṯy (I)",
+      "key": "kṯy (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2432",
+      "label": "kṯy (I)",
+      "page": "468–469",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "kṯy",
+      "note": "'kassitisch' = DULAT kṯy (I) 'Kassite'",
+      "sense": "ULR-01981-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "61:11",
+      "label": "kṯy",
+      "page": "61",
+      "source": "kwu"
+    }
+  ]
+}

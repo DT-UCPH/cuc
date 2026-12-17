@@ -1,0 +1,66 @@
+{
+  "homonym": "II",
+  "id": "ULR-01329",
+  "language": "ugaritic",
+  "lemma": "gdlt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Macht, Reichweite",
+        "en": "power, reach",
+        "he": "כוח, טווח",
+        "ru": "власть, размах",
+        "uk": "влада, розмах"
+      },
+      "id": "ULR-01329-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gdlt (II)",
+      "key": "gdlt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1523",
+      "label": "gdlt (II)",
+      "page": "291",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gdlt (II)",
+      "key": "1:|g-d-l|#5",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gdlt-II",
+      "note": "'Dicke, Größe, Stärke, Macht' = DULAT gdlt (II) 'power, reach'",
+      "sense": "ULR-01329-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "34:9",
+      "label": "gdlt₂",
+      "page": "34",
+      "source": "kwu"
+    }
+  ]
+}

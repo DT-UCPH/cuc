@@ -1,0 +1,40 @@
+{
+  "id": "ULR-01629",
+  "language": "ugaritic",
+  "lemma": "ỉnmm",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to ỉn, the negative existential, with enclitic -m",
+      "gloss": {
+        "de": "es gibt nicht",
+        "en": "there is not",
+        "he": "אין",
+        "ru": "нет, не существует",
+        "uk": "немає, не існує"
+      },
+      "id": "ULR-01629-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉnmm",
+      "key": "inmm",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "450",
+      "label": "ỉnmm",
+      "page": "77",
+      "source": "dulat"
+    }
+  ]
+}

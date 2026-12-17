@@ -1,0 +1,66 @@
+{
+  "homonym": "I",
+  "id": "ULR-01410",
+  "language": "ugaritic",
+  "lemma": "grn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Dreschplatz, Tenne",
+        "en": "threshing-floor",
+        "he": "גורן",
+        "ru": "гумно, ток",
+        "uk": "тік, гумно"
+      },
+      "id": "ULR-01410-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states grn (I)",
+      "key": "grn (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1615",
+      "label": "grn (I)",
+      "page": "305",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states grn (I)",
+      "key": "1:|g-r-n| (1)#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "grn",
+      "note": "'Dreschplatz, Tenne' = DULAT grn (I) 'threshing-floor'",
+      "sense": "ULR-01410-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "36:7",
+      "label": "grn",
+      "page": "36",
+      "source": "kwu"
+    }
+  ]
+}

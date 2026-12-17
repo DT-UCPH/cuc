@@ -1,0 +1,75 @@
+{
+  "homonym": "I",
+  "id": "ULR-01224",
+  "language": "ugaritic",
+  "lemma": "dg",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Fisch",
+        "en": "fish",
+        "he": "דג",
+        "ru": "рыба",
+        "uk": "риба"
+      },
+      "id": "ULR-01224-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dg (I)",
+      "key": "dg (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1370",
+      "label": "dg (I)",
+      "page": "264–265",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dg (I)",
+      "key": "1:|d-g|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dg",
+      "note": "'Fisch(e)' = DULAT dg (I) 'fish'",
+      "sense": "ULR-01224-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "29:11",
+      "label": "dg",
+      "page": "29",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 267, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "121:3",
+      "label": "dg",
+      "page": "121",
+      "source": "halayqa"
+    }
+  ]
+}

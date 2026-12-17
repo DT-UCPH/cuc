@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00510",
+  "language": "ugaritic",
+  "lemma": "/ḥ-r-k/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "rösten",
+        "en": "to roast",
+        "he": "לצלות",
+        "ru": "жарить",
+        "uk": "смажити"
+      },
+      "id": "ULR-00510-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-r-k/",
+      "key": "/ḥ-r-k/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1892",
+      "label": "/ḥ-r-k/",
+      "page": "363",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-r-k/",
+      "key": "1:|ħ-r-G| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥrk",
+      "note": "the LUPT root ḥrk is the root /ḥ-r-k/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "46:13",
+      "label": "√ḥrk",
+      "page": "46",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 368, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "162:1",
+      "label": "ḥrk",
+      "page": "162",
+      "source": "halayqa"
+    }
+  ]
+}

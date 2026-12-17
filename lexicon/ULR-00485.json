@@ -1,0 +1,40 @@
+{
+  "id": "ULR-00485",
+  "language": "ugaritic",
+  "lemma": "/ʕ-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "aufwachen, erregt sein",
+        "en": "to rouse, be agitated",
+        "he": "להתעורר",
+        "ru": "пробуждаться, волноваться",
+        "uk": "прокидатися, хвилюватися"
+      },
+      "id": "ULR-00485-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-r/",
+      "key": "/ʕ-r/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1012",
+      "label": "/ʕ-r/",
+      "page": "175",
+      "source": "dulat"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "homonym": "II",
+  "id": "ULR-02582",
+  "language": "ugaritic",
+  "lemma": "nrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "gepflügtes Land, Neubruch",
+        "en": "ploughed land, newly broken field",
+        "he": "אדמה חרושה, ניר",
+        "ru": "пашня, новь",
+        "uk": "рілля, новина"
+      },
+      "id": "ULR-02582-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nrt (II)",
+      "key": "nrt (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3172",
+      "label": "nrt (II)",
+      "page": "634",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nrt (II)",
+      "key": "2:|n-y-r|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "nrt-II",
+      "note": "'Neubruch, neues Ackerland' = DULAT nrt (II) 'ploughed land'",
+      "sense": "ULR-02582-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "90:6",
+      "label": "nrt₂",
+      "page": "90",
+      "source": "kwu"
+    }
+  ]
+}

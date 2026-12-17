@@ -1,0 +1,82 @@
+{
+  "homonym": "I",
+  "id": "ULR-00987",
+  "language": "ugaritic",
+  "lemma": "ảḫt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Schwester; Gefährtin, Geliebte",
+        "en": "sister; companion, lover",
+        "he": "אחות; רעיה, אהובה",
+        "ru": "сестра; подруга, возлюбленная",
+        "uk": "сестра; подруга, кохана"
+      },
+      "id": "ULR-00987-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảḫt (I)",
+      "key": "aḫt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "234",
+      "label": "ảḫt (I)",
+      "page": "39–40",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảḫt (I)",
+      "key": "1:|ʔ-x| (1)#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ảḫt",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "aḫt",
+      "note": "'Schwester' = DULAT ảḫt (I) 'sister'",
+      "sense": "ULR-00987-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "4:11",
+      "label": "aḫt",
+      "page": "4",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 41, the page of the DULAT article; 11 KTU lines in common with DULAT; same gloss",
+      "key": "42:1",
+      "label": "(a)ḫ/ḥt",
+      "page": "42",
+      "source": "halayqa"
+    }
+  ]
+}

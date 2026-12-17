@@ -1,0 +1,40 @@
+{
+  "id": "ULR-03420",
+  "language": "ugaritic",
+  "lemma": "ủlkn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT",
+      "gloss": {
+        "de": "ein Ahnenkönig",
+        "en": "an ancestral king",
+        "he": "מלך קדמון",
+        "ru": "царь-предок",
+        "uk": "цар-предок"
+      },
+      "id": "ULR-03420-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ủlkn",
+      "key": "ulkn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "304",
+      "label": "ủlkn",
+      "page": "54",
+      "source": "dulat"
+    }
+  ]
+}

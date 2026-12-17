@@ -1,0 +1,107 @@
+{
+  "homonym": "I",
+  "id": "ULR-01300",
+  "language": "ugaritic",
+  "lemma": "dʕt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Wissen, Information, Mitteilung",
+        "en": "knowledge, information, communiqué",
+        "he": "ידע, מידע, הודעה",
+        "ru": "знание, сведения, сообщение",
+        "uk": "знання, відомості, повідомлення"
+      },
+      "id": "ULR-01300-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Freundschaft; Bekanntschaft, Bekannter, Gefährte",
+        "en": "friendship; acquaintance, friend, companion",
+        "he": "ידידות; היכרות, מכר, רע",
+        "ru": "дружба; знакомство, знакомый, товарищ",
+        "uk": "дружба; знайомство, знайомий, товариш"
+      },
+      "id": "ULR-01300-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dʕt (I)",
+      "key": "dʕt (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1342",
+      "label": "dʕt (I)",
+      "page": "257–258",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dʕt (I)",
+      "key": "2:|w-d-ʕ|#6",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "dˁt-I",
+      "note": "'Wissen, Gelerntes' = the knowledge sense of DULAT dʕt (I)",
+      "sense": "ULR-01300-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "dˁt-II",
+      "note": "'Bekanntschaft = Bekannter' = the friendship/acquaintance sense of DULAT dʕt (I), not dʕt (II) 'sweat'",
+      "sense": "ULR-01300-2",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "28:10",
+      "label": "dʿt₁",
+      "page": "28",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "28:11",
+      "label": "dʿt₂",
+      "page": "28",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 259, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "360:2",
+      "label": "dʿt",
+      "page": "360",
+      "source": "halayqa"
+    }
+  ]
+}

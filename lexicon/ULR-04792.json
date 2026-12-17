@@ -1,0 +1,75 @@
+{
+  "id": "ULR-04792",
+  "language": "ugaritic",
+  "lemma": "ṯỉgt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Wiehern, Brüllen",
+        "en": "neighing, roaring",
+        "he": "שאגה",
+        "ru": "ржание, рёв",
+        "uk": "іржання, рев"
+      },
+      "id": "ULR-04792-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯỉgt",
+      "key": "ṯigt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4434",
+      "label": "ṯỉgt",
+      "page": "878",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯỉgt",
+      "key": "2:|θ-ʔ-g|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯigt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "131:5",
+      "label": "ṯigt",
+      "page": "131",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 891, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "342:5",
+      "label": "ṯ’gt / šʾgh",
+      "page": "342",
+      "source": "halayqa"
+    }
+  ]
+}

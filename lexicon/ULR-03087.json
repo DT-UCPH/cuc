@@ -1,0 +1,47 @@
+{
+  "id": "ULR-03087",
+  "language": "ugaritic",
+  "lemma": "shr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: meaning unknown; proposal by Hebrew cognate",
+      "gloss": {
+        "de": "rundes Gefäß",
+        "en": "round vessel",
+        "he": "כלי עגול",
+        "ru": "круглый сосуд",
+        "uk": "кругла посудина"
+      },
+      "id": "ULR-03087-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states shr",
+      "key": "shr",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3743",
+      "label": "shr",
+      "page": "744",
+      "source": "dulat"
+    }
+  ],
+  "uncertain": [
+    "pos"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "ULR-02475",
+  "language": "ugaritic",
+  "lemma": "mṯn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Wiederholung",
+        "en": "repetition, second",
+        "he": "משנה",
+        "ru": "повторение, второе",
+        "uk": "повторення, друге"
+      },
+      "id": "ULR-02475-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṯn",
+      "key": "mṯn",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2979",
+      "label": "mṯn",
+      "page": "597",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṯn",
+      "key": "2:|θ-n|#8",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mṯn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "83:8",
+      "label": "mṯn",
+      "page": "83",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 605, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "351:1",
+      "label": "mṯ/šn(h)",
+      "page": "351",
+      "source": "halayqa"
+    }
+  ]
+}

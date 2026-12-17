@@ -1,0 +1,50 @@
+{
+  "homonym": "I",
+  "id": "ULR-01604",
+  "language": "ugaritic",
+  "lemma": "ỉlš",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ilšu, der Pförtnergott und Götterbote",
+        "en": "Ilšu, the gatekeeper god and divine herald",
+        "he": "אִלשֻ, אל השוער ומבשר האלים",
+        "ru": "Илшу, бог-привратник и вестник богов",
+        "uk": "Ілшу, бог-воротар і вісник богів"
+      },
+      "id": "ULR-01604-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉlš (I)",
+      "key": "ilš (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "358",
+      "label": "ỉlš (I)",
+      "page": "62",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ilš",
+      "note": "'ˀIlšu' = DULAT ỉlš (I), the gatekeeper god; LUPT tags it GN but DULAT describes a divine herald",
+      "sense": "ULR-01604-1",
+      "source": "lupt"
+    }
+  ]
+}

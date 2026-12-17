@@ -1,0 +1,96 @@
+{
+  "homonym": "I",
+  "id": "ULR-04265",
+  "language": "ugaritic",
+  "lemma": "ʕšr",
+  "pos": "numeral",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "zehn",
+        "en": "ten",
+        "he": "עשר",
+        "ru": "десять",
+        "uk": "десять"
+      },
+      "id": "ULR-04265-1",
+      "pos": "numeral"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕšr (I)",
+      "key": "ʕšr (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1058",
+      "label": "ʕšr (I)",
+      "page": "185–186",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕšr (I)",
+      "key": "1:|ʕ-s2-r| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ʿšr",
+      "note": "num. 'ten' = DULAT ʕšr (I)",
+      "source": "huehnergard"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ˁšr-II",
+      "note": "zehn = ten.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "20:10",
+      "label": "ʿšr₁",
+      "page": "20",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "92:2",
+      "label": "ʿš/śr",
+      "page": "92",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 188, the page of the DULAT article; same gloss",
+      "key": "92:3",
+      "label": "š/śr",
+      "page": "92",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 188, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "92:4",
+      "label": "ʿš/śr",
+      "page": "92",
+      "source": "halayqa"
+    }
+  ]
+}

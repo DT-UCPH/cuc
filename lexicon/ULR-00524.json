@@ -1,0 +1,76 @@
+{
+  "id": "ULR-00524",
+  "language": "ugaritic",
+  "lemma": "/ḫ-b-t/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "rauben, plündern; bedrücken, schlecht behandeln",
+        "en": "to pillage, plunder; to oppress, ill-treat",
+        "he": "לבזוז, לשדוד; לדכא, להתעמר ב־",
+        "ru": "грабить, разграблять; угнетать, плохо обращаться с",
+        "uk": "грабувати, плюндрувати; гнобити, погано поводитися з"
+      },
+      "id": "ULR-00524-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "bedrückt, schlecht behandelt werden",
+        "en": "to be oppressed, ill-treated",
+        "he": "להיות מדוכא, לסבול יחס רע",
+        "ru": "быть угнетённым, подвергаться дурному обращению",
+        "uk": "бути пригнобленим, зазнавати поганого поводження"
+      },
+      "id": "ULR-00524-2",
+      "pos": "root",
+      "stem": "Gp"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-b-t/",
+      "key": "/ḫ-b-t/",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1979",
+      "label": "/ḫ-b-t/",
+      "page": "380",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-b-t/",
+      "key": "1:|x-b-t| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ḫbt",
+      "note": "'rauben, plündern; bedrücken, schlecht behandeln' is the verbal root /ḫ-b-t/, not the agent noun or divine name",
+      "sense": "ULR-00524-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "50:1",
+      "label": "√ḫbt",
+      "page": "50",
+      "source": "kwu"
+    }
+  ]
+}

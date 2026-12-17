@@ -1,0 +1,62 @@
+{
+  "homonym": "II",
+  "id": "ULR-04130",
+  "language": "ugaritic",
+  "lemma": "ʕl",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "oben; außerdem",
+        "en": "above; besides, in addition",
+        "he": "למעלה; מלבד זאת",
+        "ru": "сверху; кроме того",
+        "uk": "згори; крім того"
+      },
+      "id": "ULR-04130-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕl (II)",
+      "key": "ʕl (II)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "909",
+      "label": "ʕl (II)",
+      "page": "153",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕl (II)",
+      "key": "1:|ʕ-l-y|#9",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁl-II",
+      "note": "'oben' = DULAT ʕl (II) adv. 'above'",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "17:5",
+      "label": "ʿl₂",
+      "page": "17",
+      "source": "kwu"
+    }
+  ]
+}

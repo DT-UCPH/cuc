@@ -1,0 +1,59 @@
+{
+  "id": "ULR-02006",
+  "language": "ugaritic",
+  "lemma": "ldt",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to /y-l-d/: ULR-00337; gloss: DULAT, LUPT",
+      "gloss": {
+        "de": "gebären",
+        "en": "to give birth",
+        "he": "ללדת",
+        "ru": "рождать",
+        "uk": "народжувати"
+      },
+      "id": "ULR-02006-1",
+      "pos": "root"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ldt",
+      "key": "ldt",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2480",
+      "label": "ldt",
+      "page": "489",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ldt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "64:2",
+      "label": "ldt",
+      "page": "64",
+      "source": "kwu"
+    }
+  ],
+  "variants": [
+    "ULR-00337"
+  ]
+}

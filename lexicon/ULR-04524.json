@@ -1,0 +1,52 @@
+{
+  "id": "ULR-04524",
+  "language": "ugaritic",
+  "lemma": "ḫlủ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ringbrot",
+        "en": "ring-shaped bread",
+        "he": "חלה",
+        "ru": "кольцевой хлебец",
+        "uk": "кільцевий хлібець"
+      },
+      "id": "ULR-04524-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫlủ",
+      "key": "ḫlu",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2015",
+      "label": "ḫlủ",
+      "page": "384–385",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 389, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "170:1",
+      "label": "ḫ/ḥl’(u)/h",
+      "page": "170",
+      "source": "halayqa"
+    }
+  ]
+}

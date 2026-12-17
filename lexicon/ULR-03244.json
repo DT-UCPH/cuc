@@ -1,0 +1,66 @@
+{
+  "homonym": "I",
+  "id": "ULR-03244",
+  "language": "ugaritic",
+  "lemma": "tl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Hügel, Anhöhe",
+        "en": "hill, hillock, knoll",
+        "he": "תל, גבעה",
+        "ru": "холм, бугор, пригорок",
+        "uk": "пагорб, горб, пагорок"
+      },
+      "id": "ULR-03244-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tl (I)",
+      "key": "tl (I)",
+      "source": "cuc-lexicon"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4285",
+      "label": "tl (I)",
+      "page": "855",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "2:|t-l-l| (3)#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "tl-I",
+      "note": "'Hügel' = DULAT tl (I) 'hill, hillock, knoll'",
+      "sense": "ULR-03244-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "127:11",
+      "label": "tl",
+      "page": "127",
+      "source": "kwu"
+    }
+  ]
+}
