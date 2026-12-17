@@ -29,8 +29,7 @@ The preview reports issues by input file and row. Add
 `--out-dir "$NEW_DIRECTORY"` to write the converted files after a clean
 preview. Each batch writes to a new directory. If any input requires a
 decision, resolve the source records or import the unaffected tablets as
-a separate batch. The reviewed TSVs were removed in December 2026. Git keeps them
-up to commit `039e5370`.
+a separate batch. The TSVs held in Git remain the archive for the import.
 
 ```sh
 python -m agent.annotations lint --morphology \
@@ -44,58 +43,20 @@ the annotation and alternative IDs. Existing linguistic errors can therefore
 be tracked through the format conversion. Without a source export, lint
 checks the schema, unique IDs and formatting.
 
-An alternative can carry a `richter` link to an entry in Th. Richter's
-*Bibliographisches Glossar des Hurritischen* (label, key and page). It is
-meant for Hurrian words.
-
 Imported `MERGE WITH` pairs record the legacy reconstruction convention,
 which checks the combined TF surface. Newly entered ranges use the
 edited-reading rules. The import puts project-only remarks after the old
 `##` separator into a comment marked `internal`.
 
-## Comments
-
-Each alternative has a list of `comments`. A comment has its `content` (text and
-citations) and, when they are known, one `author` and the time it was `created`.
-`internal` marks a remark for the project that is not meant for users of the
-corpus. Reviewers add and remove whole comments. `CUC parser` is the author of a
-comment that a reviewer took over from the automatic parsing. Comments without
-an `author` date from before authors were recorded.
-
-The language of an analysis belongs in its `language` field, never in a comment.
-
-## Language and writing system
-
-Each alternative has its own `language` and `writingSystem`: the language it
-reads the word or range in, and the writing system it reads the signs in. One
-word can have an Ugaritic and a Hurrian analysis. Imports and edits record both
-fields on every alternative; a new analysis starts from the language TF gives
-the word. The other languages are `hurrian`,
-`akkadian`, `sumerian`, `hittite` and `egyptian`. The other writing systems are
-`alphabetic-short` (the short alphabet), `logosyllabic` and `hieroglyphic`. Both
-fields also accept `unassigned` and `non-linguistic`.
-
-The morphology rules are Ugaritic, so the linter applies them only to analyses
-with the language `ugaritic`. Numbers in figures keep their own check in any
-language.
+Each alternative has its own `language`, `writingSystem` and list of
+`comments`, so one word can have an Ugaritic and a Hurrian analysis. A comment
+can name its author. `internal` marks a comment that is not meant for users of
+the corpus. `schema-v2.json` lists the accepted values.
 
 ## Versions
 
-`schemaVersion` identifies the annotation format, now 2. Files of version 1 had
-one comment text per alternative and separate `reviewNotes`. Convert such files
-in place with
-
-```sh
-python -m agent.annotations upgrade annotations/*.json
-```
-
-The conversion also drops the sentence "No Ugaritic analysis (...)." with which
-the parser once recorded the language of a word. It moves a `language` and
-`writingSystem` of the annotation, as files of version 1 and early files of
-version 2 had them, to each of its alternatives; where neither has them, they
-are `ugaritic` and `alphabetic`.
-
-`tfVersion` and the
+`schemaVersion` identifies the annotation format. `python -m agent.annotations
+upgrade FILE` converts a file of an older version. `tfVersion` and the
 transcription fingerprint identify the text. Future schema updates need an
 explicit converter and an import fixture for the previous version. The current
 CLI reports unsupported versions before writing. Changes to corpus anchors

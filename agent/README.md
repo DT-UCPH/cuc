@@ -57,10 +57,6 @@ Pipeline stages are:
 6. Apply ordered linguistic heuristics with safeguards (`pipeline/tablet_parsing.py`): formula disambiguation, plural/suffix/feminine and weak-verb normalization, KTU1-specific pruning, controlled ambiguity expansion, onomastic/generic overrides, and schema formatting (first and last).
 7. Regenerate lint reports in `reports/`.
 
-The parser analyses every word as if it were Ugaritic, also words that TF labels Hurrian or Akkadian or leaves without a language. Each word in a table has its `language` and `writingSystem`. An analysis of a word that is not Ugaritic is only a proposal for the case that the label is wrong: the linter skips it, and CUC Reviewer shows it only once a reviewer changes the word to Ugaritic.
-
-`tablet_json.py` defines the tables and reads them and the annotation files. Between bootstrap and publication the stages work on tab-separated rows in a temporary directory; a run that fails publishes nothing. Until December 2026 the tables were TSV files, and the reviewed tablets were in `reviewed/`. Both are in the git history up to commit `039e5370`.
-
 Numbers written in figures (CUC ≥ 0.3.0 word `type=numeric`, e.g. `16`, `½`) are not Ugaritic words. The exporter takes their figures from the sign layer (their `g_cons` is empty), bootstrap gives them the one fixed row `id  16  16  (empty DULAT)  numeric  (empty gloss)`, and `run()` holds them out of stages 3–6 so no step reinterprets them or reads them as context; they return in place afterwards. They get no DULAT lexeme, no morphology and no language. The linter accepts exactly that row and rejects any other analysis of figures, or the `numeric` POS on a word (`numeric_tokens.py`).
 
 ## Reviewed Agreement Evaluation
