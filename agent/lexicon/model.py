@@ -80,7 +80,8 @@ def _question_marks(value, path=()):
             yield from _question_marks(item, (*path, index))
 
 
-def _schema_issues(name, document):
+def schema_issues(name, document):
+    """What a schema of this folder refuses in a document, as messages that name the place."""
     return [f"{error.message} ({'/'.join(map(str, error.absolute_path)) or 'document'})"
             for error in sorted(_validator(name).iter_errors(document), key=lambda error: list(error.absolute_path))]
 
@@ -185,7 +186,7 @@ def check_lexicon(directory: Path) -> list[dict]:
             report(path, f"Not JSON: {error}")
             continue
         schema = "unlinked-v1.json" if path.name == UNLINKED else "schema-v1.json"
-        problems = _schema_issues(schema, document)
+        problems = schema_issues(schema, document)
         if path.name != UNLINKED and not problems:
             if path.name != f"{document['id']}.json":
                 problems.append(f"The file name must be the lexeme id: {document['id']}.json")
