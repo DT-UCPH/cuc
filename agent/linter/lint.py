@@ -2852,7 +2852,7 @@ def lint_file(
                     line_id,
                     surface,
                     analysis,
-                    "Empty morphological parsing cell; use '?' for unresolved tokens",
+                    "The analysis is empty. Enter it, or mark the word as not identified",
                 )
             )
         if is_labeled_parsed_row and "," in (analysis or ""):
@@ -3188,42 +3188,7 @@ def lint_file(
                         continue
                     if unresolved_declared:
                         unresolved_declared_variant_indexes.add(vi)
-                        # Explicit unresolved placeholder variant.
-                        issues.append(
-                            Issue(
-                                "warning",
-                                str(path),
-                                i,
-                                line_id,
-                                surface,
-                                a_var,
-                                "Unresolved DULAT placeholder '?' should also use '?' in morphology (column 3)",
-                            )
-                        )
-                        if p_tokens and any(not is_unresolved_placeholder(x) for x in p_tokens):
-                            issues.append(
-                                Issue(
-                                    "warning",
-                                    str(path),
-                                    i,
-                                    line_id,
-                                    surface,
-                                    a_var,
-                                    "Unresolved DULAT placeholder '?' should use '?' or empty POS",
-                                )
-                            )
-                        if g_tokens and any(not is_unresolved_placeholder(x) for x in g_tokens):
-                            issues.append(
-                                Issue(
-                                    "warning",
-                                    str(path),
-                                    i,
-                                    line_id,
-                                    surface,
-                                    a_var,
-                                    "Unresolved DULAT placeholder '?' should use '?' or empty gloss",
-                                )
-                            )
+                        # A word that is not identified can still have a form, a part of speech or a gloss.
                         continue
                     missing_pos_markers = missing_required_verb_stem_markers(a_var, p_field)
                     if missing_pos_markers:

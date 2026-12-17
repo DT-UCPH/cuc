@@ -55,7 +55,10 @@ the corpus. `schema-v3.json` lists the accepted values.
 
 `lexemes` names the lexemes of the analysis in the corpus's own
 [lexicon](../../docs/lexicon.md). When a lexeme cannot be given, `unresolved`
-says why.
+says why: `unidentified` (a reviewer could not identify the word), `not-found`
+or `ambiguous`. Without `lexemes` nobody has checked the word yet.
+
+A field is empty when nothing is known. A lone `?` is refused.
 
 ## Versions
 

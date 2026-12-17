@@ -1,7 +1,8 @@
 """Convert annotation documents of earlier schema versions.
 
 In version 1 a comment was one text with credited parts. In versions 1 and 2 an analysis named
-entries of DULAT, GlOS and Richter; since version 3 it names lexemes of the corpus lexicon.
+entries of DULAT, GlOS and Richter; since version 3 it names lexemes of the corpus lexicon. A "?" in
+a field then said that nothing is known. Now the field is empty, and ``lexemes`` says why.
 """
 
 from __future__ import annotations
@@ -9,7 +10,7 @@ from __future__ import annotations
 from itertools import groupby
 import re
 
-from .lexemes import default_lexicon
+from .lexemes import default_lexicon, filled
 
 # The parser of TF 0.4.0 first wrote the language of a word here. It is in the word's own field.
 LANGUAGE_SENTENCE = re.compile(r"No Ugaritic analysis \((?:Hurrian|Akkadian|language unassigned)\)\.")
@@ -64,7 +65,8 @@ def upgrade_item(item: dict) -> dict:
     them on the annotation; schema 1 files had them there or nowhere, which meant Ugaritic, alphabetic."""
     from .validation import annotation_metadata
     shared = {key: item[key] for key in METADATA if key in item}
-    alternatives = [upgrade_lexemes(upgrade_comments(row)) for row in item["alternatives"]]
+    alternatives = [{**row, **{key: filled(row[key]) for key in ("analysis", "pos", "gloss")}}
+                    for row in (upgrade_lexemes(upgrade_comments(row)) for row in item["alternatives"])]
     # A Git merge can leave old alternatives in a current file, so each one is looked at.
     return {**{key: value for key, value in item.items() if key not in METADATA},
             "alternatives": [{**row, **annotation_metadata({**shared, **row})} for row in alternatives]}

@@ -10,7 +10,7 @@ from uuid import NAMESPACE_URL, UUID, uuid5
 from ..reviewed_schema import reviewed_record_error
 from .upgrade import LANGUAGE_SENTENCE
 from .comments import make_comments
-from .lexemes import default_lexicon, dulat_label, recorded_references
+from .lexemes import default_lexicon, dulat_label, filled, recorded_references
 from .source import TabletSource, normalized_surface, reviewed_surface
 from .validation import annotation_metadata, strict_json
 
@@ -41,7 +41,7 @@ def analysis(fields: dict, links: dict, comments: list[dict] | None = None) -> d
         or links.keys() - {"dulat", "glos", "richter"}
     ):
         raise ValueError("Invalid analysis fields or dictionary references")
-    record: dict = {key: fields[key] for key in ("analysis", "pos", "gloss")}
+    record: dict = {key: filled(fields[key]) for key in ("analysis", "pos", "gloss")}
     for source, link in links.items():
         if (
             not isinstance(link, dict)

@@ -56,6 +56,13 @@
         "pattern": "[\\x00-\\x1f\\x7f\\x85\\u2028\\u2029]"
       }
     },
+    "value": {
+      "description": "Empty when nothing is known. A question mark is not a value.",
+      "$ref": "#/$defs/field",
+      "not": {
+        "pattern": "^\\s*[?？]+\\s*$"
+      }
+    },
     "id": {
       "type": "string",
       "pattern": "^[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}$"
@@ -309,7 +316,7 @@
           "default": "alphabetic"
         },
         "analysis": {
-          "$ref": "#/$defs/field"
+          "$ref": "#/$defs/value"
         },
         "lexemes": {
           "description": "One item for each lexeme of the corpus lexicon that the analysis names, in order. Without this field nobody has looked yet.",
@@ -320,10 +327,10 @@
           }
         },
         "pos": {
-          "$ref": "#/$defs/field"
+          "$ref": "#/$defs/value"
         },
         "gloss": {
-          "$ref": "#/$defs/field"
+          "$ref": "#/$defs/value"
         },
         "comments": {
           "type": "array",

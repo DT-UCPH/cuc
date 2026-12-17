@@ -36,6 +36,11 @@ CATEGORIES = (
 STEM = re.compile(r"^\s*vb (\S+)")
 
 
+def filled(value: str) -> str:
+    """The value of a field. Older files and the parser's rows have "?" where nothing is known; that is no value."""
+    return "" if set(value.strip()) <= {"?", "？"} else value
+
+
 def categories(pos: str) -> set[str]:
     """The lexicon's categories that a part of speech of an analysis can stand for. Empty if it says nothing."""
     return next((found for pattern, found in CATEGORIES if pattern.search(pos)), set())
@@ -134,8 +139,6 @@ class Lexicon:
         label = label.strip()
         if not label and not references:
             return []
-        if set(label) == {"?"}:
-            return [{"unresolved": "unidentified", **({"references": references} if references else {})}]
         labels = label.split(SEPARATOR)
         if len(labels) == 1:
             return [self.item(label, pos, gloss, references)]
@@ -144,6 +147,8 @@ class Lexicon:
                 for index, (part, meaning) in enumerate(zip(labels, divided(pos, gloss, len(labels))))]
 
     def item(self, label: str, pos: str, gloss: str, references: dict) -> dict:
+        if label and not filled(label):
+            return {"unresolved": "unidentified", **({"references": references} if references else {})}
         found = self.choose(label, pos, gloss, references)
         kept = {key: dict(value) for key, value in references.items()}
         if len(found) != 1:
@@ -246,6 +251,22 @@ def recorded_references(items: list[dict]) -> dict:
         for source, reference in item.get("references", {}).items():
             found.setdefault(source, reference)
     return found
+
+
+def chosen_lexemes(items, links: dict, reviewer: str | None) -> list[dict]:
+    """The lexemes a reviewer chose in an editor. The link to the Hurrian glossary is edited beside them."""
+    if not isinstance(items, list) or any(not isinstance(item, dict) for item in items):
+        raise ValueError("Invalid lexemes. Reopen the analysis.")
+    result = []
+    for index, item in enumerate(items or [{"unresolved": "not-found"}] * ("richter" in links)):
+        references = {key: value for key, value in item.get("references", {}).items() if key != "richter"}
+        if not index and "richter" in links:
+            references["richter"] = links["richter"]
+        item = {key: value for key, value in item.items() if key != "references"}
+        if item == {"unresolved": "unidentified"} and reviewer:
+            item["by"] = reviewer
+        result.append(item | ({"references": references} if references else {}))
+    return result
 
 
 def edited_lexemes(before: list[dict], resolved: list[dict], same_entry: bool, same_meaning: bool) -> list[dict]:

@@ -10,7 +10,7 @@ from agent.annotations.editing import edit_word, editor_fields
 from agent.annotations.legacy import import_tablet
 from agent.annotations.lexeme_report import lexeme_report
 from agent.annotations.lexemes import Lexicon, categories, phrases
-from agent.annotations.linguistics import annotation_fields
+from agent.annotations.linguistics import annotation_fields, lint_morphology
 from agent.annotations.source import TabletSource
 from agent.annotations.upgrade import upgrade_document
 from agent.annotations.validation import format_document, outdated_lexemes, validate_document
@@ -122,6 +122,9 @@ def analysed(label, pos, gloss):
 def edited(item, **changes):
     alternative = item["alternatives"][0]
     form = {**editor_fields(alternative), **changes}
+    if "lexemes" not in changes:
+        # An editor of an earlier version names dictionary labels and no lexemes.
+        del form["lexemes"]
     return edit_word(SOURCE, 12, item, [form], [alternative["id"]], ALEX)["alternatives"][0]
 
 
@@ -177,7 +180,8 @@ def test_version_2_names_of_dictionary_entries_become_lexemes(fields, expected):
     assert alternative.get("lexemes") == expected
     assert not {"dulat", "glos", "richter"} & alternative.keys()
     shown = editor_fields(alternative)
-    assert (shown["dulat"], shown["glos"]) == tuple(fields.get(key, {"label": ""})["label"] for key in ("dulat", "glos"))
+    assert (shown["dulat"], shown["glos"]) == tuple(
+        fields.get(key, {"label": ""})["label"].strip("?") for key in ("dulat", "glos"))
     assert format_document(upgrade_document(document)) == format_document(document)
 
 
@@ -239,3 +243,74 @@ def test_a_missing_lexicon_is_named(tmp_path):
         Lexicon.load(tmp_path)
     (tmp_path / "ULR-3.json").write_text(json.dumps(lexeme("3", "w", "functor", "and", label="w")), encoding="utf-8")
     assert Lexicon.load(tmp_path).resolve("w") == [{"id": "ULR-3"}]
+
+
+def test_a_question_mark_becomes_an_empty_field_and_a_reason():
+    document = analysed("?", "?", "?")
+    alternative = document["annotations"][0]["alternatives"][0]
+    assert (alternative["pos"], alternative["gloss"]) == ("", "")
+    assert alternative["lexemes"] == [{"unresolved": "unidentified"}]
+    assert editor_fields(alternative)["dulat"] == ""
+    old = version_2(analysis="?", pos="?", gloss="? ", dulat={"label": "?"})
+    row = upgrade_document(old)["annotations"][0]["alternatives"][0]
+    assert (row["analysis"], row["pos"], row["gloss"], row["lexemes"]) == ("", "", "", [{"unresolved": "unidentified"}])
+    # An open question inside a field is a remark, not a placeholder.
+    assert upgrade_document(version_2(gloss="lord?"))["annotations"][0]["alternatives"][0]["gloss"] == "lord?"
+
+
+@pytest.mark.parametrize("field", ["analysis", "pos", "gloss"])
+def test_a_question_mark_is_not_a_value(field):
+    document = analysed("w", "conj.", "and")
+    document["annotations"][0]["alternatives"][0][field] = " ?"
+    problem, = validate_document(document, SOURCE)
+    assert problem["path"].endswith(field)
+
+
+def empty_analysis(document):
+    return [issue["severity"] for issue in lint_morphology(document) if "analysis is empty" in issue["message"]]
+
+
+def test_an_empty_analysis_needs_a_reason():
+    document = analysed("w", "conj.", "and")
+    item = document["annotations"][0]
+    row = item["alternatives"][0]
+    row["analysis"] = ""
+    assert empty_analysis(document) == ["error"]
+    del row["lexemes"]
+    assert empty_analysis(document) == ["error"]
+    row["lexemes"] = [{"unresolved": "unidentified"}]
+    assert empty_analysis(document) == []
+    # The linter's rows still mark such a word.
+    assert annotation_fields(item, row)[2:4] == ["?", "?"]
+    del row["lexemes"]
+    row["language"] = "hurrian"
+    assert empty_analysis(document) == []
+
+
+def test_an_editor_can_choose_the_lexeme_itself():
+    item = analysed("bʕl (II)", "DN m. sg.", "Baal")["annotations"][0]
+    assert editor_fields(item["alternatives"][0])["lexemes"] == [{"id": "ULR-2"}]
+    assert edited(item, lexemes=[{"id": "ULR-5", "sense": "ULR-5-2"}])["lexemes"] == [{"id": "ULR-5", "sense": "ULR-5-2"}]
+    assert edited(item, lexemes=[{"id": "ULR-3"}, {"id": "ULR-4"}])["lexemes"] == [{"id": "ULR-3"}, {"id": "ULR-4"}]
+    assert edited(item, lexemes=[{"unresolved": "unidentified"}])["lexemes"] == [{"unresolved": "unidentified", "by": "Alex"}]
+    assert "lexemes" not in edited(item, lexemes=[])
+    # Another gloss does not move a chosen lexeme.
+    assert edited(item, lexemes=[{"id": "ULR-2"}], pos="n. m.", gloss="lord")["lexemes"] == [{"id": "ULR-2"}]
+    with pytest.raises(ValueError, match="lexemes"):
+        edited(item, lexemes="ULR-2")
+
+
+def test_the_hurrian_link_goes_with_a_chosen_lexeme():
+    item = analysed("w", "conj.", "and")["annotations"][0]
+    richter = {"richter": RICHTER}
+    chosen = edited(item, lexemes=[{"id": "ULR-5"}], links=richter)
+    assert chosen["lexemes"] == [{"id": "ULR-5", "references": richter}]
+    item["alternatives"][0] = {**chosen, "id": item["alternatives"][0]["id"]}
+    assert editor_fields(item["alternatives"][0])["links"] == richter
+    assert edited(item, lexemes=[{"id": "ULR-5"}], links={})["lexemes"] == [{"id": "ULR-5"}]
+    assert edited(item, lexemes=[], links=richter)["lexemes"] == [{"unresolved": "not-found", "references": richter}]
+
+
+def test_the_report_counts_what_is_not_checked_on_each_tablet():
+    document = analysed("", "", "")
+    assert "| KTU 1.1 | 1 | 0 | 0 |" in lexeme_report([document], LEXICON)

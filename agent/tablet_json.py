@@ -16,7 +16,7 @@ import json
 from pathlib import Path
 import re
 
-from annotations.lexemes import Lexicon
+from annotations.lexemes import Lexicon, filled
 from annotations.linguistics import HEADER as ANNOTATION_HEADER, annotation_fields, row_text
 from numeric_tokens import is_numeric_surface
 
@@ -59,6 +59,8 @@ def build_table(rows: Iterable[str], tablet: str, version: str, languages: dict[
         alternative: dict = dict(zip(FIELDS, fields[2:]))
         if lexicon is not None and words[-1].get("language", "ugaritic") == "ugaritic":
             alternative |= parser_lexemes(alternative, lexicon)
+        # In the tables an empty field says that the parser knows nothing. The comment is text of its own.
+        alternative |= {key: filled(alternative[key]) for key in FIELDS if key != "comment"}
         words[-1]["alternatives"].append(alternative)
     return {"schemaVersion": 1, "tablet": tablet, "tfVersion": version, "lines": lines}
 
@@ -127,6 +129,15 @@ def require_source_words(table: dict, source: str) -> None:
         raise ValueError(f"{table['tablet']}: the table's word {position + 1} is {have}, but TF has {want}.")
 
 
+def row_values(alternative: dict) -> list[str]:
+    """The fields as the steps and the linter read them, with "?" for an analysis the parser has not found.
+    An empty analysis beside a DULAT label and without a reason stays empty: that is an error."""
+    values = [alternative[key] for key in FIELDS]
+    if not values[0] and (not values[1] or any("unresolved" in item for item in alternative.get("lexemes", []))):
+        values[:4] = [value or "?" for value in values[:4]]
+    return values
+
+
 def is_checked(language: str, surface: str) -> bool:
     """Ugaritic rules hold for words marked Ugaritic. Figures have their own rule in any language."""
     return language == "ugaritic" or is_numeric_surface(surface)
@@ -147,7 +158,7 @@ def _document_rows(document: dict) -> Iterator[tuple[str, bool]]:
             yield "# " + line["line"], True
             for word in line["words"]:
                 for alternative in word["alternatives"]:
-                    yield (row_text([str(word["tokenId"]), word["surface"], *(alternative[key] for key in FIELDS)]),
+                    yield (row_text([str(word["tokenId"]), word["surface"], *row_values(alternative)]),
                            is_checked(word.get("language", "ugaritic"), word["surface"]))
 
 

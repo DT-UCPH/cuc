@@ -6,7 +6,7 @@ from pathlib import Path
 import pytest
 
 from annotations.lexemes import Lexicon
-from tablet_json import build_table, format_table, labelled_rows, table_lines, tablet_files, write_table
+from tablet_json import _document_rows, build_table, format_table, labelled_rows, table_lines, tablet_files, write_table
 
 ROWS = [
     "id\tsurface form\tmorphological parsing\tDULAT\tPOS\tgloss\tcomments",
@@ -150,3 +150,17 @@ def test_tablet_files_takes_files_and_directories(tmp_path):
     assert tablet_files([tmp_path / "KTU 1.2.json"]) == [tmp_path / "KTU 1.2.json"]
     with pytest.raises(FileNotFoundError):
         tablet_files([Path(tmp_path / "missing")])
+
+
+def test_a_table_leaves_a_field_empty_where_the_parser_knows_nothing():
+    rows = [*ROWS, "13\tx\t?\t?\t?\t?\t", "14\ty\t?\t?\tn. m.\t?\t"]
+    table = build_table(rows, "KTU 1.53", "0.4.0", LANGUAGES, Lexicon([]))
+    words = {word["tokenId"]: word["alternatives"] for line in table["lines"] for word in line["words"]}
+    assert words[11] == [{"analysis": "", "dulat": "", "pos": "", "gloss": "", "comment": "DULAT: NOT FOUND"}]
+    assert words[13] == [{"analysis": "", "dulat": "", "pos": "", "gloss": "", "comment": "",
+                          "lexemes": [{"unresolved": "not-found"}]}]
+    # A part of speech that a step recognised is kept.
+    assert words[14][0]["pos"] == "n. m."
+    # The steps and the linter read the rows they always did.
+    assert [line for line in (row for row, _ in _document_rows(table)) if line.startswith(("11\t", "13\t", "14\t"))] == [
+        ROWS[4], rows[-2], rows[-1]]

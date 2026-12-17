@@ -57,8 +57,8 @@ def test_tables_record_the_language_of_every_word_and_analyse_all_alike():
             assert word['writingSystem'] == 'alphabetic', (tablet, token)
             alternatives = [json.dumps(item) for item in word['alternatives']]
             assert alternatives and len(set(alternatives)) == len(alternatives), (tablet, token)
-            assert all(item['analysis'] for item in word['alternatives']), (tablet, token)
-            if api.F.type.v(token) != 'numeric' and any(item['analysis'] != '?' for item in word['alternatives']):
+            assert not any(value == '?' for item in word['alternatives'] for value in item.values()), (tablet, token)
+            if api.F.type.v(token) != 'numeric' and any(item['analysis'] for item in word['alternatives']):
                 analysed[word['language']] += 1
     # A loss of analyses must be noticed. After a regeneration that changes them, check the diff and update these.
     assert analysed == ANALYSED_WORDS

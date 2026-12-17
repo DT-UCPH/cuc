@@ -1,3 +1,13 @@
+## 2026-12-17
+
+- A field is empty when nothing is known; `?` is no longer a value in
+  `annotations/` and `auto_parsing/0.4.0`. `lexemes` says why a word has no
+  lexeme: `unidentified`, `not-found` or `ambiguous`. The annotations were
+  converted with `python -m agent.annotations upgrade` and the tables were
+  regenerated; nothing else in them changed. The linter's rows still show `?`.
+- An editor can save the lexemes that a reviewer chose, without DULAT labels.
+- `python -m agent.annotations lexemes` lists what is left on each tablet.
+
 ## 2026-12-16
 
 - Annotation files have schema version 3. Each alternative names lexemes of

@@ -18,7 +18,9 @@ def lexeme_report(documents: list[dict], lexicon: Lexicon) -> str:
     counts: Counter = Counter()
     unresolved: dict = defaultdict(list)
     differing: dict = defaultdict(list)
+    tablets = []
     for document in documents:
+        before = counts.copy()
         for annotation in document["annotations"]:
             place = annotation["target"]["start"]["line"]
             for row in annotation["alternatives"]:
@@ -37,10 +39,14 @@ def lexeme_report(documents: list[dict], lexicon: Lexicon) -> str:
                         if categories(pos) and lexeme.get("pos") not in categories(pos):
                             differing[item["id"], pos, gloss].append(place)
 
+        tablets.append((document["tablet"], *(counts[name] - before[name] for name in ("not checked", "not-found", "ambiguous"))))
+
     lines = ["# Lexemes of the analyses", "", "| | number |", "|---|---|"]
     lines += [f"| {name} | {counts[name]:,} |" for name in (
         "analyses", "linked", "with a sense", "several senses, none chosen", "not-found", "ambiguous", "unidentified",
         "not checked")]
+    lines += ["", "## What is left on each tablet", "", "| | not checked | not found | ambiguous |", "|---|---|---|---|"]
+    lines += [f"| {name} | " + " | ".join(map(str, left)) + " |" for name, *left in tablets if any(left)]
     lines += ["", "## Labels that lead to no lexeme, or to several", ""]
     for (reason, label, pos, gloss), places in sorted(unresolved.items()):
         lines.append(f"- `{label}`, {pos}, “{gloss}” ({reason}): {', '.join(dict.fromkeys(places))}")
