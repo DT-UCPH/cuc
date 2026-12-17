@@ -176,7 +176,7 @@ def _halayqa(entry: dict, text: str) -> dict:
 def read_articles(source: str, index: Path, text: Path) -> list[Article]:
     """The articles of a dictionary.
 
-    ``index`` is the reviewer app's index of the scan: headword, page and heading line by entry key.
+    ``index`` gives the headword, page and heading line by entry key.
     ``text`` is the text of the same scan: ``pdftotext -enc UTF-8 scan.pdf``.
     """
     entries = json.loads(Path(index).read_text(encoding="utf-8"))
@@ -189,7 +189,7 @@ def read_articles(source: str, index: Path, text: Path) -> list[Article]:
 
 
 def read_dulat_entries(cache: Path) -> dict[str, Dulat]:
-    """Pages, citations, forms and glosses of DULAT's articles, by entry id, from UgaritLab's article cache."""
+    """Pages, citations, forms and glosses of DULAT's articles, by entry id."""
     cited, forms, glosses = defaultdict(set), defaultdict(list), defaultdict(list)
     with sqlite3.connect(f"{Path(cache).resolve().as_uri()}?mode=ro", uri=True) as connection:
         for key, citation in connection.execute("SELECT entry_id, citation FROM attestations"):
