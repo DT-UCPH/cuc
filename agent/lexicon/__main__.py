@@ -44,7 +44,7 @@ def main(argv=None) -> int:
     load.add_argument("registry", type=Path, help="the registry's data/lexeme_registry directory")
     load.add_argument("--out-dir", type=Path, required=True, help="a directory that does not exist yet")
     load.add_argument("--report", type=Path, help="write the list of decisions to review here")
-    load.add_argument("--dulat-cache", type=Path, help="DULAT's article cache (SQLite) from the UgaritLab library")
+    load.add_argument("--dulat-cache", type=Path, help="DULAT's articles (SQLite)")
     load.add_argument("--lupt-glossary", type=Path, help="LUPT's glossary (TEI XML); needed with --eupt-philology")
     load.add_argument("--eupt-philology", type=Path, help="a directory of EUPT's *_philology.html pages")
     load.add_argument("--decisions", type=Path,
