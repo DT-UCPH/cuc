@@ -4,8 +4,8 @@ DULAT gives a part of speech for each article, or points to another article
 ("see ảpq"). EUPT analyses each word of the poetic texts and names its LUPT
 lemma, so the forms EUPT gives a LUPT entry tell its part of speech.
 
-The readers take the local copies the UgaritLab library keeps: DULAT's article
-cache (SQLite), LUPT's glossary (TEI) and EUPT's philology pages (HTML). Only
+The readers take DULAT's articles (SQLite), LUPT's glossary (TEI) and EUPT's
+philology pages (HTML). Only
 the part of speech and the reference are used; no article text is kept.
 """
 
