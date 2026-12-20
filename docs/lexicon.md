@@ -38,10 +38,14 @@ treat it.
   wording, not quotations from a dictionary.
 - `sources` names the dictionary entries for the lexeme, with the page where it
   is known. An entry can lead to several lexemes.
-- Each language has its own dictionaries. Ugaritic lexemes cite DULAT, GlOS and
-  others; Hurrian lexemes cite Th. Richter, *Bibliographisches Glossar des
-  Hurritischen* (2012), pp. 512–544. A loanword is a lexeme of the language that
-  uses it, and it cites the dictionaries of both.
+- Each language has its own dictionaries. Ugaritic lexemes cite DULAT, GlOS,
+  LUPT, Huehnergard's glossary, KWU, Halayqa and DNWSI; Hurrian lexemes cite
+  Th. Richter, *Bibliographisches Glossar des Hurritischen* (2012), pp. 512–544.
+  A loanword is a lexeme of the language that uses it, and it cites the
+  dictionaries of both.
+- The `label` of a link is the headword as the dictionary prints it. Where the
+  OCR of a scanned dictionary misread it, a reviewer may correct the label; the
+  `key` and `page` still point to the same place in the scan.
 - `decided` says how far to trust a sense or a link: `auto` was decided by a
   program, `reviewed` by a person, and `review` has to be looked at again.
 - `uncertain` names the fields that are a guess, for example `gloss`.

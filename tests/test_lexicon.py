@@ -155,6 +155,14 @@ def test_an_id_is_given_by_one_file_only_and_format_rewrites_each_file_in_place(
     ]
 
 
+def test_every_dictionary_of_the_reviewer_can_be_cited(tmp_path):
+    cited = lexeme(sources=[{"source": source, "key": "634:1", "label": "mlk₃", "page": "634", "decided": "reviewed"}
+                            for source in ("dnwsi", "kwu", "halayqa")])
+    write(tmp_path, cited, unlinked={"entries": [
+        {"source": "dnwsi", "key": "1:1", "label": "ʾb₁", "page": "1", "decision": "no-lexeme", "by": "link-books"}]})
+    assert messages(tmp_path) == []
+
+
 def test_the_schema_is_checked(tmp_path):
     write(tmp_path, lexeme(pos="DN", senses=[{"id": "ULR-01163-1", "gloss": {"en": ""}}]))
     assert len(messages(tmp_path)) == 3  # the category, the empty gloss, and the sense says nothing of who decided it
