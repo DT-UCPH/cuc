@@ -41,13 +41,13 @@ SOURCES = {
     "GLOS": "glos",
     "LUPT": "lupt",
     "HUEH": "huehnergard",
-    "CUC_LEX": "cuc-lexicon",
     "RICHTER": "richter",
 }
-# Glossaries that may suggest an annotation but are not authorities: the lexicon does not link to them.
-HINTS = {"WIKT", "UA"}
+# Glossaries that may suggest an annotation but are not authorities: the lexicon does not link to them. CUC_LEX is
+# the list of labels the parser tags with; it is made from DULAT and adds nothing to it.
+HINTS = {"WIKT", "UA", "CUC_LEX"}
 # Links that describe the registry's lexeme as a whole: they belong to every part of a split.
-WHOLE_ENTRY = {"dulat", "cuc-lexicon"}
+WHOLE_ENTRY = {"dulat"}
 # The registry's coarse parts of speech, as (category, part of speech of the sense).
 COARSE = {
     "N": ("noun", "noun"),
@@ -553,8 +553,8 @@ def import_registry(directory: Path, dulat: dict | None = None, eupt: dict | Non
         "",
         f"{lexeme_count} lexemes, {len(documents) - lexeme_count} redirects of merged lexemes, "
         f"{len(unlinked)} entries that link to no lexeme. {len(waiting)} lexemes have no category yet; "
-        f"{glossless} senses have no gloss yet. {hints} links of Wiktionary and the Ukrainian glossary "
-        "left out: they are hints for annotation, not sources.",
+        f"{glossless} senses have no gloss yet. {hints} links of Wiktionary, the Ukrainian glossary "
+        "and the parser's tagging list left out: they are hints for annotation, not sources.",
         "",
         f"## Lexemes no dictionary names ({len(sourceless)})",
         "",

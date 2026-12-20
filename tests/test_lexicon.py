@@ -341,10 +341,11 @@ def test_a_name_and_a_common_noun_become_two_lexemes_linked_to_the_same_dulat_en
     def links(document):
         return [(link["source"], link["key"], link.get("sense"), link["decided"]) for link in document["sources"]]
 
-    assert links(noun) == [("dulat", "1126", None, "auto"), ("cuc-lexicon", "bʕl (II)", None, "auto"),
-                           ("glos", "1:|b-ʕ-l| (2)#3", None, "auto"), ("huehnergard", "bʿl", None, "review")]
-    assert links(name) == [("dulat", "1126", None, "auto"), ("cuc-lexicon", "bʕl (II)", None, "auto"),
-                           ("glos", "1:|b-ʕ-l| (2)#3", None, "auto"), ("lupt", "bˁl-IV", name["id"] + "-1", "reviewed")]
+    # The parser's tagging list is made from DULAT and adds nothing: the lexicon does not link to it.
+    assert links(noun) == [("dulat", "1126", None, "auto"), ("glos", "1:|b-ʕ-l| (2)#3", None, "auto"),
+                           ("huehnergard", "bʿl", None, "review")]
+    assert links(name) == [("dulat", "1126", None, "auto"), ("glos", "1:|b-ʕ-l| (2)#3", None, "auto"),
+                           ("lupt", "bˁl-IV", name["id"] + "-1", "reviewed")]
     assert f"ULR-01163 bʕl (II): proper_name → {name['id']}" in report
     assert "ULR-01163: the reviewed huehnergard link bʿl stays with the noun, marked for review" in report
 
@@ -388,7 +389,7 @@ def test_wiktionary_and_the_ukrainian_glossary_are_hints_not_linked_sources(regi
     assert sources.isdisjoint({"wiktionary", "ukrainian"})
     assert all(entry["source"] not in ("wiktionary", "ukrainian")
                for entry in documents["unlinked-entries.json"]["entries"])
-    assert "2 links of Wiktionary and the Ukrainian glossary left out" in report
+    assert "3 links of Wiktionary, the Ukrainian glossary and the parser's tagging list left out" in report
 
 
 def test_a_preliminary_merge_applies_even_where_the_registry_gives_a_category(registry):
