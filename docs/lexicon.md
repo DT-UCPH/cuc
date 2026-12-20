@@ -1,8 +1,9 @@
 # The CUC lexicon
 
-`lexicon/` is the corpus's own lexicon of Ugaritic. Each file describes one
-lexeme: its spelling, its part of speech, its meanings, and where the
-dictionaries treat it.
+`lexicon/` is the corpus's own lexicon: the Ugaritic words, and the Hurrian
+words of the alphabetic texts. Each file describes one lexeme: its language,
+its spelling, its part of speech, its meanings, and where the dictionaries
+treat it.
 
 ```json
 {
@@ -37,6 +38,10 @@ dictionaries treat it.
   wording, not quotations from a dictionary.
 - `sources` names the dictionary entries for the lexeme, with the page where it
   is known. An entry can lead to several lexemes.
+- Each language has its own dictionaries. Ugaritic lexemes cite DULAT, GlOS and
+  others; Hurrian lexemes cite Th. Richter, *Bibliographisches Glossar des
+  Hurritischen* (2012), pp. 512–544. A loanword is a lexeme of the language that
+  uses it, and it cites the dictionaries of both.
 - `decided` says how far to trust a sense or a link: `auto` was decided by a
   program, `reviewed` by a person, and `review` has to be looked at again.
 - `uncertain` names the fields that are a guess, for example `gloss`.
@@ -48,7 +53,9 @@ dictionaries treat it.
 - An id is never used again. When two lexemes turn out to be one, the file of
   one of them stays and points to the other: `"mergedInto": "ULR-01009"`.
 - Dictionary entries that belong to no lexeme are listed in
-  `lexicon/unlinked-entries.json`.
+  `lexicon/unlinked-entries.json`, with the reason.
+- `python -m agent.lexicon add-words WORDS.json --by NAME` adds the words of a
+  dictionary that the lexicon does not have yet, or links them to lexemes it has.
 
 `agent/lexicon/schema-v1.json` describes every field. Check the files after a
 change:

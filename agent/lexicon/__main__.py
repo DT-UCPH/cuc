@@ -8,6 +8,7 @@ from pathlib import Path
 import sys
 import tempfile
 
+from .additions import add_words
 from .books import BOOKS, link_articles, read_articles, read_dulat_entries, report as books_report
 from .evidence import read_dulat, read_eupt
 from .model import UNLINKED, check_lexicon, format_lexeme, load_json, read_lexicon
@@ -48,6 +49,24 @@ def link_books(arguments) -> int:
     return print_issues(check_lexicon(arguments.directory))
 
 
+def add_list(arguments) -> int:
+    issues = check_lexicon(arguments.directory)
+    if issues:
+        return print_issues(issues)
+    documents = read_lexicon(arguments.directory)
+    before = {identifier: format_lexeme(document) for identifier, document in documents.items()}
+    path = arguments.directory / UNLINKED
+    unlinked = load_json(path.read_text(encoding="utf-8")) if path.is_file() else {}
+    made = add_words(documents, unlinked, load_json(arguments.words.read_text(encoding="utf-8")), arguments.by)
+    for identifier, document in documents.items():
+        text = format_lexeme(document)
+        if text != before.get(identifier):
+            (arguments.directory / f"{identifier}.json").write_bytes(text.encode("utf-8"))
+    path.write_bytes(format_lexeme(unlinked).encode("utf-8"))
+    print(f"{len(made)} new lexemes")
+    return print_issues(check_lexicon(arguments.directory))
+
+
 def print_issues(issues) -> int:
     for issue in issues:
         print(f"{issue['file']}: {issue['message']}")
@@ -77,6 +96,10 @@ def main(argv=None) -> int:
         books.add_argument(f"--{source}", type=Path, nargs=2, metavar=("INDEX", "TEXT"),
                            help="an index of the dictionary's articles, and its text")
     books.add_argument("--report", type=Path, help="write the counts and what a person has to look at here")
+    add = commands.add_parser("add-words", help="add the words of another dictionary from a list (additions.py describes it)")
+    add.add_argument("words", type=Path, help="the list (JSON)")
+    add.add_argument("directory", type=Path, nargs="?", default=DEFAULT)
+    add.add_argument("--by", required=True, help="who or what wrote the list")
     arguments = parser.parse_args(argv)
 
     if arguments.command == "check":
@@ -89,6 +112,8 @@ def main(argv=None) -> int:
                 continue  # check_lexicon reports it
             path.write_bytes(data)
         return print_issues(check_lexicon(arguments.directory))
+    if arguments.command == "add-words":
+        return add_list(arguments)
     if arguments.command == "link-books":
         return link_books(arguments)
     if bool(arguments.lupt_glossary) != bool(arguments.eupt_philology):

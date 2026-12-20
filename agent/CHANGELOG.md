@@ -1,3 +1,14 @@
+## 2026-12-20
+
+- The lexicon has the Hurrian words of the alphabetic texts: 192 lexemes from
+  Th. Richter's glossary (pp. 512–544), each linked to its article and page. Its
+  articles on Ugaritic words and loanwords are linked to 137 Ugaritic lexemes,
+  2 of them new. 16 articles that name no word, such as misreadings, are listed
+  in `lexicon/unlinked-entries.json`. The glosses are preliminary (`decided:
+  auto`); 38 words are unexplained in the glossary.
+- `python -m agent.lexicon add-words` adds the words of a dictionary to the
+  lexicon.
+
 ## 2026-12-17
 
 - A field is empty when nothing is known; `?` is no longer a value in
