@@ -306,3 +306,23 @@ def test_the_command_links_a_lexicon_in_place_and_writes_a_report(tmp_path):
     assert [(link["key"], link["decided"]) for link in document["sources"] if link["source"] == "kwu"] == [
         ("1:1", "auto"), ("1:2", "review")]
     assert "| kwu | 1 | 1 | 0 | 0 |" in (tmp_path / "r.md").read_text(encoding="utf-8")
+
+
+def test_only_ugaritic_lexemes_take_an_article_of_these_ugaritic_dictionaries(tmp_path):
+    articles = book(tmp_path, "kwu", [entry("1:1", "sp"), entry("1:2", "td")], ["1\nsp\n\nSchale\n\ntd\n\nunklar"])
+    documents = lexicon(lexeme("ULR-00001", "sp", dulat="1"), lexeme("ULR-00002", "sp", "verb", language="hurrian"),
+                        lexeme("ULR-00003", "td", "verb"), lexeme("ULR-00004", "td", "verb", language="hurrian"))
+    result = link_articles(documents, {}, articles, dulat(_1={}))
+    assert linked(documents) == {("ULR-00001", "1:1"): "review", ("ULR-00003", "1:2"): "review"}
+    assert result.unlinked == []
+
+
+def test_links_made_again_take_the_place_of_the_earlier_ones(tmp_path):
+    articles = book(tmp_path, "kwu", [entry("1:1", "mšmʿt")], ["1\nmšmʿt\n\nx"])
+    earlier = {"source": "kwu", "key": "1:1", "label": "mšmʿt", "page": "1", "decided": "auto", "by": "link-books",
+               "evidence": "the only lexeme spelled so"}
+    later = {"source": "richter", "key": "512-1", "decided": "auto"}
+    documents = lexicon(lexeme("ULR-00001", "mšmʕt", dulat="1"))
+    documents["ULR-00001"]["sources"] += [earlier, later]
+    link_articles(documents, {}, articles, dulat(_1={}))
+    assert [link["source"] for link in documents["ULR-00001"]["sources"]] == ["dulat", "kwu", "richter"]

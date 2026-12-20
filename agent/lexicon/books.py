@@ -495,20 +495,27 @@ def link_articles(documents: dict[str, dict], unlinked: dict, articles: list[Art
     def ours(item: dict) -> bool:
         return item["source"] in sources and item.get("by") == PROGRAM
 
-    result.unlinked = [entry for entry in unlinked.get("entries", []) if not ours(entry)]
+    entries = unlinked.get("entries", [])
+    result.unlinked = [entry for entry in entries if not ours(entry)]
+    unlinked_place = next((index for index, entry in enumerate(entries) if ours(entry)), len(result.unlinked))
+    unlinked_made = []
     decided = {(entry["source"], entry["key"]) for entry in result.unlinked}
     absent = set()
+    # Links made again take the place of the earlier ones, so that a new run reorders nothing.
+    places, made = {}, defaultdict(list)
     for identifier, document in documents.items():
         if "mergedInto" in document:
             continue
+        places[identifier] = next((index for index, link in enumerate(document["sources"]) if ours(link)), None)
         document["sources"] = [link for link in document["sources"] if not ours(link)]
         decided |= {(link["source"], link["key"]) for link in document["sources"]}
         absent |= {(check["source"], identifier) for check in document.get("checked", [])}
 
     merges: Counter = Counter()
     for source in result.counts:
+        # Both books are dictionaries of Ugaritic: a word of another language that is spelled alike is no candidate.
         matcher = _Matcher({identifier: document for identifier, document in documents.items()
-                            if (source, identifier) not in absent}, dulat)
+                            if (source, identifier) not in absent and document.get("language") == "ugaritic"}, dulat)
         book = [article for article in articles if article.source == source]
         matcher.learn_pages(book)
         decisions = [(article, *matcher.decide(article)) for article in book if (source, article.key) not in decided]
@@ -530,10 +537,10 @@ def link_articles(documents: dict[str, dict], unlinked: dict, articles: list[Art
                 if found:
                     names = sorted({identifier for candidate in found for identifier in candidate.lexemes})
                     entry["note"] = f"fits {', '.join(names)} equally well"
-                result.unlinked.append(entry)
+                unlinked_made.append(entry)
                 continue
             for identifier in found.lexemes:
-                documents[identifier]["sources"].append(
+                made[identifier].append(
                     {**about, "decided": outcome, "by": PROGRAM, "evidence": "; ".join(found.evidence)})
             if outcome == "review":
                 result.review.append(f"{source} {article.key} {article.label} → " + ", ".join(
@@ -543,6 +550,11 @@ def link_articles(documents: dict[str, dict], unlinked: dict, articles: list[Art
                 if not merges[identifier, found.lexemes[0]]:
                     result.merge_candidates.append((identifier, found.lexemes[0], f"{source} {article.key}"))
                 merges[identifier, found.lexemes[0]] += 1
+    result.unlinked[unlinked_place:unlinked_place] = unlinked_made
+    for identifier, links in made.items():
+        sources = documents[identifier]["sources"]
+        place = len(sources) if places.get(identifier) is None else places[identifier]
+        sources[place:place] = links
     return result
 
 
