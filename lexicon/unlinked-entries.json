@@ -426,8 +426,17 @@
     {
       "by": "link-books",
       "decision": "undecidable",
+      "key": "39:14",
+      "label": "-h₁",
+      "note": "fits ULR-00026, ULR-00027, ULR-01438 equally well",
+      "page": "39",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decision": "undecidable",
       "key": "41:7",
-      "label": "hm₁",
+      "label": "-hm₁",
       "note": "fits ULR-00028, ULR-01461, ULR-01462 equally well",
       "page": "41",
       "source": "kwu"
@@ -436,8 +445,17 @@
       "by": "link-books",
       "decision": "undecidable",
       "key": "41:8",
-      "label": "hm₂",
+      "label": "-hm₂",
       "note": "fits ULR-00028, ULR-01461, ULR-01462 equally well",
+      "page": "41",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decision": "undecidable",
+      "key": "41:10",
+      "label": "hm₂",
+      "note": "fits ULR-00028, ULR-01461 equally well",
       "page": "41",
       "source": "kwu"
     },
@@ -534,7 +552,7 @@
       "by": "link-books",
       "decision": "undecidable",
       "key": "55:2",
-      "label": "k₁",
+      "label": "-k₁",
       "note": "fits ULR-00032, ULR-00033, ULR-01732, ULR-01733, ULR-01734, ULR-01735 equally well",
       "page": "55",
       "source": "kwu"
@@ -542,7 +560,16 @@
     {
       "by": "link-books",
       "decision": "undecidable",
-      "key": "55:4",
+      "key": "55:3",
+      "label": "-k₂",
+      "note": "fits ULR-00032, ULR-00033, ULR-01732, ULR-01733, ULR-01734, ULR-01735 equally well",
+      "page": "55",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decision": "undecidable",
+      "key": "55:6",
       "label": "k₃",
       "note": "fits ULR-01732, ULR-01734 equally well",
       "page": "55",
@@ -561,7 +588,7 @@
       "by": "link-books",
       "decision": "undecidable",
       "key": "58:2",
-      "label": "km₁",
+      "label": "-km₁",
       "note": "fits ULR-00034, ULR-01819 equally well",
       "page": "58",
       "source": "kwu"
@@ -570,7 +597,7 @@
       "by": "link-books",
       "decision": "undecidable",
       "key": "58:3",
-      "label": "km₂",
+      "label": "-km₂",
       "note": "fits ULR-00034, ULR-01819 equally well",
       "page": "58",
       "source": "kwu"
@@ -578,7 +605,7 @@
     {
       "by": "link-books",
       "decision": "undecidable",
-      "key": "58:6",
+      "key": "58:8",
       "label": "kmn",
       "note": "fits ULR-01823, ULR-01824 equally well",
       "page": "58",
@@ -587,7 +614,7 @@
     {
       "by": "link-books",
       "decision": "undecidable",
-      "key": "58:7",
+      "key": "58:9",
       "label": "kmn",
       "note": "fits ULR-01823, ULR-01824 equally well",
       "page": "58",
@@ -596,18 +623,9 @@
     {
       "by": "link-books",
       "decision": "undecidable",
-      "key": "58:12",
-      "label": "kn",
+      "key": "58:14",
+      "label": "-kn",
       "note": "fits ULR-00035, ULR-01835, ULR-01836 equally well",
-      "page": "58",
-      "source": "kwu"
-    },
-    {
-      "by": "link-books",
-      "decision": "undecidable",
-      "key": "58:13",
-      "label": "kn*",
-      "note": "fits ULR-01835, ULR-01836 equally well",
       "page": "58",
       "source": "kwu"
     },
@@ -645,6 +663,15 @@
       "label": "ltn",
       "note": "fits ULR-02036, ULR-05770 equally well",
       "page": "66",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decision": "undecidable",
+      "key": "67:1",
+      "label": "-m",
+      "note": "fits ULR-00036, ULR-00037, ULR-02065, ULR-vyd4b6 equally well",
+      "page": "67",
       "source": "kwu"
     },
     {
@@ -731,7 +758,43 @@
     {
       "by": "link-books",
       "decision": "undecidable",
-      "key": "88:16",
+      "key": "84:8",
+      "label": "-n₁",
+      "note": "fits ULR-00038, ULR-00039, ULR-00040, ULR-00041 equally well",
+      "page": "84",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decision": "undecidable",
+      "key": "84:9",
+      "label": "-n₂",
+      "note": "fits ULR-00038, ULR-00039, ULR-00040, ULR-00041 equally well",
+      "page": "84",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decision": "undecidable",
+      "key": "84:10",
+      "label": "-n₃",
+      "note": "fits ULR-00038, ULR-00039, ULR-00040, ULR-00041 equally well",
+      "page": "84",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decision": "undecidable",
+      "key": "84:11",
+      "label": "-n₄",
+      "note": "fits ULR-00038, ULR-00039, ULR-00040, ULR-00041 equally well",
+      "page": "84",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decision": "undecidable",
+      "key": "88:17",
       "label": "npk",
       "note": "fits ULR-02492, ULR-02554 equally well",
       "page": "88",
@@ -898,7 +961,7 @@
       "by": "link-books",
       "decision": "undecidable",
       "key": "137:1",
-      "label": "y₁",
+      "label": "-y₂",
       "note": "fits ULR-00045, ULR-00046, ULR-03529 equally well",
       "page": "137",
       "source": "kwu"
@@ -907,6 +970,15 @@
       "by": "link-books",
       "decision": "undecidable",
       "key": "137:2",
+      "label": "y₁",
+      "note": "fits ULR-00045, ULR-00046, ULR-03529 equally well",
+      "page": "137",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decision": "undecidable",
+      "key": "137:3",
       "label": "y₂",
       "note": "fits ULR-00045, ULR-00046, ULR-03529 equally well",
       "page": "137",
@@ -915,7 +987,7 @@
     {
       "by": "link-books",
       "decision": "undecidable",
-      "key": "137:10",
+      "key": "137:11",
       "label": "yʿr₂",
       "note": "fits ULR-03711, ULR-03712 equally well",
       "page": "137",
