@@ -112,6 +112,10 @@ def explicit_suffix_conjugation_features(decoded: DecodedAnalysis) -> tuple[str,
         return ("2", "f.", "sg.")
     if suffix.startswith("t="):
         return ("2", "m.", "sg.")
+    if suffix.startswith("tm=="):
+        return ("2", "f.", "du.")
+    if suffix.startswith("tm="):
+        return ("2", "m.", "du.")
     if suffix.startswith("tm"):
         return ("2", "c.", "pl.")
     if suffix.startswith("tn"):

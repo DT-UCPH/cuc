@@ -80,26 +80,26 @@ def verbal_feature_issues(
             number = ""
     elif "suffc." in pos:
         person, gender, number = explicit_suffix_conjugation_features(decoded)
-        # The consonantal zero ending shared by 3 m. sg. and 3 m. du. does
-        # not distinguish number.  Keep the explicit person/gender check but
-        # do not force singular when the reviewed POS selects the dual.
-        if decoded.visible_suffix == "" and "3 m. du." in pos:
-            number = ""
+        # The consonantal zero ending is shared by 3 m. sg., 3 m. du. and
+        # 3 f. pl., so accept the reviewed POS that selects one of the others.
+        if decoded.visible_suffix == "" and ("3 m. du." in pos or "3 f. pl." in pos):
+            gender = number = ""
+        # A plain -t is the first person singular or the third feminine dual.
+        if (person, number) == ("1", "sg.") and "3 f. du." in pos:
+            person = gender = number = ""
     else:
         person = gender = number = ""
 
-    missing: list[str] = []
-    if person and person not in pos:
-        missing.append(person)
-    if gender and gender not in pos:
-        missing.append(gender)
-    if number and number not in pos:
-        missing.append(number)
-    if missing:
-        return [
-            "Verb POS is missing explicit morphology from analysis: " + " ".join(missing).strip()
-        ]
-    return []
+    stated = set(re.split(r"[^\w.]+", pos))
+    # -tm is masculine or stands for both genders; the POS may say which.
+    if gender == "c." and person == "2" and stated & {"m.", "f."}:
+        gender = ""
+    missing = [feature for feature in (person, gender, number) if feature and feature not in stated]
+    return [_missing_message(missing)] if missing else []
+
+
+def _missing_message(features: list[str]) -> str:
+    return f"The analysis marks {' '.join(features)}, but POS does not say so. Correct one of the two."
 
 
 def nominal_feature_issues(analysis: str, pos_field: str) -> list[str]:
@@ -138,10 +138,7 @@ def nominal_feature_issues(analysis: str, pos_field: str) -> list[str]:
     if "+" in analysis and "cstr." not in pos:
         expected.append("cstr.")
     if expected:
-        return [
-            "Nominal POS is missing explicit morphology from analysis: "
-            + " ".join(dict.fromkeys(expected))
-        ]
+        return [_missing_message(list(dict.fromkeys(expected)))]
     return []
 
 

@@ -32,17 +32,17 @@ class LinterFeatureValidationTest(unittest.TestCase):
 
     def test_errors_when_prefixed_verb_pos_omits_person_gender_number(self) -> None:
         messages = self._lint_messages("1\ttmḫṣ\t!t=!mḫṣ[\t/m-ḫ-ṣ/\tvb G prefc.\tto wound\t\n")
-        self.assertIn("Verb POS is missing explicit morphology from analysis: 2 m. sg.", messages)
+        self.assertIn("The analysis marks 2 m. sg., but POS does not say so. Correct one of the two.", messages)
 
     def test_errors_when_suffix_conjugation_pos_omits_plural(self) -> None:
         messages = self._lint_messages("1\tytn\tytn[:w\t/y-t-n/\tvb G suffc. 3 m. sg.\tto give\t\n")
-        self.assertIn("Verb POS is missing explicit morphology from analysis: pl.", messages)
+        self.assertIn("The analysis marks pl., but POS does not say so. Correct one of the two.", messages)
 
     def test_accepts_unmarked_third_masculine_dual_suffix_form(self) -> None:
         messages = self._lint_messages(
             "1\thlk\thlk[\t/h-l-k/\tvb G suffc. 3 m. du.\tto go\t\n"
         )
-        self.assertNotIn("Verb POS is missing explicit morphology from analysis: sg.", messages)
+        self.assertNotIn("The analysis marks sg., but POS does not say so. Correct one of the two.", messages)
 
     def test_accepts_third_masculine_dual_prefix_form_with_written_ending(self) -> None:
         # yingaṯikāni: the written -n carries the dual, so the `y-` preformative
@@ -50,7 +50,7 @@ class LinterFeatureValidationTest(unittest.TestCase):
         messages = self._lint_messages(
             "1\tynṯkn\t!y!nṯk[n\t/n-ṯ-k/\tvb G prefc. 3 m. du.\tto bite each other\t\n"
         )
-        self.assertNotIn("Verb POS is missing explicit morphology from analysis: sg.", messages)
+        self.assertNotIn("The analysis marks sg., but POS does not say so. Correct one of the two.", messages)
 
     def test_accepts_third_masculine_dual_prefix_form_with_enclitic_ending(self) -> None:
         # The same surface encoded with the final -n as an enclitic; the linter
@@ -58,13 +58,28 @@ class LinterFeatureValidationTest(unittest.TestCase):
         messages = self._lint_messages(
             "1\tynṯkn\t!y!nṯk[~n\t/n-ṯ-k/\tvb G prefc. 3 m. du.\tto bite each other\t\n"
         )
-        self.assertNotIn("Verb POS is missing explicit morphology from analysis: sg.", messages)
+        self.assertNotIn("The analysis marks sg., but POS does not say so. Correct one of the two.", messages)
 
     def test_accepts_second_masculine_dual_prefix_form_with_written_ending(self) -> None:
         messages = self._lint_messages(
             "1\ttġẓyn\t!t=!ġẓy[:d~n\t/ġ-ẓ-y/\tvb D prefc. 2 m. du. + energic -n\tto win over\t\n"
         )
-        self.assertNotIn("Verb POS is missing explicit morphology from analysis: sg.", messages)
+        self.assertNotIn("The analysis marks sg., but POS does not say so. Correct one of the two.", messages)
+
+    def test_second_person_dual_and_plural_of_the_suffix_conjugation(self) -> None:
+        def messages(ending, pos):
+            return [message for message in self._lint_messages(
+                f"1\tqtltm\tqtl[{ending}\t/q-t-l/\tvb G suffc. {pos}\tto kill\t\n") if message.startswith("The analysis marks")]
+        for ending, pos in (("tm=", "2 m. du."), ("tm==", "2 f. du."), ("tm", "2 m. pl."), ("tm", "2 c. pl."),
+                            ("tn", "2 f. pl."), ("t", "3 f. du."), ("t", "1 c. sg."), ("", "3 f. pl."), ("", "3 m. du.")):
+            self.assertEqual(messages(ending, pos), [], (ending, pos))
+        self.assertEqual(messages("tm=", "2 m. pl."), ["The analysis marks du., but POS does not say so. Correct one of the two."])
+        self.assertEqual(messages("tm", "2 m. du."), ["The analysis marks pl., but POS does not say so. Correct one of the two."])
+        self.assertEqual(messages("tm==", "2 m. du."), ["The analysis marks f., but POS does not say so. Correct one of the two."])
+
+    def test_the_word_suffc_does_not_stand_for_a_gender(self) -> None:
+        self.assertIn("The analysis marks c., but POS does not say so. Correct one of the two.",
+                      self._lint_messages("1\tqtlt\tqtl[t\t/q-t-l/\tvb G suffc. 1 sg.\tto kill\t\n"))
 
     def test_still_requires_number_for_endingless_prefix_form(self) -> None:
         # Nothing is written after the root, so `!y!` stays an explicit
@@ -72,67 +87,67 @@ class LinterFeatureValidationTest(unittest.TestCase):
         messages = self._lint_messages(
             "1\tyṯb\t!y!(yṯb[\t/y-ṯ-b/\tvb G prefc. 3 m. du.\tto sit down\t\n"
         )
-        self.assertIn("Verb POS is missing explicit morphology from analysis: sg.", messages)
+        self.assertIn("The analysis marks sg., but POS does not say so. Correct one of the two.", messages)
 
     def test_stem_marker_alone_is_not_a_written_ending(self) -> None:
         messages = self._lint_messages(
             "1\tymgn\t!y!mgn[:d\t/m-g-n/\tvb D prefc. 3 m. du.\tto regale\t\n"
         )
-        self.assertIn("Verb POS is missing explicit morphology from analysis: sg.", messages)
+        self.assertIn("The analysis marks sg., but POS does not say so. Correct one of the two.", messages)
 
     def test_still_requires_person_and_gender_for_prefix_form_with_ending(self) -> None:
         messages = self._lint_messages(
             "1\tynṯkn\t!y!nṯk[n\t/n-ṯ-k/\tvb G prefc. 2 f. du.\tto bite\t\n"
         )
-        self.assertIn("Verb POS is missing explicit morphology from analysis: 3 m.", messages)
+        self.assertIn("The analysis marks 3 m., but POS does not say so. Correct one of the two.", messages)
 
     def test_accepts_reviewed_journey_formula_ytn_plural_prefix_notation(self) -> None:
         messages = self._lint_messages(
             "1\tytn\t!y!(ytn[\t/y-t-n/\tvb G prefc. 3 m. pl.\tto give\t\n"
         )
-        self.assertNotIn("Verb POS is missing explicit morphology from analysis: sg.", messages)
+        self.assertNotIn("The analysis marks sg., but POS does not say so. Correct one of the two.", messages)
 
     def test_accepts_reviewed_journey_formula_ytn_plural_suffix_notation(self) -> None:
         messages = self._lint_messages(
             "1\tytn\tytn[\t/y-t-n/\tvb G suffc. 3 m. pl.\tto give\t\n"
         )
-        self.assertNotIn("Verb POS is missing explicit morphology from analysis: sg.", messages)
+        self.assertNotIn("The analysis marks sg., but POS does not say so. Correct one of the two.", messages)
 
     def test_errors_when_nominal_pos_omits_construct(self) -> None:
         messages = self._lint_messages("1\tipdk\tipd/+k\tỉpd\tn. m.\ttunic\t\n")
-        self.assertIn("Nominal POS is missing explicit morphology from analysis: cstr.", messages)
+        self.assertIn("The analysis marks cstr., but POS does not say so. Correct one of the two.", messages)
 
     def test_suffix_on_following_preposition_does_not_make_noun_construct(self) -> None:
         messages = self._lint_messages(
             "1\tibˤltn\tib(I)/ ˤl(I)~t+n\tỉb (I) | ʕl (I)\t"
             "n. m. sg. abs. | prep. + encl. -t + 1 c. pl. suff.\tenemy | against us\t\n"
         )
-        self.assertNotIn("Nominal POS is missing explicit morphology from analysis: cstr.", messages)
+        self.assertNotIn("The analysis marks cstr., but POS does not say so. Correct one of the two.", messages)
 
     def test_multiword_analysis_still_checks_each_nominal_suffix(self) -> None:
         messages = self._lint_messages(
             "1\tibˤbdn\tib(I)/ ˤbd(I)/+n\tỉb (I) | ʕbd (I)\t"
             "n. m. sg. abs. | n. m. sg. abs. + 1 c. pl. suff.\tenemy | our servant\t\n"
         )
-        self.assertIn("Nominal POS is missing explicit morphology from analysis: cstr.", messages)
+        self.assertIn("The analysis marks cstr., but POS does not say so. Correct one of the two.", messages)
 
     def test_other_component_cannot_supply_missing_verbal_features(self) -> None:
         messages = self._lint_messages(
             "1\tyqḥhn\t!y!(lqḥ[ hn\t/l-q-ḥ/ | hn\t"
             "vb G prefc. | functor 3 m. sg.\ttake | behold\t\n"
         )
-        self.assertIn("Verb POS is missing explicit morphology from analysis: 3 m. sg.", messages)
+        self.assertIn("The analysis marks 3 m. sg., but POS does not say so. Correct one of the two.", messages)
 
     def test_errors_when_feminine_plural_markers_are_omitted(self) -> None:
         messages = self._lint_messages("1\tggt\tgg/t=\tgg\tn.\troofs\t\n")
-        self.assertIn("Nominal POS is missing explicit morphology from analysis: f. pl.", messages)
+        self.assertIn("The analysis marks f. pl., but POS does not say so. Correct one of the two.", messages)
 
     def test_accepts_m_ending_as_reviewed_dual(self) -> None:
         messages = self._lint_messages(
             "1\tmlakm\tmlak/m\tmlảk\tn. m. du. abs. acc.\tmessenger\t\n"
         )
         self.assertNotIn(
-            "Nominal POS is missing explicit morphology from analysis: pl.",
+            "The analysis marks pl., but POS does not say so. Correct one of the two.",
             messages,
         )
 
@@ -157,7 +172,7 @@ class LinterFeatureValidationTest(unittest.TestCase):
             "1\tˤšrt\tˤšr(I)/t\tʕšr(t) (I)\tn. m. sg. cstr. nom.\tbanquet\t\n"
         )
         self.assertNotIn(
-            "Nominal POS is missing explicit morphology from analysis: f.",
+            "The analysis marks f., but POS does not say so. Correct one of the two.",
             messages,
         )
 
@@ -166,7 +181,7 @@ class LinterFeatureValidationTest(unittest.TestCase):
             "1\tlḥt\tlḥ(II)/t=\tlḥ (II)\tn. m. pl. abs. nom.\tmissive\t\n"
         )
         self.assertNotIn(
-            "Nominal POS is missing explicit morphology from analysis: f.",
+            "The analysis marks f., but POS does not say so. Correct one of the two.",
             messages,
         )
 
