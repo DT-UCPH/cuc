@@ -70,10 +70,12 @@ class Lexicon:
         self.documents = {document["id"]: document for document in documents}
         self.by_label: dict[str, list[str]] = defaultdict(list)
         self.by_key: dict[tuple[str, str], list[str]] = defaultdict(list)
+        self.by_lemma: dict[tuple[str, str], list[str]] = defaultdict(list)
         self.without_dulat: dict[str, list[str]] = defaultdict(list)
         for identifier, document in sorted(self.documents.items()):
             if "mergedInto" in document:
                 continue
+            self.by_lemma[document.get("language", "ugaritic"), document["lemma"]].append(identifier)
             links = document.get("sources", [])
             for label in sorted({link["label"] for link in links if link["source"] == "dulat" and "label" in link}):
                 self.by_label[label].append(identifier)
@@ -111,7 +113,20 @@ class Lexicon:
         found = self.named(label, references)
         expected = categories(pos)
         fitting = [item for item in found if self.documents[item].get("pos") in expected]
-        if not found or label in self.by_label or any("key" in item for item in references.values()):
+        # Older unkeyed labels can use another dictionary's homonym numbering.
+        # Only override a POS mismatch when the whole gloss identifies one sibling.
+        keyed = any("key" in item for item in references.values())
+        if not fitting and not keyed and len(found) == 1 and label in self.by_label:
+            entry = self.documents[found[0]]
+            meaning = phrases(gloss)
+            if meaning and entry.get("pos") and re.search(r" [(][IVX]+[)]$", label):
+                siblings = self.by_lemma[entry.get("language", "ugaritic"), entry["lemma"]]
+                matches = [item for item in siblings if self.documents[item].get("pos") in expected
+                           and any(meaning <= phrases(sense.get("gloss", {}).get("en", ""))
+                                   for sense in self.documents[item]["senses"] if not sense.get("retired"))]
+                if len(matches) == 1:
+                    return matches
+        if not found or label in self.by_label or keyed:
             found = fitting or found
         else:
             # Only the spelling leads here, so a lexeme of another category is another word.

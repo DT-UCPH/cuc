@@ -314,3 +314,17 @@ def test_the_hurrian_link_goes_with_a_chosen_lexeme():
 def test_the_report_counts_what_is_not_checked_on_each_tablet():
     document = analysed("", "", "")
     assert "| KTU 1.1 | 1 | 0 | 0 |" in lexeme_report([document], LEXICON)
+
+
+def test_unkeyed_homonym_number_from_another_dictionary():
+    particle = lexeme("1", "mʕ", "functor", "please!; indeed", label="mʕ (I)")
+    adjective = lexeme("2", "mʕ", "adjective", "strong, great; strength, greatness", homonym="III")
+    lexicon = Lexicon([particle, adjective])
+    label = "mʕ (I)"
+    args = label, "adj. m. sg. abs. nom.", "strong, great"
+    result = lexicon.resolve(*args)
+    assert result == [{"id": "ULR-2", "references": {"dulat": {"label": label}}}]
+    assert lexicon.column(result, "dulat") == label
+    assert lexicon.resolve(label, "adv.", "indeed") == [{"id": "ULR-1"}]
+    assert lexicon.resolve(*args, references={"dulat": {"key": "1", "label": label}}) == [{"id": "ULR-1"}]
+    assert lexicon.resolve(label, "adj.", "strong, unrelated") == [{"id": "ULR-1"}]
