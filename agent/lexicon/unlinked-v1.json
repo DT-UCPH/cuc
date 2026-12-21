@@ -14,7 +14,7 @@
         "additionalProperties": false,
         "required": ["source", "key", "decision", "by"],
         "properties": {
-          "source": {"enum": ["dulat", "glos", "richter", "lupt", "huehnergard", "kwu", "halayqa", "dnwsi", "ddd"]},
+          "source": {"enum": ["dulat", "glos", "richter", "lupt", "huehnergard", "kwu", "halayqa", "dnwsi", "ddd", "eda", "huehnergard-syllabic"]},
           "key": {"type": "string", "minLength": 1},
           "label": {"type": "string", "minLength": 1},
           "page": {"type": "string", "minLength": 1},

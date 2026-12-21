@@ -41,7 +41,10 @@ treat it.
 - Each language has its own dictionaries. Ugaritic lexemes cite DULAT, GlOS,
   LUPT, Huehnergard's glossary, KWU, Halayqa and DNWSI. Names of gods, people and
   places, and words that are used as divine titles, also cite the *Dictionary of
-  Deities and Demons in the Bible* (DDD). Hurrian lexemes
+  Deities and Demons in the Bible* (DDD). Words that Akkadian texts from Ugarit
+  spell out in syllables cite J. Huehnergard, *Ugaritic Vocabulary in Syllabic
+  Transcription* (2008). Words with an Akkadian relative cite L. Kogan and
+  M. Krebernik, *Etymological Dictionary of Akkadian* (EDA, vol. 1). Hurrian lexemes
   cite Th. Richter, *Bibliographisches Glossar des Hurritischen* (2012),
   pp. 512–544.
   A loanword is a lexeme of the language that uses it, and it cites the
