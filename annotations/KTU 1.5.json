@@ -22322,10 +22322,17 @@
             {
               "kind": "text",
               "text": "'your young bull' (DULAT pr (II))."
+            },
+            {
+              "kind": "text",
+              "reviewer": "Tania Notarius",
+              "text": "\n¹⁶⁾ Lg. pr<ʿ>k? in KTU3 would imply /p-r-ʕ/ vb G/D “to wash” "
             }
           ],
           "dulat": {
-            "label": "pr (II)"
+            "key": "3350",
+            "label": "pr (II)",
+            "locator": "3rd ed. · p.667"
           },
           "glos": {
             "label": ""
@@ -22336,6 +22343,10 @@
           "pos": "n. m. sg. cstr. + 2 m. sg. suff."
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T14:12:54.512536+00:00"
+      },
       "id": "0a89927a-5dc4-5146-a41d-6b59d2302e76",
       "language": "ugaritic",
       "role": "primary",
@@ -22414,7 +22425,8 @@
           "comment": [
             {
               "kind": "text",
-              "text": "DULAT: mġẓ ymnk / ]ymnk ššrt. | DULAT: NOT FOUND | Migrated from legacy reviewed tokenization."
+              "reviewer": "Tania Notarius",
+              "text": "KTU reads ]ymn/+k 'your right hand'. I don't understand where x/m?mnk comes from\nDULAT: mġẓ ymnk / ]ymnk ššrt. | DULAT: NOT FOUND | Migrated from legacy reviewed tokenization."
             }
           ],
           "dulat": {
@@ -22423,12 +22435,16 @@
           "glos": {
             "label": ""
           },
-          "gloss": "?",
+          "gloss": "your right hand",
           "id": "e575e3c9-8b67-5001-ad1d-b9870a0f53ef",
           "parallels": [],
           "pos": "?"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T14:16:51.607321+00:00"
+      },
       "id": "2bb58a6d-c9d1-5497-b36d-534df8dde816",
       "language": "ugaritic",
       "role": "primary",
@@ -22462,7 +22478,9 @@
           "analysis": "ššr(t/t",
           "comment": [],
           "dulat": {
-            "label": "ššrt"
+            "key": "4172",
+            "label": "ššrt",
+            "locator": "3rd ed. · p.835"
           },
           "glos": {
             "label": ""
@@ -22471,8 +22489,51 @@
           "id": "c6b70b3f-57fe-5807-a056-423c1becd77d",
           "parallels": [],
           "pos": "n. f. sg. abs."
+        },
+        {
+          "analysis": "]š](yšr[t",
+          "comment": [
+            {
+              "kind": "text",
+              "reviewer": "Tania Notarius",
+              "text": "based on Tropper 2012:596"
+            }
+          ],
+          "dulat": {
+            "label": "y-š-r"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "make straight",
+          "id": "3381e7c7-3469-5465-b8ae-35fbc61c7a14",
+          "parallels": [],
+          "pos": "v. š-stem 3fs"
+        },
+        {
+          "analysis": "]š](yšr/t",
+          "comment": [
+            {
+              "kind": "text",
+              "text": "based on Tropper 2012:596"
+            }
+          ],
+          "dulat": {
+            "label": "y-š-r"
+          },
+          "glos": {
+            "label": ""
+          },
+          "gloss": "make straight",
+          "id": "e35106bd-180e-5656-ac23-5bc77dee1640",
+          "parallels": [],
+          "pos": "v. š-stem verbal noun"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T14:36:06.627514+00:00"
+      },
       "id": "20a8ffdf-51bd-5294-ba0c-fca7416607a5",
       "language": "ugaritic",
       "role": "primary",
@@ -22777,15 +22838,22 @@
     {
       "alternatives": [
         {
-          "analysis": "+n",
+          "analysis": "~n",
           "comment": [
             {
               "kind": "text",
               "text": "DULAT reads ảštn 'I will put him' (contracted suff. -n (IV))."
+            },
+            {
+              "kind": "text",
+              "reviewer": "Tania Notarius",
+              "text": "\nTropper 2012:61 . n<n>"
             }
           ],
           "dulat": {
-            "label": "-n (IV)"
+            "key": "3009",
+            "label": "-n (IV)",
+            "locator": "3rd ed. · p.603"
           },
           "glos": {
             "label": ""
@@ -22796,6 +22864,10 @@
           "pos": "contracted suff. pn. 3 m. sg."
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T14:43:48.364535+00:00"
+      },
       "id": "8d598427-232e-5c07-aec1-fd7247d12458",
       "language": "ugaritic",
       "role": "primary",
@@ -22983,9 +23055,17 @@
       "alternatives": [
         {
           "analysis": "arṣ/",
-          "comment": [],
+          "comment": [
+            {
+              "kind": "text",
+              "reviewer": "Tania Notarius",
+              "text": "or accusative of place 'to the underworld'"
+            }
+          ],
           "dulat": {
-            "label": "ảrṣ"
+            "key": "600",
+            "label": "ảrṣ",
+            "locator": "3rd ed. · p.102–p.104"
           },
           "glos": {
             "label": ""
@@ -22993,9 +23073,13 @@
           "gloss": "earth, underworld",
           "id": "70670ea5-4d39-55d6-9cea-d998184fcaf3",
           "parallels": [],
-          "pos": "n. f. sg. abs. gen."
+          "pos": "n. f. sg. abs. gen. "
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T14:46:33.665125+00:00"
+      },
       "id": "aa1d645b-acaf-5850-9178-cdcd8993aa39",
       "language": "ugaritic",
       "role": "primary",
@@ -23208,9 +23292,17 @@
       "alternatives": [
         {
           "analysis": "rḥ(I)/+k",
-          "comment": [],
+          "comment": [
+            {
+              "kind": "text",
+              "reviewer": "Tania Notarius",
+              "text": "or plural 'winds'"
+            }
+          ],
           "dulat": {
-            "label": "rḥ (I)"
+            "key": "3630",
+            "label": "rḥ (I)",
+            "locator": "3rd ed. · p.724"
           },
           "glos": {
             "label": ""
@@ -23221,6 +23313,10 @@
           "pos": "n. f. sg. cstr. acc. + 2 m. sg. suff."
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T14:52:57.856957+00:00"
+      },
       "id": "e4dfae07-3d1f-52c5-bd37-3bd702dd053a",
       "language": "ugaritic",
       "role": "primary",
@@ -23543,10 +23639,17 @@
             {
               "kind": "text",
               "text": "DULAT ḫnzr (I) 'ein Funktionär'; UNP 'attendants', TCS 'officers'."
+            },
+            {
+              "kind": "text",
+              "reviewer": "Tania Notarius",
+              "text": "\nFor Hurrian ḫnzr \"official\" see KTU 1.148:17 (Lam 2006)."
             }
           ],
           "dulat": {
-            "label": "ḫnzr (I)"
+            "key": "2076",
+            "label": "ḫnzr (I)",
+            "locator": "3rd ed. · p.394"
           },
           "glos": {
             "label": ""
@@ -23557,6 +23660,10 @@
           "pos": "n. m. pl. cstr. acc. + 2 m. sg. suff."
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T16:10:06.435728+00:00"
+      },
       "id": "204a42ea-d519-5463-9b5b-8e9428415386",
       "language": "ugaritic",
       "role": "primary",
@@ -23729,10 +23836,17 @@
             {
               "kind": "text",
               "text": "pdry bt ar 'Pidray, daughter of light'."
+            },
+            {
+              "kind": "text",
+              "reviewer": "Tania Notarius",
+              "text": "\nNot everyone translate the name of Pidray's father. It can be rendered phonetically Aru"
             }
           ],
           "dulat": {
-            "label": "ả/ỉr"
+            "key": "525",
+            "label": "ả/ỉr",
+            "locator": "3rd ed. · p.91–p.92"
           },
           "glos": {
             "label": ""
@@ -23743,6 +23857,10 @@
           "pos": "n. m. sg. abs. gen."
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T16:15:08.593707+00:00"
+      },
       "id": "c02080f3-b627-58ed-90e6-57589af8bedd",
       "language": "ugaritic",
       "role": "primary",
@@ -23920,10 +24038,17 @@
             {
               "kind": "text",
               "text": "ṭly bt rb 'Ṭallay, daughter of drizzle'."
+            },
+            {
+              "kind": "text",
+              "reviewer": "Tania Notarius",
+              "text": "\nthe name is not necessarily translated - Rabbu"
             }
           ],
           "dulat": {
-            "label": "rb(b)"
+            "key": "3612",
+            "label": "rb(b)",
+            "locator": "3rd ed. · p.719"
           },
           "glos": {
             "label": ""
@@ -23934,6 +24059,10 @@
           "pos": "n. m. sg. abs. gen."
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T16:16:38.833013+00:00"
+      },
       "id": "98d2a050-c7ca-57ee-b3db-b4abc122b40e",
       "language": "ugaritic",
       "role": "primary",
@@ -24810,10 +24939,17 @@
             {
               "kind": "text",
               "text": "bt ḫpṯt 'house of ḫpṯt' = the underworld; UNP 'House of Freedom'; DULAT '?'.; EUPT/construct: bound to the following genitive."
+            },
+            {
+              "kind": "text",
+              "reviewer": "Tania Notarius",
+              "text": "\nThe meaning is 'free, escaped, liberated' used metaphorically about the spirits of dead people"
             }
           ],
           "dulat": {
-            "label": "ḫpṯt"
+            "key": "2090",
+            "label": "ḫpṯt",
+            "locator": "3rd ed. · p.397"
           },
           "glos": {
             "label": ""
@@ -24824,6 +24960,10 @@
           "pos": "n. f. sg. cstr. gen."
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-20T13:06:39.488883+00:00"
+      },
       "id": "5b6813bb-32be-5698-a19c-c33a4fc7f256",
       "language": "ugaritic",
       "role": "primary",
@@ -24855,9 +24995,17 @@
       "alternatives": [
         {
           "analysis": "arṣ/",
-          "comment": [],
+          "comment": [
+            {
+              "kind": "text",
+              "reviewer": "Tania Notarius",
+              "text": "can be accusative (of place) or genitive (if modifies the contruct state)"
+            }
+          ],
           "dulat": {
-            "label": "ảrṣ"
+            "key": "600",
+            "label": "ảrṣ",
+            "locator": "3rd ed. · p.102–p.104"
           },
           "glos": {
             "label": ""
@@ -24868,6 +25016,10 @@
           "pos": "n. f. sg. abs."
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-20T13:08:50.425014+00:00"
+      },
       "id": "6e85b4b3-3988-5aa6-af29-78840c62a7c3",
       "language": "ugaritic",
       "role": "primary",
@@ -25233,11 +25385,14 @@
           "comment": [
             {
               "kind": "text",
-              "text": "Subject (TCS) or vocative (UNP)."
+              "reviewer": "Tania Notarius",
+              "text": "Subject (TCS) or vocative (UNP).\nIf the subject is vocative (2sing), the number will be singular with enclitic m"
             }
           ],
           "dulat": {
-            "label": "ỉl (I)"
+            "key": "264",
+            "label": "ỉl (I)",
+            "locator": "3rd ed. · p.46–p.50"
           },
           "glos": {
             "label": ""
@@ -25248,6 +25403,10 @@
           "pos": "n. m. pl. abs. nom."
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-20T13:18:05.238043+00:00"
+      },
       "id": "ef2bc9b9-4d3a-56f0-8f33-fe41e65ba5ab",
       "language": "ugaritic",
       "role": "primary",
@@ -25511,7 +25670,9 @@
             }
           ],
           "dulat": {
-            "label": "/ʔ-h-b/"
+            "key": "199",
+            "label": "/ʔ-h-b/",
+            "locator": "3rd ed. · p.30"
           },
           "glos": {
             "label": ""
@@ -25523,9 +25684,17 @@
         },
         {
           "analysis": "!y!(ʔ&uhb[:d",
-          "comment": [],
+          "comment": [
+            {
+              "kind": "text",
+              "reviewer": "Tania Notarius",
+              "text": "I don't think D-stem is a plausible option."
+            }
+          ],
           "dulat": {
-            "label": "/ʔ-h-b/"
+            "key": "199",
+            "label": "/ʔ-h-b/",
+            "locator": "3rd ed. · p.30"
           },
           "glos": {
             "label": ""
@@ -25536,6 +25705,10 @@
           "pos": "vb D prefc. 3 m. sg."
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-20T13:47:12.143713+00:00"
+      },
       "id": "1500fbdf-2a38-5d57-a9cc-ea68eea17bc3",
       "language": "ugaritic",
       "role": "primary",
@@ -25928,15 +26101,22 @@
     {
       "alternatives": [
         {
-          "analysis": "ˤm(I)+nh=",
+          "analysis": "ˤm(I)~n+h=",
           "comment": [
             {
               "kind": "text",
               "text": "'he lies with her'; DULAT analyses ʕm + -n (I) + -h."
+            },
+            {
+              "kind": "text",
+              "reviewer": "Tania Notarius",
+              "text": "\n-n is an enclitic"
             }
           ],
           "dulat": {
-            "label": "ʕm (I)"
+            "key": "932",
+            "label": "ʕm (I)",
+            "locator": "3rd ed. · p.158–p.160"
           },
           "glos": {
             "label": ""
@@ -25947,6 +26127,10 @@
           "pos": "prep. + 3 f. sg. suff."
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-20T13:50:29.228268+00:00"
+      },
       "id": "1a3473de-84ba-5b81-9416-0e1ce59679b4",
       "language": "ugaritic",
       "role": "primary",
@@ -26642,15 +26826,18 @@
     {
       "alternatives": [
         {
-          "analysis": "]š]lbš[+n",
+          "analysis": "]š]lbš[~n",
           "comment": [
             {
               "kind": "text",
-              "text": "DULAT: -n (IV) contracted suff. pn. 'him'."
+              "reviewer": "Tania Notarius",
+              "text": "DULAT: -n (IV) contracted suff. pn. 'him'.\n-n itself is not a pronominal suffix but an energic ending to which the suffix -h is added and assimilated. At least this is the regular analysis, cf. Tropper 2012: 597. maybe we need to think about consistent rendering of this like ~n+)h"
             }
           ],
           "dulat": {
-            "label": "/l-b-š/"
+            "key": "2475",
+            "label": "/l-b-š/",
+            "locator": "3rd ed. · p.488"
           },
           "glos": {
             "label": ""
@@ -26661,6 +26848,10 @@
           "pos": "vb Š suffc. 3 m. sg. + 3 m. sg. suff."
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-20T14:06:31.838869+00:00"
+      },
       "id": "2ec09ff3-f3bf-54d9-ba4b-679368d009df",
       "language": "ugaritic",
       "role": "primary",
@@ -26828,10 +27019,17 @@
             {
               "kind": "text",
               "text": "UNP: '… a gift …'."
+            },
+            {
+              "kind": "text",
+              "reviewer": "Tania Notarius",
+              "text": "\nPay attention to a mistake in DULAR: mġz "
             }
           ],
           "dulat": {
-            "label": "mġẓ"
+            "key": "2652",
+            "label": "mġẓ",
+            "locator": "3rd ed. · p.528"
           },
           "glos": {
             "label": ""
@@ -26842,6 +27040,10 @@
           "pos": "n. m. sg."
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-20T14:09:46.342143+00:00"
+      },
       "id": "5f8b31c0-85ea-5afd-9b3c-208eb1214c03",
       "language": "ugaritic",
       "role": "primary",
@@ -30363,7 +30565,9 @@
           "analysis": "!y!ks(y[",
           "comment": [],
           "dulat": {
-            "label": "/k-s-y/"
+            "key": "2384",
+            "label": "/k-s-y/",
+            "locator": "3rd ed. · p.461–p.462"
           },
           "glos": {
             "label": ""
@@ -30374,6 +30578,10 @@
           "pos": "vb G prefc. 3 m. sg."
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-11T09:06:58.115846+00:00"
+      },
       "id": "7f8f6ca6-e0a5-52d6-9f89-41f47b0341bc",
       "language": "ugaritic",
       "role": "primary",
