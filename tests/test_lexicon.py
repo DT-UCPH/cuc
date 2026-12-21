@@ -157,7 +157,8 @@ def test_an_id_is_given_by_one_file_only_and_format_rewrites_each_file_in_place(
 
 def test_every_dictionary_of_the_reviewer_can_be_cited(tmp_path):
     cited = lexeme(sources=[{"source": source, "key": "634:1", "label": "mlk₃", "page": "634", "decided": "reviewed"}
-                            for source in ("dnwsi", "kwu", "halayqa")])
+                            for source in ("dnwsi", "kwu", "halayqa")] + [
+                                {"source": "ddd", "key": "MALIK", "decided": "reviewed"}])
     write(tmp_path, cited, unlinked={"entries": [
         {"source": "dnwsi", "key": "1:1", "label": "ʾb₁", "page": "1", "decision": "no-lexeme", "by": "link-books"}]})
     assert messages(tmp_path) == []

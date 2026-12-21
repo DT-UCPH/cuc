@@ -43,7 +43,7 @@
     "stem": {"enum": ["G", "Gt", "Gp", "D", "Dt", "Dp", "tD", "Š", "Št", "Šp", "N", "R", "L", "Lt"]},
     "source": {
       "description": "A dictionary or word list whose entries link to lexemes.",
-      "enum": ["dulat", "glos", "richter", "lupt", "huehnergard", "kwu", "halayqa", "dnwsi"]
+      "enum": ["dulat", "glos", "richter", "lupt", "huehnergard", "kwu", "halayqa", "dnwsi", "ddd"]
     },
     "decision": {
       "description": "auto: a program or a preliminary pass decided and nobody has confirmed it. review: a person must look at it, because a program found too little evidence or a later change put the decision in doubt. reviewed: a person decided.",
