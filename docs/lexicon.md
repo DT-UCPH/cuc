@@ -39,8 +39,9 @@ treat it.
 - `sources` names the dictionary entries for the lexeme, with the page where it
   is known. An entry can lead to several lexemes.
 - Each language has its own dictionaries. Ugaritic lexemes cite DULAT, GlOS,
-  LUPT, Huehnergard's glossary, KWU, Halayqa and DNWSI, and names of gods also
-  the *Dictionary of Deities and Demons in the Bible* (DDD); Hurrian lexemes
+  LUPT, Huehnergard's glossary, KWU, Halayqa and DNWSI. Names of gods, people and
+  places, and words that are used as divine titles, also cite the *Dictionary of
+  Deities and Demons in the Bible* (DDD). Hurrian lexemes
   cite Th. Richter, *Bibliographisches Glossar des Hurritischen* (2012),
   pp. 512–544.
   A loanword is a lexeme of the language that uses it, and it cites the
