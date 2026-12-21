@@ -1,0 +1,160 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "aṯr(I)",
+          "comments": [],
+          "gloss": "then",
+          "id": "7aa4f17a-828e-57ad-84c3-2df6a5b9da5b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00994",
+              "references": {
+                "glos": {
+                  "key": "1:|ʔ-θ-r|#4",
+                  "label": "|ʔ-θ-r| → ảθr (A)",
+                  "locator": "vol. 1"
+                }
+              },
+              "sense": "ULR-00994-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "adv. or prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T20:50:20.911795+00:00"
+      },
+      "id": "1ad5d6d2-d8f4-53e6-9939-befe959d07fa",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.42 62",
+          "occurrence": 1,
+          "offset": 37
+        },
+        "exact": "aṯr . ",
+        "prefix": " ṯnm . ḫbt . ḫdḏn[n]k . ",
+        "start": {
+          "line": "KTU 1.42 62",
+          "occurrence": 1,
+          "offset": 31
+        },
+        "suffix": "mtrt . pdry"
+      },
+      "words": [
+        {
+          "signSpan": "aṯr . ",
+          "surface": "aṯr",
+          "tokenId": 205241
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mtr(t/t",
+          "comments": [],
+          "gloss": "chariot with reinforced wheels",
+          "id": "1038e65f-af2d-5795-b8c0-c8fda97c902d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02329"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T20:50:20.911795+00:00"
+      },
+      "id": "34ed1c10-7fe4-5f05-9d89-8570c4907371",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.42 62",
+          "occurrence": 1,
+          "offset": 44
+        },
+        "exact": "mtrt . ",
+        "prefix": " ḫbt . ḫdḏn[n]k . aṯr . ",
+        "start": {
+          "line": "KTU 1.42 62",
+          "occurrence": 1,
+          "offset": 37
+        },
+        "suffix": "pdry"
+      },
+      "words": [
+        {
+          "signSpan": "mtrt . ",
+          "surface": "mtrt",
+          "tokenId": 205242
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "pdry/",
+          "comments": [],
+          "gloss": "Pidray",
+          "id": "8678ff0d-0653-538b-9103-1eae3b5248ec",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02678"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T20:50:20.911795+00:00"
+      },
+      "id": "13cc6a7e-3507-5580-9209-0fe4410ab01f",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.42 62",
+          "occurrence": 1,
+          "offset": 48
+        },
+        "exact": "pdry",
+        "prefix": "ḫdḏn[n]k . aṯr . mtrt . ",
+        "start": {
+          "line": "KTU 1.42 62",
+          "occurrence": 1,
+          "offset": 44
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "pdry",
+          "surface": "pdry",
+          "tokenId": 205243
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "dff0d50b1e58b6a3410581907ab53a691353013d5e3da17fb7db12df1d8fdc33",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 3,
+  "tablet": "KTU 1.42"
+}
