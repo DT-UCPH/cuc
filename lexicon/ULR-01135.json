@@ -43,24 +43,8 @@
       "confidence": 1.0,
       "decided": "auto",
       "evidence": "only candidate for this lemma",
-      "key": "brḥ-I",
-      "source": "lupt"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
       "key": "brḥ-II",
       "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "review",
-      "evidence": "1 KTU line in common with DULAT",
-      "key": "26:8",
-      "label": "√brḥ",
-      "page": "26",
-      "source": "kwu"
     },
     {
       "by": "link-books",
@@ -88,6 +72,31 @@
       "label": "brḥ",
       "page": "112",
       "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "LEVIATHAN",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "114:4",
+      "label": "brḥ",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "114",
+      "source": "huehnergard-syllabic"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0362",
+      "label": "barû",
+      "note": "The article mentions this word; its relation to the Akkadian word is doubtful.",
+      "page": "213",
+      "source": "eda"
     }
   ]
 }

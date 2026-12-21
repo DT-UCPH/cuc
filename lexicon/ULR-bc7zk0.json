@@ -45,20 +45,6 @@
       "source": "huehnergard"
     },
     {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "išt-I",
-      "source": "lupt"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "išt-II",
-      "source": "lupt"
-    },
-    {
       "by": "link-books",
       "decided": "review",
       "evidence": "same spelling only",
@@ -84,6 +70,20 @@
       "label": "išt",
       "page": "11",
       "source": "kwu"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "FIRE",
+      "note": "The article is about this name.",
+      "source": "ddd"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "išt-II",
+      "note": "the article is about the goddess",
+      "source": "lupt"
     }
   ]
 }

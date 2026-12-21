@@ -43,13 +43,6 @@
       "confidence": 1.0,
       "decided": "auto",
       "evidence": "only candidate for this lemma",
-      "key": "bšr-I",
-      "source": "lupt"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
       "key": "bšr-II",
       "source": "lupt"
     },
@@ -70,6 +63,15 @@
       "label": "bš/śr",
       "page": "115",
       "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0814",
+      "label": "bišru",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "444",
+      "source": "eda"
     }
   ]
 }

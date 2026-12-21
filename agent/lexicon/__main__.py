@@ -12,6 +12,7 @@ from .additions import add_words
 from .books import BOOKS, link_articles, read_articles, read_dulat_entries, report as books_report
 from .evidence import read_dulat, read_eupt
 from .model import UNLINKED, check_lexicon, format_lexeme, load_json, read_lexicon
+from .moves import apply_moves
 from .ulr_import import import_registry
 
 DEFAULT = Path("lexicon")
@@ -58,13 +59,32 @@ def add_list(arguments) -> int:
     path = arguments.directory / UNLINKED
     unlinked = load_json(path.read_text(encoding="utf-8")) if path.is_file() else {}
     made = add_words(documents, unlinked, load_json(arguments.words.read_text(encoding="utf-8")), arguments.by)
-    for identifier, document in documents.items():
-        text = format_lexeme(document)
-        if text != before.get(identifier):
-            (arguments.directory / f"{identifier}.json").write_bytes(text.encode("utf-8"))
+    write_changes(arguments.directory, documents, before)
     path.write_bytes(format_lexeme(unlinked).encode("utf-8"))
     print(f"{len(made)} new lexemes")
     return print_issues(check_lexicon(arguments.directory))
+
+
+def move_links(arguments) -> int:
+    issues = check_lexicon(arguments.directory)
+    if issues:
+        return print_issues(issues)
+    documents = read_lexicon(arguments.directory)
+    before = {identifier: format_lexeme(document) for identifier, document in documents.items()}
+    made = apply_moves(documents, load_json(arguments.moves.read_text(encoding="utf-8")), arguments.by)
+    changed = write_changes(arguments.directory, documents, before)
+    print(f"{changed} lexemes changed, {len(made)} of them new")
+    return print_issues(check_lexicon(arguments.directory))
+
+
+def write_changes(directory: Path, documents: dict, before: dict[str, str]) -> int:
+    changed = 0
+    for identifier, document in documents.items():
+        text = format_lexeme(document)
+        if text != before.get(identifier):
+            (directory / f"{identifier}.json").write_bytes(text.encode("utf-8"))
+            changed += 1
+    return changed
 
 
 def print_issues(issues) -> int:
@@ -100,6 +120,11 @@ def main(argv=None) -> int:
     add.add_argument("words", type=Path, help="the list (JSON)")
     add.add_argument("directory", type=Path, nargs="?", default=DEFAULT)
     add.add_argument("--by", required=True, help="who or what wrote the list")
+    move = commands.add_parser("move-links", help="link articles to other lexemes, and merge lexemes, from a list "
+                                                  "(moves.py describes it)")
+    move.add_argument("moves", type=Path, help="the list (JSON)")
+    move.add_argument("directory", type=Path, nargs="?", default=DEFAULT)
+    move.add_argument("--by", required=True, help="who or what wrote the list")
     arguments = parser.parse_args(argv)
 
     if arguments.command == "check":
@@ -114,6 +139,8 @@ def main(argv=None) -> int:
         return print_issues(check_lexicon(arguments.directory))
     if arguments.command == "add-words":
         return add_list(arguments)
+    if arguments.command == "move-links":
+        return move_links(arguments)
     if arguments.command == "link-books":
         return link_books(arguments)
     if bool(arguments.lupt_glossary) != bool(arguments.eupt_philology):

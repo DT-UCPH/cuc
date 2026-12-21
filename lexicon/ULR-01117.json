@@ -50,20 +50,6 @@
       "confidence": 1.0,
       "decided": "auto",
       "evidence": "only candidate for this lemma",
-      "key": "brk-I",
-      "source": "lupt"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "brk-II",
-      "source": "lupt"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
       "key": "brk-III",
       "source": "lupt"
     },
@@ -100,6 +86,24 @@
       "label": "brk",
       "page": "113",
       "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "115:1",
+      "label": "brk",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "115",
+      "source": "huehnergard-syllabic"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0427",
+      "label": "birku",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "248",
+      "source": "eda"
     }
   ]
 }

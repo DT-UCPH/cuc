@@ -1,52 +1,5 @@
 {
-  "homonym": "I",
   "id": "ULR-05119",
-  "language": "ugaritic",
-  "lemma": "mid",
-  "pos": "functor",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT mid-II): functor 3, noun 3, adjective 2, verb 1; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "viel, sehr",
-        "en": "much, very",
-        "he": "מאוד",
-        "ru": "много, очень",
-        "uk": "багато, дуже"
-      },
-      "id": "ULR-05119-1",
-      "pos": "adverb",
-      "uncertain": [
-        "pos"
-      ]
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 3.0,
-      "decided": "auto",
-      "evidence": "scored 3.00 vs 2.00",
-      "key": "mỉd",
-      "source": "huehnergard"
-    },
-    {
-      "confidence": 3.0,
-      "decided": "auto",
-      "evidence": "scored 3.00 vs 1.00",
-      "key": "mid-I",
-      "source": "lupt"
-    },
-    {
-      "confidence": 3.0,
-      "decided": "auto",
-      "evidence": "scored 3.00 vs 1.00",
-      "key": "mid-II",
-      "source": "lupt"
-    }
-  ],
-  "uncertain": [
-    "pos"
-  ]
+  "mergedInto": "ULR-ejdtsp",
+  "note": "the same adverb"
 }

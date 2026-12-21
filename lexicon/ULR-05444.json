@@ -1,41 +1,5 @@
 {
   "id": "ULR-05444",
-  "language": "ugaritic",
-  "lemma": "ʕrw",
-  "pos": "noun",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ˁrw): noun 1, verb 1; gloss: KWU, LUPT",
-      "gender": [
-        "m"
-      ],
-      "gloss": {
-        "de": "Blöße",
-        "en": "bareness",
-        "he": "ערווה",
-        "ru": "нагота",
-        "uk": "нагота"
-      },
-      "id": "ULR-05444-1",
-      "pos": "noun",
-      "uncertain": [
-        "gloss",
-        "pos"
-      ]
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ˁrw",
-      "source": "lupt"
-    }
-  ],
-  "uncertain": [
-    "pos"
-  ]
+  "mergedInto": "ULR-00483",
+  "note": "its only article was about this verb"
 }
