@@ -3231,6 +3231,7 @@ def lint_file(
                                 surface,
                                 a_var,
                                 feature_message,
+                                field="pos",
                             )
                         )
                     if d_tokens and len(p_tokens) > len(d_tokens):

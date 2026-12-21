@@ -41,6 +41,34 @@ def validator():
     return Draft202012Validator(schema)
 
 
+@lru_cache(maxsize=1)
+def annotation_validator():
+    """The rules for one annotation of a document."""
+    schema = validator().schema
+    return Draft202012Validator({"$schema": schema["$schema"], "$ref": "#/$defs/annotation", "$defs": schema["$defs"]})
+
+
+@lru_cache(maxsize=50_000)
+def annotation_schema_errors(text: str) -> tuple:
+    """Where and how an annotation, given as JSON, breaks the schema. An edit leaves nearly all of them as they were."""
+    return tuple((tuple(error.absolute_path), error.message)
+                 for error in annotation_validator().iter_errors(json.loads(text)))
+
+
+def schema_errors(document: dict) -> list[dict]:
+    """The same errors as the schema gives for the whole document, without checking an annotation twice."""
+    annotations = document.get("annotations")
+    if not isinstance(annotations, list):
+        found = [(tuple(error.absolute_path), error.message) for error in validator().iter_errors(document)]
+    else:
+        found = [(tuple(error.absolute_path), error.message)
+                 for error in validator().iter_errors({**document, "annotations": []})]
+        for index, annotation in enumerate(annotations):
+            text = json.dumps(annotation, ensure_ascii=False, sort_keys=True)
+            found += [(("annotations", index, *path), message) for path, message in annotation_schema_errors(text)]
+    return [{"path": "/" + "/".join(map(str, path)), "message": message} for path, message in found]
+
+
 def annotation_metadata(alternative=None, *, overrides=None):
     """The language and writing system of an analysis, or of a word in TF, with `overrides` applied."""
     fields = {"language": "language", "writingSystem": "writing system"}
@@ -82,10 +110,7 @@ def validate_document(document, source: TabletSource | None = None) -> list[dict
                             "Convert the file with: python -m agent.annotations upgrade FILE"}]
     if document["schemaVersion"] != 3:
         return [{"message": f"Unsupported annotation schema version {document['schemaVersion']}"}]
-    errors = [
-        {"path": "/" + "/".join(map(str, error.absolute_path)), "message": error.message}
-        for error in validator().iter_errors(document)
-    ]
+    errors = schema_errors(document)
     if errors:
         return errors
 

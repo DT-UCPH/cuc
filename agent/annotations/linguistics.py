@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from functools import lru_cache
 from pathlib import Path
 import sys
 
@@ -64,21 +65,33 @@ def lint_rows(annotations: list[dict]) -> tuple[list[str], dict]:
     return lines, locations
 
 
+@lru_cache(maxsize=64)
+def table_issues(tablet: str, lines: tuple[str, ...]) -> tuple:
+    """What the linter says about a table. Saving one word compares the tablet before and after it,
+    and the tablet before it is the one after the last save."""
+    from linter.lint import (
+        lint_file, load_generic_override_analyses, load_generic_override_lexemes,
+        load_onomastic_override_pos,
+    )
+
+    data = Path(__file__).resolve().parents[1] / "data_sources"
+    issues = lint_file(
+        Path(f"{tablet}.json"), {}, {}, {}, {}, {}, None, None, db_checks=False, lines=list(lines),
+        generic_override_lexemes=load_generic_override_lexemes(data / "generic_parsing_overrides.tsv"),
+        generic_override_analyses=load_generic_override_analyses(data / "generic_parsing_overrides.tsv"),
+        onomastic_override_pos=load_onomastic_override_pos(data / "onomastic_gloss_overrides.tsv"),
+    )
+    return tuple((issue.line_no, issue.level, issue.message, getattr(issue, "field", None) or "analysis")
+                 for issue in issues)
+
+
 def lint_morphology(document: dict) -> list[dict]:
     # The existing standalone linter imports other agent modules by name.
     agent_dir = Path(__file__).resolve().parents[1]
     if str(agent_dir) not in sys.path:
         sys.path.insert(0, str(agent_dir))
-    from linter.lint import (
-        lint_file, load_generic_override_analyses, load_generic_override_lexemes,
-        load_onomastic_override_pos,
-    )
     from tablet_json import is_checked
 
-    generic_path = agent_dir / "data_sources" / "generic_parsing_overrides.tsv"
-    lexemes = load_generic_override_lexemes(generic_path)
-    analyses = load_generic_override_analyses(generic_path)
-    onomastics = load_onomastic_override_pos(agent_dir / "data_sources" / "onomastic_gloss_overrides.tsv")
     # The Ugaritic rules apply to the analyses that read a word as Ugaritic.
     checked = [{**item, "alternatives": rows} for item in document["annotations"] if (rows := [
         row for row in item["alternatives"]
@@ -90,14 +103,6 @@ def lint_morphology(document: dict) -> list[dict]:
         if not group:
             continue
         lines, locations = lint_rows(group)
-        issues = lint_file(
-            Path(f"{document['tablet']}.json"), {}, {}, {}, {}, {}, None, None, db_checks=False, lines=lines,
-            generic_override_lexemes=lexemes, generic_override_analyses=analyses,
-            onomastic_override_pos=onomastics,
-        )
-        for issue in issues:
-            output.append({
-                **locations.get(issue.line_no, {}), "severity": issue.level, "message": issue.message,
-                "field": getattr(issue, "field", None) or "analysis",
-            })
+        for line, level, message, field in table_issues(document["tablet"], tuple(lines)):
+            output.append({**locations.get(line, {}), "severity": level, "message": message, "field": field})
     return output
