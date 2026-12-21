@@ -1,45 +1,5 @@
 {
-  "homonym": "I",
   "id": "ULR-05116",
-  "language": "ugaritic",
-  "lemma": "mh",
-  "pos": "functor",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT mh-I): functor 3, pronoun 3; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "was?",
-        "en": "what?",
-        "he": "מה?",
-        "ru": "что?",
-        "uk": "що?"
-      },
-      "id": "ULR-05116-1",
-      "pos": "adverb",
-      "uncertain": [
-        "pos"
-      ]
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 3.0,
-      "decided": "auto",
-      "evidence": "scored 3.00 vs 1.00",
-      "key": "mh-I",
-      "source": "lupt"
-    },
-    {
-      "confidence": 3.0,
-      "decided": "auto",
-      "evidence": "scored 3.00 vs 1.00",
-      "key": "mh-II",
-      "source": "lupt"
-    }
-  ],
-  "uncertain": [
-    "pos"
-  ]
+  "mergedInto": "ULR-02065",
+  "note": "the same question word; LUPT writes mh"
 }

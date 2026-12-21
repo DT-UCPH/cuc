@@ -1,37 +1,5 @@
 {
   "id": "ULR-05127",
-  "language": "ugaritic",
-  "lemma": "mqr",
-  "pos": "noun",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "variant of ULR-02067; gloss: KWU, LUPT",
-      "gender": [
-        "m"
-      ],
-      "gloss": {
-        "de": "Quelle",
-        "en": "spring",
-        "he": "מקור",
-        "ru": "источник",
-        "uk": "джерело"
-      },
-      "id": "ULR-05127-1",
-      "pos": "noun"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 3.0,
-      "decided": "auto",
-      "evidence": "scored 3.00 vs 1.00",
-      "key": "mqr",
-      "source": "lupt"
-    }
-  ],
-  "variants": [
-    "ULR-02067"
-  ]
+  "mergedInto": "ULR-02067",
+  "note": "the same word; LUPT writes mqr"
 }

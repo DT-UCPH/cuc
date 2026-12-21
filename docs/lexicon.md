@@ -66,6 +66,8 @@ treat it.
   `lexicon/unlinked-entries.json`, with the reason.
 - `python -m agent.lexicon add-words WORDS.json --by NAME` adds the words of a
   dictionary that the lexicon does not have yet, or links them to lexemes it has.
+- `python -m agent.lexicon move-links LIST.json --by NAME` links articles to other lexemes
+  and merges lexemes that repeat each other.
 
 `agent/lexicon/schema-v1.json` describes every field. Check the files after a
 change:

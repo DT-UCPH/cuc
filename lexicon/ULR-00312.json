@@ -37,15 +37,6 @@
       "source": "glos"
     },
     {
-      "by": "claude-preliminary",
-      "confidence": 1.0,
-      "decided": "review",
-      "evidence": "only candidate for this lemma",
-      "key": "ystrn",
-      "note": "LUPT lists ystrn as a Gt form of the root srr",
-      "source": "lupt"
-    },
-    {
       "by": "link-books",
       "decided": "review",
       "evidence": "same spelling only",
@@ -71,6 +62,13 @@
       "label": "srr / swr",
       "page": "301",
       "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "srr-II",
+      "note": "the article is about the setting of the sun",
+      "source": "lupt"
     }
   ]
 }

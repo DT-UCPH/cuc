@@ -40,7 +40,7 @@ def add_words(documents: dict[str, dict], unlinked: dict, words: list[dict], by:
                 {**about, "decided": decided, **({"note": word["note"]} if word.get("note") else {})} for about in abouts]
         if "lexeme" in word:
             identifier = new_lexeme_id(documents)
-            documents[identifier] = _document(identifier, word["lexeme"], abouts, by)
+            documents[identifier] = new_document(identifier, word["lexeme"], abouts, by)
             made.append(identifier)
             spelled[word["lexeme"]["language"], word["lexeme"]["lemma"]].append(identifier)
         elif not targets:
@@ -55,7 +55,7 @@ def add_words(documents: dict[str, dict], unlinked: dict, words: list[dict], by:
     return made
 
 
-def _document(identifier, lexeme, abouts, by):
+def new_document(identifier, lexeme, abouts, by):
     sense = {"id": f"{identifier}-1", "decided": "auto", "by": by}
     sense |= {field: lexeme[field] for field in ("pos", "gloss", "uncertain") if lexeme.get(field)}
     document = {"id": identifier, "senses": [sense], "sources": [{**about, "decided": "auto"} for about in abouts]}

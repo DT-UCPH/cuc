@@ -116,15 +116,6 @@
     },
     {
       "by": "link-books",
-      "decided": "review",
-      "evidence": "3 KTU lines in common with DULAT; kwu 49:5 fits better",
-      "key": "48:12",
-      "label": "√ḥwy₃",
-      "page": "48",
-      "source": "kwu"
-    },
-    {
-      "by": "link-books",
       "decided": "auto",
       "evidence": "same gloss",
       "key": "49:5",
@@ -140,6 +131,13 @@
       "label": "ḥwy/h",
       "page": "165",
       "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥwy-I",
+      "note": "the article is about the verb",
+      "source": "lupt"
     }
   ]
 }

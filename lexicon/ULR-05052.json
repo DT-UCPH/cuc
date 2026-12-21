@@ -1,40 +1,5 @@
 {
   "id": "ULR-05052",
-  "language": "ugaritic",
-  "lemma": "grdš",
-  "pos": "proper_name",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT grdš): proper_name 2, verb 2; gloss: KWU, LUPT",
-      "gender": [
-        "m"
-      ],
-      "gloss": {
-        "de": "Personenname",
-        "en": "personal name",
-        "he": "שם פרטי",
-        "ru": "личное имя",
-        "uk": "особове ім'я"
-      },
-      "id": "ULR-05052-1",
-      "pos": "personal_name",
-      "uncertain": [
-        "pos"
-      ]
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "grdš",
-      "source": "lupt"
-    }
-  ],
-  "uncertain": [
-    "pos"
-  ]
+  "mergedInto": "ULR-00105",
+  "note": "its only article was about this verb"
 }

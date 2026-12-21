@@ -60,20 +60,6 @@
       "source": "huehnergard"
     },
     {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "išt-I",
-      "source": "lupt"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "išt-II",
-      "source": "lupt"
-    },
-    {
       "by": "link-books",
       "decided": "review",
       "evidence": "same spelling only",
@@ -108,6 +94,13 @@
       "note": "The article is about this word in syllabic spelling.",
       "page": "110",
       "source": "huehnergard-syllabic"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "išt-I",
+      "note": "the article means fire",
+      "source": "lupt"
     }
   ]
 }

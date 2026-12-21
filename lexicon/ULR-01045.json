@@ -43,13 +43,6 @@
       "confidence": 1.0,
       "decided": "auto",
       "evidence": "only candidate for this lemma",
-      "key": "bky-I",
-      "source": "lupt"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
       "key": "bky-II",
       "source": "lupt"
     },
@@ -79,6 +72,13 @@
       "note": "The article compares this word with an Akkadian one.",
       "page": "148",
       "source": "eda"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bk-II",
+      "note": "the article means weeping",
+      "source": "lupt"
     }
   ]
 }
