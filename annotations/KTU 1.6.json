@@ -14349,7 +14349,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. prefix? 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -14484,7 +14484,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. prefix? 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -14650,8 +14650,32 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!ˤtq[~n",
-          "comments": [],
+          "analysis": "!y!ˤtq[n",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Dual, “two days pass”; the ending -n is that of the long form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "689"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 689"
+                },
+                {
+                  "kind": "text",
+                  "text": ". So also EUPT. The same phrase is in 1.1 V:3 and V:16."
+                }
+              ],
+              "created": "2026-12-22T23:18:30+00:00"
+            }
+          ],
           "gloss": "to pass",
           "id": "54ccb315-47dc-54cd-8fc9-05647cb01bab",
           "language": "ugaritic",
@@ -14661,7 +14685,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. du. + energic -n",
+          "pos": "vb G prefc. long 3 m. du.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -14847,7 +14871,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 3 f. sg. + 3 m. sg. suff.",
+          "pos": "vb D prefc. pret./long 3 f. sg. + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -15572,7 +15596,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. pret./long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -15780,6 +15804,25 @@
                   "text": "DULAT s.v. /ṣ-q/ Š."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "592"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 592"
+                },
+                {
+                  "kind": "text",
+                  "text": " takes it as the short form for the past; the spelling does not show it."
+                }
+              ],
+              "created": "2026-12-22T23:18:30+00:00"
             }
           ],
           "gloss": "to grip",
@@ -15791,7 +15834,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Š prefc. 3 f. sg. + energic -n + 3 m. sg. suff.",
+          "pos": "vb Š prefc. pret. 3 f. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -15960,7 +16003,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -16105,7 +16148,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. pret./long 3 f. sg.",
           "reading": "t[ṣ]ḥ",
           "writingSystem": "alphabetic"
         }
@@ -16370,21 +16413,6 @@
     {
       "alternatives": [
         {
-          "analysis": "ˤn(y(I)[",
-          "comments": [],
-          "gloss": "to answer",
-          "id": "9005f20b-ef9c-511a-a0a5-ca7ae3b89077",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00472"
-            }
-          ],
-          "parallels": [],
-          "pos": "vb G suffc. 3 m. sg.",
-          "writingSystem": "alphabetic"
-        },
-        {
           "analysis": "!!ˤn(y(I)[/",
           "comments": [
             {
@@ -16420,7 +16448,22 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf.",
+          "pos": "vb G inf. abs. case?",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ˤn(y(I)[",
+          "comments": [],
+          "gloss": "to answer",
+          "id": "9005f20b-ef9c-511a-a0a5-ca7ae3b89077",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00472"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -16662,6 +16705,45 @@
     {
       "alternatives": [
         {
+          "analysis": "!t==!(ʔ&arš[n",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“What do you desire?”: the ending -n of the long form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "458"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 458"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T23:18:30+00:00"
+            }
+          ],
+          "gloss": "to request, desire",
+          "id": "ffe3c381-e5bb-4d7d-9a2e-7b47e55f92e0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00440"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 2 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
           "analysis": "!t==!(ʔ&arš[+n=",
           "comments": [
             {
@@ -16693,11 +16775,11 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 f. sg. + 1 c. sg. suff.",
+          "pos": "vb G prefc. prefix? 2 f. sg. + 1 c. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!t==!(ʔ&arš[+n=:d",
+          "analysis": "!t==!(ʔ&arš[n:d",
           "comments": [
             {
               "content": [
@@ -16706,6 +16788,29 @@
                   "text": "EUPT: D-stem (unwritten gemination; both viable)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The D stem is the other possibility in "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "458"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 458"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T23:18:30+00:00"
             }
           ],
           "gloss": "to request, desire",
@@ -16718,7 +16823,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 2 f. sg. + 1 c. sg. suff.",
+          "pos": "vb D prefc. long 2 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -16944,6 +17049,25 @@
                   "text": "Gt with elided h; cf. ttlk 1.5 VI:26."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "689"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 689"
+                },
+                {
+                  "kind": "text",
+                  "text": " takes itlk and aṣd as long forms, because the same phrase has a long form where the spelling shows it (1.23:67–68)."
+                }
+              ],
+              "created": "2026-12-22T23:18:30+00:00"
             }
           ],
           "gloss": "to go, roam",
@@ -16955,7 +17079,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Gt prefc. 1 c. sg.",
+          "pos": "vb Gt prefc. long 1 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -17039,7 +17163,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg.",
+          "pos": "vb G prefc. long 1 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -18147,7 +18271,7 @@
             }
           ],
           "parallels": [],
-          "pos": "TN gen.",
+          "pos": "TN f. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -18187,6 +18311,29 @@
                   "text": "ngš ank 'I myself approached' (inf. + pron.; DULAT cites /n-g-š/ here)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Infinitive for the past tense, with the subject ank “I”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "484"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 484"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T23:18:30+00:00"
             }
           ],
           "gloss": "to approach, meet",
@@ -18198,22 +18345,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. abs.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "ngš[",
-          "comments": [],
-          "gloss": "to approach, meet",
-          "id": "5d892378-d184-5394-8c42-8c8d986a7feb",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00198"
-            }
-          ],
-          "parallels": [],
-          "pos": "vb G suffc. 3 m. sg.",
+          "pos": "vb G inf. abs. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -18379,6 +18511,42 @@
                   "text": "ˤdbnn ank '(it is) I (who) made him (like a lamb in my mouth)'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Infinitive like ngš before it: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "503"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 503"
+                },
+                {
+                  "kind": "text",
+                  "text": "; so also "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "124"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 124"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T23:18:30+00:00"
             }
           ],
           "gloss": "to put, place",
@@ -18390,12 +18558,36 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. abs. + energic -n + 3 m. sg. suff.",
+          "pos": "vb G inf. abs. case? + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "ˤdb[~n+(h&n",
-          "comments": [],
+          "analysis": "!(ʔ!ˤdb[~n+(h&n",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The other possibility in "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "503"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 503"
+                },
+                {
+                  "kind": "text",
+                  "text": ": a prefix form “I put him”, with the aleph of the 1st person not written."
+                }
+              ],
+              "created": "2026-12-22T23:18:30+00:00"
+            }
+          ],
           "gloss": "to put, place",
           "id": "95251ecd-23cf-5e17-beb2-13e2134f865d",
           "language": "ugaritic",
@@ -18405,7 +18597,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G suffc. 3 m. sg. + energic -n + 3 m. sg. suff.",
+          "pos": "vb G prefc. pret. 1 c. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -18851,6 +19043,46 @@
     {
       "alternatives": [
         {
+          "analysis": "ḫt(ʔ[/&u",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“He is to be crushed”: Notarius 2019, “The Passive Participle in Ugaritic”, Aula Orientalis 37, p. 336. So also "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "476"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 476"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The tablet has ḫtu, without the n that the edition adds."
+                }
+              ],
+              "created": "2026-12-22T23:18:30+00:00"
+            }
+          ],
+          "gloss": "to be crushed",
+          "id": "edb29b24-daac-4248-bb32-66c7f6794042",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00543"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G pass. ptcpl. m. sg. abs. nom.",
+          "reading": "ḫtu",
+          "writingSystem": "alphabetic"
+        },
+        {
           "analysis": "]n]ḫt(ʔ[&u",
           "comments": [
             {
@@ -19143,6 +19375,58 @@
           ],
           "parallels": [],
           "pos": "n. m. sg. cstr. acc.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!!l(ʔ&a(y(II)[/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The heavens were powerless”: an infinitive for the past tense, "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "666"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 666"
+                },
+                {
+                  "kind": "text",
+                  "text": ". "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "167"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 167"
+                },
+                {
+                  "kind": "text",
+                  "text": " also has the infinitive, but translates “became strong”."
+                }
+              ],
+              "created": "2026-12-22T23:18:30+00:00"
+            }
+          ],
+          "gloss": "to be weak, exhausted",
+          "id": "f3f01aba-ad5e-4e52-9442-7dea786b1ed0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00151"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G inf. abs. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -19601,18 +19885,30 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!ˤtq[~n",
+          "analysis": "!y!ˤtq[n",
           "comments": [
             {
               "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "To check: Is the -n the energic ending, as in this analysis, or the ending of the long dual? EUPT has the long dual. The same phrase is analysed as a long dual in KTU 1.1 V:3 and V:16."
+                  "text": "Dual, “two days pass”; the ending -n is that of the long form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "689"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 689"
+                },
+                {
+                  "kind": "text",
+                  "text": ". So also EUPT. The same phrase is in 1.1 V:3 and V:16."
                 }
               ],
-              "created": "2026-12-22T19:00:00+00:00",
-              "internal": true
+              "created": "2026-12-22T23:18:30+00:00"
             }
           ],
           "gloss": "to pass",
@@ -19624,7 +19920,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. du. + energic -n",
+          "pos": "vb G prefc. long 3 m. du.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -20007,7 +20303,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 3 f. sg. + 3 m. sg. suff.",
+          "pos": "vb D prefc. pret./long 3 f. sg. + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -20683,7 +20979,27 @@
       "alternatives": [
         {
           "analysis": "!t!(ʔ&iḫd[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "698"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 698"
+                },
+                {
+                  "kind": "text",
+                  "text": " takes all six verbs of II:30–35 (tiḫd, tbqʿnn, tdrynn, tšrpnn, tṭḥnn, tdrʿnn) as short forms for the past; the spelling does not show it."
+                }
+              ],
+              "created": "2026-12-22T23:18:30+00:00"
+            }
+          ],
           "gloss": "to seize, grasp",
           "id": "a675b010-1fd5-5474-92d4-f005290eaff3",
           "language": "ugaritic",
@@ -20694,7 +21010,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. pret. 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -20988,7 +21304,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg. + energic -n + 3 m. sg. suff.",
+          "pos": "vb G prefc. pret. 3 f. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -21123,7 +21439,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg. + energic -n + 3 m. sg. suff.",
+          "pos": "vb G prefc. pret. 3 f. sg. + energic -n + 3 m. sg. suff.",
           "reading": "tdrynn",
           "writingSystem": "alphabetic"
         }
@@ -21256,7 +21572,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg. + energic -n + 3 m. sg. suff.",
+          "pos": "vb G prefc. pret. 3 f. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -21400,7 +21716,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg. + energic -n + 3 m. sg. suff.",
+          "pos": "vb G prefc. pret. 3 f. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -21535,7 +21851,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg. + energic -n + 3 m. sg. suff.",
+          "pos": "vb G prefc. pret. 3 f. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -21717,7 +22033,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!(ʔ&ikl[",
+          "analysis": "!t!(ʔ&ikl[:w",
           "comments": [
             {
               "content": [
@@ -21726,6 +22042,29 @@
                   "text": "Collective subject ˤṣrm."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Plural without -n, the short form, as the subject is the birds: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "697"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 697"
+                },
+                {
+                  "kind": "text",
+                  "text": ". In the list of forms, p. 611, Tropper has it as 3 f. sg."
+                }
+              ],
+              "created": "2026-12-22T23:18:30+00:00"
             }
           ],
           "gloss": "to eat, devour",
@@ -21737,7 +22076,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. pret. 3 m. pl.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -21950,8 +22289,32 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!kly[:d",
-          "comments": [],
+          "analysis": "!t!kly[:d:w",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Plural without -n, the short form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "669"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 669"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T23:18:30+00:00"
+            }
+          ],
           "gloss": "to finish (off), consume",
           "id": "ccd499cc-9397-57e3-9260-caec35925ae3",
           "language": "ugaritic",
@@ -21961,7 +22324,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 3 f. sg.",
+          "pos": "vb D prefc. pret. 3 m. pl.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -22181,7 +22544,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
