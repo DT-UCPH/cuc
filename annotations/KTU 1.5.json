@@ -50,7 +50,18 @@
       "alternatives": [
         {
           "analysis": "!t=!mḫṣ[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The spelling does not show whether this is the short or the long form. The parallel tkly in the next line is long."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
+            }
+          ],
           "gloss": "to wound, beat, crush, kill",
           "id": "57a05c06-ada5-555d-97e9-0ae0b5f14b80",
           "language": "ugaritic",
@@ -60,7 +71,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 m. sg.",
+          "pos": "vb G prefc. pret./long 2 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -242,7 +253,31 @@
       "alternatives": [
         {
           "analysis": "!t=!kly[:d",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The written -y shows the long form, tukalliyu: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "669"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 669"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
+            }
+          ],
           "gloss": "to finish (off), destroy, drain",
           "id": "6f747ae2-f834-5b8c-a2fa-64347c00c803",
           "language": "ugaritic",
@@ -253,7 +288,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 2 m. sg.",
+          "pos": "vb D prefc. long 2 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -505,7 +540,7 @@
             }
           ],
           "parallels": [],
-          "pos": "rel. pn.",
+          "pos": "rel. pn. m. sg. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -547,7 +582,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num. f. sg.",
+          "pos": "num. card. f. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -621,7 +656,31 @@
       "alternatives": [
         {
           "analysis": "!t!ṯkḥ[:w",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Without -n this is the short form. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "141"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 141"
+                },
+                {
+                  "kind": "text",
+                  "text": " takes it as past (“the heavens grew hot, they withered”), EUPT as a wish or a question about the future."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
+            }
+          ],
           "gloss": "to burn",
           "id": "65ad6620-f70d-519c-a48f-effddda2e554",
           "language": "ugaritic",
@@ -632,7 +691,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. pl.",
+          "pos": "vb G prefc. pret./juss. 3 m. pl.",
           "writingSystem": "alphabetic"
         },
         {
@@ -657,7 +716,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. du.",
+          "pos": "vb G prefc. pret./juss. 3 m. du.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -689,7 +748,27 @@
       "alternatives": [
         {
           "analysis": "!t!]t]rp(y[:d:w",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "571"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 571"
+                },
+                {
+                  "kind": "text",
+                  "text": " takes ttrp as the 2nd person masculine singular of the preterite, and rather as G or D of t-r-p “to treat with contempt”; he leaves open whether šmm is its object."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
+            }
+          ],
           "gloss": "to slacken",
           "id": "113e50bf-a9a1-5b57-bb78-21c0a2efdca7",
           "language": "ugaritic",
@@ -699,7 +778,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb tD prefc. 3 m. pl.",
+          "pos": "vb tD prefc. pret./juss. 3 m. pl.",
           "writingSystem": "alphabetic"
         },
         {
@@ -723,7 +802,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb tD prefc. 3 m. du.",
+          "pos": "vb tD prefc. pret./juss. 3 m. du.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -807,7 +886,7 @@
               ]
             }
           ],
-          "gloss": "",
+          "gloss": "belly, entrails",
           "id": "743d6c01-d3b8-5ff2-ae9a-29cfc79ec92b",
           "language": "ugaritic",
           "lexemes": [
@@ -816,7 +895,7 @@
             }
           ],
           "parallels": [],
-          "pos": "",
+          "pos": "n. gender? sg. abs. case?",
           "writingSystem": "alphabetic"
         },
         {
@@ -956,7 +1035,7 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!(ʔ&i!pdk[",
+          "analysis": "!(ʔ&i!pd(d[+k",
           "comments": [
             {
               "content": [
@@ -965,18 +1044,41 @@
                   "text": "UNP: 'let me tear you to pieces' (juss.?/impv.?)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "From p-d-d with the suffix “you”: “I myself will crush you in pieces”, "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gibson",
+                    "page": "68"
+                  },
+                  "source": "gibson",
+                  "text": "Gibson, p. 68"
+                },
+                {
+                  "kind": "text",
+                  "text": ". EUPT also has the 1st person with the suffix -k."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
             }
           ],
-          "gloss": "",
+          "gloss": "to crush, tear to pieces",
           "id": "e889e95d-17ba-5937-8e0a-fcbe32bf3d84",
           "language": "ugaritic",
           "lexemes": [
             {
-              "unresolved": "unidentified"
+              "id": "ULR-00238"
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg.",
+          "pos": "vb G prefc. juss. 1 c. sg. + 2 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1050,7 +1152,31 @@
       "alternatives": [
         {
           "analysis": "!(ʔ&i!sp(ʔ[&i",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The -i shows a form without a final vowel, the short form: “let me eat”, "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "117"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 117"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
+            }
+          ],
           "gloss": "to devour, eat, consume > to be consumed > fodder > give to eat > to feed, to serve > to eat",
           "id": "bc95d1ac-e0ca-5d66-82c1-03dc0da32519",
           "language": "ugaritic",
@@ -1060,7 +1186,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg.",
+          "pos": "vb G prefc. juss. 1 c. sg.",
           "writingSystem": "alphabetic"
         },
         {
@@ -1073,6 +1199,29 @@
                   "text": "DULAT: 'I was consumed piece by piece (?)'. The N formative is not written — it assimilates to the following s — so it is reconstructed."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The -i shows the short form. As “I was consumed” it is a preterite; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "538"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 538"
+                },
+                {
+                  "kind": "text",
+                  "text": " takes the N stem as active and the form as a jussive, “I want to eat”."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
             }
           ],
           "gloss": "to devour, eat, consume > to be consumed > fodder > give to eat > to feed, to serve > to eat",
@@ -1084,7 +1233,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb N prefc. 1 c. sg.",
+          "pos": "vb N prefc. pret./juss. 1 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1301,7 +1450,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg. + encl. -m",
+          "pos": "vb G prefc. prefix? 1 c. sg. + encl. -m",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1394,7 +1543,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. juss. 3 m. sg.",
           "writingSystem": "alphabetic"
         },
         {
@@ -1995,8 +2144,32 @@
     {
       "alternatives": [
         {
-          "analysis": "tbˤ[:w",
-          "comments": [],
+          "analysis": "tbˤ[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Dual, as the subject is the two messengers Gapn and Ugar: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "468"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 468"
+                },
+                {
+                  "kind": "text",
+                  "text": ". So also in the parallel lines 1.5 II:13 and 1.2 I:19."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
+            }
+          ],
           "gloss": "to go",
           "id": "4398eee7-2240-5d42-a663-886c0822fff7",
           "language": "ugaritic",
@@ -2007,7 +2180,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G suffc. 3 m. pl.",
+          "pos": "vb G suffc. 3 m. du.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2131,6 +2304,29 @@
                   "text": "Tania Notarius rejects the participle here; at II:13 she cites the absent plural/dual ending and negation. Tropper (2012), p. 634: prefix conjugation 3 m. du. at 1.2 I:19, 1.5 I:9 and II:13."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "If this is the prefix conjugation, it is the short form for the past: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "712"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 712"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
             }
           ],
           "gloss": "to sit down",
@@ -2143,7 +2339,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. du.",
+          "pos": "vb G prefc. pret. 3 m. du.",
           "writingSystem": "alphabetic"
         },
         {
@@ -2210,7 +2406,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. abs. nom.",
+          "pos": "n. m. du. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2325,8 +2521,32 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!(ytn[:w",
-          "comments": [],
+          "analysis": "!y=!(ytn[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Dual, short form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "635"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 635"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
+            }
+          ],
           "gloss": "to give",
           "id": "14ab4796-72f5-509f-9e3a-a6ff1cfbb33f",
           "language": "ugaritic",
@@ -2336,11 +2556,11 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. pl.",
+          "pos": "vb G prefc. pret. 3 m. du.",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "ytn[:w",
+          "analysis": "ytn[",
           "comments": [],
           "gloss": "to give",
           "id": "68da8e1f-7b89-56bf-966b-9f59fed2936f",
@@ -2351,7 +2571,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G suffc. 3 m. pl.",
+          "pos": "vb G suffc. 3 m. du.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2644,6 +2864,42 @@
                   "text": "Subjects Gapn-and-Ugar. w yˤn gpn w ugr, with two divine subjects; EUPT reads yaˁnî(/â) G-PKK 3.m.du."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Without -y this is the short form, used for the past: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "661"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 661"
+                },
+                {
+                  "kind": "text",
+                  "text": ". He takes it as a singular before two subjects ("
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "887"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 887"
+                },
+                {
+                  "kind": "text",
+                  "text": "), EUPT as a dual."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
             }
           ],
           "gloss": "to answer",
@@ -2655,7 +2911,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. du.",
+          "pos": "vb G prefc. pret. 3 m. sg./du.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3878,7 +4134,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. sg. abs. acc.",
+          "pos": "n. f. sg. abs. nom./acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3910,7 +4166,18 @@
       "alternatives": [
         {
           "analysis": "!t!kšd[:w",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The plural without -n is the short form, though the sentence is about what the bulls always do."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
+            }
+          ],
           "gloss": "to search for",
           "id": "73d80a97-8fd0-526d-94a6-cbe2873c8918",
           "language": "ugaritic",
@@ -3920,7 +4187,59 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. pl.",
+          "pos": "vb G prefc. pret. 3 m. pl.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!kšd[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "With brky as the feminine subject: “a pool that attracts wild bulls”, "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "283"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 283"
+                },
+                {
+                  "kind": "text",
+                  "text": "; so also "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gibson",
+                    "page": "68"
+                  },
+                  "source": "gibson",
+                  "text": "Gibson, p. 68"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
+            }
+          ],
+          "gloss": "to attract",
+          "id": "934b63f4-8119-4d79-a40c-9026198fe8d0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00138"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3962,7 +4281,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. abs. nom.",
+          "pos": "n. m. pl. abs. nom./acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -4005,7 +4324,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. sg. abs. acc.",
+          "pos": "n. f. sg. abs. nom./acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -4036,18 +4355,55 @@
     {
       "alternatives": [
         {
-          "analysis": "kḏd",
-          "comments": [],
-          "gloss": "",
+          "analysis": "k(š&ḏd[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The same verb as tkšd in the line before, with ḏ for š: “the hinds longed for the spring”, "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "108"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 108"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "118"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 118 n. 15"
+                },
+                {
+                  "kind": "text",
+                  "text": " corrects ḏ to š."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
+            }
+          ],
+          "gloss": "to search for",
           "id": "fc2a7b1a-6eb2-5c60-836d-5a33442d363b",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-01956"
+              "id": "ULR-00138"
             }
           ],
           "parallels": [],
-          "pos": "",
+          "pos": "vb G suffc. 3 f. pl.",
           "writingSystem": "alphabetic"
         },
         {
@@ -4133,7 +4489,18 @@
         },
         {
           "analysis": "ayl(t(I)/t=",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Nominative if kḏd is a verb, genitive if it is ḏd “herd”."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
+            }
+          ],
           "gloss": "hind",
           "id": "e6f22314-5d15-5d61-bf04-e97b1fc61bee",
           "language": "ugaritic",
@@ -4143,7 +4510,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. pl. abs. gen.",
+          "pos": "n. f. pl. abs. nom./gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -4282,7 +4649,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 1 c. sg.",
+          "pos": "vb D prefc. long 1 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -4377,7 +4744,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 1 c. sg.",
+          "pos": "vb D prefc. long 1 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -4684,7 +5051,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 1 c. sg.",
+          "pos": "vb D prefc. long 1 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -4843,7 +5210,31 @@
       "alternatives": [
         {
           "analysis": "!(ʔ&i!lḥm(I)[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Either “I eat” (long form, so EUPT) or “I want to eat” (yaqtula, "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "725"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 725"
+                },
+                {
+                  "kind": "text",
+                  "text": ")."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
+            }
+          ],
           "gloss": "to eat",
           "id": "846159dc-612c-5eb9-9961-a5a9b5ec585a",
           "language": "ugaritic",
@@ -4854,7 +5245,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg.",
+          "pos": "vb G prefc. long/vol. 1 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -4989,7 +5380,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num.",
+          "pos": "num. card. m. sg. cstr. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -5277,7 +5668,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -5949,7 +6340,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. abs. + encl. -m",
+          "pos": "vb G inf. abs. case? + encl. -m",
           "writingSystem": "alphabetic"
         },
         {
@@ -6241,7 +6632,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. abs. + encl. -m",
+          "pos": "vb G inf. abs. case? + encl. -m",
           "reading": "štm",
           "writingSystem": "alphabetic"
         }
@@ -6459,6 +6850,29 @@
                   "text": "Tania Notarius: \"or: !n!št(y[ /š-t-y/ drink\". DULAT s.v. /n-š-y/ records Smith, UNP p. 142, \"so let us drink, O DN\", as dissent at 1.5 I:26."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Without -y this is the short form: “let us drink”, "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "142"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 142"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
             }
           ],
           "gloss": "to drink",
@@ -6470,7 +6884,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. pl.",
+          "pos": "vb G prefc. juss. 1 c. pl.",
           "writingSystem": "alphabetic"
         },
         {
@@ -6600,6 +7014,16 @@
                   "text": "Tania Notarius: \"to be infinitive it should be !!ṭˤn[/\". EUPT reads a G infinitive here; [/ already follows the accepted infinitive convention."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An infinitive next to a finite form of the same verb. EUPT takes it as a locative, ṭaˤānu."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
             }
           ],
           "gloss": "to smite, destroy",
@@ -6611,7 +7035,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. abs.",
+          "pos": "vb G inf. abs. loc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -6643,7 +7067,31 @@
       "alternatives": [
         {
           "analysis": "!(ʔ&i!ṭˤn[+k",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“I can pierce you”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "449"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 449"
+                },
+                {
+                  "kind": "text",
+                  "text": ", ˀiṭˤanu-ka."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
+            }
+          ],
           "gloss": "to smite",
           "id": "d479a763-86c5-54c2-b6e8-24740ec50fc5",
           "language": "ugaritic",
@@ -6653,7 +7101,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg. + 2 m. sg. suff.",
+          "pos": "vb G prefc. long 1 c. sg. + 2 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -6811,7 +7259,18 @@
       "alternatives": [
         {
           "analysis": "!t=!mḫṣ[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The spelling does not show whether this is the short or the long form. The parallel tkly in the next line is long."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
+            }
+          ],
           "gloss": "to wound",
           "id": "e033a9c1-51c3-5476-a05e-df18c4b51207",
           "language": "ugaritic",
@@ -6821,7 +7280,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 m. sg.",
+          "pos": "vb G prefc. pret./long 2 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -7003,7 +7462,31 @@
       "alternatives": [
         {
           "analysis": "!t=!kly[:d",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The written -y shows the long form, tukalliyu: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "669"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 669"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
+            }
+          ],
           "gloss": "to finish",
           "id": "bbcdc73d-f4b1-5675-a678-33b41658e200",
           "language": "ugaritic",
@@ -7013,7 +7496,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 2 m. sg.",
+          "pos": "vb D prefc. long 2 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -7223,7 +7706,7 @@
             }
           ],
           "parallels": [],
-          "pos": "rel. pn.",
+          "pos": "rel. pn. m. sg. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -7265,7 +7748,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num. f. sg.",
+          "pos": "num. card. f. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -7339,7 +7822,31 @@
       "alternatives": [
         {
           "analysis": "!t!ṯkḥ[:w",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Without -n this is the short form. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "141"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 141"
+                },
+                {
+                  "kind": "text",
+                  "text": " takes it as past (“the heavens grew hot, they withered”), EUPT as a wish or a question about the future."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
+            }
+          ],
           "gloss": "to burn",
           "id": "7b4cab60-a90e-5d70-bfc9-ba76a8dc7cd8",
           "language": "ugaritic",
@@ -7350,7 +7857,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. pl.",
+          "pos": "vb G prefc. pret./juss. 3 m. pl.",
           "writingSystem": "alphabetic"
         },
         {
@@ -7375,7 +7882,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. du.",
+          "pos": "vb G prefc. pret./juss. 3 m. du.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -7415,6 +7922,25 @@
                   "text": "Tania Notarius: DULAT 733"
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "571"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 571"
+                },
+                {
+                  "kind": "text",
+                  "text": " takes ttrp as the 2nd person masculine singular of the preterite, and rather as G or D of t-r-p “to treat with contempt”; he leaves open whether šmm is its object."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
             }
           ],
           "gloss": "to slacken",
@@ -7426,7 +7952,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb tD prefc. 3 m. pl.",
+          "pos": "vb tD prefc. pret./juss. 3 m. pl.",
           "writingSystem": "alphabetic"
         },
         {
@@ -7450,7 +7976,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb tD prefc. 3 m. du.",
+          "pos": "vb tD prefc. pret./juss. 3 m. du.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -7534,7 +8060,7 @@
               ]
             }
           ],
-          "gloss": "",
+          "gloss": "belly, entrails",
           "id": "fdc9594b-8131-5217-817e-392adc489eea",
           "language": "ugaritic",
           "lexemes": [
@@ -7543,7 +8069,7 @@
             }
           ],
           "parallels": [],
-          "pos": "",
+          "pos": "n. gender? sg. abs. case?",
           "writingSystem": "alphabetic"
         },
         {
@@ -7683,7 +8209,7 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!(ʔ&i!pdk[",
+          "analysis": "!(ʔ&i!pd(d[+k",
           "comments": [
             {
               "content": [
@@ -7692,18 +8218,41 @@
                   "text": "UNP: 'let me tear you to pieces' (juss.?/impv.?)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "From p-d-d with the suffix “you”: “I myself will crush you in pieces”, "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gibson",
+                    "page": "68"
+                  },
+                  "source": "gibson",
+                  "text": "Gibson, p. 68"
+                },
+                {
+                  "kind": "text",
+                  "text": ". EUPT also has the 1st person with the suffix -k."
+                }
+              ],
+              "created": "2026-12-22T22:24:20+00:00"
             }
           ],
-          "gloss": "",
+          "gloss": "to crush, tear to pieces",
           "id": "74ec58e0-29c8-528f-8ec5-df756ff9f76e",
           "language": "ugaritic",
           "lexemes": [
             {
-              "unresolved": "unidentified"
+              "id": "ULR-00238"
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg.",
+          "pos": "vb G prefc. juss. 1 c. sg. + 2 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
