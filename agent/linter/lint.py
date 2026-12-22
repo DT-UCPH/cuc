@@ -1351,6 +1351,12 @@ def missing_required_verb_stem_markers(analysis: str, pos_field: str) -> List[st
     a_txt = (analysis or "").strip()
     if not a_txt or "[" not in a_txt or "[/" in a_txt:
         return []
+    stems = extract_verb_stems_from_pos(pos_field)
+    if "G" in stems and len(stems) > 1:
+        # G/D: the G stem has no marker.
+        return []
+    # The infixed -t- can be assimilated: ](t&ṯ].
+    a_txt = re.sub(r"\]\(t&.\]", "]t]", a_txt)
     return sorted(marker for marker in required if marker not in a_txt)
 
 
@@ -2416,7 +2422,11 @@ def pos_grammar_problems(pos_value: str) -> List[str]:
         for idx, token in enumerate(tokens):
             if token in _POS_PERSON_TOKENS:
                 next_token = tokens[idx + 1] if idx + 1 < len(tokens) else None
-                if next_token not in _POS_GENDER_TOKENS:
+                # ``2 sg.`` has no gender yet; ``gender?`` and ``m./f.`` say that it is open.
+                if not next_token or not (
+                    next_token == "gender?"
+                    or set(next_token.replace("/", " ").split()) <= _POS_GENDER_TOKENS | _POS_NUMBER_TOKENS
+                ):
                     problems.append(
                         f"person digit '{token}' must be followed by a gender token "
                         f"(m./f./c.) in '{option}'"

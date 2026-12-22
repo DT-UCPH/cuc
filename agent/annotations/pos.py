@@ -343,18 +343,21 @@ def from_analysis(analysis: str, lemma: str = "", kind: str = "", genders=()) ->
         fields["category"] = ["vb"]
     elif lemma in FUNCTION_WORDS:
         fields.update(parse(FUNCTION_WORDS[lemma])[0])
+        if fields["category"] == ["pers. pn."] and "&t" in word:
+            # hw&t is the oblique form of hw.
+            fields["pronoun_case"] = ["obl."]
     elif kind in LEXICON_CATEGORIES and word:
         fields["category"] = [LEXICON_CATEGORIES[kind]]
 
     finite = "[" in word and read_verb(word, set(STEM_MARK.findall(text)), fields)
     if "/" in word:
         read_nominal_ending(word, fields, genders)
-    for piece in pieces:
+    for piece, after in zip(pieces, [*pieces[1:], ""]):
         letters = lexical(piece[1:])
         if piece[0] == "+":
             if letters in SUFFIXES:
                 fields.update(suffix=["suff."], **features(SUFFIXES[letters], "suffix_"))
-        elif finite and letters in ("n", "nn"):
+        elif letters in ("n", "nn") and (finite or (not word or "[" in word) and after.startswith("+")):
             fields["energic"] = [f"energic -{letters}"]
         elif letters == "h":
             fields["directive"] = ["dir. -h"]
@@ -404,13 +407,16 @@ def read_nominal_ending(word: str, fields: dict, genders) -> None:
     """Gender, number, state and case that the ending shows."""
     ending = word.partition("/")[2]
     letters = lexical(ending)
+    if fields.get("category") == ["rel. pn."]:
+        # dt is the feminine singular and the plural.
+        return
     if fields.get("form") != ["inf."]:
         if letters in ("t", "t=", "tm", "ht"):
             fields["number"] = [{"t": "sg.", "tm": "du."}.get(letters, "pl.")]
         found = {gender.strip().rstrip(".") for gender in genders} & {"m", "f"}
         if fields.get("category") == ["adj."] or "form" in fields:
             fields["gender"] = ["f." if letters.startswith("t") else "m."]
-        elif len(found) == 1:
+        elif len(found) == 1 and fields.get("category") != ["num."]:
             fields["gender"] = [found.pop() + "."]
     if letters in ("m", "tm"):
         fields["state"] = ["abs."]
@@ -423,6 +429,9 @@ def filled(fields: dict, known: dict) -> dict:
     if fields.get("category") and known.get("category") and not set(fields["category"]) & set(known["category"]):
         known = {key: value for key, value in known.items()
                  if key not in GROUPS or key in ("gender", "number", "state", "case")}
+    if "encl. -n" in fields.get("enclitic", []):
+        # On a verb ~n can be either. The reviewer has said which.
+        known = {key: value for key, value in known.items() if key != "energic"}
     result = {**known, **{key: value for key, value in fields.items() if value}}
     order = groups_of(result)[0]
     return {key: value for key, value in result.items() if key not in GROUPS or key in order}
@@ -433,7 +442,9 @@ def contradictions(fields: dict, known: dict) -> list[str]:
     def differ(key):
         said, marked = ([re.sub(r"^(?:act|pass)\. ", "", value) for value in item.get(key, [])]
                         for item in (fields, known))
-        return said and marked and said != ["?"] and not set(said) & set(marked)
+        # Common gender and masculine or feminine do not exclude each other.
+        common = key.endswith("gender") and "c." in {*said, *marked}
+        return said and marked and said != ["?"] and not common and not set(said) & set(marked)
 
     def disagree(what, marked, said):
         return f"The analysis {what} {marked}, but POS says {said.removesuffix('.')}. Correct one of the two."

@@ -103,6 +103,9 @@ def test_everything_that_is_not_said_is_named():
     ("l(II)", ("l (II)", "adverb", []), "neg."),
     ("hm(II)", ("hm (II)", "conjunction", []), "conj./interr."),
     ("ank", ("ảnk", "pronoun", []), "pers. pn. 1 c. sg. nom."),
+    ("hw&t", ("hw", "pronoun", []), "pers. pn. 3 m. sg. obl."),
+    ("d/t", ("d", "pronoun", []), "rel. pn."),
+    ("ṯṯ/", ("ṯṯ", "numeral", ["f"]), "num."),
     ("ˤm(I)~n+y", ("ʕm (I)", "preposition", []), "prep. + 1 c. sg. suff. + encl. -n"),
     ("~m", ("-m (II)", "particle", []), "encl. -m"),
     ("!y!rgm[~n", (), "vb G prefc. 3 m. sg. + energic -n"),
@@ -115,6 +118,8 @@ def test_everything_that_is_not_said_is_named():
     ("ydˤ(I)[t=+k=", (), "vb G suffc. 2 m. sg. + 2 f. sg. suff."),
     ("mḫṣ[", (), "vb G suffc. 3"),
     ("!!mḫṣ[~n", (), "vb G impv. + energic -n"),
+    ("!!ˤdb[/~n+(h&n", (), "vb G inf. cstr. + energic -n + 3 m. sg. suff."),
+    ("!!qtl[/~n", (), "vb G inf. + encl. -n"),
     ("!!ḥš(I)[/+k", (), "vb G inf. cstr. + 2 m. sg. suff."),
     ("!y!]š]]t]kn[", (), "vb Št prefc. 3 m. sg."),
     ("!t!](š&ṯ]ṯb[", (), "vb Š prefc."),
@@ -132,6 +137,11 @@ def test_everything_that_is_not_said_is_named():
 def test_the_analysis_and_the_lexeme_fill_what_they_say(analysis, lexeme, expected):
     known = from_analysis(analysis, *lexeme)
     assert render(known) == expected
+
+
+def test_an_enclitic_n_on_a_verb_is_not_named_twice():
+    known = from_analysis("!(ʔ&i!(ʔḫd[~n")
+    assert render(filled(parse("vb G prefc. 1 c. sg. + encl. -n")[0], known)) == "vb G prefc. 1 c. sg. + encl. -n"
 
 
 def test_what_a_reviewer_wrote_is_kept_when_the_rest_is_filled():
@@ -154,6 +164,7 @@ def test_what_a_reviewer_wrote_is_kept_when_the_rest_is_filled():
     ("qtl[", "vb G prefc. 3 m. sg.",
      ["The analysis marks suffc., but POS says prefc. Correct one of the two."]),
     ("qtl[/", "vb G pass. ptcpl. m. sg. abs. nom.", []),
+    ("g/+hm=", "n. m. du. cstr. acc. + 3 m. du. suff.", []),
     ("!y!qtl[~n", "vb G prefc. 3 m. sg. + encl. -n", []),
     ("!y!qtl[~n", "vb G prefc. 3 m. sg.", ["The analysis has ~n, but POS does not name it."]),
     ("mlk/", "n. m. sg. abs. nom. + encl. -m",

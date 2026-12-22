@@ -300,7 +300,7 @@ The suffix of the third person can follow the energic *-n* or merge with it. The
 
 * A written *-nn* normally has a suffix. Give `~nn` without a suffix only as an alternative.
 * On a noun, a preposition or a particle `~n` is the enclitic *-n*: `ˤm(I)~n+y` "with me" is `prep. + 1 c. sg. suff. + encl. -n`.
-* On a finite verb `~n` is the energic *-n*. If you take it as the enclitic *-n*, say so in POS.
+* On a finite verb, and before a suffix also on an infinitive, `~n` is the energic *-n*. If you take it as the enclitic *-n*, say so in POS.
 
 ### Directive h
 

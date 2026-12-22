@@ -136,6 +136,8 @@ class LinterWarningPredicateTest(unittest.TestCase):
     def test_missing_required_verb_markers_detected(self) -> None:
         self.assertEqual(missing_required_verb_stem_markers("kbd[", "vb D"), [":d"])
         self.assertEqual(missing_required_verb_stem_markers("!y!knn[+h", "vb L"), [":l"])
+        self.assertEqual(missing_required_verb_stem_markers("!t!ġl(y[", "vb G/D prefc."), [])
+        self.assertEqual(missing_required_verb_stem_markers("!y!](t&ṯ](yṯb[", "vb Gt prefc."), [])
         self.assertEqual(missing_required_verb_stem_markers("qtl[:pass", "vb Gpass"), [])
         self.assertEqual(missing_required_verb_stem_markers("ktl/", "vb D"), [])
 
