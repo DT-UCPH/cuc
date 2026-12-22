@@ -6,6 +6,7 @@ import re
 import pytest
 
 from agent.annotations import pos
+from agent.annotations.lexemes import categories
 from agent.annotations.pos import (
     CATEGORIES, FORMS, FUNCTION_WORDS, GROUPS, OLD_LABELS, contradictions, description, filled, followed,
     from_analysis, missing, parse, problems, render, word_of)
@@ -24,6 +25,8 @@ def part(analysis, text, lexemes=()):
     "n./adj. m. sg. abs. nom.",
     "num. card. m. sg. abs. acc.",
     "DN/TN gender? sg. abs. gen.",
+    "vb G suffc./impv. 2 m. sg.",
+    "n. m. sg. abs. nom. + encl. -m + encl. -m",
     "vb G prefc. pret./juss. 3 m. sg. + energic -n + 3 m. sg. suff. + encl. -m",
     "vb G/D prefc. prefix? 2 m./f. sg.",
     "vb G suffc. 3 m. sg.",
@@ -47,6 +50,8 @@ def test_a_pos_in_the_right_form_is_read_and_written_unchanged(text):
 
 
 @pytest.mark.parametrize("old, new", [
+    ("vb S\u030c act./pass. ptcpl. m. sg. abs. nom.", "vb Š act. ptcpl./pass. ptcpl. m. sg. abs. nom."),
+    ("dem./pers. pn.", "dem. pn."),
     ("vb G prefc. 3 m. sg. juss.", "vb G prefc. juss. 3 m. sg."),
     ("vb Š prefc. 3 f. sg. (juss.)", "vb Š prefc. juss. 3 f. sg."),
     ("vb G impv. 2 f. sg.", "vb G impv. f. sg."),
@@ -110,7 +115,18 @@ def test_everything_that_is_not_said_is_named():
     ("~m", ("-m (II)", "particle", []), "encl. -m"),
     ("!y!rgm[~n", (), "vb G prefc. 3 m. sg. + energic -n"),
     ("!y!šql[:w", (), "vb G prefc. 3 m. pl."),
-    ("!t!qtl[n", (), "vb G prefc. long"),
+    # The long form of the masculine, but the feminine plural has the -n in every form.
+    ("!t!qtl[n", (), "vb G prefc."),
+    ("!y!qtl[n", (), "vb G prefc. long 3 m."),
+    ("!t==!qtl[n", (), "vb G prefc. long 2 f. sg."),
+    ("!t!qtl[n=", (), "vb G prefc. 2 f. pl."),
+    ("qtl[y", (), "vb G suffc. 1 c. du."),
+    ("il(t(I)/&ht", ("ỉlt (I)", "noun", ["f"]), "n. f. pl."),
+    # The noun and the functor have the same headword.
+    ("in/", ("ỉn", "noun", ["m"]), "n. m."),
+    ("in", ("ỉn", "noun", ["m"]), "neg. exist."),
+    ("d/t", ("d", "pronoun", []), "rel. pn."),
+    ("in/~m~m", ("ỉn", "noun", ["m"]), "n. m. + encl. -m + encl. -m"),
     ("!t!qtl[", (), "vb G prefc."),
     ("!(ʔ&i!šty[~n+h", (), "vb G prefc. 1 c. sg. + energic -n + 3 m. sg. suff."),
     ("!t!l(ʔ&u(y(I)[~(n&a+(h&n", (), "vb G prefc. + energic -n + 3 m. sg. suff."),
@@ -167,6 +183,12 @@ def test_what_a_reviewer_wrote_is_kept_when_the_rest_is_filled():
     ("g/+hm=", "n. m. du. cstr. acc. + 3 m. du. suff.", []),
     ("!y!qtl[~n", "vb G prefc. 3 m. sg. + encl. -n", []),
     ("!y!qtl[~n", "vb G prefc. 3 m. sg.", ["The analysis has ~n, but POS does not name it."]),
+    ("qtl[:pass/", "vb G act. ptcpl. m. sg. abs. nom.",
+     ["The analysis marks pass. ptcpl., but POS says act. ptcpl. Correct one of the two."]),
+    ("qtl[", "n. m. sg. abs. nom.",
+     ["The analysis or the lexeme is vb, but POS says n. Correct one of the two."]),
+    ("mlk/+h", "n. m. sg. abs. nom. + 3 m. sg. suff.",
+     ["A noun with a suffix is in the construct state (cstr.), but POS says abs. Correct one of the two."]),
     ("mlk/", "n. m. sg. abs. nom. + encl. -m",
      ["POS names an attached -m, but the analysis has no ~m."]),
 ])
@@ -178,6 +200,11 @@ def test_analysis_and_pos_have_to_agree(analysis, text, expected):
     # The suffix follows the analysis, the case is the reviewer's.
     ("mlk/+h", "mlk/+h=", "n. m. sg. cstr. gen. + 3 m. sg. suff.", "n. m. sg. cstr. gen. + 3 f. sg. suff."),
     ("mlk/+h", "mlk/", "n. m. sg. cstr. gen. + 3 m. sg. suff.", "n. m. sg. gen."),
+    # The change says something else than the reviewer did.
+    ("mlk/", "mlk/+h", "n. m. sg. abs. gen.", "n. m. sg. cstr. gen. + 3 m. sg. suff."),
+    ("!t!qtl[", "!y!qtl[", "vb G prefc. juss. 3 f. sg.", "vb G prefc. juss. 3 m. sg."),
+    ("!y!qtl[", "!y!qtl[n", "vb G prefc. juss. 3 m. pl.", "vb G prefc. long 3 m. pl."),
+    ("qtl[+h", "qtl[+h=", "vb G suffc./impv. 2 m. sg. + 3 m. sg. suff.", "vb G suffc./impv. 2 m. sg. + 3 f. sg. suff."),
     ("!y!qtl[", "!t=!qtl[:d", "vb G prefc. juss. 3 m. sg.", "vb D prefc. juss. 2 m. sg."),
     ("!y!qtl[", "!!qtl[", "vb G prefc. juss. 3 m. sg.", "vb G impv."),
     # Nothing changes that the analysis does not speak of.
@@ -187,6 +214,21 @@ def test_analysis_and_pos_have_to_agree(analysis, text, expected):
 ])
 def test_pos_follows_a_change_of_the_analysis(before, after, old, new):
     assert followed(part(after, old), part(before, "")) == new
+
+
+def test_the_gender_of_a_noun_stays_when_the_new_lexeme_says_nothing_about_it(monkeypatch):
+    facts = {"noun": ("mlk (I)", "noun", {"m"}), "name": ("mlk", "divine_name", set()), "": ("", "", set())}
+    monkeypatch.setattr(pos, "lexeme_facts", lambda items: facts[items[0] if items else ""])
+    for lexemes, expected in ((["name"], "DN m. sg. cstr. gen."), ([], "n. m. sg. cstr. gen.")):
+        assert followed(part("mlk/", "n. m. sg. cstr. gen.", lexemes), part("mlk/", "", ["noun"])) == expected
+
+
+def test_a_file_has_to_name_what_the_analysis_has():
+    assert problems(part("mlk/+h", "n. m. sg. cstr. nom.")) == [
+        ("warning", "The analysis has the suffix 3 m. sg., but POS does not name it.")]
+    assert problems(part("mlk/~m", "n. m. sg. abs. nom.")) == [
+        ("warning", "The analysis has ~m, but POS does not name it.")]
+    assert not problems(part("!y!qtl[~n", "vb G prefc. juss. 3 m. sg. + encl. -n"))
 
 
 def test_an_editor_gets_what_is_said_and_what_can_be_added():
@@ -215,8 +257,7 @@ def test_the_lists_agree_with_each_other_and_with_the_conventions():
     text = CONVENTIONS.read_text(encoding="utf-8")
     section = text.partition("## Parts of speech and their categories")[2].partition("\n## ")[0]
     for name in [*CATEGORIES, *pos.ENERGIC, *pos.DIRECTIVE, *pos.ENCLITICS]:
-        if name != "energic -nn":
-            assert f"`{name}`" in section, name
+        assert f"`{name}`" in section, name
     for group in GROUPS.values():
         for value in group.values:
             assert re.search(rf"`[^`]*{re.escape(value)}[^`]*`", section), value
@@ -232,3 +273,9 @@ def test_an_editor_gets_every_group_of_the_list():
     assert set(shown["categories"]) == set(shown["category"]["values"])
     assert {key for item in shown["categories"].values() for key in item["groups"]} <= set(shown["groups"])
     assert shown["groups"]["case"]["values"]["gen."] == "Genitive"
+
+
+def test_a_word_with_two_classes_can_have_a_lexeme_of_either():
+    assert categories("adj./num. m. sg.") == categories("num./adj. m. sg.") == {"adjective", "numeral"}
+    assert categories("n./adj. m. sg.") == {"noun", "adjective"}
+    assert categories("vb G/D suffc. 3 m. sg.") == {"verb"}

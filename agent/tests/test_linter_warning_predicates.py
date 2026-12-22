@@ -130,7 +130,11 @@ class LinterWarningPredicateTest(unittest.TestCase):
         self.assertEqual(required_verb_stem_markers_from_pos("vb Lt"), {":l"})
         self.assertEqual(required_verb_stem_markers_from_pos("vb R"), {":r"})
         self.assertEqual(required_verb_stem_markers_from_pos("vb Gpass"), {":pass"})
-        self.assertEqual(required_verb_stem_markers_from_pos("vb D/L"), {":d", ":l"})
+        # A stem that is left open needs only the markers that all of the alternatives have.
+        self.assertEqual(required_verb_stem_markers_from_pos("vb D/L"), set())
+        self.assertEqual(required_verb_stem_markers_from_pos("vb D/Dpass"), set())
+        self.assertFalse(missing_required_n_assimilation_marker("!y!qtl[", "vb G/N prefc. 3 m. sg."))
+        self.assertTrue(missing_required_n_assimilation_marker("!y!qtl[", "vb N prefc. 3 m. sg."))
         self.assertEqual(required_verb_stem_markers_from_pos("vb. n. D"), set())
 
     def test_missing_required_verb_markers_detected(self) -> None:

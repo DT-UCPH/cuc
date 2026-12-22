@@ -98,7 +98,9 @@ def verbal_feature_issues(
         gender = ""
     elif gender == "c." and person == "2" and "f." in stated:
         return ["The ending -tm marks 2 m. pl. or 2 c. pl. Use -tn for 2 f. pl."]
-    missing = [feature for feature in (person, gender, number) if feature and feature not in stated]
+    # ``number?``: the reviewer looked and cannot tell.
+    missing = [feature for name, feature in (("person", person), ("gender", gender), ("number", number))
+               if feature and feature not in stated and f"{name}?" not in pos]
     return [_missing_message(missing)] if missing else []
 
 
@@ -108,6 +110,7 @@ def _missing_message(features: list[str]) -> str:
 
 def nominal_feature_issues(analysis: str, pos_field: str) -> list[str]:
     pos = pos_field or ""
+    word = pos.partition(" + ")[0]
     if not _is_nominal_pos(pos):
         return []
 
@@ -125,21 +128,21 @@ def nominal_feature_issues(analysis: str, pos_field: str) -> list[str]:
         return ["Nominal POS conflicts with analysis: " + "; ".join(conflicts)]
 
     expected: list[str] = []
-    if "/tm" in analysis and "du." not in pos:
+    if "/tm" in analysis and "du." not in pos and "number?" not in word:
         expected.append("du.")
     elif has_t_plural_split:
         # /t= identifies the plural ending, but the lexeme itself may be
         # masculine (for example lḥ (II) 'missive').  Require a gender value,
         # not specifically feminine, when DULAT-backed POS already says m.
-        if "f." not in pos and "m." not in pos:
+        if "f." not in pos and "m." not in pos and "gender?" not in word:
             expected.append("f.")
-        if "pl." not in pos:
+        if "pl." not in pos and "number?" not in word:
             expected.append("pl.")
     # Consonantal -m marks both masculine plural and dual. Require an explicit
     # number, but accept a reviewed dual as well as a plural.
-    if analysis.endswith("/m") and "pl." not in pos and "du." not in pos:
+    if analysis.endswith("/m") and not {"pl.", "du.", "number?"} & set(re.split(r"[ /]", word)):
         expected.append("pl.")
-    if "+" in analysis and "cstr." not in pos:
+    if "+" in analysis and "cstr." not in pos and "state?" not in word:
         expected.append("cstr.")
     if expected:
         return [_missing_message(list(dict.fromkeys(expected)))]

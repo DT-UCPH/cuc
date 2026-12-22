@@ -246,7 +246,7 @@ An *-n* at the end of a verb can be four different things. Each has its own spel
 
 | The *-n* is | Analysis | POS |
 |---|---|---|
-| the ending of the long form in the dual and plural (*yaqtulūna*) | `!t!qtl[n` | `long` |
+| the ending of the long form in the dual, the masculine plural and 2 f. sg. (*yaqtulūna*) | `!y!qtl[n` | `long` |
 | energic *-n* without a suffix | `!y!qtl[~n` | `+ energic -n` |
 | the suffix "me" | `!y!qtl[+n=` | `+ 1 c. sg. suff.` |
 | the suffix "us" | `!y!qtl[+n` | `+ 1 c. pl. suff.` |
@@ -262,9 +262,10 @@ The suffix of the third person can follow the energic *-n* or merge with it. The
 
 `tluan` "she became weary of him" (KTU 1.14 I:33), where *-an* stands for *-ann*, is `!t!l(ʔ&u(y(I)[~(n&a+(h&n`.
 
-* A written *-nn* normally has a suffix. Give `~nn` without a suffix only as an alternative.
+* The feminine plural has the *-n* in the short form too, so `!t!qtl[n` 3 f. pl. does not show whether the form is long.
+* A written *-nn* normally has a suffix. Write `~nn` without one, `+ energic -nn`, only as an alternative or where the text does not show whether there is a suffix.
 * On a noun, a preposition or a particle `~n` is the enclitic *-n*: `ˤm(I)~n+y` "with me" is `prep. + 1 c. sg. suff. + encl. -n`.
-* On a finite verb `~n` is the energic *-n*. If you take it as the enclitic *-n*, say so in POS.
+* On a verb `~n` is the energic *-n*; on an infinitive or a participle only before a suffix. If you take it as the enclitic *-n*, say so in POS.
 
 ### Directive h
 

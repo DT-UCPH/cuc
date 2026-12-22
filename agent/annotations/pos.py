@@ -148,7 +148,7 @@ OLD_LABELS = {
     "deictic functor": "deict.", "interr. adv.": "interr.", "neg. adv.": "neg.",
     "neg. existential functor": "neg. exist.", "existential functor": "exist.",
     "pn. interr.": "interr. pn.", "pers. pn. interr.": "interr. pn.", "interr. pron.": "interr. pn.",
-    "dem./pers. pn.": "dem. pn.", "interr. / indef. pn.": "interr. pn./indef. pn.",
+    "dem. pn./pers. pn.": "dem. pn.", "interr. / indef. pn.": "interr. pn./indef. pn.",
     "num. or adj.": "num./adj.", "n. num.": "num.", "subst.": "n.", "DN/element": "DN",
 }
 
@@ -193,7 +193,8 @@ def render(fields: dict) -> str:
     head += [written(fields.get(key, []), GROUPS[key]) for key in groups_of(fields)[0]]
 
     def attached(key, values):
-        return [value for value in values if value in fields.get(key, [])]
+        # An enclitic can be there twice: in~m~m.
+        return [value for value in values for _ in range(fields.get(key, []).count(value))]
 
     return " + ".join(filter(None, [
         " ".join(filter(None, head)), *attached("energic", ENERGIC), written_suffix(fields),
@@ -234,9 +235,10 @@ def modern(head: str) -> str:
     if head.startswith("vb"):
         head = head.replace("(juss.)", "juss.")
         head = re.sub(r"\bDt\b", "tD", head)
+        head = re.sub(r"\b(act|pass)\./(act|pass)\. ptcpl\.", r"\1. ptcpl./\2. ptcpl.", head)
         head = re.sub(r"(?<!act\. )(?<!pass\. )\bptcpl\.", "act. ptcpl./pass. ptcpl.", head)
-        # The person of an imperative is always the second.
-        head = re.sub(r"(\bimpv\.(?: leng\.)?) 2(?= |$)", r"\1", head)
+        # The person of an imperative is always the second. ``suffc./impv. 2`` needs it for the other form.
+        head = re.sub(r"((?<!/)\bimpv\.(?: leng\.)?) 2(?= |$)", r"\1", head)
     return re.sub(r" functor(?=/| |$)", "", head)
 
 
@@ -248,7 +250,8 @@ def parse(text: str) -> tuple[dict, str]:
     """
     fields: dict[str, list[str]] = {}
     rest = []
-    for number, segment in enumerate(re.split(r"\s*(?:^|(?<=\s))\+\s+", text.strip())):
+    text = " ".join(unicodedata.normalize("NFC", text).split())
+    for number, segment in enumerate(re.split(r"(?:^|(?<= ))\+(?= |$)", text)):
         segment = segment.strip()
         if segment and not read_attached(segment, fields):
             rest.append(segment if number else read_word(modern(segment), fields))
@@ -278,7 +281,8 @@ def read_attached(segment: str, fields: dict) -> bool:
     segment = re.sub(r"^energ(?:ic|\.)\s*-\s*(?=n)", "energic -", segment)
     for key, values in (("energic", ENERGIC), ("directive", DIRECTIVE), ("enclitic", ENCLITICS)):
         if segment in values:
-            fields[key] = [value for value in values if value == segment or value in fields.get(key, [])]
+            found = [*fields.get(key, []), segment]
+            fields[key] = sorted(found if key == "enclitic" else set(found), key=list(values).index)
             return True
     if not segment.endswith("suff.") or "suffix" in fields:
         return False
@@ -299,18 +303,20 @@ SUFFIXES = {
     "kn": "2 f. pl.", "h": "3 m. sg.", "h=": "3 f. sg.", "hm=": "3 c. du.", "hm": "3 m. pl.", "hn": "3 f. pl.",
 }
 # The automatic parser and older analyses write an -n- before the suffix as a part of it.
-WITH_N = {"nh": "~n+h", "nh=": "~n+h=", "nn": "~n+(h&n", "nk": "~n+k", "nk=": "~n+k=", "nkm": "~n+km"}
+WITH_N = {"nn": "~n+(h&n", **{"n" + suffix: "~n+" + suffix
+                              for suffix in ("h", "h=", "hm", "hn", "k", "k=", "km", "kn")}}
 PREFIXES = {
     "(ʔ": "1 c. sg.", "n": "1 c. pl.", "t=": "2 m. sg.", "t==": "2 f. sg.", "t===": "2 m. pl.", "y=": "3 m. du.",
 }
 ENDINGS = {
     "": "3", "t": "1 c. sg.", "t=": "2 m. sg.", "t==": "2 f. sg.", "t===": "3 f. sg.", ":w": "3 m. pl.",
     "tm": "2 m. pl.", "tn": "2 f. pl.", "tm=": "2 m. du.", "tm==": "2 f. du.", "n": "1 c. pl.", "n=": "1 c. du.",
-    "ny": "1 c. du.",
+    "ny": "1 c. du.", "y": "1 c. du.",
 }
 STEMS = {"": "G", "t": "Gt", "š": "Š", "tš": "Št", "št": "Št", "n": "N", ":d": "D", "t:d": "tD", ":l": "L",
          "t:l": "tL", ":r": "R"}
 STEM_MARK = re.compile(r":(d|l|r|pass)\b")
+NOMINAL_CLASSES = {kind for kind, value in LEXICON_CATEGORIES.items() if "case" in CATEGORIES[value].groups}
 
 
 def lexical(text: str) -> str:
@@ -320,7 +326,7 @@ def lexical(text: str) -> str:
 
 def modern_n(analysis: str) -> str:
     """The analysis with an -n- before the suffix written separately."""
-    return re.sub(r"\+(nh=?|nn|nk=?|nkm)(?=$|[~+:\s])", lambda match: WITH_N[match[1]],
+    return re.sub(rf"\+({'|'.join(sorted(WITH_N, key=len, reverse=True))})(?=$|[~+:\s])", lambda match: WITH_N[match[1]],
                   analysis.replace("~+(n&an", "~(n&a+(h&n"))
 
 
@@ -341,7 +347,8 @@ def from_analysis(analysis: str, lemma: str = "", kind: str = "", genders=()) ->
     fields: dict[str, list[str]] = {}
     if "[" in word:
         fields["category"] = ["vb"]
-    elif lemma in FUNCTION_WORDS:
+    elif lemma in FUNCTION_WORDS and not ("/" in word and kind in NOMINAL_CLASSES):
+        # The noun ỉn "lack" has the headword of the functor, but it is written in/.
         fields.update(parse(FUNCTION_WORDS[lemma])[0])
         if fields["category"] == ["pers. pn."] and "&t" in word:
             # hw&t is the oblique form of hw.
@@ -395,10 +402,12 @@ def read_verb(word: str, marks: set[str], fields: dict) -> bool:
             fields.update(features("3 m. pl."))
         elif mark == "y":
             fields.update(features("3 m." if ending else "3 m. sg."))
+        elif mark == "t" and ending == "n=":
+            fields.update(features("2 f. pl."))
         else:
             fields.update(features(PREFIXES.get(mark, "")))
-        if ending == "n":
-            # The dual and the plural end in -n in the long form only.
+        if ending == "n" and mark != "t":
+            # The -n shows the long form, but !t!qtl[n can be the feminine plural, which has it in every form.
             fields["prefix"] = ["long"]
     return True
 
@@ -406,7 +415,8 @@ def read_verb(word: str, marks: set[str], fields: dict) -> bool:
 def read_nominal_ending(word: str, fields: dict, genders) -> None:
     """Gender, number, state and case that the ending shows."""
     ending = word.partition("/")[2]
-    letters = lexical(ending)
+    # The plural -ht has no h in the paradigm: il(t(I)/&ht.
+    letters = "ht" if ending == "&ht" else lexical(ending)
     if fields.get("category") == ["rel. pn."]:
         # dt is the feminine singular and the plural.
         return
@@ -415,7 +425,7 @@ def read_nominal_ending(word: str, fields: dict, genders) -> None:
             fields["number"] = [{"t": "sg.", "tm": "du."}.get(letters, "pl.")]
         found = {gender.strip().rstrip(".") for gender in genders} & {"m", "f"}
         if fields.get("category") == ["adj."] or "form" in fields:
-            fields["gender"] = ["f." if letters.startswith("t") else "m."]
+            fields["gender"] = ["f." if letters.startswith(("t", "ht")) else "m."]
         elif len(found) == 1 and fields.get("category") != ["num."]:
             fields["gender"] = [found.pop() + "."]
     if letters in ("m", "tm"):
@@ -440,8 +450,10 @@ def filled(fields: dict, known: dict) -> dict:
 def contradictions(fields: dict, known: dict) -> list[str]:
     """Where POS says something else than the analysis."""
     def differ(key):
-        said, marked = ([re.sub(r"^(?:act|pass)\. ", "", value) for value in item.get(key, [])]
-                        for item in (fields, known))
+        said, marked = (item.get(key, []) for item in (fields, known))
+        if key == "form" and marked != ["pass. ptcpl."]:
+            # Only :pass shows the voice of a participle.
+            said, marked = ([re.sub(r"^(?:act|pass)\. ", "", value) for value in values] for values in (said, marked))
         # Common gender and masculine or feminine do not exclude each other.
         common = key.endswith("gender") and "c." in {*said, *marked}
         return said and marked and said != ["?"] and not common and not set(said) & set(marked)
@@ -451,6 +463,11 @@ def contradictions(fields: dict, known: dict) -> list[str]:
 
     result = [disagree("marks", "/".join(known[key]), "/".join(fields[key]))
               for key in ("stem", "form") if differ(key)]
+    deverbal = known.get("form", [""])[0].endswith(("inf.", "ptcpl."))
+    if differ("category") and "vb" in {*fields["category"], *known["category"]} and not deverbal:
+        result.append(disagree("or the lexeme is", "/".join(known["category"]), "/".join(fields["category"])))
+    if "suffix" in known and fields.get("state") == ["abs."] and not {"vb", "num.", "adj."} & {*fields["category"]}:
+        result.append("A noun with a suffix is in the construct state (cstr.), but POS says abs. Correct one of the two.")
     said, marked = (written_suffix(item).removesuffix("suff.").strip() for item in (fields, known))
     if "suffix" in known and "suffix" not in fields:
         result.append(f"The analysis has the suffix {marked}, but POS does not name it.")
@@ -500,14 +517,19 @@ def word_of(part: dict) -> dict:
 
 def followed(part: dict, before: dict) -> str:
     """The POS after its analysis or lexeme was changed from those of ``before``. What it had from them is taken from
-    the new ones, and what the reviewer chose stays."""
+    the new ones. What the reviewer chose stays, unless the change says something else about the same thing."""
     fields, unread = parse(part["pos"])
     known, old = known_of(part), known_of(before)
     if unread or known == old:
         return part["pos"]
-    chosen = {key: value for key, value in fields.items()
-              if value != old.get(key) or key == "category" and key not in known}
-    return render(filled(chosen, known))
+
+    def stays(key, value):
+        if key not in known:
+            # The gender of a noun came from its lexeme. Another one that says nothing does not make it wrong.
+            return value != old.get(key) or key == "category" or key == "gender" and "person" not in fields
+        return value != old.get(key) and (known[key] == old.get(key) or value == ["?"] or bool({*value} & {*known[key]}))
+
+    return render(filled({key: value for key, value in fields.items() if stays(key, value)}, known))
 
 
 def problems(part: dict) -> list[tuple[str, str]]:
@@ -518,7 +540,9 @@ def problems(part: dict) -> list[tuple[str, str]]:
     word = word_of(part)
     if word["unread"]:
         return [("warning", f"POS “{text}”: “{word['unread']}” is not in the list of categories.")]
-    result = [("warning", message) for message in word["problems"]]
+    # An editor shows what POS leaves out as a suggestion. In a file it is missing.
+    result = [("warning", message) for message in contradictions(word["fields"], known_of(part))
+              if part["analysis"]]
     if (analysis := modern_n(part["analysis"])) != part["analysis"]:
         result.append(("warning", f"Write the -n before the suffix separately: “{analysis}”."))
     if (canonical := render(word["fields"])) != text:

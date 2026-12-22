@@ -44,7 +44,9 @@ def filled(value: str) -> str:
 
 def categories(pos: str) -> set[str]:
     """The lexicon's categories that a part of speech of an analysis can stand for. Empty if it says nothing."""
-    return next((found for pattern, found in CATEGORIES if pattern.search(pos)), set())
+    head, _, rest = pos.strip().partition(" ")
+    return set().union(*(next((found for pattern, found in CATEGORIES if pattern.search(f"{name} {rest}")), set())
+                         for name in head.split("/")))
 
 
 def phrases(gloss: str) -> set[str]:

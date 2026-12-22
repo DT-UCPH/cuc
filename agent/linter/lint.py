@@ -1319,8 +1319,14 @@ def extract_verb_stems_from_pos(pos_field: str) -> set[str]:
 
 
 def required_verb_stem_markers_from_pos(pos_field: str) -> set[str]:
-    """Return required analysis markers implied by POS stem labels."""
+    """Return the analysis markers that every stem named in POS needs. ``D/L`` leaves both open, so it needs none."""
     stems = extract_verb_stems_from_pos(pos_field)
+    if not stems:
+        return set()
+    return set.intersection(*(_stem_markers({stem}, pos_field) for stem in stems))
+
+
+def _stem_markers(stems: set[str], pos_field: str) -> set[str]:
     required: set[str] = set()
     if stems & {"D", "Dt", "tD"}:
         required.add(":d")
@@ -1351,10 +1357,6 @@ def missing_required_verb_stem_markers(analysis: str, pos_field: str) -> List[st
     a_txt = (analysis or "").strip()
     if not a_txt or "[" not in a_txt or "[/" in a_txt:
         return []
-    stems = extract_verb_stems_from_pos(pos_field)
-    if "G" in stems and len(stems) > 1:
-        # G/D: the G stem has no marker.
-        return []
     # The infixed -t- can be assimilated: ](t&ṯ].
     a_txt = re.sub(r"\]\(t&.\]", "]t]", a_txt)
     return sorted(marker for marker in required if marker not in a_txt)
@@ -1363,7 +1365,7 @@ def missing_required_verb_stem_markers(analysis: str, pos_field: str) -> List[st
 def missing_required_n_assimilation_marker(analysis: str, pos_field: str) -> bool:
     """Return True when prefixed N-stem forms miss `(]n]`/`]n]` marker."""
     stems = extract_verb_stems_from_pos(pos_field)
-    if "N" not in stems:
+    if stems != {"N"}:
         return False
 
     a_txt = (analysis or "").strip()
@@ -1423,7 +1425,8 @@ _PASSIVE_STEM_RE = re.compile(r"\b(?:G|D|L|Š)pass\b")
 
 def analysis_missing_pass_marker(analysis: str, pos_field: str) -> bool:
     """True when the POS names a passive stem but the encoding lacks `:pass`."""
-    if not _PASSIVE_STEM_RE.search(pos_field or ""):
+    stems = extract_verb_stems_from_pos(pos_field)
+    if not _PASSIVE_STEM_RE.search(pos_field or "") or any(not stem.endswith("pass") for stem in stems):
         return False
     return ":pass" not in (analysis or "")
 
@@ -2424,7 +2427,7 @@ def pos_grammar_problems(pos_value: str) -> List[str]:
                 next_token = tokens[idx + 1] if idx + 1 < len(tokens) else None
                 # ``2 sg.`` has no gender yet; ``gender?`` and ``m./f.`` say that it is open.
                 if not next_token or not (
-                    next_token == "gender?"
+                    next_token in {"gender?", "number?"}
                     or set(next_token.replace("/", " ").split()) <= _POS_GENDER_TOKENS | _POS_NUMBER_TOKENS
                 ):
                     problems.append(
