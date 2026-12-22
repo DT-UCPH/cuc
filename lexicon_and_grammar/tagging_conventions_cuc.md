@@ -1,12 +1,31 @@
 # Tagging conventions
 
-Altogether, if a sign is part of a lexeme, but it does not appear in a word, it is added to the word by "(". If a sign occurs in a word but it does not occur in the lexeme in DULAT, it is preceded by "&". E.g., in case of a scribal error corrected by editors, the ‘(’ precedes the ‘&’, as in wsp - `(k&wsp` “silver”. Otherwise, at this stage we don't reconstruct missing signs.
+Altogether, if a sign is part of a lexeme, but it does not appear in a word, it is added to the word by "(". If a sign occurs in a word but it does not occur in the lexeme in DULAT, it is preceded by "&". E.g., in case of a scribal error corrected by editors, the ‘(’ precedes the ‘&’, as in wsp - `(k&wsp` “silver”. Otherwise, at this stage we don't reconstruct missing signs. Letters that an edition restores or adds are written in the [reading](#reading), not in the analysis.
 
 Important: when several consecutive letters are reconstructed, each letter must be marked separately with `(`.
 
 The signs `(` and `&` can also be used for aleph letters (u, i, a).
 
 Comments about variants can be added after  #
+
+## Reading
+
+The corpus text is not changed. When an analysis reads a word differently from the corpus text, write the word in the field `reading`, as an edition prints it. Leave the field empty when the analysis reads the word as it stands, also when the corpus text itself has restored letters in `[ ]`.
+
+| What the reading shows | Corpus text | Reading | Analysis |
+|---|---|---|---|
+| a restored letter, in `[ ]` | `at .` (KTU 2.42:26) | `at[n]` | `!(ʔ&a!(ytn[` |
+| a letter that the scribe left out, in `< >` | `tn` (KTU 1.4 V:8) | `<y>tn` | `!y!(ytn[` |
+| an erased or superfluous letter, in `[[ ]]` or `{ }` | `kr{k} t` (KTU 1.14 VI:33-34) | `kr{k}t` | `krt/` |
+| a sign that the edition reads differently | `udk` (KTU 2.36:8) | `udh` | `ud/+h` |
+| one word that the corpus text divides | `in . bb` (KTU 1.1 II:14) | `inbb` | `inbb/` |
+| several words that the corpus text joins | `wld` (KTU 1.14 III:48) | `w ld` | `w` and `!!(yld[/` |
+
+* The analysis parses the word of the reading. The letters in `[ ]` and `< >` belong to the word and get no `(` or `&`. The letters in `[[ ]]` and `{ }` do not appear in the analysis.
+* `(` and `&` keep their use for the grammar. In `at[n]` the *n* is restored in the reading, but `(y` is still needed, because the first letter of the root *y-t-n* is not written in this form.
+* A wrong sign on the tablet is not a different reading. Leave the reading empty and correct the sign in the analysis: `wsp` is `(k&wsp`. Use the reading only when the edition sees another sign on the tablet.
+* When a reading has several words, each word gets its own analysis, part of speech and gloss.
+* If scholars read the place differently, give each reading its own alternative and name the source in a comment.
 
 ## Lexical tagging
 

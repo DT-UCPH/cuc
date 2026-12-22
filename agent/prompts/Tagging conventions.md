@@ -7,6 +7,8 @@ Important: when several consecutive letters are reconstructed, each letter must 
 The signs ( and & are also can also be used for aleph letters (u, i, a).
 Comments about variants can be added after  #
 
+Restored, added and erased letters, a different word division and a sign that an edition reads differently are written in the field `reading`. The analysis then parses the word of the reading: `<y>tn` is `!y!(ytn[`. A wrong sign on the tablet stays in the analysis, as in `(k&wsp`. The rules and examples are in the section "Reading" of `lexicon_and_grammar/tagging_conventions_cuc.md`.
+
 ## Lexical tagging
 
 Always check a word in DULAT for the lexeme. Are there homographs? DULAT adds roman numerals in parentheses to a lexeme for disambiguation. For now, we use this convention as well. This rule applies also to the homographic particles, e.g. -h(I) pron "his/her" -h(II) adverb.
