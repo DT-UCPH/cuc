@@ -7,8 +7,8 @@ import pytest
 
 from agent.annotations import pos
 from agent.annotations.pos import (
-    CATEGORIES, FORMS, FUNCTION_WORDS, GROUPS, OLD_LABELS, contradictions, description, filled, from_analysis,
-    missing, parse, problems, render)
+    CATEGORIES, FORMS, FUNCTION_WORDS, GROUPS, OLD_LABELS, contradictions, description, filled, followed,
+    from_analysis, missing, parse, problems, render, word_of)
 
 CONVENTIONS = Path(__file__).resolve().parents[1] / "lexicon_and_grammar/tagging_conventions_cuc.md"
 
@@ -161,6 +161,30 @@ def test_what_a_reviewer_wrote_is_kept_when_the_rest_is_filled():
 ])
 def test_analysis_and_pos_have_to_agree(analysis, text, expected):
     assert contradictions(parse(text)[0], from_analysis(analysis)) == expected
+
+
+@pytest.mark.parametrize("before, after, old, new", [
+    # The suffix follows the analysis, the case is the reviewer's.
+    ("mlk/+h", "mlk/+h=", "n. m. sg. cstr. gen. + 3 m. sg. suff.", "n. m. sg. cstr. gen. + 3 f. sg. suff."),
+    ("mlk/+h", "mlk/", "n. m. sg. cstr. gen. + 3 m. sg. suff.", "n. m. sg. gen."),
+    ("!y!qtl[", "!t=!qtl[:d", "vb G prefc. juss. 3 m. sg.", "vb D prefc. juss. 2 m. sg."),
+    ("!y!qtl[", "!!qtl[", "vb G prefc. juss. 3 m. sg.", "vb G impv."),
+    # Nothing changes that the analysis does not speak of.
+    ("mlk/", "mlk(I)/", "n. m. sg. abs. (?)", "n. m. sg. abs. (?)"),
+    ("mlk/", "mlk(I)/", "n. m. sg. abs. nom.", "n. m. sg. abs. nom."),
+    ("", "!y!qtl[", "", "vb G prefc. 3 m. sg."),
+])
+def test_pos_follows_a_change_of_the_analysis(before, after, old, new):
+    assert followed(part(after, old), part(before, "")) == new
+
+
+def test_an_editor_gets_what_is_said_and_what_can_be_added():
+    word = word_of(part("mlk/+h", "n. m. sg. gen."))
+    assert word["fields"] == {"category": ["n."], "gender": ["m."], "number": ["sg."], "case": ["gen."]}
+    assert word["suggested"] == {"state": ["cstr."], "suffix": ["suff."], "suffix_person": ["3"],
+                                 "suffix_gender": ["m."], "suffix_number": ["sg."]}
+    assert word["problems"] == []
+    assert word_of(part("mlk/+h", "n. m. sg. cstr. gen. + 3 f. sg. suff."))["problems"]
 
 
 def test_the_spelling_of_n_before_a_suffix():

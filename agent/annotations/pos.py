@@ -472,12 +472,31 @@ def lexeme_facts(items: list[dict]) -> tuple[str, str, set[str]]:
             {gender for sense in senses for gender in sense.get("gender", [])})
 
 
+def known_of(part: dict) -> dict:
+    return from_analysis(part["analysis"], *lexeme_facts(part.get("lexemes", [])))
+
+
 def word_of(part: dict) -> dict:
-    """One word of an analysis for an editor: what its POS says and what its analysis and lexeme say."""
-    fields, rest = parse(part["pos"])
-    known = from_analysis(part["analysis"], *lexeme_facts(part.get("lexemes", [])))
-    return {"fields": fields, "unread": rest, "known": filled(fields, known) if not rest else {},
-            "problems": contradictions(fields, known) if fields and part["analysis"] else []}
+    """One word of an analysis for an editor: what its POS says, what its analysis and lexeme add, and where the
+    two disagree."""
+    fields, unread = parse(part["pos"])
+    known = known_of(part)
+    full = filled(fields, known)
+    return {"fields": fields, "unread": unread,
+            "suggested": {key: value for key, value in full.items() if key not in fields},
+            "problems": contradictions(full, known) if fields and part["analysis"] else []}
+
+
+def followed(part: dict, before: dict) -> str:
+    """The POS after its analysis or lexeme was changed from those of ``before``. What it had from them is taken from
+    the new ones, and what the reviewer chose stays."""
+    fields, unread = parse(part["pos"])
+    known, old = known_of(part), known_of(before)
+    if unread or known == old:
+        return part["pos"]
+    chosen = {key: value for key, value in fields.items()
+              if value != old.get(key) or key == "category" and key not in known}
+    return render(filled(chosen, known))
 
 
 def problems(part: dict) -> list[tuple[str, str]]:
