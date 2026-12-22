@@ -1,39 +1,4 @@
 {
-  "homonym": "A",
   "id": "ULR-05866",
-  "language": "ugaritic",
-  "lemma": "=km",
-  "pos": "morpheme",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "GlOS",
-      "gloss": {
-        "de": "euer, euch",
-        "en": "your, you (plural or dual)",
-        "he": "שלכם",
-        "ru": "ваш, вас",
-        "uk": "ваш, вас"
-      },
-      "id": "ULR-05866-1",
-      "pos": "morpheme"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "1:|k| (1)#6",
-      "source": "glos"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "1:|k| (1)#7",
-      "source": "glos"
-    }
-  ]
+  "mergedInto": "ULR-00034"
 }
