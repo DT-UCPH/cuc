@@ -7,16 +7,17 @@ from collections import defaultdict
 from collections.abc import Iterator
 from pathlib import Path
 
+from annotations.readings import analyses_of_word
 from reviewed_normalization import normalize_reviewed_analysis
 
 from .models import EvaluationPair, MorphologyDataset, MorphologyToken
 
 
 def _word_analyses(document: dict) -> Iterator[tuple[str, dict, list[dict]]]:
-    """The line, the word and its alternatives. Each word of a joined annotation has them all."""
+    """The line, the word and its alternatives. An analysis that joins TF words belongs to each of them."""
     for annotation in document.get("annotations", []):
-        for word in annotation.get("words", []):
-            yield annotation["target"]["start"]["line"], word, annotation["alternatives"]
+        for index, word in enumerate(annotation["words"]):
+            yield annotation["target"]["start"]["line"], word, analyses_of_word(annotation, index)
     for line in document.get("lines", []):
         for word in line["words"]:
             yield line["line"], word, word["alternatives"]

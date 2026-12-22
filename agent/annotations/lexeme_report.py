@@ -5,6 +5,7 @@ from __future__ import annotations
 from collections import Counter, defaultdict
 
 from .lexemes import Lexicon, categories, divided
+from .readings import word_analyses
 
 
 def describe(lexicon: Lexicon, identifier: str) -> str:
@@ -23,7 +24,7 @@ def lexeme_report(documents: list[dict], lexicon: Lexicon) -> str:
         before = counts.copy()
         for annotation in document["annotations"]:
             place = annotation["target"]["start"]["line"]
-            for row in annotation["alternatives"]:
+            for row in (word for item in annotation["alternatives"] for word in word_analyses(item)):
                 items = row.get("lexemes", [])
                 counts["analyses"] += 1
                 counts["not checked"] += not items

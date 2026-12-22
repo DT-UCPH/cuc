@@ -2,7 +2,8 @@
 
 In version 1 a comment was one text with credited parts. In versions 1 and 2 an analysis named
 entries of DULAT, GlOS and Richter; since version 3 it names lexemes of the corpus lexicon. A "?" in
-a field then said that nothing is known. Now the field is empty, and ``lexemes`` says why.
+a field then said that nothing is known. Now the field is empty, and ``lexemes`` says why. Version 4 has
+one annotation for each place, with every reading of it (``places.py``).
 """
 
 from __future__ import annotations
@@ -65,18 +66,22 @@ def upgrade_item(item: dict) -> dict:
     them on the annotation; schema 1 files had them there or nowhere, which meant Ugaritic, alphabetic."""
     from .validation import annotation_metadata
     shared = {key: item[key] for key in METADATA if key in item}
-    alternatives = [{**row, **{key: filled(row[key]) for key in ("analysis", "pos", "gloss")}}
+    # Only version 4 divides an analysis into parts, and there is nothing to convert in it.
+    alternatives = [row if "parts" in row else {**row, **{key: filled(row[key]) for key in ("analysis", "pos", "gloss")}}
                     for row in (upgrade_lexemes(upgrade_comments(row)) for row in item["alternatives"])]
     # A Git merge can leave old alternatives in a current file, so each one is looked at.
     return {**{key: value for key, value in item.items() if key not in METADATA},
             "alternatives": [{**row, **annotation_metadata({**shared, **row})} for row in alternatives]}
 
 
-def upgrade_document(document: dict) -> dict:
-    """The document in the current schema version. The result still has to be validated."""
-    if not isinstance(document, dict) or document.get("schemaVersion") not in (1, 2, 3):
+def upgrade_document(document: dict, source=None) -> dict:
+    """The document in the current schema version. The result still has to be validated. ``source`` is the TF
+    text of the tablet, needed only for a range over words without an analysis."""
+    from .places import with_places
+    if not isinstance(document, dict) or document.get("schemaVersion") not in (1, 2, 3, 4):
         return document
     try:
-        return {**document, "schemaVersion": 3, "annotations": [upgrade_item(item) for item in document["annotations"]]}
+        return with_places({**document, "schemaVersion": 4, "annotations": [
+            upgrade_item(item) for item in document["annotations"]]}, source)
     except (AttributeError, KeyError, TypeError) as exc:
         raise ValueError(f"Not a valid annotation document of schema version {document['schemaVersion']}") from exc

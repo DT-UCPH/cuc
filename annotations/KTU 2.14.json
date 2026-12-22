@@ -20,7 +20,6 @@
         }
       ],
       "id": "1f636fd2-30eb-5bf6-b601-5fe066abb951",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 1",
@@ -63,7 +62,6 @@
         }
       ],
       "id": "72bbc342-a69e-567c-935c-986f217e6511",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 1",
@@ -106,7 +104,6 @@
         }
       ],
       "id": "b0141104-fd21-507c-abcd-2abfaf7c771f",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 2",
@@ -158,7 +155,6 @@
         }
       ],
       "id": "f042fdda-a01f-5572-8c67-2186a73cd294",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 2",
@@ -210,7 +206,6 @@
         }
       ],
       "id": "86961a4d-ece1-5822-a1fe-81f1a15d741a",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 3",
@@ -262,7 +257,6 @@
         }
       ],
       "id": "3a1098cb-8163-5def-ae8f-a6545d9780e8",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 3",
@@ -306,7 +300,6 @@
         }
       ],
       "id": "520a237e-1293-5863-a4c2-25efa33d3634",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 3",
@@ -349,7 +342,6 @@
         }
       ],
       "id": "d5e33aa7-2738-5dd6-9054-c2b89cd41559",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 4",
@@ -402,7 +394,6 @@
         }
       ],
       "id": "3bc53fe8-1c58-590e-8b52-6a6a205fa6df",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 4",
@@ -454,7 +445,6 @@
         }
       ],
       "id": "02f4b3ed-752d-5c0d-af7c-43fc10ec03e3",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 5",
@@ -515,7 +505,6 @@
         }
       ],
       "id": "7944b1e8-401c-5db4-8418-b542ec1326a0",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 6",
@@ -567,7 +556,6 @@
         }
       ],
       "id": "fbf9002d-44cc-598e-8bc4-b4a437e51260",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 6",
@@ -619,7 +607,6 @@
         }
       ],
       "id": "81230224-0715-5099-8966-4d0b89fee216",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 7",
@@ -662,7 +649,6 @@
         }
       ],
       "id": "c96aab42-2023-5971-83ce-350a1bf7dfec",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 7",
@@ -705,7 +691,6 @@
         }
       ],
       "id": "d71d890c-ab59-5892-ba30-0808079b5463",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 7",
@@ -732,7 +717,6 @@
     {
       "alternatives": [
         {
-          "analysis": "ˤm(I) (ṯ&tryl/",
           "comments": [
             {
               "content": [
@@ -743,24 +727,36 @@
               ]
             }
           ],
-          "gloss": "to | queen of Ugarit",
           "id": "2ee49a19-bd55-5745-a957-cae745835d78",
           "language": "ugaritic",
-          "lexemes": [
+          "parallels": [],
+          "parts": [
             {
-              "id": "ULR-04150"
+              "analysis": "ˤm(I)",
+              "gloss": "to",
+              "lexemes": [
+                {
+                  "id": "ULR-04150"
+                }
+              ],
+              "pos": "prep."
             },
             {
-              "id": "ULR-04925"
+              "analysis": "(ṯ&tryl/",
+              "gloss": "queen of Ugarit",
+              "lexemes": [
+                {
+                  "id": "ULR-04925"
+                }
+              ],
+              "pos": "PN sg. abs. gen."
             }
           ],
-          "parallels": [],
-          "pos": "prep. | PN sg. abs. gen.",
+          "reading": "ˤm tryl",
           "writingSystem": "alphabetic"
         }
       ],
       "id": "a814123e-a8cf-5120-9241-f069a2a46544",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 8",
@@ -813,7 +809,6 @@
         }
       ],
       "id": "fa2c51c3-c3f8-59e4-97c3-41adb7af4379",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 9",
@@ -866,7 +861,6 @@
         }
       ],
       "id": "64af028d-3a27-54ad-8def-9f1d27b82d8c",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 9",
@@ -909,7 +903,6 @@
         }
       ],
       "id": "4b984f7a-fdb4-5041-85e0-02a7714d46e2",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 10",
@@ -961,7 +954,6 @@
         }
       ],
       "id": "423b55c1-3dc5-5b96-a991-94903ab69150",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 10",
@@ -1004,7 +996,6 @@
         }
       ],
       "id": "38737a91-4961-512b-a187-bdd354174213",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 10",
@@ -1047,7 +1038,6 @@
         }
       ],
       "id": "1b43a859-e304-5543-abb1-b56667023d19",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 11",
@@ -1090,7 +1080,6 @@
         }
       ],
       "id": "1a16a6cd-abff-5bba-87f6-c27198afe9c7",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 11",
@@ -1142,7 +1131,6 @@
         }
       ],
       "id": "ee1526e2-cae0-5a96-8382-40dc3fb0bae6",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 12",
@@ -1194,7 +1182,6 @@
         }
       ],
       "id": "39b19d24-3739-5ddd-9286-6601a639c646",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 12",
@@ -1348,7 +1335,6 @@
         }
       ],
       "id": "d7cf32bf-7f79-5d03-9018-375924887d98",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 12",
@@ -1391,7 +1377,6 @@
         }
       ],
       "id": "d9c23755-214b-5dbb-aa95-a3d6a6b2a13f",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 13",
@@ -1434,7 +1419,6 @@
         }
       ],
       "id": "fa5cb23c-58a2-5a94-9e47-bed66b2a8c6e",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 13",
@@ -1487,7 +1471,6 @@
         }
       ],
       "id": "3a6c728d-ab2e-52c7-92a3-d7d405ababab",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 13",
@@ -1530,7 +1513,6 @@
         }
       ],
       "id": "4834f7d5-766d-5696-a804-3920a751472f",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 14",
@@ -1583,7 +1565,6 @@
         }
       ],
       "id": "42a64124-afe6-5f53-90a5-8594cb1d1a85",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 14",
@@ -1626,7 +1607,6 @@
         }
       ],
       "id": "f5d7fbe2-8ab2-5809-8f73-d3cc5c126ed6",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 14",
@@ -1669,7 +1649,6 @@
         }
       ],
       "id": "c4718445-ff0b-57f6-badc-f00f5e33eeb9",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 15",
@@ -1712,7 +1691,6 @@
         }
       ],
       "id": "50abdc22-ad5b-53eb-afe3-86489a00d17b",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 15",
@@ -1755,7 +1733,6 @@
         }
       ],
       "id": "813155f0-bfa1-557a-8985-4f074d729adb",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 15",
@@ -1798,7 +1775,6 @@
         }
       ],
       "id": "e9569879-2d65-5c60-866a-fce9ce6edb80",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 16",
@@ -1841,7 +1817,6 @@
         }
       ],
       "id": "81aa58c2-05c8-52a9-822c-249307e5a19d",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 16",
@@ -1884,7 +1859,6 @@
         }
       ],
       "id": "4e814d9a-f869-5617-b2cc-e46c63fd5d56",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 17",
@@ -1927,7 +1901,6 @@
         }
       ],
       "id": "cc055dbe-3059-5b8a-8d66-07d3af89e737",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 17",
@@ -1989,7 +1962,6 @@
         }
       ],
       "id": "5614d6e3-987a-58b3-b31c-4cb70f8d8f69",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 17",
@@ -2041,7 +2013,6 @@
         }
       ],
       "id": "24bd47de-7fb0-5093-b59e-9e0178c7e336",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 18",
@@ -2084,7 +2055,6 @@
         }
       ],
       "id": "f58d0695-9ccc-5fe8-8a68-847befa581f7",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 18",
@@ -2127,7 +2097,6 @@
         }
       ],
       "id": "b996cf51-488c-52f5-b77f-255bbdd5ac7c",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 18",
@@ -2170,7 +2139,6 @@
         }
       ],
       "id": "ff1de6f2-a1d0-50e7-aaa7-33cd5ed19a79",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 19",
@@ -2213,7 +2181,6 @@
         }
       ],
       "id": "aa95d9e4-c647-5f13-a023-9c2072f8d6f3",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.14 19",
@@ -2243,6 +2210,6 @@
     "tfVersion": "0.4.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "tablet": "KTU 2.14"
 }

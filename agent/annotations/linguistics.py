@@ -7,9 +7,19 @@ from pathlib import Path
 import sys
 
 from .lexemes import dulat_label
+from .readings import letters, word_analyses
 
 
 HEADER = "id\tsurface form\tsign span\tmorphological parsing\tDULAT\tPOS\tgloss\tcomments"
+
+
+def linter():
+    """The standalone linter. It imports other agent modules by name."""
+    agent_dir = Path(__file__).resolve().parents[1]
+    if str(agent_dir) not in sys.path:
+        sys.path.insert(0, str(agent_dir))
+    from linter import lint
+    return lint
 
 
 def projected_comment(alternative: dict) -> str:
@@ -22,28 +32,37 @@ def projected_comment(alternative: dict) -> str:
     return text(False) + ("##" + notes if notes else "")
 
 
-def annotation_fields(annotation: dict, alternative: dict) -> list[str]:
-    """Surface, sign span and analysis of one alternative, in the order of HEADER after the ID."""
-    words = annotation.get("words", [])
-    if "editedSurface" in annotation:
-        surface = annotation["editedSurface"]
-        sign_span = ""
+def annotation_fields(annotation: dict, analysis: dict) -> list[str]:
+    """Surface, sign span and analysis of one word (``word_analyses``), in the order of HEADER after the ID."""
+    if "reading" in analysis:
+        surface, sign_span = letters(analysis["reading"]), ""
     else:
-        surface = "".join(word["surface"].strip() for word in words)
-        # Keep the legacy paired-row reconstruction convention.
-        sign_span = "" if annotation.get("reconstruction") else "".join(word["signSpan"] for word in words)
+        surface = "".join(word["surface"].strip() for word in annotation["words"])
+        sign_span = "".join(word["signSpan"] for word in annotation["words"])
     # The linter's rows have "?" where the JSON has an empty field and the reason beside it.
-    analysis = alternative["analysis"]
-    if not analysis.strip() and any("unresolved" in item for item in alternative.get("lexemes", [])):
-        analysis = "?"
+    parsing = analysis["analysis"]
+    if not parsing.strip() and any("unresolved" in item for item in analysis.get("lexemes", [])):
+        parsing = "?"
     # Citation metadata is immaterial to linguistic checks. Retain its
     # printed label where it occurs in the prose.
-    return [surface, sign_span, analysis, dulat_label(alternative),
-            alternative["pos"], alternative["gloss"], projected_comment(alternative)]
+    return [surface, sign_span, parsing, dulat_label(analysis),
+            analysis["pos"], analysis["gloss"], projected_comment(analysis)]
+
+
+def word_rows(annotation: dict):
+    """Each alternative with the number of a word in it and the word's row, None for a word that
+    another alternative divides and analyses in the same way."""
+    seen = []
+    for alternative in annotation["alternatives"]:
+        for part, analysis in enumerate(word_analyses(alternative)):
+            fields = annotation_fields(annotation, analysis)
+            repeated = "parts" in alternative and fields[:6] in seen
+            seen.append(fields[:6])
+            yield alternative, part, None if repeated else fields
 
 
 def row_text(fields: list[str]) -> str:
-    """One physical line per alternative. This view does not modify the JSON text."""
+    """One physical line per analysis of a word. This view does not modify the JSON text."""
     return "\t".join(" ".join(field.splitlines()).replace("\t", " ") for field in fields)
 
 
@@ -57,10 +76,13 @@ def lint_rows(annotations: list[dict]) -> tuple[list[str], dict]:
         if reference != last_reference:
             lines.append("# " + target["line"])
             last_reference = reference
-        for alternative in annotation["alternatives"]:
-            lines.append(row_text([str(ordinal), *annotation_fields(annotation, alternative)]))
+        for alternative, part, fields in word_rows(annotation):
+            if fields is None:
+                continue
+            lines.append(row_text([str(ordinal), *fields]))
             locations[len(lines)] = {
                 "annotation": annotation["id"], "target": target, "alternative": alternative["id"],
+                **({"part": part} if "parts" in alternative else {}),
             }
     return lines, locations
 
@@ -69,40 +91,26 @@ def lint_rows(annotations: list[dict]) -> tuple[list[str], dict]:
 def table_issues(tablet: str, lines: tuple[str, ...]) -> tuple:
     """What the linter says about a table. Saving one word compares the tablet before and after it,
     and the tablet before it is the one after the last save."""
-    from linter.lint import (
-        lint_file, load_generic_override_analyses, load_generic_override_lexemes,
-        load_onomastic_override_pos,
-    )
-
+    lint = linter()
     data = Path(__file__).resolve().parents[1] / "data_sources"
-    issues = lint_file(
+    issues = lint.lint_file(
         Path(f"{tablet}.json"), {}, {}, {}, {}, {}, None, None, db_checks=False, lines=list(lines),
-        generic_override_lexemes=load_generic_override_lexemes(data / "generic_parsing_overrides.tsv"),
-        generic_override_analyses=load_generic_override_analyses(data / "generic_parsing_overrides.tsv"),
-        onomastic_override_pos=load_onomastic_override_pos(data / "onomastic_gloss_overrides.tsv"),
+        generic_override_lexemes=lint.load_generic_override_lexemes(data / "generic_parsing_overrides.tsv"),
+        generic_override_analyses=lint.load_generic_override_analyses(data / "generic_parsing_overrides.tsv"),
+        onomastic_override_pos=lint.load_onomastic_override_pos(data / "onomastic_gloss_overrides.tsv"),
     )
     return tuple((issue.line_no, issue.level, issue.message, getattr(issue, "field", None) or "analysis")
                  for issue in issues)
 
 
 def lint_morphology(document: dict) -> list[dict]:
-    # The existing standalone linter imports other agent modules by name.
-    agent_dir = Path(__file__).resolve().parents[1]
-    if str(agent_dir) not in sys.path:
-        sys.path.insert(0, str(agent_dir))
+    linter()
     from tablet_json import is_checked
 
     # The Ugaritic rules apply to the analyses that read a word as Ugaritic.
     checked = [{**item, "alternatives": rows} for item in document["annotations"] if (rows := [
         row for row in item["alternatives"]
-        if is_checked(row.get("language", "ugaritic"), annotation_fields(item, row)[0])])]
-    primary = [item for item in checked if item["role"] == "primary"]
-    secondary = [[item] for item in checked if item["role"] == "secondary"]
-    output = []
-    for group in [primary, *secondary]:
-        if not group:
-            continue
-        lines, locations = lint_rows(group)
-        for line, level, message, field in table_issues(document["tablet"], tuple(lines)):
-            output.append({**locations.get(line, {}), "severity": level, "message": message, "field": field})
-    return output
+        if is_checked(row.get("language", "ugaritic"), annotation_fields(item, word_analyses(row)[0])[0])])]
+    lines, locations = lint_rows(checked)
+    return [{**locations.get(line, {}), "severity": level, "message": message, "field": field}
+            for line, level, message, field in table_issues(document["tablet"], tuple(lines))]

@@ -8,6 +8,7 @@ import hashlib
 from hashlib import sha256
 import json
 from pathlib import Path
+from uuid import NAMESPACE_URL, uuid5
 
 WORD_LANGUAGES_FILENAME = "word_languages.json"
 
@@ -29,6 +30,12 @@ class Word:
 
     def reference(self) -> dict:
         return {"tokenId": self.token, "surface": reviewed_surface(self.surface), "signSpan": self.sign_span}
+
+
+def place_id(tablet: str, version: str, tokens) -> str:
+    """The identifier of an annotation of these TF words. It is the same whoever makes the annotation first."""
+    prefix = "https://github.com/DT-UCPH/cuc/legacy-review"
+    return str(uuid5(NAMESPACE_URL, f"{prefix}/{version}/{tablet}/{'/'.join(map(str, tokens))}"))
 
 
 def reviewed_surface(surface: str) -> str:

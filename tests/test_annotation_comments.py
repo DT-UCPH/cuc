@@ -8,12 +8,12 @@ import sys
 import pytest
 
 from agent.annotations.comments import PARSER, comment_form, make_comments
-from agent.annotations.editing import edit_range, edit_word, editor_fields
+from agent.annotations.editing import edit_place, editor_fields
 from agent.annotations.legacy import import_tablet
 from agent.annotations.source import TabletSource
 from agent.annotations.upgrade import upgrade_document
 from agent.annotations.validation import format_document, validate_document
-from test_annotations import RAW, READINGS, TABLET, row
+from test_annotations import edit_word, RAW, READINGS, TABLET, row
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = TabletSource(TABLET, "0.4.0", RAW, READINGS)
@@ -110,19 +110,13 @@ def test_an_internal_comment_is_marked_and_the_older_mark_in_the_text_still_work
         {"author": "Alex", "created": WHEN, "internal": True, "content": text("Ask Tania.")}]
 
 
-def test_a_range_credits_comments_like_a_word():
-    word = SOURCE.words[12]
-    target = SOURCE.target(SOURCE.words[11].point(0), word.point(len(word.text)))
-    record = {"id": "11111111-1111-4111-8111-111111111111", "tf_version": "0.4.0",
-              "start": {"token": "11", "offset": 0}, "end": {"token": "12", "offset": len(word.text)},
-              "reference": word.line, "text": target["exact"], "reviewer": "Alex", "updated": WHEN,
-              "analyses": [{**FORM, "comments": [{"new": True, "text": "One word."}]}], "alternative_ids": [None]}
-    saved = edit_range(SOURCE, record, None)
+def test_joined_words_credit_comments_like_a_word():
+    form = {**FORM, "analysis": "bbb/", "reading": "bbb"}
+    saved, = edit_place(SOURCE, [11, 12], [], [{**form, "comments": [{"new": True, "text": "One word."}]}], [None], ALEX)
     assert saved["alternatives"][0]["comments"] == [{"author": "Alex", "created": WHEN, "content": text("One word.")}]
-    identifier = saved["alternatives"][0]["id"]
     kept = editor_fields(saved["alternatives"][0])["comments"]
-    again = edit_range(SOURCE, {**record, "reviewer": "Tania", "alternative_ids": [identifier],
-                                "analyses": [{**FORM, "comments": kept}]}, saved)
+    again, = edit_place(SOURCE, [11, 12], [saved], [{**form, "comments": kept}], [saved["alternatives"][0]["id"]],
+                        {**ALEX, "reviewer": "Tania"})
     assert again["alternatives"] == saved["alternatives"]
 
 
@@ -190,7 +184,7 @@ def test_the_upgrade_command_rewrites_old_files_only(tmp_path):
     assert refused.returncode == 1 and "agent.annotations upgrade" in refused.stdout
     assert run("upgrade", old).returncode == 0
     document = json.loads(old.read_text(encoding="utf-8"))
-    assert document["schemaVersion"] == 3
+    assert document["schemaVersion"] == 4
     assert run("lint", old).returncode == 0
     assert run("upgrade", current).returncode == 2
     assert current.read_text(encoding="utf-8") == "{}"

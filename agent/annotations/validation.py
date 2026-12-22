@@ -11,6 +11,7 @@ import re
 from jsonschema import Draft202012Validator
 
 from .lexemes import default_lexicon
+from .readings import problem as reading_problem, word_analyses
 from .source import TabletSource, normalized_surface
 
 
@@ -35,7 +36,7 @@ def format_document(document: dict) -> str:
 
 @lru_cache(maxsize=1)
 def validator():
-    path = Path(__file__).with_name("schema-v3.json")
+    path = Path(__file__).with_name("schema-v4.json")
     schema = strict_json(path.read_text(encoding="utf-8"))
     Draft202012Validator.check_schema(schema)
     return Draft202012Validator(schema)
@@ -99,16 +100,17 @@ def outdated_lexemes(document: dict) -> list[dict]:
     return [{"annotation": annotation["id"], "alternative": row["id"], "target": annotation["target"]["start"],
              "severity": "warning", "field": "lexemes", "message": message}
             for annotation in document["annotations"] for row in annotation["alternatives"]
-            for item in row.get("lexemes", []) if "id" in item and (message := default_lexicon().outdated(item))]
+            for part in word_analyses(row) for item in part.get("lexemes", [])
+            if "id" in item and (message := default_lexicon().outdated(item))]
 
 
 def validate_document(document, source: TabletSource | None = None) -> list[dict]:
     if not isinstance(document, dict) or type(document.get("schemaVersion")) is not int:
         return [{"message": "Expected a CUC annotation document with an integer schemaVersion"}]
-    if document["schemaVersion"] in (1, 2):
+    if document["schemaVersion"] in (1, 2, 3):
         return [{"message": f"Annotation schema version {document['schemaVersion']} is no longer used. "
                             "Convert the file with: python -m agent.annotations upgrade FILE"}]
-    if document["schemaVersion"] != 3:
+    if document["schemaVersion"] != 4:
         return [{"message": f"Unsupported annotation schema version {document['schemaVersion']}"}]
     errors = schema_errors(document)
     if errors:
@@ -136,9 +138,12 @@ def validate_document(document, source: TabletSource | None = None) -> list[dict
         if not all(has_offset(comment.get("created")) for row in annotation["alternatives"] for comment in row["comments"]):
             issue("Comment timestamp must include a UTC offset")
 
-        for item in (item for row in annotation["alternatives"] for item in row.get("lexemes", [])):
-            if "id" in item and (problem := default_lexicon().problem(item)):
+        for row in annotation["alternatives"]:
+            if problem := reading_problem(annotation, row):
                 issue(problem)
+            for item in (item for part in word_analyses(row) for item in part.get("lexemes", [])):
+                if "id" in item and (problem := default_lexicon().problem(item)):
+                    issue(problem)
 
         if source is None:
             continue
@@ -150,28 +155,23 @@ def validate_document(document, source: TabletSource | None = None) -> list[dict
             if last_key is not None and key < last_key:
                 issue("Annotations must follow the tablet's reading order")
             last_key = key
-            if annotation["role"] == "primary":
-                if start < occupied_until:
-                    issue("Primary annotations overlap")
-                occupied_until = max(occupied_until, end)
+            if start < occupied_until:
+                issue("Annotations overlap")
+            occupied_until = max(occupied_until, end)
 
-            words = annotation.get("words", [])
-            if words:
-                tokens = [word["tokenId"] for word in words]
-                positions = [source.order[token] for token in tokens]
-                if positions != list(range(positions[0], positions[0] + len(tokens))):
-                    issue("TF words must be consecutive and in reading order")
-                first, last = (source.words[tokens[0]], source.words[tokens[-1]])
-                left = source.absolute(first.point(0))
-                right = source.absolute(last.point(len(last.text)))
-                if not left <= start < end <= right or any(
-                    char.isalnum() for char in source.text[left:start] + source.text[end:right]
-                ):
-                    issue("Selected range does not cover the referenced TF words")
-                for word in words:
-                    surface = source.words[word["tokenId"]].surface
-                    if normalized_surface(surface) != normalized_surface(word["surface"]):
-                        issue(f"Surface differs from TF word {word['tokenId']}")
+            tokens = [word["tokenId"] for word in annotation["words"]]
+            positions = [source.order[token] for token in tokens]
+            if positions != list(range(positions[0], positions[0] + len(tokens))):
+                issue("TF words must be consecutive and in reading order")
+            first, last = source.words[tokens[0]], source.words[tokens[-1]]
+            left, right = source.absolute(first.point(0)), source.absolute(last.point(len(last.text)))
+            if not left <= start < end <= right or any(
+                char.isalnum() for char in source.text[left:start] + source.text[end:right]
+            ):
+                issue("The selection does not cover the referenced TF words")
+            for word in annotation["words"]:
+                if normalized_surface(source.words[word["tokenId"]].surface) != normalized_surface(word["surface"]):
+                    issue(f"Surface differs from TF word {word['tokenId']}")
         except (ValueError, KeyError) as exc:
             issue(str(exc))
     return errors

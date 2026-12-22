@@ -8,7 +8,7 @@ import subprocess
 import sys
 
 from agent.annotations.comments import comment_parts, comment_text
-from agent.annotations.editing import edit_range, edit_word, editor_fields, editor_range
+from agent.annotations.editing import edit_place, editor_fields
 from agent.annotations.legacy import import_tablet
 from agent.annotations.linguistics import lint_morphology
 from agent.annotations.review_preview import preview_tablet
@@ -43,6 +43,12 @@ def row(token, surface, signs, analysis, comment="", extra=()):
     return "\t".join((str(token), surface, signs, analysis, surface, "n. m. sg.", surface, comment, *extra))
 
 
+def edit_word(source, token, original, *fields, **options):
+    place, = edit_place(source, [token], [original] if original else [], *fields, **options)
+    return place
+
+
+
 def test_links_and_citations_become_typed_fields():
     source = TabletSource(TABLET, "0.3.0", RAW, READINGS)
     suffix = ' ## CUC-LINKS {"v":1,"refs":{"dulat":{"key":"12","label":"b","locator":"p. 12"}}}'
@@ -73,56 +79,6 @@ def test_public_citation_keeps_its_url_and_printed_citations_stay_plain():
     }
     assert parts[1]["kind"] == "text"
     assert comment_text(parts) == text
-
-
-def test_joined_annotation_keeps_exact_range_and_multiple_source_lines():
-    source = TabletSource(TABLET, "0.3.0", RAW, READINGS)
-    range_data = {
-        "id": "6b0859ec-77d8-40f6-81c4-e335cf875bb9",
-        "tf_version": "0.3.0",
-        "start": {"token": "10", "offset": 5}, "end": {"token": "11", "offset": 2},
-        "reference": "KTU 1.1 II:14", "text": "in {. } bb",
-        "analyses": [{
-            "analysis": "inbb/", "dulat": "ỉnbb", "pos": "TN sg. abs.",
-            "gloss": "Inbb", "comment": "", "glos": "", "parallels": "",
-        }],
-        "reviewer": "Tania", "updated": "2026-11-28T14:00:00Z", "replaces": ["10", "11"],
-    }
-    data = "\n".join((
-        "# KTU 1.1 II:15",
-        row(13, "š", "[š  ]   ", "šm/", "MERGE WITH THE NEX: ʿ and <m> are marked."),
-        row(14, "m", "<m>", "šm/", "MERGE WITH THE PREVIOUS."),
-        "# CUC-RANGE\t" + json.dumps(range_data),
-    ))
-    # The whole-word parse and glossary/gloss agree on both sides of the
-    # legacy pair even though the two TF component surfaces differ.
-    data = data.replace("\tš\tn. m. sg.\tš\t", "\tšm\tn. m. sg.\tname\t")
-    data = data.replace("\tm\tn. m. sg.\tm\t", "\tšm\tn. m. sg.\tname\t")
-    document, issues = import_tablet(data, source)
-    assert issues == validate_document(document, source) == []
-    joined, pair = document["annotations"]
-    assert joined["target"]["exact"] == "in {. } bb"
-    editor = editor_range(source, joined)
-    assert editor["analysis_metadata"] == [{"language": "ugaritic", "writingSystem": "alphabetic"}]
-    editor["analysis_metadata"] = [{"language": "hurrian"}]
-    edited = edit_range(source, editor, joined)
-    assert edited["target"] == joined["target"]
-    assert [{**row, "language": "ugaritic"} for row in edited["alternatives"]] == joined["alternatives"]
-    assert annotation_metadata(edited["alternatives"][0]) == {"language": "hurrian", "writingSystem": "alphabetic"}
-    assert [word["tokenId"] for word in joined["words"]] == [10, 11]
-    assert joined["alternatives"][0]["analysis"] == "inbb/"
-    assert "\n" in pair["target"]["exact"]
-    assert pair["target"]["exact"] == "[š/θ/ṯ] \n<m>"
-    assert pair["target"]["start"]["occurrence"] == 1
-    assert pair["target"]["end"]["occurrence"] == 2
-    assert pair["role"] == "primary"
-    assert len(pair["alternatives"]) == 1
-    assert pair["alternatives"][0]["comments"] == [{"content": [{"kind": "text", "text": "ʿ and <m> are marked."}]}]
-
-    changed_readings = {**READINGS, "11": [["bb", False], [". ", False]]}
-    changed = TabletSource(TABLET, "0.3.0", RAW, changed_readings)
-    assert changed.text == source.text
-    assert validate_document(document, changed)[0]["message"] == "Annotation document and TF transcription snapshot differ"
 
 
 def test_morphology_reports_at_the_typed_annotation_and_alternative():
@@ -199,9 +155,11 @@ def test_legacy_merge_keeps_its_reconstruction_and_component_notes():
         {"internal": True, "content": [{"kind": "text", "text": "First."}]},
         {"internal": True, "content": [{"kind": "text", "text": "Second."}]},
     ]
-    assert not any(issue["severity"] == "error" for issue in lint_morphology(document))
-    del annotation["reconstruction"]
+    assert annotation["alternatives"][0]["reading"] == "kr{k}t"
+    # A superfluous letter is not read, so the analysis does not have it either.
     assert any("expected: krt" in issue["message"] for issue in lint_morphology(document))
+    annotation["alternatives"][0]["analysis"] = "krt/"
+    assert not any(issue["severity"] == "error" for issue in lint_morphology(document))
 
 
 def test_merge_preserves_variant_pos_and_gloss_on_one_range():
@@ -215,7 +173,7 @@ def test_merge_preserves_variant_pos_and_gloss_on_one_range():
     assert errors == validate_document(document, source) == []
     joined, = document["annotations"]
     assert [word["tokenId"] for word in joined["words"]] == [10, 11]
-    assert joined["role"] == "primary"
+    assert {alt["reading"] for alt in joined["alternatives"]} == {"inbb"}
     assert [(alt["pos"], alt["gloss"]) for alt in joined["alternatives"]] == [
         ("TN sg. abs.", "Inbb"), ("TN sg. abs. gen.", "Inbub"),
     ]
@@ -255,10 +213,10 @@ def test_validation_rejects_duplicate_ids_overlaps_and_unsupported_versions():
     assert issues == []
     document["annotations"].append(deepcopy(document["annotations"][0]))
     messages = [issue["message"] for issue in validate_document(document, source)]
-    assert "Primary annotations overlap" in messages
+    assert "Annotations overlap" in messages
     assert any(message.startswith("Duplicate identifier") for message in messages)
-    document["schemaVersion"] = 4
-    assert validate_document(document, source) == [{"message": "Unsupported annotation schema version 4"}]
+    document["schemaVersion"] = 5
+    assert validate_document(document, source) == [{"message": "Unsupported annotation schema version 5"}]
     with pytest.raises(ValueError, match="Duplicate JSON key"):
         strict_json('{"schemaVersion":1,"schemaVersion":2}')
 
@@ -522,31 +480,9 @@ def test_a_first_annotation_spells_ayin_as_the_reviewed_files_do():
     form = {"analysis": "?", "dulat": "?", "glos": "", "pos": "?", "gloss": "?", "parallels": "", "comments": [], "links": {}}
     word = edit_word(source, 10, None, [form], [None], {"reviewer": "Alex", "updated": "2026-01-01T00:00:00+00:00"})
     assert word["words"] == [{"tokenId": 10, "surface": "ˤṣrm", "signSpan": "ʿṣrm"}]
-    document = {"schemaVersion": 3, "tablet": TABLET, "corpus": source.corpus, "annotations": [word]}
+    document = {"schemaVersion": 4, "tablet": TABLET, "corpus": source.corpus, "annotations": [word]}
     assert validate_document(document, source) == []
     assert [issue for issue in lint_morphology(document) if issue["severity"] == "error"] == []
-
-
-def test_part_of_a_word_spells_ayin_as_the_reviewed_files_do():
-    raw = "#---------------------------- KTU 1.1 1\n10\tiṭʿnk\tiṭʿnk\tiṭʿnk\n"
-    source = TabletSource(TABLET, "0.4.0", raw)
-    form = {"analysis": "?", "dulat": "?", "glos": "", "pos": "?", "gloss": "?", "parallels": "", "comments": [], "links": {}}
-    record = {"id": "00000000-0000-4000-8000-000000000001", "tf_version": "0.4.0", "reference": source.words[10].line,
-              "start": {"token": 10, "offset": 1}, "end": {"token": 10, "offset": 4}, "text": "ṭʿn",
-              "reviewer": "Alex", "updated": "2026-01-01T00:00:00+00:00", "analyses": [form], "alternative_ids": [None]}
-
-    def check(item):
-        assert item["editedSurface"] == "ṭˤn"
-        assert item["target"]["exact"] == "ṭʿn"
-        document = {"schemaVersion": 3, "tablet": TABLET, "corpus": source.corpus, "annotations": [item]}
-        assert validate_document(document, source) == []
-        assert [issue for issue in lint_morphology(document) if issue["severity"] == "error"] == []
-
-    new = edit_range(source, record, None)
-    check(new)
-    for typed in ("ṭʿn", "ṭʕn"):
-        check(edit_range(source, {**record, "edited_surface": typed}, None))
-        check(edit_range(source, {**record, "edited_surface": typed, "alternative_ids": [new["alternatives"][0]["id"]]}, new))
 
 
 def test_the_parsers_language_sentence_is_not_imported_from_an_old_table():
@@ -561,7 +497,7 @@ def test_schema_errors_of_each_annotation_are_the_errors_of_the_whole_document()
     path = next(Path(__file__).resolve().parents[1].glob("annotations/KTU 1.1.json"))
     document = strict_json(path.read_text(encoding="utf-8"))
     assert schema_errors(document) == []
-    document["annotations"][1]["role"] = "main"
+    document["annotations"][1]["role"] = "primary"
     del document["annotations"][2]["alternatives"][0]["analysis"]
     document["annotations"][3] = "word"
     document["tablet"] = "1.1"
@@ -570,7 +506,7 @@ def test_schema_errors_of_each_annotation_are_the_errors_of_the_whole_document()
 
     def ordered(errors):
         return sorted(errors, key=lambda error: (error["path"], error["message"]))
-    assert len(expected) == 5
+    assert len(expected) == 4
     assert ordered(schema_errors(document)) == ordered(expected)
 
 

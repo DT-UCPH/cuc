@@ -6,7 +6,7 @@ import pytest
 
 from agent.annotations import lexemes as module
 from agent.annotations.__main__ import main
-from agent.annotations.editing import edit_word, editor_fields
+from agent.annotations.editing import edit_place, editor_fields
 from agent.annotations.legacy import import_tablet
 from agent.annotations.lexeme_report import lexeme_report
 from agent.annotations.lexemes import Lexicon, categories, phrases
@@ -125,7 +125,7 @@ def edited(item, **changes):
     if "lexemes" not in changes:
         # An editor of an earlier version names dictionary labels and no lexemes.
         del form["lexemes"]
-    return edit_word(SOURCE, 12, item, [form], [alternative["id"]], ALEX)["alternatives"][0]
+    return edit_place(SOURCE, [12], [item], [form], [alternative["id"]], ALEX)[0]["alternatives"][0]
 
 
 def test_an_edit_keeps_the_lexemes_until_it_contradicts_them():
