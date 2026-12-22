@@ -1060,7 +1060,7 @@
     {
       "alternatives": [
         {
-          "analysis": "hnk&t",
+          "analysis": "hnk~t",
           "comments": [
             {
               "content": [
@@ -1069,6 +1069,29 @@
                   "text": "Accusative object of rgmt: “the queen of Ugarit said the following.” Cunchillos argues explicitly for this pronominal function; Tropper also retains it alongside an adverbial interpretation."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The -t is probably the enclitic and not the feminine ending: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "42"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 42"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T21:30:00+00:00"
             }
           ],
           "gloss": "this, the following",
@@ -1080,7 +1103,7 @@
             }
           ],
           "parallels": [],
-          "pos": "dem. pn. f. sg. acc.",
+          "pos": "dem. pn. f. sg. acc. + encl. -t",
           "writingSystem": "alphabetic"
         }
       ],

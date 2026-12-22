@@ -1258,7 +1258,7 @@
     {
       "alternatives": [
         {
-          "analysis": "d/t",
+          "analysis": "d~t",
           "comments": [
             {
               "content": [
@@ -1278,7 +1278,7 @@
             }
           ],
           "parallels": [],
-          "pos": "rel. pn. f. sg.",
+          "pos": "rel. pn. f. sg. + encl. -t",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1411,7 +1411,7 @@
     {
       "alternatives": [
         {
-          "analysis": "hnd/t",
+          "analysis": "hnd~t",
           "comments": [
             {
               "content": [
@@ -1420,6 +1420,29 @@
                   "text": "DULAT's exact attestation reads the feminine demonstrative “this”; Tania independently marks final -t."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The -t is probably the enclitic and not the feminine ending: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "42"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 42"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T21:30:00+00:00"
             }
           ],
           "gloss": "this",
@@ -1431,7 +1454,7 @@
             }
           ],
           "parallels": [],
-          "pos": "dem. pn. f. sg. nom.",
+          "pos": "dem. pn. f. sg. nom. + encl. -t",
           "writingSystem": "alphabetic"
         },
         {
@@ -1681,6 +1704,45 @@
           ],
           "parallels": [],
           "pos": "prep.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "b~y",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "-y as an enclitic particle and not as a vowel letter: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "61"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 61"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T21:30:00+00:00"
+            }
+          ],
+          "gloss": "by, due to",
+          "id": "d583d4d9-b81e-4b50-a7d8-55c1dd189feb",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep. + encl. -y",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3406,6 +3468,45 @@
           ],
           "parallels": [],
           "pos": "prep.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "b~y",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "-y as an enclitic particle and not as a vowel letter: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "61"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 61"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T21:30:00+00:00"
+            }
+          ],
+          "gloss": "in",
+          "id": "3f497d83-7f03-400d-a2fe-df6d8021637b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep. + encl. -y",
           "writingSystem": "alphabetic"
         }
       ],

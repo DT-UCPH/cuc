@@ -90,7 +90,7 @@ The field `POS` names the categories. Write them with the short names of this se
 * **Several are possible.** Write them with a slash in the order of the table: `gen./acc.`, `pret./juss.`, `conj./interr.`
 * **It cannot be determined.** Write the name of the category with a question mark: `case?`, `gender?`, `number?`, `state?`, `person?`, `stem?`, `form?`, `prefix?`, `type?`. A category that is missing has simply not been filled in yet.
 * **Prefix forms.** The short form is either a preterite or a jussive. If the context does not decide, write `pret./juss.`; if the length of the form is open as well, `pret./juss./long`.
-* **Vocative.** Ugaritic has no separate vocative case. Choose the case as usual, and add `voc.` after it when somebody is addressed: `n. m. sg. abs. nom. voc.`, `n. f. sg. cstr. case? voc. + 1 c. sg. suff.`
+* **Vocative.** Ugaritic has no separate vocative case, and it is not settled which case was used when somebody is addressed (Bordreuil and Pardee 2009, p. 29). Add `voc.` after the case. After the particle *l* write `nom./gen. voc.`, because the particle may be the preposition *l*: `n. m. sg. cstr. nom./gen. voc.` Elsewhere, also after *y*, write `case? voc.`: `PN m. sg. abs. case? voc.`, `n. f. sg. cstr. case? voc. + 1 c. sg. suff.` If the text shows the case, write that case.
 * **Imperative.** The person is always the second and is not written.
 
 What is attached to the word follows after ` + `, in this order: energic *-n*, suffix, directive *-h*, enclitics.
@@ -275,6 +275,8 @@ Various plural verb forms ended on a vowel “u”. In Biblical Hebrew, this hap
 ## ENCLITIC PARTICLES
 
 The enclitic particles are prefixed with `~` in the encoding.
+
+The *-t* of the pronouns *dt*, *hndt* and *hnkt* is written as the enclitic: `d~t`, `hnd~t`, `hnk~t`, with `+ encl. -t` in POS. It is more likely the particle than the feminine ending (Bordreuil and Pardee 2009, p. 42, on *hndt* and *hnkt*).
 
 ### The ending -n on verbs
 
