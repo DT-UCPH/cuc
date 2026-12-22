@@ -1459,7 +1459,7 @@
     {
       "alternatives": [
         {
-          "analysis": "ym(I)/t~m",
+          "analysis": "ym(I)/t=~m",
           "comments": [
             {
               "content": [
@@ -1478,6 +1478,17 @@
                 }
               ],
               "created": "2026-12-22T13:00:00+00:00",
+              "internal": true
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Checked. The plural ending of ymt is /t=, followed by enclitic -m. The noun retains its masculine gender (DULAT, ym I, pp. 950–951)."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00",
               "internal": true
             }
           ],
@@ -21660,7 +21671,7 @@
     {
       "alternatives": [
         {
-          "analysis": "d+t",
+          "analysis": "d~t",
           "comments": [],
           "gloss": "the one(s) of",
           "id": "1be7f86d-ccee-57ad-97a3-4d45337d6f51",
@@ -21671,7 +21682,7 @@
             }
           ],
           "parallels": [],
-          "pos": "det. or rel. functor",
+          "pos": "det. / rel. functor + encl. -t",
           "writingSystem": "alphabetic"
         }
       ],
@@ -22410,7 +22421,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!!]š]](n]ṣṣ[",
+          "analysis": "!!]š](nṣṣ[",
           "comments": [
             {
               "content": [
@@ -23593,7 +23604,7 @@
     {
       "alternatives": [
         {
-          "analysis": "d+t",
+          "analysis": "d~t",
           "comments": [],
           "gloss": "the one(s) of",
           "id": "04fe8663-68da-5a90-a2eb-70a2b667ff4d",
@@ -23604,7 +23615,7 @@
             }
           ],
           "parallels": [],
-          "pos": "det. or rel. functor",
+          "pos": "det. / rel. functor + encl. -t",
           "writingSystem": "alphabetic"
         }
       ],
@@ -28193,7 +28204,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!!](n]š(ʔ&it/",
+          "analysis": "!!(nš(ʔ&i[/t",
           "comments": [
             {
               "content": [

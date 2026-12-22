@@ -4348,7 +4348,7 @@
     {
       "alternatives": [
         {
-          "analysis": "~m(II)",
+          "analysis": "~m",
           "comments": [
             {
               "content": [
@@ -4866,7 +4866,7 @@
     {
       "alternatives": [
         {
-          "analysis": "d+t",
+          "analysis": "d~t",
           "comments": [
             {
               "content": [
@@ -4886,7 +4886,7 @@
             }
           ],
           "parallels": [],
-          "pos": "det./rel. functor + encl. -t",
+          "pos": "det. / rel. functor + encl. -t",
           "writingSystem": "alphabetic"
         }
       ],
@@ -10271,7 +10271,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!](n]ṯbr[",
+          "analysis": "!t!(]n]ṯbr[",
           "comments": [
             {
               "content": [
@@ -12248,6 +12248,29 @@
                   "text": "EUPT: G-Inf. (narrative infinitive)."
                 }
               ]
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative infinitive (§73.531). For this passage see "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "484"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 484"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
             }
           ],
           "gloss": "to be glad, rejoice",
@@ -13825,7 +13848,7 @@
     {
       "alternatives": [
         {
-          "analysis": "~n(I)",
+          "analysis": "~n",
           "comments": [
             {
               "content": [
@@ -13850,7 +13873,7 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "",
+          "analysis": "~n",
           "comments": [
             {
               "content": [
@@ -13859,6 +13882,17 @@
                   "text": "DULAT: NOT FOUND."
                 }
               ],
+              "internal": true
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: Does restored [n] here represent the contracted suffix -n (IV), as in 1.5 V:5, or the enclitic -n (I)? The preceding word is broken."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00",
               "internal": true
             }
           ],
@@ -13871,7 +13905,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb",
+          "pos": "contracted suff. pn. 3 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -16323,7 +16357,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!]t]ˤdd[",
+          "analysis": "!y!]t]ˤdd[:d",
           "comments": [
             {
               "content": [
@@ -28827,7 +28861,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!krkr[",
+          "analysis": "!y!krkr[:r",
           "comments": [
             {
               "content": [
@@ -30874,7 +30908,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!ḫss[+k",
+          "analysis": "!y!ḫss[:d+k",
           "comments": [],
           "gloss": "to remind",
           "id": "8a496bb6-bc6b-5aee-883d-cc13ae40464b",
@@ -35564,7 +35598,7 @@
     {
       "alternatives": [
         {
-          "analysis": "(ʔ&aḫd[",
+          "analysis": "!(ʔ&a!(ʔḫd[",
           "comments": [
             {
               "content": [
@@ -35584,6 +35618,30 @@
               ],
               "created": "2026-12-22T13:00:00+00:00",
               "internal": true
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Checked. The prefix and initial radical coalesce in the first person prefix conjugation (p. 158). For aḫd in this passage see "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "450"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 450"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00",
+              "internal": true
             }
           ],
           "gloss": "to collect, to take (back), grasp, seize, hold",
@@ -35596,7 +35654,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G suffc. 1 c. sg.",
+          "pos": "vb G prefc. 1 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -40093,6 +40151,17 @@
                   "text": "'Virgin Anat rejoices'."
                 }
               ]
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: Should the narrative infinitive of šmḫ precede the suffix conjugation with a feminine subject? Compare II:28 and Tropper §73.531."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00",
+              "internal": true
             }
           ],
           "gloss": "to be glad, rejoice",
@@ -40118,6 +40187,29 @@
                   "text": "EUPT: G-Inf."
                 }
               ]
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative infinitive (§73.531). For this passage see "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "484"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 484"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
             }
           ],
           "gloss": "to be glad, rejoice",
@@ -40396,6 +40488,29 @@
                   "text": "'and crosses the earth'."
                 }
               ]
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative infinitive (§73.531). For this passage see "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "484"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 484"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
             }
           ],
           "gloss": "to scour, travel through, cross",
@@ -41115,6 +41230,17 @@
                   "text": "'Virgin Anat laughs'."
                 }
               ]
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: Does ṣḥq with btlt ʿnt favor the narrative infinitive as the first reading? Compare Tropper §73.531 and the parallel in V:20."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00",
+              "internal": true
             }
           ],
           "gloss": "to laugh",
@@ -41139,6 +41265,29 @@
                   "text": "EUPT: G inf., 'laughing'."
                 }
               ]
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative infinitive (§73.531). For this passage see "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "484"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 484"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
             }
           ],
           "gloss": "to laugh",
@@ -43170,6 +43319,29 @@
                   "text": "EUPT: G-Inf."
                 }
               ]
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative infinitive (§73.531). For this passage see "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "484"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 484"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
             }
           ],
           "gloss": "to be glad, rejoice",
@@ -50423,6 +50595,45 @@
           "parallels": [],
           "pos": "vb G suffc. 3 m. sg.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!!ˤn(y(I)[/",
+          "comments": [
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative infinitive (§73.531). For this passage see "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "483"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 483"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
+            }
+          ],
+          "gloss": "to answer, reply, say",
+          "id": "8b59cb12-74b8-530b-a591-e0b5ecd68ee7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00472"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G inf.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "a7b8b4a7-196c-5780-9102-5ac7b7ae0289",
@@ -53446,7 +53657,7 @@
     {
       "alternatives": [
         {
-          "analysis": "nbl(ủ&a/t",
+          "analysis": "nbl(u&a/t",
           "comments": [
             {
               "content": [
@@ -53947,7 +54158,7 @@
     {
       "alternatives": [
         {
-          "analysis": "nbl(ủ&a/t",
+          "analysis": "nbl(u&a/t",
           "comments": [],
           "gloss": "flame",
           "id": "75ffa96e-cdef-5848-ab7e-655e3372bad7",
@@ -54396,7 +54607,7 @@
     {
       "alternatives": [
         {
-          "analysis": "nbl(ủ&a/t",
+          "analysis": "nbl(u&a/t",
           "comments": [],
           "gloss": "flame",
           "id": "613e92bf-bc55-5513-bb4c-7ae8bbf8135e",
@@ -54836,7 +55047,7 @@
     {
       "alternatives": [
         {
-          "analysis": "nbl(ủ&a/t",
+          "analysis": "nbl(u&a/t",
           "comments": [],
           "gloss": "flame",
           "id": "1415da7f-5a61-5988-990b-439c2f0be57b",
@@ -55372,7 +55583,7 @@
     {
       "alternatives": [
         {
-          "analysis": "nbl(ủ&a/t",
+          "analysis": "nbl(u&a/t",
           "comments": [],
           "gloss": "flame",
           "id": "bc0afeef-c0f8-5ae4-9b91-db4487136d3e",
@@ -55898,6 +56109,29 @@
                   "text": "EUPT: G-Inf."
                 }
               ]
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative infinitive (§73.531). For this passage see "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "484"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 484"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
             }
           ],
           "gloss": "to be glad, rejoice",
@@ -56295,7 +56529,7 @@
     {
       "alternatives": [
         {
-          "analysis": "d~tm",
+          "analysis": "d~t~m",
           "comments": [],
           "gloss": "the one(s) of",
           "id": "328bd5b2-e601-5ce0-bb46-61cf85ec0503",
@@ -56306,7 +56540,7 @@
             }
           ],
           "parallels": [],
-          "pos": "det. / rel. functor + encl.",
+          "pos": "det. / rel. functor + encl. -t + encl. -m",
           "writingSystem": "alphabetic"
         }
       ],
@@ -57097,7 +57331,7 @@
     {
       "alternatives": [
         {
-          "analysis": "mr(ủ&i&a(I)/",
+          "analysis": "mr(u&i&a(I)/",
           "comments": [
             {
               "content": [
@@ -57121,7 +57355,7 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "mr(ủ&i&a(I)/",
+          "analysis": "mr(u&i&a(I)/",
           "comments": [
             {
               "content": [
@@ -60400,7 +60634,7 @@
     {
       "alternatives": [
         {
-          "analysis": "~n(I)",
+          "analysis": "~n",
           "comments": [
             {
               "content": [
@@ -60547,7 +60781,7 @@
     {
       "alternatives": [
         {
-          "analysis": "~n(I)",
+          "analysis": "~n",
           "comments": [
             {
               "content": [
@@ -63898,8 +64132,32 @@
     {
       "alternatives": [
         {
-          "analysis": "b~nm",
-          "comments": [],
+          "analysis": "b~n~m",
+          "comments": [
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The segmentation b-n-m follows the tentative comparison with bn ym in the preceding line in "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "781"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 781"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
+            }
+          ],
           "gloss": "in",
           "id": "bf635968-5753-5370-a26d-5632d3ff7e04",
           "language": "ugaritic",
@@ -63909,7 +64167,7 @@
             }
           ],
           "parallels": [],
-          "pos": "prep. + encl.",
+          "pos": "prep. + encl. -n + encl. -m",
           "writingSystem": "alphabetic"
         }
       ],
@@ -64018,7 +64276,7 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!y!](n]ptḥ[",
+          "analysis": "!y!(]n]ptḥ[",
           "comments": [
             {
               "content": [
@@ -64903,6 +65161,45 @@
           "parallels": [],
           "pos": "vb G suffc. 3 m. sg.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!!ṣḥq[/",
+          "comments": [
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative infinitive (§73.531). For this passage see "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "484"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 484"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
+            }
+          ],
+          "gloss": "to laugh",
+          "id": "d8da37cf-731f-5d7c-be9e-ec7af0017388",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00558"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G inf.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "7ce4a23d-39b6-502f-b96e-0e4aa368ab57",
@@ -65749,7 +66046,7 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!y!](n]ptḥ[",
+          "analysis": "!y!(]n]ptḥ[",
           "comments": [
             {
               "content": [
@@ -70877,8 +71174,19 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!šb(ʕ(II)[",
-          "comments": [],
+          "analysis": "!y!šbˤ(II)[",
+          "comments": [
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The restored [ʿ] at the start of VII:52 completes yšbʿ in VII:51."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
+            }
+          ],
           "gloss": "to be sated, glutted",
           "id": "917e8bad-b299-5cdf-9646-9b34b7ed5072",
           "language": "ugaritic",
@@ -70897,72 +71205,25 @@
       "role": "primary",
       "target": {
         "end": {
-          "line": "KTU 1.4 VII:51",
+          "line": "KTU 1.4 VII:52",
           "occurrence": 1,
-          "offset": 19
+          "offset": 6
         },
-        "exact": "yšb",
+        "exact": "yšb\n[ʿ] . ",
         "prefix": " l ymru\nilm . w nšm . d ",
         "start": {
           "line": "KTU 1.4 VII:51",
           "occurrence": 1,
           "offset": 16
         },
-        "suffix": "\n[ʿ] . hmlt . arṣ . gm ."
+        "suffix": "hmlt . arṣ . gm . l ġ\n[l"
       },
       "words": [
         {
           "signSpan": "yšb",
           "surface": "yšb",
           "tokenId": 194414
-        }
-      ]
-    },
-    {
-      "alternatives": [
-        {
-          "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Broken sign."
-                }
-              ]
-            }
-          ],
-          "gloss": "",
-          "id": "3ddfe7ca-33b7-52f6-a133-afb89cfe6441",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "unresolved": "unidentified"
-            }
-          ],
-          "parallels": [],
-          "pos": "",
-          "writingSystem": "alphabetic"
-        }
-      ],
-      "id": "d08a7f97-fbd1-5126-aa04-96696f605178",
-      "role": "primary",
-      "target": {
-        "end": {
-          "line": "KTU 1.4 VII:52",
-          "occurrence": 1,
-          "offset": 6
         },
-        "exact": "[ʿ] . ",
-        "prefix": "mru\nilm . w nšm . d yšb\n",
-        "start": {
-          "line": "KTU 1.4 VII:52",
-          "occurrence": 1,
-          "offset": 0
-        },
-        "suffix": "hmlt . arṣ . gm . l ġ\n[l"
-      },
-      "words": [
         {
           "signSpan": "[ʿ]   ",
           "surface": "ˤ",
@@ -73819,7 +74080,7 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!t!](n]spr[",
+          "analysis": "!t!(]n]spr[",
           "comments": [
             {
               "content": [
@@ -75760,7 +76021,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!](n]ḫt(ʔ[&a&n",
+          "analysis": "!t!(]n]ḫt(ʔ[&a&n",
           "comments": [
             {
               "content": [
@@ -78284,7 +78545,7 @@
     {
       "alternatives": [
         {
-          "analysis": "d+t",
+          "analysis": "d~t",
           "comments": [
             {
               "content": [
@@ -78304,7 +78565,7 @@
             }
           ],
           "parallels": [],
-          "pos": "det. or rel. functor",
+          "pos": "det. / rel. functor + encl. -t",
           "writingSystem": "alphabetic"
         }
       ],
@@ -78431,7 +78692,7 @@
     {
       "alternatives": [
         {
-          "analysis": "d+t",
+          "analysis": "d~t",
           "comments": [],
           "gloss": "the one(s) of",
           "id": "7fc34f4d-e8f8-5bb1-bb8d-8e15a640528b",
@@ -78442,7 +78703,7 @@
             }
           ],
           "parallels": [],
-          "pos": "det. or rel. functor",
+          "pos": "det. / rel. functor + encl. -t",
           "writingSystem": "alphabetic"
         }
       ],

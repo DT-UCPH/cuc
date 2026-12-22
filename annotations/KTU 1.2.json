@@ -22056,7 +22056,7 @@
     {
       "alternatives": [
         {
-          "analysis": "~m(II)",
+          "analysis": "~m",
           "comments": [
             {
               "content": [
@@ -23982,7 +23982,7 @@
     {
       "alternatives": [
         {
-          "analysis": "d+t",
+          "analysis": "d~t",
           "comments": [
             {
               "content": [
@@ -24002,7 +24002,7 @@
             }
           ],
           "parallels": [],
-          "pos": "det. or rel. functor",
+          "pos": "det. / rel. functor + encl. -t",
           "writingSystem": "alphabetic"
         }
       ],
@@ -24395,7 +24395,7 @@
     {
       "alternatives": [
         {
-          "analysis": "~y(II)",
+          "analysis": "~y",
           "comments": [],
           "gloss": "indeed",
           "id": "d38bfaec-f724-5c49-8184-6a199a9258f3",
@@ -24406,7 +24406,7 @@
             }
           ],
           "parallels": [],
-          "pos": "prep. functor",
+          "pos": "emph. particle",
           "writingSystem": "alphabetic"
         }
       ],
@@ -24438,8 +24438,20 @@
     {
       "alternatives": [
         {
-          "analysis": "ybl(III)/~mm",
-          "comments": [],
+          "analysis": "ybl(III)/m~m",
+          "comments": [
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: Does yblmm have plural -m and enclitic -m? DULAT, ybl III, p. 936, labels the plural suffixed. Compare Tropper §75.518 and the damaged context before ub[l]."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00",
+              "internal": true
+            }
+          ],
           "gloss": "",
           "id": "90675304-405e-5b36-afdc-c5a4406a2f45",
           "language": "ugaritic",
@@ -24449,7 +24461,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. abs. nom. pl.",
+          "pos": "n. m. pl. abs. nom. + encl. -m",
           "writingSystem": "alphabetic"
         }
       ],
@@ -27973,6 +27985,17 @@
                   "text": "DULAT: 'skilful (servants) (?) will wash him'."
                 }
               ]
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: Who is the object of trḥṣn? The note translates “him”, the POS specifies first singular, and +n normally marks first plural. Compare the contracted suffix -n (IV)."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00",
+              "internal": true
             }
           ],
           "gloss": "to wash",
@@ -34470,6 +34493,45 @@
           "parallels": [],
           "pos": "vb G suffc. 3 m. sg.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!!ˤn(y(I)[/",
+          "comments": [
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative infinitive (§73.531). For this passage see "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "483"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 483"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
+            }
+          ],
+          "gloss": "to answer",
+          "id": "6fc1cb72-77a2-5f38-8cf1-16f676d673b5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00472"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G inf.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "cc1c1751-e57c-531e-9a74-62912154879c",
@@ -35897,7 +35959,7 @@
     {
       "alternatives": [
         {
-          "analysis": "d+t",
+          "analysis": "d~t",
           "comments": [],
           "gloss": "the one(s) of",
           "id": "ee6c0436-5cda-5d7d-b004-bfc9e9afe0c6",
@@ -35908,7 +35970,7 @@
             }
           ],
           "parallels": [],
-          "pos": "det. or rel. functor",
+          "pos": "det. / rel. functor + encl. -t",
           "writingSystem": "alphabetic"
         }
       ],
@@ -38756,7 +38818,7 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!t!](n]nġṣ[n",
+          "analysis": "!t!(]n]nġṣ[n",
           "comments": [
             {
               "content": [
