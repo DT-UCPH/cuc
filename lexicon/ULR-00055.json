@@ -33,8 +33,9 @@
   ],
   "sources": [
     {
+      "by": "Alex",
       "confidence": 1.0,
-      "decided": "auto",
+      "decided": "reviewed",
       "evidence": "anchor source",
       "key": "1210",
       "label": "/b-n/",
@@ -42,27 +43,19 @@
       "source": "dulat"
     },
     {
+      "by": "Alex",
       "confidence": 1.0,
-      "decided": "auto",
+      "decided": "reviewed",
       "evidence": "states /b-n/",
       "key": "1:|b-y-n| (1)#1",
       "source": "glos"
     },
     {
-      "by": "claude-preliminary",
+      "by": "Alex",
       "confidence": 1.0,
-      "decided": "review",
+      "decided": "reviewed",
       "evidence": "only candidate for this lemma",
       "key": "√byn-I",
-      "note": "the same verb as /b-n/, with the root written differently",
-      "source": "huehnergard"
-    },
-    {
-      "by": "claude-preliminary",
-      "confidence": 1.0,
-      "decided": "review",
-      "evidence": "only candidate for this lemma",
-      "key": "√byn-II",
       "note": "the same verb as /b-n/, with the root written differently",
       "source": "huehnergard"
     },
@@ -74,8 +67,8 @@
       "source": "lupt"
     },
     {
-      "by": "link-books",
-      "decided": "auto",
+      "by": "Alex",
+      "decided": "reviewed",
       "evidence": "2 KTU lines in common with DULAT; same gloss",
       "key": "28:1",
       "label": "√byn",
@@ -83,8 +76,8 @@
       "source": "kwu"
     },
     {
-      "by": "link-books",
-      "decided": "auto",
+      "by": "Alex",
+      "decided": "reviewed",
       "evidence": "5 KTU lines in common with DULAT; same gloss",
       "key": "117:2",
       "label": "b(y)n",
@@ -92,8 +85,8 @@
       "source": "halayqa"
     },
     {
-      "by": "claude-preliminary",
-      "decided": "review",
+      "by": "Alex",
+      "decided": "reviewed",
       "key": "P0152",
       "label": "bīnatu",
       "note": "The article compares this verb with an Akkadian word of the same root.",
