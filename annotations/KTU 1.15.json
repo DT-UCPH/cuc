@@ -1,0 +1,58 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "rġb[/",
+          "comments": [],
+          "gloss": "to be hungry",
+          "id": "1928ea37-b473-5613-863e-8dd66bf18a92",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00296"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G act. ptcpl. m. sg. abs. acc.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-21T16:27:13.233569+00:00"
+      },
+      "id": "88a41706-0b22-5927-a563-8bd1766e8933",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.15 I:1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "rġb . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 1.15 I:1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "yd . mṯkt \nmẓma . yd . m"
+      },
+      "words": [
+        {
+          "signSpan": "rġb . ",
+          "surface": "rġb",
+          "tokenId": 198594
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "ea57148240d1327bfcd8d91cc17fa900e044db7dc74595981d84247bb66a6ae9",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 3,
+  "tablet": "KTU 1.15"
+}
