@@ -13832,7 +13832,55 @@
     {
       "alternatives": [
         {
-          "analysis": "tbˤ[",
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.5_philology.html#unit_1.5_II_34"
+                  },
+                  "source": "web",
+                  "text": "EUPT"
+                },
+                {
+                  "kind": "text",
+                  "text": " prints ⸢t⸣bʿṯ together after the break and gives no analysis. The initial t is uncertain. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "122"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 122"
+                },
+                {
+                  "kind": "text",
+                  "text": " leaves this passage untranslated."
+                }
+              ],
+              "created": "2026-12-22T14:16:21+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "204dd56e-ccce-5b48-b021-8263d2f977bf",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "by": "Codex",
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "reading": "[]⸢t⸣bˤṯ",
+          "writingSystem": "alphabetic"
+        },
+        {
           "comments": [
             {
               "author": "Claude",
@@ -13844,66 +13892,71 @@
               ],
               "created": "2026-12-22T13:00:00+00:00",
               "internal": true
+            },
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU3: written above a sign probably representing a Hurrian phoneme (ṯ?) of ln. 27."
+                }
+              ]
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "With ṯ separate as in KTU³, "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "4212",
+                    "label": "/t-b-ʕ/",
+                    "locator": "3rd ed. · pp.844–845"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, /t-b-ʕ/, pp. 844–845"
+                },
+                {
+                  "kind": "text",
+                  "text": " cites ]tbʿ. The reading “he left” assumes a complete verb. No subject survives to confirm it."
+                }
+              ],
+              "created": "2026-12-22T14:16:21+00:00"
             }
           ],
-          "gloss": "to go",
           "id": "370a2c9b-d2fd-5804-8b98-adf900646c9f",
           "language": "ugaritic",
-          "lexemes": [
+          "parallels": [],
+          "parts": [
             {
-              "id": "ULR-00318",
-              "sense": "ULR-00318-1"
+              "analysis": "tbˤ[",
+              "gloss": "to go",
+              "lexemes": [
+                {
+                  "id": "ULR-00318",
+                  "sense": "ULR-00318-1"
+                }
+              ],
+              "pos": "vb G suffc. 3 m. sg."
+            },
+            {
+              "analysis": "ṯ",
+              "gloss": "",
+              "lexemes": [
+                {
+                  "by": "Codex",
+                  "unresolved": "unidentified"
+                }
+              ],
+              "pos": "→"
             }
           ],
-          "parallels": [],
-          "pos": "vb G suffc.",
+          "reading": "[xxxxxxxxxxx]tbˤ ṯ",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!!tbˤ[/",
-          "comments": [],
-          "gloss": "to go",
-          "id": "e6355e67-bed3-5105-b9ca-f08371c07b87",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00318",
-              "sense": "ULR-00318-1"
-            }
-          ],
-          "parallels": [],
-          "pos": "vb G inf.",
-          "writingSystem": "alphabetic"
-        }
-      ],
-      "id": "1aeb8385-0fac-5495-a86c-ad3bbbd406b4",
-      "target": {
-        "end": {
-          "line": "KTU 1.5 II:26",
-          "occurrence": 1,
-          "offset": 17
-        },
-        "exact": "[xxxxxxxxxxx]tbʿ ",
-        "prefix": "qẓb\n[xxxxxxxxxx] . šmḥy\n",
-        "start": {
-          "line": "KTU 1.5 II:26",
-          "occurrence": 1,
-          "offset": 0
-        },
-        "suffix": "ṯ\n[xxxxxxxxxxxx]tnṮnm\n[x"
-      },
-      "words": [
-        {
-          "signSpan": "[xxxxxxxxxxx]tbʿ  ",
-          "surface": "xxxxxxxxxxxtbˤ",
-          "tokenId": 194866
-        }
-      ]
-    },
-    {
-      "alternatives": [
-        {
-          "analysis": "ṯ",
           "comments": [
             {
               "content": [
@@ -13912,38 +13965,75 @@
                   "text": "KTU3: written above a sign probably representing a Hurrian phoneme (ṯ?) of ln. 27."
                 }
               ]
-            }
-          ],
-          "gloss": "",
-          "id": "934f9520-7650-587a-bf2c-538e80d051e3",
-          "language": "ugaritic",
-          "lexemes": [
+            },
             {
-              "unresolved": "unidentified"
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An infinitive is also possible if tbʿ ends here. The context does not establish a narrative use."
+                }
+              ],
+              "created": "2026-12-22T14:16:21+00:00"
             }
           ],
+          "id": "e6355e67-bed3-5105-b9ca-f08371c07b87",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "→",
+          "parts": [
+            {
+              "analysis": "!!tbˤ[/",
+              "gloss": "to go",
+              "lexemes": [
+                {
+                  "id": "ULR-00318",
+                  "sense": "ULR-00318-1"
+                }
+              ],
+              "pos": "vb G inf."
+            },
+            {
+              "analysis": "ṯ",
+              "gloss": "",
+              "lexemes": [
+                {
+                  "by": "Codex",
+                  "unresolved": "unidentified"
+                }
+              ],
+              "pos": "→"
+            }
+          ],
+          "reading": "[xxxxxxxxxxx]tbˤ ṯ",
           "writingSystem": "alphabetic"
         }
       ],
-      "id": "4d9a938d-b7fc-5373-a909-a1fe7d27c782",
+      "attribution": {
+        "reviewer": "Codex",
+        "updated": "2026-12-22T14:16:21+00:00"
+      },
+      "id": "2dc63375-6c56-5150-b8b5-f87a11e02de1",
       "target": {
         "end": {
           "line": "KTU 1.5 II:26",
           "occurrence": 1,
           "offset": 18
         },
-        "exact": "ṯ",
-        "prefix": ". šmḥy\n[xxxxxxxxxxx]tbʿ ",
+        "exact": "[xxxxxxxxxxx]tbʿ ṯ",
+        "prefix": "qẓb\n[xxxxxxxxxx] . šmḥy\n",
         "start": {
           "line": "KTU 1.5 II:26",
           "occurrence": 1,
-          "offset": 17
+          "offset": 0
         },
         "suffix": "\n[xxxxxxxxxxxx]tnṮnm\n[xx"
       },
       "words": [
+        {
+          "signSpan": "[xxxxxxxxxxx]tbʿ  ",
+          "surface": "xxxxxxxxxxxtbˤ",
+          "tokenId": 194866
+        },
         {
           "signSpan": "ṯ",
           "surface": "ṯ",

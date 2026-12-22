@@ -23977,6 +23977,98 @@
     {
       "alternatives": [
         {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.2_philology.html#unit_1.2_III_33"
+                  },
+                  "source": "web",
+                  "text": "EUPT"
+                },
+                {
+                  "kind": "text",
+                  "text": " reads u followed by a break. The signs after u and the word boundary are uncertain. Neither person nor voice can be established here."
+                }
+              ],
+              "created": "2026-12-22T14:16:19+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "ce3e6b6f-1505-547f-8186-0e934df7b1bf",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "by": "Codex",
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "reading": "u[]",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "comments": [
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "After yblmm, "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "793"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, §83.141.2, p. 793"
+                },
+                {
+                  "kind": "text",
+                  "text": " tentatively separates the conjunction u “or” from b[…]. The rest of the second word is lost."
+                }
+              ],
+              "created": "2026-12-22T14:16:19+00:00"
+            }
+          ],
+          "id": "1d8db28e-6618-50cf-ae04-6f5368c6aeed",
+          "language": "ugaritic",
+          "parallels": [],
+          "parts": [
+            {
+              "analysis": "u",
+              "gloss": "or",
+              "lexemes": [
+                {
+                  "id": "ULR-03383",
+                  "sense": "ULR-03383-1"
+                }
+              ],
+              "pos": "conj."
+            },
+            {
+              "analysis": "",
+              "gloss": "",
+              "lexemes": [
+                {
+                  "by": "Codex",
+                  "unresolved": "unidentified"
+                }
+              ],
+              "pos": ""
+            }
+          ],
+          "reading": "u b[]",
+          "writingSystem": "alphabetic"
+        },
+        {
           "analysis": "!(ʔ&u!(ybl[:pass",
           "comments": [
             {
@@ -23997,9 +24089,29 @@
               ],
               "created": "2026-12-22T13:00:00+00:00",
               "internal": true
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "4715",
+                    "label": "/y-b-l/",
+                    "locator": "3rd ed. · pp.935–936"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, /y-b-l/, pp. 935–936"
+                },
+                {
+                  "kind": "text",
+                  "text": " lists ủb[l ? under Gpass in a broken context. If u- is the verbal prefix, the form would mean “I was brought”, with the first person inferred from the prefix."
+                }
+              ],
+              "created": "2026-12-22T14:16:19+00:00"
             }
           ],
-          "gloss": "to carry, bring, take",
+          "gloss": "to be brought",
           "id": "e41df303-8ffa-562d-b405-7a36d3e34d56",
           "language": "ugaritic",
           "lexemes": [
@@ -24008,10 +24120,14 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Gpass prefc. 3 m. sg.",
+          "pos": "vb Gpass prefc. 1 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Codex",
+        "updated": "2026-12-22T14:16:19+00:00"
+      },
       "id": "e8792598-da1f-5754-8357-aa516670855f",
       "target": {
         "end": {

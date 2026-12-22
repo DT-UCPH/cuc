@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from uuid import UUID, uuid5
 
 from .comments import comment_form, edited_comments
@@ -64,6 +65,13 @@ def tokens_of_reading(source: TabletSource, tokens: list[int], reading: str) -> 
     for run in runs:
         if spelled(run) == typed:
             return run
+    # An edition may omit the length of an initial lacuna, e.g. [xxxxxxxxxxx]tbʿ + ṯ
+    # read as ⸢t⸣bʿṯ. Require every surviving letter and the complete following word.
+    gap = re.match(r"\s*\[(x+)\]", source.words[tokens[0]].sign_span)
+    if gap and own.startswith(gap[1]) and len(own) > len(gap[1]):
+        for run in runs[1:]:
+            if run[0] == tokens[0] and spelled(run) == gap[1] + typed:
+                return run
     for run in runs[1:]:
         before, after = spelled(run[:run.index(tokens[0])]), spelled(run[run.index(tokens[-1]) + 1:])
         if (len(before + after) > 1 and typed.startswith(before) and typed.endswith(after)

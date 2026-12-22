@@ -286,3 +286,15 @@ def test_a_word_that_is_read_with_another_one_is_not_joined_a_second_time():
     dkym = save([12], [], [form("dkym/", "PN", "Dkym")])
     with pytest.raises(ValueError, match="is read together"):
         save_place(SOURCE, document(*joined, *dkym), [12], [form("bbdkym/", "PN", "x", "bbdkym")], [None], ALEX)
+
+
+def test_a_join_after_a_break_covers_the_last_sign_even_when_the_gap_is_not_retyped():
+    source = TabletSource("KTU 1.5", "0.4.0", (
+        "#---------------------------- KTU 1.5 II:26\n"
+        "194866\txxxxxxxxxxxtbʿ\txxxxxxxxxxxtbʿ\t[xxxxxxxxxxx]tbʿ  \n"
+        "194867\tṯ\tṯ\tṯ\n"
+    ))
+    for text in ("[xxxxxxxxxxx]⸢t⸣bʿṯ", "⸢t⸣bʿṯ", "[]⸢t⸣bʿ ṯ"):
+        assert tokens_of_reading(source, [194866], text) == [194866, 194867]
+    for text in ("⸢t⸣bʿ", "bʿṯ", "ṯ"):
+        assert tokens_of_reading(source, [194866], text) == [194866]
