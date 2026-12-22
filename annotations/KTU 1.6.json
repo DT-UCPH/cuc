@@ -40160,7 +40160,7 @@
             }
           ],
           "parallels": [],
-          "pos": "DN m. sg. abs.",
+          "pos": "DN m. sg. abs. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -40253,7 +40253,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr.",
+          "pos": "n. m. sg. cstr. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -40379,7 +40379,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr.",
+          "pos": "n. m. sg. cstr. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -40505,7 +40505,7 @@
             }
           ],
           "parallels": [],
-          "pos": "DN m. sg. abs.",
+          "pos": "DN m. sg. abs. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -40607,7 +40607,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num. f. sg. cstr.",
+          "pos": "num. card. f. sg. cstr. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -40659,7 +40659,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. cstr. + 3 m. sg. suff.",
+          "pos": "n. m. pl. cstr. case? + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -40732,6 +40732,45 @@
     {
       "alternatives": [
         {
+          "analysis": "!!ˤn(y(I)[/",
+          "comments": [
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative infinitive (§73.531). The parallel at VI:9 is marked uncertain in "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "483"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 483"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
+            }
+          ],
+          "gloss": "to answer",
+          "id": "d400b51c-0bf1-535a-a158-12f4dac10c33",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00472"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G inf. abs. case?",
+          "writingSystem": "alphabetic"
+        },
+        {
           "analysis": "ˤn(y(I)[",
           "comments": [
             {
@@ -40777,45 +40816,6 @@
           ],
           "parallels": [],
           "pos": "vb G impv. m. sg.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "!!ˤn(y(I)[/",
-          "comments": [
-            {
-              "author": "Codex",
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Narrative infinitive (§73.531). The parallel at VI:9 is marked uncertain in "
-                },
-                {
-                  "kind": "citation",
-                  "locator": {
-                    "book": "tropper",
-                    "page": "483"
-                  },
-                  "source": "tropper",
-                  "text": "Tropper 2012, p. 483"
-                },
-                {
-                  "kind": "text",
-                  "text": "."
-                }
-              ],
-              "created": "2026-12-22T12:34:29+00:00"
-            }
-          ],
-          "gloss": "to answer",
-          "id": "d400b51c-0bf1-535a-a158-12f4dac10c33",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00472"
-            }
-          ],
-          "parallels": [],
-          "pos": "vb G inf.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -41303,6 +41303,29 @@
                   "text": "'as my food' (DULAT: spủy)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“As my food”: the written -u is explained as a locative, "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "334"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 334"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
             }
           ],
           "gloss": "food, devouring",
@@ -41314,7 +41337,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. cstr. + 1 c. sg. suff.",
+          "pos": "vb G inf. cstr. loc. + 1 c. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -41456,6 +41479,29 @@
                   "text": "DULAT lists klyy as D infinitive + suffix; EUPT likewise reads a D-stem verbal substantive."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“For my consumption”, parallel to spuy: locative, "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "334"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 334"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
             }
           ],
           "gloss": "consuming, destruction",
@@ -41467,7 +41513,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D inf. cstr. + 1 c. sg. suff.",
+          "pos": "vb D inf. cstr. loc. + 1 c. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -41519,7 +41565,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -41687,7 +41733,7 @@
             }
           ],
           "parallels": [],
-          "pos": "DN/TN m. gen.",
+          "pos": "DN/TN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -41739,7 +41785,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -41875,7 +41921,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -42051,7 +42097,31 @@
       "alternatives": [
         {
           "analysis": "!!sp(ʔ&u[/+y",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“As my food”: the written -u is explained as a locative, "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "334"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 334"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
+            }
+          ],
           "gloss": "food, devouring",
           "id": "5b046c6a-bc2a-5868-8789-8f63257c7353",
           "language": "ugaritic",
@@ -42061,7 +42131,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. cstr. + 1 c. sg. suff.",
+          "pos": "vb G inf. cstr. loc. + 1 c. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -42185,6 +42255,29 @@
                   "text": "kl+yy = klyy, split across lines VI:15/16; DULAT lists klyy as D infinitive + suffix."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“For my consumption”, parallel to spuy: locative, "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "334"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 334"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
             }
           ],
           "gloss": "consuming, destruction",
@@ -42196,7 +42289,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D inf. cstr. + 1 c. sg. suff.",
+          "pos": "vb D inf. cstr. loc. + 1 c. sg. suff.",
           "reading": "klyy",
           "writingSystem": "alphabetic"
         }
@@ -42233,7 +42326,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!tˤ[~n",
+          "analysis": "!y!tˤ[n",
           "comments": [
             {
               "content": [
@@ -42242,6 +42335,29 @@
                   "text": "DULAT cites /t-ʕ/ here: 'they attacked each other like champions'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Long form with the dual ending -n, as yngḥn, ynṯkn and ymṣḫn in the next lines: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "690"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 690"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
             }
           ],
           "gloss": "to attack",
@@ -42253,7 +42369,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. du. + energic -n",
+          "pos": "vb G prefc. long 3 m. du.",
           "writingSystem": "alphabetic"
         },
         {
@@ -43760,7 +43876,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. pret./long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -44257,6 +44373,29 @@
                   "text": "tmtḫ+ṣ = tmtḫṣ, split across lines VI:24/25; DULAT: ik tmtḫṣ ˤm aliyn bˤl."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“How can you fight with Mightiest Baal?”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "735"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 735"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
             }
           ],
           "gloss": "to fight",
@@ -44268,7 +44407,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Gt prefc. 2 m. sg.",
+          "pos": "vb Gt prefc. long 2 m. sg.",
           "reading": "tmtḫṣ",
           "writingSystem": "alphabetic"
         }
@@ -44589,7 +44728,31 @@
       "alternatives": [
         {
           "analysis": "!y!šmˤ[+k",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "After ik al the form is uncertain. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "753"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 753"
+                },
+                {
+                  "kind": "text",
+                  "text": " gives “How could it be that Bull El, your father, does not hear you?” and calls the translation uncertain. Notarius 2016 (Babel und Bibel 9), p. 139, finds al only with volitive forms. With al (II) “surely” the long form is expected."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
+            }
+          ],
           "gloss": "to hear",
           "id": "c4948a66-dea3-5434-8d5c-97234b3de9cd",
           "language": "ugaritic",
@@ -44600,7 +44763,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg. + 2 m. sg. suff.",
+          "pos": "vb G prefc. juss./long 3 m. sg. + 2 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -44835,6 +44998,29 @@
                   "text": "'surely he will pull out the support of your seat' (UNP)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Surely he will …”, a threat about the future: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "687"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 687"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
             }
           ],
           "gloss": "to pull out",
@@ -44846,7 +45032,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -45014,7 +45200,31 @@
       "alternatives": [
         {
           "analysis": "!y!hpk[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Surely he will …”, a threat about the future: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "687"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 687"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
+            }
+          ],
           "gloss": "to overturn",
           "id": "1fc56525-9056-5b77-ae05-bc515de48384",
           "language": "ugaritic",
@@ -45024,7 +45234,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -45217,6 +45427,29 @@
                   "text": "DULAT and EUPT read /ṯ-b-r/ G prefix conjugation 3 m. sg."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Surely he will …”, a threat about the future: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "687"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 687"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
             }
           ],
           "gloss": "to break, shatter",
@@ -45229,7 +45462,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -45373,7 +45606,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. nom.",
+          "pos": "vb G inf. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -45574,7 +45807,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf.",
+          "pos": "vb G inf. abs. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -45766,7 +45999,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         },
         {
@@ -45790,7 +46023,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb N prefc. 3 m. sg.",
+          "pos": "vb N prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         },
         {
@@ -45814,7 +46047,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf.",
+          "pos": "vb G inf. abs. case?",
           "writingSystem": "alphabetic"
         },
         {
@@ -45973,7 +46206,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. cstr. + 3 m. sg. suff.",
+          "pos": "vb G inf. cstr. gen. + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
@@ -46040,7 +46273,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -46167,7 +46400,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -46249,6 +46482,42 @@
                   "text": "DULAT lists yṯṯbn as Š prefc. + suffix; Tropper §73.611.1 and p. 640 analyses it as Š-passive PKK 3 m. sg. + energic -n, 'he shall be enthroned'; EUPT agrees."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Let Baal be enthroned”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "732"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 732"
+                },
+                {
+                  "kind": "text",
+                  "text": "; so also "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "163"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 163"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
             }
           ],
           "gloss": "to be seated, enthroned",
@@ -46260,7 +46529,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Špass prefc. 3 m. sg. + energic -n",
+          "pos": "vb Špass prefc. juss. 3 m. sg. + energic -n",
           "writingSystem": "alphabetic"
         },
         {
@@ -46285,7 +46554,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Š prefc. 3 m. sg. + energic -n",
+          "pos": "vb Š prefc. prefix? 3 m. sg. + energic -n",
           "writingSystem": "alphabetic"
         }
       ],
@@ -46792,7 +47061,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. sg.",
+          "pos": "n. f. sg. state? case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -46887,7 +47156,7 @@
                   "id": "ULR-01279"
                 }
               ],
-              "pos": "n. m. sg. cstr."
+              "pos": "n. m. sg. cstr. case?"
             },
             {
               "analysis": "dr/",
@@ -47036,7 +47305,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. sg.",
+          "pos": "n. f. sg. state? case?",
           "writingSystem": "alphabetic"
         },
         {
@@ -47060,7 +47329,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. pl.",
+          "pos": "n. f. pl. state? case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -47144,7 +47413,7 @@
             }
           ],
           "parallels": [],
-          "pos": "DN m. sg. abs.",
+          "pos": "DN m. sg. abs. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -47186,7 +47455,7 @@
             }
           ],
           "parallels": [],
-          "pos": "rel. pn.",
+          "pos": "rel. pn. m. sg. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -47508,7 +47777,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. sg.",
+          "pos": "n. f. sg. state? case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -47641,6 +47910,42 @@
                   "text": "DULAT cites /q-l/: l tštql; UNP: 'So get yourself to…'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A second-person request: Notarius 2016 (Babel und Bibel 9), p. 137; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "722"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 722"
+                },
+                {
+                  "kind": "text",
+                  "text": ". "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "525"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 525"
+                },
+                {
+                  "kind": "text",
+                  "text": " derives the verb from š-q-l, Gt; DULAT has /q-l/, Št."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
             }
           ],
           "gloss": "to betake oneself, descend",
@@ -47652,7 +47957,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Št prefc. 2 m. sg.",
+          "pos": "vb Št prefc. juss. 2 m. sg.",
           "writingSystem": "alphabetic"
         },
         {
@@ -47676,7 +47981,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Št prefc. 2 f. sg.",
+          "pos": "vb Št prefc. juss. 2 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -47895,7 +48200,31 @@
       "alternatives": [
         {
           "analysis": "!t=!lḥm(I)[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Eat the bread of offering!”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "722"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 722"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
+            }
+          ],
           "gloss": "to eat",
           "id": "ea039572-fde2-5281-aa67-b4d42e5e56c3",
           "language": "ugaritic",
@@ -47906,7 +48235,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 m. sg.",
+          "pos": "vb G prefc. juss. 2 m. sg.",
           "writingSystem": "alphabetic"
         },
         {
@@ -47931,7 +48260,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 f. sg.",
+          "pos": "vb G prefc. juss. 2 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -48124,6 +48453,29 @@
                   "text": "'you may drink the offertory wine' (UNP)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The spelling without -y shows the short form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "662"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 662"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
             }
           ],
           "gloss": "to drink",
@@ -48135,7 +48487,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 m. sg.",
+          "pos": "vb G prefc. juss. 2 m. sg.",
           "writingSystem": "alphabetic"
         },
         {
@@ -48159,7 +48511,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 f. sg.",
+          "pos": "vb G prefc. juss. 2 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -48395,6 +48747,16 @@
                   "text": "'Šapšu, you rule the Rephaim' (DULAT /ḥ-t-k/)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "In the second person feminine singular the form without -n is the short one: “rule the Rephaim!”."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
             }
           ],
           "gloss": "to rule",
@@ -48406,7 +48768,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 f. sg.",
+          "pos": "vb G prefc. juss. 2 f. sg.",
           "writingSystem": "alphabetic"
         },
         {
@@ -48430,7 +48792,59 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 2 f. sg.",
+          "pos": "vb D prefc. juss. 2 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!ḥtk[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Shapsh rules the Rephaim”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "164"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 164"
+                },
+                {
+                  "kind": "text",
+                  "text": ". "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "768"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 768"
+                },
+                {
+                  "kind": "text",
+                  "text": " prefers “under you” and names this as the other choice."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
+            }
+          ],
+          "gloss": "to rule",
+          "id": "8c611f6a-2981-4dad-ac7a-988a5a7d6eb7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00518"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 f. sg.",
           "writingSystem": "alphabetic"
         },
         {
@@ -48528,7 +48942,18 @@
       "alternatives": [
         {
           "analysis": "!t==!ḥtk[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Short form, as in VI:46."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
+            }
+          ],
           "gloss": "to rule",
           "id": "b8e078bc-0c9f-57b1-a52f-2d83806f6df3",
           "language": "ugaritic",
@@ -48538,7 +48963,72 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 f. sg.",
+          "pos": "vb G prefc. juss. 2 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t==!ḥtk[:d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "D stem, as in VI:46: EUPT, KTU 1.6 VI:47."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
+            }
+          ],
+          "gloss": "to rule",
+          "id": "0831cbd2-4490-4ad3-bbc8-5e9a6403d521",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00518"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D prefc. juss. 2 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!ḥtk[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Shapsh rules …”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "164"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 164"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
+            }
+          ],
+          "gloss": "to rule",
+          "id": "17abd33c-5860-427b-a89e-07ac336b05f6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00518"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 f. sg.",
           "writingSystem": "alphabetic"
         },
         {
@@ -49509,6 +49999,29 @@
                   "text": "DULAT cites /y-d-y/ (I): kṯr w ḫss yd 'may Kothar-and-Khasis drive (them) away'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The spelling without -y shows the short form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "660"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 660"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
             }
           ],
           "gloss": "to drive away, expel",
@@ -49520,7 +50033,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. juss. 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -49571,7 +50084,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. juss. 3 m. sg.",
           "writingSystem": "alphabetic"
         },
         {
@@ -49584,6 +50097,29 @@
                   "text": "EUPT reads G-PKK 3 m. sg. of trr; DULAT has /t-r-r/ but does not cite it at this line."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“May Kothar-and-Khasis drive (them) away”, from t-r-r: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "674"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 674"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
             }
           ],
           "gloss": "to make tremble",
@@ -49595,7 +50131,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. juss. 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -49863,7 +50399,7 @@
             }
           ],
           "parallels": [],
-          "pos": "PN m. sg.",
+          "pos": "PN m. sg. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -49914,7 +50450,7 @@
             }
           ],
           "parallels": [],
-          "pos": "GN m. sg.",
+          "pos": "GN m. sg. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -49965,7 +50501,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr.",
+          "pos": "n. m. sg. cstr. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -50007,7 +50543,7 @@
             }
           ],
           "parallels": [],
-          "pos": "PN m. sg.",
+          "pos": "PN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -50047,6 +50583,16 @@
                   "text": "DULAT: sg. prln 'diviner'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The title belongs to Ilimilku’s teacher Attenu: Notarius 2025, Göttinger Miszellen zur Ugaritistik 2."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
             }
           ],
           "gloss": "diviner",
@@ -50058,7 +50604,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs.",
+          "pos": "n. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -50098,6 +50644,16 @@
                   "text": "rb khnm 'chief of the priests'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Genitive if the title belongs to Attenu, as in EUPT, KTU 1.6 VI:55; nominative if it belongs to Ilimilku."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
             }
           ],
           "gloss": "chief",
@@ -50109,7 +50665,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr.",
+          "pos": "n. m. sg. cstr. nom./gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -50191,6 +50747,16 @@
                   "text": "DULAT cites rb nqdm here as “head/chief shepherd.”"
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "As rb khnm before it."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
             }
           ],
           "gloss": "chief",
@@ -50202,7 +50768,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr.",
+          "pos": "n. m. sg. cstr. nom./gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -50284,6 +50850,16 @@
                   "text": "ṯˤy nqmd 'officiant of Niqmaddu, king of Ugarit'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "As the two titles before it."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
             }
           ],
           "gloss": "minister, officiant",
@@ -50295,7 +50871,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr.",
+          "pos": "n. m. sg. cstr. nom./gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -50346,7 +50922,7 @@
             }
           ],
           "parallels": [],
-          "pos": "PN m. sg.",
+          "pos": "PN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -50388,7 +50964,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr.",
+          "pos": "n. m. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -50430,7 +51006,7 @@
             }
           ],
           "parallels": [],
-          "pos": "TN gen.",
+          "pos": "TN f. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -50462,7 +51038,18 @@
       "alternatives": [
         {
           "analysis": "adn(I)/",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Part of the titles of king Niqmaddu: DULAT, yrgbbʕl, places the phrase in the royal titulary."
+                }
+              ],
+              "created": "2026-12-22T23:24:46+00:00"
+            }
+          ],
           "gloss": "lord, master",
           "id": "d969a015-4b41-5382-b4fd-dce4330897f6",
           "language": "ugaritic",
@@ -50472,7 +51059,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr.",
+          "pos": "n. m. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -50523,7 +51110,7 @@
             }
           ],
           "parallels": [],
-          "pos": "PN m. sg.",
+          "pos": "PN m. sg. abs. gen.",
           "reading": "yrgbbˤl",
           "writingSystem": "alphabetic"
         },
@@ -50676,7 +51263,7 @@
                   "id": "ULR-03641"
                 }
               ],
-              "pos": "TN gen."
+              "pos": "TN gender? sg. abs. gen."
             },
             {
               "analysis": "bˤl(II)/",
@@ -50686,7 +51273,7 @@
                   "id": "ULR-01163"
                 }
               ],
-              "pos": "n. m. sg. cstr."
+              "pos": "n. m. sg. cstr. gen."
             }
           ],
           "reading": "yrgb bˤl",
@@ -50745,7 +51332,7 @@
             }
           ],
           "parallels": [],
-          "pos": "DN m. sg. abs.",
+          "pos": "DN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
