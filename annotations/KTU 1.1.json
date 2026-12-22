@@ -626,7 +626,7 @@
     {
       "alternatives": [
         {
-          "analysis": "(ġr(I)/",
+          "analysis": "ġr(I)/",
           "comments": [
             {
               "content": [
@@ -647,6 +647,7 @@
           ],
           "parallels": [],
           "pos": "n. m. sg. abs. gen.",
+          "reading": "[ġ]r",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1352,7 +1353,19 @@
       "alternatives": [
         {
           "analysis": "tm/",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: The second analysis takes tm as ṯm “there”. DULAT cites the line with tm. Did the scribe write t for ṯ, or does an edition read ṯ here? If the sign is only read differently, write the reading in the reading field."
+                }
+              ],
+              "created": "2026-12-22T15:58:00+00:00",
+              "internal": true
+            }
+          ],
           "gloss": "complete, full",
           "id": "cc06f873-14ed-5125-a279-9ddb283dcbfa",
           "language": "ugaritic",

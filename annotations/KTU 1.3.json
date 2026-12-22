@@ -4366,6 +4366,17 @@
                   "text": "DULAT reads pdr{y} ydˤ [yd]ˤt 'did DN really know?'; adding y doesn't solve the problem (Tania)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: The analysis takes idʿ as ydʿ, as DULAT reads. Is the first sign y on the tablet, or did the scribe write i? EUPT keeps i and has the 1st person, “I know”. If the sign is only read differently, write the reading in the reading field."
+                }
+              ],
+              "created": "2026-12-22T15:58:00+00:00",
+              "internal": true
             }
           ],
           "gloss": "to know",
@@ -23325,27 +23336,42 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!(ʔ&i!š]t]m[(l&d+h",
           "comments": [
             {
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT reads ištm lh (d as l): 'I closed his mouth'."
+                  "text": "DULAT, /š-t-m/, reads two words, ištm lh, with l where the corpus text has d: 'I closed his mouth'."
                 }
               ]
             }
           ],
-          "gloss": "to close (the mouth), to muzzle",
           "id": "758ab5e1-89c4-536e-823f-ca1823b25d48",
           "language": "ugaritic",
-          "lexemes": [
+          "parallels": [],
+          "parts": [
             {
-              "id": "ULR-00417"
+              "analysis": "!(ʔ&i!štm[",
+              "gloss": "to close (the mouth), to muzzle",
+              "lexemes": [
+                {
+                  "id": "ULR-00417"
+                }
+              ],
+              "pos": "vb G prefc. 1 c. sg."
+            },
+            {
+              "analysis": "l(I)+h",
+              "gloss": "to",
+              "lexemes": [
+                {
+                  "id": "ULR-01983"
+                }
+              ],
+              "pos": "prep. + 3 m. sg. suff."
             }
           ],
-          "parallels": [],
-          "pos": "vb Gt prefc. 1 c. sg. + 3 m. sg. suff.",
+          "reading": "ištm lh",
           "writingSystem": "alphabetic"
         }
       ],

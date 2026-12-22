@@ -6374,13 +6374,13 @@
     {
       "alternatives": [
         {
-          "analysis": "!!ṯr(m[/",
+          "analysis": "!!ṯrm[/",
           "comments": [
             {
               "content": [
                 {
                   "kind": "text",
-                  "text": "l ṯr(m) 'to dine' (DULAT cites yṯb bn qdš l ṯrm here s.v. /ṯ-r-m/); CUC reads lṯr."
+                  "text": "l ṯrm 'to dine': DULAT, /ṯ-r-m/, cites yṯb bn qdš l ṯrm here. The scribe first wrote ṯr . bʿl . ʿl . im and erased the signs between ṯr and m."
                 }
               ]
             }
@@ -6395,6 +6395,7 @@
           ],
           "parallels": [],
           "pos": "vb G inf.",
+          "reading": "ṯr[[bˤl]][[ˤl]][[i]]m",
           "writingSystem": "alphabetic"
         }
       ],
@@ -6403,153 +6404,33 @@
         "end": {
           "line": "KTU 1.2 I:21",
           "occurrence": 1,
-          "offset": 28
+          "offset": 59
         },
-        "exact": "ṯr[[ . ]]",
+        "exact": "ṯr[[ . ]] [[bʿl . ]] [[ʿl . ]] [[i]]m . ",
         "prefix": "ḥ[m]\nyṯb . bn . qdš . l ",
         "start": {
           "line": "KTU 1.2 I:21",
           "occurrence": 1,
           "offset": 19
         },
-        "suffix": " [[bʿl . ]] [[ʿl . ]] [["
+        "suffix": "bʿl . qm . ʿl . il . hlm"
       },
       "words": [
         {
           "signSpan": "ṯr[[  ]] ",
           "surface": "ṯr",
           "tokenId": 190885
-        }
-      ]
-    },
-    {
-      "alternatives": [
-        {
-          "analysis": "",
-          "comments": [],
-          "gloss": "",
-          "id": "7ec10406-228a-5328-8936-333d1eeabee3",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "unresolved": "unidentified"
-            }
-          ],
-          "parallels": [],
-          "pos": "",
-          "writingSystem": "alphabetic"
-        }
-      ],
-      "id": "b5b938fd-0db1-5ec3-8c56-eb63b8e64541",
-      "target": {
-        "end": {
-          "line": "KTU 1.2 I:21",
-          "occurrence": 1,
-          "offset": 39
         },
-        "exact": "[[bʿl . ]]",
-        "prefix": " bn . qdš . l ṯr[[ . ]] ",
-        "start": {
-          "line": "KTU 1.2 I:21",
-          "occurrence": 1,
-          "offset": 29
-        },
-        "suffix": " [[ʿl . ]] [[i]]m . bʿl "
-      },
-      "words": [
         {
           "signSpan": "[[bʿl  ]] ",
           "surface": "bˤl",
           "tokenId": 190886
-        }
-      ]
-    },
-    {
-      "alternatives": [
-        {
-          "analysis": "",
-          "comments": [],
-          "gloss": "",
-          "id": "8509e36e-3023-55a1-9c9c-a015e01e978a",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "unresolved": "unidentified"
-            }
-          ],
-          "parallels": [],
-          "pos": "",
-          "writingSystem": "alphabetic"
-        }
-      ],
-      "id": "1aa19f29-2b6d-5079-89ad-69b3ced248c0",
-      "target": {
-        "end": {
-          "line": "KTU 1.2 I:21",
-          "occurrence": 1,
-          "offset": 49
         },
-        "exact": "[[ʿl . ]]",
-        "prefix": " l ṯr[[ . ]] [[bʿl . ]] ",
-        "start": {
-          "line": "KTU 1.2 I:21",
-          "occurrence": 1,
-          "offset": 40
-        },
-        "suffix": " [[i]]m . bʿl . qm . ʿl "
-      },
-      "words": [
         {
           "signSpan": "[[ʿl  ]] ",
           "surface": "ˤl",
           "tokenId": 190887
-        }
-      ]
-    },
-    {
-      "alternatives": [
-        {
-          "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "The edited reading leaves an isolated m for which no source supplies an analysis."
-                }
-              ]
-            }
-          ],
-          "gloss": "",
-          "id": "5a637a6c-6e5b-5094-937b-76548e46490b",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "unresolved": "unidentified"
-            }
-          ],
-          "parallels": [],
-          "pos": "",
-          "writingSystem": "alphabetic"
-        }
-      ],
-      "id": "bf827cd3-c12a-5c45-8328-5ecb34e999f9",
-      "target": {
-        "end": {
-          "line": "KTU 1.2 I:21",
-          "occurrence": 1,
-          "offset": 59
         },
-        "exact": "[[i]]m . ",
-        "prefix": "]] [[bʿl . ]] [[ʿl . ]] ",
-        "start": {
-          "line": "KTU 1.2 I:21",
-          "occurrence": 1,
-          "offset": 50
-        },
-        "suffix": "bʿl . qm . ʿl . il . hlm"
-      },
-      "words": [
         {
           "signSpan": "[[i]]m   ",
           "surface": "im",
@@ -19744,6 +19625,17 @@
                   "text": "ygly ḏd il (// 1.1 III:23); CUC reads ḏl (l for d?)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: Did the scribe write ḏl by mistake for ḏd “dwelling”, or is the last sign a damaged d? EUPT corrects the sign to d. If the sign is only read differently, write the reading in the reading field."
+                }
+              ],
+              "created": "2026-12-22T15:58:00+00:00",
+              "internal": true
             }
           ],
           "gloss": "grotto, cave",
