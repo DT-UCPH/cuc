@@ -3801,7 +3801,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "Suffix +nn (3 m. sg.)."
+                  "text": "Energic -n with the suffix “him”, written -nn."
                 }
               ]
             }
@@ -9309,7 +9309,7 @@
     {
       "alternatives": [
         {
-          "analysis": "bn(I)/+k",
+          "analysis": "bn(I)/+k=",
           "comments": [
             {
               "content": [
@@ -9329,7 +9329,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. cstr. gen. + 2 m. sg. suff.",
+          "pos": "n. m. pl. cstr. gen. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -13344,7 +13344,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. long 3 f. pl.",
+          "pos": "vb G prefc. 3 f. pl.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -13521,7 +13521,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. long 3 f. pl.",
+          "pos": "vb G prefc. 3 f. pl.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -16167,7 +16167,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t==!(ʔ&arš[~n",
+          "analysis": "!t==!(ʔ&arš[+n=",
           "comments": [
             {
               "content": [
@@ -16176,6 +16176,16 @@
                   "text": "Mot to Anat: 'What do you desire, O Virgin Anat?'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The same words are in KTU 1.3 V:28. DULAT takes -n as “me” there “and par.”: “what do you wish of me?” (/ʔ-r-š/, p. 104). EUPT has the long form of 2 f. sg. there, which would be [n in the analysis."
+                }
+              ],
+              "created": "2026-12-22T19:00:00+00:00"
             }
           ],
           "gloss": "to request, desire",
@@ -16188,11 +16198,11 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 f. sg. + energic -n",
+          "pos": "vb G prefc. 2 f. sg. + 1 c. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!t==!(ʔ&arš[~n:d",
+          "analysis": "!t==!(ʔ&arš[+n=:d",
           "comments": [
             {
               "content": [
@@ -16213,7 +16223,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 2 f. sg. + energic -n",
+          "pos": "vb D prefc. 2 f. sg. + 1 c. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -19058,7 +19068,19 @@
       "alternatives": [
         {
           "analysis": "!y!ˤtq[~n",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: Is the -n the energic ending, as in this analysis, or the ending of the long dual? EUPT has the long dual. The same phrase is analysed as a long dual in KTU 1.1 V:3 and V:16."
+                }
+              ],
+              "created": "2026-12-22T19:00:00+00:00",
+              "internal": true
+            }
+          ],
           "gloss": "to pass",
           "id": "5676d163-00d2-5080-9ff6-0f7a273d25a6",
           "language": "ugaritic",

@@ -16343,8 +16343,19 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!qlṣ[~n",
-          "comments": [],
+          "analysis": "!y!qlṣ[+n=",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT (-n (II), p. 603) and EUPT take the -n as the suffix “me”."
+                }
+              ],
+              "created": "2026-12-22T19:00:00+00:00"
+            }
+          ],
           "gloss": "to resist, stand up to, oppose",
           "id": "89106ad7-e20e-59f3-81a3-2b3ef486c06e",
           "language": "ugaritic",
@@ -16354,11 +16365,11 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg. + energic -n",
+          "pos": "vb G prefc. 3 m. sg. + 1 c. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!y!qlṣ[~n:d",
+          "analysis": "!y!qlṣ[+n=:d",
           "comments": [
             {
               "content": [
@@ -16378,7 +16389,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 3 m. sg. + energic -n",
+          "pos": "vb D prefc. 3 m. sg. + 1 c. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -16493,15 +16504,25 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!wpṯ[~n",
+          "analysis": "!y!wpṯ[+n=",
           "comments": [
             {
               "content": [
                 {
                   "kind": "text",
-                  "text": "'rises and spits at him'."
+                  "text": "'rises and spits at me'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT (-n (II), p. 603) and EUPT take the -n as the suffix “me”."
+                }
+              ],
+              "created": "2026-12-22T19:00:00+00:00"
             }
           ],
           "gloss": "to spit",
@@ -16513,11 +16534,11 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg. + energic -n",
+          "pos": "vb G prefc. 3 m. sg. + 1 c. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!y!wpṯ[~n:d",
+          "analysis": "!y!wpṯ[+n=:d",
           "comments": [
             {
               "content": [
@@ -16537,7 +16558,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 3 m. sg. + energic -n",
+          "pos": "vb D prefc. 3 m. sg. + 1 c. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -44671,6 +44692,17 @@
                   "text": "'and he is seated at the right hand of Mightiest Baal'. DULAT cites /y-ṯ-b/ at 1.4 V:47: 'yṯṯb l ymn ảlỉyn bʕl' = 'they sat him (he was seated) on the right of DN'. Gt infix is lexical t realised as ṯ by assimilation to the following radical, hence ](t&ṯ] — there is no Gṯ stem. Cf. 160206 (1.6 VI:33), same form."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The stem was marked as uncertain (“Gt?”)."
+                }
+              ],
+              "created": "2026-12-22T19:00:00+00:00",
+              "internal": true
             }
           ],
           "gloss": "to be seated, enthroned",
@@ -66230,7 +66262,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. long 3 f. pl.",
+          "pos": "vb G prefc. 3 f. pl.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -74440,7 +74472,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!(]n]ḫt(ʔ[&a&n",
+          "analysis": "!t!(]n]ḫt(ʔ[&a~n",
           "comments": [
             {
               "content": [
@@ -74460,7 +74492,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb N prefc. 2 m. du.",
+          "pos": "vb N prefc. 2 m. du. + energic -n",
           "writingSystem": "alphabetic"
         }
       ],
