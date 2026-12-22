@@ -225,3 +225,58 @@ def edit_place(source: TabletSource, tokens: list[int], originals: list[dict], f
         if message := problem(place, row):
             raise ValueError(message + ".")
     return words_apart(source, place, originals) or [place]
+
+
+def tokens_of_readings(source: TabletSource, document: dict, tokens: list[int], readings: list[str]) -> list[int]:
+    """The TF words of the place, once the readings typed at some of its words are saved."""
+    covered = {token for reading in readings for token in tokens_of_reading(source, tokens, reading)} | set(tokens)
+    for item in annotations_of(document, covered):
+        words = [word["tokenId"] for word in item["words"]]
+        if outside := [source.words[token].surface for token in words if token not in covered]:
+            raise ValueError(f"{' '.join(source.words[token].surface for token in words)} is read together. "
+                             f"Write {' '.join(outside)} in this reading too, or divide the words there first.")
+    return sorted(covered, key=source.order.__getitem__)
+
+
+def save_place(source: TabletSource, document: dict, tokens: list[int], forms: list[dict], identifiers: list,
+               attribution: dict, *, offered_comments=(), metadata=None) -> tuple[list[dict], list[dict]]:
+    """The annotations that a save replaces and those that replace them.
+
+    A reading can reach over a neighbouring word. The analyses that do not reach so far then stay beside it,
+    with every analysis of that word. When no analysis stays, the comments on the neighbour go to the first one
+    that covers it."""
+    own = annotations_of(document, tokens)
+    values = analysis_metadata(metadata, len(forms))
+    readings = [form.get("reading") or "" for form in forms]
+    place = tokens_of_readings(source, document, tokens, readings)
+    if place == tokens:
+        return own, edit_place(source, tokens, own, forms, identifiers, attribution,
+                               offered_comments=offered_comments, metadata=values)
+    originals = annotations_of(document, place)
+    others = [item for item in originals if item not in own]
+    wide = [len(tokens_of_reading(source, tokens, reading)) > len(tokens) for reading in readings]
+
+    def chosen(items, reach):
+        return [item for item, reaches in zip(items, wide) if reaches is reach]
+
+    kept = chosen(forms, False)
+    near = edit_place(source, tokens, own, kept, chosen(identifiers, False), attribution,
+                      offered_comments=offered_comments, metadata=chosen(values, False)) if kept else []
+    base = sorted([*near, *others], key=source.sort_key) if kept else originals
+    before = place_of(source, place, base)
+    new_forms = [dict(form) for form in chosen(forms, True)]
+    if not kept:
+        known = [comment_form(comment) for item in others for row in item["alternatives"] for comment in row["comments"]]
+        new_forms[0]["comments"] = [*new_forms[0]["comments"], *(
+            comment for index, comment in enumerate(known)
+            if comment not in new_forms[0]["comments"] and comment not in known[:index])]
+    rows = before["alternatives"] if kept else []
+    beside = [{**editor_fields(row), "reading": row["reading"]} for row in rows]
+    available = {row["id"] for row in before["alternatives"]} - {row["id"] for row in rows}
+    new_identifiers = [identifier if identifier in available else None for identifier in chosen(identifiers, True)]
+    first = wide[0]
+    order = (lambda new, old: [*new, *old]) if first else (lambda new, old: [*old, *new])
+    offered = [*offered_comments, *(comment for item in originals for row in item["alternatives"] for comment in row["comments"])]
+    return originals, edit_place(
+        source, place, [before], order(new_forms, beside), order(new_identifiers, [row["id"] for row in rows]),
+        attribution, offered_comments=offered, metadata=order(chosen(values, True), [None] * len(rows)))

@@ -4,7 +4,7 @@ from copy import deepcopy
 import json
 from pathlib import Path
 
-from agent.annotations.editing import annotations_of, edit_place, editor_fields, tokens_of_reading
+from agent.annotations.editing import annotations_of, edit_place, editor_fields, save_place, tokens_of_reading
 from agent.annotations.linguistics import lint_morphology
 from agent.annotations.readings import (
     analyses_of_word, letters, normalized, packed, reading_of, source_reading, unpacked)
@@ -238,3 +238,51 @@ def test_no_analysis_of_the_corpus_holds_several_words_in_one_field():
             for row in place["alternatives"]:
                 for part in row.get("parts", [row]):
                     assert " | " not in part["pos"] + part["gloss"] and " " not in part["analysis"], place["target"]
+
+
+def saved_beside(annotations, tokens, forms, ids=None):
+    """All annotations after the editor saved `forms` at the place `tokens`."""
+    replaced, new = save_place(SOURCE, document(*annotations), tokens, forms, ids or [None] * len(forms), ALEX)
+    result = sorted([*(item for item in annotations if item not in replaced), *new], key=SOURCE.sort_key)
+    assert validate_document(document(*result), SOURCE) == []
+    return result
+
+
+def analyses(annotations):
+    return [([word["surface"] for word in item["words"]],
+             [(reading_of(item, row), editor_fields(row)["analysis"]) for row in item["alternatives"]]) for item in annotations]
+
+
+def two_words():
+    return [*save([10], [], [form("in/", "n. m.", "lack", comments=[{"new": True, "text": "DULAT, p. 1."}])]),
+            *save([11], [], [form("bb/", "PN", "Bb", comments=[{"new": True, "text": "DULAT, p. 2."}])])]
+
+
+def test_a_reading_that_covers_the_next_word_replaces_both():
+    first, second = two_words()
+    joined, = saved_beside([first, second], [10], [form("inbb/", "TN", "Inbb", "inbb", editor_fields(first["alternatives"][0])["comments"])],
+                           [first["alternatives"][0]["id"]])
+    assert analyses([joined]) == [(["in", "bb"], [("inbb", "inbb/")])]
+    assert joined["alternatives"][0]["id"] == first["alternatives"][0]["id"]
+    # Nothing that was said about the other word is lost.
+    assert [comment["content"][0]["text"] for comment in joined["alternatives"][0]["comments"]] == [
+        "DULAT, p. 1.", "DULAT, p. 2."]
+
+
+def test_the_two_words_stay_beside_the_joined_one_until_it_is_removed():
+    first, second = two_words()
+    kept = {**editor_fields(first["alternatives"][0]), "reading": ""}
+    place, = saved_beside([first, second], [10], [kept, form("inbb/", "TN", "Inbb", "inbb")],
+                          [first["alternatives"][0]["id"], None])
+    assert analyses([place]) == [(["in", "bb"], [("in bb", "in/ bb/"), ("inbb", "inbb/")])]
+    apart = place["alternatives"][0]
+    again = saved_beside([place], [10, 11], [{**editor_fields(apart), "reading": "in bb"}], [apart["id"]])
+    assert analyses(again) == [(["in"], [("in", "in/")]), (["bb"], [("bb", "bb/")])]
+
+
+def test_a_word_that_is_read_with_another_one_is_not_joined_a_second_time():
+    first, second = two_words()
+    joined = saved_beside([first, second], [10], [form("inbb/", "TN", "Inbb", "inbb")])
+    dkym = save([12], [], [form("dkym/", "PN", "Dkym")])
+    with pytest.raises(ValueError, match="is read together"):
+        save_place(SOURCE, document(*joined, *dkym), [12], [form("bbdkym/", "PN", "x", "bbdkym")], [None], ALEX)
