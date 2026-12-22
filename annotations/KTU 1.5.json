@@ -4,16 +4,7 @@
       "alternatives": [
         {
           "analysis": "k(III)",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "DULAT direct ref"
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "when",
           "id": "25ee11bb-8a8c-58e8-a658-53a212d75389",
           "language": "ugaritic",
@@ -27,6 +18,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-11T08:43:49.741907+00:00"
+      },
       "id": "b409c344-1b56-53bc-a716-e0dc1702059e",
       "role": "primary",
       "target": {
@@ -22956,6 +22951,16 @@
                   "text": "'your young bull' (DULAT pr (II))."
                 }
               ]
+            },
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "¹⁶⁾ Lg. pr<ʿ>k? in KTU3 would imply /p-r-ʕ/ vb G/D “to wash”"
+                }
+              ],
+              "created": "2026-12-14T14:12:54.512536+00:00"
             }
           ],
           "gloss": "young bull",
@@ -22971,6 +22976,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T14:12:54.512536+00:00"
+      },
       "id": "0a89927a-5dc4-5146-a41d-6b59d2302e76",
       "role": "primary",
       "target": {
@@ -23042,7 +23051,7 @@
     {
       "alternatives": [
         {
-          "analysis": "",
+          "analysis": "(ymn(I)/+k",
           "comments": [
             {
               "content": [
@@ -23051,21 +23060,35 @@
                   "text": "DULAT: mġẓ ymnk / ]ymnk ššrt. | DULAT: NOT FOUND"
                 }
               ]
+            },
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU reads ]ymn/+k 'your right hand'. I don't understand where x/m?mnk comes from"
+                }
+              ],
+              "created": "2026-12-14T14:16:51.607321+00:00"
             }
           ],
-          "gloss": "",
+          "gloss": "right (side)",
           "id": "e575e3c9-8b67-5001-ad1d-b9870a0f53ef",
           "language": "ugaritic",
           "lexemes": [
             {
-              "unresolved": "unidentified"
+              "id": "ULR-03597"
             }
           ],
           "parallels": [],
-          "pos": "",
+          "pos": "n. m. sg. cstr. + 2 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T14:16:51.607321+00:00"
+      },
       "id": "2bb58a6d-c9d1-5497-b36d-534df8dde816",
       "role": "primary",
       "target": {
@@ -23107,8 +23130,74 @@
           "parallels": [],
           "pos": "n. f. sg. abs.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "]š](yšr[t===",
+          "comments": [
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "based on Tropper 2012:596"
+                }
+              ],
+              "created": "2026-12-14T14:36:06.627514+00:00"
+            }
+          ],
+          "gloss": "make straight",
+          "id": "3381e7c7-3469-5465-b8ae-35fbc61c7a14",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "references": {
+                "dulat": {
+                  "label": "y-š-r"
+                }
+              },
+              "unresolved": "not-found"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Š suffc. 3 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!!]š](yšr[/t",
+          "comments": [
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "based on Tropper 2012:596"
+                }
+              ],
+              "created": "2026-12-14T14:36:06.627514+00:00"
+            }
+          ],
+          "gloss": "make straight",
+          "id": "e35106bd-180e-5656-ac23-5bc77dee1640",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "references": {
+                "dulat": {
+                  "label": "y-š-r"
+                }
+              },
+              "unresolved": "not-found"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Š inf. abs.",
+          "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T14:36:06.627514+00:00"
+      },
       "id": "20a8ffdf-51bd-5294-ba0c-fca7416607a5",
       "role": "primary",
       "target": {
@@ -23413,7 +23502,7 @@
     {
       "alternatives": [
         {
-          "analysis": "+n(IV)",
+          "analysis": "~n",
           "comments": [
             {
               "content": [
@@ -23422,6 +23511,16 @@
                   "text": "DULAT reads ảštn 'I will put him' (contracted suff. -n (IV))."
                 }
               ]
+            },
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper 2012:61 . n<n>"
+                }
+              ],
+              "created": "2026-12-14T14:43:48.364535+00:00"
             }
           ],
           "gloss": "him",
@@ -23437,6 +23536,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T14:43:48.364535+00:00"
+      },
       "id": "8d598427-232e-5c07-aec1-fd7247d12458",
       "role": "primary",
       "target": {
@@ -23628,7 +23731,18 @@
       "alternatives": [
         {
           "analysis": "arṣ/",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "or accusative of place 'to the underworld'"
+                }
+              ],
+              "created": "2026-12-14T14:46:33.665125+00:00"
+            }
+          ],
           "gloss": "earth, underworld",
           "id": "70670ea5-4d39-55d6-9cea-d998184fcaf3",
           "language": "ugaritic",
@@ -23642,6 +23756,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T14:46:33.665125+00:00"
+      },
       "id": "aa1d645b-acaf-5850-9178-cdcd8993aa39",
       "role": "primary",
       "target": {
@@ -23853,7 +23971,18 @@
       "alternatives": [
         {
           "analysis": "rḥ(I)/+k",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "or plural 'winds'"
+                }
+              ],
+              "created": "2026-12-14T14:52:57.856957+00:00"
+            }
+          ],
           "gloss": "wind",
           "id": "0fcb2939-8236-507e-a437-ac1185603dc8",
           "language": "ugaritic",
@@ -23867,6 +23996,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T14:52:57.856957+00:00"
+      },
       "id": "e4dfae07-3d1f-52c5-bd37-3bd702dd053a",
       "role": "primary",
       "target": {
@@ -24199,6 +24332,16 @@
                   "text": "DULAT ḫnzr (I) 'ein Funktionär'; UNP 'attendants', TCS 'officers'."
                 }
               ]
+            },
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "For Hurrian ḫnzr \"official\" see KTU 1.148:17 (Lam 2006)."
+                }
+              ],
+              "created": "2026-12-14T16:10:06.435728+00:00"
             }
           ],
           "gloss": "official, attendant",
@@ -24214,6 +24357,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T16:10:06.435728+00:00"
+      },
       "id": "204a42ea-d519-5463-9b5b-8e9428415386",
       "role": "primary",
       "target": {
@@ -24389,6 +24536,16 @@
                   "text": "pdry bt ar 'Pidray, daughter of light'."
                 }
               ]
+            },
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Not everyone translate the name of Pidray's father. It can be rendered phonetically Aru"
+                }
+              ],
+              "created": "2026-12-14T16:15:08.593707+00:00"
             }
           ],
           "gloss": "light",
@@ -24404,6 +24561,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T16:15:08.593707+00:00"
+      },
       "id": "c02080f3-b627-58ed-90e6-57589af8bedd",
       "role": "primary",
       "target": {
@@ -24588,6 +24749,16 @@
                   "text": "ṭly bt rb 'Ṭallay, daughter of drizzle'."
                 }
               ]
+            },
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "the name is not necessarily translated - Rabbu"
+                }
+              ],
+              "created": "2026-12-14T16:16:38.833013+00:00"
             }
           ],
           "gloss": "drizzle, rain",
@@ -24603,6 +24774,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T16:16:38.833013+00:00"
+      },
       "id": "98d2a050-c7ca-57ee-b3db-b4abc122b40e",
       "role": "primary",
       "target": {
@@ -25515,6 +25690,16 @@
                   "text": ", after Caquot et al. 1974, 220, and Pardee 1997, 263."
                 }
               ]
+            },
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The meaning is 'free, escaped, liberated' used metaphorically about the spirits of dead people"
+                }
+              ],
+              "created": "2026-12-20T13:06:39.488883+00:00"
             }
           ],
           "gloss": "escapees",
@@ -25531,6 +25716,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-20T13:06:39.488883+00:00"
+      },
       "id": "5b6813bb-32be-5698-a19c-c33a4fc7f256",
       "role": "primary",
       "target": {
@@ -25560,7 +25749,18 @@
       "alternatives": [
         {
           "analysis": "arṣ/",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "can be accusative (of place) or genitive (if modifies the contruct state)"
+                }
+              ],
+              "created": "2026-12-20T13:08:50.425014+00:00"
+            }
+          ],
           "gloss": "earth, underworld",
           "id": "0591e4b5-cd97-502e-9ba7-605180b8cd4b",
           "language": "ugaritic",
@@ -25574,6 +25774,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-20T13:08:50.425014+00:00"
+      },
       "id": "6e85b4b3-3988-5aa6-af29-78840c62a7c3",
       "role": "primary",
       "target": {
@@ -25959,6 +26163,16 @@
                   "text": "Subject (TCS) or vocative (UNP)."
                 }
               ]
+            },
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "If the subject is vocative (2sing), the number will be singular with enclitic m"
+                }
+              ],
+              "created": "2026-12-20T13:18:05.238043+00:00"
             }
           ],
           "gloss": "god",
@@ -25974,6 +26188,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-20T13:18:05.238043+00:00"
+      },
       "id": "ef2bc9b9-4d3a-56f0-8f33-fe41e65ba5ab",
       "role": "primary",
       "target": {
@@ -26253,7 +26471,18 @@
         },
         {
           "analysis": "!y!(ʔ&uhb[:d",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "I don't think D-stem is a plausible option."
+                }
+              ],
+              "created": "2026-12-20T13:47:12.143713+00:00"
+            }
+          ],
           "gloss": "to love",
           "id": "f013bb51-257b-5a19-991a-65a4e708db10",
           "language": "ugaritic",
@@ -26267,6 +26496,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-20T13:47:12.143713+00:00"
+      },
       "id": "1500fbdf-2a38-5d57-a9cc-ea68eea17bc3",
       "role": "primary",
       "target": {
@@ -26657,7 +26890,7 @@
     {
       "alternatives": [
         {
-          "analysis": "ˤm(I)+nh=",
+          "analysis": "ˤm(I)~n+h=",
           "comments": [
             {
               "content": [
@@ -26666,6 +26899,16 @@
                   "text": "'he lies with her'; DULAT analyses ʕm + -n (I) + -h."
                 }
               ]
+            },
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "-n is an enclitic"
+                }
+              ],
+              "created": "2026-12-20T13:50:29.228268+00:00"
             }
           ],
           "gloss": "with",
@@ -26677,10 +26920,14 @@
             }
           ],
           "parallels": [],
-          "pos": "prep. + 3 f. sg. suff.",
+          "pos": "prep. + encl. -n + 3 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-20T13:50:29.228268+00:00"
+      },
       "id": "1a3473de-84ba-5b81-9416-0e1ce59679b4",
       "role": "primary",
       "target": {
@@ -27390,7 +27637,7 @@
     {
       "alternatives": [
         {
-          "analysis": "]š]lbš[+n",
+          "analysis": "]š]lbš[~n",
           "comments": [
             {
               "content": [
@@ -27399,6 +27646,16 @@
                   "text": "DULAT: -n (IV) contracted suff. pn. 'him'."
                 }
               ]
+            },
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "-n itself is not a pronominal suffix but an energic ending to which the suffix -h is added and assimilated. At least this is the regular analysis, cf. Tropper 2012: 597. maybe we need to think about consistent rendering of this like ~n+)h"
+                }
+              ],
+              "created": "2026-12-20T14:06:31.838869+00:00"
             }
           ],
           "gloss": "to clothe",
@@ -27414,6 +27671,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-20T14:06:31.838869+00:00"
+      },
       "id": "2ec09ff3-f3bf-54d9-ba4b-679368d009df",
       "role": "primary",
       "target": {
@@ -27580,6 +27841,16 @@
                   "text": "UNP: '… a gift …'."
                 }
               ]
+            },
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pay attention to a mistake in DULAR: mġz"
+                }
+              ],
+              "created": "2026-12-20T14:09:46.342143+00:00"
             }
           ],
           "gloss": "present, gift",
@@ -27595,6 +27866,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-20T14:09:46.342143+00:00"
+      },
       "id": "5f8b31c0-85ea-5afd-9b3c-208eb1214c03",
       "role": "primary",
       "target": {
