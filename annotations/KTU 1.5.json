@@ -14066,20 +14066,7 @@
                 },
                 {
                   "kind": "text",
-                  "text": " also reads w yṣḥ. Long form, as in the same phrase in the dual, tšan ghm w tṣḥn (1.14 VI:38): "
-                },
-                {
-                  "kind": "citation",
-                  "locator": {
-                    "book": "tropper",
-                    "page": "695"
-                  },
-                  "source": "tropper",
-                  "text": "Tropper 2012, p. 695"
-                },
-                {
-                  "kind": "text",
-                  "text": "."
+                  "text": " also reads w yṣḥ. For the choice between the short and the long form see 1.5 IV:6."
                 }
               ],
               "created": "2026-12-22T22:26:42+00:00"
@@ -14107,7 +14094,7 @@
                   "id": "ULR-00560"
                 }
               ],
-              "pos": "vb G prefc. long 3 m. sg."
+              "pos": "vb G prefc. pret./long 3 m. sg."
             }
           ],
           "reading": "w aṣḥ",
@@ -20506,7 +20493,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "The formula “he raised his voice and cried” has the long form where the spelling shows it, as in tšan ghm w tṣḥn (1.14 VI:38): "
+                  "text": "The spelling does not show whether yṣḥ is short or long. Greenstein, “A Critique of the Counter-Argument for yaqtul Preterite in Ugaritic”, p. 25, takes both verbs of the formula “he raised his voice and cried” as long; he cites Gzella for a preterite in the second. The dual is written both ways: tšan ghm w tṣḥn (1.14 VI:38) and tša ghm w tṣḥ (1.5 II:16–17), "
                 },
                 {
                   "kind": "citation",
@@ -20535,7 +20522,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. long 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -27642,6 +27629,40 @@
     {
       "alternatives": [
         {
+          "analysis": "!t=!spr[:pass",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "TCS: 'you must be counted among those who go down into the earth'."
+                }
+              ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Notarius 2022, “Passive, Stative, and Impersonal in Ugaritic”, Journal for Semitics, p. 23 n. 111, takes tspr as the passive of the G stem, “be numbered”, rather than as the N stem."
+                }
+              ],
+              "created": "2026-12-22T22:48:08+00:00"
+            }
+          ],
+          "gloss": "to count, number",
+          "id": "11f5b959-24e1-5ac4-b4c1-ab5e3dd8a107",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00310"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Gpass prefc. juss. 2 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
           "analysis": "!t=!(]n]spr[",
           "comments": [
             {
@@ -27712,30 +27733,6 @@
           ],
           "parallels": [],
           "pos": "vb G prefc. juss. 2 m. sg.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "!t=!spr[:pass",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "TCS: 'you must be counted among those who go down into the earth'."
-                }
-              ]
-            }
-          ],
-          "gloss": "to count, number",
-          "id": "11f5b959-24e1-5ac4-b4c1-ab5e3dd8a107",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00310"
-            }
-          ],
-          "parallels": [],
-          "pos": "vb Gpass prefc. juss. 2 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -31867,6 +31864,16 @@
                   "text": "Agreeing with bˤl: 'Baal fallen to the earth'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "So Notarius 2021, “From Phrase to Clause: The Active Participle in Ugaritic”, Acta Orientalia 74, p. 571: “(the one who had) fallen”."
+                }
+              ],
+              "created": "2026-12-22T22:48:08+00:00"
             }
           ],
           "gloss": "fallen",
@@ -34987,7 +34994,18 @@
       "alternatives": [
         {
           "analysis": "!y!ṣḥ[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "For the choice between the short and the long form see 1.5 IV:6."
+                }
+              ],
+              "created": "2026-12-22T22:48:08+00:00"
+            }
+          ],
           "gloss": "to exclaim",
           "id": "5bfd59d6-c857-58f0-b312-d5a8007d821e",
           "language": "ugaritic",
@@ -34998,7 +35016,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. long 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
