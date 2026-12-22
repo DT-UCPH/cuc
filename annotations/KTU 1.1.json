@@ -2416,127 +2416,120 @@
     {
       "alternatives": [
         {
-          "analysis": "in/",
+          "analysis": "inbb/",
           "comments": [
             {
               "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "To check: Kseniia Yerofeieva leaves this word open, because it may be the end of a longer word. Is “there is not” certain enough?"
-                }
-              ],
-              "created": "2026-12-22T13:00:00+00:00",
-              "internal": true
-            }
-          ],
-          "gloss": "lack of",
-          "id": "0c94478f-169f-556d-8bc9-92363483cf39",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-01626"
-            }
-          ],
-          "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "in",
-          "comments": [
-            {
-              "content": [
+                  "text": "One word, inbb, the home of the goddess Anat; the tablet has a word divider inside it. The restoration is [tk .] inbb, “[to] Inbb”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "94"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 94"
+                },
                 {
                   "kind": "text",
-                  "text": "DULAT ỉn n., functions as neg. existential particle (EUPT: Existenzpart. neg.)."
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "197"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 197"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "40"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 40"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.1_philology.html#unit_1.1_II_27"
+                  },
+                  "source": "web",
+                  "text": "EUPT translation, KTU 1.1 II:14"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The place name: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "438",
+                    "label": "ỉnbb",
+                    "locator": "3rd ed. · p.75"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, ỉnbb, p.75"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The genitive depends on the restored preposition."
                 }
-              ]
+              ],
+              "created": "2026-12-22T13:30:00+00:00"
             }
           ],
-          "gloss": "there is not",
-          "id": "c3e9f951-5c8c-534d-9b8e-0fe9aad10086",
+          "gloss": "Inbb",
+          "id": "036f437e-ea8e-5511-b18c-58646eb10691",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-2ndkth"
+              "id": "ULR-01627"
             }
           ],
           "parallels": [],
-          "pos": "neg. existential functor",
+          "pos": "TN sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
-      "id": "20bb8e21-01fa-5898-bd59-7db889a62fd3",
+      "id": "6fb6db2f-3264-4e70-8060-c608a436449d",
       "role": "primary",
       "target": {
         "end": {
           "line": "KTU 1.1 II:14",
           "occurrence": 1,
-          "offset": 22
+          "offset": 25
         },
-        "exact": "[             ]in {. }",
-        "prefix": "[             ]šb . ilk\n",
+        "exact": "in {. } bb",
+        "prefix": "šb . ilk\n[             ]",
         "start": {
           "line": "KTU 1.1 II:14",
           "occurrence": 1,
-          "offset": 0
+          "offset": 15
         },
-        "suffix": " bb . b alp ḥẓr\n[       "
+        "suffix": " . b alp ḥẓr\n[         ]"
       },
       "words": [
         {
           "signSpan": "[             ]in { } ",
           "surface": "in",
           "tokenId": 190267
-        }
-      ]
-    },
-    {
-      "alternatives": [
-        {
-          "analysis": "bb/",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Sense unclear; DULAT has bb only as PN."
-                }
-              ]
-            }
-          ],
-          "gloss": "bb",
-          "id": "c0978b67-77a2-5f16-a814-611433dff11a",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-01011"
-            }
-          ],
-          "parallels": [],
-          "pos": "PN sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        }
-      ],
-      "id": "7b362247-5b93-5928-bb93-ca5f16f1f5d6",
-      "role": "primary",
-      "target": {
-        "end": {
-          "line": "KTU 1.1 II:14",
-          "occurrence": 1,
-          "offset": 28
         },
-        "exact": "bb . ",
-        "prefix": "\n[             ]in {. } ",
-        "start": {
-          "line": "KTU 1.1 II:14",
-          "occurrence": 1,
-          "offset": 23
-        },
-        "suffix": "b alp ḥẓr\n[         ] [l"
-      },
-      "words": [
         {
           "signSpan": "bb . ",
           "surface": "bb",
