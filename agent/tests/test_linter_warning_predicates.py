@@ -175,10 +175,9 @@ class LinterWarningPredicateTest(unittest.TestCase):
         self.assertTrue(analysis_has_invalid_enclitic_plus("bˤd~+n"))
         self.assertFalse(analysis_has_invalid_enclitic_plus("bˤd~n"))
 
-    def test_fused_nun_exception_is_limited_to_the_attested_ending(self) -> None:
-        self.assertFalse(analysis_has_invalid_enclitic_plus("!t!l(ʔ&u(y(I)[~+(n&an"))
-        self.assertTrue(analysis_has_invalid_enclitic_plus("bˤd~+(n&an"))
-        self.assertTrue(analysis_has_invalid_enclitic_plus("!t!l(ʔ&u(y(I)[~+(n&an; bˤd~+n"))
+    def test_fused_nun_is_written_before_its_suffix(self) -> None:
+        self.assertFalse(analysis_has_invalid_enclitic_plus("!t!l(ʔ&u(y(I)[~(n&a+(h&n"))
+        self.assertTrue(analysis_has_invalid_enclitic_plus("!t!l(ʔ&u(y(I)[~+(n&an"))
 
     def test_homonym_marked_suffix_or_enclitic_is_invalid(self) -> None:
         self.assertTrue(analysis_has_homonym_marked_n_clitic("~m(II)"))

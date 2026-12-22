@@ -36,7 +36,7 @@ Always check a word in DULAT for the lexeme. Are there homographs? DULAT adds ro
 * Pronominal suffixes are prefixed with `+`: `mlk/+h` "his king".
 * `~` appears before the postclitic consonants: `!y!rgm[~n` "he says".
 
-For pluralia tantum, keep plural ending explicit in analysis and mark POS with `pl. tant.`/`pl. tant.?` (e.g. `hml(t/t=`; `nš(m/m`). 
+For pluralia tantum, keep plural ending explicit in analysis and mark POS with `pl. tant.` (e.g. `hml(t/t=`; `nš(m/m`). 
 
 But adjectives and participles tag feminine ending `-t`, e.g. `mru` "fattened: the feminine singular form is `mr(u&a/t` and the feminine plural is `mr(u&a/t=`.
 In III-ˀ nouns aleph letters show case endings, e.g. `ksu` "seat: `ks(u/&u` nominative, `ks(u/&i` genitive, `ks(u/&a` accusative; or plural of `rpu` "Rafa": `rp(u&/m`, `rp(u&i/m`.
@@ -49,12 +49,60 @@ In III-ˀ nouns aleph letters show case endings, e.g. `ksu` "seat: `ks(u/&u` nom
 * An active participle is encoded as `qtl[/`.
 
 
-## Parts of speech
+## Parts of speech and their categories
+
+The endings in the analysis mark the class of the word:
 
 * nouns, adjectives, and numerals end on `/`.
 * lexemes of verbs end on `[`.
 * for deverbal noun (infinitive or participle), the order is `[/`.
 * prepositions, particles, pronouns are without a special sign at the end.
+
+The field `POS` names the categories. Write them with the short names of this section, always in the same order, and leave none out.
+
+| Word | Categories, in this order | Example |
+|---|---|---|
+| noun `n.`, adjective `adj.`, names `DN` `PN` `TN` `GN` `MN` | gender, number, state, case | `n. m. sg. cstr. gen.` |
+| numeral `num.` | type, gender, number, state, case | `num. card. m. sg. abs. acc.` |
+| verb `vb`, suffix conjugation | stem, form, person, gender, number | `vb G suffc. 3 m. sg.` |
+| verb `vb`, prefix conjugation | stem, form, kind of prefix form, person, gender, number | `vb G prefc. juss. 3 m. sg.` |
+| verb `vb`, imperative | stem, form, gender, number | `vb G impv. m. sg.` |
+| verb `vb`, infinitive | stem, form, state, case | `vb G inf. cstr. gen.` |
+| verb `vb`, participle | stem, form, gender, number, state, case | `vb Š act. ptcpl. m. sg. abs. nom.` |
+| personal pronoun `pers. pn.` | person, gender, number, case (`nom.` or `obl.`) | `pers. pn. 1 c. sg. nom.` |
+| demonstrative `dem. pn.` and determinative or relative pronoun `rel. pn.` | gender, number, case | `dem. pn. f. sg. acc.` |
+| other pronouns and function words | none | `prep.` |
+
+| Category | Values |
+|---|---|
+| person | `1` `2` `3` |
+| gender | `m.` `f.` `c.` |
+| number | `sg.` `du.` `pl.`; a plurale tantum is `pl. tant.` |
+| state | `abs.` `cstr.` (a noun with a suffix is `cstr.`) |
+| case | `nom.` `gen.` `acc.` `loc.` |
+| numeral | `card.` cardinal, `ord.` ordinal, `coll.` collective, `frac.` fraction |
+| stem | `G` `Gpass` `Gt` `D` `Dpass` `tD` `L` `Lpass` `tL` `R` `N` `Š` `Špass` `Št` |
+| form | `suffc.` `prefc.` `impv.` `inf.` `act. ptcpl.` `pass. ptcpl.`; a lengthened imperative is `impv. leng.` |
+| prefix form | `pret.` preterite *yaqtul*, `juss.` jussive *yaqtul*, `long` *yaqtulu*, `vol.` volitive *yaqtula* |
+| other pronouns | `interr. pn.` `indef. pn.` |
+| function words | `prep.` `conj.` `compl.` (subordinating or completive) `adv.` `narr.` (narrative adverb) `deict.` `interr.` `neg.` `exist.` `neg. exist.` `emph.` (emphatic or asseverative) `voc.` `interj.` |
+
+* **Several are possible.** Write them with a slash in the order of the table: `gen./acc.`, `pret./juss.`, `conj./interr.`
+* **It cannot be determined.** Write the name of the category with a question mark: `case?`, `gender?`, `number?`, `state?`, `person?`, `stem?`, `form?`, `prefix?`, `type?`. A category that is missing has simply not been filled in yet.
+* **Prefix forms.** The short form is either a preterite or a jussive. If the context does not decide, write `pret./juss.`; if the length of the form is open as well, `pret./juss./long`.
+* **Vocative.** Ugaritic has no separate vocative case. Choose the case as usual, and add `voc.` after it when somebody is addressed: `n. m. sg. abs. nom. voc.`, `n. f. sg. cstr. case? voc. + 1 c. sg. suff.`
+* **Imperative.** The person is always the second and is not written.
+
+What is attached to the word follows after ` + `, in this order: energic *-n*, suffix, directive *-h*, enclitics.
+
+| Attached | POS | Example |
+|---|---|---|
+| energic *-n* | `energic -n` | `vb G prefc. long 3 m. sg. + energic -n` |
+| suffix | person, gender, number and `suff.` | `n. m. sg. cstr. nom. + 3 f. sg. suff.` |
+| directive *-h* | `dir. -h` | `n. f. sg. abs. acc. + dir. -h` |
+| enclitic | `encl. -m`, `encl. -n`, `encl. -y`, `encl. -t` | `prep. + 1 c. sg. suff. + encl. -n` |
+
+The analysis and POS have to agree. A suffix after `+` in the analysis is named in POS with the same person, gender and number, and so is everything after `~`.
 
 ## Homonym Disambiguation
 
@@ -77,7 +125,7 @@ The post-clitic particles are prefixed with `~`.
 * The plural of feminine words ending on `-t` is `am(t/t=`. `-t=` is the feminine plural marker.
 * A noun that appears without the feminine `-t` in singular, but has it in plural: `gg`, `gg/t=` "roof". 
 
-In pluralia tantum, keep this split ending explicit and mark POS as `pl. tant.`/`pl. tant.?`.
+In pluralia tantum, keep this split ending explicit and mark POS as `pl. tant.`
 
 Adjectives and participles, e.g. `dl` "poor". The feminine singular form is `dl/t` and the feminine plural is `dl/t=`.
 
@@ -132,10 +180,12 @@ We use the following conventions to parse and disambiguate pronominal suffixes:
 | Singular | Dual | Plural |
 |---|---|---|
 | 1cs	`+y`, `+n=`, `+ny` | 1cd	`+ny=` | 1cp	`+n` |
-| 2ms	`+k`, `+nk` | 2cd	`+km=` | 2mp	`+km`, `+nkm` |
+| 2ms	`+k` | 2cd	`+km=` | 2mp	`+km` |
 | 2fs	`+k=` | | 2fp	`+kn` |
-| 3ms	`+h`, `+nh`, `+nn` | 3cd	`+hm=` | 3mp	`+hm` |
-| 3fs	`+h=`, `+nh=` | | 3fp	`+hn` |
+| 3ms	`+h` | 3cd	`+hm=` | 3mp	`+hm` |
+| 3fs	`+h=` | | 3fp	`+hn` |
+
+An *-n-* before the suffix is written separately, `~n+h`; see [The ending -n on verbs](#the-ending--n-on-verbs).
 
 ## VERBS
 
@@ -226,20 +276,31 @@ Various plural verb forms ended on a vowel “u”. In Biblical Hebrew, this hap
 
 The enclitic particles are prefixed with `~` in the encoding.
 
-### Energic nun
+### The ending -n on verbs
 
-Energic nun is a mysterious enclitic particle in the Ugaritic language. It can occur as single or double nun:
+An *-n* at the end of a verb can be four different things. Each has its own spelling, so that the forms can be counted later.
 
-```
-~n
-~nn
-```
+| The *-n* is | Analysis | POS |
+|---|---|---|
+| the ending of the long form in the dual and plural (*yaqtulūna*) | `!t!qtl[n` | `long` |
+| energic *-n* without a suffix | `!y!qtl[~n` | `+ energic -n` |
+| the suffix "me" | `!y!qtl[+n=` | `+ 1 c. sg. suff.` |
+| the suffix "us" | `!y!qtl[+n` | `+ 1 c. pl. suff.` |
 
-A special case of energic nun is when it incorporates a pronominal suffix with a fusion. In this case, we use a combination of `~` and `+`. E.g.:
+The suffix of the third person can follow the energic *-n* or merge with it. The *h* of the suffix is always in the analysis, with `(` when it is not written. In this way *-h*, *-nh*, *-nn* and *-n* "him" are all found as `+h` or `+(h`.
 
-```
-85856 tluan !t!l(ʔ&u(y(I)[~+(n&an #an is a variant of nn
-```
+| Written | "him" | "her" |
+|---|---|---|
+| *-h* | `!y!qtl[+h` | `!y!qtl[+h=` |
+| *-nh* | `!y!qtl[~n+h` | `!y!qtl[~n+h=` |
+| *-nn* | `!y!qtl[~n+(h&n` | `!y!qtl[~n+(h=&n` |
+| *-n* | `!y!qtl[~n+(h` | `!y!qtl[~n+(h=` |
+
+`tluan` "she became weary of him" (KTU 1.14 I:33), where *-an* stands for *-ann*, is `!t!l(ʔ&u(y(I)[~(n&a+(h&n`.
+
+* A written *-nn* normally has a suffix. Give `~nn` without a suffix only as an alternative.
+* On a noun, a preposition or a particle `~n` is the enclitic *-n*: `ˤm(I)~n+y` "with me" is `prep. + 1 c. sg. suff. + encl. -n`.
+* On a finite verb `~n` is the energic *-n*. If you take it as the enclitic *-n*, say so in POS.
 
 ### Directive h
 

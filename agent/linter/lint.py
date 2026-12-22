@@ -1015,11 +1015,7 @@ def analysis_has_missing_iii_aleph_case_encoding(
 
 def analysis_has_invalid_enclitic_plus(analysis: str) -> bool:
     """True when analysis uses invalid '~+x' enclitic encoding."""
-    if "~+" not in (analysis or ""):
-        return False
-    # Tagging conventions, Energic nun: -an for fused -nn (KTU 1.14 I:33).
-    # A bare ~+n or a second malformed clitic remains an error.
-    return any("~+" in re.sub(r"(?<=\[)~\+\(n&an$", "", v) for v in split_semicolon_field(analysis))
+    return "~+" in (analysis or "")
 
 
 def analysis_has_nominal_slash_on_pronoun(analysis: str) -> bool:
