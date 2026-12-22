@@ -656,12 +656,26 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "qn ḏrˤh 'the cane of her arm' = upper arm (DULAT: 'humerus')."
+                  "text": "qn ḏrˤh, literally 'the cane of her arm': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "3504",
+                    "label": "qn",
+                    "locator": "3rd ed. · p.694–p.695"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, qn, p.694–p.695"
+                },
+                {
+                  "kind": "text",
+                  "text": ", gives “humerus” for this phrase. Kseniia Yerofeieva also takes qn as a part of the body."
                 }
               ]
             }
           ],
-          "gloss": "cane",
+          "gloss": "humerus, upper arm",
           "id": "429850e5-2df5-5128-8ef2-dac3ef8bf558",
           "language": "ugaritic",
           "lexemes": [
@@ -7231,7 +7245,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "UNP: 'Father of Years'; so Ksenia at 1.6 I:36."
+                  "text": "UNP: 'Father of Years'; so Kseniia at 1.6 I:36."
                 }
               ]
             }
@@ -9949,7 +9963,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT PN; no root /l-ḥ-n/ in DULAT. Token deleted in Ksenia's file."
+                  "text": "DULAT PN; no root /l-ḥ-n/ in DULAT. Token deleted in Kseniia's file."
                 }
               ]
             }
@@ -13966,7 +13980,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "Ksenia reads N (!t!](n]ṯbr[)."
+                  "text": "Kseniia reads N (!t!](n]ṯbr[)."
                 }
               ]
             }
@@ -19406,6 +19420,58 @@
           "parallels": [],
           "pos": "functor",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "l(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“From days to months”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "156"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 156"
+                },
+                {
+                  "kind": "text",
+                  "text": ". "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "2451",
+                    "label": "l (III)",
+                    "locator": "3rd ed. · p.481"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, l (III), p.481"
+                },
+                {
+                  "kind": "text",
+                  "text": ", gives “the days turned into months” as the other reading. Kseniia Yerofeieva keeps both."
+                }
+              ]
+            }
+          ],
+          "gloss": "to",
+          "id": "22f3f9fa-0fd6-56b9-92b8-507cefb2721c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "78c3257d-8477-51a5-8d24-6514aab3cf4b",
@@ -23696,30 +23762,58 @@
     {
       "alternatives": [
         {
-          "analysis": "",
+          "analysis": "k(III)",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "Possibly [w] k (III) “that.”"
+                  "text": "The sign before k is erased. “(I know) that the prince, the lord of the earth, exists”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "709",
+                    "label": "ỉṯ (I)",
+                    "locator": "3rd ed. · p.120–p.121"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, ỉṯ (I), p.120–p.121"
+                },
+                {
+                  "kind": "text",
+                  "text": ", and "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.6_philology.html#unit_1.6_III_9"
+                  },
+                  "source": "web",
+                  "text": "EUPT, KTU 1.6 III:9"
+                },
+                {
+                  "kind": "text",
+                  "text": ". Kseniia Yerofeieva also reads k here, as k (II) “yes”."
                 }
               ]
             }
           ],
-          "gloss": "",
-          "id": "ea5b9ccb-fc95-53e4-abb8-8411b63e4fcc",
+          "gloss": "that",
+          "id": "bb349c8f-fd48-54b2-bf81-9f638d088bcc",
           "language": "ugaritic",
           "lexemes": [
             {
-              "unresolved": "unidentified"
+              "id": "ULR-01734"
             }
           ],
           "parallels": [],
-          "pos": "",
+          "pos": "subordinating / completive functor",
           "writingSystem": "alphabetic"
         }
       ],
+      "editedSurface": "k",
       "id": "35657924-363d-5089-9a09-4650937a868d",
       "role": "primary",
       "target": {
@@ -27588,6 +27682,57 @@
           "parallels": [],
           "pos": "n. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "il(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The fields of El”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "264",
+                    "label": "ỉl (I)",
+                    "locator": "3rd ed. · p.46–p.50"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, ỉl (I), p.46–p.50"
+                },
+                {
+                  "kind": "text",
+                  "text": ", lists this line under the possessions of the god. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.6_philology.html#unit_1.6_IV_2"
+                  },
+                  "source": "web",
+                  "text": "EUPT, KTU 1.6 IV:2"
+                },
+                {
+                  "kind": "text",
+                  "text": ", gives this reading first and “the divine fields” second. So also Kseniia Yerofeieva."
+                }
+              ]
+            }
+          ],
+          "gloss": "ʾIlu/El",
+          "id": "757ebd69-7dac-5960-a820-6783fd157379",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-pby3d7"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "fcfbdd62-3c16-59e3-bbc3-4d4cd059fc53",
@@ -29741,6 +29886,57 @@
           "parallels": [],
           "pos": "n. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "il(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The fields of El”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "264",
+                    "label": "ỉl (I)",
+                    "locator": "3rd ed. · p.46–p.50"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, ỉl (I), p.46–p.50"
+                },
+                {
+                  "kind": "text",
+                  "text": ", lists this line under the possessions of the god. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.6_philology.html#unit_1.6_IV_13"
+                  },
+                  "source": "web",
+                  "text": "EUPT, KTU 1.6 IV:13"
+                },
+                {
+                  "kind": "text",
+                  "text": ", gives this reading first and “the divine fields” second."
+                }
+              ]
+            }
+          ],
+          "gloss": "ʾIlu/El",
+          "id": "bde71143-a1e1-5025-abb3-f8d8ca99f054",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-pby3d7"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "ea7120a7-9776-50e2-8a57-336d1618051b",
@@ -31010,13 +31206,44 @@
     {
       "alternatives": [
         {
-          "analysis": "!(ʔ&a!bqṯ[",
+          "analysis": "!(ʔ&a!bqṯ[:d",
           "comments": [
             {
               "content": [
                 {
                   "kind": "text",
-                  "text": "'and I will search for Mightiest Baal'; Ksenia reads D (:d)."
+                  "text": "'and I will search for Mightiest Baal'."
+                }
+              ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "1257",
+                    "label": "/b-q-ṯ/",
+                    "locator": "3rd ed. · p.233"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, /b-q-ṯ/, p.233"
+                },
+                {
+                  "kind": "text",
+                  "text": ", has this verb only in the D stem; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.6_philology.html#unit_1.6_IV_20"
+                  },
+                  "source": "web",
+                  "text": "EUPT, KTU 1.6 IV:20"
+                },
+                {
+                  "kind": "text",
+                  "text": ", and Kseniia Yerofeieva read D here too."
                 }
               ]
             }
@@ -31030,7 +31257,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg.",
+          "pos": "vb D prefc. 1 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -32348,7 +32575,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "Ksenia chose ảṯrt (I) 'back part of the head' — here the goddess."
+                  "text": "Kseniia chose ảṯrt (I) 'back part of the head' — here the goddess."
                 }
               ]
             }
@@ -32612,6 +32839,86 @@
           "parallels": [],
           "pos": "det. or rel. functor | prep. | n. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "dk(k[/ ym(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "dk ym, “the pounders of the sea”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gibson",
+                    "page": "79"
+                  },
+                  "source": "gibson",
+                  "text": "Gibson, p. 79"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "1380",
+                    "label": "/d-k(-k)/",
+                    "locator": "3rd ed. · p.267"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, /d-k(-k)/, p.267"
+                },
+                {
+                  "kind": "text",
+                  "text": ", quotes “crushers of Yammu” (Dijkstra) as the other reading. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "272"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 272"
+                },
+                {
+                  "kind": "text",
+                  "text": ", has “crushers” and "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.6_philology.html#unit_1.6_V_3"
+                  },
+                  "source": "web",
+                  "text": "EUPT, KTU 1.6 V:3"
+                },
+                {
+                  "kind": "text",
+                  "text": ", “beaters” or “attackers”, for the whole word. Kseniia Yerofeieva also connects the word with d-k-k."
+                }
+              ]
+            }
+          ],
+          "gloss": "to crush | sea",
+          "id": "2db2a752-cb86-5b9f-8da0-f47bc8144eeb",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01201"
+            },
+            {
+              "id": "ULR-03591"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G act. ptcpl. m. pl. cstr. acc. | n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "ae0bf049-45fe-5221-9fe5-4464e4ca59c5",
@@ -32734,18 +33041,32 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "b ṣmd 'with a mace' (the twin-mace weapon)."
+                  "text": "b ṣmd ‘with a mace’: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "3895",
+                    "label": "ṣmd",
+                    "locator": "3rd ed. · p.773–p.774"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, ṣmd, p.773–p.774"
+                },
+                {
+                  "kind": "text",
+                  "text": ", sense 4. So also Kseniia Yerofeieva."
                 }
               ]
             }
           ],
-          "gloss": "pair",
+          "gloss": "mace or double axe",
           "id": "e3795cf7-4f48-58cb-9b7c-5d31955f884c",
           "language": "ugaritic",
           "lexemes": [
             {
               "id": "ULR-04679",
-              "sense": "ULR-04679-1"
+              "sense": "ULR-04679-3"
             }
           ],
           "parallels": [],
@@ -32829,6 +33150,105 @@
           "tokenId": 195996
         }
       ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṣġr(I)/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Read ṣġrm, “the young ones he dragged to the ground”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "3877",
+                    "label": "ṣġr (I)",
+                    "locator": "3rd ed. · p.769"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, ṣġr (I), p.769"
+                },
+                {
+                  "kind": "text",
+                  "text": "; so also "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "160"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 160"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.6_philology.html#unit_1.6_V_4"
+                  },
+                  "source": "web",
+                  "text": "EUPT, KTU 1.6 V:4"
+                },
+                {
+                  "kind": "text",
+                  "text": ", and Kseniia Yerofeieva. DULAT also quotes Bordreuil and Pardee, who read ṣḥr mt, “the heat of Môtu”; so "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "272"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 272"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "gloss": "small, young",
+          "id": "aa6b82ec-969c-5326-bdbd-2a19fb5bc243",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04719"
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. m. pl. abs. acc.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "editedSurface": "ṣġrm",
+      "id": "e6a2a4bd-c02e-5b9d-9b76-f5af4cb8dcde",
+      "role": "secondary",
+      "target": {
+        "end": {
+          "line": "KTU 1.6 V:4",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "ṣḥ/ġ?rxm/t? . ",
+        "prefix": "ktp\ndkym . ymḫṣ . b ṣmd\n",
+        "start": {
+          "line": "KTU 1.6 V:4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ymṣḫ . l arṣ\np y[ṯb .] b"
+      }
     },
     {
       "alternatives": [
@@ -33620,6 +34040,84 @@
           "parallels": [],
           "pos": "functor",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "l(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Days turn to months”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "160"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 160"
+                },
+                {
+                  "kind": "text",
+                  "text": "; so also "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "141"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 141"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gordon-1966",
+                    "page": "85"
+                  },
+                  "source": "gordon",
+                  "text": "Gordon 1966, p. 85"
+                },
+                {
+                  "kind": "text",
+                  "text": " and Kseniia Yerofeieva. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "2451",
+                    "label": "l (III)",
+                    "locator": "3rd ed. · p.481"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, l (III), p.481"
+                },
+                {
+                  "kind": "text",
+                  "text": ", notes this reading beside “certainly”."
+                }
+              ]
+            }
+          ],
+          "gloss": "to",
+          "id": "f1f85b50-117c-5fba-b938-0791c6f3787a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "17a16065-51a4-5f55-b34a-f98f8abdc8d3",
@@ -33725,6 +34223,41 @@
           "parallels": [],
           "pos": "prep.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "l(III)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "2451",
+                    "label": "l (III)",
+                    "locator": "3rd ed. · p.481"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, l (III), p.481"
+                },
+                {
+                  "kind": "text",
+                  "text": ", compares this line with “the days certainly passed, yes, the months” (II:26–27). So also Kseniia Yerofeieva."
+                }
+              ]
+            }
+          ],
+          "gloss": "certainly",
+          "id": "461be523-f076-5183-8993-c1376b032943",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01985"
+            }
+          ],
+          "parallels": [],
+          "pos": "functor",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "0baf297f-f412-511f-a123-fba49088bf54",
@@ -33811,6 +34344,70 @@
           ],
           "parallels": [],
           "pos": "functor",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "l(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Months to years”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "160"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 160"
+                },
+                {
+                  "kind": "text",
+                  "text": "; so also "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "141"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 141"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gordon-1966",
+                    "page": "85"
+                  },
+                  "source": "gordon",
+                  "text": "Gordon 1966, p. 85"
+                },
+                {
+                  "kind": "text",
+                  "text": " and Kseniia Yerofeieva."
+                }
+              ]
+            }
+          ],
+          "gloss": "to",
+          "id": "df2d7492-b768-5de3-a2b7-a2cdf1f751ed",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -34807,7 +35404,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT qlt (I) n.; Ksenia reads vb /q-l/ 'fall'."
+                  "text": "DULAT qlt (I) n.; Kseniia reads vb /q-l/ 'fall'."
                 }
               ]
             }
@@ -35991,7 +36588,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "Incomplete šdm, rewritten in V:18 (scribal); Ksenia: š 'ram'."
+                  "text": "Incomplete šdm, rewritten in V:18 (scribal); Kseniia: š 'ram'."
                 }
               ]
             }
@@ -36674,6 +37271,70 @@
           "lexemes": [
             {
               "id": "ULR-00356"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y!ṯb[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“And my furious anger will turn away”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "161"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 161"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gibson",
+                    "page": "79"
+                  },
+                  "source": "gibson",
+                  "text": "Gibson, p. 79"
+                },
+                {
+                  "kind": "text",
+                  "text": " and "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.6_philology.html#unit_1.6_V_20"
+                  },
+                  "source": "web",
+                  "text": "EUPT, KTU 1.6 V:20"
+                },
+                {
+                  "kind": "text",
+                  "text": ", also take the verb as “to turn back”. Kseniia Yerofeieva keeps both verbs."
+                }
+              ]
+            }
+          ],
+          "gloss": "to return, turn away",
+          "id": "59a8e3d5-8f5b-5a89-8f08-10751b2b8fac",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00571",
+              "sense": "ULR-00571-1"
             }
           ],
           "parallels": [],
@@ -40594,7 +41255,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT also tags this exact form N, prefc.; Ksenia independently retains the N reading. The unwritten N formative is reconstructed canonically before the root."
+                  "text": "DULAT also tags this exact form N, prefc.; Kseniia independently retains the N reading. The unwritten N formative is reconstructed canonically before the root."
                 }
               ]
             }
@@ -42849,6 +43510,70 @@
           "parallels": [],
           "pos": "pos. functor",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "al(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“How will Bull El your father not hear you?”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "143"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 143"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gordon-1966",
+                    "page": "87"
+                  },
+                  "source": "gordon",
+                  "text": "Gordon 1966, p. 87"
+                },
+                {
+                  "kind": "text",
+                  "text": ". "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gibson",
+                    "page": "80"
+                  },
+                  "source": "gibson",
+                  "text": "Gibson, p. 80"
+                },
+                {
+                  "kind": "text",
+                  "text": ", gives it as the second choice. Kseniia Yerofeieva keeps both."
+                }
+              ]
+            }
+          ],
+          "gloss": "not",
+          "id": "5a11b81d-4d74-5592-8541-36abc4400a36",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00722"
+            }
+          ],
+          "parallels": [],
+          "pos": "neg. functor",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "a6b1035e-bd65-5fc6-bc5f-339fd06fcbb1",
@@ -44091,7 +44816,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT also records an N-stem reading for this exact citation; Ksenia independently retains it. The unwritten N formative is reconstructed canonically before the root."
+                  "text": "DULAT also records an N-stem reading for this exact citation; Kseniia independently retains it. The unwritten N formative is reconstructed canonically before the root."
                 }
               ]
             }
@@ -44594,7 +45319,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT's form table gives Š prefc. + suffix for this exact token; Ksenia independently identifies the Š stem. Tropper and EUPT prefer the Š-passive reading retained above."
+                  "text": "DULAT's form table gives Š prefc. + suffix for this exact token; Kseniia independently identifies the Š stem. Tropper and EUPT prefer the Š-passive reading retained above."
                 }
               ]
             }
@@ -48165,7 +48890,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT records both G and D stems for this exact citation; Ksenia independently retains both stem readings."
+                  "text": "DULAT records both G and D stems for this exact citation; Kseniia independently retains both stem readings."
                 }
               ]
             }
@@ -48900,6 +49625,124 @@
     {
       "alternatives": [
         {
+          "analysis": "yrgb/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Lord of YRGB, Master of THRMN”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "164"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 164"
+                },
+                {
+                  "kind": "text",
+                  "text": "; so also "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "273"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 273"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "146"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 146"
+                },
+                {
+                  "kind": "text",
+                  "text": " and "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.6_philology.html#unit_1.6_VI_58"
+                  },
+                  "source": "web",
+                  "text": "EUPT, KTU 1.6 VI:58"
+                },
+                {
+                  "kind": "text",
+                  "text": ". "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "4857",
+                    "label": "yrgbbʕl",
+                    "locator": "3rd ed. · p.963"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, yrgbbʕl, p.963"
+                },
+                {
+                  "kind": "text",
+                  "text": ", reads one personal name, but quotes scholars who take yrgb as a place. So also Kseniia Yerofeieva."
+                }
+              ]
+            }
+          ],
+          "gloss": "Yargub",
+          "id": "b5e4cbc5-652e-5a2b-8f08-3b2691f8a19f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03641"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "c3dca3f8-9cda-5c15-b42d-8f5af3bd77b1",
+      "role": "secondary",
+      "target": {
+        "end": {
+          "line": "KTU 1.6 VI:58",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "yrgb . ",
+        "prefix": ". nqmd . mlk ugrt\nadn . ",
+        "start": {
+          "line": "KTU 1.6 VI:58",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "bʿl . ṯrmn"
+      },
+      "words": [
+        {
+          "signSpan": "yrgb . ",
+          "surface": "yrgb",
+          "tokenId": 196327
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
           "analysis": "yrgbbˤl/",
           "comments": [
             {
@@ -48948,6 +49791,110 @@
           "surface": "yrgb",
           "tokenId": 196327
         },
+        {
+          "signSpan": "bʿl . ",
+          "surface": "bˤl",
+          "tokenId": 196328
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bˤl(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Lord of YRGB, Master of THRMN”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "164"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 164"
+                },
+                {
+                  "kind": "text",
+                  "text": "; so also "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "273"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 273"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "146"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 146"
+                },
+                {
+                  "kind": "text",
+                  "text": " and "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.6_philology.html#unit_1.6_VI_58"
+                  },
+                  "source": "web",
+                  "text": "EUPT, KTU 1.6 VI:58"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "gloss": "lord",
+          "id": "9b2b7111-76a0-5dfb-ba30-f23fe865c662",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01163"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "fc93d4ad-3d91-5e2c-9427-81e335cb7322",
+      "role": "secondary",
+      "target": {
+        "end": {
+          "line": "KTU 1.6 VI:58",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "bʿl . ",
+        "prefix": ". mlk ugrt\nadn . yrgb . ",
+        "start": {
+          "line": "KTU 1.6 VI:58",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "ṯrmn"
+      },
+      "words": [
         {
           "signSpan": "bʿl . ",
           "surface": "bˤl",
