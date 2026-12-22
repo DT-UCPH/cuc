@@ -395,9 +395,6 @@ _PRONOMINAL_SUFFIX_SEGMENTS = (
     "k",
     "h",
 )
-_HOMONYM_MARKED_SUFFIX_RE = re.compile(
-    r"(?:\+|~|\[)(?:" + "|".join(_PRONOMINAL_SUFFIX_SEGMENTS) + r")=?\((?:I|II|III|IV)\)=?"
-)
 _AFFIX_HOMONYM_TAG_RE = re.compile(r"\((?:I|II|III|IV|V)\)")
 
 # Pronominal-suffix payloads allowed after '+', per the paradigm table in
@@ -408,6 +405,10 @@ PRONOMINAL_SUFFIX_INVENTORY = frozenset(_PRONOMINAL_SUFFIX_SEGMENTS)
 # Enclitic payloads allowed after '~': energic -n/-nn, emphatic/deictic -m,
 # directive -h (II), emphatic -y (II), -k (II), and -t (blt-type).
 ENCLITIC_INVENTORY = frozenset({"n", "nn", "m", "h", "y", "k", "t"})
+_HOMONYM_MARKED_SUFFIX_RE = re.compile(
+    r"(?:(?:\+|\[)(?:" + "|".join(_PRONOMINAL_SUFFIX_SEGMENTS)
+    + r")|~(?:" + "|".join(sorted(ENCLITIC_INVENTORY)) + r"))=?" + _AFFIX_HOMONYM_TAG_RE.pattern
+)
 
 
 _INLINE_COMMENT_HASH_RE = re.compile(r"(?<!#)#(?!#)")
@@ -1014,8 +1015,11 @@ def analysis_has_missing_iii_aleph_case_encoding(
 
 def analysis_has_invalid_enclitic_plus(analysis: str) -> bool:
     """True when analysis uses invalid '~+x' enclitic encoding."""
-    variants = split_semicolon_field(analysis) or [analysis]
-    return any("~+" in (v or "") for v in variants)
+    if "~+" not in (analysis or ""):
+        return False
+    # Tagging conventions, Energic nun: -an for fused -nn (KTU 1.14 I:33).
+    # A bare ~+n or a second malformed clitic remains an error.
+    return any("~+" in re.sub(r"(?<=\[)~\+\(n&an$", "", v) for v in split_semicolon_field(analysis))
 
 
 def analysis_has_nominal_slash_on_pronoun(analysis: str) -> bool:
@@ -3204,7 +3208,10 @@ def lint_file(
                                 + ", ".join(missing_pos_markers),
                             )
                         )
-                    if missing_required_n_assimilation_marker(a_var, p_field):
+                    if (
+                        missing_required_n_assimilation_marker(a_var, p_field)
+                        and not analysis_has_invalid_n_assimilation_order(a_var)
+                    ):
                         issues.append(
                             Issue(
                                 "error",
@@ -3667,7 +3674,7 @@ def lint_file(
                             "Non-finite verb analysis should not retain finite preformative markers",
                         )
                     )
-            if "~+" in a_txt:
+            if analysis_has_invalid_enclitic_plus(a_txt):
                 issues.append(
                     Issue(
                         "error",
@@ -3967,7 +3974,10 @@ def lint_file(
                     continue
                 if is_unresolved_placeholder(a_txt):
                     continue
-                reconstructed = normalize_surface(reconstruct_surface_from_analysis(a_txt))
+                # A damaged reading may repeat the source's x signs. Strip only
+                # unmarked placeholders, never explicit &x or x in intact words.
+                reading = strip_unmarked_missing(a_txt) if "x" in analysis_surface.lower() else a_txt
+                reconstructed = normalize_surface(reconstruct_surface_from_analysis(reading))
                 if reconstructed != expected_norm:
                     is_whitelisted_pair = reconstruction_demotion_applies(
                         surface=surface,

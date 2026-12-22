@@ -55,7 +55,9 @@ def verbal_feature_issues(
     surface: str = "",
     dulat: str = "",
 ) -> list[str]:
-    pos = pos_field or ""
+    # Agreement belongs to the verb. A following object can have its own
+    # person, gender and number, including a complete dual paradigm.
+    pos = (pos_field or "").partition("+")[0].strip()
     if "vb" not in pos.lower():
         return []
     if _is_journey_formula_ytn_plural_notation(
@@ -91,9 +93,11 @@ def verbal_feature_issues(
         person = gender = number = ""
 
     stated = set(re.split(r"[^\w.]+", pos))
-    # -tm is masculine or stands for both genders; the POS may say which.
-    if gender == "c." and person == "2" and stated & {"m.", "f."}:
+    # CUC permits common or masculine for -tm. A feminine plural takes -tn.
+    if gender == "c." and person == "2" and "m." in stated:
         gender = ""
+    elif gender == "c." and person == "2" and "f." in stated:
+        return ["The ending -tm marks 2 m. pl. or 2 c. pl. Use -tn for 2 f. pl."]
     missing = [feature for feature in (person, gender, number) if feature and feature not in stated]
     return [_missing_message(missing)] if missing else []
 
