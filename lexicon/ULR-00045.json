@@ -16,6 +16,19 @@
       },
       "id": "ULR-00045-1",
       "pos": "pronoun"
+    },
+    {
+      "by": "Alex",
+      "decided": "reviewed",
+      "gloss": {
+        "de": "mein, mich; emphatisches -y",
+        "en": "my, me; emphatic -y",
+        "he": "שלי; ־י מדגיש",
+        "ru": "мой, меня; усилительное -y",
+        "uk": "мій, мене; підсилювальне -y"
+      },
+      "id": "ULR-00045-2",
+      "pos": "pronoun"
     }
   ],
   "sources": [
@@ -44,6 +57,20 @@
       "note": "The article is about this word in syllabic spelling.",
       "page": "132",
       "source": "huehnergard-syllabic"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|y| (1)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|y| (2)#3",
+      "source": "glos"
     }
   ]
 }
