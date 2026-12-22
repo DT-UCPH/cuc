@@ -857,7 +857,7 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "šmn/",
+          "analysis": "šmn(IV)/",
           "comments": [
             {
               "content": [
@@ -866,18 +866,41 @@
                   "text": "Tania independently reads a personal name; DULAT and Tropper instead read šmn “oil.”"
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee: 'in regard to Samunu, wherever he may be, so that I may seize him': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-iii",
+                    "page": "108"
+                  },
+                  "source": "tcs",
+                  "text": "COS III, p. 108"
+                },
+                {
+                  "kind": "text",
+                  "text": ". It goes with the reading iṯr hw, 'wherever he is'."
+                }
+              ],
+              "created": "2026-12-22T10:18:17.107953+00:00"
             }
           ],
-          "gloss": "",
+          "gloss": "Shamunu",
           "id": "bfdd85f5-e574-5b0b-9887-b36af71a314b",
           "language": "ugaritic",
           "lexemes": [
             {
-              "unresolved": "unidentified"
+              "id": "ULR-03937"
             }
           ],
           "parallels": [],
-          "pos": "PN",
+          "pos": "PN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
