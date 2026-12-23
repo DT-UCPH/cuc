@@ -93,7 +93,7 @@ def test_a_word_split_by_another_word_is_refused():
 
 
 def annotation(analyses, words, language="ugaritic", **extra):
-    return {"id": "a", "role": "primary",
+    return {"id": "a",
             "target": {"start": {"line": "KTU 1.1 II:1", "occurrence": 1, "offset": 0}},
             "words": [{"tokenId": token, "surface": surface, "signSpan": span} for token, surface, span in words],
             "alternatives": [{"id": "x", "language": language, "writingSystem": "alphabetic", "analysis": value, "dulat": {"label": "bn (I)"}, "pos": "n.", "gloss": "son",
@@ -108,13 +108,14 @@ def test_annotations_read_as_rows_with_the_sign_span(tmp_path):
         annotation(["bn(I)/", "bn(II)/"], [(10, "bn", "[b]n")]),
         annotation(["ybl[m"], [(11, "y", "y "), (12, "blm", "blm")]),
     ]}
+    document["annotations"][1]["alternatives"][0]["reading"] = "yb[l]m"
     path.write_text(json.dumps(document, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     rows = list(labelled_rows(path))
     assert [(row["id"], row["surface form"], row["sign span"], row["morphological parsing"], row["comments"])
             for _, row in rows] == [
         ("10", "bn", "[b]n", "bn(I)/", "One note."),
         ("10", "bn", "[b]n", "bn(II)/", "One note."),
-        ("11", "yblm", "y blm", "ybl[m", "One note."),
+        ("11", "yblm", "", "ybl[m", "One note."),
     ]
     printed = path.read_text(encoding="utf-8").splitlines()
     assert all(row["morphological parsing"] in printed[number - 1] for number, row in rows)
@@ -133,14 +134,12 @@ def test_the_linter_gets_no_row_for_a_word_of_another_language(tmp_path):
     mixed = annotation(["bn(III)/", "bn(IV)/"], [(13, "bn", "bn")])
     mixed["alternatives"][1]["language"] = "hurrian"
     document = {"annotations": [annotation(["bn(I)/"], [(10, "bn", "bn")]), other, numeral,
-                                # An extra annotation on the Hurrian word is judged by its own language.
-                                annotation(["bn(II)/"], [(11, "bn", "bn")], role="secondary"),
                                 # Each analysis of a word is judged by the language it reads the word in.
                                 mixed]}
     annotations.write_text(json.dumps(document, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     everything, checked = table_lines(annotations), table_lines(annotations, ugaritic_only=True)
     assert len(everything) == len(checked)
-    assert [line.split("\t")[3] for line in checked if line[:1].isdigit()] == ["bn(I)/", "16", "bn(II)/", "bn(III)/"]
+    assert [line.split("\t")[3] for line in checked if line[:1].isdigit()] == ["bn(I)/", "16", "bn(III)/"]
 
 
 def test_tablet_files_takes_files_and_directories(tmp_path):

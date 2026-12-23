@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "CUC tablet annotations, version 3",
+  "title": "CUC tablet annotations, version 4",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -11,7 +11,7 @@
   ],
   "properties": {
     "schemaVersion": {
-      "const": 3
+      "const": 4
     },
     "tablet": {
       "type": "string",
@@ -279,9 +279,6 @@
         "id",
         "language",
         "writingSystem",
-        "analysis",
-        "pos",
-        "gloss",
         "comments",
         "parallels"
       ],
@@ -344,7 +341,44 @@
             "$ref": "#/$defs/field",
             "minLength": 1
           }
+        },
+        "reading": {
+          "description": "What the analysis reads here, as an edition prints it: words divided by one space, restored letters in [ ], added ones in < >. Without it the analysis reads the TF word as it is.",
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "parts": {
+          "description": "One analysis for each word of the reading, in order. An analysis of one word has these fields itself.",
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/part"
+          }
         }
+      },
+      "if": {
+        "required": [
+          "parts"
+        ]
+      },
+      "then": {
+        "required": [
+          "reading"
+        ],
+        "properties": {
+          "analysis": false,
+          "pos": false,
+          "gloss": false,
+          "lexemes": false
+        }
+      },
+      "else": {
+        "required": [
+          "analysis",
+          "pos",
+          "gloss"
+        ]
       }
     },
     "annotation": {
@@ -352,51 +386,13 @@
       "additionalProperties": false,
       "required": [
         "id",
-        "role",
         "target",
+        "words",
         "alternatives"
       ],
-      "anyOf": [
-        {
-          "required": [
-            "words"
-          ]
-        },
-        {
-          "required": [
-            "editedSurface"
-          ]
-        }
-      ],
-      "if": {
-        "required": [
-          "reconstruction"
-        ]
-      },
-      "then": {
-        "required": [
-          "words"
-        ],
-        "properties": {
-          "words": {
-            "minItems": 2
-          }
-        },
-        "not": {
-          "required": [
-            "editedSurface"
-          ]
-        }
-      },
       "properties": {
         "id": {
           "$ref": "#/$defs/id"
-        },
-        "role": {
-          "enum": [
-            "primary",
-            "secondary"
-          ]
         },
         "target": {
           "$ref": "#/$defs/target"
@@ -406,13 +402,8 @@
           "minItems": 1,
           "items": {
             "$ref": "#/$defs/word"
-          }
-        },
-        "editedSurface": {
-          "$ref": "#/$defs/field"
-        },
-        "reconstruction": {
-          "const": "legacy-combined-surface"
+          },
+          "description": "The TF words of the place: one, or several that an analysis reads together or divides differently."
         },
         "alternatives": {
           "type": "array",
@@ -438,7 +429,8 @@
             }
           }
         }
-      }
+      },
+      "description": "One place in the text, with everything it can be read as. Places do not overlap."
     },
     "references": {
       "description": "What a reviewer named in a dictionary and the lexicon does not say: an entry chosen by hand, or a label that leads to no lexeme.",
@@ -506,6 +498,35 @@
           }
         }
       ]
+    },
+    "part": {
+      "description": "The analysis of one word of a reading that has several.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "analysis",
+        "pos",
+        "gloss"
+      ],
+      "properties": {
+        "analysis": {
+          "$ref": "#/$defs/value"
+        },
+        "lexemes": {
+          "description": "One item for each lexeme of the corpus lexicon that the analysis names, in order. Without this field nobody has looked yet.",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/lexeme"
+          }
+        },
+        "pos": {
+          "$ref": "#/$defs/value"
+        },
+        "gloss": {
+          "$ref": "#/$defs/value"
+        }
+      }
     }
   }
 }

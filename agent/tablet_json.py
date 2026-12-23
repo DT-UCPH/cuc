@@ -17,7 +17,7 @@ from pathlib import Path
 import re
 
 from annotations.lexemes import Lexicon, filled
-from annotations.linguistics import HEADER as ANNOTATION_HEADER, annotation_fields, row_text
+from annotations.linguistics import HEADER as ANNOTATION_HEADER, row_text, word_rows
 from numeric_tokens import is_numeric_surface
 
 TABLE_HEADER = "id\tsurface form\tmorphological parsing\tDULAT\tPOS\tgloss\tcomments"
@@ -148,11 +148,9 @@ def _document_rows(document: dict) -> Iterator[tuple[str, bool]]:
     if "annotations" in document:
         for annotation in document["annotations"]:
             yield "# " + annotation["target"]["start"]["line"], True
-            words = annotation.get("words") or [{"tokenId": ""}]
-            for alternative in annotation["alternatives"]:
-                fields = annotation_fields(annotation, alternative)
-                yield (row_text([str(words[0]["tokenId"]), *fields]),
-                       is_checked(alternative.get("language", "ugaritic"), fields[0]))
+            for alternative, _, fields in word_rows(annotation):
+                yield (row_text([str(annotation["words"][0]["tokenId"]), *fields]) if fields else "",
+                       fields is not None and is_checked(alternative.get("language", "ugaritic"), fields[0]))
     else:
         for line in document["lines"]:
             yield "# " + line["line"], True

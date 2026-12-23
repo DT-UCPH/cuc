@@ -21,8 +21,8 @@ class MorphologyLoaderTest(unittest.TestCase):
     def test_each_word_of_a_joined_annotation_has_its_analyses(self) -> None:
         document = {"annotations": [{
             "target": {"start": {"line": "KTU 1.1 II:19"}},
-            "words": [{"tokenId": 10, "surface": "ˤp"}, {"tokenId": 11, "surface": "rm"}],
-            "alternatives": [{"analysis": "ʿprm/"}, {"analysis": "ˤpr/m"}],
+            "words": [{"tokenId": 10, "surface": "ˤp", "signSpan": "ʿp"}, {"tokenId": 11, "surface": "rm", "signSpan": "[rm  ] "}],
+            "alternatives": [{"analysis": "ʿprm/", "reading": "ˤp[rm]"}, {"analysis": "ˤpr/m", "reading": "ˤp[rm]"}],
         }]}
         with tempfile.TemporaryDirectory() as tmp_dir:
             path = Path(tmp_dir) / "KTU 1.1.json"

@@ -5,13 +5,14 @@ from __future__ import annotations
 from collections import defaultdict
 from dataclasses import dataclass
 import re
-from uuid import NAMESPACE_URL, UUID, uuid5
+from uuid import UUID, uuid5
 
 from ..reviewed_schema import reviewed_record_error
 from .upgrade import LANGUAGE_SENTENCE
 from .comments import make_comments
 from .lexemes import default_lexicon, dulat_label, filled, recorded_references
-from .source import TabletSource, normalized_surface, reviewed_surface
+from .places import with_places
+from .source import TabletSource, normalized_surface, place_id, reviewed_surface
 from .validation import annotation_metadata, strict_json
 
 
@@ -130,9 +131,7 @@ def alternatives(annotation_id: UUID, records: list[dict]) -> list[dict]:
 
 
 def legacy_id(source: TabletSource, token_ids: list[int]) -> UUID:
-    tokens = "/".join(map(str, token_ids))
-    prefix = "https://github.com/DT-UCPH/cuc/legacy-review"
-    return uuid5(NAMESPACE_URL, f"{prefix}/{source.corpus['tfVersion']}/{source.tablet}/{tokens}")
+    return UUID(place_id(source.tablet, source.corpus["tfVersion"], token_ids))
 
 
 def token_record(rows: list[LegacyRow]) -> LegacyRow:
@@ -199,7 +198,7 @@ def legacy_range(source: TabletSource, record: dict) -> dict:
 
 def import_tablet(text: str, source: TabletSource) -> tuple[dict, list[dict]]:
     document = {
-        "schemaVersion": 3, "tablet": source.tablet, "corpus": source.corpus, "annotations": [],
+        "schemaVersion": 4, "tablet": source.tablet, "corpus": source.corpus, "annotations": [],
     }
     records: dict[int, list[LegacyRow]] = defaultdict(list)
     problems = []
@@ -295,4 +294,5 @@ def import_tablet(text: str, source: TabletSource) -> tuple[dict, list[dict]]:
         for item in sorted(document["annotations"], key=source.sort_key)
     ]
     problems.sort(key=lambda entry: entry["line"])
-    return document, problems
+    # The rows above are read as they were written: words, and ranges beside them.
+    return with_places(document, source), problems

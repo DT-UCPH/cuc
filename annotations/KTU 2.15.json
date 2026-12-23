@@ -28,7 +28,6 @@
         }
       ],
       "id": "99c1be9b-5957-5a93-874e-2a97db7222e4",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 1",
@@ -80,7 +79,6 @@
         }
       ],
       "id": "01b11780-5a5c-5b00-a279-5ce62c815c08",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 2",
@@ -132,7 +130,6 @@
         }
       ],
       "id": "a0bc62f7-5d59-5480-83f7-5cc3309a509b",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 2",
@@ -184,7 +181,6 @@
         }
       ],
       "id": "bb4ccc5e-c2fd-56eb-87cc-097c3dbee711",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 3",
@@ -245,7 +241,6 @@
         }
       ],
       "id": "e815a934-0757-5d89-af44-7277ed1a36be",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 3",
@@ -297,7 +292,6 @@
         }
       ],
       "id": "8c4ff983-55e5-54c3-b0af-ea9aa1624623",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 3",
@@ -349,7 +343,6 @@
         }
       ],
       "id": "178a1e5f-ebdd-54aa-b582-f3b7561a990f",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 3",
@@ -401,7 +394,6 @@
         }
       ],
       "id": "1a271e42-bda4-58f7-9162-10f1596b102f",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 4",
@@ -486,7 +478,6 @@
         }
       ],
       "id": "800b7031-3975-5561-939d-1c8c3385cdff",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 4",
@@ -562,7 +553,6 @@
         }
       ],
       "id": "c63e2098-fb9d-5f88-9b96-a1727989fd6b",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 5",
@@ -640,7 +630,6 @@
         }
       ],
       "id": "661fe839-1782-5d4f-a2e6-b99f629fa142",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 5",
@@ -701,7 +690,6 @@
         }
       ],
       "id": "f17ec439-e5d1-5f1b-b0da-2402ce80303b",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 5",
@@ -753,7 +741,6 @@
         }
       ],
       "id": "0cda0cf3-e1be-5932-831c-32b86fd56caf",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 5",
@@ -805,7 +792,6 @@
         }
       ],
       "id": "be3abb51-84e0-56db-9abb-7c9aa63cf2d1",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 6",
@@ -928,7 +914,6 @@
         }
       ],
       "id": "fc534d90-a9e2-5182-8288-7a25bb94b238",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 6",
@@ -955,7 +940,6 @@
     {
       "alternatives": [
         {
-          "analysis": "(a&iṯr(III)",
           "comments": [
             {
               "content": [
@@ -964,48 +948,54 @@
                   "text": "Tropper §§21.342.1b, 83.221 alternative lexical resegmentation: iṯr hw, “wherever he is”; Tania's initial independent review supports this reading."
                 }
               ]
+            },
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Second word of Tropper's alternative iṯr hw, “wherever he is”; this is a genuine lexical resegmentation, not part of the merged DULAT reading."
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Earlier review of hw as hw(I): written with vowel letter"
+                }
+              ],
+              "internal": true
             }
           ],
-          "gloss": "where",
           "id": "232ad335-c8bd-5b4e-a937-c0c7be23742d",
           "language": "ugaritic",
-          "lexemes": [
+          "parallels": [],
+          "parts": [
             {
-              "id": "ULR-00996"
+              "analysis": "(a&iṯr(III)",
+              "gloss": "where",
+              "lexemes": [
+                {
+                  "id": "ULR-00996"
+                }
+              ],
+              "pos": "interr. adv."
+            },
+            {
+              "analysis": "hw",
+              "gloss": "he",
+              "lexemes": [
+                {
+                  "id": "ULR-01491",
+                  "sense": "ULR-01491-1"
+                }
+              ],
+              "pos": "pers. pn."
             }
           ],
-          "parallels": [],
-          "pos": "interr. adv.",
+          "reading": "iṯr hw",
           "writingSystem": "alphabetic"
-        }
-      ],
-      "id": "c647aaf0-1c3a-5322-9be4-77f4075980cd",
-      "role": "primary",
-      "target": {
-        "end": {
-          "line": "KTU 2.15 6",
-          "occurrence": 1,
-          "offset": 15
         },
-        "exact": "iṯr ",
-        "prefix": "y šṣa idn ly\nl šm[[i]]n ",
-        "start": {
-          "line": "KTU 2.15 6",
-          "occurrence": 1,
-          "offset": 11
-        },
-        "suffix": "hw \np iḫdn gnryn\nim mlky"
-      },
-      "words": [
-        {
-          "signSpan": "iṯr ",
-          "surface": "iṯr",
-          "tokenId": 214464
-        }
-      ]
-    },
-    {
-      "alternatives": [
         {
           "analysis": "!!(ʔ&iṯr[+h&w",
           "comments": [
@@ -1028,12 +1018,11 @@
           ],
           "parallels": [],
           "pos": "vb G impv. m. sg. + 3 m. sg. suff.",
+          "reading": "iṯrhw",
           "writingSystem": "alphabetic"
         }
       ],
-      "id": "b7a99e85-a795-57db-a758-7e9c7cbc6258",
-      "reconstruction": "legacy-combined-surface",
-      "role": "secondary",
+      "id": "0efdcebc-12b3-5f8d-b630-3b42c7e690c7",
       "target": {
         "end": {
           "line": "KTU 2.15 6",
@@ -1055,68 +1044,6 @@
           "surface": "iṯr",
           "tokenId": 214464
         },
-        {
-          "signSpan": "hw ",
-          "surface": "hw",
-          "tokenId": 214465
-        }
-      ]
-    },
-    {
-      "alternatives": [
-        {
-          "analysis": "hw",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Second word of Tropper's alternative iṯr hw, “wherever he is”; this is a genuine lexical resegmentation, not part of the merged DULAT reading."
-                }
-              ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Earlier review of hw as hw(I): written with vowel letter"
-                }
-              ],
-              "internal": true
-            }
-          ],
-          "gloss": "he",
-          "id": "1de878d5-ffe1-56b8-a9cd-132cc04ef9f1",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-01491",
-              "sense": "ULR-01491-1"
-            }
-          ],
-          "parallels": [],
-          "pos": "pers. pn.",
-          "writingSystem": "alphabetic"
-        }
-      ],
-      "id": "998359dd-baa1-5275-a7d0-4ee3a357c81e",
-      "role": "primary",
-      "target": {
-        "end": {
-          "line": "KTU 2.15 6",
-          "occurrence": 1,
-          "offset": 18
-        },
-        "exact": "hw ",
-        "prefix": "a idn ly\nl šm[[i]]n iṯr ",
-        "start": {
-          "line": "KTU 2.15 6",
-          "occurrence": 1,
-          "offset": 15
-        },
-        "suffix": "\np iḫdn gnryn\nim mlkytn "
-      },
-      "words": [
         {
           "signSpan": "hw ",
           "surface": "hw",
@@ -1152,7 +1079,6 @@
         }
       ],
       "id": "bb5d0eef-b8a3-5832-a17b-41713bfb3ed7",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 7",
@@ -1229,7 +1155,6 @@
         }
       ],
       "id": "d43a7b9c-49bb-5dae-9238-dad94b691f32",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 7",
@@ -1281,7 +1206,6 @@
         }
       ],
       "id": "268ba418-a9a5-5004-bfda-ecc583e76de3",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 7",
@@ -1333,7 +1257,6 @@
         }
       ],
       "id": "6d517249-8348-5f0f-8576-482b7638ab36",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 8",
@@ -1385,7 +1308,6 @@
         }
       ],
       "id": "b9dceff3-ed11-5998-aad4-fdf97dd8ed96",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 8",
@@ -1462,7 +1384,6 @@
         }
       ],
       "id": "a8432efe-a884-5337-af58-73466a503196",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 8",
@@ -1538,7 +1459,6 @@
         }
       ],
       "id": "ee9144ff-f4fd-587e-bc34-86f2dde1349a",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 9",
@@ -1590,7 +1510,6 @@
         }
       ],
       "id": "fa63b4d0-0591-58ba-bd20-195cdd63771e",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 10",
@@ -1667,7 +1586,6 @@
         }
       ],
       "id": "9a5bc48c-9868-570c-b1cc-ebfb5564a5ed",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.15 10",
@@ -1697,6 +1615,6 @@
     "tfVersion": "0.4.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "tablet": "KTU 2.15"
 }

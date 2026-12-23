@@ -20,7 +20,6 @@
         }
       ],
       "id": "27421607-6704-536c-9aff-22c60623ea91",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 1",
@@ -63,7 +62,6 @@
         }
       ],
       "id": "1c27fd6d-e7fb-5934-a187-737f116e4b19",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 1",
@@ -106,7 +104,6 @@
         }
       ],
       "id": "35e46cac-5268-50c0-8d02-5e37ae5a26f5",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 2",
@@ -149,7 +146,6 @@
         }
       ],
       "id": "dac54ebc-7004-5d0e-b1eb-162d6e1ba715",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 2",
@@ -202,7 +198,6 @@
         }
       ],
       "id": "5dd5c13d-f3a9-5909-a776-2ef7d5de8331",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 3",
@@ -229,7 +224,6 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!šlm[ l(I)+k",
           "comments": [
             {
               "content": [
@@ -240,24 +234,36 @@
               ]
             }
           ],
-          "gloss": "to be well | to",
           "id": "5146afd2-75b6-595d-9168-40be7d09a1b6",
           "language": "ugaritic",
-          "lexemes": [
+          "parallels": [],
+          "parts": [
             {
-              "id": "ULR-00391"
+              "analysis": "!y!šlm[",
+              "gloss": "to be well",
+              "lexemes": [
+                {
+                  "id": "ULR-00391"
+                }
+              ],
+              "pos": "vb G prefc. 3 m. sg. (juss.)"
             },
             {
-              "id": "ULR-01983"
+              "analysis": "l(I)+k",
+              "gloss": "to",
+              "lexemes": [
+                {
+                  "id": "ULR-01983"
+                }
+              ],
+              "pos": "prep. + 2 m. sg. suff."
             }
           ],
-          "parallels": [],
-          "pos": "vb G prefc. 3 m. sg. (juss.) | prep. + 2 m. sg. suff.",
+          "reading": "yšlm lk",
           "writingSystem": "alphabetic"
         }
       ],
       "id": "d040a326-ba88-5fc3-aff7-af344d24129c",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 4",
@@ -300,7 +306,6 @@
         }
       ],
       "id": "455cfa48-8b9e-5961-88c8-3e7b6d67f37b",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 5",
@@ -352,7 +357,6 @@
         }
       ],
       "id": "0bf1586c-b831-5a1d-8da5-f6b79e65eb80",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 5",
@@ -395,7 +399,6 @@
         }
       ],
       "id": "00eae7df-a556-5f0c-8f2f-570677aa9a6c",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 6",
@@ -438,7 +441,6 @@
         }
       ],
       "id": "410ca18f-f372-5a69-802b-25fe6189f2cc",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 6",
@@ -481,7 +483,6 @@
         }
       ],
       "id": "05cc7f25-fd3b-58a9-a359-f686c1848d35",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 6",
@@ -525,7 +526,6 @@
         }
       ],
       "id": "911f7ac6-dc4c-52fd-8db5-32465f5599e5",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 7",
@@ -577,7 +577,6 @@
         }
       ],
       "id": "a9b325dc-6a47-5ecd-8ec8-2162e4e19823",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 7",
@@ -629,7 +628,6 @@
         }
       ],
       "id": "9a2b1b06-a966-56b2-ad43-6906e8e4388d",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 8",
@@ -672,7 +670,6 @@
         }
       ],
       "id": "76bff8c6-d686-5a2e-ada2-0bd915725093",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 8",
@@ -725,7 +722,6 @@
         }
       ],
       "id": "5beda54d-6787-5319-a8bf-b9bb99d62105",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 9",
@@ -785,7 +781,6 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "in m(nm",
           "comments": [
             {
               "content": [
@@ -796,24 +791,36 @@
               ]
             }
           ],
-          "gloss": "there is/are not | any(thing)",
           "id": "e2fad722-df89-561c-8f49-f562b812c871",
           "language": "ugaritic",
-          "lexemes": [
+          "parallels": [],
+          "parts": [
             {
-              "id": "ULR-01626"
+              "analysis": "in",
+              "gloss": "there is/are not",
+              "lexemes": [
+                {
+                  "id": "ULR-01626"
+                }
+              ],
+              "pos": "n. m. sg. abs. nom."
             },
             {
-              "id": "ULR-02217"
+              "analysis": "m(nm",
+              "gloss": "any(thing)",
+              "lexemes": [
+                {
+                  "id": "ULR-02217"
+                }
+              ],
+              "pos": "indef. pn."
             }
           ],
-          "parallels": [],
-          "pos": "n. m. sg. abs. nom. | indef. pn.",
+          "reading": "in mm",
           "writingSystem": "alphabetic"
         }
       ],
       "id": "7db34538-6d3a-589e-89be-89e6e0669098",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 9",
@@ -889,7 +896,6 @@
         }
       ],
       "id": "2923d236-e981-5190-bf67-f8971e3a1274",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 10",
@@ -932,7 +938,6 @@
         }
       ],
       "id": "a3ee8a6d-47a2-5c9d-8b9f-a1ed235f9b76",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 10",
@@ -984,7 +989,6 @@
         }
       ],
       "id": "d2afee44-86c0-5166-be9d-7308d15e9d6f",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 10",
@@ -1027,7 +1031,6 @@
         }
       ],
       "id": "5ca70136-90bf-5f6e-8aa7-898a94d80987",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 11",
@@ -1070,7 +1073,6 @@
         }
       ],
       "id": "266e2b5f-d67f-56ba-93b3-073d516aa3bd",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 11",
@@ -1123,7 +1125,6 @@
         }
       ],
       "id": "df9dd9ea-dc72-5b17-9149-f54c7bf1f510",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 11",
@@ -1214,7 +1215,6 @@
         }
       ],
       "id": "aaa7fbc8-68e9-5b0e-a0c7-690b22dda235",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 12",
@@ -1290,7 +1290,6 @@
         }
       ],
       "id": "1ccce89f-a612-52c6-a369-4384df81d2d2",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 12",
@@ -1317,7 +1316,6 @@
     {
       "alternatives": [
         {
-          "analysis": "k(I) mt(II)/~m",
           "comments": [
             {
               "content": [
@@ -1337,23 +1335,35 @@
               "internal": true
             }
           ],
-          "gloss": "like | death",
           "id": "2c39b83e-4117-5e25-8e42-40b6420bcbe5",
           "language": "ugaritic",
-          "lexemes": [
+          "parallels": [],
+          "parts": [
             {
-              "id": "ULR-01732"
+              "analysis": "k(I)",
+              "gloss": "like",
+              "lexemes": [
+                {
+                  "id": "ULR-01732"
+                }
+              ],
+              "pos": "prep."
             },
             {
-              "id": "ULR-02312"
+              "analysis": "mt(II)/~m",
+              "gloss": "death",
+              "lexemes": [
+                {
+                  "id": "ULR-02312"
+                }
+              ],
+              "pos": "n. m. sg. abs. gen. + encl. -m"
             }
           ],
-          "parallels": [],
-          "pos": "prep. | n. m. sg. abs. gen. + encl. -m",
+          "reading": "k mtm",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "k(II) mt(II)/~m",
           "comments": [
             {
               "content": [
@@ -1364,23 +1374,35 @@
               ]
             }
           ],
-          "gloss": "yes | death",
           "id": "58fe7d1e-0b00-5aec-86e0-965048e04705",
           "language": "ugaritic",
-          "lexemes": [
+          "parallels": [],
+          "parts": [
             {
-              "id": "ULR-01733"
+              "analysis": "k(II)",
+              "gloss": "yes",
+              "lexemes": [
+                {
+                  "id": "ULR-01733"
+                }
+              ],
+              "pos": "emph. functor"
             },
             {
-              "id": "ULR-02312"
+              "analysis": "mt(II)/~m",
+              "gloss": "death",
+              "lexemes": [
+                {
+                  "id": "ULR-02312"
+                }
+              ],
+              "pos": "n. m. sg. abs. nom. + encl. -m"
             }
           ],
-          "parallels": [],
-          "pos": "emph. functor | n. m. sg. abs. nom. + encl. -m",
+          "reading": "k mtm",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "k(I) mt(III)/m",
           "comments": [
             {
               "content": [
@@ -1391,19 +1413,32 @@
               ]
             }
           ],
-          "gloss": "like | hero",
           "id": "878ae78c-0194-5f70-9c9b-23e87e8193b4",
           "language": "ugaritic",
-          "lexemes": [
+          "parallels": [],
+          "parts": [
             {
-              "id": "ULR-01732"
+              "analysis": "k(I)",
+              "gloss": "like",
+              "lexemes": [
+                {
+                  "id": "ULR-01732"
+                }
+              ],
+              "pos": "prep."
             },
             {
-              "id": "ULR-02313"
+              "analysis": "mt(III)/m",
+              "gloss": "hero",
+              "lexemes": [
+                {
+                  "id": "ULR-02313"
+                }
+              ],
+              "pos": "n. m. du. cstr. gen."
             }
           ],
-          "parallels": [],
-          "pos": "prep. | n. m. du. cstr. gen.",
+          "reading": "k mtm",
           "writingSystem": "alphabetic"
         },
         {
@@ -1432,7 +1467,6 @@
         }
       ],
       "id": "afcf532e-80ca-56db-87b4-e25833763b19",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 12",
@@ -1484,7 +1518,6 @@
         }
       ],
       "id": "56fb91b9-9111-5994-aad7-66e299d297e0",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 13",
@@ -1536,7 +1569,6 @@
         }
       ],
       "id": "1a46410a-f67a-5e2b-893f-ab3b70b11927",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 13",
@@ -1589,7 +1621,6 @@
         }
       ],
       "id": "44823178-0437-55ed-aca6-bf6269aa22a1",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 14",
@@ -1641,7 +1672,6 @@
         }
       ],
       "id": "3893a19e-d2e9-54df-8476-974ca4833774",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 14",
@@ -1684,7 +1714,6 @@
         }
       ],
       "id": "64513ab0-ff0a-5386-ac74-517b1d852c7a",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 15",
@@ -1727,7 +1756,6 @@
         }
       ],
       "id": "43660728-435e-51e3-a667-af51d0ffc04d",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 16",
@@ -1770,7 +1798,6 @@
         }
       ],
       "id": "e2e2190a-aefe-5b40-870a-44c68f68a348",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 16",
@@ -1814,7 +1841,6 @@
         }
       ],
       "id": "bd9587df-6fac-52a9-b052-aa4469436a62",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 17",
@@ -1857,7 +1883,6 @@
         }
       ],
       "id": "ea35d430-71ba-57db-b3c6-4ee84dedb898",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 17",
@@ -1910,7 +1935,6 @@
         }
       ],
       "id": "2bab9349-5101-5354-adb9-b34db4315b94",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 17",
@@ -1971,7 +1995,6 @@
         }
       ],
       "id": "24796eb1-0f0e-5c0f-8a56-f6ca0c4c6386",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 18",
@@ -2014,7 +2037,6 @@
         }
       ],
       "id": "bd2ab385-e32f-5d92-b600-c19c144d57c7",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 18",
@@ -2066,7 +2088,6 @@
         }
       ],
       "id": "2d8ba85a-233c-5a54-83b5-ea4fd626af4a",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 18",
@@ -2109,7 +2130,6 @@
         }
       ],
       "id": "d550fdbb-6c78-50ef-ad5b-bcc9a3ca719b",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 19",
@@ -2161,7 +2181,6 @@
         }
       ],
       "id": "be34857f-3f7b-5811-88c0-66d49e0c5ab0",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 19",
@@ -2204,7 +2223,6 @@
         }
       ],
       "id": "d726039c-f6f2-58aa-b5ff-491d1fdf23b1",
-      "role": "primary",
       "target": {
         "end": {
           "line": "KTU 2.10 19",
@@ -2234,6 +2252,6 @@
     "tfVersion": "0.4.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "tablet": "KTU 2.10"
 }
