@@ -432,14 +432,15 @@ def test_source_export_reads_word_languages(tmp_path):
 
 def test_source_export_reads_the_toolkit_word_language_manifest(tmp_path):
     from agent.annotations.source import SourceExport
-    (tmp_path / "KTU 1.1.tsv").write_text(RAW, encoding="utf-8")
+    # The manifest hashes the file's bytes, so Windows must not write CRLF here.
+    (tmp_path / "KTU 1.1.tsv").write_text(RAW, encoding="utf-8", newline="\n")
     (tmp_path / "word_languages.json").write_text(json.dumps({
         "KTU 1.1.tsv": {"sha256": hashlib.sha256(RAW.encode("utf-8")).hexdigest(), "skipped": {"10": "Hurrian", "11": None}},
     }), encoding="utf-8")
     source = SourceExport(tmp_path, "0.4.0").tablet("KTU 1.1")
     assert [source.word_metadata(token)["language"] for token in (10, 11, 12)] == ["hurrian", "unassigned", "ugaritic"]
     # A file exported again without its manifest would get the languages of other words.
-    (tmp_path / "KTU 1.1.tsv").write_text(RAW + "13\tx\tx\tx\n", encoding="utf-8")
+    (tmp_path / "KTU 1.1.tsv").write_text(RAW + "13\tx\tx\tx\n", encoding="utf-8", newline="\n")
     with pytest.raises(ValueError, match="does not describe KTU 1.1.tsv"):
         SourceExport(tmp_path, "0.4.0")
 
