@@ -3,6 +3,7 @@
 from copy import deepcopy
 import hashlib
 import json
+from pathlib import Path
 import subprocess
 import sys
 
@@ -154,6 +155,13 @@ def test_blank_dulat_is_valid_but_morphology_is_still_checked():
     alternative["analysis"] = "d/"
     assert any(issue["severity"] == "error" and issue["field"] == "analysis"
                and "reconstruct" in issue["message"] for issue in lint_morphology(document))
+
+
+def test_a_feature_that_pos_leaves_out_is_reported_at_pos():
+    source = TabletSource(TABLET, "0.3.0", RAW)
+    document, _ = import_tablet("# KTU 1.1 II:14\n12\tb\tb\tb/\t\tprep.\tin\t", source)
+    document["annotations"][0]["alternatives"][0].update(analysis="b[t", pos="vb G suffc. 1 c.")
+    assert [issue["field"] for issue in lint_morphology(document) if "POS does not say so" in issue["message"]] == ["pos"]
 
 
 def test_ugaritic_rules_apply_only_to_analyses_that_read_a_word_as_ugaritic():
@@ -546,3 +554,34 @@ def test_the_parsers_language_sentence_is_not_imported_from_an_old_table():
     document, issues = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "?", "No Ugaritic analysis (Hurrian). See Richter."), source)
     assert not issues
     assert [[part["text"] for part in comment["content"]] for comment in document["annotations"][0]["alternatives"][0]["comments"]] == [["See Richter."]]
+
+
+def test_schema_errors_of_each_annotation_are_the_errors_of_the_whole_document():
+    from agent.annotations.validation import schema_errors, validator
+    path = next(Path(__file__).resolve().parents[1].glob("annotations/KTU 1.1.json"))
+    document = strict_json(path.read_text(encoding="utf-8"))
+    assert schema_errors(document) == []
+    document["annotations"][1]["role"] = "main"
+    del document["annotations"][2]["alternatives"][0]["analysis"]
+    document["annotations"][3] = "word"
+    document["tablet"] = "1.1"
+    expected = [{"path": "/" + "/".join(map(str, error.absolute_path)), "message": error.message}
+                for error in validator().iter_errors(document)]
+
+    def ordered(errors):
+        return sorted(errors, key=lambda error: (error["path"], error["message"]))
+    assert len(expected) == 5
+    assert ordered(schema_errors(document)) == ordered(expected)
+
+
+def test_a_table_is_linted_again_only_after_a_change():
+    from agent.annotations.linguistics import table_issues
+    path = next(Path(__file__).resolve().parents[1].glob("annotations/KTU 1.1.json"))
+    document = strict_json(path.read_text(encoding="utf-8"))
+    first = lint_morphology(document)
+    checked = table_issues.cache_info().misses
+    assert lint_morphology(deepcopy(document)) == first
+    assert table_issues.cache_info().misses == checked
+    changed = next(row for item in document["annotations"] for row in item["alternatives"] if row["analysis"].endswith("["))
+    changed["pos"] = "vb G suffc. 2 f. pl."
+    assert any(issue.get("alternative") == changed["id"] for issue in lint_morphology(document))

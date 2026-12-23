@@ -1,0 +1,3974 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comments": [],
+          "gloss": "in",
+          "id": "ebd0161e-be3b-5738-96fe-cc62caec63dd",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009",
+              "references": {
+                "glos": {
+                  "key": "1:|b|#2",
+                  "label": "|b| → b704",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "af19a644-ccee-58f3-94af-2cc820f8a968",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 1",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "b ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 1.132 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "tšʿ ʿšrh\ntrbd . ʿrš [.]p"
+      },
+      "words": [
+        {
+          "signSpan": "b ",
+          "surface": "b",
+          "tokenId": 211803
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "tšˤ/",
+          "comments": [],
+          "gloss": "2) compound numbers a) nineteen",
+          "id": "905e75fb-0d17-5381-bcd9-5409286d94d1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "references": {
+                "dulat": {
+                  "key": "4381",
+                  "label": "tšʕ",
+                  "locator": "3rd ed. · p.868"
+                },
+                "glos": {
+                  "key": "2:|t-s1-ʕ|#2",
+                  "label": "|t-s¹-ʕ| → ts¹ʕ",
+                  "locator": "vol. 2"
+                }
+              },
+              "unresolved": "ambiguous"
+            }
+          ],
+          "parallels": [],
+          "pos": "num.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "cc49eea6-94bf-5caf-9e7e-82d21c659ea2",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "tšʿ ",
+        "prefix": "b ",
+        "start": {
+          "line": "KTU 1.132 1",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "ʿšrh\ntrbd . ʿrš [.]pd\nry"
+      },
+      "words": [
+        {
+          "signSpan": "tšʿ ",
+          "surface": "tšˤ",
+          "tokenId": 211804
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤšr(I)+h",
+          "comments": [],
+          "gloss": "ten",
+          "id": "961f29dd-0c0f-50c2-bda9-416e66ba374d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04265",
+              "references": {
+                "glos": {
+                  "key": "1:|ʕ-s2-r| (2)#2",
+                  "label": "|ʕ-s²-r| (2) → ʕs¹r (B)",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "num. cstr.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ˤšr[:d:pass+h",
+          "comments": [],
+          "gloss": "to invite",
+          "id": "b26ec7e3-b2ef-5b2c-858f-552633475332",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00492",
+              "references": {
+                "glos": {
+                  "key": "1:|ʕ-s2-r| (1)#2",
+                  "label": "|ʕ-s²-r| (1) → |ʕ-s¹-r|",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D suffc.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ˤšr[:d:pass+h",
+          "comments": [],
+          "gloss": "a banquet to be given, held",
+          "id": "b04209f7-0db2-5e01-8ccd-fe9459a89362",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00492",
+              "references": {
+                "glos": {
+                  "key": "1:|ʕ-s2-r| (1)#2",
+                  "label": "|ʕ-s²-r| (1) → |ʕ-s¹-r|",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Dpass suffc.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ˤšr(I)/+h",
+          "comments": [],
+          "gloss": "banquet",
+          "id": "4ba98fb4-3a7c-5f62-b896-bf76ba70441b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04267"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "9bf3e82f-a4c5-501e-a9c4-159af603fc9f",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 1",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "ʿšrh",
+        "prefix": "b tšʿ ",
+        "start": {
+          "line": "KTU 1.132 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\ntrbd . ʿrš [.]pd\nry . b"
+      },
+      "words": [
+        {
+          "signSpan": "ʿšrh",
+          "surface": "ˤšrh",
+          "tokenId": 211805
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t!rbd[",
+          "comments": [],
+          "gloss": "to (be) prepare(d), get (a bed) ready",
+          "id": "93aebc36-6394-5552-aaeb-0e22b852969c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00281",
+              "references": {
+                "glos": {
+                  "key": "2:|r-b-d|#1",
+                  "label": "|r-b-d| → |r-b-d|",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. 3 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t=!rbd[",
+          "comments": [],
+          "gloss": "to (be) prepare(d), get (a bed) ready",
+          "id": "6bfd2038-d1a9-5e37-a57d-00b47ea4b231",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00281",
+              "references": {
+                "glos": {
+                  "key": "2:|r-b-d|#1",
+                  "label": "|r-b-d| → |r-b-d|",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. 2 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t==!rbd[",
+          "comments": [],
+          "gloss": "to (be) prepare(d), get (a bed) ready",
+          "id": "d620ae65-59fd-5c19-8a0b-691a84a12e16",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00281",
+              "references": {
+                "glos": {
+                  "key": "2:|r-b-d|#1",
+                  "label": "|r-b-d| → |r-b-d|",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. 2 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!rbd[",
+          "comments": [],
+          "gloss": "to (be) prepare(d), get (a bed) ready",
+          "id": "0de76354-ad05-5799-8a8d-59df5f35b89b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00281",
+              "references": {
+                "glos": {
+                  "key": "2:|r-b-d|#1",
+                  "label": "|r-b-d| → |r-b-d|",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. 3 m. du.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!rbd[:w",
+          "comments": [],
+          "gloss": "to (be) prepare(d), get (a bed) ready",
+          "id": "18c70751-056d-5882-8e37-34f7ff49b9fa",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00281",
+              "references": {
+                "glos": {
+                  "key": "2:|r-b-d|#1",
+                  "label": "|r-b-d| → |r-b-d|",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. 3 m. pl.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t===!rbd[",
+          "comments": [],
+          "gloss": "to (be) prepare(d), get (a bed) ready",
+          "id": "75cbba09-96a5-5428-9261-53dcb2dbbd6a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00281",
+              "references": {
+                "glos": {
+                  "key": "2:|r-b-d|#1",
+                  "label": "|r-b-d| → |r-b-d|",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. 2 m. pl.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!(]n]rbd[",
+          "comments": [],
+          "gloss": "to (be) prepare(d), get (a bed) ready",
+          "id": "1be416c1-c937-59f2-ade4-2b38c71cd7a3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00281",
+              "references": {
+                "glos": {
+                  "key": "2:|r-b-d|#1",
+                  "label": "|r-b-d| → |r-b-d|",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "vb N prefc. 3 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t=!(]n]rbd[",
+          "comments": [],
+          "gloss": "to (be) prepare(d), get (a bed) ready",
+          "id": "cbcd5a76-533c-5228-857a-d6a7255876a3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00281",
+              "references": {
+                "glos": {
+                  "key": "2:|r-b-d|#1",
+                  "label": "|r-b-d| → |r-b-d|",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "vb N prefc. 2 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t==!(]n]rbd[",
+          "comments": [],
+          "gloss": "to (be) prepare(d), get (a bed) ready",
+          "id": "8b173110-f9d6-5f39-a63a-326395f52d3b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00281",
+              "references": {
+                "glos": {
+                  "key": "2:|r-b-d|#1",
+                  "label": "|r-b-d| → |r-b-d|",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "vb N prefc. 2 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!(]n]rbd[",
+          "comments": [],
+          "gloss": "to (be) prepare(d), get (a bed) ready",
+          "id": "cba80d2c-2c9e-5adc-bcc2-3b7295ff9ea0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00281",
+              "references": {
+                "glos": {
+                  "key": "2:|r-b-d|#1",
+                  "label": "|r-b-d| → |r-b-d|",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "vb N prefc. 3 m. du.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!(]n]rbd[:w",
+          "comments": [],
+          "gloss": "to (be) prepare(d), get (a bed) ready",
+          "id": "830af59b-6c10-5010-be37-b920dc645af7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00281",
+              "references": {
+                "glos": {
+                  "key": "2:|r-b-d|#1",
+                  "label": "|r-b-d| → |r-b-d|",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "vb N prefc. 3 m. pl.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t===!(]n]rbd[",
+          "comments": [],
+          "gloss": "to (be) prepare(d), get (a bed) ready",
+          "id": "92f31a9e-205a-548b-8aed-24eadc7f229d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00281",
+              "references": {
+                "glos": {
+                  "key": "2:|r-b-d|#1",
+                  "label": "|r-b-d| → |r-b-d|",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "vb N prefc. 2 m. pl.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "d63dcc1d-eef6-5271-8a08-79f895b85063",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "trbd . ",
+        "prefix": "b tšʿ ʿšrh\n",
+        "start": {
+          "line": "KTU 1.132 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ʿrš [.]pd\nry . b bt . ml"
+      },
+      "words": [
+        {
+          "signSpan": "trbd . ",
+          "surface": "trbd",
+          "tokenId": 211806
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [],
+          "gloss": "",
+          "id": "c50e0586-65fd-5360-bc42-650a82b22728",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "e62aba70-274c-5e27-941d-13c15fecfead",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 2",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "ʿrš [.]pd",
+        "prefix": "b tšʿ ʿšrh\ntrbd . ",
+        "start": {
+          "line": "KTU 1.132 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\nry . b bt . mlk\naṯḫl[m "
+      },
+      "words": [
+        {
+          "signSpan": "ʿrš [.]pd",
+          "surface": "ˤršpd",
+          "tokenId": 211807
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [],
+          "gloss": "",
+          "id": "6a78f757-e61d-5e21-bcef-0c9343504974",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "926b1d19-830a-5b61-937a-c71da8daf6c5",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 3",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "ry . ",
+        "prefix": "ʿ ʿšrh\ntrbd . ʿrš [.]pd\n",
+        "start": {
+          "line": "KTU 1.132 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "b bt . mlk\naṯḫl[m . ] in"
+      },
+      "words": [
+        {
+          "signSpan": "ry . ",
+          "surface": "ry",
+          "tokenId": 211808
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comments": [],
+          "gloss": "in",
+          "id": "ee009f7e-de2f-5003-b460-fb67ab6e3010",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009",
+              "references": {
+                "glos": {
+                  "key": "1:|b|#2",
+                  "label": "|b| → b704",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "222f4630-c259-56b9-84a0-519ada7a42a2",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 3",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "b ",
+        "prefix": "h\ntrbd . ʿrš [.]pd\nry . ",
+        "start": {
+          "line": "KTU 1.132 3",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "bt . mlk\naṯḫl[m . ] in ṯ"
+      },
+      "words": [
+        {
+          "signSpan": "b ",
+          "surface": "b",
+          "tokenId": 211809
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b(t(I)/t",
+          "comments": [],
+          "gloss": "daughter",
+          "id": "17d1273b-36a1-5e3c-8648-5bbf93df1c98",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01138",
+              "references": {
+                "glos": {
+                  "key": "1:|b-n|#5",
+                  "label": "|b-n| → bt (A)",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "3ca29e4b-c4c4-5516-97e7-05f286695f4f",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 3",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "bt . ",
+        "prefix": "trbd . ʿrš [.]pd\nry . b ",
+        "start": {
+          "line": "KTU 1.132 3",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "mlk\naṯḫl[m . ] in ṯlnd\ng"
+      },
+      "words": [
+        {
+          "signSpan": "bt . ",
+          "surface": "bt",
+          "tokenId": 211810
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mlk(I)/",
+          "comments": [],
+          "gloss": "1) king a) human sovereign in gen",
+          "id": "c07d0904-d2c3-5b7d-b91a-0add6cb4e63f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05771"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "c57ab5ff-de86-594c-a0c8-768f516e575d",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 3",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "mlk",
+        "prefix": ". ʿrš [.]pd\nry . b bt . ",
+        "start": {
+          "line": "KTU 1.132 3",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "\naṯḫl[m . ] in ṯlnd\ngdlt"
+      },
+      "words": [
+        {
+          "signSpan": "mlk",
+          "surface": "mlk",
+          "tokenId": 211811
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "gdlt(I)/",
+          "comments": [],
+          "gloss": "head of cattle",
+          "id": "2a961a35-bf67-5224-ae65-e1a29870d327",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01328",
+              "references": {
+                "glos": {
+                  "key": "1:|g-d-l|#4",
+                  "label": "|g-d-l| → gdlt (A) qualifying",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "gdlt(I)/",
+          "comments": [],
+          "gloss": "head of cattle",
+          "id": "91897bd1-9549-55c2-b83a-ef7f7dec701e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01328",
+              "references": {
+                "glos": {
+                  "key": "1:|g-d-l|#4",
+                  "label": "|g-d-l| → gdlt (A) qualifying",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "gdl(t(II)/t",
+          "comments": [],
+          "gloss": "power",
+          "id": "4a23fa20-f944-5b15-96cf-f9b2769ec289",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01329",
+              "references": {
+                "glos": {
+                  "key": "1:|g-d-l|#5",
+                  "label": "|g-d-l| → gdlt (B)",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "066da058-99b3-52a4-b7fa-68b90850e8f9",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 5",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "gdlt . ",
+        "prefix": " mlk\naṯḫl[m . ] in ṯlnd\n",
+        "start": {
+          "line": "KTU 1.132 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ḫbtd . š\nšbrd . gdlt\ndqt"
+      },
+      "words": [
+        {
+          "signSpan": "gdlt . ",
+          "surface": "gdlt",
+          "tokenId": 211815
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "š/",
+          "comments": [],
+          "gloss": "1) ram b) as a sacrificial victim",
+          "id": "296c5dad-04e7-571e-81e7-7f8d18e69711",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03850",
+              "references": {
+                "glos": {
+                  "key": "2:|s2-w|#3",
+                  "label": "|s²-w| → s¹",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "40146d23-294a-5c24-a39b-20298e5919ac",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 5",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "š",
+        "prefix": "] in ṯlnd\ngdlt . ḫbtd . ",
+        "start": {
+          "line": "KTU 1.132 5",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "\nšbrd . gdlt\ndqt[[d]] . "
+      },
+      "words": [
+        {
+          "signSpan": "š",
+          "surface": "š",
+          "tokenId": 211817
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "gdlt(I)/",
+          "comments": [],
+          "gloss": "head of cattle",
+          "id": "c40a27ff-88c6-5509-a460-b3b088b29ce8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01328",
+              "references": {
+                "glos": {
+                  "key": "1:|g-d-l|#4",
+                  "label": "|g-d-l| → gdlt (A) qualifying",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "gdlt(I)/",
+          "comments": [],
+          "gloss": "head of cattle",
+          "id": "40176868-26dd-525e-b8f5-db237936fed3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01328",
+              "references": {
+                "glos": {
+                  "key": "1:|g-d-l|#4",
+                  "label": "|g-d-l| → gdlt (A) qualifying",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "gdl(t(II)/t",
+          "comments": [],
+          "gloss": "power",
+          "id": "c157e9a1-80e0-5982-bbf3-521118a327b9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01329",
+              "references": {
+                "glos": {
+                  "key": "1:|g-d-l|#5",
+                  "label": "|g-d-l| → gdlt (B)",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "4df18107-d75c-5779-b0b9-696b626dd44e",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 6",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "gdlt",
+        "prefix": "\ngdlt . ḫbtd . š\nšbrd . ",
+        "start": {
+          "line": "KTU 1.132 6",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\ndqt[[d]] . gdlt\nḫdn ḫdl"
+      },
+      "words": [
+        {
+          "signSpan": "gdlt",
+          "surface": "gdlt",
+          "tokenId": 211819
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "gdlt(I)/",
+          "comments": [],
+          "gloss": "head of cattle",
+          "id": "051a6ccf-a0c9-56ed-b445-9ceb80caafb2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01328",
+              "references": {
+                "glos": {
+                  "key": "1:|g-d-l|#4",
+                  "label": "|g-d-l| → gdlt (A) qualifying",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "gdlt(I)/",
+          "comments": [],
+          "gloss": "head of cattle",
+          "id": "0ccd39dd-c1f4-5c05-87b5-131c10e88134",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01328",
+              "references": {
+                "glos": {
+                  "key": "1:|g-d-l|#4",
+                  "label": "|g-d-l| → gdlt (A) qualifying",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "gdl(t(II)/t",
+          "comments": [],
+          "gloss": "power",
+          "id": "6fe2a981-ac6d-58b4-9b1a-0f7c10766da4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01329",
+              "references": {
+                "glos": {
+                  "key": "1:|g-d-l|#5",
+                  "label": "|g-d-l| → gdlt (B)",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "33940483-8736-53c7-b195-01ca235689c7",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 7",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "gdlt",
+        "prefix": "\nšbrd . gdlt\ndqt[[d]] . ",
+        "start": {
+          "line": "KTU 1.132 7",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "\nḫdn ḫdlr dqt[[t]]\nḫnnġd"
+      },
+      "words": [
+        {
+          "signSpan": "gdlt",
+          "surface": "gdlt",
+          "tokenId": 211821
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [],
+          "gloss": "",
+          "id": "dcc33e35-2620-5a0c-b694-9391731b4e2e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "26af3937-cc60-50d2-9e34-9dbcb4f74782",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 8",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "dqt[[t]]",
+        "prefix": "qt[[d]] . gdlt\nḫdn ḫdlr ",
+        "start": {
+          "line": "KTU 1.132 8",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\nḫnnġd ṯt dqt\nnbdgd . dq"
+      },
+      "words": [
+        {
+          "signSpan": "dqt[[t]]",
+          "surface": "dqtt",
+          "tokenId": 211824
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯt(I)/",
+          "comments": [],
+          "gloss": "two",
+          "id": "3102b1fe-09d6-5866-bc78-8cf7d24b9f1c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04855",
+              "references": {
+                "glos": {
+                  "key": "2:|θ-n|#2",
+                  "label": "|θ-n| → θn (A)",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "num. f.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "59d70e70-a724-5c8c-94c0-31f40b03e75a",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 9",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "ṯt ",
+        "prefix": "ḫdn ḫdlr dqt[[t]]\nḫnnġd ",
+        "start": {
+          "line": "KTU 1.132 9",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "dqt\nnbdgd . dqt\ntgnd . d"
+      },
+      "words": [
+        {
+          "signSpan": "ṯt ",
+          "surface": "ṯt",
+          "tokenId": 211826
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "dqt(I)/",
+          "comments": [],
+          "gloss": "small",
+          "id": "1704a549-9993-5a98-8039-6624ebc55e4e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01277",
+              "references": {
+                "glos": {
+                  "key": "1:|d-G(-G)| (1)#6",
+                  "label": "|d-G(-G)| (1) → dḳt (A) f.",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. f. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "dqt(I)/",
+          "comments": [],
+          "gloss": "small",
+          "id": "bae85dd8-a9ee-5365-81f2-e8f747c3848b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01277",
+              "references": {
+                "glos": {
+                  "key": "1:|d-G(-G)| (1)#6",
+                  "label": "|d-G(-G)| (1) → dḳt (A) f.",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "dq(t(II)/t",
+          "comments": [],
+          "gloss": "manufacture",
+          "id": "22aeaa64-4378-5b92-91c0-bc46d4d49d18",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01278",
+              "references": {
+                "glos": {
+                  "key": "1:|d-G(-G)| (1)#7",
+                  "label": "|d-G(-G)| (1) → dḳt (B)",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "a5215861-db96-501a-9e26-2d2def6e20ae",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 9",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "dqt",
+        "prefix": " ḫdlr dqt[[t]]\nḫnnġd ṯt ",
+        "start": {
+          "line": "KTU 1.132 9",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\nnbdgd . dqt\ntgnd . dqt\n"
+      },
+      "words": [
+        {
+          "signSpan": "dqt",
+          "surface": "dqt",
+          "tokenId": 211827
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "dqt(I)/",
+          "comments": [],
+          "gloss": "small",
+          "id": "f7cdaa2b-7d4f-5b45-b7e9-de85bf496714",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01277",
+              "references": {
+                "glos": {
+                  "key": "1:|d-G(-G)| (1)#6",
+                  "label": "|d-G(-G)| (1) → dḳt (A) f.",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. f. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "dqt(I)/",
+          "comments": [],
+          "gloss": "small",
+          "id": "1120de2f-b27e-51dd-945a-34f01ed82f11",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01277",
+              "references": {
+                "glos": {
+                  "key": "1:|d-G(-G)| (1)#6",
+                  "label": "|d-G(-G)| (1) → dḳt (A) f.",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "dq(t(II)/t",
+          "comments": [],
+          "gloss": "manufacture",
+          "id": "9ae85797-853f-562f-b7b7-1a5c27ee8692",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01278",
+              "references": {
+                "glos": {
+                  "key": "1:|d-G(-G)| (1)#7",
+                  "label": "|d-G(-G)| (1) → dḳt (B)",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "d9e1c960-84e7-5c63-a9a2-4bf666fd6815",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 10",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "dqt",
+        "prefix": "]]\nḫnnġd ṯt dqt\nnbdgd . ",
+        "start": {
+          "line": "KTU 1.132 10",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\ntgnd . dqt\nkldnd . dqt\n"
+      },
+      "words": [
+        {
+          "signSpan": "dqt",
+          "surface": "dqt",
+          "tokenId": 211829
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "dqt(I)/",
+          "comments": [],
+          "gloss": "small",
+          "id": "86cb250d-e93e-5ff4-a2b0-346d9822e00b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01277",
+              "references": {
+                "glos": {
+                  "key": "1:|d-G(-G)| (1)#6",
+                  "label": "|d-G(-G)| (1) → dḳt (A) f.",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. f. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "dqt(I)/",
+          "comments": [],
+          "gloss": "small",
+          "id": "2d943bad-54ae-585d-85c1-cf4fbc0f0cfa",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01277",
+              "references": {
+                "glos": {
+                  "key": "1:|d-G(-G)| (1)#6",
+                  "label": "|d-G(-G)| (1) → dḳt (A) f.",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "dq(t(II)/t",
+          "comments": [],
+          "gloss": "manufacture",
+          "id": "195e17c4-b68e-5a3d-9f3b-a47df76f45e5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01278",
+              "references": {
+                "glos": {
+                  "key": "1:|d-G(-G)| (1)#7",
+                  "label": "|d-G(-G)| (1) → dḳt (B)",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "996647f2-44c4-5126-bcae-8adcc10a3d05",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 11",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "dqt",
+        "prefix": " dqt\nnbdgd . dqt\ntgnd . ",
+        "start": {
+          "line": "KTU 1.132 11",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\nkldnd . dqt\nʿlm . ṯn šm"
+      },
+      "words": [
+        {
+          "signSpan": "dqt",
+          "surface": "dqt",
+          "tokenId": 211831
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "dqt(I)/",
+          "comments": [],
+          "gloss": "small",
+          "id": "32a86a7c-7b90-59b8-80e8-4fa4d07e674d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01277",
+              "references": {
+                "glos": {
+                  "key": "1:|d-G(-G)| (1)#6",
+                  "label": "|d-G(-G)| (1) → dḳt (A) f.",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. f. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "dqt(I)/",
+          "comments": [],
+          "gloss": "small",
+          "id": "f78894f1-3820-5ed4-9ca9-c1940f296370",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01277",
+              "references": {
+                "glos": {
+                  "key": "1:|d-G(-G)| (1)#6",
+                  "label": "|d-G(-G)| (1) → dḳt (A) f.",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "dq(t(II)/t",
+          "comments": [],
+          "gloss": "manufacture",
+          "id": "1cf3d067-d033-5cca-bd1d-e7be4620f37b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01278",
+              "references": {
+                "glos": {
+                  "key": "1:|d-G(-G)| (1)#7",
+                  "label": "|d-G(-G)| (1) → dḳt (B)",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "4c50388b-7b37-5a23-9c01-814aa1d986e9",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 12",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "dqt",
+        "prefix": " dqt\ntgnd . dqt\nkldnd . ",
+        "start": {
+          "line": "KTU 1.132 12",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\nʿlm . ṯn šm\nḫbtd . w i\n"
+      },
+      "words": [
+        {
+          "signSpan": "dqt",
+          "surface": "dqt",
+          "tokenId": 211833
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤl(I)~m",
+          "comments": [],
+          "gloss": "upon",
+          "id": "cfbd26d6-2b95-5879-82df-0639469fd323",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04129",
+              "references": {
+                "glos": {
+                  "key": "1:|ʕ-l-y|#8",
+                  "label": "|ʕ-l-y| → ʕl (A)",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ˤlm(I)/",
+          "comments": [],
+          "gloss": "eternity",
+          "id": "e7606eef-87b3-5de5-9d3c-9cce993cb95d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04137",
+              "references": {
+                "glos": {
+                  "key": "1:|ʕ-l-m| (1)#1",
+                  "label": "|ʕ-l-m| (1) → ʕlm",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "0b662210-9a49-56e7-a6d1-07e7454063e6",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 13",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ʿlm . ",
+        "prefix": "\ntgnd . dqt\nkldnd . dqt\n",
+        "start": {
+          "line": "KTU 1.132 13",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ṯn šm\nḫbtd . w i\nnš ilm\n"
+      },
+      "words": [
+        {
+          "signSpan": "ʿlm . ",
+          "surface": "ˤlm",
+          "tokenId": 211834
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯn(II)/",
+          "comments": [],
+          "gloss": "second",
+          "id": "3543ab9e-a31f-57bc-817d-ecdb2c745e11",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04856",
+              "references": {
+                "glos": {
+                  "key": "2:|θ-n|#3",
+                  "label": "|θ-n| → θn (B)",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "num./adj. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ṯn(III)/",
+          "comments": [],
+          "gloss": "crimson (cloth, wool, purple)",
+          "id": "12322559-d352-5237-aa09-bda4cbf7d13f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04857",
+              "references": {
+                "glos": {
+                  "key": "2:|θ-n-y|#1",
+                  "label": "|θ-n-y| → θn (C)",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ṯn(I)/",
+          "comments": [],
+          "gloss": "two",
+          "id": "fdf88703-aa25-5ff4-bf3e-0081038d8920",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04855",
+              "references": {
+                "glos": {
+                  "key": "2:|θ-n|#2",
+                  "label": "|θ-n| → θn (A)",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "num.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "f1d87f2d-dc64-5834-81c7-8990ef4d5bc8",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 13",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "ṯn ",
+        "prefix": ". dqt\nkldnd . dqt\nʿlm . ",
+        "start": {
+          "line": "KTU 1.132 13",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "šm\nḫbtd . w i\nnš ilm\nkmm"
+      },
+      "words": [
+        {
+          "signSpan": "ṯn ",
+          "surface": "ṯn",
+          "tokenId": 211835
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "š/m",
+          "comments": [],
+          "gloss": "ram",
+          "id": "56e77842-69f4-5e24-9a7b-7355ab1980fe",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03850",
+              "references": {
+                "glos": {
+                  "key": "2:|s2-w|#3",
+                  "label": "|s²-w| → s¹",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "šm(I)/",
+          "comments": [],
+          "gloss": "name",
+          "id": "6fbccf79-071b-5ca3-b29d-5b6d2fb549c0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03919",
+              "references": {
+                "glos": {
+                  "key": "2:|s1-m| (1)#4",
+                  "label": "|s¹-m| (1) → s¹m",
+                  "locator": "vol. 2"
+                }
+              },
+              "sense": "ULR-03919-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "2541d27a-76ed-5bd2-9783-943152679c08",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 13",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "šm",
+        "prefix": "qt\nkldnd . dqt\nʿlm . ṯn ",
+        "start": {
+          "line": "KTU 1.132 13",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\nḫbtd . w i\nnš ilm\nkmm ."
+      },
+      "words": [
+        {
+          "signSpan": "šm",
+          "surface": "šm",
+          "tokenId": 211836
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "ba2bbe64-c841-59cd-91fe-b854c8298f8e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "95885e57-a9c1-5dd2-bebf-095d6ab5cca3",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 14",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "w ",
+        "prefix": " dqt\nʿlm . ṯn šm\nḫbtd . ",
+        "start": {
+          "line": "KTU 1.132 14",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "i\nnš ilm\nkmm . l pn\nll ."
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 211838
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "i(I)",
+          "comments": [],
+          "gloss": "woe",
+          "id": "b23229e7-0dde-5cf2-85e7-ad2172b1971f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01505",
+              "references": {
+                "glos": {
+                  "key": "1:|ʔ|#1",
+                  "label": "|ʔ| → ỉ",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "interj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "2665a08e-0abc-5bab-8acc-a5cd4eb475e2",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 14",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "i",
+        "prefix": "qt\nʿlm . ṯn šm\nḫbtd . w ",
+        "start": {
+          "line": "KTU 1.132 14",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\nnš ilm\nkmm . l pn\nll . "
+      },
+      "words": [
+        {
+          "signSpan": "i",
+          "surface": "i",
+          "tokenId": 211839
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nš",
+          "comments": [],
+          "gloss": "",
+          "id": "8e37fdfa-538b-53cb-8eab-510926774325",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02606"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "ebbcfc9d-6d45-51d5-af1b-23593828fb6a",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 15",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "nš ",
+        "prefix": "\nʿlm . ṯn šm\nḫbtd . w i\n",
+        "start": {
+          "line": "KTU 1.132 15",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ilm\nkmm . l pn\nll . ʿṣrm"
+      },
+      "words": [
+        {
+          "signSpan": "nš ",
+          "surface": "nš",
+          "tokenId": 211840
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "il(I)/m",
+          "comments": [],
+          "gloss": "god",
+          "id": "0239233a-5f0e-572c-81ef-6e21e0482452",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01551",
+              "references": {
+                "glos": {
+                  "key": "1:|ʔ-l| (2)#2",
+                  "label": "|ʔ-l| (2) → ỉl",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "a3a58985-7eee-5e4c-b3ea-f48211d0bc21",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 15",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ilm",
+        "prefix": "m . ṯn šm\nḫbtd . w i\nnš ",
+        "start": {
+          "line": "KTU 1.132 15",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "suffix": "\nkmm . l pn\nll . ʿṣrmm\ni"
+      },
+      "words": [
+        {
+          "signSpan": "ilm",
+          "surface": "ilm",
+          "tokenId": 211841
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "kmm",
+          "comments": [],
+          "gloss": "ditto",
+          "id": "dd1eeb80-74f0-54f9-afdd-aeffad386360",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01822",
+              "references": {
+                "glos": {
+                  "key": "1:|k| (5)#5",
+                  "label": "|k| (5) → kmm",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "adv.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "1bf423dd-c03a-586e-91ca-408b25a63151",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 16",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "kmm . ",
+        "prefix": "ṯn šm\nḫbtd . w i\nnš ilm\n",
+        "start": {
+          "line": "KTU 1.132 16",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "l pn\nll . ʿṣrmm\nin ṯlnd "
+      },
+      "words": [
+        {
+          "signSpan": "kmm . ",
+          "surface": "kmm",
+          "tokenId": 211842
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [],
+          "gloss": "to",
+          "id": "29177d96-388f-5240-8b11-6797689bac94",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983",
+              "references": {
+                "glos": {
+                  "key": "2:|l| (1)#2",
+                  "label": "|l| (1) → l (A)",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "c12951ae-1c63-54de-961a-35cb58c0d6b3",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 16",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "l ",
+        "prefix": "ḫbtd . w i\nnš ilm\nkmm . ",
+        "start": {
+          "line": "KTU 1.132 16",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "pn\nll . ʿṣrmm\nin ṯlnd gd"
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 211843
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "pn(m/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: The part of speech gives a case. The automatic check expects no case in the fixed phrase l pn “in front of”. Should the case be removed?"
+                }
+              ],
+              "created": "2026-12-22T13:00:00+00:00",
+              "internal": true
+            }
+          ],
+          "gloss": "in front",
+          "id": "12df3cf8-0bd8-5fab-8171-d8294b099ad5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02726",
+              "references": {
+                "glos": {
+                  "key": "2:|p-n|#3",
+                  "label": "|p-n| → pnm",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. tant. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "942d77ba-978e-5a1a-a246-975e97ec510a",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 16",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "pn",
+        "prefix": "td . w i\nnš ilm\nkmm . l ",
+        "start": {
+          "line": "KTU 1.132 16",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\nll . ʿṣrmm\nin ṯlnd gdlt"
+      },
+      "words": [
+        {
+          "signSpan": "pn",
+          "surface": "pn",
+          "tokenId": 211844
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ll(I)/",
+          "comments": [],
+          "gloss": "night",
+          "id": "4cbacb76-3426-5c42-946e-60adba336f28",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02015",
+              "references": {
+                "glos": {
+                  "key": "2:|l-y-l(-y)|#3",
+                  "label": "|l-y-l(-y)| → ll",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "c1a6abed-bd92-5184-8d0d-1ede939bdfc8",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 17",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "ll . ",
+        "prefix": ". w i\nnš ilm\nkmm . l pn\n",
+        "start": {
+          "line": "KTU 1.132 17",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ʿṣrmm\nin ṯlnd gdlt\nalnd "
+      },
+      "words": [
+        {
+          "signSpan": "ll . ",
+          "surface": "ll",
+          "tokenId": 211845
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [],
+          "gloss": "",
+          "id": "30578174-cef4-537f-80be-40373100195f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "af1ca348-b64d-50cd-9518-6108f0de73e5",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 17",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "ʿṣrmm",
+        "prefix": "\nnš ilm\nkmm . l pn\nll . ",
+        "start": {
+          "line": "KTU 1.132 17",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "\nin ṯlnd gdlt\nalnd . gdl"
+      },
+      "words": [
+        {
+          "signSpan": "ʿṣrmm",
+          "surface": "ˤṣrmm",
+          "tokenId": 211846
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "gdlt(I)/",
+          "comments": [],
+          "gloss": "head of cattle",
+          "id": "3f32ed18-b733-5aba-b087-4b1fee567f69",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01328",
+              "references": {
+                "glos": {
+                  "key": "1:|g-d-l|#4",
+                  "label": "|g-d-l| → gdlt (A) qualifying",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "gdlt(I)/",
+          "comments": [],
+          "gloss": "head of cattle",
+          "id": "292db43c-bb24-5fbe-b304-461fd06ae545",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01328",
+              "references": {
+                "glos": {
+                  "key": "1:|g-d-l|#4",
+                  "label": "|g-d-l| → gdlt (A) qualifying",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "gdl(t(II)/t",
+          "comments": [],
+          "gloss": "power",
+          "id": "ff041c47-ca2a-52da-861b-84cb65c87a11",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01329",
+              "references": {
+                "glos": {
+                  "key": "1:|g-d-l|#5",
+                  "label": "|g-d-l| → gdlt (B)",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "329057bb-fabf-5653-bca3-5f29891cd559",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 18",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "gdlt",
+        "prefix": "l pn\nll . ʿṣrmm\nin ṯlnd ",
+        "start": {
+          "line": "KTU 1.132 18",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\nalnd . gdlt\nḫbtd . g<d>"
+      },
+      "words": [
+        {
+          "signSpan": "gdlt",
+          "surface": "gdlt",
+          "tokenId": 211849
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "gdlt(I)/",
+          "comments": [],
+          "gloss": "head of cattle",
+          "id": "545a9ec3-c7df-5d9f-a575-096c4058a94f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01328",
+              "references": {
+                "glos": {
+                  "key": "1:|g-d-l|#4",
+                  "label": "|g-d-l| → gdlt (A) qualifying",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "gdlt(I)/",
+          "comments": [],
+          "gloss": "head of cattle",
+          "id": "0ed48634-87eb-5c51-8fee-50f74e5f8e77",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01328",
+              "references": {
+                "glos": {
+                  "key": "1:|g-d-l|#4",
+                  "label": "|g-d-l| → gdlt (A) qualifying",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "gdl(t(II)/t",
+          "comments": [],
+          "gloss": "power",
+          "id": "099fa12b-bc43-51c2-906e-0bfda45f0b96",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01329",
+              "references": {
+                "glos": {
+                  "key": "1:|g-d-l|#5",
+                  "label": "|g-d-l| → gdlt (B)",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "4573a028-b3c4-5d8b-a4a2-a54c243d11a3",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 19",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "gdlt",
+        "prefix": "rmm\nin ṯlnd gdlt\nalnd . ",
+        "start": {
+          "line": "KTU 1.132 19",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\nḫbtd . g<d>lt\ninš ilm k"
+      },
+      "words": [
+        {
+          "signSpan": "gdlt",
+          "surface": "gdlt",
+          "tokenId": 211851
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "gdlt(I)/",
+          "comments": [],
+          "gloss": "head of cattle",
+          "id": "93818e18-eb76-555e-a873-7ad67ab883fb",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01328",
+              "references": {
+                "glos": {
+                  "key": "1:|g-d-l|#4",
+                  "label": "|g-d-l| → gdlt (A) qualifying",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "gdlt(I)/",
+          "comments": [],
+          "gloss": "head of cattle",
+          "id": "3c6ab84a-7358-5777-b5f3-7f33bee46aca",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01328",
+              "references": {
+                "glos": {
+                  "key": "1:|g-d-l|#4",
+                  "label": "|g-d-l| → gdlt (A) qualifying",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "gdl(t(II)/t",
+          "comments": [],
+          "gloss": "power",
+          "id": "3ffe94de-cb9b-5494-b845-8277fd241cf5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01329",
+              "references": {
+                "glos": {
+                  "key": "1:|g-d-l|#5",
+                  "label": "|g-d-l| → gdlt (B)",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "da0d7bae-31b0-5fae-ab25-1a6793b6499d",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 20",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "g<d>lt",
+        "prefix": "gdlt\nalnd . gdlt\nḫbtd . ",
+        "start": {
+          "line": "KTU 1.132 20",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\ninš ilm kmm\nb ṯlṯ in ṯl"
+      },
+      "words": [
+        {
+          "signSpan": "g<d>lt",
+          "surface": "gdlt",
+          "tokenId": 211853
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "inš/",
+          "comments": [],
+          "gloss": "people",
+          "id": "2b7c4b15-16ab-5730-b6b9-7df97d5d11b6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01632",
+              "references": {
+                "glos": {
+                  "key": "1:|(ʔ-)n-s1| (2)#2",
+                  "label": "|(ʔ-)n-s¹| (2) → ỉns¹",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "c7491c1a-f576-5aca-94f0-a1e2e7f71f92",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 21",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "inš ",
+        "prefix": "nd . gdlt\nḫbtd . g<d>lt\n",
+        "start": {
+          "line": "KTU 1.132 21",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ilm kmm\nb ṯlṯ in ṯlnd \na"
+      },
+      "words": [
+        {
+          "signSpan": "inš ",
+          "surface": "inš",
+          "tokenId": 211854
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "il(I)/m",
+          "comments": [],
+          "gloss": "god",
+          "id": "192ca41a-3a6c-5052-8cb6-85fc481c538b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01551",
+              "references": {
+                "glos": {
+                  "key": "1:|ʔ-l| (2)#2",
+                  "label": "|ʔ-l| (2) → ỉl",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "fdc2dcb3-71d7-5160-814e-20ecfd91ee7c",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 21",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ilm ",
+        "prefix": " gdlt\nḫbtd . g<d>lt\ninš ",
+        "start": {
+          "line": "KTU 1.132 21",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "kmm\nb ṯlṯ in ṯlnd \nalnd "
+      },
+      "words": [
+        {
+          "signSpan": "ilm ",
+          "surface": "ilm",
+          "tokenId": 211855
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "kmm",
+          "comments": [],
+          "gloss": "ditto",
+          "id": "06588dd7-8cf6-5736-adbe-57c333962f60",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01822",
+              "references": {
+                "glos": {
+                  "key": "1:|k| (5)#5",
+                  "label": "|k| (5) → kmm",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "adv.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "50fceeea-bbfd-5244-9c66-81c99708f8c3",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 21",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "kmm",
+        "prefix": "t\nḫbtd . g<d>lt\ninš ilm ",
+        "start": {
+          "line": "KTU 1.132 21",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\nb ṯlṯ in ṯlnd \nalnd ṯn "
+      },
+      "words": [
+        {
+          "signSpan": "kmm",
+          "surface": "kmm",
+          "tokenId": 211856
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comments": [],
+          "gloss": "in",
+          "id": "b404c47f-6f83-52ef-816a-94db2f345499",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009",
+              "references": {
+                "glos": {
+                  "key": "1:|b|#2",
+                  "label": "|b| → b704",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "09dffe1b-e57f-5e96-9d3b-843586c96f0f",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 22",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "b ",
+        "prefix": "td . g<d>lt\ninš ilm kmm\n",
+        "start": {
+          "line": "KTU 1.132 22",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ṯlṯ in ṯlnd \nalnd ṯn šm\n"
+      },
+      "words": [
+        {
+          "signSpan": "b ",
+          "surface": "b",
+          "tokenId": 211857
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯlṯ(I)/",
+          "comments": [],
+          "gloss": "three",
+          "id": "b272fde9-a68e-5be6-a471-2645a8717a9d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04824",
+              "references": {
+                "glos": {
+                  "key": "2:|s2-l-θ|#2",
+                  "label": "|s²-l-θ| → θlθ (A)",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "num.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ṯlṯ(V)/",
+          "comments": [],
+          "gloss": "copper",
+          "id": "8d4e808f-376e-59ad-b5f9-edbd3ce42848",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04828",
+              "references": {
+                "glos": {
+                  "key": "2:|θ-l-θ|#2",
+                  "label": "|θ-l-θ| → θlθ (E)",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ṯlṯ(II)/",
+          "comments": [],
+          "gloss": "third",
+          "id": "5b960825-35ed-5bc1-a499-f23f6fbe103c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04825",
+              "references": {
+                "glos": {
+                  "key": "2:|s2-l-θ|#3",
+                  "label": "|s²-l-θ| → θlθ (B)",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "e5e0140e-9633-5a42-880b-7ffa828a5e7e",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 22",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ṯlṯ ",
+        "prefix": " . g<d>lt\ninš ilm kmm\nb ",
+        "start": {
+          "line": "KTU 1.132 22",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "in ṯlnd \nalnd ṯn šm\ninš "
+      },
+      "words": [
+        {
+          "signSpan": "ṯlṯ ",
+          "surface": "ṯlṯ",
+          "tokenId": 211858
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯn(II)/",
+          "comments": [],
+          "gloss": "second",
+          "id": "4eea8448-959e-5063-8e8a-ad680054ca91",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04856",
+              "references": {
+                "glos": {
+                  "key": "2:|θ-n|#3",
+                  "label": "|θ-n| → θn (B)",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "num./adj. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ṯn(III)/",
+          "comments": [],
+          "gloss": "crimson (cloth, wool, purple)",
+          "id": "3c849b80-9a70-5c40-91a3-f705db164f77",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04857",
+              "references": {
+                "glos": {
+                  "key": "2:|θ-n-y|#1",
+                  "label": "|θ-n-y| → θn (C)",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ṯn(I)/",
+          "comments": [],
+          "gloss": "two",
+          "id": "b4a902cf-1c04-5337-bf15-7d6b2437f5dc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04855",
+              "references": {
+                "glos": {
+                  "key": "2:|θ-n|#2",
+                  "label": "|θ-n| → θn (A)",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "num.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "22ad7fcb-0500-595a-8999-a2f7bb9638af",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 23",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ṯn ",
+        "prefix": "kmm\nb ṯlṯ in ṯlnd \nalnd ",
+        "start": {
+          "line": "KTU 1.132 23",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "šm\ninš ilm . kmm\npn ll ."
+      },
+      "words": [
+        {
+          "signSpan": "ṯn ",
+          "surface": "ṯn",
+          "tokenId": 211862
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "š/m",
+          "comments": [],
+          "gloss": "1) ram b) as a sacrificial victim",
+          "id": "4f5fb4f5-2673-55de-8c22-1f238b83cf16",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03850",
+              "references": {
+                "glos": {
+                  "key": "2:|s2-w|#3",
+                  "label": "|s²-w| → s¹",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "šm(I)/",
+          "comments": [],
+          "gloss": "name",
+          "id": "3020156a-af76-56e1-9a14-92e1c1903f90",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03919",
+              "references": {
+                "glos": {
+                  "key": "2:|s1-m| (1)#4",
+                  "label": "|s¹-m| (1) → s¹m",
+                  "locator": "vol. 2"
+                }
+              },
+              "sense": "ULR-03919-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "bc2daa0a-103b-5a5e-a9f1-ffe24a4d4c91",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 23",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "šm",
+        "prefix": "\nb ṯlṯ in ṯlnd \nalnd ṯn ",
+        "start": {
+          "line": "KTU 1.132 23",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\ninš ilm . kmm\npn ll . t"
+      },
+      "words": [
+        {
+          "signSpan": "šm",
+          "surface": "šm",
+          "tokenId": 211863
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "inš/",
+          "comments": [],
+          "gloss": "people",
+          "id": "3d2785f3-1f51-5cf9-b29b-aefac2e86b51",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01632",
+              "references": {
+                "glos": {
+                  "key": "1:|(ʔ-)n-s1| (2)#2",
+                  "label": "|(ʔ-)n-s¹| (2) → ỉns¹",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "b6366deb-eeba-572d-a1de-b1fff2ec263a",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 24",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "inš ",
+        "prefix": "ṯlṯ in ṯlnd \nalnd ṯn šm\n",
+        "start": {
+          "line": "KTU 1.132 24",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ilm . kmm\npn ll . tnʿr\nʿ"
+      },
+      "words": [
+        {
+          "signSpan": "inš ",
+          "surface": "inš",
+          "tokenId": 211864
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "il(I)/m",
+          "comments": [],
+          "gloss": "god",
+          "id": "3b57eb7a-5835-5742-ad39-acb951509b5a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01551",
+              "references": {
+                "glos": {
+                  "key": "1:|ʔ-l| (2)#2",
+                  "label": "|ʔ-l| (2) → ỉl",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "eaa2acc9-aed5-5719-88a9-aa1e6079253d",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 24",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "ilm . ",
+        "prefix": "in ṯlnd \nalnd ṯn šm\ninš ",
+        "start": {
+          "line": "KTU 1.132 24",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "kmm\npn ll . tnʿr\nʿrš .\nʿ"
+      },
+      "words": [
+        {
+          "signSpan": "ilm . ",
+          "surface": "ilm",
+          "tokenId": 211865
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "kmm",
+          "comments": [],
+          "gloss": "ditto",
+          "id": "20f87599-9062-57cb-a9bf-bd51e70f6e5d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01822",
+              "references": {
+                "glos": {
+                  "key": "1:|k| (5)#5",
+                  "label": "|k| (5) → kmm",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "adv.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "648c4068-d084-541f-9b8c-8a564bd15f3a",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 24",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "kmm",
+        "prefix": "d \nalnd ṯn šm\ninš ilm . ",
+        "start": {
+          "line": "KTU 1.132 24",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "\npn ll . tnʿr\nʿrš .\nʿrb "
+      },
+      "words": [
+        {
+          "signSpan": "kmm",
+          "surface": "kmm",
+          "tokenId": 211866
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "pn(m/",
+          "comments": [],
+          "gloss": "face",
+          "id": "a14ad538-13a0-5987-998d-bc387a1bd61d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02726",
+              "references": {
+                "glos": {
+                  "key": "2:|p-n|#3",
+                  "label": "|p-n| → pnm",
+                  "locator": "vol. 2"
+                }
+              },
+              "sense": "ULR-02726-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. cstr. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "pn",
+          "comments": [],
+          "gloss": "lest",
+          "id": "cd10ca55-ba8f-5f48-acb4-fb8c769b560a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02721"
+            }
+          ],
+          "parallels": [],
+          "pos": "functor",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "c88e4463-2dc0-50fc-9da4-06d6417e8621",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 25",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "pn ",
+        "prefix": "lnd ṯn šm\ninš ilm . kmm\n",
+        "start": {
+          "line": "KTU 1.132 25",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ll . tnʿr\nʿrš .\nʿrb špš\n"
+      },
+      "words": [
+        {
+          "signSpan": "pn ",
+          "surface": "pn",
+          "tokenId": 211867
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ll(I)/",
+          "comments": [],
+          "gloss": "night",
+          "id": "05d69919-68b1-561a-a1cf-394a5b9cb9c9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02015",
+              "references": {
+                "glos": {
+                  "key": "2:|l-y-l(-y)|#3",
+                  "label": "|l-y-l(-y)| → ll",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "cf54f8eb-40f7-50fb-be08-016225016c6c",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 25",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ll . ",
+        "prefix": " ṯn šm\ninš ilm . kmm\npn ",
+        "start": {
+          "line": "KTU 1.132 25",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "suffix": "tnʿr\nʿrš .\nʿrb špš\nw ḥl "
+      },
+      "words": [
+        {
+          "signSpan": "ll . ",
+          "surface": "ll",
+          "tokenId": 211868
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t!nˤr[",
+          "comments": [],
+          "gloss": "to shake",
+          "id": "30b214d4-29e8-5e44-b77a-47a499840b3a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00227",
+              "references": {
+                "glos": {
+                  "key": "2:|n-ʕ-r| (2)#1",
+                  "label": "|n-ʕ-r| (2) → |n-ʕ-r|",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. 3 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t=!nˤr[",
+          "comments": [],
+          "gloss": "to shake",
+          "id": "4ce586b3-c4e1-5a2f-984f-0533d9ab02bb",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00227",
+              "references": {
+                "glos": {
+                  "key": "2:|n-ʕ-r| (2)#1",
+                  "label": "|n-ʕ-r| (2) → |n-ʕ-r|",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. 2 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t==!nˤr[",
+          "comments": [],
+          "gloss": "to shake",
+          "id": "53a64736-a174-59fb-8050-7ac8371aa206",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00227",
+              "references": {
+                "glos": {
+                  "key": "2:|n-ʕ-r| (2)#1",
+                  "label": "|n-ʕ-r| (2) → |n-ʕ-r|",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. 2 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!nˤr[",
+          "comments": [],
+          "gloss": "to shake",
+          "id": "010fbfda-179f-543e-a81d-4b1aa1ee1e7b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00227",
+              "references": {
+                "glos": {
+                  "key": "2:|n-ʕ-r| (2)#1",
+                  "label": "|n-ʕ-r| (2) → |n-ʕ-r|",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. 3 m. du.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!nˤr[:w",
+          "comments": [],
+          "gloss": "to shake",
+          "id": "f9854ffa-799d-51fa-ab1b-0cc3ff949e6a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00227",
+              "references": {
+                "glos": {
+                  "key": "2:|n-ʕ-r| (2)#1",
+                  "label": "|n-ʕ-r| (2) → |n-ʕ-r|",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. 3 m. pl.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t===!nˤr[",
+          "comments": [],
+          "gloss": "to shake",
+          "id": "d92ea388-322d-59de-b6ee-ebbd71150489",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00227",
+              "references": {
+                "glos": {
+                  "key": "2:|n-ʕ-r| (2)#1",
+                  "label": "|n-ʕ-r| (2) → |n-ʕ-r|",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. 2 m. pl.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "3bd007a1-76cb-57e3-b7be-51852b581f9a",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 25",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "tnʿr",
+        "prefix": "m\ninš ilm . kmm\npn ll . ",
+        "start": {
+          "line": "KTU 1.132 25",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\nʿrš .\nʿrb špš\nw ḥl mlk"
+      },
+      "words": [
+        {
+          "signSpan": "tnʿr",
+          "surface": "tnˤr",
+          "tokenId": 211869
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤrš/",
+          "comments": [],
+          "gloss": "bed",
+          "id": "593847c3-8c7b-557d-8ce6-6c97de020c90",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04237",
+              "references": {
+                "glos": {
+                  "key": "1:|ʕ-r-s2|#2",
+                  "label": "|ʕ-r-s²| → ʕrs¹",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "4a78d4cf-05f8-50fe-bbf2-b7cc42f92f83",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 26",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "ʿrš .",
+        "prefix": " ilm . kmm\npn ll . tnʿr\n",
+        "start": {
+          "line": "KTU 1.132 26",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nʿrb špš\nw ḥl mlk"
+      },
+      "words": [
+        {
+          "signSpan": "ʿrš .",
+          "surface": "ˤrš",
+          "tokenId": 211870
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤrb[",
+          "comments": [],
+          "gloss": "to enter",
+          "id": "5cf97712-8d1f-57b1-a97b-97a8744ef816",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00479",
+              "references": {
+                "glos": {
+                  "key": "1:|ɣ-r-b| (1)#1",
+                  "label": "|ɣ-r-b| (1) → |ʕ-r-b| (A)",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ˤrb[:w",
+          "comments": [],
+          "gloss": "to enter",
+          "id": "262c3edc-e2dc-5572-aac5-f3ab4d798dcb",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00479",
+              "references": {
+                "glos": {
+                  "key": "1:|ɣ-r-b| (1)#1",
+                  "label": "|ɣ-r-b| (1) → |ʕ-r-b| (A)",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. pl.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ˤrb(I)/",
+          "comments": [],
+          "gloss": "entry",
+          "id": "f74ca54b-1285-58ea-a383-eb57cc1a611a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04219",
+              "references": {
+                "glos": {
+                  "key": "1:|ɣ-r-b| (1)#3",
+                  "label": "|ɣ-r-b| (1) → ʕrb (A)",
+                  "locator": "vol. 1"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "78bd01fb-2a6f-53f9-80cc-cc9a4f803717",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 27",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "ʿrb ",
+        "prefix": " kmm\npn ll . tnʿr\nʿrš .\n",
+        "start": {
+          "line": "KTU 1.132 27",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "špš\nw ḥl mlk"
+      },
+      "words": [
+        {
+          "signSpan": "ʿrb ",
+          "surface": "ˤrb",
+          "tokenId": 211871
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "špš/",
+          "comments": [],
+          "gloss": "Šapšu/Shapsh/Shapshu",
+          "id": "a2d3cb0f-7509-56c4-a7d7-2cc67fa9bbb3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-4hf1eh",
+              "references": {
+                "glos": {
+                  "key": "2:|S-m-s1|#5",
+                  "label": "|S-m-s¹| → s¹ps¹",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "DN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "špš/",
+          "comments": [],
+          "gloss": "sun",
+          "id": "cb259f02-29c5-5835-b6b7-29aa2b2cecda",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03972",
+              "references": {
+                "glos": {
+                  "key": "2:|S-m-s1|#5",
+                  "label": "|S-m-s¹| → s¹ps¹",
+                  "locator": "vol. 2"
+                }
+              }
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "e886f0bd-20d8-577c-b762-78f059506beb",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 27",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "špš",
+        "prefix": "\npn ll . tnʿr\nʿrš .\nʿrb ",
+        "start": {
+          "line": "KTU 1.132 27",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "\nw ḥl mlk"
+      },
+      "words": [
+        {
+          "signSpan": "špš",
+          "surface": "špš",
+          "tokenId": 211872
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "7da87208-ade8-5f5a-9893-21c0073cfce0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "21b6aff4-8ad4-558e-afc1-289ae2e27638",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 28",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "w ",
+        "prefix": "ll . tnʿr\nʿrš .\nʿrb špš\n",
+        "start": {
+          "line": "KTU 1.132 28",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ḥl mlk"
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 211873
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḥl(I)/",
+          "comments": [],
+          "gloss": "strength",
+          "id": "4379b952-8b40-5d10-bada-d8350f909717",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04361",
+              "references": {
+                "glos": {
+                  "label": "|H-y-l| → ħl (A); |ħ-l-l| (1) → ħl (B)"
+                }
+              },
+              "sense": "ULR-04361-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ḥl(II)/",
+          "comments": [],
+          "gloss": "desacralised",
+          "id": "ae87a8c0-6caf-552e-a5a7-f1ef62d7e132",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04362"
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "78481a2b-7d6c-5dc2-aaff-9f9c9b4a1c5d",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 28",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "ḥl ",
+        "prefix": " . tnʿr\nʿrš .\nʿrb špš\nw ",
+        "start": {
+          "line": "KTU 1.132 28",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "mlk"
+      },
+      "words": [
+        {
+          "signSpan": "ḥl ",
+          "surface": "ḥl",
+          "tokenId": 211874
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mlk(I)/",
+          "comments": [],
+          "gloss": "king",
+          "id": "6e85a812-ea1d-56d6-9be4-2836a5626403",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05771"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-13T18:44:21.296155+00:00"
+      },
+      "id": "ab3bb170-0a67-5dbf-8702-203c4c9ebd20",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 28",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "mlk",
+        "prefix": "tnʿr\nʿrš .\nʿrb špš\nw ḥl ",
+        "start": {
+          "line": "KTU 1.132 28",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "mlk",
+          "surface": "mlk",
+          "tokenId": 211875
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "5ae67034e1a7ed21c52eea17f38625ab51b7db194c6ca627b067dac032196aca",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 3,
+  "tablet": "KTU 1.132"
+}

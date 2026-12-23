@@ -1,0 +1,464 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [],
+          "gloss": "",
+          "id": "4248b1df-295b-520c-88bf-655273f23ec4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "f63a4207-83be-50ee-9f53-fe43abaa8d00",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.43 1",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "[    ]x[    ]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 2.43 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[    ]mḫ[    ]\n[    ]xr"
+      },
+      "words": [
+        {
+          "signSpan": "[    ]x[    ]    ",
+          "surface": "x",
+          "tokenId": 216122
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The signs are not certain: after m stands y, or ḫ and one more sign (Pardee, “RS 18.113A+B” (2012), p. 173)."
+                }
+              ],
+              "created": "2026-12-22T11:23:32.837141+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "2a883d11-375e-5404-84bd-5989baddf004",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "d6090685-47f1-5c45-8317-dcd43a443efc",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.43 2",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "[    ]mḫ[    ]",
+        "prefix": "[    ]x[    ]\n",
+        "start": {
+          "line": "KTU 2.43 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[    ]xr . tbʿ[    ]\n[ "
+      },
+      "words": [
+        {
+          "signSpan": "[    ]mḫ[    ]    ",
+          "surface": "mḫ",
+          "tokenId": 216123
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [],
+          "gloss": "",
+          "id": "c9c23f55-e3dc-58ff-9ed2-0162e4f953c1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "547c1892-a289-59df-877b-bb0fc86cbc35",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.43 3",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "[    ]xr . ",
+        "prefix": "]x[    ]\n[    ]mḫ[    ]\n",
+        "start": {
+          "line": "KTU 2.43 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "tbʿ[    ]\n[     ] [m]lk "
+      },
+      "words": [
+        {
+          "signSpan": "[    ]xr   ",
+          "surface": "xr",
+          "tokenId": 216124
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "tbˤ[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "4212",
+                    "label": "/t-b-ʕ/",
+                    "locator": "3rd ed. · p.844–p.845"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, /t-b-ʕ/, p.844–p.845"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The context is lost."
+                }
+              ],
+              "created": "2026-12-22T11:23:32.837141+00:00"
+            }
+          ],
+          "gloss": "to go, leave, depart",
+          "id": "7db1a945-210e-5d4b-98a6-235b9290ba22",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00318",
+              "sense": "ULR-00318-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "7494c26d-eef0-552a-8281-d792f0a122ec",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.43 3",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "tbʿ[    ]",
+        "prefix": "   ]mḫ[    ]\n[    ]xr . ",
+        "start": {
+          "line": "KTU 2.43 3",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "\n[     ] [m]lk . ʿm[    "
+      },
+      "words": [
+        {
+          "signSpan": "tbʿ[    ]    ",
+          "surface": "tbˤ",
+          "tokenId": 216125
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [],
+          "gloss": "",
+          "id": "8f6f3a87-a515-565f-9387-e4bf73150b97",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "245e7b29-24d9-576b-b72d-756e43a95fe7",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.43 4",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "[     ]",
+        "prefix": " ]\n[    ]xr . tbʿ[    ]\n",
+        "start": {
+          "line": "KTU 2.43 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " [m]lk . ʿm[    ]\n[    ]"
+      },
+      "words": [
+        {
+          "signSpan": "[     ]     ",
+          "surface": "",
+          "tokenId": 216126
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mlk(I)/",
+          "comments": [],
+          "gloss": "king",
+          "id": "d7afd562-e838-529f-aaa2-6282afbd39e9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05771"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "3235610d-b4f3-5502-8cf3-b0a07b99c0c2",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.43 4",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "[m]lk . ",
+        "prefix": "]xr . tbʿ[    ]\n[     ] ",
+        "start": {
+          "line": "KTU 2.43 4",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "ʿm[    ]\n[    ]ykn[    ]"
+      },
+      "words": [
+        {
+          "signSpan": "[m]lk   ",
+          "surface": "mlk",
+          "tokenId": 216127
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤm(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee, “RS 18.113A+B” (2012), p. 171 sees only ʕ and a trace."
+                }
+              ],
+              "created": "2026-12-22T11:23:32.837141+00:00"
+            }
+          ],
+          "gloss": "to",
+          "id": "f51bf84f-ab3f-54fb-ab7e-dd344e8c2860",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04150"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "4ecfdd91-89c2-5ea1-8633-b5fd121eea65",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.43 4",
+          "occurrence": 1,
+          "offset": 24
+        },
+        "exact": "ʿm[    ]",
+        "prefix": "ʿ[    ]\n[     ] [m]lk . ",
+        "start": {
+          "line": "KTU 2.43 4",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "suffix": "\n[    ]ykn[    ]\n[    ]x"
+      },
+      "words": [
+        {
+          "signSpan": "ʿm[    ]    ",
+          "surface": "ˤm",
+          "tokenId": 216128
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!kn[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "2298",
+                    "label": "/k-n/",
+                    "locator": "3rd ed. · p.442–p.443"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, /k-n/, p.442–p.443"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The context is lost."
+                }
+              ],
+              "created": "2026-12-22T11:23:32.837141+00:00"
+            }
+          ],
+          "gloss": "to be",
+          "id": "226d05a0-184f-5710-b865-aa3cb690f462",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00129",
+              "sense": "ULR-00129-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "f7af41e5-6bad-5782-af68-79a6f425b292",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.43 5",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "[    ]ykn[    ]",
+        "prefix": "     ] [m]lk . ʿm[    ]\n",
+        "start": {
+          "line": "KTU 2.43 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[    ]x[    ]"
+      },
+      "words": [
+        {
+          "signSpan": "[    ]ykn[    ]    ",
+          "surface": "ykn",
+          "tokenId": 216129
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [],
+          "gloss": "",
+          "id": "55893d8a-ac98-5331-be10-10b3eed00b3b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "id": "1f7afb38-bae1-56f1-8e35-2161a62a13f0",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 2.43 6",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "[    ]x[    ]",
+        "prefix": "m[    ]\n[    ]ykn[    ]\n",
+        "start": {
+          "line": "KTU 2.43 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[    ]x[    ]    ",
+          "surface": "x",
+          "tokenId": 216130
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "0960807856fdaa9b654dc9dd0f028e2e53fd30db3aff15eca9e075533909352b",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 3,
+  "tablet": "KTU 2.43"
+}

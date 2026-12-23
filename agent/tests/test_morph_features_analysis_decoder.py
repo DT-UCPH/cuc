@@ -37,6 +37,15 @@ class AnalysisDecoderTest(unittest.TestCase):
         self.assertEqual(
             explicit_suffix_conjugation_features(decode_analysis("qtl[t==")), ("2", "f.", "sg.")
         )
+        self.assertEqual(
+            explicit_suffix_conjugation_features(decode_analysis("qtl[tm=")), ("2", "m.", "du.")
+        )
+        self.assertEqual(
+            explicit_suffix_conjugation_features(decode_analysis("qtl[tm==")), ("2", "f.", "du.")
+        )
+        self.assertEqual(
+            explicit_suffix_conjugation_features(decode_analysis("qtl[tm")), ("2", "c.", "pl.")
+        )
 
     def test_marks_infinitive_and_participle(self) -> None:
         self.assertTrue(decode_analysis("!!rgm[/").is_infinitive)

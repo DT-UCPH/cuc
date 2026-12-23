@@ -1,0 +1,58 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "btl(t/t",
+          "comments": [],
+          "gloss": "virgin",
+          "id": "b3119425-1510-5285-bd04-0797248574a4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01143"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Alex",
+        "updated": "2026-12-21T18:25:08.139019+00:00"
+      },
+      "id": "3f25f236-0bb0-5495-b5d3-74b126710f4f",
+      "role": "primary",
+      "target": {
+        "end": {
+          "line": "KTU 1.10 I:1",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "[          ]btlt . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 1.10 I:1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ʿnt\n[          ]pp . hkm"
+      },
+      "words": [
+        {
+          "signSpan": "[          ]btlt   ",
+          "surface": "btlt",
+          "tokenId": 196628
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "e11ab87a5025069c1453dd7039ac81cdff95a0adfd761a425a1187904b63dbe4",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 3,
+  "tablet": "KTU 1.10"
+}

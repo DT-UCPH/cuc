@@ -1655,7 +1655,7 @@
               ]
             }
           ],
-          "gloss": "1) residence",
+          "gloss": "residence",
           "id": "aac8bf62-9c3e-598b-87da-d9f96f8dd3d1",
           "language": "ugaritic",
           "lexemes": [
@@ -1794,7 +1794,7 @@
               ]
             }
           ],
-          "gloss": "4) special uses b) pl. cstr./suff. bn “sons of” > family",
+          "gloss": "son",
           "id": "84d0637c-f1f5-5ab0-9626-0735b7b9623c",
           "language": "ugaritic",
           "lexemes": [
@@ -2081,7 +2081,7 @@
               ]
             }
           ],
-          "gloss": "1) bride",
+          "gloss": "bride",
           "id": "3b93f3f5-465f-512c-86d7-5f9adf241562",
           "language": "ugaritic",
           "lexemes": [
@@ -2285,15 +2285,6 @@
                   "text": "Split bt + ar 'daughter of Light' (cf. 1.5 V:10 pdry bt ar)."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "daughter",
@@ -2348,13 +2339,27 @@
               ]
             },
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
+                  "text": "“Light”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "120"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 120"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
                 }
               ],
-              "internal": true
+              "created": "2026-12-22T12:00:00+00:00"
             }
           ],
           "gloss": "light",
@@ -2367,6 +2372,46 @@
           ],
           "parallels": [],
           "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ar/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Daughter of ʾAru”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "256"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 256"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
+            }
+          ],
+          "gloss": "Aru",
+          "id": "f817816f-ea51-5930-b9ee-4a14666ab174",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-qgk19x",
+              "sense": "ULR-qgk19x-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2536,9 +2581,32 @@
                   "text": "bt rb 'daughter of Drizzle'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Rain” or “shower”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "120"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 120"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
             }
           ],
-          "gloss": "1) drizzle b) bt rb “daugh- ter of drizzle”",
+          "gloss": "drizzle",
           "id": "ccbcc8bf-3dc4-5e3c-b1f9-92f001eae982",
           "language": "ugaritic",
           "lexemes": [
@@ -2548,6 +2616,45 @@
           ],
           "parallels": [],
           "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "rb/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Daughter of Rabbu”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "256"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 256"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
+            }
+          ],
+          "gloss": "Rabbu",
+          "id": "47aee0ba-ec58-576c-8b12-5ba2ad5eb206",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-4ryaya"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2868,7 +2975,7 @@
         {
           "analysis": "rgm/m",
           "comments": [],
-          "gloss": "2) matter",
+          "gloss": "matter",
           "id": "24e040a2-ddf8-5956-8eab-a7f1f3613e3e",
           "language": "ugaritic",
           "lexemes": [
@@ -3907,7 +4014,7 @@
               ]
             }
           ],
-          "gloss": "1) gold a) in general",
+          "gloss": "gold",
           "id": "d0bac3bd-cdeb-5b2c-9445-361987337127",
           "language": "ugaritic",
           "lexemes": [
@@ -4089,7 +4196,7 @@
         {
           "analysis": "alp(II)/m",
           "comments": [],
-          "gloss": "(one, a) thousand",
+          "gloss": "thousand",
           "id": "f53fa648-b40c-5234-899e-3c446d096881",
           "language": "ugaritic",
           "lexemes": [
@@ -4113,7 +4220,7 @@
               ]
             }
           ],
-          "gloss": "(one, a) thousand",
+          "gloss": "thousand",
           "id": "71c30dd7-f90e-5766-a3e7-19f12683ea7d",
           "language": "ugaritic",
           "lexemes": [
@@ -4156,7 +4263,7 @@
         {
           "analysis": "ḫrṣ/",
           "comments": [],
-          "gloss": "1) gold a) in general",
+          "gloss": "gold",
           "id": "53337c7c-50c7-5fb0-a769-5b0b144b6950",
           "language": "ugaritic",
           "lexemes": [
@@ -4350,7 +4457,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT: NOT FOUND; Migrated from legacy reviewed tokenization."
+                  "text": "DULAT: NOT FOUND"
                 }
               ],
               "internal": true
@@ -4759,7 +4866,7 @@
     {
       "alternatives": [
         {
-          "analysis": "d+t",
+          "analysis": "d~t",
           "comments": [
             {
               "content": [
@@ -4770,7 +4877,7 @@
               ]
             }
           ],
-          "gloss": "1) the one(s) of c) specifying value",
+          "gloss": "the one(s) of",
           "id": "ba83c1ca-8248-532b-8c94-c836b1afb1ae",
           "language": "ugaritic",
           "lexemes": [
@@ -4779,7 +4886,7 @@
             }
           ],
           "parallels": [],
-          "pos": "det./rel. functor + encl. -t",
+          "pos": "det. / rel. functor + encl. -t",
           "writingSystem": "alphabetic"
         }
       ],
@@ -5051,7 +5158,7 @@
         {
           "analysis": "b",
           "comments": [],
-          "gloss": "1) spatial location e) material",
+          "gloss": "of",
           "id": "f899f6c6-baac-530f-8095-948b576a8b40",
           "language": "ugaritic",
           "lexemes": [
@@ -5094,7 +5201,7 @@
         {
           "analysis": "ksp/",
           "comments": [],
-          "gloss": "1) silver c) treatment",
+          "gloss": "silver",
           "id": "814f5c3f-adbf-5d24-b88f-6a48a359908b",
           "language": "ugaritic",
           "lexemes": [
@@ -5135,7 +5242,7 @@
     {
       "alternatives": [
         {
-          "analysis": "]š]mrḫ[t",
+          "analysis": "]š]mrḫ[t===",
           "comments": [
             {
               "content": [
@@ -5284,7 +5391,7 @@
         {
           "analysis": "ḫrṣ/",
           "comments": [],
-          "gloss": "1) gold b) in craftwork",
+          "gloss": "gold",
           "id": "7f788c1e-ed79-56e5-8db7-900c08d21147",
           "language": "ugaritic",
           "lexemes": [
@@ -5625,7 +5732,7 @@
         {
           "analysis": "d",
           "comments": [],
-          "gloss": "2) which",
+          "gloss": "which",
           "id": "34fc398d-0bea-5cdd-9414-2138daf64341",
           "language": "ugaritic",
           "lexemes": [
@@ -5772,7 +5879,7 @@
               ]
             }
           ],
-          "gloss": "1) tin c) transport",
+          "gloss": "tin",
           "id": "cc5dc899-d9dd-5170-a123-805ee53fb82d",
           "language": "ugaritic",
           "lexemes": [
@@ -5910,7 +6017,7 @@
         {
           "analysis": "d",
           "comments": [],
-          "gloss": "1) the one(s) of a) det. of quality",
+          "gloss": "the one(s) of",
           "id": "9e79f39e-478f-5fca-938e-d2467fb68944",
           "language": "ugaritic",
           "lexemes": [
@@ -6014,7 +6121,7 @@
               ]
             }
           ],
-          "gloss": "1) spatial location or pre-eminence a) upon",
+          "gloss": "upon",
           "id": "5cc92040-1e25-5f8b-bae2-49b823dee56d",
           "language": "ugaritic",
           "lexemes": [
@@ -6109,7 +6216,7 @@
         {
           "analysis": "ḫrṣ/",
           "comments": [],
-          "gloss": "1) gold b) in craftwork",
+          "gloss": "gold",
           "id": "a9c2538f-4a55-595d-997f-47a9cc004666",
           "language": "ugaritic",
           "lexemes": [
@@ -6248,7 +6355,7 @@
         {
           "analysis": "d",
           "comments": [],
-          "gloss": "2) which",
+          "gloss": "which",
           "id": "f18f37fc-8a01-51bd-af06-ab4e37fb39ad",
           "language": "ugaritic",
           "lexemes": [
@@ -6533,7 +6640,7 @@
         {
           "analysis": "arṣ/",
           "comments": [],
-          "gloss": "3) lower world",
+          "gloss": "lower world",
           "id": "720beb49-c9e7-527d-a25d-8ac563ab24f8",
           "language": "ugaritic",
           "lexemes": [
@@ -6922,7 +7029,7 @@
               ]
             }
           ],
-          "gloss": "1) country",
+          "gloss": "country",
           "id": "343b9a4e-aed7-5644-bc72-e365afa9db92",
           "language": "ugaritic",
           "lexemes": [
@@ -7017,7 +7124,7 @@
         {
           "analysis": "d",
           "comments": [],
-          "gloss": "2) which",
+          "gloss": "which",
           "id": "8baf4c66-2225-534f-9942-425d98a17e36",
           "language": "ugaritic",
           "lexemes": [
@@ -7480,7 +7587,7 @@
         {
           "analysis": "abn/",
           "comments": [],
-          "gloss": "3) weight",
+          "gloss": "weight",
           "id": "1c6853de-1766-555b-82ca-734f0e8dba26",
           "language": "ugaritic",
           "lexemes": [
@@ -7844,7 +7951,7 @@
         {
           "analysis": "ymn(I)/+h",
           "comments": [],
-          "gloss": "1) right (side) a) right (hand)",
+          "gloss": "right (side)",
           "id": "99c74b84-5149-56de-b08f-6482027a1151",
           "language": "ugaritic",
           "lexemes": [
@@ -7982,7 +8089,7 @@
               ]
             }
           ],
-          "gloss": "1) flesh",
+          "gloss": "flesh",
           "id": "0d765037-2707-5539-8655-b4b167e3d2ca",
           "language": "ugaritic",
           "lexemes": [
@@ -8172,7 +8279,7 @@
         {
           "analysis": "ym(II)/",
           "comments": [],
-          "gloss": "1) sea",
+          "gloss": "sea",
           "id": "347bfd4d-44cc-5c05-9990-8f9f3f13a949",
           "language": "ugaritic",
           "lexemes": [
@@ -8224,7 +8331,7 @@
               ]
             }
           ],
-          "gloss": "2) double",
+          "gloss": "double",
           "id": "bd6303ed-f1e5-5179-a02c-497be8f5445e",
           "language": "ugaritic",
           "lexemes": [
@@ -8362,7 +8469,7 @@
               ]
             }
           ],
-          "gloss": "1) river",
+          "gloss": "river",
           "id": "ab9c2195-3ebf-5fd0-83a6-0e4153be4992",
           "language": "ugaritic",
           "lexemes": [
@@ -8403,7 +8510,7 @@
     {
       "alternatives": [
         {
-          "analysis": "št[t",
+          "analysis": "št[t===",
           "comments": [
             {
               "content": [
@@ -8543,7 +8650,7 @@
         {
           "analysis": "iš(t/t",
           "comments": [],
-          "gloss": "1) fire",
+          "gloss": "fire",
           "id": "33aecb93-0abb-5021-9f5a-1e3da57c022a",
           "language": "ugaritic",
           "lexemes": [
@@ -8734,7 +8841,7 @@
               ]
             }
           ],
-          "gloss": "1) ember",
+          "gloss": "ember",
           "id": "4ac18afc-4118-5484-b87b-8a0d709c44f4",
           "language": "ugaritic",
           "lexemes": [
@@ -9125,7 +9232,7 @@
         {
           "analysis": "bn&w(t(II)/t=",
           "comments": [],
-          "gloss": "2) creature",
+          "gloss": "creature",
           "id": "9bceff72-c410-52fe-9e69-3f550981a551",
           "language": "ugaritic",
           "lexemes": [
@@ -9264,7 +9371,7 @@
         {
           "analysis": "ˤn(I)/+h",
           "comments": [],
-          "gloss": "1) eye a) ʕn bʕl qdm ydh the eye(/s) of DN precede(s) his hands",
+          "gloss": "eye",
           "id": "66fea360-75a3-5458-a617-39cf4efdfc43",
           "language": "ugaritic",
           "lexemes": [
@@ -9308,7 +9415,7 @@
         {
           "analysis": "w",
           "comments": [],
-          "gloss": "3) in the correlation protasis-apodosis",
+          "gloss": "then",
           "id": "82b89d1e-5567-528d-9792-4dc8e3b19be3",
           "language": "ugaritic",
           "lexemes": [
@@ -10164,7 +10271,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!](n]ṯbr[",
+          "analysis": "!t!(]n]ṯbr[",
           "comments": [
             {
               "content": [
@@ -11074,7 +11181,7 @@
     {
       "alternatives": [
         {
-          "analysis": "mġy[t",
+          "analysis": "mġy[t===",
           "comments": [
             {
               "content": [
@@ -11267,7 +11374,7 @@
         {
           "analysis": "hm(I)",
           "comments": [],
-          "gloss": "1) they",
+          "gloss": "they",
           "id": "eef3ac7e-c7a0-5982-ad16-966b11fa1635",
           "language": "ugaritic",
           "lexemes": [
@@ -11363,7 +11470,7 @@
         {
           "analysis": "bn(I)/+y",
           "comments": [],
-          "gloss": "4) special uses b) pl. cstr./suff. bn “sons of” > family",
+          "gloss": "son",
           "id": "4c1e0d01-c09f-5cdb-87b6-2327bcf0e9b4",
           "language": "ugaritic",
           "lexemes": [
@@ -11616,7 +11723,7 @@
               ]
             }
           ],
-          "gloss": "2) reflection",
+          "gloss": "reflection",
           "id": "3648dd13-78f4-5bde-b78e-33e2f23a4190",
           "language": "ugaritic",
           "lexemes": [
@@ -11659,7 +11766,7 @@
         {
           "analysis": "ksp/",
           "comments": [],
-          "gloss": "1) silver a) 4.738",
+          "gloss": "silver",
           "id": "ce9880ff-994a-5299-8c98-6e9355fdba79",
           "language": "ugaritic",
           "lexemes": [
@@ -11982,7 +12089,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "nr ḫrṣ 'the glitter of gold'. | Migrated from legacy reviewed tokenization."
+                  "text": "nr ḫrṣ 'the glitter of gold'."
                 }
               ]
             }
@@ -12006,7 +12113,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "nr ḫrṣ 'the glitter of gold'. | Migrated from legacy reviewed tokenization."
+                  "text": "nr ḫrṣ 'the glitter of gold'."
                 }
               ]
             }
@@ -12054,7 +12161,7 @@
         {
           "analysis": "ḫrṣ/",
           "comments": [],
-          "gloss": "1) gold a) in general",
+          "gloss": "gold",
           "id": "cc97fe1b-b83f-5bd8-aa04-25554994b454",
           "language": "ugaritic",
           "lexemes": [
@@ -12105,6 +12212,17 @@
                   "text": "'Lady Athirat of the Sea rejoices'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: The part of speech says 3 f. sg., but the form has no ending -t. Should the infinitive, as in EUPT, stand first? The same question arises for šmḫ in V:20 and ṣḥq in V:25."
+                }
+              ],
+              "created": "2026-12-22T13:00:00+00:00",
+              "internal": true
             }
           ],
           "gloss": "to be glad",
@@ -12130,6 +12248,29 @@
                   "text": "EUPT: G-Inf. (narrative infinitive)."
                 }
               ]
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative infinitive (§73.531). For this passage see "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "484"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 484"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
             }
           ],
           "gloss": "to be glad, rejoice",
@@ -12400,7 +12541,7 @@
         {
           "analysis": "ġlm/+h",
           "comments": [],
-          "gloss": "1) boy",
+          "gloss": "boy",
           "id": "40d2f843-31dc-5b3c-a23b-aab9e40cd589",
           "language": "ugaritic",
           "lexemes": [
@@ -12451,15 +12592,6 @@
                   "text": "Split k + tṣḥ written together: 'does she cry'."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "yes",
@@ -12512,15 +12644,6 @@
                   "text": "Split k + tṣḥ written together: 'does she cry'."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "to exclaim, shout",
@@ -12678,15 +12801,6 @@
                   "text": "DULAT (II:30): mkṯr apq[ym] 'expert of the source of the sea'."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "spring",
@@ -12739,15 +12853,6 @@
                   "text": "DULAT (II:30): mkṯr apq[ym] 'expert of the source of the sea'."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "sea",
@@ -13088,7 +13193,7 @@
               ]
             }
           ],
-          "gloss": "1) into the hands of",
+          "gloss": "into the hands of",
           "id": "ca0f1795-3633-5528-8ad4-08a5b7a682d7",
           "language": "ugaritic",
           "lexemes": [
@@ -13235,7 +13340,7 @@
         {
           "analysis": "ˤl(I)",
           "comments": [],
-          "gloss": "1) spatial location or pre-eminence b) in",
+          "gloss": "on",
           "id": "1e32663a-ba7d-53b6-8bef-ff3eb13eccd4",
           "language": "ugaritic",
           "lexemes": [
@@ -13520,16 +13625,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "2de65b22-0911-5ad9-b179-9ccd365b2306",
           "language": "ugaritic",
@@ -13625,7 +13721,7 @@
               ]
             }
           ],
-          "gloss": "2) DN",
+          "gloss": "Yammu",
           "id": "5c827906-87b9-59b8-8ecd-40524216e4a0",
           "language": "ugaritic",
           "lexemes": [
@@ -13710,17 +13806,7 @@
       "alternatives": [
         {
           "analysis": "d",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "the one(s) of",
           "id": "07bb67db-ec59-53ec-bf16-cd36d8835dd1",
           "language": "ugaritic",
@@ -13768,7 +13854,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization. DULAT: NOT FOUND."
+                  "text": "DULAT: NOT FOUND."
                 }
               ],
               "internal": true
@@ -13787,15 +13873,26 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "",
+          "analysis": "~n",
           "comments": [
             {
               "content": [
                 {
                   "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization. DULAT: NOT FOUND."
+                  "text": "DULAT: NOT FOUND."
                 }
               ],
+              "internal": true
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: Does restored [n] here represent the contracted suffix -n (IV), as in 1.5 V:5, or the enclitic -n (I)? The preceding word is broken."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00",
               "internal": true
             }
           ],
@@ -13808,7 +13905,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb",
+          "pos": "contracted suff. pn. 3 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -14056,16 +14153,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "cf6e1376-9d66-5bca-8e51-e6262e0dda94",
           "language": "ugaritic",
@@ -14194,16 +14282,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "a45cd721-a5a8-529c-bba6-11f3bacb02a2",
           "language": "ugaritic",
@@ -14247,7 +14326,7 @@
         {
           "analysis": "m&h",
           "comments": [],
-          "gloss": "2) anything",
+          "gloss": "anything",
           "id": "b4b7ce09-6185-514b-97f3-bfb44d4ca676",
           "language": "ugaritic",
           "lexemes": [
@@ -14471,16 +14550,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "2488d76e-b349-56cf-942d-7b8e9b5919f7",
           "language": "ugaritic",
@@ -14781,16 +14851,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "40f418ba-844b-571b-9c44-3807e68c5185",
           "language": "ugaritic",
@@ -15091,17 +15152,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "2e19dd38-263f-58a1-b727-af85e688b03d",
           "language": "ugaritic",
@@ -15862,7 +15913,7 @@
         {
           "analysis": "rḥ(I)/",
           "comments": [],
-          "gloss": "2) gust",
+          "gloss": "gust",
           "id": "34118b06-a6aa-5b12-ab54-4ea70743b2ed",
           "language": "ugaritic",
           "lexemes": [
@@ -16058,7 +16109,7 @@
         {
           "analysis": "d",
           "comments": [],
-          "gloss": "4) in compound conjunctions",
+          "gloss": "that",
           "id": "325c96df-fdaf-5d25-bb27-02857c983c3e",
           "language": "ugaritic",
           "lexemes": [
@@ -16306,7 +16357,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!]t]ˤdd[",
+          "analysis": "!y!]t]ˤdd[:d",
           "comments": [
             {
               "content": [
@@ -16737,7 +16788,7 @@
         {
           "analysis": "w",
           "comments": [],
-          "gloss": "3) in the correlation protasis-apodosis",
+          "gloss": "then",
           "id": "c2336f77-26a3-509b-a791-6b79889d2be2",
           "language": "ugaritic",
           "lexemes": [
@@ -16899,7 +16950,7 @@
         {
           "analysis": "tk/",
           "comments": [],
-          "gloss": "1) in",
+          "gloss": "in",
           "id": "30a68f63-393c-596a-91fd-4c9e1e3c2a43",
           "language": "ugaritic",
           "lexemes": [
@@ -16975,7 +17026,7 @@
               ]
             }
           ],
-          "gloss": "1) assembly a) Assembly",
+          "gloss": "assembly",
           "id": "28cfd48f-dc90-5b82-97b6-c36324816444",
           "language": "ugaritic",
           "lexemes": [
@@ -17208,7 +17259,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT: NOT FOUND | Migrated from legacy reviewed tokenization."
+                  "text": "DULAT: NOT FOUND"
                 }
               ]
             }
@@ -17593,7 +17644,7 @@
               ]
             }
           ],
-          "gloss": "1) the numeral two b) ge",
+          "gloss": "two",
           "id": "4258172f-ba05-5112-814d-9f26d41b737a",
           "language": "ugaritic",
           "lexemes": [
@@ -17636,7 +17687,7 @@
         {
           "analysis": "dbḥ/m",
           "comments": [],
-          "gloss": "1) sacrifice",
+          "gloss": "sacrifice",
           "id": "1d5c49d5-925f-5157-8961-2d0719ae5741",
           "language": "ugaritic",
           "lexemes": [
@@ -17784,7 +17835,7 @@
               ]
             }
           ],
-          "gloss": "1) the numeral three a) elliptical syntagms",
+          "gloss": "three",
           "id": "29b4bc59-91dc-58a2-8bfc-3f4d66c987c8",
           "language": "ugaritic",
           "lexemes": [
@@ -17922,7 +17973,7 @@
               ]
             }
           ],
-          "gloss": "1) sacrifice",
+          "gloss": "sacrifice",
           "id": "a1d6c23c-71f8-582c-81ce-dced986bf599",
           "language": "ugaritic",
           "lexemes": [
@@ -18372,7 +18423,7 @@
     {
       "alternatives": [
         {
-          "analysis": "am&h(t/t=",
+          "analysis": "am&h(t(I)/t=",
           "comments": [
             {
               "content": [
@@ -18383,7 +18434,7 @@
               ]
             }
           ],
-          "gloss": "1) female slave",
+          "gloss": "female slave",
           "id": "7bb0ae12-7e5c-5550-a5c3-21e0bc54b8a4",
           "language": "ugaritic",
           "lexemes": [
@@ -18795,7 +18846,7 @@
     {
       "alternatives": [
         {
-          "analysis": "am&h(t/t=",
+          "analysis": "am&h(t(I)/t=",
           "comments": [
             {
               "content": [
@@ -18858,7 +18909,7 @@
               ]
             }
           ],
-          "gloss": "3) after",
+          "gloss": "after",
           "id": "1959a02d-8f0e-5df0-beaf-5bf6941d1487",
           "language": "ugaritic",
           "lexemes": [
@@ -19029,7 +19080,7 @@
     {
       "alternatives": [
         {
-          "analysis": "mġy[t",
+          "analysis": "mġy[t===",
           "comments": [
             {
               "content": [
@@ -19351,7 +19402,7 @@
         {
           "analysis": "!t!ġẓy[:d~n",
           "comments": [],
-          "gloss": "1) to win over",
+          "gloss": "to win over",
           "id": "cac2612d-0044-5721-a477-972c45e4691b",
           "language": "ugaritic",
           "lexemes": [
@@ -19531,7 +19582,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!ˤn(y[",
+          "analysis": "!t!ˤn(y(I)[",
           "comments": [
             {
               "content": [
@@ -20066,7 +20117,7 @@
     {
       "alternatives": [
         {
-          "analysis": "mgn[tm:d",
+          "analysis": "mgn[tm=:d",
           "comments": [
             {
               "content": [
@@ -20302,7 +20353,7 @@
         {
           "analysis": "hm(II)",
           "comments": [],
-          "gloss": "2) perhaps …? (interr. functor) b) in compound question",
+          "gloss": "or?",
           "id": "3379747c-7c9b-54c9-a970-875c114a2dde",
           "language": "ugaritic",
           "lexemes": [
@@ -20344,7 +20395,7 @@
     {
       "alternatives": [
         {
-          "analysis": "ġẓ(y[tm",
+          "analysis": "ġẓ(y[tm=",
           "comments": [
             {
               "content": [
@@ -20368,7 +20419,7 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "ġẓ(y[tm:d",
+          "analysis": "ġẓ(y[tm=:d",
           "comments": [
             {
               "content": [
@@ -20558,7 +20609,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!ˤn(y[",
+          "analysis": "!t!ˤn(y(I)[",
           "comments": [
             {
               "content": [
@@ -21176,7 +21227,7 @@
               ]
             }
           ],
-          "gloss": "1) he",
+          "gloss": "he",
           "id": "9982122e-def1-534d-b77c-7d228ce7e887",
           "language": "ugaritic",
           "lexemes": [
@@ -21348,16 +21399,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "55115b0e-3a32-5a1e-ba5d-a981db2f3bce",
           "language": "ugaritic",
@@ -21400,16 +21442,7 @@
       "alternatives": [
         {
           "analysis": "rb(t(I)/t",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "Lady",
           "id": "1b4d8d53-5970-53ac-b340-045754b341f9",
           "language": "ugaritic",
@@ -21538,16 +21571,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "a91daa43-0ba0-56e4-91e8-328a3ff40547",
           "language": "ugaritic",
@@ -21590,16 +21614,7 @@
       "alternatives": [
         {
           "analysis": "btl(t/t",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "virgin",
           "id": "4825049f-64ab-5aac-88d5-443deae57c57",
           "language": "ugaritic",
@@ -21693,15 +21708,6 @@
                   "text": "'they eat' (feast formula)."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "",
@@ -21745,7 +21751,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!lḥm[:w",
+          "analysis": "!t!lḥm(I)[:w",
           "comments": [
             {
               "content": [
@@ -21754,15 +21760,6 @@
                   "text": "'they eat' (feast formula)."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "to eat",
@@ -23233,15 +23230,6 @@
                   "text": "Vocative: 'O Bull El our father!'."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "bull",
@@ -23294,15 +23282,6 @@
                   "text": "Vocative: 'O Bull El our father!'."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "god",
@@ -23441,7 +23420,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!ˤn(y[",
+          "analysis": "!t!ˤn(y(I)[",
           "comments": [
             {
               "content": [
@@ -25281,7 +25260,7 @@
         {
           "analysis": "d~t",
           "comments": [],
-          "gloss": "1) the one(s) of a) det. of quality",
+          "gloss": "the one(s) of",
           "id": "06b1bc82-2174-5108-bb97-c19b2497d184",
           "language": "ugaritic",
           "lexemes": [
@@ -26327,7 +26306,7 @@
               ]
             }
           ],
-          "gloss": "1) to illuminate",
+          "gloss": "to illuminate",
           "id": "0aaa20a6-e360-5242-9571-6664751444f2",
           "language": "ugaritic",
           "lexemes": [
@@ -26465,7 +26444,7 @@
               ]
             }
           ],
-          "gloss": "1) heavenly body",
+          "gloss": "heavenly body",
           "id": "a5de0572-7ee9-54f6-a1c8-86f9fdaacf1c",
           "language": "ugaritic",
           "lexemes": [
@@ -26603,7 +26582,7 @@
               ]
             }
           ],
-          "gloss": "1) adv b) (of place) behind",
+          "gloss": "behind",
           "id": "f4c66faa-ffa5-5f0e-9771-6418c1796bc7",
           "language": "ugaritic",
           "lexemes": [
@@ -27148,7 +27127,7 @@
         {
           "analysis": "ˤm(I)",
           "comments": [],
-          "gloss": "1) relationship of direction (space and time)",
+          "gloss": "to",
           "id": "380b4853-148c-5f1a-91af-840adfdcadbd",
           "language": "ugaritic",
           "lexemes": [
@@ -27286,7 +27265,7 @@
         {
           "analysis": "nhr/m",
           "comments": [],
-          "gloss": "1) river",
+          "gloss": "river",
           "id": "37614e89-b95f-5498-a00c-05fdeb9d36f3",
           "language": "ugaritic",
           "lexemes": [
@@ -27329,7 +27308,7 @@
         {
           "analysis": "qrb/",
           "comments": [],
-          "gloss": "1) inside",
+          "gloss": "inside",
           "id": "4d8210fe-695d-58fa-8f62-9adbb3655aea",
           "language": "ugaritic",
           "lexemes": [
@@ -27752,7 +27731,7 @@
         {
           "analysis": "mlk(I)/",
           "comments": [],
-          "gloss": "1) king e) part of the divine titulary (cf. Rahmouni DEAUT 4ff.)",
+          "gloss": "king",
           "id": "d3558783-abdf-5c80-9dae-8918e69605c7",
           "language": "ugaritic",
           "lexemes": [
@@ -27795,7 +27774,7 @@
         {
           "analysis": "ab/",
           "comments": [],
-          "gloss": "1) father b) espec. of El (Rahmouni DEUAT 3ff.)",
+          "gloss": "father",
           "id": "1f4f23d1-3cc4-5c30-be0b-cb85bd66b17a",
           "language": "ugaritic",
           "lexemes": [
@@ -28295,7 +28274,7 @@
               ]
             }
           ],
-          "gloss": "1) and so",
+          "gloss": "and so",
           "id": "945adfe1-ae27-5697-a5d1-f54ce706413d",
           "language": "ugaritic",
           "lexemes": [
@@ -28659,7 +28638,7 @@
         {
           "analysis": "pˤn/+h",
           "comments": [],
-          "gloss": "1) foot a) tdʕṣ pʕnm she pressed (?) (her) feet (down)",
+          "gloss": "foot",
           "id": "ca762bb5-75ef-5204-be2b-174a59b7fe2d",
           "language": "ugaritic",
           "lexemes": [
@@ -28882,7 +28861,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!krkr[",
+          "analysis": "!y!krkr[:r",
           "comments": [
             {
               "content": [
@@ -29203,7 +29182,7 @@
     {
       "alternatives": [
         {
-          "analysis": "mġy[t",
+          "analysis": "mġy[t===",
           "comments": [
             {
               "content": [
@@ -29428,7 +29407,7 @@
     {
       "alternatives": [
         {
-          "analysis": "(ʔ&atw[t",
+          "analysis": "(ʔ&atw[t===",
           "comments": [
             {
               "content": [
@@ -29619,7 +29598,7 @@
     {
       "alternatives": [
         {
-          "analysis": "rġb[t",
+          "analysis": "rġb[t==",
           "comments": [],
           "gloss": "to be hungry",
           "id": "7a5b191b-985f-51c9-8bf7-863dd709ff60",
@@ -29759,7 +29738,7 @@
         {
           "analysis": "hm(II)",
           "comments": [],
-          "gloss": "2) perhaps …? (interr. functor) b) in compound question",
+          "gloss": "or?",
           "id": "195f49eb-7c22-5f68-8b4c-622302628ebb",
           "language": "ugaritic",
           "lexemes": [
@@ -29853,7 +29832,7 @@
     {
       "alternatives": [
         {
-          "analysis": "ġm(ʔ&i[t",
+          "analysis": "ġm(ʔ&i[t==",
           "comments": [],
           "gloss": "to be thirsty",
           "id": "28346c3d-d207-5fec-9f2f-3ef55f3b9ee4",
@@ -30002,7 +29981,7 @@
               ]
             }
           ],
-          "gloss": "1) to eat",
+          "gloss": "to eat",
           "id": "cc990d9b-6d9e-5665-bd47-8bea0657f6c0",
           "language": "ugaritic",
           "lexemes": [
@@ -30046,7 +30025,7 @@
         {
           "analysis": "hm(II)",
           "comments": [],
-          "gloss": "2) perhaps …? (interr. functor) b) in compound question",
+          "gloss": "or?",
           "id": "3670dea5-deb3-5c94-85e6-846bffa1c042",
           "language": "ugaritic",
           "lexemes": [
@@ -30133,7 +30112,7 @@
         {
           "analysis": "!!lḥm(I)[",
           "comments": [],
-          "gloss": "1) to eat",
+          "gloss": "to eat",
           "id": "2f8ee840-419e-5551-9e99-7046f691e8a2",
           "language": "ugaritic",
           "lexemes": [
@@ -30177,7 +30156,7 @@
         {
           "analysis": "b",
           "comments": [],
-          "gloss": "1) spatial location a) place in which something occurs",
+          "gloss": "in",
           "id": "f2cd9713-5675-5817-bdc7-6131d9c63abc",
           "language": "ugaritic",
           "lexemes": [
@@ -30272,7 +30251,7 @@
         {
           "analysis": "lḥm/",
           "comments": [],
-          "gloss": "2) bread",
+          "gloss": "bread",
           "id": "2aaac741-7f16-513a-b15c-1210951c2d16",
           "language": "ugaritic",
           "lexemes": [
@@ -30462,7 +30441,7 @@
         {
           "analysis": "yn/",
           "comments": [],
-          "gloss": "2) measures and containers (of wine) e) other containers",
+          "gloss": "wine",
           "id": "6e98b1a3-145f-5194-801f-3a0d8a373085",
           "language": "ugaritic",
           "lexemes": [
@@ -30609,7 +30588,7 @@
               ]
             }
           ],
-          "gloss": "1) gold b) in craftwork",
+          "gloss": "gold",
           "id": "e654e005-6206-58ac-b4d0-2252f448ff28",
           "language": "ugaritic",
           "lexemes": [
@@ -30705,7 +30684,7 @@
         {
           "analysis": "ˤṣ/m",
           "comments": [],
-          "gloss": "1) tree",
+          "gloss": "tree",
           "id": "44160a6b-41ff-57fa-9647-b82121a99a38",
           "language": "ugaritic",
           "lexemes": [
@@ -30749,7 +30728,7 @@
         {
           "analysis": "hm(II)",
           "comments": [],
-          "gloss": "2) perhaps …? (interr. functor) a) in simple question",
+          "gloss": "perhaps?",
           "id": "0bc436a6-d0f3-566f-8b6e-006919bcb622",
           "language": "ugaritic",
           "lexemes": [
@@ -30888,7 +30867,7 @@
         {
           "analysis": "mlk(I)/",
           "comments": [],
-          "gloss": "1) king e) part of the divine titulary (cf. Rahmouni DEAUT 4ff.)",
+          "gloss": "king",
           "id": "0600c714-9bd8-54bd-ac41-b3daf3cec71f",
           "language": "ugaritic",
           "lexemes": [
@@ -30929,7 +30908,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!ḫss[+k",
+          "analysis": "!y!ḫss[:d+k",
           "comments": [],
           "gloss": "to remind",
           "id": "8a496bb6-bc6b-5aee-883d-cc13ae40464b",
@@ -31027,7 +31006,7 @@
               ]
             }
           ],
-          "gloss": "2) bull a) divine title",
+          "gloss": "bull",
           "id": "8edd6b69-5175-58d4-8eb3-f4865b4ba309",
           "language": "ugaritic",
           "lexemes": [
@@ -31079,7 +31058,7 @@
               ]
             }
           ],
-          "gloss": "1) to move",
+          "gloss": "to move",
           "id": "ea015c35-07ed-5c7d-a14e-f14f84c59638",
           "language": "ugaritic",
           "lexemes": [
@@ -31163,7 +31142,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!ˤn(y[",
+          "analysis": "!t!ˤn(y(I)[",
           "comments": [
             {
               "content": [
@@ -31537,7 +31516,7 @@
         {
           "analysis": "ˤm(I)",
           "comments": [],
-          "gloss": "1) relationship of direction (space and time)",
+          "gloss": "to",
           "id": "0c505d42-b183-5206-aa99-ded74d067e8c",
           "language": "ugaritic",
           "lexemes": [
@@ -32756,7 +32735,7 @@
               ]
             }
           ],
-          "gloss": "1) king e) part of the divine titulary (cf. Rahmouni DEAUT 4ff.)",
+          "gloss": "king",
           "id": "af79a3dc-27b9-5c6a-be4d-b54441cc8d71",
           "language": "ugaritic",
           "lexemes": [
@@ -33249,7 +33228,7 @@
         {
           "analysis": "w~n",
           "comments": [],
-          "gloss": "4) declarative and emphatic functor",
+          "gloss": "indeed",
           "id": "355491f2-0e1f-5ac7-9a65-73408e244f6c",
           "language": "ugaritic",
           "lexemes": [
@@ -33517,7 +33496,7 @@
         {
           "analysis": "il(I)/m",
           "comments": [],
-          "gloss": "1) god b) activities of the gods",
+          "gloss": "god",
           "id": "5d3438d1-5a65-5ba0-90e4-2bd5a7631606",
           "language": "ugaritic",
           "lexemes": [
@@ -33603,7 +33582,7 @@
         {
           "analysis": "ḥẓr/",
           "comments": [],
-          "gloss": "1) mansion",
+          "gloss": "mansion",
           "id": "e976f91d-3093-57ec-a773-5c58d31d1fe3",
           "language": "ugaritic",
           "lexemes": [
@@ -34440,6 +34419,29 @@
                   "text": "pdry bt ar 'Pidray, daughter of Light'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Light”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "128"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 128"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
             }
           ],
           "gloss": "light",
@@ -34452,6 +34454,46 @@
           ],
           "parallels": [],
           "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ar/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Daughter of ʾAru”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "259"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 259"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
+            }
+          ],
+          "gloss": "Aru",
+          "id": "20b7d1a4-6308-508a-9d47-4e96b546c095",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-qgk19x",
+              "sense": "ULR-qgk19x-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -34621,6 +34663,29 @@
                   "text": "ṭly bt rb 'Tallay, daughter of Drizzle'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Rain” or “shower”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "128"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 128"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
             }
           ],
           "gloss": "drizzle",
@@ -34633,6 +34698,45 @@
           ],
           "parallels": [],
           "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "rb/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Daughter of Rabbu”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "259"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 259"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
+            }
+          ],
+          "gloss": "Rabbu",
+          "id": "9908d69b-ecb8-5ad3-a47d-2045d74b6a17",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-4ryaya"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -35177,7 +35281,7 @@
               ]
             }
           ],
-          "gloss": "1) servant",
+          "gloss": "servant",
           "id": "f6b6a7fd-07c2-50bb-b02e-c11a127cb4d9",
           "language": "ugaritic",
           "lexemes": [
@@ -35220,7 +35324,7 @@
         {
           "analysis": "an(I)",
           "comments": [],
-          "gloss": "1) i a) subj. in NC",
+          "gloss": "I",
           "id": "aab77061-69a8-5848-88ae-bb08b69be08c",
           "language": "ugaritic",
           "lexemes": [
@@ -35272,7 +35376,7 @@
               ]
             }
           ],
-          "gloss": "1) manservant",
+          "gloss": "manservant",
           "id": "ab23fcd6-da30-52e8-8f37-781801edbf49",
           "language": "ugaritic",
           "lexemes": [
@@ -35453,7 +35557,7 @@
         {
           "analysis": "ank",
           "comments": [],
-          "gloss": "1) i a) subj. in NC",
+          "gloss": "I",
           "id": "08171c23-d905-566d-a382-296e447eb38a",
           "language": "ugaritic",
           "lexemes": [
@@ -35494,7 +35598,7 @@
     {
       "alternatives": [
         {
-          "analysis": "(ʔ&aḫd[",
+          "analysis": "!(ʔ&a!(ʔḫd[",
           "comments": [
             {
               "content": [
@@ -35503,6 +35607,41 @@
                   "text": "'do I hold a trowel?'"
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: The part of speech says 1 c. sg., but the form has no ending -t. Is it another form, for example an infinitive?"
+                }
+              ],
+              "created": "2026-12-22T13:00:00+00:00",
+              "internal": true
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Checked. The prefix and initial radical coalesce in the first person prefix conjugation (p. 158). For aḫd in this passage see "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "450"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 450"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00",
+              "internal": true
             }
           ],
           "gloss": "to collect, to take (back), grasp, seize, hold",
@@ -35515,7 +35654,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G suffc. 1 c. sg.",
+          "pos": "vb G prefc. 1 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -35592,7 +35731,7 @@
         {
           "analysis": "hm(II)",
           "comments": [],
-          "gloss": "2) perhaps …? (interr. functor) b) in compound question",
+          "gloss": "or?",
           "id": "0fcb2732-b40a-57bd-8ce5-b73ac0fec3e3",
           "language": "ugaritic",
           "lexemes": [
@@ -35634,7 +35773,7 @@
     {
       "alternatives": [
         {
-          "analysis": "am(t/t",
+          "analysis": "am(t(I)/t",
           "comments": [
             {
               "content": [
@@ -35645,7 +35784,7 @@
               ]
             }
           ],
-          "gloss": "1) female slave",
+          "gloss": "female slave",
           "id": "2ded4632-338d-5777-a71b-6c81da8eb12e",
           "language": "ugaritic",
           "lexemes": [
@@ -36360,7 +36499,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!ˤn(y[",
+          "analysis": "!t!ˤn(y(I)[",
           "comments": [
             {
               "content": [
@@ -36827,7 +36966,7 @@
               ]
             }
           ],
-          "gloss": "1) beard",
+          "gloss": "beard",
           "id": "9743bc0d-e165-564a-8b62-8c8df4466165",
           "language": "ugaritic",
           "lexemes": [
@@ -37017,7 +37156,7 @@
         {
           "analysis": "d~t",
           "comments": [],
-          "gloss": "1) the one(s) of b) det. of property",
+          "gloss": "the one(s) of",
           "id": "a8597f2c-e447-5e98-ae2d-3a268aa10b45",
           "language": "ugaritic",
           "lexemes": [
@@ -37112,7 +37251,7 @@
               ]
             }
           ],
-          "gloss": "1) breast a) breast",
+          "gloss": "breast",
           "id": "d275309f-0541-53e3-bded-0323da3a9099",
           "language": "ugaritic",
           "lexemes": [
@@ -37155,7 +37294,7 @@
         {
           "analysis": "w~n",
           "comments": [],
-          "gloss": "4) declarative and emphatic functor",
+          "gloss": "indeed",
           "id": "744a0873-68dc-5dd2-b8f0-cb3da7fcfb78",
           "language": "ugaritic",
           "lexemes": [
@@ -37256,7 +37395,45 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00459"
+              "id": "ULR-00459",
+              "sense": "ULR-00459-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G inf. abs.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!!ˤdn[/",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“So Baal can store up his rain”: del Olmo Lete 1981, 202, as cited in "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://doi.org/10.11647/OBP.0545"
+                  },
+                  "source": "web",
+                  "text": "Berezkin et al. 2026, p. 60 with n. 76"
+                },
+                {
+                  "kind": "text",
+                  "text": ", who compare ʿdn “store, bin” in KTU 1.16 III:14. Most recent scholars read “to appoint” or “to luxuriate”."
+                }
+              ]
+            }
+          ],
+          "gloss": "to store up",
+          "id": "68c5d011-cba0-5d93-9d67-df3976f4ee5d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00459",
+              "sense": "ULR-00459-3"
             }
           ],
           "parallels": [],
@@ -37385,7 +37562,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00459"
+              "id": "ULR-00459",
+              "sense": "ULR-00459-2"
             }
           ],
           "parallels": [],
@@ -37409,11 +37587,49 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00459"
+              "id": "ULR-00459",
+              "sense": "ULR-00459-2"
             }
           ],
           "parallels": [],
           "pos": "vb D prefc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y!ˤdn[",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“To store up”, as in V:6: del Olmo Lete 1981, 202, as cited in "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://doi.org/10.11647/OBP.0545"
+                  },
+                  "source": "web",
+                  "text": "Berezkin et al. 2026, p. 60 with n. 76"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "gloss": "to store up",
+          "id": "630df051-18b5-565e-ad23-f5485169737c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00459",
+              "sense": "ULR-00459-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -37467,6 +37683,43 @@
           "parallels": [],
           "pos": "n. m. sg. cstr. acc.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!!ˤdn[/",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Storing up an abundance of snow” (ʿdn ṯkt b glṯ): del Olmo Lete 1981, 202, as cited in "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://doi.org/10.11647/OBP.0545"
+                  },
+                  "source": "web",
+                  "text": "Berezkin et al. 2026, p. 60 with n. 76"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "gloss": "to store up",
+          "id": "d751b158-fb36-562b-bf76-c8a262af5eac",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00459",
+              "sense": "ULR-00459-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G inf. abs.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "3a13bbd0-0e1d-5312-a5f9-9c4a09a9c3f4",
@@ -37508,7 +37761,7 @@
               ]
             }
           ],
-          "gloss": "1) art Schiff b) in mythological texts",
+          "gloss": "ship",
           "id": "d1d5f792-6c2f-50d4-945a-4d6ac1301cf7",
           "language": "ugaritic",
           "lexemes": [
@@ -37732,7 +37985,7 @@
         {
           "analysis": "ql(I)/+h",
           "comments": [],
-          "gloss": "4) the thunderous “voice” (said of Baal’s voice)",
+          "gloss": "thunderous voice",
           "id": "ef49e86a-ba7e-5518-a948-775106550ac5",
           "language": "ugaritic",
           "lexemes": [
@@ -37775,7 +38028,7 @@
         {
           "analysis": "b",
           "comments": [],
-          "gloss": "1) spatial location d) origin of a quality or process",
+          "gloss": "from",
           "id": "f7ca7a2a-5fdb-510a-aae1-1faac11eeb67",
           "language": "ugaritic",
           "lexemes": [
@@ -37980,7 +38233,7 @@
         {
           "analysis": "arṣ/",
           "comments": [],
-          "gloss": "1) earth",
+          "gloss": "earth",
           "id": "55eb0442-c2bb-5d8e-adff-a78dda05f847",
           "language": "ugaritic",
           "lexemes": [
@@ -38119,7 +38372,7 @@
         {
           "analysis": "arz(I)/m",
           "comments": [],
-          "gloss": "1) a conifer",
+          "gloss": "a conifer",
           "id": "c1e3668a-589c-5c98-bde7-1a9fceae6efe",
           "language": "ugaritic",
           "lexemes": [
@@ -38215,7 +38468,7 @@
         {
           "analysis": "hm(II)",
           "comments": [],
-          "gloss": "2) perhaps …? (interr. functor) b) in compound question",
+          "gloss": "or?",
           "id": "0f60733d-00df-593a-a101-6de1dbf0c0f3",
           "language": "ugaritic",
           "lexemes": [
@@ -38268,7 +38521,7 @@
               ]
             }
           ],
-          "gloss": "1) house",
+          "gloss": "house",
           "id": "08cd09ce-f4d2-5deb-9e27-155953215c7a",
           "language": "ugaritic",
           "lexemes": [
@@ -38791,7 +39044,7 @@
     {
       "alternatives": [
         {
-          "analysis": "bh(t&m/+k",
+          "analysis": "bh(t&m(II)/+k",
           "comments": [
             {
               "content": [
@@ -39024,7 +39277,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!(ybl[+k",
+          "analysis": "!t!(ybl[:w+k",
           "comments": [
             {
               "content": [
@@ -39121,7 +39374,7 @@
         {
           "analysis": "mid/",
           "comments": [],
-          "gloss": "1) abundance",
+          "gloss": "abundance",
           "id": "b1eb2729-6c77-5457-b0e8-5a484cbb5367",
           "language": "ugaritic",
           "lexemes": [
@@ -39164,7 +39417,7 @@
         {
           "analysis": "ksp/",
           "comments": [],
-          "gloss": "1) silver a) 4.738",
+          "gloss": "silver",
           "id": "9c22a116-f54e-50c6-a178-7121c6ca29a5",
           "language": "ugaritic",
           "lexemes": [
@@ -39344,7 +39597,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!(ybl[+k",
+          "analysis": "!y!(ybl[:w+k",
           "comments": [],
           "gloss": "to carry, bring, take",
           "id": "27f13c1d-1065-5edc-be28-b105a16f2754",
@@ -39578,9 +39831,9 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/",
+          "analysis": "b&ht(II)/",
           "comments": [],
-          "gloss": "2) palace",
+          "gloss": "palace",
           "id": "95f1ef92-f9fb-5a46-8a36-0094ae4f2fea",
           "language": "ugaritic",
           "lexemes": [
@@ -39623,7 +39876,7 @@
         {
           "analysis": "ksp/",
           "comments": [],
-          "gloss": "1) silver b) items made of silver",
+          "gloss": "silver",
           "id": "88d0b4b4-aa69-5a6a-b2ec-11e63e2a7331",
           "language": "ugaritic",
           "lexemes": [
@@ -39751,7 +40004,7 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/",
+          "analysis": "b&ht(II)/",
           "comments": [],
           "gloss": "house",
           "id": "e42e36a7-e712-5dc8-b4f7-599960f438bf",
@@ -39848,7 +40101,7 @@
               ]
             }
           ],
-          "gloss": "1) gem of lapis lazuli",
+          "gloss": "gem of lapis lazuli",
           "id": "cd4c8f67-ec90-5a0a-b21f-a442bd71675d",
           "language": "ugaritic",
           "lexemes": [
@@ -39898,6 +40151,17 @@
                   "text": "'Virgin Anat rejoices'."
                 }
               ]
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: Should the narrative infinitive of šmḫ precede the suffix conjugation with a feminine subject? Compare II:28 and Tropper §73.531."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00",
+              "internal": true
             }
           ],
           "gloss": "to be glad, rejoice",
@@ -39923,6 +40187,29 @@
                   "text": "EUPT: G-Inf."
                 }
               ]
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative infinitive (§73.531). For this passage see "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "484"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 484"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
             }
           ],
           "gloss": "to be glad, rejoice",
@@ -40107,7 +40394,7 @@
         {
           "analysis": "pˤn/m",
           "comments": [],
-          "gloss": "1) foot a) tdʕṣ pʕnm she pressed (?) (her) feet (down)",
+          "gloss": "foot",
           "id": "187a7652-041a-5e31-8aab-878d8a7052b5",
           "language": "ugaritic",
           "lexemes": [
@@ -40201,6 +40488,29 @@
                   "text": "'and crosses the earth'."
                 }
               ]
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative infinitive (§73.531). For this passage see "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "484"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 484"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
             }
           ],
           "gloss": "to scour, travel through, cross",
@@ -40246,7 +40556,7 @@
         {
           "analysis": "arṣ/",
           "comments": [],
-          "gloss": "1) earth",
+          "gloss": "earth",
           "id": "b0bc65ce-962e-5611-bdc5-4617f1e419a8",
           "language": "ugaritic",
           "lexemes": [
@@ -40723,7 +41033,7 @@
               ]
             }
           ],
-          "gloss": "(one, a) thousand",
+          "gloss": "thousand",
           "id": "c21a8653-e00b-52bc-a68f-27c7a46b5ac1",
           "language": "ugaritic",
           "lexemes": [
@@ -40920,6 +41230,17 @@
                   "text": "'Virgin Anat laughs'."
                 }
               ]
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: Does ṣḥq with btlt ʿnt favor the narrative infinitive as the first reading? Compare Tropper §73.531 and the parallel in V:20."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00",
+              "internal": true
             }
           ],
           "gloss": "to laugh",
@@ -40944,6 +41265,29 @@
                   "text": "EUPT: G inf., 'laughing'."
                 }
               ]
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative infinitive (§73.531). For this passage see "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "484"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 484"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
             }
           ],
           "gloss": "to laugh",
@@ -41533,7 +41877,7 @@
               ]
             }
           ],
-          "gloss": "1) house",
+          "gloss": "house",
           "id": "1bb56ed4-409c-5da2-aaa2-f809efeac069",
           "language": "ugaritic",
           "lexemes": [
@@ -41672,7 +42016,7 @@
               ]
             }
           ],
-          "gloss": "2) in a figurative sense b) neighbour",
+          "gloss": "neighbour",
           "id": "196ccdc0-c1b9-5839-a17d-3287051379ad",
           "language": "ugaritic",
           "lexemes": [
@@ -41758,7 +42102,7 @@
         {
           "analysis": "ḥẓr/",
           "comments": [],
-          "gloss": "1) mansion",
+          "gloss": "mansion",
           "id": "a18ead28-58a6-5ab5-80b4-a1fd6825cd13",
           "language": "ugaritic",
           "lexemes": [
@@ -42035,7 +42379,7 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/+k",
+          "analysis": "b&ht(II)/+k",
           "comments": [],
           "gloss": "house",
           "id": "a457ca46-e9a8-5b13-b14d-3d9800a881cd",
@@ -42250,7 +42594,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!(ybl[+k",
+          "analysis": "!t!(ybl[:w+k",
           "comments": [],
           "gloss": "to carry",
           "id": "e0c95657-e4f1-5ea0-86ca-2dbb5ddce3af",
@@ -42510,7 +42854,7 @@
         {
           "analysis": "ḫrṣ/",
           "comments": [],
-          "gloss": "1) gold a) in general",
+          "gloss": "gold",
           "id": "24566487-59d2-599c-9e56-cd4fc9e4e6b8",
           "language": "ugaritic",
           "lexemes": [
@@ -42639,7 +42983,7 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/",
+          "analysis": "b&ht(II)/",
           "comments": [],
           "gloss": "house",
           "id": "4452043c-0364-54fc-a068-e578e20d1b9b",
@@ -42770,7 +43114,7 @@
         {
           "analysis": "ḫrṣ/",
           "comments": [],
-          "gloss": "1) gold b) in craftwork",
+          "gloss": "gold",
           "id": "6f506521-3821-5cc9-a5fe-ec1feeb31fcf",
           "language": "ugaritic",
           "lexemes": [
@@ -42812,7 +43156,7 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/",
+          "analysis": "b&ht(II)/",
           "comments": [],
           "gloss": "house",
           "id": "c9292ca1-f625-5bf1-a29a-9d3794f78625",
@@ -42975,6 +43319,29 @@
                   "text": "EUPT: G-Inf."
                 }
               ]
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative infinitive (§73.531). For this passage see "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "484"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 484"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
             }
           ],
           "gloss": "to be glad, rejoice",
@@ -43244,7 +43611,7 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/+h",
+          "analysis": "b&ht(II)/+h",
           "comments": [
             {
               "content": [
@@ -43384,7 +43751,7 @@
         {
           "analysis": "qrb/",
           "comments": [],
-          "gloss": "1) inside",
+          "gloss": "inside",
           "id": "d2d3a5be-7fc6-5916-8fbf-7c00f51b6977",
           "language": "ugaritic",
           "lexemes": [
@@ -43468,7 +43835,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!(ybl[+nn",
+          "analysis": "!y!(ybl[:w+nn",
           "comments": [
             {
               "content": [
@@ -43788,7 +44155,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!(ybl[+nn",
+          "analysis": "!y!(ybl[:w+nn",
           "comments": [],
           "gloss": "to carry",
           "id": "7c129947-579e-55fa-b0de-e97382ddb745",
@@ -44462,7 +44829,7 @@
               ]
             }
           ],
-          "gloss": "1) boy",
+          "gloss": "boy",
           "id": "0b677bc4-13dd-5baa-bcba-e9d4e8b43e7a",
           "language": "ugaritic",
           "lexemes": [
@@ -44506,7 +44873,7 @@
         {
           "analysis": "aḫr",
           "comments": [],
-          "gloss": "3) after",
+          "gloss": "after",
           "id": "edc8d89a-751e-56e9-8a80-602811be4465",
           "language": "ugaritic",
           "lexemes": [
@@ -44783,7 +45150,7 @@
         {
           "analysis": "alp(I)/",
           "comments": [],
-          "gloss": "1) (head of) cattle c) for slaughter ( ṭbḫ )",
+          "gloss": "(head of) cattle",
           "id": "106d54c0-9f21-5ece-86b4-72506adcd67f",
           "language": "ugaritic",
           "lexemes": [
@@ -44869,7 +45236,7 @@
         {
           "analysis": "mr(u&a(I)/",
           "comments": [],
-          "gloss": "2) fatling",
+          "gloss": "fatling",
           "id": "0e2488a7-2cf4-5399-98c2-e6df7f2de67c",
           "language": "ugaritic",
           "lexemes": [
@@ -45357,7 +45724,7 @@
         {
           "analysis": "ymn(I)/",
           "comments": [],
-          "gloss": "1) right (side)",
+          "gloss": "right (side)",
           "id": "0538682f-57a7-5c09-9582-cc16e4a2a060",
           "language": "ugaritic",
           "lexemes": [
@@ -45537,7 +45904,7 @@
     {
       "alternatives": [
         {
-          "analysis": "lḥm[:w",
+          "analysis": "lḥm(I)[:w",
           "comments": [],
           "gloss": "to eat",
           "id": "dbfc3216-ee7b-5db6-86eb-5aec991f8e11",
@@ -46149,7 +46516,7 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/m",
+          "analysis": "b&ht(II)/m",
           "comments": [],
           "gloss": "house",
           "id": "6c49d243-e385-5b83-a478-957e1294ae5b",
@@ -46192,7 +46559,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!bn(y[~n",
+          "analysis": "!t=!bn(y[~n",
           "comments": [],
           "gloss": "to build",
           "id": "77877abc-f40b-5985-9091-bfc409de3c9c",
@@ -46238,7 +46605,7 @@
         {
           "analysis": "!!ḥš(I)[/",
           "comments": [],
-          "gloss": "1) to hurry",
+          "gloss": "to hurry",
           "id": "ed3c384d-f0ea-589c-8d55-2dbdc764ba2f",
           "language": "ugaritic",
           "lexemes": [
@@ -46465,9 +46832,9 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/m",
+          "analysis": "b&ht(II)/m",
           "comments": [],
-          "gloss": "2) palace",
+          "gloss": "palace",
           "id": "7aba59a9-1bcd-5121-afb7-b41713c6b968",
           "language": "ugaritic",
           "lexemes": [
@@ -46508,7 +46875,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!bn(y[~n",
+          "analysis": "!t=!bn(y[~n",
           "comments": [],
           "gloss": "to build",
           "id": "7e7c4ed2-daf1-5d0e-8a47-43a266b5fb41",
@@ -46750,7 +47117,7 @@
         {
           "analysis": "tk/",
           "comments": [],
-          "gloss": "1) in",
+          "gloss": "in",
           "id": "8853135c-b523-52be-b7b1-beae0b3eec78",
           "language": "ugaritic",
           "lexemes": [
@@ -46988,7 +47355,7 @@
               ]
             }
           ],
-          "gloss": "1) a strip b) in lit. texts",
+          "gloss": "strip (of land)",
           "id": "8bc5969d-eff9-5f64-8095-adf9194839b2",
           "language": "ugaritic",
           "lexemes": [
@@ -47075,7 +47442,7 @@
         {
           "analysis": "bt(II)/",
           "comments": [],
-          "gloss": "2) palace",
+          "gloss": "palace",
           "id": "dbc5d8fe-3f5c-5707-951d-00bed2c90c4d",
           "language": "ugaritic",
           "lexemes": [
@@ -48065,9 +48432,9 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/m",
+          "analysis": "b&ht(II)/m",
           "comments": [],
-          "gloss": "2) palace",
+          "gloss": "palace",
           "id": "f22c4692-0d53-565a-9530-48640e3e2147",
           "language": "ugaritic",
           "lexemes": [
@@ -48343,7 +48710,7 @@
               ]
             }
           ],
-          "gloss": "1) to answer",
+          "gloss": "to answer",
           "id": "fcd89bf4-2024-595f-9a5f-b06a977206c9",
           "language": "ugaritic",
           "lexemes": [
@@ -48567,7 +48934,7 @@
         {
           "analysis": "urb(t/t",
           "comments": [],
-          "gloss": "1) skylight",
+          "gloss": "skylight",
           "id": "410b4307-9f2e-5694-97ae-3ed44fd59090",
           "language": "ugaritic",
           "lexemes": [
@@ -48651,7 +49018,7 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/m",
+          "analysis": "b&ht(II)/m",
           "comments": [],
           "gloss": "house",
           "id": "845c2f4d-72e3-5ece-a62c-2f1c409db056",
@@ -49204,15 +49571,6 @@
                   "text": "Split l + hwty 'to my word'."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "to, towards, up to",
@@ -49265,15 +49623,6 @@
                   "text": "Split l + hwty 'to my word'."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "word, statement",
@@ -49371,7 +49720,7 @@
         {
           "analysis": "rgm/",
           "comments": [],
-          "gloss": "1) word",
+          "gloss": "word",
           "id": "0c4e3d2a-521d-5325-88b8-195dbfa3e5f8",
           "language": "ugaritic",
           "lexemes": [
@@ -49966,7 +50315,7 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/m",
+          "analysis": "b&ht(II)/m",
           "comments": [],
           "gloss": "house",
           "id": "09209ba8-681e-5c71-8347-e18e81d0d6d9",
@@ -50224,7 +50573,7 @@
     {
       "alternatives": [
         {
-          "analysis": "ˤn(y[",
+          "analysis": "ˤn(y(I)[",
           "comments": [
             {
               "content": [
@@ -50245,6 +50594,45 @@
           ],
           "parallels": [],
           "pos": "vb G suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!!ˤn(y(I)[/",
+          "comments": [
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative infinitive (§73.531). For this passage see "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "483"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 483"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
+            }
+          ],
+          "gloss": "to answer, reply, say",
+          "id": "8b59cb12-74b8-530b-a591-e0b5ecd68ee7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00472"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G inf.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -50543,7 +50931,7 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/m",
+          "analysis": "b&ht(II)/m",
           "comments": [],
           "gloss": "house",
           "id": "2e5b2422-d088-5c92-b199-a1ad3f502283",
@@ -50949,6 +51337,29 @@
                   "text": "bt ar 'daughter of Light'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Light”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "133"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 133"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
             }
           ],
           "gloss": "light",
@@ -50961,6 +51372,46 @@
           ],
           "parallels": [],
           "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ar/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Daughter of ʾAru”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "261"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 261"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
+            }
+          ],
+          "gloss": "Aru",
+          "id": "2d0895b0-1dd3-564d-82b2-ec2cce78cd04",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-qgk19x",
+              "sense": "ULR-qgk19x-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -51139,6 +51590,29 @@
                   "text": "ṭly bt rb 'Tallay, daughter of Drizzle'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Rain” or “shower”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "133"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 133"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
             }
           ],
           "gloss": "drizzle",
@@ -51151,6 +51625,45 @@
           ],
           "parallels": [],
           "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "rb/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Daughter of Rabbu”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "261"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 261"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
+            }
+          ],
+          "gloss": "Rabbu",
+          "id": "c2f435a8-03d2-5ef8-8ce5-ffe135125331",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-4ryaya"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -51772,7 +52285,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT: NOT FOUND; Migrated from legacy reviewed tokenization."
+                  "text": "DULAT: NOT FOUND"
                 }
               ],
               "internal": true
@@ -51963,7 +52476,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "Building resumes (cf. V:51-54). | Migrated from legacy reviewed tokenization."
+                  "text": "Building resumes (cf. V:51-54)."
                 }
               ]
             }
@@ -52009,7 +52522,7 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/+h",
+          "analysis": "b&ht(II)/+h",
           "comments": [],
           "gloss": "house",
           "id": "a474f30b-2219-5530-b014-5b3f21d2543b",
@@ -52052,7 +52565,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!bn(y[~n",
+          "analysis": "!t!bn(y[:w~n",
           "comments": [
             {
               "content": [
@@ -52417,7 +52930,7 @@
         {
           "analysis": "ˤṣ/+h",
           "comments": [],
-          "gloss": "1) tree",
+          "gloss": "tree",
           "id": "b96ac13b-1e42-5b4f-95e4-cbea4ba3e74a",
           "language": "ugaritic",
           "lexemes": [
@@ -52468,15 +52981,6 @@
                   "text": "Split l + šryn 'to Sirion (Hermon)'."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "to, towards, up to",
@@ -52529,15 +53033,6 @@
                   "text": "Split l + šryn 'to Sirion (Hermon)'."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "šryn",
@@ -52635,7 +53130,7 @@
               ]
             }
           ],
-          "gloss": "1) a conifer",
+          "gloss": "a conifer",
           "id": "e087d335-e52b-5d57-b7d8-6a41e04bb523",
           "language": "ugaritic",
           "lexemes": [
@@ -52679,7 +53174,7 @@
         {
           "analysis": "hn",
           "comments": [],
-          "gloss": "1) as a deictic functor",
+          "gloss": "behold!",
           "id": "389e821f-866a-5cd2-bac2-00b27be2a7e6",
           "language": "ugaritic",
           "lexemes": [
@@ -53034,7 +53529,7 @@
         {
           "analysis": "iš(t/t",
           "comments": [],
-          "gloss": "1) fire",
+          "gloss": "fire",
           "id": "8884de60-62b4-51fa-89ae-e869a653f7d4",
           "language": "ugaritic",
           "lexemes": [
@@ -53119,9 +53614,9 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/m",
+          "analysis": "b&ht(II)/m",
           "comments": [],
-          "gloss": "2) palace",
+          "gloss": "palace",
           "id": "d74a711e-93af-5d15-b08d-77b8c3774fd2",
           "language": "ugaritic",
           "lexemes": [
@@ -53162,7 +53657,7 @@
     {
       "alternatives": [
         {
-          "analysis": "nbl(ủ&a/t",
+          "analysis": "nbl(u&a/t",
           "comments": [
             {
               "content": [
@@ -53302,7 +53797,7 @@
         {
           "analysis": "hn",
           "comments": [],
-          "gloss": "1) as a deictic functor",
+          "gloss": "behold!",
           "id": "545de2c2-a8a2-5937-bc2c-afe78e7237c2",
           "language": "ugaritic",
           "lexemes": [
@@ -53354,7 +53849,7 @@
               ]
             }
           ],
-          "gloss": "1) day b) as a period in time",
+          "gloss": "day",
           "id": "4819185f-9dff-5a6d-90ae-f9d267560115",
           "language": "ugaritic",
           "lexemes": [
@@ -53440,7 +53935,7 @@
         {
           "analysis": "ṯn(II)/",
           "comments": [],
-          "gloss": "1) second",
+          "gloss": "second",
           "id": "8be9721e-3f5f-5b89-804b-3d581ec9e13a",
           "language": "ugaritic",
           "lexemes": [
@@ -53535,7 +54030,7 @@
         {
           "analysis": "iš(t/t",
           "comments": [],
-          "gloss": "1) fire",
+          "gloss": "fire",
           "id": "0bb42e22-4a1a-559e-b4ee-b5269f0623de",
           "language": "ugaritic",
           "lexemes": [
@@ -53579,7 +54074,7 @@
         {
           "analysis": "b",
           "comments": [],
-          "gloss": "1) spatial location a) place in which something occurs",
+          "gloss": "in",
           "id": "e02130ba-26ba-581d-9d5a-78794b2e44e3",
           "language": "ugaritic",
           "lexemes": [
@@ -53620,9 +54115,9 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/m",
+          "analysis": "b&ht(II)/m",
           "comments": [],
-          "gloss": "2) palace",
+          "gloss": "palace",
           "id": "cb787e9e-34a3-511a-a6d1-a8805654fcb3",
           "language": "ugaritic",
           "lexemes": [
@@ -53663,7 +54158,7 @@
     {
       "alternatives": [
         {
-          "analysis": "nbl(ủ&a/t",
+          "analysis": "nbl(u&a/t",
           "comments": [],
           "gloss": "flame",
           "id": "75ffa96e-cdef-5848-ab7e-655e3372bad7",
@@ -54069,7 +54564,7 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/m",
+          "analysis": "b&ht(II)/m",
           "comments": [],
           "gloss": "house",
           "id": "9cac95c4-5419-5206-881f-f9f2eb12ccb8",
@@ -54112,7 +54607,7 @@
     {
       "alternatives": [
         {
-          "analysis": "nbl(ủ&a/t",
+          "analysis": "nbl(u&a/t",
           "comments": [],
           "gloss": "flame",
           "id": "613e92bf-bc55-5513-bb4c-7ae8bbf8135e",
@@ -54509,7 +55004,7 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/m",
+          "analysis": "b&ht(II)/m",
           "comments": [],
           "gloss": "house",
           "id": "9703cb71-1882-54ba-a471-7afa2d4fad73",
@@ -54552,7 +55047,7 @@
     {
       "alternatives": [
         {
-          "analysis": "nbl(ủ&a/t",
+          "analysis": "nbl(u&a/t",
           "comments": [],
           "gloss": "flame",
           "id": "1415da7f-5a61-5988-990b-439c2f0be57b",
@@ -54864,7 +55359,7 @@
         {
           "analysis": "ym(I)/m",
           "comments": [],
-          "gloss": "1) day a) as a date",
+          "gloss": "day",
           "id": "c887a43f-86d0-5fde-93c4-9d52eb012c12",
           "language": "ugaritic",
           "lexemes": [
@@ -54960,7 +55455,7 @@
         {
           "analysis": "iš(t/t",
           "comments": [],
-          "gloss": "1) fire",
+          "gloss": "fire",
           "id": "c5e7c3c1-8370-5fe6-9d39-293936aa6418",
           "language": "ugaritic",
           "lexemes": [
@@ -55045,7 +55540,7 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/m",
+          "analysis": "b&ht(II)/m",
           "comments": [],
           "gloss": "house",
           "id": "259b9070-d903-52ba-8d1b-c0dd29760822",
@@ -55088,7 +55583,7 @@
     {
       "alternatives": [
         {
-          "analysis": "nbl(ủ&a/t",
+          "analysis": "nbl(u&a/t",
           "comments": [],
           "gloss": "flame",
           "id": "bc0afeef-c0f8-5ae4-9b91-db4487136d3e",
@@ -55271,7 +55766,7 @@
         {
           "analysis": "ksp/",
           "comments": [],
-          "gloss": "1) silver c) treatment",
+          "gloss": "silver",
           "id": "94094cd5-66cd-5534-9738-ff855e2650f7",
           "language": "ugaritic",
           "lexemes": [
@@ -55400,7 +55895,7 @@
         {
           "analysis": "ḫrṣ/",
           "comments": [],
-          "gloss": "1) gold a) in general",
+          "gloss": "gold",
           "id": "cd92c836-7351-52af-9f12-97eb19c85ab9",
           "language": "ugaritic",
           "lexemes": [
@@ -55614,6 +56109,29 @@
                   "text": "EUPT: G-Inf."
                 }
               ]
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative infinitive (§73.531). For this passage see "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "484"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 484"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
             }
           ],
           "gloss": "to be glad, rejoice",
@@ -55744,7 +56262,7 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/+y",
+          "analysis": "b&ht(II)/+y",
           "comments": [
             {
               "content": [
@@ -55755,7 +56273,7 @@
               ]
             }
           ],
-          "gloss": "2) palace",
+          "gloss": "palace",
           "id": "577322d6-644a-5b6d-bd5b-79e24485203b",
           "language": "ugaritic",
           "lexemes": [
@@ -55875,7 +56393,7 @@
         {
           "analysis": "d~t",
           "comments": [],
-          "gloss": "1) the one(s) of a) det. of quality",
+          "gloss": "the one(s) of",
           "id": "ec7088a7-09af-5a9e-9dad-d762542b5548",
           "language": "ugaritic",
           "lexemes": [
@@ -55918,7 +56436,7 @@
         {
           "analysis": "ksp/",
           "comments": [],
-          "gloss": "1) silver b) items made of silver",
+          "gloss": "silver",
           "id": "6ec76c86-2153-58b1-b6aa-e839045f9734",
           "language": "ugaritic",
           "lexemes": [
@@ -56011,9 +56529,9 @@
     {
       "alternatives": [
         {
-          "analysis": "d~tm",
+          "analysis": "d~t~m",
           "comments": [],
-          "gloss": "1) the one(s) of a) det. of quality",
+          "gloss": "the one(s) of",
           "id": "328bd5b2-e601-5ce0-bb46-61cf85ec0503",
           "language": "ugaritic",
           "lexemes": [
@@ -56022,7 +56540,7 @@
             }
           ],
           "parallels": [],
-          "pos": "det. / rel. functor + encl.",
+          "pos": "det. / rel. functor + encl. -t + encl. -m",
           "writingSystem": "alphabetic"
         }
       ],
@@ -56056,7 +56574,7 @@
         {
           "analysis": "ḫrṣ/",
           "comments": [],
-          "gloss": "1) gold b) in craftwork",
+          "gloss": "gold",
           "id": "bfabdaad-4961-517b-aa39-10736a6c377a",
           "language": "ugaritic",
           "lexemes": [
@@ -56150,9 +56668,9 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/+h",
+          "analysis": "b&ht(II)/+h",
           "comments": [],
-          "gloss": "2) palace",
+          "gloss": "palace",
           "id": "e1854555-26c9-5bd3-94b9-711443c55008",
           "language": "ugaritic",
           "lexemes": [
@@ -56729,7 +57247,7 @@
         {
           "analysis": "ṯr(I)/m",
           "comments": [],
-          "gloss": "1) bull",
+          "gloss": "bull",
           "id": "4ef3eb4d-8454-53ab-a6d9-085a5bd681e4",
           "language": "ugaritic",
           "lexemes": [
@@ -56813,7 +57331,7 @@
     {
       "alternatives": [
         {
-          "analysis": "mr(ủ&i&a/",
+          "analysis": "mr(u&i&a(I)/",
           "comments": [
             {
               "content": [
@@ -56837,7 +57355,7 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "mr(ủ&i&a/",
+          "analysis": "mr(u&i&a(I)/",
           "comments": [
             {
               "content": [
@@ -57278,7 +57796,7 @@
               ]
             }
           ],
-          "gloss": "2) in a figurative sense b) neighbour",
+          "gloss": "neighbour",
           "id": "ddac1126-9e8e-5149-bda3-96789262c488",
           "language": "ugaritic",
           "lexemes": [
@@ -57321,7 +57839,7 @@
         {
           "analysis": "b",
           "comments": [],
-          "gloss": "1) spatial location c) goal of movement or action",
+          "gloss": "into",
           "id": "be005060-9209-5891-a8b9-4a0bdd18789d",
           "language": "ugaritic",
           "lexemes": [
@@ -57362,9 +57880,9 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/+h",
+          "analysis": "b&ht(II)/+h",
           "comments": [],
-          "gloss": "2) palace",
+          "gloss": "palace",
           "id": "510e3acc-0af1-57d0-841e-7db36f367b19",
           "language": "ugaritic",
           "lexemes": [
@@ -57632,7 +58150,7 @@
               ]
             }
           ],
-          "gloss": "1) seventy a) appositional syntagm",
+          "gloss": "seventy",
           "id": "12b16275-fc7d-56ac-b85e-64059db9c6b4",
           "language": "ugaritic",
           "lexemes": [
@@ -57675,7 +58193,7 @@
         {
           "analysis": "bn(I)/",
           "comments": [],
-          "gloss": "2) son of DN a) in mythological texts",
+          "gloss": "son",
           "id": "bc9a9b6c-de79-517e-9cb0-4c8787543f2c",
           "language": "ugaritic",
           "lexemes": [
@@ -57813,7 +58331,7 @@
         {
           "analysis": "il(I)/m",
           "comments": [],
-          "gloss": "1) god e) classes and groups of gods",
+          "gloss": "god",
           "id": "41d995cf-0978-571f-ba71-c82321a796ea",
           "language": "ugaritic",
           "lexemes": [
@@ -57908,7 +58426,7 @@
         {
           "analysis": "yn/",
           "comments": [],
-          "gloss": "1) wine a) yn",
+          "gloss": "wine",
           "id": "506fbe79-bea6-58b6-a607-e16074597d25",
           "language": "ugaritic",
           "lexemes": [
@@ -58003,7 +58521,7 @@
               ]
             }
           ],
-          "gloss": "1) goddess b) classes and groups of goddesses",
+          "gloss": "goddess",
           "id": "31080d1a-dd87-5bb5-b15d-e258e2ab208e",
           "language": "ugaritic",
           "lexemes": [
@@ -58218,7 +58736,7 @@
         {
           "analysis": "alp(I)/m",
           "comments": [],
-          "gloss": "2) “bullock”",
+          "gloss": "bullock",
           "id": "7c77cb0b-b2a3-5770-958f-b1a0425beda2",
           "language": "ugaritic",
           "lexemes": [
@@ -59165,9 +59683,9 @@
     {
       "alternatives": [
         {
-          "analysis": "lḥm[:w",
+          "analysis": "lḥm(I)[:w",
           "comments": [],
-          "gloss": "1) to eat",
+          "gloss": "to eat",
           "id": "d8362387-d346-543b-a36e-97dd571b9dee",
           "language": "ugaritic",
           "lexemes": [
@@ -59254,7 +59772,7 @@
         {
           "analysis": "il(I)/m",
           "comments": [],
-          "gloss": "1) god b) activities of the gods",
+          "gloss": "god",
           "id": "49caf8d7-bb3a-51b1-ad2b-80fc13fb39d9",
           "language": "ugaritic",
           "lexemes": [
@@ -59297,7 +59815,7 @@
         {
           "analysis": "w",
           "comments": [],
-          "gloss": "3) in the correlation protasis-apodosis",
+          "gloss": "then",
           "id": "91b5bbe2-8953-5362-8ef0-fcba4567e874",
           "language": "ugaritic",
           "lexemes": [
@@ -59445,7 +59963,7 @@
               ]
             }
           ],
-          "gloss": "1) breast",
+          "gloss": "breast",
           "id": "09015091-78da-5afe-b75e-6a70834f2443",
           "language": "ugaritic",
           "lexemes": [
@@ -60520,7 +61038,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "Broken context. | DULAT: NOT FOUND | Migrated from legacy reviewed tokenization."
+                  "text": "Broken context. | DULAT: NOT FOUND"
                 }
               ]
             }
@@ -60918,15 +61436,6 @@
                   "text": "Broken: ym[…]."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "day",
@@ -60951,15 +61460,6 @@
                   "text": "Broken: ym[…]."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "sea",
@@ -61012,15 +61512,6 @@
                   "text": "Broken: ym[…]."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "",
@@ -61254,15 +61745,6 @@
                   "text": "Surface ilhd; broken/uncertain (DULAT ỉlh)."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "ʾIlu/Ilu/El",
@@ -61287,15 +61769,6 @@
                   "text": "Surface ilhd; broken/uncertain (DULAT ỉlh)."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "ʾIlu/Ilu/El",
@@ -61320,15 +61793,6 @@
                   "text": "Surface ilhd; broken/uncertain (DULAT ỉlh)."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "god",
@@ -61353,15 +61817,6 @@
                   "text": "Surface ilhd; broken/uncertain (DULAT ỉlh)."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "god",
@@ -61414,15 +61869,6 @@
                   "text": "Surface ilhd; broken/uncertain (DULAT ỉlh)."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "Haddu/Hadad",
@@ -61985,15 +62431,6 @@
                   "text": "Split l + ˤr 'to the city'."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "to, towards, up to",
@@ -62046,15 +62483,6 @@
                   "text": "Split l + ˤr 'to the city'."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "city",
@@ -62325,7 +62753,7 @@
         {
           "analysis": "ṯṯ/",
           "comments": [],
-          "gloss": "2) composite numbers",
+          "gloss": "composite numbers",
           "id": "d30c3f3b-a00d-5491-9aef-c3cca7252bf2",
           "language": "ugaritic",
           "lexemes": [
@@ -62420,7 +62848,7 @@
               ]
             }
           ],
-          "gloss": "2) composite numbers",
+          "gloss": "composite numbers",
           "id": "8a091f48-2fa8-5ba1-9811-d6205db4d452",
           "language": "ugaritic",
           "lexemes": [
@@ -62577,7 +63005,7 @@
               ]
             }
           ],
-          "gloss": "1) seventy c) in composite numbers",
+          "gloss": "seventy",
           "id": "3d139038-599e-5326-8d94-d0b41d16f3f3",
           "language": "ugaritic",
           "lexemes": [
@@ -62620,7 +63048,7 @@
         {
           "analysis": "šbˤ(I)/",
           "comments": [],
-          "gloss": "2) composite numbers b) tens",
+          "gloss": "composite numbers",
           "id": "6913de4c-832f-50a0-b5b5-222ee13675f8",
           "language": "ugaritic",
           "lexemes": [
@@ -63025,7 +63453,7 @@
         {
           "analysis": "bt(II)/",
           "comments": [],
-          "gloss": "1) house",
+          "gloss": "house",
           "id": "5c7d652d-2075-5da7-b5dc-8f0c70155b74",
           "language": "ugaritic",
           "lexemes": [
@@ -63066,7 +63494,7 @@
     {
       "alternatives": [
         {
-          "analysis": "ˤrb[",
+          "analysis": "ˤrb(I)[",
           "comments": [
             {
               "content": [
@@ -63077,7 +63505,7 @@
               ]
             }
           ],
-          "gloss": "1) to enter",
+          "gloss": "to enter",
           "id": "b2136da7-6bc2-5ef8-90cd-a31cdf285d6f",
           "language": "ugaritic",
           "lexemes": [
@@ -63206,7 +63634,7 @@
         {
           "analysis": "qrb/",
           "comments": [],
-          "gloss": "1) inside",
+          "gloss": "inside",
           "id": "718db221-ae7d-5b0d-8649-3845442faf25",
           "language": "ugaritic",
           "lexemes": [
@@ -63249,7 +63677,7 @@
         {
           "analysis": "bt(II)/",
           "comments": [],
-          "gloss": "1) house",
+          "gloss": "house",
           "id": "356785a8-7a5a-56bb-9cba-07f5907bd597",
           "language": "ugaritic",
           "lexemes": [
@@ -63568,7 +63996,7 @@
         {
           "analysis": "b~n",
           "comments": [],
-          "gloss": "2) temporal situation a) time when something happens",
+          "gloss": "in",
           "id": "b127f24c-0608-5e2e-986c-68defb831891",
           "language": "ugaritic",
           "lexemes": [
@@ -63620,7 +64048,7 @@
               ]
             }
           ],
-          "gloss": "1) day a) as a date",
+          "gloss": "day",
           "id": "727a6aa2-36cd-51f5-ba19-e5783b29ecbc",
           "language": "ugaritic",
           "lexemes": [
@@ -63704,8 +64132,32 @@
     {
       "alternatives": [
         {
-          "analysis": "b~nm",
-          "comments": [],
+          "analysis": "b~n~m",
+          "comments": [
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The segmentation b-n-m follows the tentative comparison with bn ym in the preceding line in "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "781"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 781"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
+            }
+          ],
           "gloss": "in",
           "id": "bf635968-5753-5370-a26d-5632d3ff7e04",
           "language": "ugaritic",
@@ -63715,7 +64167,7 @@
             }
           ],
           "parallels": [],
-          "pos": "prep. + encl.",
+          "pos": "prep. + encl. -n + encl. -m",
           "writingSystem": "alphabetic"
         }
       ],
@@ -63824,7 +64276,7 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!y!](n]ptḥ[",
+          "analysis": "!y!(]n]ptḥ[",
           "comments": [
             {
               "content": [
@@ -63962,9 +64414,9 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/m",
+          "analysis": "b&ht(II)/m",
           "comments": [],
-          "gloss": "2) palace",
+          "gloss": "palace",
           "id": "8f1e2c48-6c41-54f0-916a-e613ea9295f1",
           "language": "ugaritic",
           "lexemes": [
@@ -64201,15 +64653,6 @@
                   "text": "Split w + yptḥ written together."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "and",
@@ -64262,15 +64705,6 @@
                   "text": "Split w + yptḥ written together."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "to open",
@@ -64311,6 +64745,77 @@
           "tokenId": 194277
         }
       ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!(ʔ&i!ptḥ[",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "With the first letter restored as [i], “so that I will open a rift in the clouds”: Prosser 2002, followed by "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://doi.org/10.11647/OBP.0545"
+                  },
+                  "source": "web",
+                  "text": "Berezkin et al. 2026, p. 66 n. 82"
+                },
+                {
+                  "kind": "text",
+                  "text": ", because Baal himself opens the rift in VII:27–28. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.4_philology.html#unit_1.4_VII_19"
+                  },
+                  "source": "web",
+                  "text": "EUPT translation, KTU 1.4 VII:19"
+                },
+                {
+                  "kind": "text",
+                  "text": ", restores an imperative and offers [i]ptḥ beside it. Smith and Pitard 2009, 669–670, read a passive, [t]ptḥ."
+                }
+              ]
+            }
+          ],
+          "gloss": "to open",
+          "id": "42ce562b-9f1e-59da-a597-c34dbff55fe0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00255",
+              "sense": "ULR-00255-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. 1 c. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "editedSurface": "iptḥ",
+      "id": "0d00622d-0c73-55bd-a25f-3d1d0f5a7639",
+      "role": "secondary",
+      "target": {
+        "end": {
+          "line": "KTU 1.4 VII:19",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "[y]ptḥ . ",
+        "prefix": "rbt . b qrb . hkl\nm . w ",
+        "start": {
+          "line": "KTU 1.4 VII:19",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "bdqt . ʿrpt\nʿl hwt . kṯr"
+      }
     },
     {
       "alternatives": [
@@ -64412,7 +64917,7 @@
         {
           "analysis": "ˤl(I)",
           "comments": [],
-          "gloss": "2) relationship of cause a) according to",
+          "gloss": "according to",
           "id": "6a755e87-f677-52c3-8165-29855db83ab1",
           "language": "ugaritic",
           "lexemes": [
@@ -64655,6 +65160,45 @@
           ],
           "parallels": [],
           "pos": "vb G suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!!ṣḥq[/",
+          "comments": [
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative infinitive (§73.531). For this passage see "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "484"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 484"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
+            }
+          ],
+          "gloss": "to laugh",
+          "id": "d8da37cf-731f-5d7c-be9e-ec7af0017388",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00558"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G inf.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -65502,7 +66046,7 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!y!](n]ptḥ[",
+          "analysis": "!y!(]n]ptḥ[",
           "comments": [
             {
               "content": [
@@ -65655,7 +66199,7 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/m",
+          "analysis": "b&ht(II)/m",
           "comments": [],
           "gloss": "house",
           "id": "8681e6ec-22a2-5be8-a37d-2ca148860916",
@@ -66063,7 +66607,7 @@
               ]
             }
           ],
-          "gloss": "4) the thunderous “voice” (said of Baal’s voice)",
+          "gloss": "thunderous voice",
           "id": "ccc79169-4edc-511a-bdb9-0a6460e82728",
           "language": "ugaritic",
           "lexemes": [
@@ -66106,7 +66650,7 @@
         {
           "analysis": "qdš(I)/",
           "comments": [],
-          "gloss": "1) holy",
+          "gloss": "holy",
           "id": "18fd0652-451d-57f4-bd2e-b5afd6216b43",
           "language": "ugaritic",
           "lexemes": [
@@ -66615,7 +67159,7 @@
         {
           "analysis": "arṣ/",
           "comments": [],
-          "gloss": "2) the world",
+          "gloss": "the world",
           "id": "b4a076cc-262a-5536-8ad8-a72b440f4c7d",
           "language": "ugaritic",
           "lexemes": [
@@ -66809,7 +67353,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT reads t(!)ḫšn (a for t): 'the mountains were afraid'. | As written aḫšn. | Migrated from legacy reviewed tokenization."
+                  "text": "DULAT reads t(!)ḫšn (a for t): 'the mountains were afraid'. | As written aḫšn."
                 }
               ]
             }
@@ -67004,7 +67548,7 @@
               ]
             }
           ],
-          "gloss": "2) height",
+          "gloss": "height",
           "id": "d98ff525-9bc3-5290-b76c-174a03a51c71",
           "language": "ugaritic",
           "lexemes": [
@@ -67047,7 +67591,7 @@
         {
           "analysis": "arṣ/",
           "comments": [],
-          "gloss": "3) lower world",
+          "gloss": "lower world",
           "id": "5408cb7f-b0e3-54ad-84d0-68dd67ee7144",
           "language": "ugaritic",
           "lexemes": [
@@ -67235,7 +67779,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!(ʔ&iḫd[",
+          "analysis": "!t!(ʔ&iḫd[:w",
           "comments": [
             {
               "content": [
@@ -67428,7 +67972,7 @@
         {
           "analysis": "gp(I)/t",
           "comments": [],
-          "gloss": "2) slope",
+          "gloss": "slope",
           "id": "feafcd1f-88a9-5f6d-8413-183c4140abdb",
           "language": "ugaritic",
           "lexemes": [
@@ -68102,7 +68646,7 @@
               ]
             }
           ],
-          "gloss": "1) eye a) ʕn bʕl qdm ydh the eye(/s) of DN precede(s) his hands",
+          "gloss": "eye",
           "id": "c375e308-de31-5bf9-b9d1-60d4968d7ac5",
           "language": "ugaritic",
           "lexemes": [
@@ -68265,7 +68809,7 @@
         {
           "analysis": "yd(I)/+h",
           "comments": [],
-          "gloss": "1) hand a) yrḥṣ ydh ảmth he washed his hands up to the elbow",
+          "gloss": "hand",
           "id": "313c9367-0c72-59ae-ac38-c48e42160013",
           "language": "ugaritic",
           "lexemes": [
@@ -68404,7 +68948,7 @@
         {
           "analysis": "arz(I)/",
           "comments": [],
-          "gloss": "2) staff",
+          "gloss": "staff",
           "id": "f03edadb-2fdf-5c46-bf89-5d98fdc4c833",
           "language": "ugaritic",
           "lexemes": [
@@ -68490,7 +69034,7 @@
         {
           "analysis": "ymn(I)/+h",
           "comments": [],
-          "gloss": "1) right (side) a) right (hand)",
+          "gloss": "right (side)",
           "id": "8c999def-f150-53eb-8ade-b48279f9046e",
           "language": "ugaritic",
           "lexemes": [
@@ -68713,9 +69257,9 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/+h",
+          "analysis": "b&ht(II)/+h",
           "comments": [],
-          "gloss": "2) palace",
+          "gloss": "palace",
           "id": "be477c15-17b3-554c-9eeb-b7bd254f9dad",
           "language": "ugaritic",
           "lexemes": [
@@ -68758,7 +69302,7 @@
         {
           "analysis": "u",
           "comments": [],
-          "gloss": "1) or b) disj. use in a correlative",
+          "gloss": "or",
           "id": "0b8064f3-cca0-5aba-acad-7eb577579da1",
           "language": "ugaritic",
           "lexemes": [
@@ -68811,7 +69355,7 @@
               ]
             }
           ],
-          "gloss": "1) king b) contrasted with “non-king”",
+          "gloss": "king",
           "id": "d89e1e1b-8d9d-55e2-b0e3-f1a0e2a050df",
           "language": "ugaritic",
           "lexemes": [
@@ -68854,7 +69398,7 @@
         {
           "analysis": "u",
           "comments": [],
-          "gloss": "1) or b) disj. use in a correlative",
+          "gloss": "or",
           "id": "55fba540-34da-51a1-bfb7-0f8f047e556c",
           "language": "ugaritic",
           "lexemes": [
@@ -68941,7 +69485,7 @@
         {
           "analysis": "mlk(I)/",
           "comments": [],
-          "gloss": "1) king b) contrasted with “non-king”",
+          "gloss": "king",
           "id": "96ce6cb0-2a78-5642-8164-183bdeab85d2",
           "language": "ugaritic",
           "lexemes": [
@@ -68984,7 +69528,7 @@
         {
           "analysis": "arṣ/",
           "comments": [],
-          "gloss": "2) the world",
+          "gloss": "the world",
           "id": "b777a4c9-8c8b-5e6c-8a26-315a85a67afa",
           "language": "ugaritic",
           "lexemes": [
@@ -69865,7 +70409,7 @@
               ]
             }
           ],
-          "gloss": "4) soul",
+          "gloss": "soul",
           "id": "ec31cfc0-8db5-534d-872a-657143cd0dab",
           "language": "ugaritic",
           "lexemes": [
@@ -70097,9 +70641,20 @@
                   "text": "aḥdy d ymlk 'I alone am the one who rules over the gods' (DULAT ảḥd + -y)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: The part of speech says absolute state, but the word has the suffix -y. Should it be construct?"
+                }
+              ],
+              "created": "2026-12-22T13:00:00+00:00",
+              "internal": true
             }
           ],
-          "gloss": "2) adv",
+          "gloss": "only",
           "id": "ab28512e-e22c-523c-9b20-bc5c2aa323e0",
           "language": "ugaritic",
           "lexemes": [
@@ -70142,7 +70697,7 @@
         {
           "analysis": "d",
           "comments": [],
-          "gloss": "2) which",
+          "gloss": "which",
           "id": "9137698a-de1b-5dc8-af7c-d05969776c6a",
           "language": "ugaritic",
           "lexemes": [
@@ -70244,7 +70799,7 @@
         {
           "analysis": "ˤl(I)",
           "comments": [],
-          "gloss": "1) spatial location or pre-eminence a) upon",
+          "gloss": "upon",
           "id": "99d3489d-883a-5922-b2f6-7217cdc80f04",
           "language": "ugaritic",
           "lexemes": [
@@ -70287,7 +70842,7 @@
         {
           "analysis": "il(I)/m",
           "comments": [],
-          "gloss": "1) god c) object or purpose of an action",
+          "gloss": "god",
           "id": "89b82dec-6ecb-5cbf-9f76-836bba7f047e",
           "language": "ugaritic",
           "lexemes": [
@@ -70449,7 +71004,7 @@
         {
           "analysis": "il(I)/m",
           "comments": [],
-          "gloss": "1) god a) as a class",
+          "gloss": "god",
           "id": "3293ba8e-5499-5c62-a016-f4463da4c167",
           "language": "ugaritic",
           "lexemes": [
@@ -70492,7 +71047,7 @@
         {
           "analysis": "w",
           "comments": [],
-          "gloss": "1) copulative conj.",
+          "gloss": "and",
           "id": "75aa0bdc-0a53-5c3f-bba5-c3d2d0e62f80",
           "language": "ugaritic",
           "lexemes": [
@@ -70578,7 +71133,7 @@
         {
           "analysis": "d",
           "comments": [],
-          "gloss": "2) which",
+          "gloss": "which",
           "id": "5f90d46d-9e8e-58cd-beb6-2938bc30a2f9",
           "language": "ugaritic",
           "lexemes": [
@@ -70619,8 +71174,19 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!šb(ʕ[",
-          "comments": [],
+          "analysis": "!y!šbˤ(II)[",
+          "comments": [
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The restored [ʿ] at the start of VII:52 completes yšbʿ in VII:51."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
+            }
+          ],
           "gloss": "to be sated, glutted",
           "id": "917e8bad-b299-5cdf-9646-9b34b7ed5072",
           "language": "ugaritic",
@@ -70639,72 +71205,25 @@
       "role": "primary",
       "target": {
         "end": {
-          "line": "KTU 1.4 VII:51",
+          "line": "KTU 1.4 VII:52",
           "occurrence": 1,
-          "offset": 19
+          "offset": 6
         },
-        "exact": "yšb",
+        "exact": "yšb\n[ʿ] . ",
         "prefix": " l ymru\nilm . w nšm . d ",
         "start": {
           "line": "KTU 1.4 VII:51",
           "occurrence": 1,
           "offset": 16
         },
-        "suffix": "\n[ʿ] . hmlt . arṣ . gm ."
+        "suffix": "hmlt . arṣ . gm . l ġ\n[l"
       },
       "words": [
         {
           "signSpan": "yšb",
           "surface": "yšb",
           "tokenId": 194414
-        }
-      ]
-    },
-    {
-      "alternatives": [
-        {
-          "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Broken sign."
-                }
-              ]
-            }
-          ],
-          "gloss": "",
-          "id": "3ddfe7ca-33b7-52f6-a133-afb89cfe6441",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "unresolved": "unidentified"
-            }
-          ],
-          "parallels": [],
-          "pos": "",
-          "writingSystem": "alphabetic"
-        }
-      ],
-      "id": "d08a7f97-fbd1-5126-aa04-96696f605178",
-      "role": "primary",
-      "target": {
-        "end": {
-          "line": "KTU 1.4 VII:52",
-          "occurrence": 1,
-          "offset": 6
         },
-        "exact": "[ʿ] . ",
-        "prefix": "mru\nilm . w nšm . d yšb\n",
-        "start": {
-          "line": "KTU 1.4 VII:52",
-          "occurrence": 1,
-          "offset": 0
-        },
-        "suffix": "hmlt . arṣ . gm . l ġ\n[l"
-      },
-      "words": [
         {
           "signSpan": "[ʿ]   ",
           "surface": "ˤ",
@@ -71293,18 +71812,9 @@
                   "text": "bn ġlmt 'in the gloom' (// bn ẓlmt); DULAT b s.v. 1.4 VII:55 'bn ġlmt = in thick fog'. Gloss aligned to the parallel b~n row 158414."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
-          "gloss": "1) spatial location a) place in which something occurs",
+          "gloss": "in",
           "id": "7320cca0-7fcf-5067-8d10-76991582cb96",
           "language": "ugaritic",
           "lexemes": [
@@ -71354,15 +71864,6 @@
                   "text": "bn ġlmt 'in the gloom' (// bn ẓlmt); DULAT ġlmt (II) 'concealment, darkness, thick fog' s.v. 1.4 VII:55, // 1.3 VI:7 (156804)."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "concealment",
@@ -71512,7 +72013,7 @@
         {
           "analysis": "b~n",
           "comments": [],
-          "gloss": "1) spatial location a) place in which something occurs",
+          "gloss": "in",
           "id": "f5cacbab-64e6-5a08-b4eb-e2e4e5f41906",
           "language": "ugaritic",
           "lexemes": [
@@ -71797,7 +72298,7 @@
         {
           "analysis": "mn(t(I)/t",
           "comments": [],
-          "gloss": "1) portion",
+          "gloss": "portion",
           "id": "9e8a9746-1297-5173-9e8f-f665ff837e9b",
           "language": "ugaritic",
           "lexemes": [
@@ -71839,7 +72340,7 @@
     {
       "alternatives": [
         {
-          "analysis": "ṣḥrr[~m",
+          "analysis": "ṣḥrr[:w~m",
           "comments": [],
           "gloss": "to roast",
           "id": "5201436f-8614-53e4-b160-a78384cbe184",
@@ -71884,7 +72385,7 @@
         {
           "analysis": "ḥbl(I)/m",
           "comments": [],
-          "gloss": "2) band",
+          "gloss": "band",
           "id": "67d520cf-4154-5a7e-b464-1d470a3eeb2a",
           "language": "ugaritic",
           "lexemes": [
@@ -72108,7 +72609,7 @@
         {
           "analysis": "tḥt(I)",
           "comments": [],
-          "gloss": "4) among",
+          "gloss": "among",
           "id": "4890f0fc-ede2-5fc0-a802-067913e7272d",
           "language": "ugaritic",
           "lexemes": [
@@ -72402,7 +72903,7 @@
         {
           "analysis": "pn(m/m",
           "comments": [],
-          "gloss": "1) face",
+          "gloss": "face",
           "id": "8b513bbb-9b94-50f0-92f0-089d0cbe858b",
           "language": "ugaritic",
           "lexemes": [
@@ -72878,7 +73379,7 @@
         {
           "analysis": "arṣ/",
           "comments": [],
-          "gloss": "2) the world",
+          "gloss": "the world",
           "id": "862b81bf-9284-5282-877f-f206844114c1",
           "language": "ugaritic",
           "lexemes": [
@@ -73069,7 +73570,7 @@
         {
           "analysis": "yd(I)/m",
           "comments": [],
-          "gloss": "1) hand a) yrḥṣ ydh ảmth he washed his hands up to the elbow",
+          "gloss": "hand",
           "id": "4ae6fa3a-3430-5ca8-9922-60d93a189c91",
           "language": "ugaritic",
           "lexemes": [
@@ -73407,7 +73908,7 @@
               ]
             }
           ],
-          "gloss": "1) house",
+          "gloss": "house",
           "id": "c36c6b53-e9fa-5ba5-a8df-13cb4c985fa8",
           "language": "ugaritic",
           "lexemes": [
@@ -73454,17 +73955,18 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "ḫpṯt: the netherworld; DULAT gives no gloss."
+                  "text": "bt ḫpṯt: the netherworld; DULAT: “netherworld house of ‘escapees’”. For other interpretations see 1.5 V:15."
                 }
               ]
             }
           ],
-          "gloss": "",
+          "gloss": "escapees",
           "id": "6f00c2a5-5f7a-5beb-913e-af62b225503f",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04565"
+              "id": "ULR-04565",
+              "sense": "ULR-04565-2"
             }
           ],
           "parallels": [],
@@ -73511,7 +74013,7 @@
               ]
             }
           ],
-          "gloss": "4) the underworld",
+          "gloss": "the underworld",
           "id": "d1ecb0ea-4110-5951-b0e8-e1bade068f32",
           "language": "ugaritic",
           "lexemes": [
@@ -73578,7 +74080,7 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!t!](n]spr[",
+          "analysis": "!t!(]n]spr[",
           "comments": [
             {
               "content": [
@@ -73641,7 +74143,7 @@
               ]
             }
           ],
-          "gloss": "4) relation of accompaniment and instrumental a) company",
+          "gloss": "with",
           "id": "b5eea6c6-4bb3-5253-85a0-c3b8fae63eaf",
           "language": "ugaritic",
           "lexemes": [
@@ -73766,7 +74268,7 @@
         {
           "analysis": "arṣ/",
           "comments": [],
-          "gloss": "4) the underworld",
+          "gloss": "the underworld",
           "id": "7542a5f3-8e39-5550-9c9d-59692ec994df",
           "language": "ugaritic",
           "lexemes": [
@@ -73992,7 +74494,7 @@
               ]
             }
           ],
-          "gloss": "2) to",
+          "gloss": "to",
           "id": "f19a2696-6f99-53d4-9013-9f6ee6ddbf03",
           "language": "ugaritic",
           "lexemes": [
@@ -74068,7 +74570,7 @@
               ]
             }
           ],
-          "gloss": "1) city",
+          "gloss": "city",
           "id": "757e7798-3d36-5e14-a2ff-a489644d0470",
           "language": "ugaritic",
           "lexemes": [
@@ -74588,7 +75090,7 @@
               ]
             }
           ],
-          "gloss": "2) herald",
+          "gloss": "herald",
           "id": "637a8e9f-9c47-53df-b275-0d672677da92",
           "language": "ugaritic",
           "lexemes": [
@@ -75235,7 +75737,7 @@
               ]
             }
           ],
-          "gloss": "1) mouth",
+          "gloss": "mouth",
           "id": "0207e8aa-3bfc-5968-ae40-22f5728c3a16",
           "language": "ugaritic",
           "lexemes": [
@@ -75478,7 +75980,7 @@
               ]
             }
           ],
-          "gloss": "2) name of part of the body a) windpipe",
+          "gloss": "windpipe",
           "id": "6f8a67db-8f2d-5985-af30-0e33d9fb9564",
           "language": "ugaritic",
           "lexemes": [
@@ -75519,7 +76021,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!](n]ḫt(ʔ[&a&n",
+          "analysis": "!t!(]n]ḫt(ʔ[&a&n",
           "comments": [
             {
               "content": [
@@ -75815,7 +76317,7 @@
         {
           "analysis": "šm(m(I)/m",
           "comments": [],
-          "gloss": "1) heavens",
+          "gloss": "heavens",
           "id": "ef5fbc4e-653c-5852-8690-e2aab9fa0f7e",
           "language": "ugaritic",
           "lexemes": [
@@ -75910,7 +76412,7 @@
               ]
             }
           ],
-          "gloss": "1) hand c) force",
+          "gloss": "hand",
           "id": "51a7b28f-4763-5d6a-9612-406444c80068",
           "language": "ugaritic",
           "lexemes": [
@@ -75935,7 +76437,7 @@
               ]
             }
           ],
-          "gloss": "1) hand c) force",
+          "gloss": "hand",
           "id": "46f08be4-f95e-577f-8832-e0f8aa6ba90b",
           "language": "ugaritic",
           "lexemes": [
@@ -75977,7 +76479,7 @@
     {
       "alternatives": [
         {
-          "analysis": "mdd/",
+          "analysis": "mdd(I)/",
           "comments": [
             {
               "content": [
@@ -76197,7 +76699,7 @@
     {
       "alternatives": [
         {
-          "analysis": "alp/",
+          "analysis": "alp(II)/",
           "comments": [
             {
               "content": [
@@ -76208,7 +76710,7 @@
               ]
             }
           ],
-          "gloss": "(one, a) thousand",
+          "gloss": "thousand",
           "id": "f29dc36d-d573-5f43-b588-3accdc0b5ebe",
           "language": "ugaritic",
           "lexemes": [
@@ -76313,7 +76815,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "rbt 'myriad' (DULAT rbbt, defectively written). | Huehnergard lemma"
+                  "text": "rbt 'myriad' (DULAT rbbt, defectively written)."
                 }
               ]
             }
@@ -76364,7 +76866,7 @@
     {
       "alternatives": [
         {
-          "analysis": "kmn/",
+          "analysis": "kmn(I)/",
           "comments": [
             {
               "content": [
@@ -76802,7 +77304,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!!kbd[",
+          "analysis": "!!kbd[:d",
           "comments": [
             {
               "content": [
@@ -76822,7 +77324,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G impv. m. du.",
+          "pos": "vb D impv. m. du.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -77086,15 +77588,6 @@
                   "text": "bn ilm mt; final sign broken (x)."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "son",
@@ -77119,15 +77612,6 @@
                   "text": "bn ilm mt; final sign broken (x)."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "son",
@@ -77152,15 +77636,6 @@
                   "text": "bn ilm mt; final sign broken (x)."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "between",
@@ -77185,15 +77660,6 @@
                   "text": "bn ilm mt; final sign broken (x)."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "to understand",
@@ -77210,7 +77676,7 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "bn[",
+          "analysis": "!!bn[",
           "comments": [
             {
               "content": [
@@ -77219,15 +77685,6 @@
                   "text": "bn ilm mt; final sign broken (x)."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "to understand",
@@ -77281,15 +77738,6 @@
                   "text": "bn ilm mt; final sign broken (x)."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "",
@@ -77935,7 +78383,7 @@
     {
       "alternatives": [
         {
-          "analysis": "qrd/m",
+          "analysis": "qrd(I)/m",
           "comments": [
             {
               "content": [
@@ -78097,7 +78545,7 @@
     {
       "alternatives": [
         {
-          "analysis": "d+t",
+          "analysis": "d~t",
           "comments": [
             {
               "content": [
@@ -78117,7 +78565,7 @@
             }
           ],
           "parallels": [],
-          "pos": "det. or rel. functor",
+          "pos": "det. / rel. functor + encl. -t",
           "writingSystem": "alphabetic"
         }
       ],
@@ -78244,7 +78692,7 @@
     {
       "alternatives": [
         {
-          "analysis": "d+t",
+          "analysis": "d~t",
           "comments": [],
           "gloss": "the one(s) of",
           "id": "7fc34f4d-e8f8-5bb1-bb8d-8e15a640528b",
@@ -78255,7 +78703,7 @@
             }
           ],
           "parallels": [],
-          "pos": "det. or rel. functor",
+          "pos": "det. / rel. functor + encl. -t",
           "writingSystem": "alphabetic"
         }
       ],
@@ -78479,17 +78927,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "bc0ffcc1-4a29-55cc-bceb-3c54b617c687",
           "language": "ugaritic",
@@ -78584,17 +79022,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "74c52bd0-a415-5317-a3dc-28d9db36890f",
           "language": "ugaritic",
@@ -78881,17 +79309,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "34d2892d-6ed7-5c35-8bf3-95c44de1cad8",
           "language": "ugaritic",
@@ -79029,17 +79447,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "5187d238-1208-5696-9fc5-446cdf500a75",
           "language": "ugaritic",
@@ -79126,7 +79534,7 @@
         {
           "analysis": "yd(I)/",
           "comments": [],
-          "gloss": "5) used as a preposition",
+          "gloss": "together with",
           "id": "02066401-d1bc-5480-968f-ae6f4f4bff25",
           "language": "ugaritic",
           "lexemes": [
@@ -79168,17 +79576,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "d0df2563-f607-5ce6-8c8c-3129f655f469",
           "language": "ugaritic",
@@ -79265,17 +79663,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "d3d0a9a8-3e82-560c-a698-19bb6630a655",
           "language": "ugaritic",

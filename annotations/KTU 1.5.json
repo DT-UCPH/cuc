@@ -4,16 +4,7 @@
       "alternatives": [
         {
           "analysis": "k(III)",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "DULAT direct ref"
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "when",
           "id": "25ee11bb-8a8c-58e8-a658-53a212d75389",
           "language": "ugaritic",
@@ -27,6 +18,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-11T08:43:49.741907+00:00"
+      },
       "id": "b409c344-1b56-53bc-a716-e0dc1702059e",
       "role": "primary",
       "target": {
@@ -186,7 +181,7 @@
         {
           "analysis": "brḥ/",
           "comments": [],
-          "gloss": "1) fleeing",
+          "gloss": "fleeing",
           "id": "9b94fd22-38dd-54e3-8cce-6581de9e5264",
           "language": "ugaritic",
           "lexemes": [
@@ -1392,7 +1387,7 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "yr(d&t[",
+          "analysis": "yr(d[t=",
           "comments": [
             {
               "content": [
@@ -1401,6 +1396,41 @@
                   "text": "DULAT"
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: The part of speech says 2 m. sg., but the analysis has no ending of the 2nd person. Is the -t the ending, with the d of y-r-d assimilated?"
+                }
+              ],
+              "created": "2026-12-22T13:00:00+00:00",
+              "internal": true
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Checked. The d of y-r-d assimilates before the second person masculine singular ending -t. See §33.115.11 in "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "143"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 143"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00",
+              "internal": true
             }
           ],
           "gloss": "to go down",
@@ -1736,9 +1766,30 @@
                   "text": "mh+mrt = mhmrt (UDB: 'R1 assumes the Broken String: mhmrt.'); DULAT mhmrt (cf. hmrt 'drain, sink')."
                 }
               ]
+            },
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Pit” or “tunnel”, after the Hebrew cognate: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "ayali-gods",
+                    "page": "79"
+                  },
+                  "source": "ayali",
+                  "text": "Ayali-Darshan 2024, p. 79 n. 194"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ]
             }
           ],
-          "gloss": "",
+          "gloss": "pit, abyss",
           "id": "27a33916-d49f-5692-8212-4dcc03114553",
           "language": "ugaritic",
           "lexemes": [
@@ -2281,7 +2332,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!(ytn[",
+          "analysis": "!y!(ytn[:w",
           "comments": [],
           "gloss": "to give",
           "id": "14ab4796-72f5-509f-9e3a-a6ff1cfbb33f",
@@ -2296,7 +2347,7 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "ytn[",
+          "analysis": "ytn[:w",
           "comments": [],
           "gloss": "to give",
           "id": "68da8e1f-7b89-56bf-966b-9f59fed2936f",
@@ -3296,7 +3347,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "Legacy token-joining question withdrawn; original wording is preserved in the feedback audit. Migrated from legacy reviewed tokenization. Tania Notarius identifies two meanings of the same lexeme, not grounds for merging physical tokens."
+                  "text": "Legacy token-joining question withdrawn; original wording is preserved in the feedback audit. Tania Notarius identifies two meanings of the same lexeme, not grounds for merging physical tokens."
                 }
               ],
               "internal": true
@@ -3311,7 +3362,7 @@
               "internal": true
             }
           ],
-          "gloss": "2) appetite",
+          "gloss": "appetite",
           "id": "43f9bb54-ff14-5929-8ccc-83872650a7b0",
           "language": "ugaritic",
           "lexemes": [
@@ -5385,7 +5436,7 @@
     {
       "alternatives": [
         {
-          "analysis": "k&l/~(n",
+          "analysis": "k&l(II)/~(n",
           "comments": [
             {
               "content": [
@@ -5927,7 +5978,7 @@
               ]
             }
           ],
-          "gloss": "1) to eat",
+          "gloss": "to eat",
           "id": "5169477e-e2f3-5789-bb53-c2ecce7aff8b",
           "language": "ugaritic",
           "lexemes": [
@@ -7862,15 +7913,6 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
                   "text": "Earlier review of larṣ as l(I) arṣ/: Split"
                 }
               ],
@@ -7919,17 +7961,7 @@
       "alternatives": [
         {
           "analysis": "arṣ/",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "earth",
           "id": "16c53620-7a83-530b-bb9e-ba342dbbb876",
           "language": "ugaritic",
@@ -10715,15 +10747,6 @@
                   "text": "UNP: wdˤlmk"
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "the one(s) of",
@@ -10767,7 +10790,7 @@
     {
       "alternatives": [
         {
-          "analysis": "ˤlm/+k",
+          "analysis": "ˤlm(I)/+k",
           "comments": [
             {
               "content": [
@@ -11362,15 +11385,6 @@
                   "text": "bn ilm mt: il + encl. -m (sg. 'El/god'); EUPT reads sg. il + EP -m."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "son",
@@ -11428,7 +11442,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization. | The earlier unsegmented parse was bnil/+m(I), bnỉl as a personal name."
+                  "text": "The earlier unsegmented parse was bnil/+m(I), bnỉl as a personal name."
                 }
               ],
               "internal": true
@@ -11461,7 +11475,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization. | The earlier unsegmented parse was bnil/+m(I), bnỉl as a personal name."
+                  "text": "The earlier unsegmented parse was bnil/+m(I), bnỉl as a personal name."
                 }
               ],
               "internal": true
@@ -11562,7 +11576,7 @@
               ]
             }
           ],
-          "gloss": "2) to",
+          "gloss": "to",
           "id": "ce61eeb6-c57e-5828-a0a9-f9f581ac934b",
           "language": "ugaritic",
           "lexemes": [
@@ -12455,7 +12469,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT: NOT FOUND; Migrated from legacy reviewed tokenization. Segmentation and reconstruction of the proposed alternative remain pending. | Edited reading: aliy | The unresolved note refers to the earlier combined token."
+                  "text": "DULAT: NOT FOUND; Segmentation and reconstruction of the proposed alternative remain pending. | Edited reading: aliy | The unresolved note refers to the earlier combined token."
                 }
               ],
               "internal": true
@@ -12516,7 +12530,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT: NOT FOUND; Migrated from legacy reviewed tokenization. Segmentation and reconstruction of the proposed alternative remain pending. | The unresolved note refers to the earlier combined token."
+                  "text": "DULAT: NOT FOUND; Segmentation and reconstruction of the proposed alternative remain pending. | The unresolved note refers to the earlier combined token."
                 }
               ],
               "internal": true
@@ -12549,7 +12563,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT: NOT FOUND; Migrated from legacy reviewed tokenization. Segmentation and reconstruction of the proposed alternative remain pending. | The unresolved note refers to the earlier combined token."
+                  "text": "DULAT: NOT FOUND; Segmentation and reconstruction of the proposed alternative remain pending. | The unresolved note refers to the earlier combined token."
                 }
               ],
               "internal": true
@@ -13050,6 +13064,29 @@
                   "text": "EUPT: G-Inf."
                 }
               ]
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative infinitive (§73.531). For this passage see "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "484"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 484"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00"
             }
           ],
           "gloss": "to be glad, rejoice",
@@ -13261,7 +13298,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "Incomplete analysis preserved for review; morphology not yet adjudicated. | DULAT: NOT FOUND | Migrated from legacy reviewed tokenization."
+                  "text": "Incomplete analysis preserved for review; morphology not yet adjudicated. | DULAT: NOT FOUND"
                 }
               ],
               "internal": true
@@ -13314,7 +13351,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT: NOT FOUND | Migrated from legacy reviewed tokenization."
+                  "text": "DULAT: NOT FOUND"
                 }
               ]
             }
@@ -13556,7 +13593,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT: NOT FOUND; Migrated from legacy reviewed tokenization. Tania Notarius (2026-09-28) adds \"/ Haddu\" after the sign span; the identification is preserved here as a proposal. | DULAT candidates (no reconstructable encoding): /q-r-ʔ/ - to call | The 0.2.8 analysis of yqrun is restored after the split. | The unresolved note refers to the earlier combined token."
+                  "text": "DULAT: NOT FOUND; Tania Notarius (2026-09-28) adds \"/ Haddu\" after the sign span; the identification is preserved here as a proposal. | DULAT candidates (no reconstructable encoding): /q-r-ʔ/ - to call | The 0.2.8 analysis of yqrun is restored after the split. | The unresolved note refers to the earlier combined token."
                 }
               ],
               "internal": true
@@ -13618,7 +13655,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT: NOT FOUND; Migrated from legacy reviewed tokenization. Tania Notarius (2026-09-28) adds \"/ Haddu\" after the sign span; the identification is preserved here as a proposal. | The unresolved note refers to the earlier combined token."
+                  "text": "DULAT: NOT FOUND; Tania Notarius (2026-09-28) adds \"/ Haddu\" after the sign span; the identification is preserved here as a proposal. | The unresolved note refers to the earlier combined token."
                 }
               ],
               "internal": true
@@ -13975,7 +14012,19 @@
       "alternatives": [
         {
           "analysis": "tbˤ[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: The part of speech gives no person, gender or number, because the line is broken. Is the form 3 m. sg., or should the infinitive stand first?"
+                }
+              ],
+              "created": "2026-12-22T13:00:00+00:00",
+              "internal": true
+            }
+          ],
           "gloss": "to go",
           "id": "370a2c9b-d2fd-5804-8b98-adf900646c9f",
           "language": "ugaritic",
@@ -14512,16 +14561,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "96e073c5-1d41-5a17-b6c5-08eca8dfaee8",
           "language": "ugaritic",
@@ -15370,16 +15410,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "063334b6-6706-5f8b-9b9d-f72be45f0439",
           "language": "ugaritic",
@@ -15731,16 +15762,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "9d4ce862-d695-5bc0-a482-b45a221d4e93",
           "language": "ugaritic",
@@ -16724,16 +16746,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "c5637ac1-bf93-595f-b17b-ddde62f29bb2",
           "language": "ugaritic",
@@ -17024,16 +17037,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "f5271929-a5df-56d0-a4a4-b4f53b612acd",
           "language": "ugaritic",
@@ -17641,16 +17645,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "543f362d-3158-5dd2-83a2-be4a2091de45",
           "language": "ugaritic",
@@ -18235,16 +18230,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "ff3d6886-e0d3-5f84-a814-252c5d2909b9",
           "language": "ugaritic",
@@ -18440,16 +18426,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "4805115a-457e-5d95-9c6a-cae2d81f6731",
           "language": "ugaritic",
@@ -19056,16 +19033,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "018ef016-63d2-57e4-a80e-d3e9d570ab38",
           "language": "ugaritic",
@@ -19532,16 +19500,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "83b0785a-edf7-54e4-83eb-a3b3c0b280b4",
           "language": "ugaritic",
@@ -19758,16 +19717,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "ad33c82d-08dd-5d97-9041-82a4587bf7b3",
           "language": "ugaritic",
@@ -19948,16 +19898,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "7d987ca0-1eea-5b1a-807a-c56b465bec28",
           "language": "ugaritic",
@@ -20233,16 +20174,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "feba5d7d-e923-52d4-8328-0645df700925",
           "language": "ugaritic",
@@ -20648,16 +20580,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "4739c445-aff1-5048-9da5-0a2a8ed77cab",
           "language": "ugaritic",
@@ -22080,16 +22003,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "7c90e1a1-b3ae-5675-9b6d-f0f0b37bf7fb",
           "language": "ugaritic",
@@ -23107,6 +23021,42 @@
                   "text": "'your young bull' (DULAT pr (II))."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Another word division is ỉp . dprk, “your torch”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gibson",
+                    "page": "72"
+                  },
+                  "source": "gibson",
+                  "text": "Gibson, p. 72"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "123"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 123 n. 38"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
             }
           ],
           "gloss": "young bull",
@@ -23120,8 +23070,102 @@
           "parallels": [],
           "pos": "n. m. sg. cstr. + 2 m. sg. suff.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "pr(ˤ[+k",
+          "comments": [
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "¹⁶⁾ Lg. pr<ʿ>k? in KTU3 would imply /p-r-ʕ/ vb G/D “to wash”"
+                }
+              ],
+              "created": "2026-12-14T14:12:54.512536+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ asks in a footnote whether pr<ʿ>k should be read. The verb is in "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "3352",
+                    "label": "/p-r-ʕ/",
+                    "locator": "3rd ed. · p.667–p.668"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, /p-r-ʕ/, p.667–p.668"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The context is broken, so the form of the verb is not certain."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
+            }
+          ],
+          "gloss": "to wash",
+          "id": "148800c5-c106-5c2a-b8b0-f4fa4ed85ae8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00253"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. + 2 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "pr(ˤ[+k:d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The same reading as a D stem: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "3352",
+                    "label": "/p-r-ʕ/",
+                    "locator": "3rd ed. · p.667–p.668"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, /p-r-ʕ/, p.667–p.668"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
+            }
+          ],
+          "gloss": "to wash",
+          "id": "cd8b8558-6936-5bf5-91f5-67e32a0beee1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00253"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D suffc. + 2 m. sg. suff.",
+          "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T14:12:54.512536+00:00"
+      },
       "id": "0a89927a-5dc4-5146-a41d-6b59d2302e76",
       "role": "primary",
       "target": {
@@ -23193,30 +23237,93 @@
     {
       "alternatives": [
         {
-          "analysis": "",
+          "analysis": "(ymn(I)/+k",
           "comments": [
             {
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT: mġẓ ymnk / ]ymnk ššrt. | DULAT: NOT FOUND | Migrated from legacy reviewed tokenization."
+                  "text": "DULAT: mġẓ ymnk / ]ymnk ššrt. | DULAT: NOT FOUND"
                 }
               ]
+            },
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU reads ]ymn/+k 'your right hand'. I don't understand where x/m?mnk comes from"
+                }
+              ],
+              "created": "2026-12-14T14:16:51.607321+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "x/m? is the reading of the corpus text. The editions read y: KTU³ has ]ymnk; so also "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "4803",
+                    "label": "ymn (I)",
+                    "locator": "3rd ed. · p.952–p.953"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, ymn (I), p.952–p.953"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "596"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 596"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.5_philology.html#unit_1.5_V_3"
+                  },
+                  "source": "web",
+                  "text": "EUPT translation, KTU 1.5 V:3"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
             }
           ],
-          "gloss": "",
+          "gloss": "right (side)",
           "id": "e575e3c9-8b67-5001-ad1d-b9870a0f53ef",
           "language": "ugaritic",
           "lexemes": [
             {
-              "unresolved": "unidentified"
+              "id": "ULR-03597"
             }
           ],
           "parallels": [],
-          "pos": "",
+          "pos": "n. m. sg. cstr. + 2 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T14:16:51.607321+00:00"
+      },
       "id": "2bb58a6d-c9d1-5497-b36d-534df8dde816",
       "role": "primary",
       "target": {
@@ -23258,8 +23365,113 @@
           "parallels": [],
           "pos": "n. f. sg. abs.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "]š](yšr[t===",
+          "comments": [
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "based on Tropper 2012:596"
+                }
+              ],
+              "created": "2026-12-14T14:36:06.627514+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper gives both explanations, a Š suffix conjugation or a Š verbal noun of y-š-r: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "596"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 596"
+                },
+                {
+                  "kind": "text",
+                  "text": ". “Chain” is kept by "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "4172",
+                    "label": "ššrt",
+                    "locator": "3rd ed. · p.835"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, ššrt, p.835"
+                },
+                {
+                  "kind": "text",
+                  "text": " and, with a question mark, "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.5_philology.html#unit_1.5_V_3"
+                  },
+                  "source": "web",
+                  "text": "EUPT translation, KTU 1.5 V:3"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
+            }
+          ],
+          "gloss": "to make straight",
+          "id": "3381e7c7-3469-5465-b8ae-35fbc61c7a14",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-6r37d8"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Š suffc. 3 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!!]š](yšr[/t",
+          "comments": [
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "based on Tropper 2012:596"
+                }
+              ],
+              "created": "2026-12-14T14:36:06.627514+00:00"
+            }
+          ],
+          "gloss": "to make straight",
+          "id": "e35106bd-180e-5656-ac23-5bc77dee1640",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-6r37d8"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Š inf. abs.",
+          "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T14:36:06.627514+00:00"
+      },
       "id": "20a8ffdf-51bd-5294-ba0c-fca7416607a5",
       "role": "primary",
       "target": {
@@ -23564,7 +23776,7 @@
     {
       "alternatives": [
         {
-          "analysis": "+n",
+          "analysis": "~n",
           "comments": [
             {
               "content": [
@@ -23573,6 +23785,30 @@
                   "text": "DULAT reads ảštn 'I will put him' (contracted suff. -n (IV))."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The contracted suffix: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "3009",
+                    "label": "-n (IV)",
+                    "locator": "3rd ed. · p.603"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, -n (IV), p.603"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
             }
           ],
           "gloss": "him",
@@ -23586,8 +23822,74 @@
           "parallels": [],
           "pos": "contracted suff. pn. 3 m. sg.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "~n(n",
+          "comments": [
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper 2012:61 . n<n>"
+                }
+              ],
+              "created": "2026-12-14T14:43:48.364535+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper considers ašt . n<n>, because a word divider otherwise stands before -nn and not before a single -n; compare tšt . nn in KTU 1.6 I:17: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "505"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 505"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "61"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 61"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
+            }
+          ],
+          "gloss": "him",
+          "id": "ad965599-f59f-5bc9-a592-86199a1148da",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00041"
+            }
+          ],
+          "parallels": [],
+          "pos": "energic -nn with suff. pn. 3 m. sg.",
+          "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T14:43:48.364535+00:00"
+      },
       "id": "8d598427-232e-5c07-aec1-fd7247d12458",
       "role": "primary",
       "target": {
@@ -23779,7 +24081,56 @@
       "alternatives": [
         {
           "analysis": "arṣ/",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The gods of the earth”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gibson",
+                    "page": "72"
+                  },
+                  "source": "gibson",
+                  "text": "Gibson, p. 72"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "123"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 123"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.5_philology.html#unit_1.5_V_5"
+                  },
+                  "source": "web",
+                  "text": "EUPT translation, KTU 1.5 V:5"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
+            }
+          ],
           "gloss": "earth, underworld",
           "id": "70670ea5-4d39-55d6-9cea-d998184fcaf3",
           "language": "ugaritic",
@@ -23791,8 +24142,74 @@
           "parallels": [],
           "pos": "n. f. sg. abs. gen.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "arṣ/",
+          "comments": [
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "or accusative of place 'to the underworld'"
+                }
+              ],
+              "created": "2026-12-14T14:46:33.665125+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A separate place phrase, “(in) the earth”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "267"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 267 n. 226"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "147"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 147"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
+            }
+          ],
+          "gloss": "earth, underworld",
+          "id": "a829ce7b-200a-5eda-8300-4ce24c162ad8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00908"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. acc.",
+          "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T14:46:33.665125+00:00"
+      },
       "id": "aa1d645b-acaf-5850-9178-cdcd8993aa39",
       "role": "primary",
       "target": {
@@ -24004,7 +24421,43 @@
       "alternatives": [
         {
           "analysis": "rḥ(I)/+k",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Singular in "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "267"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 267"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.5_philology.html#unit_1.5_V_7"
+                  },
+                  "source": "web",
+                  "text": "EUPT translation, KTU 1.5 V:7"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
+            }
+          ],
           "gloss": "wind",
           "id": "0fcb2939-8236-507e-a437-ac1185603dc8",
           "language": "ugaritic",
@@ -24016,8 +24469,87 @@
           "parallels": [],
           "pos": "n. f. sg. cstr. acc. + 2 m. sg. suff.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "rḥ(I)/+k",
+          "comments": [
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "or plural 'winds'"
+                }
+              ],
+              "created": "2026-12-14T14:52:57.856957+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Plural in "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "147"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 147"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gibson",
+                    "page": "72"
+                  },
+                  "source": "gibson",
+                  "text": "Gibson, p. 72"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "124"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 124"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
+            }
+          ],
+          "gloss": "wind",
+          "id": "785b0ec7-5f97-502a-8656-56be41fec7e4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03039"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. pl. cstr. acc. + 2 m. sg. suff.",
+          "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T14:52:57.856957+00:00"
+      },
       "id": "e4dfae07-3d1f-52c5-bd37-3bd702dd053a",
       "role": "primary",
       "target": {
@@ -24350,6 +24882,37 @@
                   "text": "DULAT ḫnzr (I) 'ein Funktionär'; UNP 'attendants', TCS 'officers'."
                 }
               ]
+            },
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "For Hurrian ḫnzr \"official\" see KTU 1.148:17 (Lam 2006)."
+                }
+              ],
+              "created": "2026-12-14T16:10:06.435728+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "In KTU 1.148:17 the corpus text and KTU³ read ḫnzn[, not ḫnzr. Richter 2012, p. 526, lists the word as uncertain and reports Lam 2006, pp. 409–410, for a possible link with ḫzr; another proposal compares the title ḫanizarru."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: For Tania Notarius: the note refers to ḫnzr in KTU 1.148:17, but the corpus and KTU³ read ḫnzn[ there. Should the note stay?"
+                }
+              ],
+              "created": "2026-12-22T13:00:00+00:00",
+              "internal": true
             }
           ],
           "gloss": "official, attendant",
@@ -24365,6 +24928,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T16:10:06.435728+00:00"
+      },
       "id": "204a42ea-d519-5463-9b5b-8e9428415386",
       "role": "primary",
       "target": {
@@ -24540,6 +25107,54 @@
                   "text": "pdry bt ar 'Pidray, daughter of light'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Daughter of light”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "147"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 147"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "124"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 124"
+                },
+                {
+                  "kind": "text",
+                  "text": "; with a question mark "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.5_philology.html#unit_1.5_V_10"
+                  },
+                  "source": "web",
+                  "text": "EUPT translation, KTU 1.5 V:10"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
             }
           ],
           "gloss": "light",
@@ -24553,8 +25168,62 @@
           "parallels": [],
           "pos": "n. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ar/",
+          "comments": [
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Not everyone translate the name of Pidray's father. It can be rendered phonetically Aru"
+                }
+              ],
+              "created": "2026-12-14T16:15:08.593707+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Daughter of ʾAru”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "267"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 267"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
+            }
+          ],
+          "gloss": "Aru",
+          "id": "13f5634c-4786-5081-9cff-d9ad227a562d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-qgk19x",
+              "sense": "ULR-qgk19x-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T16:15:08.593707+00:00"
+      },
       "id": "c02080f3-b627-58ed-90e6-57589af8bedd",
       "role": "primary",
       "target": {
@@ -24739,6 +25408,55 @@
                   "text": "ṭly bt rb 'Ṭallay, daughter of drizzle'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Rain” or “shower”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "147"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 147"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "124"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 124"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gibson",
+                    "page": "72"
+                  },
+                  "source": "gibson",
+                  "text": "Gibson, p. 72"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
             }
           ],
           "gloss": "drizzle, rain",
@@ -24752,8 +25470,61 @@
           "parallels": [],
           "pos": "n. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "rb/",
+          "comments": [
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "the name is not necessarily translated - Rabbu"
+                }
+              ],
+              "created": "2026-12-14T16:16:38.833013+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Daughter of Rabbu”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "267"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 267"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
+            }
+          ],
+          "gloss": "Rabbu",
+          "id": "6d0f0fc1-9751-55e6-9794-4194997bb72b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-4ryaya"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-14T16:16:38.833013+00:00"
+      },
       "id": "98d2a050-c7ca-57ee-b3db-b4abc122b40e",
       "role": "primary",
       "target": {
@@ -25643,17 +26414,113 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "bt ḫpṯt 'house of ḫpṯt' = the underworld; UNP 'House of Freedom'; DULAT '?'.; EUPT/construct: bound to the following genitive."
+                  "text": "bt ḫpṯt 'house of ḫpṯt' = the underworld; UNP 'House of Freedom'; DULAT: status or group of ḫpṯ, bt ḫpṯt “quarters for escapees”; EUPT/construct: bound to the following genitive."
                 }
               ]
+            },
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“House of seclusion”, compared with Hebrew bēt ha-ḥopšīt in 2 Kgs 15:5: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://doi.org/10.11647/OBP.0545"
+                  },
+                  "source": "web",
+                  "text": "Berezkin et al. 2026, p. 118 n. 174"
+                },
+                {
+                  "kind": "text",
+                  "text": ", after Caquot et al. 1974, 220, and Pardee 1997, 263."
+                }
+              ]
+            },
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The meaning is 'free, escaped, liberated' used metaphorically about the spirits of dead people"
+                }
+              ],
+              "created": "2026-12-20T13:06:39.488883+00:00"
             }
           ],
-          "gloss": "",
+          "gloss": "escapees",
           "id": "287a1e3a-bdd4-5530-ade9-4c480a707ebc",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04565"
+              "id": "ULR-04565",
+              "sense": "ULR-04565-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ḫpṯ(t/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“House of freedom”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gibson",
+                    "page": "72"
+                  },
+                  "source": "gibson",
+                  "text": "Gibson, p. 72"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "148"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 148"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.5_philology.html#unit_1.5_V_16"
+                  },
+                  "source": "web",
+                  "text": "EUPT translation, KTU 1.5 V:14"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
+            }
+          ],
+          "gloss": "freedom",
+          "id": "c6c7027d-429b-5e0b-8879-3d5a1512b8b6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04565",
+              "sense": "ULR-04565-1"
             }
           ],
           "parallels": [],
@@ -25661,6 +26528,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-20T13:06:39.488883+00:00"
+      },
       "id": "5b6813bb-32be-5698-a19c-c33a4fc7f256",
       "role": "primary",
       "target": {
@@ -25690,7 +26561,44 @@
       "alternatives": [
         {
           "analysis": "arṣ/",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Accusative of place, “within the earth”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "267"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 267"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gibson",
+                    "page": "72"
+                  },
+                  "source": "gibson",
+                  "text": "Gibson, p. 72"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
+            }
+          ],
           "gloss": "earth, underworld",
           "id": "0591e4b5-cd97-502e-9ba7-605180b8cd4b",
           "language": "ugaritic",
@@ -25700,10 +26608,75 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. sg. abs.",
+          "pos": "n. f. sg. abs. acc.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "arṣ/",
+          "comments": [
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "can be accusative (of place) or genitive (if modifies the contruct state)"
+                }
+              ],
+              "created": "2026-12-20T13:08:50.425014+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Of the earth”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "124"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 124"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.5_philology.html#unit_1.5_V_16"
+                  },
+                  "source": "web",
+                  "text": "EUPT translation, KTU 1.5 V:14"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
+            }
+          ],
+          "gloss": "earth, underworld",
+          "id": "7215501b-3e1e-5e69-825b-1ed77fb9e50d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00908"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-20T13:08:50.425014+00:00"
+      },
       "id": "6e85b4b3-3988-5aa6-af29-78840c62a7c3",
       "role": "primary",
       "target": {
@@ -26089,6 +27062,41 @@
                   "text": "Subject (TCS) or vocative (UNP)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The gods will know”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "267"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 267"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.5_philology.html#unit_1.5_V_18"
+                  },
+                  "source": "web",
+                  "text": "EUPT translation, KTU 1.5 V:16"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
             }
           ],
           "gloss": "god",
@@ -26102,8 +27110,74 @@
           "parallels": [],
           "pos": "n. m. pl. abs. nom.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "il(I)/~m",
+          "comments": [
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "If the subject is vocative (2sing), the number will be singular with enclitic m"
+                }
+              ],
+              "created": "2026-12-20T13:18:05.238043+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“You will know, O god, that you are dead”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "148"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 148"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "124"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 124 n. 46"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The verb is then 2 m. sg."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
+            }
+          ],
+          "gloss": "god",
+          "id": "64e2d464-4de0-51af-8e49-f4e755692ac3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01551"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. voc. + encl. -m",
+          "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-20T13:18:05.238043+00:00"
+      },
       "id": "ef2bc9b9-4d3a-56f0-8f33-fe41e65ba5ab",
       "role": "primary",
       "target": {
@@ -26367,6 +27441,56 @@
                   "text": "DULAT: yủhb G or D; TCS: 'Baʿlu loves a heifer'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "G stem: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "37"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 37"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "452"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 452"
+                },
+                {
+                  "kind": "text",
+                  "text": ". DULAT leaves G or D open: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "199",
+                    "label": "/ʔ-h-b/",
+                    "locator": "3rd ed. · p.30"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, /ʔ-h-b/, p.30"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
             }
           ],
           "gloss": "to love",
@@ -26383,7 +27507,29 @@
         },
         {
           "analysis": "!y!(ʔ&uhb[:d",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "I don't think D-stem is a plausible option."
+                }
+              ],
+              "created": "2026-12-20T13:47:12.143713+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: Tania Notarius does not find the D stem plausible. DULAT leaves G or D open. Should this analysis stay?"
+                }
+              ],
+              "created": "2026-12-22T13:00:00+00:00",
+              "internal": true
+            }
+          ],
           "gloss": "to love",
           "id": "f013bb51-257b-5a19-991a-65a4e708db10",
           "language": "ugaritic",
@@ -26397,6 +27543,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-20T13:47:12.143713+00:00"
+      },
       "id": "1500fbdf-2a38-5d57-a9cc-ea68eea17bc3",
       "role": "primary",
       "target": {
@@ -26787,7 +27937,7 @@
     {
       "alternatives": [
         {
-          "analysis": "ˤm(I)+nh=",
+          "analysis": "ˤm(I)~n+h=",
           "comments": [
             {
               "content": [
@@ -26796,6 +27946,39 @@
                   "text": "'he lies with her'; DULAT analyses ʕm + -n (I) + -h."
                 }
               ]
+            },
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "-n is an enclitic"
+                }
+              ],
+              "created": "2026-12-20T13:50:29.228268+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper describes the form as the base ʕm enlarged with -n before the suffix: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "223"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 223"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
             }
           ],
           "gloss": "with",
@@ -26807,10 +27990,14 @@
             }
           ],
           "parallels": [],
-          "pos": "prep. + 3 f. sg. suff.",
+          "pos": "prep. + encl. -n + 3 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-20T13:50:29.228268+00:00"
+      },
       "id": "1a3473de-84ba-5b81-9416-0e1ce59679b4",
       "role": "primary",
       "target": {
@@ -27520,7 +28707,7 @@
     {
       "alternatives": [
         {
-          "analysis": "]š]lbš[+n",
+          "analysis": "]š]lbš[~n",
           "comments": [
             {
               "content": [
@@ -27529,6 +28716,77 @@
                   "text": "DULAT: -n (IV) contracted suff. pn. 'him'."
                 }
               ]
+            },
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "-n itself is not a pronominal suffix but an energic ending to which the suffix -h is added and assimilated. At least this is the regular analysis, cf. Tropper 2012: 597. maybe we need to think about consistent rendering of this like ~n+)h"
+                }
+              ],
+              "created": "2026-12-20T14:06:31.838869+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper gives an energic ending with the suffix “him”, with a question mark: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "597"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 597"
+                },
+                {
+                  "kind": "text",
+                  "text": "; see also "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "506"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 506"
+                },
+                {
+                  "kind": "text",
+                  "text": ". DULAT derives this -n from -n + h: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "3009",
+                    "label": "-n (IV)",
+                    "locator": "3rd ed. · p.603"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, -n (IV), p.603"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T12:00:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: How should -n be written when it is an energic ending that has absorbed the suffix -h? The rule is also needed for KTU 1.1 II:16, III:25, IV:16, V:4, V:9, V:17, V:22; KTU 1.2 I:34, III:6; KTU 1.6 I:38, I:46, II:34; KTU 1.14 III:44; and KTU 2.15:9."
+                }
+              ],
+              "created": "2026-12-22T13:00:00+00:00",
+              "internal": true
             }
           ],
           "gloss": "to clothe",
@@ -27544,6 +28802,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-20T14:06:31.838869+00:00"
+      },
       "id": "2ec09ff3-f3bf-54d9-ba4b-679368d009df",
       "role": "primary",
       "target": {
@@ -27710,6 +28972,16 @@
                   "text": "UNP: '… a gift …'."
                 }
               ]
+            },
+            {
+              "author": "Tania Notarius",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pay attention to a mistake in DULAR: mġz"
+                }
+              ],
+              "created": "2026-12-20T14:09:46.342143+00:00"
             }
           ],
           "gloss": "present, gift",
@@ -27725,6 +28997,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Tania Notarius",
+        "updated": "2026-12-20T14:09:46.342143+00:00"
+      },
       "id": "5f8b31c0-85ea-5afd-9b3c-208eb1214c03",
       "role": "primary",
       "target": {
@@ -28381,13 +29657,13 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "šn(t/m",
+          "analysis": "šn(t(I)/m",
           "comments": [
             {
               "content": [
                 {
                   "kind": "text",
-                  "text": "UNP: 'Father of Years'; so also Ksenia at 1.6 I:36 (šn/m)."
+                  "text": "UNP: 'Father of Years'; so also Kseniia at 1.6 I:36 (šn/m)."
                 }
               ]
             }
@@ -28572,7 +29848,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!ṣḥ[",
+          "analysis": "!t!ṣḥ[:w",
           "comments": [],
           "gloss": "to exclaim",
           "id": "8093cc5c-ff80-57a8-b5bb-5686309d6607",
@@ -32001,12 +33277,26 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "qn ḏrˤh 'the cane of his arm' = upper arm (DULAT: 'his humerus')."
+                  "text": "qn ḏrˤh, literally 'the cane of his arm': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "3504",
+                    "label": "qn",
+                    "locator": "3rd ed. · p.694–p.695"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, qn, p.694–p.695"
+                },
+                {
+                  "kind": "text",
+                  "text": ", gives “humerus” for this phrase."
                 }
               ]
             }
           ],
-          "gloss": "cane",
+          "gloss": "humerus, upper arm",
           "id": "aee42b78-b070-5018-81fd-64a84397682a",
           "language": "ugaritic",
           "lexemes": [
@@ -33685,7 +34975,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr. gen.",
+          "pos": "n. f. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -33856,15 +35146,6 @@
                   "text": "Split; KTU: l[k]bd."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "to",
@@ -33917,15 +35198,6 @@
                   "text": "Split; KTU: l[k]bd."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "interior",
@@ -33937,7 +35209,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr. gen.",
+          "pos": "n. f. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -34421,16 +35693,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "9bbd1ed3-19db-58da-8513-0cf9f6a7d902",
           "language": "ugaritic",

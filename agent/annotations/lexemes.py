@@ -249,9 +249,13 @@ def lexicon_at(directory: Path) -> Lexicon:
     return Lexicon.load(directory)
 
 
+LEXICON = Path(__file__).resolve().parents[2] / "lexicon"
+
+
 def default_lexicon() -> Lexicon:
-    """The lexicon beside this toolkit, or the one ``CUC_LEXICON`` names."""
-    return lexicon_at(Path(os.environ.get("CUC_LEXICON") or Path(__file__).resolve().parents[2] / "lexicon"))
+    """The lexicon beside this toolkit, or the one ``CUC_LEXICON`` names. Every link of a tablet asks for it."""
+    named = os.environ.get("CUC_LEXICON")
+    return lexicon_at(Path(named) if named else LEXICON)
 
 
 def dulat_label(alternative: dict) -> str:

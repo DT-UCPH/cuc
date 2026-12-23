@@ -520,7 +520,7 @@
               ]
             }
           ],
-          "gloss": "2) to",
+          "gloss": "to",
           "id": "ffb9d982-8ac4-5539-92a3-d5b5c0789c98",
           "language": "ugaritic",
           "lexemes": [
@@ -594,15 +594,6 @@
                   "text": "Cf. TCS n. on ḫršn/ġr."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "(divine) mountain",
@@ -1000,17 +991,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "8d762811-4298-5dc4-996a-c5251b4a148d",
           "language": "ugaritic",
@@ -1105,17 +1086,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "27f24135-8d8c-5a11-9688-af47de227754",
           "language": "ugaritic",
@@ -1488,7 +1459,7 @@
     {
       "alternatives": [
         {
-          "analysis": "ym(I)/t~m",
+          "analysis": "ym(I)/t=~m",
           "comments": [
             {
               "content": [
@@ -1497,6 +1468,28 @@
                   "text": "DULAT cites ]tm ymtm here s.v. ym (I) (pl. ymt): 'days'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: The analysis has a feminine singular ending, but the part of speech says plural. How should the plural ymt “days” be written?"
+                }
+              ],
+              "created": "2026-12-22T13:00:00+00:00",
+              "internal": true
+            },
+            {
+              "author": "Codex",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Checked. The plural ending of ymt is /t=, followed by enclitic -m. The noun retains its masculine gender (DULAT, ym I, pp. 950–951)."
+                }
+              ],
+              "created": "2026-12-22T12:34:29+00:00",
+              "internal": true
             }
           ],
           "gloss": "day",
@@ -1566,17 +1559,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "0a42816b-dd42-54dd-b7c4-5fb2f9ab6d1c",
           "language": "ugaritic",
@@ -1663,16 +1646,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "51a669f9-27a8-5433-940f-faf554549821",
           "language": "ugaritic",
@@ -1810,17 +1784,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "38e0ce47-be1d-59fb-8116-dd682250beb7",
           "language": "ugaritic",
@@ -2346,6 +2310,17 @@
                   "text": "DULAT cites ]šb here s.v. šb 'old man'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: Kseniia Yerofeieva leaves this word open, because it may be the end of a longer word. Is “old man” certain enough?"
+                }
+              ],
+              "created": "2026-12-22T13:00:00+00:00",
+              "internal": true
             }
           ],
           "gloss": "old man",
@@ -2441,115 +2416,120 @@
     {
       "alternatives": [
         {
-          "analysis": "in/",
-          "comments": [],
-          "gloss": "lack of",
-          "id": "0c94478f-169f-556d-8bc9-92363483cf39",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-01626"
-            }
-          ],
-          "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "in",
+          "analysis": "inbb/",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT ỉn n., functions as neg. existential particle (EUPT: Existenzpart. neg.)."
+                  "text": "One word, inbb, the home of the goddess Anat; the tablet has a word divider inside it. The restoration is [tk .] inbb, “[to] Inbb”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "94"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 94"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "197"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 197"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "40"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 40"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.1_philology.html#unit_1.1_II_27"
+                  },
+                  "source": "web",
+                  "text": "EUPT translation, KTU 1.1 II:14"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The place name: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "438",
+                    "label": "ỉnbb",
+                    "locator": "3rd ed. · p.75"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, ỉnbb, p.75"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The genitive depends on the restored preposition."
                 }
-              ]
+              ],
+              "created": "2026-12-22T13:30:00+00:00"
             }
           ],
-          "gloss": "there is not",
-          "id": "c3e9f951-5c8c-534d-9b8e-0fe9aad10086",
+          "gloss": "Inbb",
+          "id": "036f437e-ea8e-5511-b18c-58646eb10691",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-2ndkth"
+              "id": "ULR-01627"
             }
           ],
           "parallels": [],
-          "pos": "neg. existential functor",
+          "pos": "TN sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
-      "id": "20bb8e21-01fa-5898-bd59-7db889a62fd3",
+      "id": "6fb6db2f-3264-4e70-8060-c608a436449d",
       "role": "primary",
       "target": {
         "end": {
           "line": "KTU 1.1 II:14",
           "occurrence": 1,
-          "offset": 22
+          "offset": 25
         },
-        "exact": "[             ]in {. }",
-        "prefix": "[             ]šb . ilk\n",
+        "exact": "in {. } bb",
+        "prefix": "šb . ilk\n[             ]",
         "start": {
           "line": "KTU 1.1 II:14",
           "occurrence": 1,
-          "offset": 0
+          "offset": 15
         },
-        "suffix": " bb . b alp ḥẓr\n[       "
+        "suffix": " . b alp ḥẓr\n[         ]"
       },
       "words": [
         {
           "signSpan": "[             ]in { } ",
           "surface": "in",
           "tokenId": 190267
-        }
-      ]
-    },
-    {
-      "alternatives": [
-        {
-          "analysis": "bb/",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Sense unclear; DULAT has bb only as PN."
-                }
-              ]
-            }
-          ],
-          "gloss": "bb",
-          "id": "c0978b67-77a2-5f16-a814-611433dff11a",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-01011"
-            }
-          ],
-          "parallels": [],
-          "pos": "PN sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        }
-      ],
-      "id": "7b362247-5b93-5928-bb93-ca5f16f1f5d6",
-      "role": "primary",
-      "target": {
-        "end": {
-          "line": "KTU 1.1 II:14",
-          "occurrence": 1,
-          "offset": 28
         },
-        "exact": "bb . ",
-        "prefix": "\n[             ]in {. } ",
-        "start": {
-          "line": "KTU 1.1 II:14",
-          "occurrence": 1,
-          "offset": 23
-        },
-        "suffix": "b alp ḥẓr\n[         ] [l"
-      },
-      "words": [
         {
           "signSpan": "bb . ",
           "surface": "bb",
@@ -2605,7 +2585,7 @@
         {
           "analysis": "alp(II)/",
           "comments": [],
-          "gloss": "1) (one, a) thousand c) in appos",
+          "gloss": "thousand",
           "id": "cc96f3bf-72e9-5c28-a6df-71181eac0b5a",
           "language": "ugaritic",
           "lexemes": [
@@ -2657,7 +2637,7 @@
               ]
             }
           ],
-          "gloss": "2) quarter (measure of length)",
+          "gloss": "quarter (measure of length)",
           "id": "e3daca52-079c-5c2e-8660-321e29126f2e",
           "language": "ugaritic",
           "lexemes": [
@@ -2699,17 +2679,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "324fa326-7dd5-5696-b158-82ce7790b567",
           "language": "ugaritic",
@@ -4166,7 +4136,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. cstr. gen.",
+          "pos": "n. f. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -4339,7 +4309,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. cstr. gen.",
+          "pos": "n. f. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -4904,7 +4874,7 @@
         {
           "analysis": "tk/",
           "comments": [],
-          "gloss": "2) to",
+          "gloss": "to",
           "id": "1b0acd06-d486-5b87-b1d1-0eb19981146e",
           "language": "ugaritic",
           "lexemes": [
@@ -5133,17 +5103,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "7232c87e-f9ee-5e01-8975-a7557a0bcb51",
           "language": "ugaritic",
@@ -5317,12 +5277,52 @@
           "analysis": "kptr/",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "Goal of the journey formula."
+                  "text": "Subject of a nominal clause, 'Crete is the throne of his sitting' (// KTU 1.3 VI:14-15): "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "olmo-rituales",
+                    "page": "46"
+                  },
+                  "source": "olmo",
+                  "text": "del Olmo Lete 1998, p. 46"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "159"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 159"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The EUPT translation takes the name as a goal, 'to Crete': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.1_philology.html#unit_1.1_III_3"
+                  },
+                  "source": "web",
+                  "text": "EUPT translation (German), KTU 1.1 III:1"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
                 }
-              ]
+              ],
+              "created": "2026-12-21T19:58:20.276861+00:00"
             }
           ],
           "gloss": "Crete",
@@ -5334,10 +5334,14 @@
             }
           ],
           "parallels": [],
-          "pos": "TN sg. abs. gen.",
+          "pos": "TN sg. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T19:58:20.276861+00:00"
+      },
       "id": "dc193b49-5fc7-5829-8114-9c9a6a5c607c",
       "role": "primary",
       "target": {
@@ -5463,8 +5467,59 @@
       "alternatives": [
         {
           "analysis": "ḥkpt/",
-          "comments": [],
-          "gloss": "mythical",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Subject of 'Memphis is the land of his inheritance' (// KTU 1.3 VI:15-16): "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "olmo-rituales",
+                    "page": "46"
+                  },
+                  "source": "olmo",
+                  "text": "del Olmo Lete 1998, p. 46"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "159"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 159"
+                },
+                {
+                  "kind": "text",
+                  "text": ". Identification with Memphis: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "1843",
+                    "label": "ḥkpt",
+                    "locator": "3rd ed. · p.353–p.354"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, ḥkpt, p.353–p.354"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T19:59:04.144098+00:00"
+            }
+          ],
+          "gloss": "Memphis",
           "id": "a5167967-154e-56ce-8d3b-9b8e533e99d9",
           "language": "ugaritic",
           "lexemes": [
@@ -5473,10 +5528,14 @@
             }
           ],
           "parallels": [],
-          "pos": "TN sg. abs. gen.",
+          "pos": "TN sg. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T19:59:04.144098+00:00"
+      },
       "id": "46d0998d-4509-56c5-97e4-3fe1466bdc0f",
       "role": "primary",
       "target": {
@@ -5517,10 +5576,14 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. sg. cstr. gen.",
+          "pos": "n. f. sg. cstr. nom.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T19:59:07.562874+00:00"
+      },
       "id": "123b228a-003e-5760-9288-84008bbad94f",
       "role": "primary",
       "target": {
@@ -5637,7 +5700,7 @@
         {
           "analysis": "alp(II)/",
           "comments": [],
-          "gloss": "1) (one, a) thousand c) in appos",
+          "gloss": "thousand",
           "id": "565bb845-c954-5186-8135-f6b74a891f11",
           "language": "ugaritic",
           "lexemes": [
@@ -5646,10 +5709,14 @@
             }
           ],
           "parallels": [],
-          "pos": "num.",
+          "pos": "num. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T19:59:56.906441+00:00"
+      },
       "id": "1a2fd7d1-6dc1-514f-be4a-504ea742617c",
       "role": "primary",
       "target": {
@@ -5733,32 +5800,33 @@
           "analysis": "rb(b(t/t",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "alp šd rbt kmn 'a thousand šd, a myriad kmn' (rbbt, not rbt 'Lady'). | Huehnergard lemma"
+                  "text": "alp šd rbt kmn 'a thousand šd, a myriad kmn' (rbbt, not rbt 'Lady')."
                 }
-              ]
+              ],
+              "created": "2026-12-21T20:00:00.389167+00:00"
             }
           ],
-          "gloss": "myriad",
+          "gloss": "ten thousand, myriad",
           "id": "ca8c8bbb-f9cd-5c46-85c3-d2b0431f3a7a",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-02965",
-              "references": {
-                "dulat": {
-                  "label": "rbbt"
-                }
-              }
+              "id": "ULR-02965"
             }
           ],
           "parallels": [],
-          "pos": "num.",
+          "pos": "num. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:00:00.389167+00:00"
+      },
       "id": "594d3259-fbcb-59a1-8d8e-5ec9e4b6abac",
       "role": "primary",
       "target": {
@@ -5874,20 +5942,48 @@
       "alternatives": [
         {
           "analysis": "pˤn/",
-          "comments": [],
-          "gloss": "at the feet of",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Dual of a paired part of the body: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.1_philology.html#unit_1.1_III_5"
+                  },
+                  "source": "web",
+                  "text": "EUPT vocalised transcription, KTU 1.1 III:2"
+                },
+                {
+                  "kind": "text",
+                  "text": "; // KTU 1.4 IV:25."
+                }
+              ],
+              "created": "2026-12-21T20:00:03.368114+00:00"
+            }
+          ],
+          "gloss": "foot",
           "id": "a8e06133-e1dd-5acb-8d38-7deb861d0bf4",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-02813"
+              "id": "ULR-02813",
+              "sense": "ULR-02813-1"
             }
           ],
           "parallels": [],
-          "pos": "n. f. cstr. gen.",
+          "pos": "n. f. du. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:00:03.368114+00:00"
+      },
       "id": "c4dbc4b8-9c53-50ee-ad0a-257a38b23000",
       "role": "primary",
       "target": {
@@ -5968,6 +6064,55 @@
                   "text": "Messenger formula (// 1.4 VIII:26-29): 'bow and fall, prostrate yourselves, honour him'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Order to the two messengers: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "624"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 624"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "olmo-rituales",
+                    "page": "46"
+                  },
+                  "source": "olmo",
+                  "text": "del Olmo Lete 1998, p. 46"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gordon-1966",
+                    "page": "59"
+                  },
+                  "source": "gordon",
+                  "text": "Gordon 1966, p. 59"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:00:08.410429+00:00"
             }
           ],
           "gloss": "to bow",
@@ -5981,8 +6126,102 @@
           "parallels": [],
           "pos": "vb G impv. m. du.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "hbr[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative of the delivery, 'they bowed and fell': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "159"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 159"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "244"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 244"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "43"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 43"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "90"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 90"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://repozytorium.kul.pl/items/40f6c09a-01b8-4b68-a9c6-0a6d325f3a9e"
+                  },
+                  "source": "web",
+                  "text": "Teksty z Ugarit I. Mity, p. 70"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:00:08.410429+00:00"
+            }
+          ],
+          "gloss": "to bow",
+          "id": "3e2cffd7-6cbb-530f-b74c-798190b91ce4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00111"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. du.",
+          "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:00:08.410429+00:00"
+      },
       "id": "1175fe07-01e9-5d44-aeb3-17b54693b6d7",
       "role": "primary",
       "target": {
@@ -6063,6 +6302,55 @@
                   "text": "Impv. (not suffc.)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Order to the two messengers: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "647"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 647"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "olmo-rituales",
+                    "page": "46"
+                  },
+                  "source": "olmo",
+                  "text": "del Olmo Lete 1998, p. 46"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gordon-1966",
+                    "page": "59"
+                  },
+                  "source": "gordon",
+                  "text": "Gordon 1966, p. 59"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:00:11.420827+00:00"
             }
           ],
           "gloss": "to fall (down)",
@@ -6076,8 +6364,102 @@
           "parallels": [],
           "pos": "vb G impv. m. du.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ql[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative of the delivery, 'they bowed and fell': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "159"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 159"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "244"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 244"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "43"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 43"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "90"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 90"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://repozytorium.kul.pl/items/40f6c09a-01b8-4b68-a9c6-0a6d325f3a9e"
+                  },
+                  "source": "web",
+                  "text": "Teksty z Ugarit I. Mity, p. 70"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:00:11.420827+00:00"
+            }
+          ],
+          "gloss": "to fall (down)",
+          "id": "1583f9bb-3780-5782-b4b5-4751490c9376",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00266"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. du.",
+          "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:00:11.420827+00:00"
+      },
       "id": "069e86a6-b426-5570-a2d0-80e9297d6fd0",
       "role": "primary",
       "target": {
@@ -6107,7 +6489,44 @@
       "alternatives": [
         {
           "analysis": "!t!]š]]t]ḥwy(II)[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Order to the two messengers: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "671"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 671"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "724"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 724"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:00:13.980805+00:00"
+            }
+          ],
           "gloss": "to prostrate oneself",
           "id": "3f76f167-5a29-532a-8437-35c7aed984e6",
           "language": "ugaritic",
@@ -6119,8 +6538,102 @@
           "parallels": [],
           "pos": "vb Št prefc. 2 m. du.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!]š]]t]ḥwy(II)[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative of the delivery, 'they prostrated themselves': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "159"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 159"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "244"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 244"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "43"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 43"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "90"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 90"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://repozytorium.kul.pl/items/40f6c09a-01b8-4b68-a9c6-0a6d325f3a9e"
+                  },
+                  "source": "web",
+                  "text": "Teksty z Ugarit I. Mity, p. 70"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:00:13.980805+00:00"
+            }
+          ],
+          "gloss": "to prostrate oneself",
+          "id": "1f0b6998-976a-5585-bfbd-495f232305c3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00519"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Št prefc. 3 m. du.",
+          "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:00:13.980805+00:00"
+      },
       "id": "165eb256-b74e-5dfe-a302-841a38e74a61",
       "role": "primary",
       "target": {
@@ -6192,8 +6705,45 @@
     {
       "alternatives": [
         {
-          "analysis": "kbd[:d",
-          "comments": [],
+          "analysis": "!!kbd[:d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Order to the two messengers: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "olmo-rituales",
+                    "page": "46"
+                  },
+                  "source": "olmo",
+                  "text": "del Olmo Lete 1998, p. 46"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gordon-1966",
+                    "page": "59"
+                  },
+                  "source": "gordon",
+                  "text": "Gordon 1966, p. 59"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:00:16.612378+00:00"
+            }
+          ],
           "gloss": "to honour",
           "id": "bc7881dd-138d-5577-a4da-6ec9804584b0",
           "language": "ugaritic",
@@ -6205,8 +6755,102 @@
           "parallels": [],
           "pos": "vb D impv. m. du.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "kbd[:d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative of the delivery, 'and honoured him': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "159"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 159"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "244"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 244"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "43"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 43"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "90"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 90"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://repozytorium.kul.pl/items/40f6c09a-01b8-4b68-a9c6-0a6d325f3a9e"
+                  },
+                  "source": "web",
+                  "text": "Teksty z Ugarit I. Mity, p. 70"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:00:16.612378+00:00"
+            }
+          ],
+          "gloss": "to honour",
+          "id": "c1fc6560-31e6-5321-80a6-805dce71904b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00122"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D suffc. 3 m. du.",
+          "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:00:16.612378+00:00"
+      },
       "id": "fbc3180f-da77-5342-bf3d-7d56528bba6d",
       "role": "primary",
       "target": {
@@ -6340,6 +6984,42 @@
                   "text": "w rgm l kṯ[r] 'and say to Kothar' (DULAT cites /r-g-m/ here)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Order to the two messengers: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "olmo-rituales",
+                    "page": "46"
+                  },
+                  "source": "olmo",
+                  "text": "del Olmo Lete 1998, p. 46"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gordon-1966",
+                    "page": "59"
+                  },
+                  "source": "gordon",
+                  "text": "Gordon 1966, p. 59"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:00:19.276293+00:00"
             }
           ],
           "gloss": "to say, tell, announce, communicate, inform",
@@ -6365,6 +7045,80 @@
                   "text": "EUPT: G-SK 3 m. du. (the two messengers)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative of the delivery, 'and they said': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "159"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 159"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "244"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 244"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "43"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 43"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "90"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 90"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://repozytorium.kul.pl/items/40f6c09a-01b8-4b68-a9c6-0a6d325f3a9e"
+                  },
+                  "source": "web",
+                  "text": "Teksty z Ugarit I. Mity, p. 70"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:00:19.276293+00:00"
             }
           ],
           "gloss": "to say",
@@ -6381,6 +7135,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:00:19.276293+00:00"
+      },
       "id": "a60fdf56-0420-5ce1-8395-ae00130b7794",
       "role": "primary",
       "target": {
@@ -6539,7 +7297,30 @@
       "alternatives": [
         {
           "analysis": "ḫss/",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Genitive after l, like kṯr: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.1_philology.html#unit_1.1_III_8"
+                  },
+                  "source": "web",
+                  "text": "EUPT vocalised transcription, KTU 1.1 III:4"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:00:22.036568+00:00"
+            }
+          ],
           "gloss": "Ḫasisu/Khasis",
           "id": "50aa8550-e6ab-5fa0-a118-2814bbe0860f",
           "language": "ugaritic",
@@ -6549,10 +7330,14 @@
             }
           ],
           "parallels": [],
-          "pos": "DN/element sg. abs. nom.",
+          "pos": "DN/element sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:00:22.036568+00:00"
+      },
       "id": "6f4911ea-cba2-55a2-9deb-dc0940f73134",
       "role": "primary",
       "target": {
@@ -6927,7 +7712,31 @@
       "alternatives": [
         {
           "analysis": "ṯr(I)/",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "'The Bull El, your father': three nouns in apposition ("
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "838"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 838"
+                },
+                {
+                  "kind": "text",
+                  "text": " on III:26)."
+                }
+              ],
+              "created": "2026-12-21T20:00:24.831582+00:00"
+            }
+          ],
           "gloss": "bull",
           "id": "edc38ee0-36b3-5cc2-b455-f76f2475445c",
           "language": "ugaritic",
@@ -6937,10 +7746,14 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr. gen.",
+          "pos": "n. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:00:24.831582+00:00"
+      },
       "id": "2097731f-4ab9-5978-a389-2b1335e10f2e",
       "role": "primary",
       "target": {
@@ -6980,10 +7793,14 @@
             }
           ],
           "parallels": [],
-          "pos": "DN m. sg. cstr. gen.",
+          "pos": "DN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:00:27.451223+00:00"
+      },
       "id": "a944369f-566f-53eb-80ca-b048422aefc1",
       "role": "primary",
       "target": {
@@ -7015,12 +7832,39 @@
           "analysis": "ab/",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "= ảbk 'your father' (?), cf. II:18."
+                  "text": "The suffix is lost in the break: ab[k] 'your father' ("
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "159"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 159"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.1_philology.html#unit_1.1_III_10"
+                  },
+                  "source": "web",
+                  "text": "EUPT translation (German), KTU 1.1 III:5"
+                },
+                {
+                  "kind": "text",
+                  "text": "), cf. II:18."
                 }
-              ]
+              ],
+              "created": "2026-12-21T20:00:30.267312+00:00"
             }
           ],
           "gloss": "father",
@@ -7032,10 +7876,14 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. gen.",
+          "pos": "n. m. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:00:30.267312+00:00"
+      },
       "id": "d2d3b95c-7abe-51e1-a5cf-30112374f591",
       "role": "primary",
       "target": {
@@ -7065,16 +7913,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "59c96875-fd64-5ff2-a59a-6730fe331105",
           "language": "ugaritic",
@@ -7211,18 +8050,45 @@
     {
       "alternatives": [
         {
-          "analysis": "ḥtk(II)/",
+          "analysis": "ḥtk(I)/",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "ḥtk (I) as II:18."
+                  "text": "DULAT ḥtk (I), as in II:18. The suffix is lost in the break: ḥtk[k] ("
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "159"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 159"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.1_philology.html#unit_1.1_III_11"
+                  },
+                  "source": "web",
+                  "text": "EUPT translation (German), KTU 1.1 III:6"
+                },
+                {
+                  "kind": "text",
+                  "text": ")."
                 }
-              ]
+              ],
+              "created": "2026-12-21T20:00:33.151671+00:00"
             }
           ],
-          "gloss": "ruler > progenitor",
+          "gloss": "progenitor",
           "id": "ae2ce5d5-6801-535a-82c1-aed6e659fef4",
           "language": "ugaritic",
           "lexemes": [
@@ -7231,10 +8097,14 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. gen.",
+          "pos": "n. m. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:00:33.151671+00:00"
+      },
       "id": "3cce7b29-1f38-508b-b9d1-874ed71d2432",
       "role": "primary",
       "target": {
@@ -7264,16 +8134,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "e55e30cf-0c97-5941-9616-3b426c7b1540",
           "language": "ugaritic",
@@ -7315,30 +8176,75 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!(yh[",
+          "analysis": "",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT /y-h(-y)/ 'to wane' is not cited here; reading uncertain."
+                  "text": "Not identified: DULAT does not cite the word, and "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "159"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 159"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "244"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 244"
+                },
+                {
+                  "kind": "text",
+                  "text": " and "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.1_philology.html#unit_1.1_III_13"
+                  },
+                  "source": "web",
+                  "text": "EUPT translation (German), KTU 1.1 III:7"
+                },
+                {
+                  "kind": "text",
+                  "text": " leave it untranslated."
                 }
-              ]
+              ],
+              "created": "2026-12-21T20:00:36.023282+00:00"
             }
           ],
-          "gloss": "to wane",
+          "gloss": "",
           "id": "8ab3ee42-6457-5e5b-a4bc-9ec66b5b365c",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00336"
+              "by": "Claude",
+              "unresolved": "unidentified"
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:00:36.023282+00:00"
+      },
       "id": "4154c488-2fc9-5bf0-b30a-0a07dbc391bb",
       "role": "primary",
       "target": {
@@ -7370,12 +8276,52 @@
           "analysis": "kṯr(III)/",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "Case indeterminable."
+                  "text": "Vocative: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "olmo-rituales",
+                    "page": "46"
+                  },
+                  "source": "olmo",
+                  "text": "del Olmo Lete 1998, p. 46"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "44"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 44"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The clause is broken, and "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.1_philology.html#unit_1.1_III_13"
+                  },
+                  "source": "web",
+                  "text": "EUPT vocalised transcription, KTU 1.1 III:7"
+                },
+                {
+                  "kind": "text",
+                  "text": " leaves the case open."
                 }
-              ]
+              ],
+              "created": "2026-12-21T20:00:38.873283+00:00"
             }
           ],
           "gloss": "Koṯaru/Kothar",
@@ -7387,10 +8333,14 @@
             }
           ],
           "parallels": [],
-          "pos": "DN/element sg. abs.",
+          "pos": "DN/element sg. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:00:38.873283+00:00"
+      },
       "id": "c18fbbe0-8e95-56e3-9ad0-5f920cda3d4b",
       "role": "primary",
       "target": {
@@ -7419,10 +8369,73 @@
     {
       "alternatives": [
         {
-          "analysis": "bn(I)/",
-          "comments": [],
-          "gloss": "son",
+          "analysis": "!!bn(y[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "'Build!': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "44"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 44"
+                },
+                {
+                  "kind": "text",
+                  "text": " (n. 25, with de Moor), "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://repozytorium.kul.pl/items/40f6c09a-01b8-4b68-a9c6-0a6d325f3a9e"
+                  },
+                  "source": "web",
+                  "text": "Teksty z Ugarit I. Mity, p. 70"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The word may continue in the break."
+                }
+              ],
+              "created": "2026-12-21T20:00:41.730757+00:00"
+            }
+          ],
+          "gloss": "to build",
           "id": "1300f535-4761-5f44-a331-3152b5ddd33b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00054",
+              "sense": "ULR-00054-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G impv. m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "bn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Possible by form; the clause is broken."
+                }
+              ],
+              "created": "2026-12-21T20:00:41.730757+00:00"
+            }
+          ],
+          "gloss": "son",
+          "id": "275e6ec2-1a1e-5b09-aab4-a316927e59b0",
           "language": "ugaritic",
           "lexemes": [
             {
@@ -7434,6 +8447,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:00:41.730757+00:00"
+      },
       "id": "13f44617-1c6d-5e3e-b63f-033f5df7af7a",
       "role": "primary",
       "target": {
@@ -7462,15 +8479,67 @@
     {
       "alternatives": [
         {
-          "analysis": "št[",
+          "analysis": "!!št[",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT cites št l skt here s.v. /š-t/."
+                  "text": "Imperative to Kothar: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "647"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 647"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "olmo-rituales",
+                    "page": "46"
+                  },
+                  "source": "olmo",
+                  "text": "del Olmo Lete 1998, p. 46"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://repozytorium.kul.pl/items/40f6c09a-01b8-4b68-a9c6-0a6d325f3a9e"
+                  },
+                  "source": "web",
+                  "text": "Teksty z Ugarit I. Mity, p. 70"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.1_philology.html#unit_1.1_III_14"
+                  },
+                  "source": "web",
+                  "text": "EUPT translation (German), KTU 1.1 III:8"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
                 }
-              ]
+              ],
+              "created": "2026-12-21T20:00:45.620512+00:00"
             }
           ],
           "gloss": "to place, set, set up, leave",
@@ -7482,12 +8551,23 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G suffc. 3 m. sg.",
+          "pos": "vb G impv. m. sg.",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!!št[",
-          "comments": [],
+          "analysis": "št[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT cites št l skt here s.v. /š-t/."
+                }
+              ],
+              "created": "2026-12-21T20:00:45.620512+00:00"
+            }
+          ],
           "gloss": "to place, set, set up, leave",
           "id": "fff6a495-200b-5099-b6ef-2b96839791d8",
           "language": "ugaritic",
@@ -7497,10 +8577,14 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G impv. m. sg.",
+          "pos": "vb G suffc. 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:00:45.620512+00:00"
+      },
       "id": "2698163e-03db-5b07-8006-724ab08f92cb",
       "role": "primary",
       "target": {
@@ -7572,18 +8656,46 @@
     {
       "alternatives": [
         {
-          "analysis": "sk(II)/t",
+          "analysis": "sk(II)/t=",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT cites skt here s.v. sk (II) 'den, cove'."
+                  "text": "Possibly the plural of sk (II): "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "3750",
+                    "label": "sk (II)",
+                    "locator": "3rd ed. · p.745"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, sk (II), p.745"
+                },
+                {
+                  "kind": "text",
+                  "text": "; 'into the dens / thickets(?)' "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.1_philology.html#unit_1.1_III_14"
+                  },
+                  "source": "web",
+                  "text": "EUPT translation (German), KTU 1.1 III:8"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
                 }
-              ]
+              ],
+              "created": "2026-12-21T20:00:48.863818+00:00"
             }
           ],
-          "gloss": "den, cove",
+          "gloss": "den, lair; thicket",
           "id": "e4ea42c1-16cd-5a5d-a080-594d886a211d",
           "language": "ugaritic",
           "lexemes": [
@@ -7592,10 +8704,94 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. sg. abs. gen.",
+          "pos": "n. m. pl. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!!(nsk[/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "From /n-s-k/: infinitive 'to pour' "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "172"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 172"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "91"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 91"
+                },
+                {
+                  "kind": "text",
+                  "text": "; 'foundry' "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "44"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 44"
+                },
+                {
+                  "kind": "text",
+                  "text": " (after Caquot and Sznycer, also cited in "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "3750",
+                    "label": "sk (II)",
+                    "locator": "3rd ed. · p.745"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, sk (II), p.745"
+                },
+                {
+                  "kind": "text",
+                  "text": ")."
+                }
+              ],
+              "created": "2026-12-21T20:00:48.863818+00:00"
+            }
+          ],
+          "gloss": "to pour, cast (metal)",
+          "id": "37f405dc-29c7-52e5-a296-3d7cdb2e14cc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00213",
+              "sense": "ULR-00213-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G inf.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:00:48.863818+00:00"
+      },
       "id": "ebf28bfc-0422-5783-93ae-c0a08ada0d9b",
       "role": "primary",
       "target": {
@@ -7676,15 +8872,65 @@
     {
       "alternatives": [
         {
-          "analysis": "ˤdb[",
+          "analysis": "!!ˤdb[",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT: 'upon rock (?) he placed (the) [seat]'."
+                  "text": "EUPT: G impv., 'place!'."
                 }
-              ]
+              ],
+              "created": "2026-12-21T20:00:51.874675+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Imperative to Kothar: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "olmo-rituales",
+                    "page": "46"
+                  },
+                  "source": "olmo",
+                  "text": "del Olmo Lete 1998, p. 46"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "44"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 44"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://repozytorium.kul.pl/items/40f6c09a-01b8-4b68-a9c6-0a6d325f3a9e"
+                  },
+                  "source": "web",
+                  "text": "Teksty z Ugarit I. Mity, p. 70"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:00:51.874675+00:00"
             }
           ],
           "gloss": "to leave > to put in > to place",
@@ -7696,19 +8942,21 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G suffc. 3 m. sg.",
+          "pos": "vb G impv. m. sg.",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!!ˤdb[",
+          "analysis": "ˤdb[",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "EUPT: G impv., 'place!'."
+                  "text": "DULAT: 'upon rock (?) he placed (the) [seat]'."
                 }
-              ]
+              ],
+              "created": "2026-12-21T20:00:51.874675+00:00"
             }
           ],
           "gloss": "to leave > to put in > to place",
@@ -7720,10 +8968,14 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G impv. m. sg.",
+          "pos": "vb G suffc. 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:00:51.874675+00:00"
+      },
       "id": "67bf54de-1b7c-51e1-a9ff-1ac76c2e675f",
       "role": "primary",
       "target": {
@@ -7817,8 +9069,76 @@
           "parallels": [],
           "pos": "n. f. sg. abs. gen.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ġr(I)/t=",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Plural of ġr (I) 'mountain': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "173"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 173"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "91"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 91"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.1_philology.html#unit_1.1_III_15"
+                  },
+                  "source": "web",
+                  "text": "EUPT vocalised transcription, KTU 1.1 III:9"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:00:55.282014+00:00"
+            }
+          ],
+          "gloss": "mountain",
+          "id": "7fe371e1-786b-5b1a-a592-5e5f6b5d1859",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03810"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:00:55.282014+00:00"
+      },
       "id": "0c4b2948-430c-5195-849d-0dbec330341d",
       "role": "primary",
       "target": {
@@ -7856,15 +9176,66 @@
                   "text": "Object of ʕdb."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "'(The) seat': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "1706",
+                    "label": "ġrt (I)",
+                    "locator": "3rd ed. · p.322"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, ġrt (I), p.322"
+                },
+                {
+                  "kind": "text",
+                  "text": "; 'dwelling' "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "44"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 44"
+                },
+                {
+                  "kind": "text",
+                  "text": ". DULAT s.v. ṯbt lists the line under 'act of sitting': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "4473",
+                    "label": "ṯbt",
+                    "locator": "3rd ed. · p.885–p.886"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, ṯbt, p.885–p.886"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:00:58.612337+00:00"
             }
           ],
-          "gloss": "2) sitting",
+          "gloss": "seat",
           "id": "9eff3752-34a4-57dd-a469-0af99c2ed3af",
           "language": "ugaritic",
           "lexemes": [
             {
               "id": "ULR-04767",
-              "sense": "ULR-04767-1"
+              "sense": "ULR-04767-2"
             }
           ],
           "parallels": [],
@@ -7872,6 +9243,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:00:58.612337+00:00"
+      },
       "id": "00ae24ea-a3e0-58e2-8a0c-f27541773022",
       "role": "primary",
       "target": {
@@ -7901,16 +9276,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "cfc882e5-adc8-5ac1-88d3-e53ceb64f77d",
           "language": "ugaritic",
@@ -7952,30 +9318,127 @@
     {
       "alternatives": [
         {
-          "analysis": "",
+          "analysis": "!!ḥš(I)[/+k",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "Formula variant of ḥšk 'grasp!' (II:21, 1.3 III:18); ḥšq not in DULAT (cf. Heb. ḥšq?); reading uncertain."
+                  "text": "q is erased (KTU³): ḥšk, as in II:21. Infinitive with an imperative sense, 'hurry!': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "159"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 159"
+                },
+                {
+                  "kind": "text",
+                  "text": " (n. 76)."
                 }
-              ]
+              ],
+              "created": "2026-12-21T20:01:02.009171+00:00"
             }
           ],
-          "gloss": "",
+          "gloss": "to hurry, make haste",
           "id": "3abfccdb-dccc-5694-9395-50b9c9346c40",
           "language": "ugaritic",
           "lexemes": [
             {
-              "unresolved": "unidentified"
+              "id": "ULR-00522"
             }
           ],
           "parallels": [],
-          "pos": "",
+          "pos": "vb G inf. + 2 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!!ḥšk[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "'Grasp your staff (and) your mace': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "1930",
+                    "label": "/ḥ-š-k/",
+                    "locator": "3rd ed. · p.370"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, /ḥ-š-k/, p.370"
+                },
+                {
+                  "kind": "text",
+                  "text": "; so "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "olmo-rituales",
+                    "page": "46"
+                  },
+                  "source": "olmo",
+                  "text": "del Olmo Lete 1998, p. 46"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "44"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 44"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://repozytorium.kul.pl/items/40f6c09a-01b8-4b68-a9c6-0a6d325f3a9e"
+                  },
+                  "source": "web",
+                  "text": "Teksty z Ugarit I. Mity, p. 70"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:01:02.009171+00:00"
+            }
+          ],
+          "gloss": "to seize, grasp",
+          "id": "1f6b029b-1cd3-5a1a-97b0-9e021dce1838",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00521"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G impv. m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:01:02.009171+00:00"
+      },
       "id": "68e0cd09-5fdc-5644-8a7b-71ba9047dd45",
       "role": "primary",
       "target": {
@@ -8007,12 +9470,40 @@
           "analysis": "!!ˤṣ(ṣ[/+k",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "Smith-Pitard: infinitive (DULAT /ʕ-s-y:s/ '?')."
+                  "text": "Infinitive with an imperative sense, 'hurry!': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "159"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 159"
+                },
+                {
+                  "kind": "text",
+                  "text": " (n. 76). Tropper derives it from ʕṣṣ 'to press': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "487"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 487"
+                },
+                {
+                  "kind": "text",
+                  "text": ". DULAT has no such verb."
                 }
-              ]
+              ],
+              "created": "2026-12-21T20:01:04.670504+00:00"
             }
           ],
           "gloss": "to press, hurry",
@@ -8039,13 +9530,13 @@
               ]
             }
           ],
-          "gloss": "tree, plant, (vine-)stock",
+          "gloss": "staff",
           "id": "eb399e9e-9b24-5989-bc4e-51d8885e58d7",
           "language": "ugaritic",
           "lexemes": [
             {
               "id": "ULR-04277",
-              "sense": "ULR-04277-1"
+              "sense": "ULR-04277-2"
             }
           ],
           "parallels": [],
@@ -8053,6 +9544,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:32:56.966240+00:00"
+      },
       "id": "3f9de682-ca6b-501c-890f-c78204ccdd3f",
       "role": "primary",
       "target": {
@@ -8084,12 +9579,40 @@
           "analysis": "!!ˤbṣ[/+k",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "Smith-Pitard: infinitive; no DULAT verbal root (cf. ʕbṣ (I) n. 'mace')."
+                  "text": "Infinitive with an imperative sense, 'rush!': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "159"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 159"
+                },
+                {
+                  "kind": "text",
+                  "text": " (n. 76), "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "487"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 487"
+                },
+                {
+                  "kind": "text",
+                  "text": ". DULAT has no such verb, only ʕbṣ (I) 'mace'."
                 }
-              ]
+              ],
+              "created": "2026-12-21T20:01:07.311274+00:00"
             }
           ],
           "gloss": "to hurry",
@@ -8129,6 +9652,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:32:59.508635+00:00"
+      },
       "id": "71def382-10cb-5b37-9cb3-2f1a8864368a",
       "role": "primary",
       "target": {
@@ -8330,30 +9857,115 @@
     {
       "alternatives": [
         {
-          "analysis": "",
+          "analysis": "!t!w]t]ḥ(y[",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "Formula expects twtḥ (II:2); intrusive k (scribal?) or read tk wtḥ; uncertain."
+                  "text": "k is erased (KTU³): twtḥ, as in II:2. Gt of /w-ḥ-y/: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "4680",
+                    "label": "/w-ḥ-y/",
+                    "locator": "3rd ed. · p.929"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, /w-ḥ-y/, p.929"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
                 }
-              ]
+              ],
+              "created": "2026-12-21T20:01:10.535065+00:00"
             }
           ],
-          "gloss": "",
+          "gloss": "to hasten",
           "id": "428d7b40-243f-5b5f-abf9-cddf690f81a4",
           "language": "ugaritic",
           "lexemes": [
             {
-              "unresolved": "unidentified"
+              "id": "ULR-00328"
             }
           ],
           "parallels": [],
-          "pos": "",
+          "pos": "vb Gt prefc. 3 m. du.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!(y&wtḥ[:d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "D stem of a root wtḥ: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "548"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 548"
+                },
+                {
+                  "kind": "text",
+                  "text": "; of ytḥ: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.1_philology.html#unit_1.1_III_18"
+                  },
+                  "source": "web",
+                  "text": "EUPT vocalised transcription, KTU 1.1 III:11"
+                },
+                {
+                  "kind": "text",
+                  "text": ". DULAT doubts such a root: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "4680",
+                    "label": "/w-ḥ-y/",
+                    "locator": "3rd ed. · p.929"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, /w-ḥ-y/, p.929"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:01:10.535065+00:00"
+            }
+          ],
+          "gloss": "to hasten",
+          "id": "663c16ee-7da0-54a8-b850-362c33ad7ede",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05339"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D prefc. 3 m. du.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:33:02.292986+00:00"
+      },
       "id": "3829ebb6-82b5-5a00-8c2f-54c63cc7e503",
       "role": "primary",
       "target": {
@@ -8427,7 +10039,7 @@
         {
           "analysis": "tk/",
           "comments": [],
-          "gloss": "2) to",
+          "gloss": "centre",
           "id": "fd298503-205f-5f9d-8b98-eea4efc55a89",
           "language": "ugaritic",
           "lexemes": [
@@ -8464,6 +10076,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:07:10.859051+00:00"
+      },
       "id": "c443849d-4f88-5bde-8637-2d3d0af7ea05",
       "role": "primary",
       "target": {
@@ -8536,16 +10152,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "f2fb7ec1-9181-5c68-a11f-e1f454376a11",
           "language": "ugaritic",
@@ -8642,15 +10249,57 @@
           "analysis": "ks(II)/",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT cites ġr ks here s.v. ks (II) TN (French gloss in DULAT) not ks (I) 'cup'."
+                  "text": "Name of El's mountain: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "2368",
+                    "label": "ks (II)",
+                    "locator": "3rd ed. · p.455"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, ks (II), p.455"
+                },
+                {
+                  "kind": "text",
+                  "text": ". Others read a common noun: 'Mount Throne' "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "44"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 44"
+                },
+                {
+                  "kind": "text",
+                  "text": ", 'mountain of the cup' "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gordon-1966",
+                    "page": "59"
+                  },
+                  "source": "gordon",
+                  "text": "Gordon 1966, p. 59"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
                 }
-              ]
+              ],
+              "created": "2026-12-21T20:01:13.644758+00:00"
             }
           ],
-          "gloss": "montagne de la coupe",
+          "gloss": "Mount Ks (Casius?)",
           "id": "bdc71d9e-8df4-5172-84a9-2c8c5af1f0f4",
           "language": "ugaritic",
           "lexemes": [
@@ -8663,6 +10312,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:01:13.644758+00:00"
+      },
       "id": "3e6dcc08-47f4-5f2e-85f9-56a4d2cd215a",
       "role": "primary",
       "target": {
@@ -8691,7 +10344,7 @@
     {
       "alternatives": [
         {
-          "analysis": "d~m(I)",
+          "analysis": "dm(I)",
           "comments": [
             {
               "content": [
@@ -8715,6 +10368,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:01:16.345805+00:00"
+      },
       "id": "f9638a01-e948-5dc1-8d0b-4154a228bc23",
       "role": "primary",
       "target": {
@@ -8952,10 +10609,14 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg.",
+          "pos": "vb G prefc. 1 c. sg. + 2 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:01:19.048237+00:00"
+      },
       "id": "67df2f75-f930-5523-ad08-1f720c7fd481",
       "role": "primary",
       "target": {
@@ -9028,25 +10689,7 @@
       "alternatives": [
         {
           "analysis": "w",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "w+aṯnyk with intrusive ṯ (dittography?) // 1.3 III:22 w aṯnyk 'and I shall repeat it to you'."
-                }
-              ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "and",
           "id": "10b74f3e-d2bf-5273-b325-c0b535ace25e",
           "language": "ugaritic",
@@ -9060,6 +10703,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:01:22.292077+00:00"
+      },
       "id": "9ba74a7f-847b-5d08-9736-71c5ab3ec021",
       "role": "primary",
       "target": {
@@ -9097,6 +10744,29 @@
                   "text": "Compare 1.3 III:22 w aṯnyk, “and I shall repeat it to you.”"
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "ṯ is erased (KTU³); a is written over it: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "65"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 65"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:01:24.721621+00:00"
             }
           ],
           "gloss": "to repeat",
@@ -9112,6 +10782,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:01:24.721621+00:00"
+      },
       "id": "9789b3ea-4757-576a-8d74-b8bef67c3476",
       "role": "primary",
       "target": {
@@ -9141,30 +10815,13 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "w+aṯnyk with intrusive ṯ (dittography?) // 1.3 III:22 w aṯnyk 'and I shall repeat it to you'."
-                }
-              ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "5fdce8f1-a417-5139-8654-f733560f7be4",
           "language": "ugaritic",
           "lexemes": [
             {
+              "by": "Claude",
               "unresolved": "unidentified"
             }
           ],
@@ -9173,6 +10830,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:01:27.584376+00:00"
+      },
       "id": "15a46505-7e61-563b-bbd9-ee6cae436d37",
       "role": "primary",
       "target": {
@@ -9439,12 +11100,14 @@
           "analysis": "tun(t/t",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "// 1.3 III:24 tant (DULAT tả/ủnt — entry exists; earlier ? was wrong)."
+                  "text": "DULAT tả/ủnt; written tant in 1.3 III:24."
                 }
-              ]
+              ],
+              "created": "2026-12-21T20:07:06.086989+00:00"
             }
           ],
           "gloss": "whispering, conversation, groaning",
@@ -9460,6 +11123,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:07:06.086989+00:00"
+      },
       "id": "d35cb891-9065-51bc-ade4-f76963943757",
       "role": "primary",
       "target": {
@@ -9604,10 +11271,14 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. sg. cstr. gen.",
+          "pos": "n. f. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:01:30.490800+00:00"
+      },
       "id": "ddd8c442-2160-55de-8567-30636294f7eb",
       "role": "primary",
       "target": {
@@ -9649,8 +11320,76 @@
           "parallels": [],
           "pos": "n. f. sg. abs. gen.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "thm(t/t=",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Plural, 'the deeps': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "160"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 160"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "91"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 91"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.1_philology.html#unit_1.1_III_23"
+                  },
+                  "source": "web",
+                  "text": "EUPT vocalised transcription, KTU 1.1 III:14"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:01:33.583138+00:00"
+            }
+          ],
+          "gloss": "Primordial Ocean",
+          "id": "f0a19060-07a2-5a68-8496-4c3816b8de34",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03228"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. pl. abs. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:01:33.583138+00:00"
+      },
       "id": "46552ef6-14ad-5974-bfe4-38d1e5240cc5",
       "role": "primary",
       "target": {
@@ -9679,7 +11418,7 @@
     {
       "alternatives": [
         {
-          "analysis": "ˤm(I)+n",
+          "analysis": "ˤm(I)~n",
           "comments": [],
           "gloss": "to",
           "id": "0aa64eb8-372b-5c6a-ae8b-e7a53096961b",
@@ -9694,6 +11433,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:01:36.429689+00:00"
+      },
       "id": "88422a0f-8801-5f49-9fc2-fea512e60caf",
       "role": "primary",
       "target": {
@@ -9776,12 +11519,13 @@
               ]
             }
           ],
-          "gloss": "word, expression, saying; news; question; answer; message, information",
+          "gloss": "word",
           "id": "02793f88-9ebf-586f-bbdd-f4dd8552df63",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-02978"
+              "id": "ULR-02978",
+              "sense": "ULR-02978-1"
             }
           ],
           "parallels": [],
@@ -9789,6 +11533,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:01:39.221737+00:00"
+      },
       "id": "babc1490-ddb6-5def-97bd-8daefa23a046",
       "role": "primary",
       "target": {
@@ -9869,7 +11617,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!(ydˤ[:w",
+          "analysis": "!t!(ydˤ(I)[:w",
           "comments": [],
           "gloss": "to know",
           "id": "c0b92dbd-5fdb-5b35-a9bc-962dcfb8b7bf",
@@ -9884,6 +11632,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:01:41.911153+00:00"
+      },
       "id": "74a4818e-da18-5d3a-8e7b-a396763d2716",
       "role": "primary",
       "target": {
@@ -10217,6 +11969,79 @@
                   "text": "DULAT cites ảt here s.v. /ʔ-t-w/ 'come!' (addressed to Kothar); at w ank ibġyh 'come, and I shall reveal it'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "So "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "160"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 160"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-i",
+                    "page": "244"
+                  },
+                  "source": "tcs",
+                  "text": "COS I, p. 244"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "45"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 45"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://repozytorium.kul.pl/items/40f6c09a-01b8-4b68-a9c6-0a6d325f3a9e"
+                  },
+                  "source": "web",
+                  "text": "Teksty z Ugarit I. Mity, p. 70"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.1_philology.html#unit_1.1_III_27"
+                  },
+                  "source": "web",
+                  "text": "EUPT translation (German), KTU 1.1 III:16"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:01:45.223353+00:00"
             }
           ],
           "gloss": "to come, go",
@@ -10233,7 +12058,44 @@
         },
         {
           "analysis": "at(I)",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pronoun in the sense of a dative, 'to you (alone) I will reveal it': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "209"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 209"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "212"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 212"
+                },
+                {
+                  "kind": "text",
+                  "text": "; Tropper excludes the imperative because of the spelling."
+                }
+              ],
+              "created": "2026-12-21T20:01:45.223353+00:00"
+            }
+          ],
           "gloss": "you",
           "id": "d5a692cd-f5c1-5f24-93b5-80f9f62073da",
           "language": "ugaritic",
@@ -10243,10 +12105,14 @@
             }
           ],
           "parallels": [],
-          "pos": "pers. pn.",
+          "pos": "pers. pn. 2 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:01:45.223353+00:00"
+      },
       "id": "ffb7b00a-8e23-50d1-a848-aa521a282c22",
       "role": "primary",
       "target": {
@@ -10381,10 +12247,14 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg.",
+          "pos": "vb G prefc. 1 c. sg. + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:01:48.170338+00:00"
+      },
       "id": "06dc7e58-dd1e-5e5d-88e3-c6b6228fd75a",
       "role": "primary",
       "target": {
@@ -10414,16 +12284,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "963626d2-6fe8-5c8f-b1db-85c91a03cd59",
           "language": "ugaritic",
@@ -10689,6 +12550,28 @@
                   "text": "lk lk ʕnn ilm 'Go, go, divine servants!' (// 1.3 IV:32)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Dual: two messengers are addressed ("
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.1_philology.html#unit_1.1_III_29"
+                  },
+                  "source": "web",
+                  "text": "EUPT vocalised transcription, KTU 1.1 III:17"
+                },
+                {
+                  "kind": "text",
+                  "text": "); cf. bštm III:18."
+                }
+              ],
+              "created": "2026-12-21T20:01:51.575241+00:00"
             }
           ],
           "gloss": "to go, go away; to run, flow",
@@ -10700,10 +12583,14 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G impv. m. pl.",
+          "pos": "vb G impv. m. du.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:01:51.575241+00:00"
+      },
       "id": "15ccfa53-1ce4-5992-85dc-5d5971cdc5d2",
       "role": "primary",
       "target": {
@@ -10743,10 +12630,14 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G impv. m. pl.",
+          "pos": "vb G impv. m. du.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:01:54.673526+00:00"
+      },
       "id": "cc200ee5-9426-52d9-83dc-8c1166661ae1",
       "role": "primary",
       "target": {
@@ -10871,16 +12762,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "72915da1-bc70-5d6a-a2cc-cf63db0b82b8",
           "language": "ugaritic",
@@ -10922,21 +12804,48 @@
     {
       "alternatives": [
         {
-          "analysis": "at(I)&m",
-          "comments": [],
+          "analysis": "atm",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT ảtm. Dual by sense, as in EUPT: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.1_philology.html#unit_1.1_III_31"
+                  },
+                  "source": "web",
+                  "text": "EUPT vocalised transcription, KTU 1.1 III:18"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:01:58.160790+00:00"
+            }
+          ],
           "gloss": "you",
           "id": "6fa898a1-74b0-5f70-9efc-f1fc761d08aa",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00917"
+              "id": "ULR-00923"
             }
           ],
           "parallels": [],
-          "pos": "pers. pn.",
+          "pos": "pers. pn. 2 m. du.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:01:58.160790+00:00"
+      },
       "id": "9781ba8c-0dc9-59b7-a1ee-26a029bf013b",
       "role": "primary",
       "target": {
@@ -10965,7 +12874,7 @@
     {
       "alternatives": [
         {
-          "analysis": "bš[tm",
+          "analysis": "bš[tm=",
           "comments": [
             {
               "content": [
@@ -10974,9 +12883,57 @@
                   "text": "DULAT cites ảtm bštm here s.v. /b-š/: 'you can go slowly'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Dual by sense, two messengers are addressed: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "647"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 647"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "159"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 159"
+                },
+                {
+                  "kind": "text",
+                  "text": " (n. 74), "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.1_philology.html#unit_1.1_III_31"
+                  },
+                  "source": "web",
+                  "text": "EUPT vocalised transcription, KTU 1.1 III:18"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:03:36.318678+00:00"
             }
           ],
-          "gloss": "to go slowly, be late",
+          "gloss": "to go slowly, delay",
           "id": "e5e0bb0f-9443-5efa-a20c-2b7bb8c6f470",
           "language": "ugaritic",
           "lexemes": [
@@ -10985,10 +12942,14 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G suffc. 2 c. pl.",
+          "pos": "vb G suffc. 2 m. du.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:03:36.318678+00:00"
+      },
       "id": "42ef1926-dead-53e3-9fcf-2fbd3fb2a56c",
       "role": "primary",
       "target": {
@@ -11114,12 +13075,13 @@
               ]
             }
           ],
-          "gloss": "to change: <b>a)</b> reflex., to be disfigured, deformed",
+          "gloss": "to leave, depart",
           "id": "7914c048-5df7-5180-99f2-06b97bfa428c",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00399"
+              "id": "ULR-00399",
+              "sense": "ULR-00399-2"
             }
           ],
           "parallels": [],
@@ -11127,6 +13089,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:03:38.707007+00:00"
+      },
       "id": "7a82ac79-3d85-5293-bec2-a0a561e156b4",
       "role": "primary",
       "target": {
@@ -11242,16 +13208,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "becfc057-5ea9-5507-b7c9-beac8185f929",
           "language": "ugaritic",
@@ -11306,8 +13263,77 @@
           "parallels": [],
           "pos": "prep.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "l(III)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Asseverative l, 'Crete is indeed far, O gods': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "182"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 182"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "91"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 91"
+                },
+                {
+                  "kind": "text",
+                  "text": ". "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gordon-1966",
+                    "page": "60"
+                  },
+                  "source": "gordon",
+                  "text": "Gordon 1966, p. 60"
+                },
+                {
+                  "kind": "text",
+                  "text": " takes l as the negative, 'is not distant'."
+                }
+              ],
+              "created": "2026-12-21T20:03:42.231844+00:00"
+            }
+          ],
+          "gloss": "certainly",
+          "id": "e3391565-710d-572c-8940-38ae7dd7405a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01985"
+            }
+          ],
+          "parallels": [],
+          "pos": "functor",
+          "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:03:42.231844+00:00"
+      },
       "id": "b83064b5-f727-5a0e-bc0c-297745b2781d",
       "role": "primary",
       "target": {
@@ -11358,8 +13384,64 @@
           "parallels": [],
           "pos": "adj. m. sg. cstr. gen.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "rḥq/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Predicate after asseverative l: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "182"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 182"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "91"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 91"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:03:44.873354+00:00"
+            }
+          ],
+          "gloss": "distant",
+          "id": "f5116199-8f7c-5d48-b62c-521b891d9b6a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03048"
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:03:44.873354+00:00"
+      },
       "id": "256908c0-36b6-5e14-8025-aafa5ca9be3a",
       "role": "primary",
       "target": {
@@ -11403,15 +13485,56 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "il(I)/~m",
+          "analysis": "il(I)/m",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "bn ilm mt: il + encl. -m (sg. 'El/god'); EUPT reads sg. il + EP -m."
+                  "text": "Vocative, 'O gods': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "182"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 182"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "91"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 91"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gordon-1966",
+                    "page": "60"
+                  },
+                  "source": "gordon",
+                  "text": "Gordon 1966, p. 60"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
                 }
-              ]
+              ],
+              "created": "2026-12-21T20:03:47.552704+00:00"
             }
           ],
           "gloss": "god",
@@ -11423,10 +13546,14 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. gen + encl. -m",
+          "pos": "n. m. pl. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:03:47.552704+00:00"
+      },
       "id": "b7cc9f37-85b1-5e3f-90de-3e276c59bfea",
       "role": "primary",
       "target": {
@@ -11466,7 +13593,7 @@
               ]
             }
           ],
-          "gloss": "mythical",
+          "gloss": "Memphis",
           "id": "b7174e93-1145-566a-8c76-5e615219324f",
           "language": "ugaritic",
           "lexemes": [
@@ -11475,10 +13602,66 @@
             }
           ],
           "parallels": [],
-          "pos": "TN sg. abs. gen.",
+          "pos": "TN sg. abs. acc.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ḥkpt/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Subject, 'Memphis is indeed far': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "160"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 160"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "91"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 91"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:03:50.341888+00:00"
+            }
+          ],
+          "gloss": "Memphis",
+          "id": "abd065f1-15b8-566d-bd3b-0550fe63ebce",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04360"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN sg. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:03:50.341888+00:00"
+      },
       "id": "edf45756-d48c-53a1-b302-07e9b09525ad",
       "role": "primary",
       "target": {
@@ -11520,8 +13703,64 @@
           "parallels": [],
           "pos": "prep.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "l(III)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Asseverative l, 'Memphis is indeed far, O deities': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "182"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 182"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "91"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 91"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:03:53.360627+00:00"
+            }
+          ],
+          "gloss": "certainly",
+          "id": "b11d2369-40b3-5463-8a9c-8fe8081e5649",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01985"
+            }
+          ],
+          "parallels": [],
+          "pos": "functor",
+          "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:03:53.360627+00:00"
+      },
       "id": "e747cf79-41ea-54a0-9643-a3643b74a0b3",
       "role": "primary",
       "target": {
@@ -11563,8 +13802,64 @@
           "parallels": [],
           "pos": "adj. m. sg. cstr. gen.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "rḥq/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Predicate after asseverative l: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "182"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 182"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "91"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 91"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:03:56.055709+00:00"
+            }
+          ],
+          "gloss": "distant",
+          "id": "41ff5fe1-562c-5de3-a372-58905fa187de",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03048"
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:03:56.055709+00:00"
+      },
       "id": "bd0a2036-00b6-5767-a796-734c2790582d",
       "role": "primary",
       "target": {
@@ -11606,8 +13901,77 @@
           "parallels": [],
           "pos": "adj. m. pl. abs. gen.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ilny/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Vocative, 'O deities': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "182"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 182"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "91"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 91"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "gordon-1966",
+                    "page": "60"
+                  },
+                  "source": "gordon",
+                  "text": "Gordon 1966, p. 60"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:03:58.698471+00:00"
+            }
+          ],
+          "gloss": "divine one",
+          "id": "d8169811-7b91-55d6-be6d-bb64806534ec",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01582"
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:03:58.698471+00:00"
+      },
       "id": "a92fa0b4-f2a2-5b55-b80a-467b63814dc7",
       "role": "primary",
       "target": {
@@ -11636,7 +14000,7 @@
     {
       "alternatives": [
         {
-          "analysis": "ṯn(I)",
+          "analysis": "ṯn(I)/",
           "comments": [
             {
               "content": [
@@ -11660,6 +14024,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:04:01.615290+00:00"
+      },
       "id": "16ad9d2c-9339-5073-841a-5c2571a12b7c",
       "role": "primary",
       "target": {
@@ -11848,10 +14216,14 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. sg. cstr. gen.",
+          "pos": "n. f. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:04:04.349615+00:00"
+      },
       "id": "65e64d4a-2a8b-54e0-950b-bd1eb3fbef99",
       "role": "primary",
       "target": {
@@ -11880,7 +14252,7 @@
     {
       "alternatives": [
         {
-          "analysis": "ṯlṯ(I)",
+          "analysis": "ṯlṯ(I)/",
           "comments": [
             {
               "content": [
@@ -11904,6 +14276,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:04:07.027853+00:00"
+      },
       "id": "7065c6ff-23b8-5b00-84f9-69881f5abfca",
       "role": "primary",
       "target": {
@@ -11933,8 +14309,45 @@
       "alternatives": [
         {
           "analysis": "mtḥ/",
-          "comments": [],
-          "gloss": "to be long",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A measure of length (?): "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "2946",
+                    "label": "mtḥ",
+                    "locator": "3rd ed. · p.591–p.592"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, mtḥ, p.591–p.592"
+                },
+                {
+                  "kind": "text",
+                  "text": ". EUPT reads a singular: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.1_philology.html#unit_1.1_III_34"
+                  },
+                  "source": "web",
+                  "text": "EUPT vocalised transcription, KTU 1.1 III:20"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:04:09.953022+00:00"
+            }
+          ],
+          "gloss": "length, span",
           "id": "fb5683a7-52be-5547-a4c5-1d9f5b590fe6",
           "language": "ugaritic",
           "lexemes": [
@@ -11947,6 +14360,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:04:09.953022+00:00"
+      },
       "id": "41db77a5-76b0-5934-a7a7-da44ee6ee436",
       "role": "primary",
       "target": {
@@ -11990,6 +14407,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:07:08.514399+00:00"
+      },
       "id": "d417e5f4-90dd-50f5-9067-7ca62108b74b",
       "role": "primary",
       "target": {
@@ -12427,7 +14848,7 @@
         {
           "analysis": "tk/",
           "comments": [],
-          "gloss": "2) to",
+          "gloss": "centre",
           "id": "9b3db20b-e3b7-5ec1-b4fb-db8be42c736a",
           "language": "ugaritic",
           "lexemes": [
@@ -12464,6 +14885,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:07:13.359638+00:00"
+      },
       "id": "09a7990f-2ed5-5e4e-bcd1-bd31497b52e5",
       "role": "primary",
       "target": {
@@ -12589,7 +15014,7 @@
               ]
             }
           ],
-          "gloss": "montagne de la coupe",
+          "gloss": "Mount Ks (Casius?)",
           "id": "76a25ac3-228f-5822-965f-3ef216977b42",
           "language": "ugaritic",
           "lexemes": [
@@ -12602,6 +15027,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:04:12.773369+00:00"
+      },
       "id": "c809efb3-569a-590e-992d-3a84d5f0aef7",
       "role": "primary",
       "target": {
@@ -12631,16 +15060,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "71410a29-a66c-503b-8123-d18e40d4d5dc",
           "language": "ugaritic",
@@ -12734,6 +15154,67 @@
                   "text": "ygly ḏd il 'he penetrated the grotto of El' (// 1.4 IV:23)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The sense is disputed: 'mountain' "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "160"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 160"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "92"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 92"
+                },
+                {
+                  "kind": "text",
+                  "text": "; 'tent' "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "46"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 46"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.1_philology.html#unit_1.1_III_39"
+                  },
+                  "source": "web",
+                  "text": "EUPT translation (German), KTU 1.1 III:23"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:04:17.184153+00:00"
             }
           ],
           "gloss": "grotto, cave",
@@ -12749,6 +15230,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:04:17.184153+00:00"
+      },
       "id": "8daccea8-917c-528e-acd2-1febfd6da11b",
       "role": "primary",
       "target": {
@@ -12950,7 +15435,31 @@
       "alternatives": [
         {
           "analysis": "mlk(I)/",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "In apposition with ab šnm, 'of the King, the Father of ...': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "838"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 838"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:04:19.900684+00:00"
+            }
+          ],
           "gloss": "king",
           "id": "68f12ec2-9200-5581-a1a1-f33665b96bc3",
           "language": "ugaritic",
@@ -12960,10 +15469,14 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr. gen.",
+          "pos": "n. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:04:19.900684+00:00"
+      },
       "id": "c2196929-091f-5746-9995-fa1c54778923",
       "role": "primary",
       "target": {
@@ -13048,8 +15561,77 @@
           "parallels": [],
           "pos": "DN sg. abs. gen.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "šn(t(I)/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "'Father of Years': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "161"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 161"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "92"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 92"
+                },
+                {
+                  "kind": "text",
+                  "text": ". Tropper has doubts, as the plural of šnt is otherwise šnt: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "300"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 300"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-21T20:04:22.779720+00:00"
+            }
+          ],
+          "gloss": "year",
+          "id": "6b6386dd-b30d-5a16-9787-73373120126b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03964"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. pl. abs. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:04:22.779720+00:00"
+      },
       "id": "0e6c6d7c-4747-55ff-92b5-f1798402ed3b",
       "role": "primary",
       "target": {
@@ -13079,17 +15661,7 @@
       "alternatives": [
         {
           "analysis": "l(I)",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "to, towards, up to",
           "id": "59d6a045-241e-52e8-9862-ebcf963bc397",
           "language": "ugaritic",
@@ -13132,17 +15704,7 @@
       "alternatives": [
         {
           "analysis": "pˤn/",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "foot",
           "id": "439286a8-4f65-5f17-a325-8b86b88e1bb4",
           "language": "ugaritic",
@@ -13487,16 +16049,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "874385b4-b56e-5c51-a007-370c00a9eb70",
           "language": "ugaritic",
@@ -13541,12 +16094,52 @@
           "analysis": "ṯr(I)/",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "Apposition to -nh of ykbdnh: '(honours him,) Bull El his father'."
+                  "text": "Subject of a new clause, 'Bull El, his father, (answered)': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "161"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 161"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "92"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 92"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "url": "https://eupt.uni-goettingen.de/api/eupt/html/KTU_1.1_philology.html#unit_1.1_III_44"
+                  },
+                  "source": "web",
+                  "text": "EUPT vocalised transcription, KTU 1.1 III:26"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
                 }
-              ]
+              ],
+              "created": "2026-12-21T20:04:25.811318+00:00"
             }
           ],
           "gloss": "bull",
@@ -13558,10 +16151,38 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr. acc.",
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ṯr(I)/",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Apposition to -nh of ykbdnh: '(honours him,) Bull El his father'."
+                }
+              ]
+            }
+          ],
+          "gloss": "bull",
+          "id": "02ba2716-1505-5786-b386-8c1f743ad336",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04897"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. acc.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:04:25.811318+00:00"
+      },
       "id": "e37adde0-b068-5dd8-b65f-58ec433cecdc",
       "role": "primary",
       "target": {
@@ -13601,10 +16222,29 @@
             }
           ],
           "parallels": [],
-          "pos": "DN m. sg. cstr. gen.",
+          "pos": "DN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "il(I)/",
+          "comments": [],
+          "gloss": "ʾIlu/Ilu/El",
+          "id": "2445d6f9-4af9-59f2-9213-eb40dfa72ca9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-pby3d7"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. acc.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:04:28.558061+00:00"
+      },
       "id": "6515ef08-22e2-57c7-a94c-2b14ff9f20ab",
       "role": "primary",
       "target": {
@@ -13644,10 +16284,29 @@
             }
           ],
           "parallels": [],
+          "pos": "n. m. sg. cstr. nom. + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ab/+h",
+          "comments": [],
+          "gloss": "father",
+          "id": "1468359d-2542-5de1-bd4a-77f79f70c8bd",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00618"
+            }
+          ],
+          "parallels": [],
           "pos": "n. m. sg. cstr. acc. + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:04:31.390264+00:00"
+      },
       "id": "5bebb445-93d3-50bd-be97-74f62a8f84de",
       "role": "primary",
       "target": {
@@ -13677,16 +16336,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "965f14f0-6377-5732-9ea6-406904eebab1",
           "language": "ugaritic",
@@ -13739,7 +16389,7 @@
               ]
             }
           ],
-          "gloss": "1) to hurry",
+          "gloss": "to hurry",
           "id": "1a9c0937-80bd-5fc7-8b16-222acf4b5c8d",
           "language": "ugaritic",
           "lexemes": [
@@ -13776,6 +16426,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:07:16.155220+00:00"
+      },
       "id": "6a1d80bd-5504-579e-a3ed-45b828df2860",
       "role": "primary",
       "target": {
@@ -13804,7 +16458,7 @@
     {
       "alternatives": [
         {
-          "analysis": "bht(II)/m",
+          "analysis": "b&ht(II)/m",
           "comments": [
             {
               "content": [
@@ -13828,6 +16482,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:04:34.427532+00:00"
+      },
       "id": "5e2d227d-d11d-5037-8588-b121386b63c9",
       "role": "primary",
       "target": {
@@ -13865,6 +16523,42 @@
                   "text": "tbnn with energic -n."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Active, as in 1.4 V:53: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "776"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper, p. 776"
+                },
+                {
+                  "kind": "text",
+                  "text": ". "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "161"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 161"
+                },
+                {
+                  "kind": "text",
+                  "text": " translates a passive, 'may it be built'."
+                }
+              ],
+              "created": "2026-12-21T20:04:37.359181+00:00"
             }
           ],
           "gloss": "to build",
@@ -13881,6 +16575,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:04:37.359181+00:00"
+      },
       "id": "5ed9605a-0fe0-5dfb-aa7f-aa9c96528837",
       "role": "primary",
       "target": {
@@ -13911,7 +16609,7 @@
         {
           "analysis": "!!ḥš(I)[/",
           "comments": [],
-          "gloss": "1) to hurry",
+          "gloss": "to hurry",
           "id": "38d3ce01-7d4f-5e6c-aac7-896a09fb1322",
           "language": "ugaritic",
           "lexemes": [
@@ -13948,6 +16646,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:07:18.669212+00:00"
+      },
       "id": "8bab9693-ca81-50e9-87fd-d8287fb0e6f9",
       "role": "primary",
       "target": {
@@ -14028,7 +16730,7 @@
     {
       "alternatives": [
         {
-          "analysis": "hkl/+m(I)",
+          "analysis": "hkl/m",
           "comments": [
             {
               "content": [
@@ -14052,6 +16754,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:04:40.151948+00:00"
+      },
       "id": "c5d862dc-925c-54f7-948d-de4ca30381aa",
       "role": "primary",
       "target": {
@@ -14081,16 +16787,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "1d23d272-85dc-5b8f-914f-c337f8e3d799",
           "language": "ugaritic",
@@ -14186,7 +16883,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. abs. gen.",
+          "pos": "n. m. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         },
         {
@@ -14214,6 +16911,10 @@
           "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:04:43.153917+00:00"
+      },
       "id": "6d49e50e-e581-5ed5-a062-4dcaa25e0f48",
       "role": "primary",
       "target": {
@@ -14286,7 +16987,40 @@
       "alternatives": [
         {
           "analysis": "bn(I)/",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "161"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 161"
+                },
+                {
+                  "kind": "text",
+                  "text": " and "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "92"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 92"
+                },
+                {
+                  "kind": "text",
+                  "text": " leave 'build' and 'son' open."
+                }
+              ],
+              "created": "2026-12-21T20:04:46.296305+00:00"
+            }
+          ],
           "gloss": "son",
           "id": "17e6f406-e8c6-554f-9e7a-186d54ec27dd",
           "language": "ugaritic",
@@ -14298,8 +17032,65 @@
           "parallels": [],
           "pos": "n. m. sg. cstr.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!!bn(y[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "'Build!', in the speech about the palace: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "161"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 161"
+                },
+                {
+                  "kind": "text",
+                  "text": " and "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "92"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 92"
+                },
+                {
+                  "kind": "text",
+                  "text": " as one of two readings."
+                }
+              ],
+              "created": "2026-12-21T20:04:46.296305+00:00"
+            }
+          ],
+          "gloss": "to build",
+          "id": "95e04599-a311-5a9a-81b0-8e11831709a1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00054",
+              "sense": "ULR-00054-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G impv. m. sg.",
+          "writingSystem": "alphabetic"
         }
       ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-21T20:04:46.296305+00:00"
+      },
       "id": "c3c8e466-7f64-5d19-8ccf-48753980c4cf",
       "role": "primary",
       "target": {
@@ -15140,16 +17931,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "d264c316-bba7-55b3-96da-7e046e726826",
           "language": "ugaritic",
@@ -15245,7 +18027,7 @@
         {
           "analysis": "ˤllmn/",
           "comments": [],
-          "gloss": "1) eternal b) subst",
+          "gloss": "eternal",
           "id": "ce1e741c-3f9a-5f41-8aff-5128df09bf91",
           "language": "ugaritic",
           "lexemes": [
@@ -15449,7 +18231,7 @@
               ]
             }
           ],
-          "gloss": "1) house",
+          "gloss": "house",
           "id": "aca3bfcf-47d5-5188-a79d-45d6d62ce637",
           "language": "ugaritic",
           "lexemes": [
@@ -15725,7 +18507,7 @@
               ]
             }
           ],
-          "gloss": "1) to hurry",
+          "gloss": "to hurry",
           "id": "5e097042-8ff3-5b7a-a524-035a27a518c5",
           "language": "ugaritic",
           "lexemes": [
@@ -15749,7 +18531,7 @@
               ]
             }
           ],
-          "gloss": "1) to hurry",
+          "gloss": "to hurry",
           "id": "43fd01cc-03ff-5e0a-a559-e3857348df5b",
           "language": "ugaritic",
           "lexemes": [
@@ -15887,16 +18669,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "3a83fa7a-a8ca-59ab-9631-f668b484c672",
           "language": "ugaritic",
@@ -15983,7 +18756,7 @@
         {
           "analysis": "ˤpr(I)/",
           "comments": [],
-          "gloss": "1) dust b) meton",
+          "gloss": "dust",
           "id": "035027f0-f85e-513f-ac4c-035c51678e3b",
           "language": "ugaritic",
           "lexemes": [
@@ -16649,7 +19422,7 @@
         {
           "analysis": "yd(I)/",
           "comments": [],
-          "gloss": "1) hand a) yrḥṣ ydh ảmth he washed his hands up to the elbow",
+          "gloss": "hand",
           "id": "6cab444d-e9ef-5c7b-82b2-1c3c1417bea2",
           "language": "ugaritic",
           "lexemes": [
@@ -17112,7 +19885,7 @@
               ]
             }
           ],
-          "gloss": "2) son of DN a) in mythological texts",
+          "gloss": "son",
           "id": "410b6133-777d-5506-b610-f193521a6cf8",
           "language": "ugaritic",
           "lexemes": [
@@ -17164,7 +19937,7 @@
               ]
             }
           ],
-          "gloss": "2) bull b) title of honour",
+          "gloss": "bull",
           "id": "06b5ead3-d2bf-5d4c-963b-d119c61038af",
           "language": "ugaritic",
           "lexemes": [
@@ -17483,16 +20256,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "eb380256-77cf-5b51-bcde-afa333349b8e",
           "language": "ugaritic",
@@ -17589,7 +20353,7 @@
         {
           "analysis": "bn(I)/+y",
           "comments": [],
-          "gloss": "2) son of DN a) in mythological texts",
+          "gloss": "son",
           "id": "7d52478e-f822-51d6-8e81-c9fc997512d3",
           "language": "ugaritic",
           "lexemes": [
@@ -17684,7 +20448,7 @@
               ]
             }
           ],
-          "gloss": "2) “the Goddess”",
+          "gloss": "the Goddess",
           "id": "62c65121-1a46-5cb5-8b9a-0a331e71bd8a",
           "language": "ugaritic",
           "lexemes": [
@@ -17866,7 +20630,7 @@
         {
           "analysis": "ym(II)/",
           "comments": [],
-          "gloss": "2) DN",
+          "gloss": "Yammu",
           "id": "73effd88-621a-5d2c-b437-379df53c6555",
           "language": "ugaritic",
           "lexemes": [
@@ -17918,7 +20682,7 @@
               ]
             }
           ],
-          "gloss": "1) to answer",
+          "gloss": "to answer",
           "id": "74e5891a-d0d5-5fe1-b606-c717df8011a2",
           "language": "ugaritic",
           "lexemes": [
@@ -17933,7 +20697,7 @@
         {
           "analysis": "!t!ˤny(I)[+n",
           "comments": [],
-          "gloss": "1) to answer",
+          "gloss": "to answer",
           "id": "246793f4-dd64-5260-b301-70feb48454a0",
           "language": "ugaritic",
           "lexemes": [
@@ -18071,7 +20835,7 @@
         {
           "analysis": "at(I)",
           "comments": [],
-          "gloss": "1) you b) emph. subj. in VC",
+          "gloss": "you",
           "id": "a0db8552-c8a4-5dad-b4dd-58af8525aa06",
           "language": "ugaritic",
           "lexemes": [
@@ -18114,7 +20878,7 @@
         {
           "analysis": "adn(I)/",
           "comments": [],
-          "gloss": "1) lord",
+          "gloss": "lord",
           "id": "3a6dd794-b828-56ab-be68-c0331bf4c746",
           "language": "ugaritic",
           "lexemes": [
@@ -18433,16 +21197,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "e2cbfba4-04a2-58b0-a627-aa6157ab81b1",
           "language": "ugaritic",
@@ -18486,7 +21241,7 @@
         {
           "analysis": "ˤl(I)",
           "comments": [],
-          "gloss": "4) relationship of sequence",
+          "gloss": "after",
           "id": "c51a33d0-d97f-57d5-8bc5-5e20797e962b",
           "language": "ugaritic",
           "lexemes": [
@@ -18687,7 +21442,7 @@
         {
           "analysis": "mdd(I)/",
           "comments": [],
-          "gloss": "1) beloved",
+          "gloss": "beloved",
           "id": "1f7b663b-a38a-50a4-9089-537e5abcdeb4",
           "language": "ugaritic",
           "lexemes": [
@@ -18772,16 +21527,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "a5a3d5b7-9970-5e3a-b1f5-bb0a17ce0361",
           "language": "ugaritic",
@@ -18834,7 +21580,7 @@
               ]
             }
           ],
-          "gloss": "1) house",
+          "gloss": "house",
           "id": "e2d58e51-953e-5cd1-bba4-b0ffaefc151d",
           "language": "ugaritic",
           "lexemes": [
@@ -18877,7 +21623,7 @@
         {
           "analysis": "ksp/+y",
           "comments": [],
-          "gloss": "1) silver b) items made of silver",
+          "gloss": "silver",
           "id": "a9c8e334-b9c7-5def-adb7-c75cb8e0be41",
           "language": "ugaritic",
           "lexemes": [
@@ -18918,7 +21664,7 @@
     {
       "alternatives": [
         {
-          "analysis": "d+t",
+          "analysis": "d~t",
           "comments": [],
           "gloss": "the one(s) of",
           "id": "1be7f86d-ccee-57ad-97a3-4d45337d6f51",
@@ -18929,7 +21675,7 @@
             }
           ],
           "parallels": [],
-          "pos": "det. or rel. functor",
+          "pos": "det. / rel. functor + encl. -t",
           "writingSystem": "alphabetic"
         }
       ],
@@ -19100,16 +21846,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "1174f348-0578-5f7c-8910-ce9e0c4a8035",
           "language": "ugaritic",
@@ -19677,7 +22414,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!!]š]](n]ṣṣ[",
+          "analysis": "!!]š](nṣṣ[",
           "comments": [
             {
               "content": [
@@ -19730,16 +22467,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "5a4cbe51-0241-5460-a8db-c27c1e8a7575",
           "language": "ugaritic",
@@ -19826,7 +22554,7 @@
         {
           "analysis": "hm(II)",
           "comments": [],
-          "gloss": "2) perhaps …? (interr. functor) b) in compound question",
+          "gloss": "or?",
           "id": "56ba4539-a49a-5daa-9978-fd413cfb9f5f",
           "language": "ugaritic",
           "lexemes": [
@@ -20266,16 +22994,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "d833f9f6-379d-5191-a633-78dc966d3719",
           "language": "ugaritic",
@@ -20561,16 +23280,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "016cd8b4-000c-54ba-85db-a33679a195ca",
           "language": "ugaritic",
@@ -20887,7 +23597,7 @@
     {
       "alternatives": [
         {
-          "analysis": "d+t",
+          "analysis": "d~t",
           "comments": [],
           "gloss": "the one(s) of",
           "id": "04fe8663-68da-5a90-a2eb-70a2b667ff4d",
@@ -20898,7 +23608,7 @@
             }
           ],
           "parallels": [],
-          "pos": "det. or rel. functor",
+          "pos": "det. / rel. functor + encl. -t",
           "writingSystem": "alphabetic"
         }
       ],
@@ -21121,16 +23831,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "ccda03b7-e49b-5852-a779-bdd67b8f7ebb",
           "language": "ugaritic",
@@ -21216,17 +23917,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "923d7b21-a37b-5782-bce5-5e9191ccd2ff",
           "language": "ugaritic",
@@ -21415,15 +24106,6 @@
                   "text": "yˤtqn 'they (the days) pass' + ymġy 'he/it arrives'."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "to pass",
@@ -21476,15 +24158,6 @@
                   "text": "yˤtqn 'they (the days) pass' + ymġy 'he/it arrives'."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "to come, arrive",
@@ -21583,17 +24256,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "b6e95d3a-a72f-5536-9e37-1494ef13ece4",
           "language": "ugaritic",
@@ -22032,7 +24695,7 @@
               ]
             }
           ],
-          "gloss": "1) eye c) syntagms",
+          "gloss": "eye",
           "id": "7693e4d4-74f2-57b1-b9be-eb9ec9e9cd14",
           "language": "ugaritic",
           "lexemes": [
@@ -22163,7 +24826,7 @@
         {
           "analysis": "!y!ˤn(y(I)[",
           "comments": [],
-          "gloss": "1) to answer",
+          "gloss": "to answer",
           "id": "940cf775-08bc-52c8-8f19-f26ac16bfdce",
           "language": "ugaritic",
           "lexemes": [
@@ -22220,17 +24883,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "f9ed35af-f132-5bd6-a999-d2d90c543ae7",
           "language": "ugaritic",
@@ -22272,7 +24925,7 @@
     {
       "alternatives": [
         {
-          "analysis": "ydˤ[",
+          "analysis": "ydˤ(I)[",
           "comments": [],
           "gloss": "to know",
           "id": "be01cb9e-fe47-5698-a1e9-203276187b2a",
@@ -22367,7 +25020,7 @@
     {
       "alternatives": [
         {
-          "analysis": "ydˤ[t===",
+          "analysis": "ydˤ(I)[t===",
           "comments": [
             {
               "content": [
@@ -22391,7 +25044,7 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "ydˤ[t=",
+          "analysis": "ydˤ(I)[t=",
           "comments": [],
           "gloss": "to know",
           "id": "83f9ced8-9773-552b-9b2c-2f995b93257a",
@@ -22614,15 +25267,6 @@
                   "text": "il + k (the k belongs to k trks)."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "ʾIlu/Ilu/El",
@@ -22675,15 +25319,6 @@
                   "text": "il + k (the k belongs to k trks)."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "when, if, because, since, as, that",
@@ -22833,7 +25468,7 @@
               ]
             }
           ],
-          "gloss": "1) stone b) types",
+          "gloss": "stone",
           "id": "874e1359-44c7-5ae3-8a2c-5b97fb53acee",
           "language": "ugaritic",
           "lexemes": [
@@ -23177,15 +25812,6 @@
                   "text": "at zd (// V:25) + rq[; DULAT cites ]rq gb s.v. gb (I)."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "to boil, become inflamed, yearn for",
@@ -23238,15 +25864,6 @@
                   "text": "at zd (// V:25) + rq[; DULAT cites ]rq gb s.v. gb (I)."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "",
@@ -23713,15 +26330,6 @@
                   "text": "yˤtqn 'they pass' + yrḫ 'a month' (subject of ymġy); // 1.6 II:26."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "to pass",
@@ -23774,15 +26382,6 @@
                   "text": "yˤtqn 'they pass' + yrḫ 'a month' (subject of ymġy); // 1.6 II:26."
                 }
               ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
             }
           ],
           "gloss": "moon",
@@ -24570,7 +27169,7 @@
     {
       "alternatives": [
         {
-          "analysis": "ydˤ[",
+          "analysis": "ydˤ(I)[",
           "comments": [],
           "gloss": "to know",
           "id": "d962728c-9e15-5d5e-af15-c0ad7821bed9",
@@ -24585,7 +27184,7 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!!ydˤ[/",
+          "analysis": "!!ydˤ(I)[/",
           "comments": [
             {
               "content": [
@@ -24680,7 +27279,7 @@
     {
       "alternatives": [
         {
-          "analysis": "ydˤ[t===",
+          "analysis": "ydˤ(I)[t===",
           "comments": [
             {
               "content": [
@@ -24704,7 +27303,7 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "ydˤ[t=",
+          "analysis": "ydˤ(I)[t=",
           "comments": [],
           "gloss": "to know",
           "id": "d1a0be5f-b1db-5726-86d4-f186b56502b8",
@@ -25015,7 +27614,7 @@
               ]
             }
           ],
-          "gloss": "1) stone b) types",
+          "gloss": "stone",
           "id": "bdb77a30-bd43-57e1-9b07-b2d3a1ea815a",
           "language": "ugaritic",
           "lexemes": [
@@ -25099,7 +27698,7 @@
     {
       "alternatives": [
         {
-          "analysis": "ˤrb[",
+          "analysis": "ˤrb(I)[",
           "comments": [
             {
               "content": [
@@ -25110,7 +27709,7 @@
               ]
             }
           ],
-          "gloss": "1) to cause to enter",
+          "gloss": "to cause to enter",
           "id": "81679440-d4c4-5f78-80e7-e2fcadd7bb18",
           "language": "ugaritic",
           "lexemes": [
@@ -25152,17 +27751,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ],
-              "internal": true
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "b8c15061-ce05-5794-aff6-cedb07db0ec8",
           "language": "ugaritic",
@@ -25513,7 +28102,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!ˤrb[",
+          "analysis": "!t!ˤrb(I)[",
           "comments": [
             {
               "content": [
@@ -25524,7 +28113,7 @@
               ]
             }
           ],
-          "gloss": "1) to cause to enter",
+          "gloss": "to cause to enter",
           "id": "0b4d57b2-cd55-56f3-90d7-7e02adb7095c",
           "language": "ugaritic",
           "lexemes": [
@@ -25608,7 +28197,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!!](n]š(ʔ&it/",
+          "analysis": "!!(nš(ʔ&i[/t",
           "comments": [
             {
               "content": [

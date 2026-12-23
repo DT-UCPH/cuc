@@ -2126,7 +2126,7 @@
               "internal": true
             }
           ],
-          "gloss": "2) which",
+          "gloss": "which",
           "id": "d91360b3-3d28-51ff-8c5a-15c0580c9504",
           "language": "ugaritic",
           "lexemes": [
@@ -2558,7 +2558,7 @@
               "internal": true
             }
           ],
-          "gloss": "1) adv b) of time",
+          "gloss": "now",
           "id": "858ad985-64a3-50bc-8270-89ea2f236375",
           "language": "ugaritic",
           "lexemes": [
@@ -2611,7 +2611,7 @@
               "internal": true
             }
           ],
-          "gloss": "1) i b) emph. subj. in VC",
+          "gloss": "I",
           "id": "a6ac86b1-2c69-58fa-b2db-10f128337729",
           "language": "ugaritic",
           "lexemes": [
@@ -3590,7 +3590,7 @@
               "internal": true
             }
           ],
-          "gloss": "1) i b) emph. subj. in VC",
+          "gloss": "I",
           "id": "a281a7e1-3a46-5768-b328-66d742a4ac0e",
           "language": "ugaritic",
           "lexemes": [
@@ -3815,6 +3815,17 @@
                   "text": "Source: Elijahs_Tagging@54c1e89b; legacy 148499."
                 }
               ],
+              "internal": true
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: The earlier review of this letter reads amn “faithful”. No support was found in the literature. Should it be added?"
+                }
+              ],
+              "created": "2026-12-22T13:00:00+00:00",
               "internal": true
             }
           ],
@@ -4373,7 +4384,7 @@
               "internal": true
             }
           ],
-          "gloss": "1) copulative conj.",
+          "gloss": "and",
           "id": "86cd5fa6-eb05-5094-b165-8a56034ac8c0",
           "language": "ugaritic",
           "lexemes": [
@@ -4762,7 +4773,7 @@
               "internal": true
             }
           ],
-          "gloss": "2) pn. this",
+          "gloss": "this",
           "id": "870381f8-3dbe-5f1d-831b-ae9b9b21b10c",
           "language": "ugaritic",
           "lexemes": [
@@ -5605,6 +5616,45 @@
           "parallels": [],
           "pos": "vb G suffc. 3 m. pl.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ˤl(I)+y",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee: 'You have (thus) declared peril against me': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-iii",
+                    "page": "106"
+                  },
+                  "source": "tcs",
+                  "text": "COS III, p. 106"
+                },
+                {
+                  "kind": "text",
+                  "text": ". Elijah Labowe-Stoll also reads the preposition, 'upon me'."
+                }
+              ],
+              "created": "2026-12-22T10:18:17.107953+00:00"
+            }
+          ],
+          "gloss": "against me",
+          "id": "2429bee8-64dc-5d96-bd26-489f782c5645",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04129"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep. + 1 c. sg. suff.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "aeaabb38-d7bb-58ed-91b4-ee3997a5ce17",
@@ -5657,6 +5707,62 @@
           ],
           "gloss": "vicinity",
           "id": "d5c22b53-95ad-5b8d-bc32-1a8965c34444",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04791"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. acc.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ṯh/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee, from the context: 'You have (thus) declared peril against me': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-iii",
+                    "page": "106"
+                  },
+                  "source": "tcs",
+                  "text": "COS III, p. 106"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The meaning of ṯh is not certain: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-iii",
+                    "page": "102"
+                  },
+                  "source": "tcs",
+                  "text": "COS III, p. 102"
+                },
+                {
+                  "kind": "text",
+                  "text": ", n. 111."
+                },
+                {
+                  "kind": "text",
+                  "text": " Elijah Labowe-Stoll suggests 'danger'."
+                }
+              ],
+              "created": "2026-12-22T10:18:17.107953+00:00"
+            }
+          ],
+          "gloss": "peril",
+          "id": "715b8d69-3434-5410-a5c4-298e53422f08",
           "language": "ugaritic",
           "lexemes": [
             {
@@ -5982,6 +6088,29 @@
                 }
               ],
               "internal": true
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee: 'Why has the king imposed this (duty) upon me?': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-iii",
+                    "page": "106"
+                  },
+                  "source": "tcs",
+                  "text": "COS III, p. 106"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T10:18:17.107953+00:00"
             }
           ],
           "gloss": "to me",
@@ -6037,7 +6166,7 @@
               "internal": true
             }
           ],
-          "gloss": "4) declarative and emphatic functor",
+          "gloss": "indeed",
           "id": "139d3f10-4718-55b8-9aff-0eacdb8fdd99",
           "language": "ugaritic",
           "lexemes": [
@@ -6644,6 +6773,110 @@
           "parallels": [],
           "pos": "n. m. sg. abs. acc.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ṯh/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee, from the context: 'should put my wives (and) children in peril before the enemy': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-iii",
+                    "page": "106"
+                  },
+                  "source": "tcs",
+                  "text": "COS III, p. 106"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The meaning of ṯh is not certain: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-iii",
+                    "page": "102"
+                  },
+                  "source": "tcs",
+                  "text": "COS III, p. 102"
+                },
+                {
+                  "kind": "text",
+                  "text": ", n. 111."
+                }
+              ],
+              "created": "2026-12-22T10:18:17.107953+00:00"
+            }
+          ],
+          "gloss": "peril",
+          "id": "b7540073-865d-5e66-b281-0a2ec50874a1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04791"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. acc.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ṯh/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The writer asks whether to give wives and children to the enemy as tribute: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "hawley",
+                    "page": "748"
+                  },
+                  "source": "hawley",
+                  "text": "Hawley 2003, p. 748"
+                },
+                {
+                  "kind": "text",
+                  "text": ". Sivan takes ṯh as ṯy 'gift' with a suffix, 'her gift': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "43"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 43"
+                },
+                {
+                  "kind": "text",
+                  "text": ". Dietrich and Loretz, UF 26 (1994), p. 68, leave the question open."
+                }
+              ],
+              "created": "2026-12-22T10:50:37.445483+00:00"
+            }
+          ],
+          "gloss": "tribute",
+          "id": "c96da5b8-70e7-5c60-b34a-5b67fbc408c9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05586"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. acc.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "220b7c76-4293-5ecb-8608-d3b1305d94af",
@@ -6899,7 +7132,7 @@
               "internal": true
             }
           ],
-          "gloss": "1) if (conj.)",
+          "gloss": "if",
           "id": "b1f226fe-ea98-5041-ad6a-643f1465ac33",
           "language": "ugaritic",
           "lexemes": [
@@ -7893,7 +8126,7 @@
               "internal": true
             }
           ],
-          "gloss": "1) adj. this",
+          "gloss": "this",
           "id": "ab1042d4-0b1f-5d2e-a922-10acd03f643d",
           "language": "ugaritic",
           "lexemes": [
@@ -8306,6 +8539,58 @@
           ],
           "gloss": "vicinity",
           "id": "7ffd3557-b193-5b6a-bc03-6c2bedf6f8c7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04791"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. acc.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ṯh/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee, from the context: 'the situation they encounter will be a perilous one': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-iii",
+                    "page": "106"
+                  },
+                  "source": "tcs",
+                  "text": "COS III, p. 106"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The meaning of ṯh is not certain: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-iii",
+                    "page": "102"
+                  },
+                  "source": "tcs",
+                  "text": "COS III, p. 102"
+                },
+                {
+                  "kind": "text",
+                  "text": ", n. 111."
+                }
+              ],
+              "created": "2026-12-22T10:18:17.107953+00:00"
+            }
+          ],
+          "gloss": "peril",
+          "id": "864a63bc-23ad-5119-b391-3096fc5d5d68",
           "language": "ugaritic",
           "lexemes": [
             {

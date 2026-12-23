@@ -57,7 +57,7 @@
         {
           "analysis": "mlk(t/t",
           "comments": [],
-          "gloss": "1) queen a) in gen",
+          "gloss": "queen",
           "id": "be8249c7-b421-5027-9569-941899451f9d",
           "language": "ugaritic",
           "lexemes": [
@@ -110,7 +110,7 @@
               ]
             }
           ],
-          "gloss": "1) mother a) of men and gods",
+          "gloss": "mother",
           "id": "3052fdcb-c7b6-5e6f-a96e-22bcc92a540b",
           "language": "ugaritic",
           "lexemes": [
@@ -268,7 +268,7 @@
               ]
             }
           ],
-          "gloss": "1) king a) human sovereign in gen",
+          "gloss": "king",
           "id": "e739f7dc-fcd1-57f5-93c4-f11edb001287",
           "language": "ugaritic",
           "lexemes": [
@@ -320,7 +320,7 @@
               ]
             }
           ],
-          "gloss": "1) son a) of men and gods",
+          "gloss": "son",
           "id": "e9226da7-f9ab-5eae-bc05-69fdff40b2f1",
           "language": "ugaritic",
           "lexemes": [
@@ -467,7 +467,7 @@
               ]
             }
           ],
-          "gloss": "1) mother a) of men and gods",
+          "gloss": "mother",
           "id": "2cf6fabf-0e29-57cd-9f2f-af887e937157",
           "language": "ugaritic",
           "lexemes": [
@@ -954,7 +954,7 @@
               "internal": true
             }
           ],
-          "gloss": "2) relationship of accompaniment",
+          "gloss": "with",
           "id": "a4166e3f-a9d8-5701-bb1c-268804b445e8",
           "language": "ugaritic",
           "lexemes": [
@@ -1195,7 +1195,7 @@
               ]
             }
           ],
-          "gloss": "2) relationship of accompaniment",
+          "gloss": "with",
           "id": "9761b3c2-52d7-5afa-a245-b685607cc396",
           "language": "ugaritic",
           "lexemes": [
@@ -1771,7 +1771,7 @@
     {
       "alternatives": [
         {
-          "analysis": "(ʔ&iṯ(y[t",
+          "analysis": "iṯ[t",
           "comments": [
             {
               "content": [
@@ -1789,23 +1789,154 @@
                 }
               ],
               "internal": true
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A form of ỉṯ, 'I am with the queen': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "709",
+                    "label": "ỉṯ (I)",
+                    "locator": "3rd ed. · p.120–p.121"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, ỉṯ (I), p.120–p.121"
+                },
+                {
+                  "kind": "text",
+                  "text": ". Tania Notarius reads it so. Pardee doubts that ỉṯ can have a person: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-iii",
+                    "page": "92"
+                  },
+                  "source": "tcs",
+                  "text": "COS III, p. 92"
+                },
+                {
+                  "kind": "text",
+                  "text": ", n. 28."
+                }
+              ],
+              "created": "2026-12-22T10:18:17.107953+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "So also "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "hawley",
+                    "page": "729"
+                  },
+                  "source": "hawley",
+                  "text": "Hawley 2003, p. 729"
+                },
+                {
+                  "kind": "text",
+                  "text": ", and Dietrich and Loretz, UF 26 (1994), pp. 69–71, who withdraw the reading 'gift'. The word before is then a place name, Ṯyndr: 'In Ṯyndr I am with the queen'."
+                }
+              ],
+              "created": "2026-12-22T10:50:37.445483+00:00"
             }
           ],
-          "gloss": "to be",
+          "gloss": "I am",
           "id": "8d4ac7d2-40cb-5021-87cf-c9631fe7ad5d",
           "language": "ugaritic",
           "lexemes": [
             {
-              "references": {
-                "dulat": {
-                  "label": "ˀṯy"
-                }
-              },
-              "unresolved": "not-found"
+              "id": "ULR-01720"
             }
           ],
           "parallels": [],
           "pos": "vb G suffc. 1 c. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "iṯt/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee: 'From the tribute they have vowed a gift to the queen': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-iii",
+                    "page": "92"
+                  },
+                  "source": "tcs",
+                  "text": "COS III, p. 92"
+                },
+                {
+                  "kind": "text",
+                  "text": ". DULAT records this reading as a different opinion: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "key": "709",
+                    "label": "ỉṯ (I)",
+                    "locator": "3rd ed. · p.120–p.121"
+                  },
+                  "source": "dulat",
+                  "text": "DULAT, ỉṯ (I), p.120–p.121"
+                },
+                {
+                  "kind": "text",
+                  "text": ". It goes with the division ṯy ndr of the word before."
+                }
+              ],
+              "created": "2026-12-22T10:18:17.107953+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Also "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "235"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 235"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-22T10:50:37.445483+00:00"
+            }
+          ],
+          "gloss": "gift",
+          "id": "c318a228-0240-5645-9dd6-a75924960f03",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. sg. abs. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1848,7 +1979,7 @@
               ]
             }
           ],
-          "gloss": "2) relationship of accompaniment",
+          "gloss": "with",
           "id": "6a15c8b2-c869-5587-b4cb-16e82b2cd6a8",
           "language": "ugaritic",
           "lexemes": [
@@ -1900,7 +2031,7 @@
               ]
             }
           ],
-          "gloss": "1) queen a) in gen",
+          "gloss": "queen",
           "id": "f541a8ec-5cfa-52d0-bc18-69ce0808243b",
           "language": "ugaritic",
           "lexemes": [
@@ -2206,7 +2337,7 @@
               ]
             }
           ],
-          "gloss": "1) face",
+          "gloss": "face",
           "id": "6909ce6f-7c49-5e0d-863f-747448709a0c",
           "language": "ugaritic",
           "lexemes": [
@@ -2259,7 +2390,7 @@
               ]
             }
           ],
-          "gloss": "1) king a) human sovereign in gen",
+          "gloss": "king",
           "id": "78e85652-22b5-58ed-b78e-e91208fc7b8b",
           "language": "ugaritic",
           "lexemes": [

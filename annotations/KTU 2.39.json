@@ -1152,6 +1152,17 @@
                 }
               ],
               "internal": true
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: The earlier review of this letter reads ʿbdm as a plural here and in line 12. No support was found in the literature. Should it be added?"
+                }
+              ],
+              "created": "2026-12-22T13:00:00+00:00",
+              "internal": true
             }
           ],
           "gloss": "servant",
@@ -1607,6 +1618,45 @@
           "parallels": [],
           "pos": "n. m. sg. abs. nom.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ḏrˤ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee: 'My father never lacked g[rain]': "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-iii",
+                    "page": "95"
+                  },
+                  "source": "tcs",
+                  "text": "COS III, p. 95"
+                },
+                {
+                  "kind": "text",
+                  "text": ". Elijah Labowe-Stoll reads 'grain'."
+                }
+              ],
+              "created": "2026-12-22T10:18:17.107953+00:00"
+            }
+          ],
+          "gloss": "seed, grain",
+          "id": "61f0e58e-297f-56b4-93a2-92a558b19940",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01202"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "de1308a2-958d-52c0-a159-b04905c3fc80",
@@ -1704,6 +1754,45 @@
           ],
           "gloss": "my lord",
           "id": "19d9613d-58e0-5799-b4e6-920ade8d9994",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00665"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen. + 1 c. sg. suff.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "adn(I)/+y",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee, who holds that ảdn in prose normally means the father of the family: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-iii",
+                    "page": "95"
+                  },
+                  "source": "tcs",
+                  "text": "COS III, p. 95"
+                },
+                {
+                  "kind": "text",
+                  "text": ", n. 52. It goes with ḏrʿ 'grain'."
+                }
+              ],
+              "created": "2026-12-22T10:18:17.107953+00:00"
+            }
+          ],
+          "gloss": "my father",
+          "id": "5f62878f-0d01-5c13-9138-4a1e105c72cd",
           "language": "ugaritic",
           "lexemes": [
             {
@@ -4310,6 +4399,17 @@
                 }
               ],
               "internal": true
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: The earlier review of this letter reads the D stem. No support was found in the literature. Should it be added?"
+                }
+              ],
+              "created": "2026-12-22T13:00:00+00:00",
+              "internal": true
             }
           ],
           "gloss": "be ruined",
@@ -4424,6 +4524,17 @@
                   "text": "Source note: DULAT: NOT FOUND; Source: Elijahs_Tagging@54c1e89b; legacy 157997."
                 }
               ],
+              "internal": true
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: The earlier review of this letter reads akl “grain”, not alk. No support was found in the literature. Should it be added?"
+                }
+              ],
+              "created": "2026-12-22T13:00:00+00:00",
               "internal": true
             }
           ],
@@ -4852,16 +4963,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "f2f5503c-44e5-5d46-8c5e-38f408721bde",
           "language": "ugaritic",
@@ -5071,16 +5173,7 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Migrated from legacy reviewed tokenization."
-                }
-              ]
-            }
-          ],
+          "comments": [],
           "gloss": "",
           "id": "2c5de0e1-f756-5ef4-a274-ba3089f47188",
           "language": "ugaritic",
