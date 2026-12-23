@@ -46,6 +46,13 @@ class LinterBaalVerbalSlashTest(unittest.TestCase):
             msgs,
         )
 
+    def test_does_not_flag_a_finite_prefix_form(self) -> None:
+        msgs = self._lint_messages("1\tybˤl\t!y!bˤl[\t/b-ʕ-l/\tvb G prefc. juss. 3 m. sg.\tto make\t\n")
+        self.assertNotIn(
+            "For /b-ʕ-l/ verbal readings, use canonical analysis with `[/` (e.g., bˤl[/)",
+            msgs,
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
