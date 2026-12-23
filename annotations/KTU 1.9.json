@@ -1,0 +1,3099 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A label on the edge, probably “belonging to” and the name of the pupil who wrote the tablet: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "153"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 153"
+                },
+                {
+                  "kind": "text",
+                  "text": ", note 1."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "belonging to",
+          "id": "a60c57ed-8c7f-42f5-9b90-fd131e3ca784",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. m. sg. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "325a9ab1-ad62-567d-8e4e-0080c429f705",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 1",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "[d ]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 1.9 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " [ṯ]bil\nk[              "
+      },
+      "words": [
+        {
+          "signSpan": "[d ] ",
+          "surface": "d",
+          "tokenId": 196569
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯbil(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The first letter is lost. DULAT and "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "153"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 153"
+                },
+                {
+                  "kind": "text",
+                  "text": " have another name here, ʿAbdiʾilu."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "Ṯbil",
+          "id": "e7b03309-f420-41d7-baa7-a281f4b48ef6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04758"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "ed42c647-c186-581e-b50a-a8163807c4cc",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 1",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "[ṯ]bil",
+        "prefix": "[d ] ",
+        "start": {
+          "line": "KTU 1.9 1",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "\nk[                     "
+      },
+      "words": [
+        {
+          "signSpan": "[ṯ]bil",
+          "surface": "ṯbil",
+          "tokenId": 196570
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bˤl(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The rest of the line is lost."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "Baʿlu/Baal",
+          "id": "e8641462-7a8b-4fcb-9d8b-bf380cb749df",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-br780e"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "3ccf4b46-e7ee-53f2-b853-ea601ba3aad8",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 6",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "[b]ʿl ",
+        "prefix": "                      ]\n",
+        "start": {
+          "line": "KTU 1.9 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "x[                      "
+      },
+      "words": [
+        {
+          "signSpan": "[b]ʿl  ",
+          "surface": "bˤl",
+          "tokenId": 196575
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "rˤ/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Plural, with a question mark in DULAT."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "companion",
+          "id": "1e4ceff5-59e2-4ca4-b342-ce254cd559ea",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03034"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "f3b29ec5-e4f7-51bf-a8c8-a2c0684ad9b5",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 7",
+          "occurrence": 1,
+          "offset": 38
+        },
+        "exact": "rʿm[                                 ]",
+        "prefix": "                      ]\n",
+        "start": {
+          "line": "KTU 1.9 7",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nmn[                    "
+      },
+      "words": [
+        {
+          "signSpan": "rʿm[                                 ]                                 ",
+          "surface": "rˤm",
+          "tokenId": 196577
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Unexplained: DULAT has only the entry hyrm with a question mark."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "9815bca6-7ad1-4300-8812-02ef68d97156",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "5142807c-3887-5cfe-b0d7-df677073409f",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 9",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "hyrm ",
+        "prefix": "                      ]\n",
+        "start": {
+          "line": "KTU 1.9 9",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "h[                      "
+      },
+      "words": [
+        {
+          "signSpan": "hyrm ",
+          "surface": "hyrm",
+          "tokenId": 196579
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!rmm[:l",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“He erected a palace”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "578"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 578"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "650"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 650"
+                },
+                {
+                  "kind": "text",
+                  "text": ". “He raised him up”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "153"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 153"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "to erect, raise",
+          "id": "d555c26d-ae91-4277-96e1-21314ee050cb",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00289"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb L prefc. pret./long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "6bf6f321-e33a-579c-aaa1-cfe27e26c0bf",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 10",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "yrmm ",
+        "prefix": "                      ]\n",
+        "start": {
+          "line": "KTU 1.9 10",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "h[kl] [                 "
+      },
+      "words": [
+        {
+          "signSpan": "yrmm ",
+          "surface": "yrmm",
+          "tokenId": 196581
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "hkl/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Only h is preserved. “A palace”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "578"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 578"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "palace",
+          "id": "e408b931-a750-4026-9d80-b2dafd6d46dc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01449"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs./cstr. acc.",
+          "reading": "h[kl]",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "1b9e48e1-73e0-5b5b-9e34-d1ea581e599a",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 10",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "h[kl]",
+        "prefix": "                 ]\nyrmm ",
+        "start": {
+          "line": "KTU 1.9 10",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": " [                      "
+      },
+      "words": [
+        {
+          "signSpan": "h[kl]",
+          "surface": "hkl",
+          "tokenId": 196582
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mlk(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The king of the hill”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "153"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 153"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "king",
+          "id": "df7c8469-9496-4e9e-9dd7-026780403eb6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05771"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "1e63e3b3-9af4-5a9a-9b5f-9eafa1b0317e",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 11",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "mlk . ",
+        "prefix": "                      ]\n",
+        "start": {
+          "line": "KTU 1.9 11",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "gbʿ hd[                 "
+      },
+      "words": [
+        {
+          "signSpan": "mlk . ",
+          "surface": "mlk",
+          "tokenId": 196584
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "gbˤ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“His hill which …”, with the following letters divided as gbˤh d: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "153"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 153"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "hill",
+          "id": "bbeb8451-2ff8-40d9-b55d-4a19b97536d1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01316"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "64eedb1b-e107-5db9-82cb-e9c0411df5b3",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 11",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "gbʿ ",
+        "prefix": "                ]\nmlk . ",
+        "start": {
+          "line": "KTU 1.9 11",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "hd[                     "
+      },
+      "words": [
+        {
+          "signSpan": "gbʿ ",
+          "surface": "gbˤ",
+          "tokenId": 196585
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "hd/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "So the edition and DULAT, under gbʕ, “Haddu, the king of the hill”. The letters stand at the break."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "Haddu/Hadad",
+          "id": "e6a4b229-c6b7-4fbc-81f2-6b2e28757a80",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01444"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "713f1e77-48a6-526d-93b7-aa5163e3e50c",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 11",
+          "occurrence": 1,
+          "offset": 35
+        },
+        "exact": "hd[                     ]",
+        "prefix": "            ]\nmlk . gbʿ ",
+        "start": {
+          "line": "KTU 1.9 11",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "\nibr klhm . dlh ẓ[      "
+      },
+      "words": [
+        {
+          "signSpan": "hd[                     ]                     ",
+          "surface": "hd",
+          "tokenId": 196586
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ibr(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The bull of all of them”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "153"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 153"
+                },
+                {
+                  "kind": "text",
+                  "text": ". DULAT lists the word at this line under another entry, “wing”."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "bull",
+          "id": "a2be8986-370b-47c6-b288-994d864c7c0d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01519"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "2b5d044c-6cff-5cb3-9aa1-df801f887352",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 12",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "ibr ",
+        "prefix": "[                     ]\n",
+        "start": {
+          "line": "KTU 1.9 12",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "klhm . dlh ẓ[           "
+      },
+      "words": [
+        {
+          "signSpan": "ibr ",
+          "surface": "ibr",
+          "tokenId": 196587
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "kl/+hm",
+          "comments": [],
+          "gloss": "all (of them)",
+          "id": "50d4800b-39f9-4ce6-9497-179b191feb97",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01794"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen. + 3 m. pl. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "ed7a11a2-b2bf-5211-8e2b-98146b4dc916",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 12",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "klhm . ",
+        "prefix": "                  ]\nibr ",
+        "start": {
+          "line": "KTU 1.9 12",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "dlh ẓ[                ]\n"
+      },
+      "words": [
+        {
+          "signSpan": "klhm . ",
+          "surface": "klhm",
+          "tokenId": 196588
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The relative word and the preposition with a suffix: DULAT. The end of the sentence is lost."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "id": "b14b09f0-3c58-48dd-ab1a-fb416bfbb9d3",
+          "language": "ugaritic",
+          "parallels": [],
+          "parts": [
+            {
+              "analysis": "d",
+              "gloss": "who, that",
+              "lexemes": [
+                {
+                  "id": "ULR-01200"
+                }
+              ],
+              "pos": "rel. pn. m. sg. nom."
+            },
+            {
+              "analysis": "l(I)+h",
+              "gloss": "to",
+              "lexemes": [
+                {
+                  "id": "ULR-01983"
+                }
+              ],
+              "pos": "prep. + 3 m. sg. suff."
+            }
+          ],
+          "reading": "d lh",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "22a95e38-d58c-5842-a203-8dee862a5603",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 12",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "dlh ",
+        "prefix": "           ]\nibr klhm . ",
+        "start": {
+          "line": "KTU 1.9 12",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "ẓ[                ]\nl yt"
+      },
+      "words": [
+        {
+          "signSpan": "dlh ",
+          "surface": "dlh",
+          "tokenId": 196589
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(III)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Let him indeed be given to them”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "153"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 153"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "truly",
+          "id": "67338a35-24a9-4ff9-93cb-fd677974b8be",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01985"
+            }
+          ],
+          "parallels": [],
+          "pos": "emph.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "l(II)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The other possibility in "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "153"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 153"
+                },
+                {
+                  "kind": "text",
+                  "text": ", note 2."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "not",
+          "id": "2661528d-cb8f-45ac-84dc-71e6517ebd3d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01984"
+            }
+          ],
+          "parallels": [],
+          "pos": "neg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "14c180d6-ce84-5acf-8bfa-80f36785d09a",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 13",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "l ",
+        "prefix": "dlh ẓ[                ]\n",
+        "start": {
+          "line": "KTU 1.9 13",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ytn lhm . tḥt . bʿl[    "
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 196591
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!(ytn[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A prefix form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "635"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 635"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The context is broken, so the kind of prefix form cannot be told."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "to give",
+          "id": "0e91a624-5095-41bd-bff4-74c0c1537b88",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00349"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. pret./juss./long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y!(ytn[:pass",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Let him be given”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "153"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 153"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "to be given",
+          "id": "7f0fd446-8f8e-4693-99b0-2c0ddfe2bdc1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00349"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Gpass prefc. pret./juss./long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "0d36db52-4fdb-5a60-9d46-5e89f3243fe7",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 13",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ytn ",
+        "prefix": "h ẓ[                ]\nl ",
+        "start": {
+          "line": "KTU 1.9 13",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "lhm . tḥt . bʿl[        "
+      },
+      "words": [
+        {
+          "signSpan": "ytn ",
+          "surface": "ytn",
+          "tokenId": 196592
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)+hm",
+          "comments": [],
+          "gloss": "to them",
+          "id": "58c4294c-944e-4277-8901-27ef042de4f3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep. + 3 m. pl. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "892e42be-823f-5057-93c5-2da8af9f3720",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 13",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "lhm . ",
+        "prefix": "                ]\nl ytn ",
+        "start": {
+          "line": "KTU 1.9 13",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "tḥt . bʿl[           ]\nh"
+      },
+      "words": [
+        {
+          "signSpan": "lhm . ",
+          "surface": "lhm",
+          "tokenId": 196593
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "tḥt(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Instead of Baal”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "153"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 153"
+                },
+                {
+                  "kind": "text",
+                  "text": ". DULAT has it with “among”, and notes the proposal “before”."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "instead of",
+          "id": "0fef4a04-3ac2-4006-93cf-c032695aebaa",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03373"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "4e9d0d56-e1a5-570c-a3f1-8ca70312521d",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 13",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "tḥt . ",
+        "prefix": "          ]\nl ytn lhm . ",
+        "start": {
+          "line": "KTU 1.9 13",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "bʿl[           ]\nh . u q"
+      },
+      "words": [
+        {
+          "signSpan": "tḥt . ",
+          "surface": "tḥt",
+          "tokenId": 196594
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bˤl(II)/",
+          "comments": [],
+          "gloss": "Baʿlu/Baal",
+          "id": "fcc72f08-d996-4312-a2ce-4c143a9998b0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-br780e"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "ec957082-4e26-54e6-844e-00cd189bb6ef",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 13",
+          "occurrence": 1,
+          "offset": 34
+        },
+        "exact": "bʿl[           ]",
+        "prefix": "    ]\nl ytn lhm . tḥt . ",
+        "start": {
+          "line": "KTU 1.9 13",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "suffix": "\nh . u qšt pn hdd . b yx"
+      },
+      "words": [
+        {
+          "signSpan": "bʿl[           ]           ",
+          "surface": "bˤl",
+          "tokenId": 196595
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "u",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Or is that …?”: DULAT; “or”, "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "153"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 153"
+                },
+                {
+                  "kind": "text",
+                  "text": ". "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "793"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 793"
+                },
+                {
+                  "kind": "text",
+                  "text": " counts it among the uncertain cases."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "or",
+          "id": "609544f0-3adb-4e21-abd8-fb6a73290868",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03383",
+              "sense": "ULR-03383-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "bb34b63f-85ec-5795-8b13-a43edf0ab040",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 14",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "u ",
+        "prefix": " . bʿl[           ]\nh . ",
+        "start": {
+          "line": "KTU 1.9 14",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "qšt pn hdd . b yx [     "
+      },
+      "words": [
+        {
+          "signSpan": "u ",
+          "surface": "u",
+          "tokenId": 196597
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "qš(t/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“A bow before Hadd”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "153"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 153"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "bow",
+          "id": "4ba544d5-b49f-4d0a-b428-79089b6f907f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02935"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "e8ac6544-4df2-5a74-a326-e9c521500100",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 14",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "qšt ",
+        "prefix": " bʿl[           ]\nh . u ",
+        "start": {
+          "line": "KTU 1.9 14",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "pn hdd . b yx [      ]\nʿ"
+      },
+      "words": [
+        {
+          "signSpan": "qšt ",
+          "surface": "qšt",
+          "tokenId": 196598
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "pn(m/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Before Hadd”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "153"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 153"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "in front of, before",
+          "id": "379f96f7-4641-47a7-ba41-98f4b0b56987",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02726",
+              "sense": "ULR-02726-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. tant. cstr. acc.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "pn(m/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The face of Haddu”: DULAT."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "face",
+          "id": "33501a85-f7c9-4d9c-9ac2-9dac4c6eca06",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02726",
+              "sense": "ULR-02726-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. tant. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "11eade71-d23d-582f-9e19-b882ef7cda4b",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 14",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "pn ",
+        "prefix": "[           ]\nh . u qšt ",
+        "start": {
+          "line": "KTU 1.9 14",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "hdd . b yx [      ]\nʿm ."
+      },
+      "words": [
+        {
+          "signSpan": "pn ",
+          "surface": "pn",
+          "tokenId": 196599
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "hdd/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Written with two d; elsewhere the name is hd."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "Haddu/Hadad",
+          "id": "5d59addb-c4c5-4ec7-8c96-bd663c0c2d6b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01444"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "9845400c-67d6-5754-b169-0194fd0e3e55",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 14",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "hdd . ",
+        "prefix": "         ]\nh . u qšt pn ",
+        "start": {
+          "line": "KTU 1.9 14",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "b yx [      ]\nʿm . b ym "
+      },
+      "words": [
+        {
+          "signSpan": "hdd . ",
+          "surface": "hdd",
+          "tokenId": 196600
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comments": [],
+          "gloss": "in",
+          "id": "1c53b025-18f6-4395-be70-2d6afdf5acca",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "9598c933-b632-523e-a12f-418b740f454f",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 14",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "exact": "b ",
+        "prefix": "   ]\nh . u qšt pn hdd . ",
+        "start": {
+          "line": "KTU 1.9 14",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "suffix": "yx [      ]\nʿm . b ym bʿ"
+      },
+      "words": [
+        {
+          "signSpan": "b ",
+          "surface": "b",
+          "tokenId": 196601
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Hardly the preposition “to”, because another preposition follows; perhaps the end of a word: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "153"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 153"
+                },
+                {
+                  "kind": "text",
+                  "text": ", note 3."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "bafb13a1-5607-40bd-8c11-451666d4a902",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "1a183574-8d1d-5471-abeb-3e04bc01a611",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 15",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "ʿm . ",
+        "prefix": " pn hdd . b yx [      ]\n",
+        "start": {
+          "line": "KTU 1.9 15",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "b ym bʿl ysy ym[        "
+      },
+      "words": [
+        {
+          "signSpan": "ʿm . ",
+          "surface": "ˤm",
+          "tokenId": 196604
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comments": [],
+          "gloss": "against, on",
+          "id": "09ee935c-f11d-43df-b705-4b2027f55632",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "77a4b67b-acb0-5448-b1d3-07b44c50f8cd",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 15",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "b ",
+        "prefix": "dd . b yx [      ]\nʿm . ",
+        "start": {
+          "line": "KTU 1.9 15",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "ym bʿl ysy ym[        ]\n"
+      },
+      "words": [
+        {
+          "signSpan": "b ",
+          "surface": "b",
+          "tokenId": 196605
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ym(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Against Yam”: DULAT, which compares KTU 1.2 IV 4; also possible for "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "153"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 153"
+                },
+                {
+                  "kind": "text",
+                  "text": ", note 4."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "Yammu/Yam",
+          "id": "3464fd61-5c43-4068-af8a-c2f91ab97e64",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-kfdzhj"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ym(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“On the day”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "153"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 153"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "day",
+          "id": "ecc0ee39-8e5f-4e58-b8c5-96950a734c8c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03590"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs./cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "c0f21d4d-9345-5382-af78-0c9f08f3897f",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 15",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "ym ",
+        "prefix": " . b yx [      ]\nʿm . b ",
+        "start": {
+          "line": "KTU 1.9 15",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "bʿl ysy ym[        ]\nrmm"
+      },
+      "words": [
+        {
+          "signSpan": "ym ",
+          "surface": "ym",
+          "tokenId": 196606
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bˤl(II)/",
+          "comments": [],
+          "gloss": "Baʿlu/Baal",
+          "id": "d5e31450-82c8-4347-a3ae-aeef11b25b52",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-br780e"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "fc2297da-a34f-5ed6-960d-1eb05afbf0aa",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 15",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "bʿl ",
+        "prefix": "b yx [      ]\nʿm . b ym ",
+        "start": {
+          "line": "KTU 1.9 15",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "ysy ym[        ]\nrmm . ḫ"
+      },
+      "words": [
+        {
+          "signSpan": "bʿl ",
+          "surface": "bˤl",
+          "tokenId": 196607
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!(ns(y(I)[&y",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“To try (to attack)”: DULAT. “Puts to the test”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "153"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 153"
+                },
+                {
+                  "kind": "text",
+                  "text": ", note 5. The written -y points to the long form."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "to try, test",
+          "id": "a36e19e9-896a-4ba1-a74a-6a0a7f5eef04",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00212"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "e6848328-4c45-56cb-9d00-a8347e795210",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 15",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "ysy ",
+        "prefix": " [      ]\nʿm . b ym bʿl ",
+        "start": {
+          "line": "KTU 1.9 15",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "ym[        ]\nrmm . ḫnpm "
+      },
+      "words": [
+        {
+          "signSpan": "ysy ",
+          "surface": "ysy",
+          "tokenId": 196608
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The beginning of a verb, or the divine name Yam: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "154"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 154"
+                },
+                {
+                  "kind": "text",
+                  "text": ", note 6."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "5de7a69f-3a9f-4286-9b0d-54dc6f674b7e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "cb1bc1c0-06a2-5f8f-9b7f-6e1c80bd82c6",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 15",
+          "occurrence": 1,
+          "offset": 30
+        },
+        "exact": "ym[        ]",
+        "prefix": "    ]\nʿm . b ym bʿl ysy ",
+        "start": {
+          "line": "KTU 1.9 15",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "suffix": "\nrmm . ḫnpm mḫlx[       "
+      },
+      "words": [
+        {
+          "signSpan": "ym[        ]        ",
+          "surface": "ym",
+          "tokenId": 196609
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "rm(I)/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT has the line under this adjective."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "high, lofty",
+          "id": "2668ccb4-2b45-467e-8b71-d89d700c94a1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02994"
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "rmm[:w:l",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The wicked ones arose”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "154"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 154"
+                },
+                {
+                  "kind": "text",
+                  "text": ". A form of the L stem is one of the possibilities for "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "581"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 581"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "to rise, to raise",
+          "id": "a6b1a1d6-0da5-450c-9a0a-dfcc9029e683",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00289"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb L suffc. 3 m. pl.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "b581f416-fa2f-5ae9-973c-3ff110310f97",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 16",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "rmm . ",
+        "prefix": "ym bʿl ysy ym[        ]\n",
+        "start": {
+          "line": "KTU 1.9 16",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ḫnpm mḫlx[             ]"
+      },
+      "words": [
+        {
+          "signSpan": "rmm . ",
+          "surface": "rmm",
+          "tokenId": 196610
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḫnp/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The wicked ones”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "154"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 154"
+                },
+                {
+                  "kind": "text",
+                  "text": ". DULAT has the noun “impiety”."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "impiety",
+          "id": "196a140d-5998-46dc-a8c0-695b5a371cc2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04546"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "2cbb2343-9a57-53d3-854a-881797242d56",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 16",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "ḫnpm ",
+        "prefix": " ysy ym[        ]\nrmm . ",
+        "start": {
+          "line": "KTU 1.9 16",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "mḫlx[             ]\nmlk "
+      },
+      "words": [
+        {
+          "signSpan": "ḫnpm ",
+          "surface": "ḫnpm",
+          "tokenId": 196611
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mlk(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Nahar, the king”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "154"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 154"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "king",
+          "id": "9de07601-abc3-41b7-8c66-196b2487aea0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05771"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "mlk[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Nahar rules”: possible for "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "154"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 154"
+                },
+                {
+                  "kind": "text",
+                  "text": ", note 8."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "to reign, rule",
+          "id": "d3cfe252-2320-4e18-aa2f-bec49a3add0a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00161"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "8417ea89-cbb9-5d85-b1e2-c7788a8a6380",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 17",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "mlk . ",
+        "prefix": "npm mḫlx[             ]\n",
+        "start": {
+          "line": "KTU 1.9 17",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "nhr ibrx[               "
+      },
+      "words": [
+        {
+          "signSpan": "mlk . ",
+          "surface": "mlk",
+          "tokenId": 196613
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nhr/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "154"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 154"
+                },
+                {
+                  "kind": "text",
+                  "text": ". DULAT has “river” at this line."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "Naharu/Nahar",
+          "id": "996c6153-367f-4538-86c0-fa8da785f902",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-71zf10"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "ab799430-016c-53da-a744-c555e4b02f5e",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 17",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "nhr ",
+        "prefix": "lx[             ]\nmlk . ",
+        "start": {
+          "line": "KTU 1.9 17",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "ibrx[                  ]"
+      },
+      "words": [
+        {
+          "signSpan": "nhr ",
+          "surface": "nhr",
+          "tokenId": 196614
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Read as ibr, “horse”, in DULAT. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "154"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 154"
+                },
+                {
+                  "kind": "text",
+                  "text": ", note 9, doubts the first letter."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "7f5cddfa-84d6-417a-b457-e2dcee52d99b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "6e22dd6b-7ba0-54f6-b4ec-39530ce9a903",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 17",
+          "occurrence": 1,
+          "offset": 34
+        },
+        "exact": "ibrx[                  ]",
+        "prefix": "            ]\nmlk . nhr ",
+        "start": {
+          "line": "KTU 1.9 17",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "\nzbl bʿl . ġlm . [      "
+      },
+      "words": [
+        {
+          "signSpan": "ibrx[                  ]                  ",
+          "surface": "ibrx",
+          "tokenId": 196615
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "zbl(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Prince Baal”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "154"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 154"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "prince",
+          "id": "8562a617-3759-443f-b993-3b28ecb8874c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03749"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "953ae3d2-4ebf-505b-af70-2f3bd660c241",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 18",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "zbl ",
+        "prefix": "brx[                  ]\n",
+        "start": {
+          "line": "KTU 1.9 18",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "bʿl . ġlm . [           "
+      },
+      "words": [
+        {
+          "signSpan": "zbl ",
+          "surface": "zbl",
+          "tokenId": 196616
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bˤl(II)/",
+          "comments": [],
+          "gloss": "Baʿlu/Baal",
+          "id": "2765f5ba-4949-4dd9-9a1c-73f8bfa83c6c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-br780e"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "422db8c3-b5ae-58bb-8104-f27428a0bb50",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 18",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "bʿl . ",
+        "prefix": "                  ]\nzbl ",
+        "start": {
+          "line": "KTU 1.9 18",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "ġlm . [                 "
+      },
+      "words": [
+        {
+          "signSpan": "bʿl . ",
+          "surface": "bˤl",
+          "tokenId": 196617
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ġlm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The next words are lost, so the link with the god’s name is uncertain; “an heir”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "154"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 154"
+                },
+                {
+                  "kind": "text",
+                  "text": ", note 10."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "boy, youth",
+          "id": "8e38e464-27c7-432b-9004-d169d1d0e298",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03790",
+              "sense": "ULR-03790-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "aa4565e3-6e06-53dd-9437-8d1cfa276a97",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 18",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "ġlm . ",
+        "prefix": "            ]\nzbl bʿl . ",
+        "start": {
+          "line": "KTU 1.9 18",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "[                 ]\nṣġr "
+      },
+      "words": [
+        {
+          "signSpan": "ġlm . ",
+          "surface": "ġlm",
+          "tokenId": 196618
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṣġr(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The youngster, Haddu”: DULAT."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "small, young",
+          "id": "75842f99-eb8e-4195-88e5-85db6d8205e5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04719"
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ṣġr(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“A youngster of Hadd”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "154"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 154"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "small, young",
+          "id": "ecd71d75-ce06-4b40-bd28-2eeaa73e9097",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04719"
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "c66c9821-45c7-5158-bd58-80b1b51b65a5",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 19",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "ṣġr ",
+        "prefix": "m . [                 ]\n",
+        "start": {
+          "line": "KTU 1.9 19",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "hd w bʿl[               "
+      },
+      "words": [
+        {
+          "signSpan": "ṣġr ",
+          "surface": "ṣġr",
+          "tokenId": 196620
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "hd/",
+          "comments": [],
+          "gloss": "Haddu/Hadad",
+          "id": "83bc8ac2-9627-400e-83eb-c4f4fae759e1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01444"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "hd/",
+          "comments": [],
+          "gloss": "Haddu/Hadad",
+          "id": "ceb7eaa1-d00e-4306-8661-100caad866f1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01444"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "9a2962e8-ea8b-5f0d-bd5e-427471e1054e",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 19",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "hd ",
+        "prefix": "[                 ]\nṣġr ",
+        "start": {
+          "line": "KTU 1.9 19",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "w bʿl[                  "
+      },
+      "words": [
+        {
+          "signSpan": "hd ",
+          "surface": "hd",
+          "tokenId": 196621
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "eb1b614d-88ec-4b70-9b67-7e6df539a8c4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "90b21896-df62-5980-bdac-c5a42a452c2e",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 19",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "w ",
+        "prefix": "               ]\nṣġr hd ",
+        "start": {
+          "line": "KTU 1.9 19",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "bʿl[                    "
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 196622
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bˤl(II)/",
+          "comments": [],
+          "gloss": "Baʿlu/Baal",
+          "id": "81bd30e6-f01a-446f-82d4-3f3b8cfb77c1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-br780e"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "35c5a72b-f42f-513c-9c9a-c074f35d671b",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 19",
+          "occurrence": 1,
+          "offset": 35
+        },
+        "exact": "bʿl[                     ]",
+        "prefix": "             ]\nṣġr hd w ",
+        "start": {
+          "line": "KTU 1.9 19",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\nw l nhr . ndr[         "
+      },
+      "words": [
+        {
+          "signSpan": "bʿl[                     ]                     ",
+          "surface": "bˤl",
+          "tokenId": 196623
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "6f4a6d19-e862-4344-abdd-e09c96651aa3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "4f8e17c3-e6b4-5cd3-b808-200803e76078",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 20",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "w ",
+        "prefix": "[                     ]\n",
+        "start": {
+          "line": "KTU 1.9 20",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "l nhr . ndr[            "
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 196624
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [],
+          "gloss": "to",
+          "id": "a91a90d0-1c19-4a1f-9701-6bcd840cd46e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "9f744faf-6120-5568-b4bb-3111bfa138af",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 20",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "l ",
+        "prefix": "                    ]\nw ",
+        "start": {
+          "line": "KTU 1.9 20",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "nhr . ndr[              "
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 196625
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nhr/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“To Nahar”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "154"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 154"
+                },
+                {
+                  "kind": "text",
+                  "text": ". “To the river” is also possible: note 12 there."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "Naharu/Nahar",
+          "id": "bbe745c5-7a2a-4d93-8f8c-db564d804aab",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-71zf10"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "42d58078-7c23-54af-aa01-605c034cee03",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 20",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "nhr . ",
+        "prefix": "                  ]\nw l ",
+        "start": {
+          "line": "KTU 1.9 20",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "ndr[                    "
+      },
+      "words": [
+        {
+          "signSpan": "nhr . ",
+          "surface": "nhr",
+          "tokenId": 196626
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Three letters before the break: “he vowed”, “a vow”, or the beginning of a longer word."
+                }
+              ],
+              "created": "2026-12-23T20:27:39+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "6b56d21f-26c6-42e1-97c0-1cbec826b8f1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-23T20:27:39+00:00"
+      },
+      "id": "f2844326-7ae0-5abc-9fde-29c15ba4d9ed",
+      "target": {
+        "end": {
+          "line": "KTU 1.9 20",
+          "occurrence": 1,
+          "offset": 35
+        },
+        "exact": "ndr[                    ]",
+        "prefix": "            ]\nw l nhr . ",
+        "start": {
+          "line": "KTU 1.9 20",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ndr[                    ]                    ",
+          "surface": "ndr",
+          "tokenId": 196627
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "f7866eefdeefdf1653dcf8ca4037642d2da18e035e860d242beeb5f94b03b76e",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 1.9"
+}
