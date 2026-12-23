@@ -45,37 +45,30 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!ġl(y[",
+          "analysis": "!t=!ġl(y[:d",
           "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "looks like a verb III-y"
-                }
-              ]
-            },
-            {
-              "author": "Codex",
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "To check: Does tġl belong to the D stem of ġ-l-y? If so, mark :d. Which person and number does the broken context support?"
-                }
-              ],
-              "created": "2026-12-22T12:34:29+00:00",
-              "internal": true
-            },
             {
               "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "The part of speech was “D? 3 f. sg. or 2 m. pl.”. EUPT has D, 2 m. or f. sg."
+                  "text": "After al the verb expresses a wish. D stem, 2 m. sg.: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "669"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 669"
+                },
+                {
+                  "kind": "text",
+                  "text": "; DULAT, /ġ-l-y/, also gives the meaning “to lower, bow” to the D stem."
                 }
               ],
-              "created": "2026-12-22T15:00:00+00:00",
-              "internal": true
+              "created": "2026-12-23T00:35:57+00:00"
             }
           ],
           "gloss": "“to degrade, dishonour” > “lower, bow” (?)",
@@ -87,7 +80,33 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G/D prefc. 2/3 m./f. sg./pl.",
+          "pos": "vb D prefc. juss. 2 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!ġl(y[:d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The broken context does not show the person: EUPT allows both the 2nd person and the 3 f. sg."
+                }
+              ],
+              "created": "2026-12-23T00:35:57+00:00"
+            }
+          ],
+          "gloss": "“to degrade, dishonour” > “lower, bow” (?)",
+          "id": "a2c3d3d0-c41d-493d-9e8a-3caccd607302",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00367"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D prefc. juss. 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -385,7 +404,7 @@
     {
       "alternatives": [
         {
-          "analysis": "s(ʔ&id[/",
+          "analysis": "sid/",
           "comments": [
             {
               "content": [
@@ -659,7 +678,44 @@
       "alternatives": [
         {
           "analysis": "!y!ṯˤr[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“He stood up to prepare the food and to give him to eat”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "691"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 691"
+                },
+                {
+                  "kind": "text",
+                  "text": " takes the verbs after qm as long forms that express purpose, but does not exclude the short form for the past. Long: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "95"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 95"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T00:35:57+00:00"
+            }
+          ],
           "gloss": "to prepare (the table)",
           "id": "c6df0f9e-72e6-5898-becd-9a685d8bc7d6",
           "language": "ugaritic",
@@ -669,7 +725,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -753,7 +809,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Š prefc. 3 m. sg. + energic -n + 3 m. sg. suff.",
+          "pos": "vb Š prefc. pret./long 3 m. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -804,7 +860,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "reading": "ybrd",
           "writingSystem": "alphabetic"
         }
@@ -1316,6 +1372,29 @@
                   "text": "likely D-stem"
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“He stood up to prepare drinks and to give him to drink”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "691"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 691"
+                },
+                {
+                  "kind": "text",
+                  "text": ", long form for purpose; the short form is not excluded."
+                }
+              ],
+              "created": "2026-12-23T00:35:57+00:00"
             }
           ],
           "gloss": "to invite",
@@ -1327,7 +1406,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 3 m. sg.",
+          "pos": "vb D prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1409,6 +1488,29 @@
                   "text": "energic particle and pronominal suffix"
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The written -y points to the long form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "662"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 662"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T00:35:57+00:00"
             }
           ],
           "gloss": "to offer (something to) drink",
@@ -1420,7 +1522,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg. + energic -n + 3 m. sg. suff.",
+          "pos": "vb G prefc. long 3 m. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
@@ -1444,7 +1546,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 3 m. sg. + energic -n + 3 m. sg. suff.",
+          "pos": "vb D prefc. long 3 m. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1495,7 +1597,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1546,7 +1648,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. acc.",
+          "pos": "n. f. sg. abs. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1639,7 +1741,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. abs. nom.",
+          "pos": "n. m. sg. abs. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2121,7 +2223,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. acc.",
+          "pos": "n. f. sg. abs. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2153,7 +2255,27 @@
       "alternatives": [
         {
           "analysis": "qdš(I)/",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "96"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 96"
+                },
+                {
+                  "kind": "text",
+                  "text": " takes qdš as a noun, “cup of holiness”, so that a masculine adjective does not stand next to the feminine ks."
+                }
+              ],
+              "created": "2026-12-23T00:35:57+00:00"
+            }
+          ],
           "gloss": "holy",
           "id": "68ccb717-f193-50c4-afe6-02d69ae409b8",
           "language": "ugaritic",
@@ -2246,7 +2368,44 @@
       "alternatives": [
         {
           "analysis": "!t!ph(y[n+h",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Which women may not see”, 3 f. pl.: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "96"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 96"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "106"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 106"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T00:35:57+00:00"
+            }
+          ],
           "gloss": "to see, espy",
           "id": "48719a7f-ae68-5ed6-97a2-c586a0a1120a",
           "language": "ugaritic",
@@ -2257,7 +2416,46 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. pl. + 3 m. sg. suff.",
+          "pos": "vb G prefc. long 3 f. pl. + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!ph(y[~n+h",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Which no woman may see”, 3 f. sg. with energic -n. The y is contracted; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "662"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 662"
+                },
+                {
+                  "kind": "text",
+                  "text": " takes the form as long, while on p. 501 he counts it, with doubt, among the short forms."
+                }
+              ],
+              "created": "2026-12-23T00:35:57+00:00"
+            }
+          ],
+          "gloss": "to see, espy",
+          "id": "7bc3e28c-b059-40f7-819e-58764d1e2d8f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00240"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 f. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2310,6 +2508,45 @@
           ],
           "parallels": [],
           "pos": "n. f. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "aṯ(t/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Singular: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "662"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 662"
+                },
+                {
+                  "kind": "text",
+                  "text": ", with the verb in the 3 f. sg."
+                }
+              ],
+              "created": "2026-12-23T00:35:57+00:00"
+            }
+          ],
+          "gloss": "woman",
+          "id": "3bb940bb-96e7-44c5-a39e-80771bab6684",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01003"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2443,7 +2680,44 @@
       "alternatives": [
         {
           "analysis": "!t!ˤn[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A general statement, “may not see”. Long: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "645"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 645"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "96"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 96"
+                },
+                {
+                  "kind": "text",
+                  "text": ". EUPT has the short form."
+                }
+              ],
+              "created": "2026-12-23T00:35:57+00:00"
+            }
+          ],
           "gloss": "to see, look (at), watch, spy",
           "id": "e00b00d9-eb90-5c64-97d3-2ba0f70f1e8c",
           "language": "ugaritic",
@@ -2453,7 +2727,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2555,7 +2829,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num. cstr. acc.",
+          "pos": "num. card. m. sg. cstr. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2640,7 +2914,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2775,7 +3049,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num. sg.",
+          "pos": "num. card. f. sg. abs. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2817,7 +3091,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2901,7 +3175,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. cstr. gen. + 3 m. sg. suff.",
+          "pos": "n. m. sg. cstr. gen. + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2984,7 +3258,31 @@
       "alternatives": [
         {
           "analysis": "!y!bd[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“He stood up to chant and to sing”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "691"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 691"
+                },
+                {
+                  "kind": "text",
+                  "text": ", probably the long form for purpose."
+                }
+              ],
+              "created": "2026-12-23T00:35:57+00:00"
+            }
+          ],
           "gloss": "to intone a song",
           "id": "fe5fd08f-6b01-5e4a-8edd-5481a6058646",
           "language": "ugaritic",
@@ -2994,7 +3292,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3078,7 +3376,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3297,7 +3595,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3693,6 +3991,42 @@
                   "text": "DULAT interprets the form as “Baal looked at his daughters.”"
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Preterite: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "520"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 520"
+                },
+                {
+                  "kind": "text",
+                  "text": ". Long form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "97"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 97"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T00:35:57+00:00"
             }
           ],
           "gloss": "to be seen, appear",
@@ -3704,7 +4038,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Gt prefc. 3 m. sg.",
+          "pos": "vb Gt prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3829,7 +4163,44 @@
       "alternatives": [
         {
           "analysis": "!y!ˤn[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Short form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "644"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 644"
+                },
+                {
+                  "kind": "text",
+                  "text": ". Long form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "97"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 97"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T00:35:57+00:00"
+            }
+          ],
           "gloss": "to see, look (at), watch, spy",
           "id": "aa3233e8-d869-5749-9fd4-920a21ecf4cb",
           "language": "ugaritic",
@@ -3839,7 +4210,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -4326,6 +4697,42 @@
                   "text": "pdr<y> ydˤ 'did Pidray really know?' (DULAT); subject."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "If the sign is read y, the subject can also be a god Pidru, “Pidru knew”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "97"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 97"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "106"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 106"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T00:35:57+00:00"
             }
           ],
           "gloss": "Pidray",
@@ -4338,6 +4745,32 @@
           ],
           "parallels": [],
           "pos": "DN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "pdry/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Object of “I know”, if the verb is read idʿ: EUPT."
+                }
+              ],
+              "created": "2026-12-23T00:35:57+00:00"
+            }
+          ],
+          "gloss": "Pidray",
+          "id": "95a4882b-cde7-42dc-8dc0-f482b0550f7f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02678"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN f. sg. abs. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -4368,7 +4801,7 @@
     {
       "alternatives": [
         {
-          "analysis": "(y&idˤ(I)[",
+          "analysis": "ydˤ(I)[",
           "comments": [
             {
               "content": [
@@ -4388,6 +4821,42 @@
               ],
               "created": "2026-12-22T15:58:00+00:00",
               "internal": true
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The tablet is read ydʿ by "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "94"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 94"
+                },
+                {
+                  "kind": "text",
+                  "text": " and "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "640"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 640"
+                },
+                {
+                  "kind": "text",
+                  "text": ": “Pidru knew”. The suffix form does not agree with a feminine Pidray."
+                }
+              ],
+              "created": "2026-12-23T00:35:57+00:00"
             }
           ],
           "gloss": "to know",
@@ -4399,7 +4868,34 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg.",
+          "pos": "vb G suffc. 3 m. sg.",
+          "reading": "ydˤ",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!(ʔ&i!(ydˤ(I)[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "With the reading idʿ, “I know Pidray”: EUPT."
+                }
+              ],
+              "created": "2026-12-23T00:35:57+00:00"
+            }
+          ],
+          "gloss": "to know",
+          "id": "51738e00-c9ac-4bae-94d0-96aa462aa9ac",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00334"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 1 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -4945,7 +5441,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num.",
+          "pos": "num. card. m. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -5457,7 +5953,44 @@
       "alternatives": [
         {
           "analysis": "!t!qry[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The written -y shows the long form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "662"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 662"
+                },
+                {
+                  "kind": "text",
+                  "text": ". "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "707"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 707"
+                },
+                {
+                  "kind": "text",
+                  "text": " understands it as a purpose, “to meet the lads”."
+                }
+              ],
+              "created": "2026-12-23T00:36:46+00:00"
+            }
+          ],
           "gloss": "to meet, encounter, go to meet",
           "id": "ca0c225e-9bd8-57f2-ba5e-f07c20e89548",
           "language": "ugaritic",
@@ -5467,7 +6000,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -5811,6 +6344,38 @@
                   "text": "tm+tḫṣ = tmtḫṣ 'she fights'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "521"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 521"
+                },
+                {
+                  "kind": "text",
+                  "text": " leaves the form open; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "133"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 133"
+                },
+                {
+                  "kind": "text",
+                  "text": " has the long form."
+                }
+              ],
+              "created": "2026-12-23T00:36:46+00:00"
             }
           ],
           "gloss": "to wound, beat, crush, kill",
@@ -5822,7 +6387,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Gt prefc. 3 f. sg.",
+          "pos": "vb Gt prefc. pret./long 3 f. sg.",
           "reading": "tmtḫṣ",
           "writingSystem": "alphabetic"
         }
@@ -5963,7 +6528,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Gt prefc. 3 f. sg.",
+          "pos": "vb Gt prefc. pret./long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -5994,7 +6559,7 @@
     {
       "alternatives": [
         {
-          "analysis": "bn(I)/",
+          "analysis": "bn(II)",
           "comments": [
             {
               "content": [
@@ -6003,18 +6568,54 @@
                   "text": "Tania reads bn+x."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Between the two towns”: DULAT, qryt; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "133"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 133"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "107"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 107"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T00:36:46+00:00"
             }
           ],
-          "gloss": "son",
+          "gloss": "between",
           "id": "8e78d01b-bba2-5e7d-a1f0-d7294a3d81bb",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-01068"
+              "id": "ULR-01069"
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. gen.",
+          "pos": "prep.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -6149,7 +6750,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. pret./long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -6324,6 +6925,42 @@
                   "text": "line 8"
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Preterite: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "554"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 554"
+                },
+                {
+                  "kind": "text",
+                  "text": ". Long form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "134"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 134"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T00:36:46+00:00"
             }
           ],
           "gloss": "to destroy, wipe out, defeat",
@@ -6335,7 +6972,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 3 f. sg.",
+          "pos": "vb D prefc. pret./long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -6386,7 +7023,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. acc.",
+          "pos": "n. m. sg. cstr. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -6417,7 +7054,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!!(yṣ(ʔ&a[(t/t",
+          "analysis": "!!(yṣ(ʔ&a[/t",
           "comments": [
             {
               "content": [
@@ -6438,7 +7075,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf.",
+          "pos": "vb G inf. cstr. gen.",
           "writingSystem": "alphabetic"
         },
         {
@@ -6504,7 +7141,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. sg. abs. nom.",
+          "pos": "n. f. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -6639,7 +7276,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. pl. cstr. gen.",
+          "pos": "n. f. pl. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -6816,7 +7453,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. cstr. gen.",
+          "pos": "n. m. pl. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -7491,7 +8128,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. cstr. gen. + 3 f. sg. suff.",
+          "pos": "n. m. sg. cstr. gen. + 3 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -7573,7 +8210,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!ġll[:d",
+          "analysis": "!t!ġll[:l",
           "comments": [
             {
               "content": [
@@ -7588,14 +8225,39 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "To check: The comment above gives the L stem as the probable one, DULAT has the D stem, and EUPT vocalises tuġālilu, which is an L stem although it is labelled G. The analysis marks D. Which stem should be first?"
+                  "text": "L stem: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "579"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 579"
+                },
+                {
+                  "kind": "text",
+                  "text": ", for this passage; EUPT vocalises the same way. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "579"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 579"
+                },
+                {
+                  "kind": "text",
+                  "text": " hesitates between preterite and long form. DULAT has the D stem; Smith & Pitard II, p. 134, vocalise a G stem."
                 }
               ],
-              "created": "2026-12-22T15:00:00+00:00",
-              "internal": true
+              "created": "2026-12-23T00:36:46+00:00"
             }
           ],
-          "gloss": "to insert",
+          "gloss": "to plunge",
           "id": "ffce7324-7211-551b-bd93-ca077554f5ec",
           "language": "ugaritic",
           "lexemes": [
@@ -7604,7 +8266,33 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 3 f. sg.",
+          "pos": "vb L prefc. pret./long 3 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!ġll[:d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "D stem: DULAT, /ġ-l-l/."
+                }
+              ],
+              "created": "2026-12-23T00:36:46+00:00"
+            }
+          ],
+          "gloss": "to plunge",
+          "id": "96bb3ffc-2f37-4d66-9b6d-a937cffb75d2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00366"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D prefc. pret./long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -7916,7 +8604,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. cstr. gen.",
+          "pos": "n. m. pl. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -8010,7 +8698,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 3 f. sg.",
+          "pos": "vb D prefc. pret./long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -8206,7 +8894,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr. gen. + 3 f. sg. suff.",
+          "pos": "n. f. sg. cstr. gen. + 3 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -8507,6 +9195,42 @@
                   "text": "can only be energic (Tania)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The -y may also be kept in the short form before the energic ending: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "657"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 657"
+                },
+                {
+                  "kind": "text",
+                  "text": ". On p. 660 "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "660"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 660"
+                },
+                {
+                  "kind": "text",
+                  "text": " leaves the choice open."
+                }
+              ],
+              "created": "2026-12-23T00:36:46+00:00"
             }
           ],
           "gloss": "to come, arrive",
@@ -8519,7 +9243,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg. + energic -n",
+          "pos": "vb G prefc. pret./long 3 f. sg. + energic -n",
           "writingSystem": "alphabetic"
         }
       ],
@@ -8551,7 +9275,44 @@
       "alternatives": [
         {
           "analysis": "!t!]š]]t]ql[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Preterite: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "525"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 525"
+                },
+                {
+                  "kind": "text",
+                  "text": ". Long form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "135"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 135"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T00:36:46+00:00"
+            }
+          ],
           "gloss": "to fall (down)",
           "id": "427d27aa-41e0-505a-8443-6823066e139b",
           "language": "ugaritic",
@@ -8561,7 +9322,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Št prefc. 3 f. sg.",
+          "pos": "vb Št prefc. pret./long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -8687,7 +9448,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. cstr. gen. + 3 f. sg. suff.",
+          "pos": "n. m. sg. cstr. gen. + 3 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -8854,7 +9615,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!!tm]t]ḫṣ[/+h=",
+          "analysis": "tmtḫṣ/+h=",
           "comments": [
             {
               "content": [
@@ -8865,15 +9626,27 @@
               ]
             },
             {
-              "author": "Codex",
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "To check: Does tmtḫṣh represent the noun tmtḫṣ with a suffix or a Gt verbal noun from m-ḫ-ṣ? Compare DULAT p. 859 and II:20."
+                  "text": "A verbal noun formed from the Gt stem: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "530"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 530"
+                },
+                {
+                  "kind": "text",
+                  "text": "; DULAT enters it as a noun."
                 }
               ],
-              "created": "2026-12-22T12:34:29+00:00",
-              "internal": true
+              "created": "2026-12-23T00:37:12+00:00"
             }
           ],
           "gloss": "fight",
@@ -8969,7 +9742,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr. gen.",
+          "pos": "n. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -9000,7 +9773,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!!tḫ]t]ṣb[/",
+          "analysis": "tḫtṣb/",
           "comments": [
             {
               "content": [
@@ -9011,15 +9784,27 @@
               ]
             },
             {
-              "author": "Codex",
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "To check: Should tḫtṣb be the noun “battle” or a Gt verbal noun from ḫ-ṣ-b? Compare DULAT p. 853 and II:19."
+                  "text": "A verbal noun formed from the Gt stem: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "530"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 530"
+                },
+                {
+                  "kind": "text",
+                  "text": "; DULAT enters it as a noun."
                 }
               ],
-              "created": "2026-12-22T12:34:29+00:00",
-              "internal": true
+              "created": "2026-12-23T00:37:12+00:00"
             }
           ],
           "gloss": "battle",
@@ -9164,6 +9949,42 @@
                   "text": "DULAT: 'she arranged chairs like warriors'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Preterite: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "712"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 712"
+                },
+                {
+                  "kind": "text",
+                  "text": ". Long form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "135"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 135"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T00:36:46+00:00"
             }
           ],
           "gloss": "to prepare (the table)",
@@ -9175,7 +9996,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. pret./long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -9350,6 +10171,29 @@
                   "text": "or infinitive or a mistake for !t!ṯˤr["
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Infinitive that continues the narrative: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "484"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 484"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T00:36:46+00:00"
             }
           ],
           "gloss": "to prepare (the table)",
@@ -9361,7 +10205,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf.",
+          "pos": "vb G inf. abs. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -9734,7 +10578,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Gt prefc. 3 f. sg. + energic -n",
+          "pos": "vb Gt prefc. pret./long 3 f. sg. + energic -n",
           "writingSystem": "alphabetic"
         }
       ],
@@ -9816,6 +10660,51 @@
                   "text": "DULAT: 'she fought very much and watched (it)'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "661"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 661"
+                },
+                {
+                  "kind": "text",
+                  "text": " derives the form from a verb ˤ-n-y “to shout” and leaves the prefix form open. “She looked about”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "135"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 135"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "108"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 108"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T00:36:46+00:00"
             }
           ],
           "gloss": "to see, look (at), watch, spy",
@@ -9827,7 +10716,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. pret./long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -9878,7 +10767,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Gt prefc. 3 f. sg.",
+          "pos": "vb Gt prefc. pret./long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -9952,7 +10841,31 @@
       "alternatives": [
         {
           "analysis": "!t!ḥdy[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The written -y shows the long form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "657"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 657"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T00:36:46+00:00"
+            }
+          ],
           "gloss": "to see, look, observe",
           "id": "d40eeca1-53f1-5fab-88fe-be718cf6930f",
           "language": "ugaritic",
@@ -9962,7 +10875,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -10036,7 +10949,31 @@
       "alternatives": [
         {
           "analysis": "!t!ġdd[:d",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "D stem: DULAT, /ġ-d-d/. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "580"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 580"
+                },
+                {
+                  "kind": "text",
+                  "text": " considers the L stem in the long form, like the parallel ymlu; on p. 675 he gives the G stem first."
+                }
+              ],
+              "created": "2026-12-23T00:36:46+00:00"
+            }
+          ],
           "gloss": "to swell",
           "id": "0651bfe5-0a67-59ad-a667-cdf7e8264e88",
           "language": "ugaritic",
@@ -10046,7 +10983,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 3 f. sg.",
+          "pos": "vb D prefc. pret./long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -10205,7 +11142,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf.",
+          "pos": "vb G inf. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -10245,6 +11182,29 @@
                   "text": "the final vowel is a tense ending"
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The aleph u shows the long form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "691"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 691"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T00:36:46+00:00"
             }
           ],
           "gloss": "to be full",
@@ -10256,7 +11216,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -10383,7 +11343,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. sg. cstr. gen.",
+          "pos": "n. f. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -10476,7 +11436,7 @@
             }
           ],
           "parallels": [],
-          "pos": "DN f. sg. cstr. gen.",
+          "pos": "DN f. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -10642,7 +11602,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!ġll[:d",
+          "analysis": "!t!ġll[:l",
           "comments": [
             {
               "content": [
@@ -10657,14 +11617,39 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "To check: The analysis and DULAT have the D stem. EUPT vocalises tuġālilu, which is an L stem although it is labelled G, and on KTU 1.3 II:13 the L stem was suggested too. Which stem should be first?"
+                  "text": "L stem: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "579"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 579"
+                },
+                {
+                  "kind": "text",
+                  "text": ", for this passage; EUPT vocalises the same way. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "579"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 579"
+                },
+                {
+                  "kind": "text",
+                  "text": " hesitates between preterite and long form. DULAT has the D stem; Smith & Pitard II, p. 134, vocalise a G stem."
                 }
               ],
-              "created": "2026-12-22T15:00:00+00:00",
-              "internal": true
+              "created": "2026-12-23T00:36:46+00:00"
             }
           ],
-          "gloss": "to insert, plunge",
+          "gloss": "to plunge",
           "id": "87e525fc-549c-5282-b9b6-82f2d1ac2b76",
           "language": "ugaritic",
           "lexemes": [
@@ -10673,7 +11658,33 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 3 f. sg.",
+          "pos": "vb L prefc. pret./long 3 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!ġll[:d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "D stem: DULAT, /ġ-l-l/."
+                }
+              ],
+              "created": "2026-12-23T00:36:46+00:00"
+            }
+          ],
+          "gloss": "to plunge",
+          "id": "e300c39c-12e5-46e0-a880-d917e99e84a9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00366"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D prefc. pret./long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -10757,7 +11768,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. gen.",
+          "pos": "n. m. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -10788,27 +11799,43 @@
     {
       "alternatives": [
         {
-          "analysis": "",
+          "analysis": "ḏmr(I)/",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "No analysis of the edited reading ḏmr is supported by Tania, DULAT, or EUPT."
+                  "text": "The scribe erased signs in the middle of the word. “In the blood of warriors”, as in II:14: DULAT, /ġ-l-l/; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "136"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 136"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
                 }
-              ]
+              ],
+              "created": "2026-12-23T00:36:46+00:00"
             }
           ],
-          "gloss": "",
+          "gloss": "guardian, warrior",
           "id": "00ab4103-431e-5aba-ab1e-0a0608e15467",
           "language": "ugaritic",
           "lexemes": [
             {
-              "unresolved": "unidentified"
+              "id": "ULR-04316"
             }
           ],
           "parallels": [],
-          "pos": "",
+          "pos": "n. m. sg. abs. gen.",
+          "reading": "ḏmr",
           "writingSystem": "alphabetic"
         }
       ],
@@ -10934,7 +11961,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. cstr. gen.",
+          "pos": "n. m. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -10976,7 +12003,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. cstr. gen.",
+          "pos": "n. m. pl. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -11062,7 +12089,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. pret./long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -11104,7 +12131,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Gt prefc. 3 f. sg.",
+          "pos": "vb Gt prefc. pret./long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -11239,7 +12266,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Gt prefc. 3 f. sg.",
+          "pos": "vb Gt prefc. pret./long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -11379,7 +12406,31 @@
       "alternatives": [
         {
           "analysis": "!y!mḥ(y[:pass",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Without -y this is the short form for the past: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "697"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 697"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T00:36:46+00:00"
+            }
+          ],
           "gloss": "to be cleaned up",
           "id": "aeada135-f9a9-5177-bdde-dec77fa912b8",
           "language": "ugaritic",
@@ -11389,7 +12440,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Gpass prefc. 3 m. sg.",
+          "pos": "vb Gpass prefc. pret. 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -11589,7 +12640,44 @@
       "alternatives": [
         {
           "analysis": "!y!(yṣq[:pass",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Preterite: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "512"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 512"
+                },
+                {
+                  "kind": "text",
+                  "text": ". Long form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "136"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 136"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T00:36:46+00:00"
+            }
+          ],
           "gloss": "to pour (out), serve",
           "id": "681f1ef3-7994-5b2e-b37e-6e0aae52d33b",
           "language": "ugaritic",
@@ -11600,7 +12688,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Gpass prefc. 3 m. sg.",
+          "pos": "vb Gpass prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -11830,7 +12918,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. pret./long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -12224,7 +13312,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. pret./long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -12627,7 +13715,31 @@
       "alternatives": [
         {
           "analysis": "!!ṯˤr[/",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Infinitive that continues the narrative: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "484"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 484"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T00:36:46+00:00"
+            }
+          ],
           "gloss": "to prepare (the table)",
           "id": "600f4149-3ddf-5894-a5cf-8afd82bd301a",
           "language": "ugaritic",
@@ -12637,7 +13749,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf.",
+          "pos": "vb G inf. abs. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -12805,7 +13917,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. abs. gen.",
+          "pos": "n. m. pl. abs. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -12989,6 +14101,55 @@
                   "text": "DULAT reads tṯˤ(!)r (a for ˤ): 'footstools she prepared like footstools'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The same verb as tṯʿr in II:20, written with a for ʿ: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "449"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 449"
+                },
+                {
+                  "kind": "text",
+                  "text": ". Preterite: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "712"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 712"
+                },
+                {
+                  "kind": "text",
+                  "text": ". Long form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "136"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 136"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T00:36:46+00:00"
             }
           ],
           "gloss": "to prepare (the table)",
@@ -13000,31 +14161,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "!t!ṯar[",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "As written (root ṯ-ʔ-r)."
-                }
-              ]
-            }
-          ],
-          "gloss": "to stand surety for",
-          "id": "b815cc39-60b1-5003-b371-38f4a8fee0c7",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00590"
-            }
-          ],
-          "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. pret./long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -13139,15 +14276,56 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!ḥsp[n",
+          "analysis": "!t!ḥsp[~n",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "DULAT: 'they drew water for her and washed (her)'."
+                  "text": "“She drew water”, 3 f. sg. with energic -n: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "498"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 498"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "137"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 137"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "109"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 109"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
                 }
-              ]
+              ],
+              "created": "2026-12-23T00:36:46+00:00"
             }
           ],
           "gloss": "to draw, collect water",
@@ -13159,7 +14337,33 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. pl.",
+          "pos": "vb G prefc. pret./long 3 f. sg. + energic -n",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!ḥsp[n",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“They drew water for her and washed (her)”: DULAT, /ḥ-s-p/."
+                }
+              ],
+              "created": "2026-12-23T00:36:46+00:00"
+            }
+          ],
+          "gloss": "to draw, collect water",
+          "id": "a809e377-8f5e-417b-a2ec-d45577679f6d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00516"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. pret./long 3 f. pl.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -13295,7 +14499,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. pret./long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -13397,7 +14601,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. cstr. gen.",
+          "pos": "n. m. pl. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -13533,7 +14737,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. acc.",
+          "pos": "n. m. sg. cstr. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -13677,7 +14881,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr. acc.",
+          "pos": "n. m. sg. abs. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -13768,6 +14972,29 @@
                   "text": "correc lexeme G skn? (Tania); DULAT /n-s-k/."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Next to the suffix form nskh, “the dew which the heavens had poured”: preterite, "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "700"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 700"
+                },
+                {
+                  "kind": "text",
+                  "text": ". EUPT refers the suffix to the dew (3 m. sg.)."
+                }
+              ],
+              "created": "2026-12-23T00:36:46+00:00"
             }
           ],
           "gloss": "to pour (out)",
@@ -13779,7 +15006,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. pl. + 3 f. sg. suff.",
+          "pos": "vb G prefc. pret. 3 m. pl. + 3 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
