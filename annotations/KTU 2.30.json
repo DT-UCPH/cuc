@@ -637,7 +637,31 @@
       "alternatives": [
         {
           "analysis": "!t!(nġr[:w+k=",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A wish in the greeting formula: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "555"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 555"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:38:08+00:00"
+            }
+          ],
           "gloss": "to protect",
           "id": "c94c52ed-fc73-59d0-a5ce-7b6999eb1b6e",
           "language": "ugaritic",
@@ -648,7 +672,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. pl. + 2 f. sg. suff.",
+          "pos": "vb G prefc. juss. 3 m. pl. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -690,7 +714,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 3 m. pl. + 2 f. sg. suff.",
+          "pos": "vb D prefc. juss. 3 m. pl. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1505,7 +1529,7 @@
             }
           ],
           "parallels": [],
-          "pos": "TN sg. abs. gen.",
+          "pos": "TN gender? sg. abs. gen.",
           "writingSystem": "alphabetic"
         },
         {
@@ -1741,7 +1765,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. sg. abs. acc.",
+          "pos": "n. gender? sg. abs. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2054,7 +2078,7 @@
             }
           ],
           "parallels": [],
-          "pos": "TN sg. abs. nom.",
+          "pos": "TN gender? sg. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2475,7 +2499,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. abs. + encl. -m",
+          "pos": "vb G inf. abs. loc. + encl. -m",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2507,7 +2531,31 @@
       "alternatives": [
         {
           "analysis": "!(ʔ&i!l(ʔ&ak[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“I will certainly send”, a statement about the future: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "687"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 687"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:38:08+00:00"
+            }
+          ],
           "gloss": "to send (a message)",
           "id": "eef94e84-7be9-5c93-9c3f-be3ee129c295",
           "language": "ugaritic",
@@ -2517,7 +2565,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg.",
+          "pos": "vb G prefc. long 1 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],

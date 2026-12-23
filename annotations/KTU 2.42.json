@@ -1158,7 +1158,7 @@
             }
           ],
           "parallels": [],
-          "pos": "TN sg. abs. gen.",
+          "pos": "TN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1756,7 +1756,7 @@
             }
           ],
           "parallels": [],
-          "pos": "TN sg. abs. gen.",
+          "pos": "TN gender? sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1899,7 +1899,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. cstr. acc.",
+          "pos": "n. gender? number? cstr. acc.",
           "writingSystem": "alphabetic"
         },
         {
@@ -2276,7 +2276,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. sg.",
+          "pos": "n. f. sg. state? case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2367,7 +2367,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Š prefc. 3 m. sg.",
+          "pos": "vb Š prefc. prefix? 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2946,7 +2946,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg.",
+          "pos": "n. m. sg. state? case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3030,7 +3030,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num.",
+          "pos": "num. card. m. pl. abs. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3148,7 +3148,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. prefix? 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3268,7 +3268,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. sg. cstr.",
+          "pos": "n. f. sg. cstr. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3976,6 +3976,16 @@
                 }
               ],
               "created": "2026-12-22T11:23:32.837141+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "After the negative al, which goes only with wishes and orders."
+                }
+              ],
+              "created": "2026-12-23T01:38:08+00:00"
             }
           ],
           "gloss": "to give",
@@ -3987,7 +3997,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg.",
+          "pos": "vb G prefc. juss./vol. 1 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -4167,7 +4177,31 @@
       "alternatives": [
         {
           "analysis": "!(ʔ&i!l(ʔ&ak[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Until I send a message”, the future: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-iii",
+                    "page": "104"
+                  },
+                  "source": "tcs",
+                  "text": "COS III, p. 104"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:38:08+00:00"
+            }
+          ],
           "gloss": "to send (a message)",
           "id": "42433c6e-23e3-5e56-a764-0e10591d4800",
           "language": "ugaritic",
@@ -4178,7 +4212,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg.",
+          "pos": "vb G prefc. long 1 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -4600,6 +4634,29 @@
               ],
               "created": "2026-12-22T13:00:00+00:00",
               "internal": true
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“May the king require a reply”, a polite order: T. Notarius, Babel und Bibel 9 (2016), p. 137, n. 15; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "524"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 524"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:38:08+00:00"
             }
           ],
           "gloss": "to inquire",
@@ -4611,7 +4668,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Gt prefc. 3 m. sg.",
+          "pos": "vb Gt prefc. juss. 3 m. sg.",
           "writingSystem": "alphabetic"
         },
         {
@@ -4663,7 +4720,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb tD prefc. 3 m. sg.",
+          "pos": "vb tD prefc. juss. 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -4794,7 +4851,7 @@
                   "id": "ULR-01468"
                 }
               ],
-              "pos": "dem. pn."
+              "pos": "dem. pn. m. pl. gen."
             }
           ],
           "reading": "b hn[hmt]",
@@ -5110,6 +5167,29 @@
                 }
               ],
               "created": "2026-12-22T11:23:32.837141+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "If tʕrb[n] is read, "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "444"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 444"
+                },
+                {
+                  "kind": "text",
+                  "text": " takes the form as a wish, “may (the ships) enter”; the context is lost."
+                }
+              ],
+              "created": "2026-12-23T01:38:08+00:00"
             }
           ],
           "gloss": "to enter",
@@ -5121,7 +5201,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. pl.",
+          "pos": "vb G prefc. prefix? 3 f. pl.",
           "reading": "tˤr[b]",
           "writingSystem": "alphabetic"
         }
@@ -5165,7 +5245,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs.",
+          "pos": "n. m. sg. abs. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -5256,7 +5336,7 @@
             }
           ],
           "parallels": [],
-          "pos": "dem. pn.",
+          "pos": "dem. pn. m. sg. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -5365,7 +5445,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf.",
+          "pos": "vb G inf. abs. case?",
           "writingSystem": "alphabetic"
         },
         {
@@ -5572,7 +5652,31 @@
       "alternatives": [
         {
           "analysis": "!y!bqṯ[:d",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The king is looking for the ship(s)”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "823"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 823"
+                },
+                {
+                  "kind": "text",
+                  "text": ". Notarius translates “has to look for”: Aula Orientalis 37/2 (2019), p. 338."
+                }
+              ],
+              "created": "2026-12-23T01:38:08+00:00"
+            }
+          ],
           "gloss": "to search for, look for",
           "id": "bb49c417-f3fa-540c-8e47-e2c24ce8dfb7",
           "language": "ugaritic",
@@ -5582,7 +5686,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 3 m. sg.",
+          "pos": "vb D prefc. long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -5845,7 +5949,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg.",
+          "pos": "vb G prefc. long/vol. 1 c. sg.",
           "reading": "at[n]",
           "writingSystem": "alphabetic"
         }
