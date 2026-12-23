@@ -537,6 +537,12 @@ def import_registry(directory: Path, dulat: dict | None = None, eupt: dict | Non
         if by:
             sense["by"] = by
 
+    # A name the registry keeps under a root is written as a word. A verb whose root it does not give has a form there.
+    for document in documents.values():
+        if "pos" in document and document["pos"] != "verb" and ROOT.match(document["lemma"]):
+            document["lemma"] = re.sub(r"[-/*]", "", document["lemma"])
+        elif document.get("pos") == "verb" and not ROOT.match(document["lemma"]):
+            document["uncertain"] = sorted({*document.get("uncertain", []), "lemma"})
     for document in documents.values():
         for link in document.get("sources", []):
             page = (dulat.get(link["key"]) or {}).get("page") if link["source"] == "dulat" else None

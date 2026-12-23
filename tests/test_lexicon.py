@@ -97,12 +97,43 @@ def test_the_file_name_is_the_id_and_the_file_is_canonical(tmp_path):
      "Sense ULR-01163-1 is marked uncertain in stem, which it does not give"),
     (lambda item: (item.pop("pos"), item.update(uncertain=["pos"])),
      "The lexeme is marked uncertain in pos, which it does not give"),
+    (lambda item: item.update(lemma="baʕlu"),
+     "A lemma is written in the signs of the tablets, without vowels and with ả, ỉ, ủ for alef, not baʕlu"),
+    (lambda item: item.update(lemma="/b-ʕ-l/"),
+     "Only a verb is written as a root between slashes, not /b-ʕ-l/"),
 ])
 def test_the_checks_name_what_is_wrong(tmp_path, change, message):
     document = lexeme()
     change(document)
     write(tmp_path, document)
     assert messages(tmp_path) == [f"ULR-01163.json: {message}"]
+
+
+def verb(lemma, **values):
+    return lexeme(lemma=lemma, pos="verb", senses=[{"id": "ULR-01163-1", "pos": "root", "decided": "auto"}], **values)
+
+
+@pytest.mark.parametrize("lemma", [
+    "/y-t-n/", "/q-m/", "*/n-ḏ-r/", "/m-ḥ(-w:y)/", "/m-r(-r)/", "/l-ʔ-y/w/", "/m-s-s(/ś)/", "/ḥ-w/y-y/", "*/ṣ/ḍ-b-ṭ/",
+])
+def test_every_verb_is_written_as_a_root(tmp_path, lemma):
+    write(tmp_path, verb(lemma))
+    assert messages(tmp_path) == []
+
+
+@pytest.mark.parametrize("lemma", ["ytn", "y-t-n", "/ytn/", "√ytn", "/y-t-a/", "m-r(-r)/"])
+def test_a_verb_written_as_in_another_dictionary_is_refused(tmp_path, lemma):
+    write(tmp_path, verb(lemma))
+    assert messages(tmp_path) == [
+        f"ULR-01163.json: The lemma of a verb is its root, written like /q-r-ʔ/, not {lemma}; "
+        "where the root is unknown, mark the lemma uncertain"]
+    write(tmp_path, verb(lemma, uncertain=["lemma"]))
+    assert messages(tmp_path) == []
+
+
+def test_a_word_of_another_language_keeps_the_spelling_of_its_dictionary(tmp_path):
+    write(tmp_path, verb("tn", language="hurrian"))
+    assert messages(tmp_path) == []
 
 
 def test_variants_name_each_other_and_a_redirect_leads_to_a_lexeme(tmp_path):
@@ -142,7 +173,7 @@ def test_a_missing_directory_is_an_error(tmp_path):
 
 def test_an_id_is_given_by_one_file_only_and_format_rewrites_each_file_in_place(tmp_path):
     write(tmp_path, lexeme())
-    copy = lexeme(lemma="copy")
+    copy = lexeme(lemma="bʕly")
     (tmp_path / "ULR-00009.json").write_text(json.dumps(copy), encoding="utf-8")
     (tmp_path / "unlinked-entries.json").write_text('{"entries": []}', encoding="utf-8")
     subprocess.run([sys.executable, "-m", "agent.lexicon", "format", str(tmp_path)], capture_output=True)
@@ -200,7 +231,7 @@ REGISTRY = {
         ("ULR-03005", "tpky", "", "", "active", ""),
         ("ULR-03006", "ysr", "", "", "active", ""),
         ("ULR-03007", "*/q-l-l/", "", "", "active", ""),
-        ("ULR-03008", "aštn", "", "", "active", ""),
+        ("ULR-03008", "ảštn", "", "", "active", ""),
         ("ULR-03009", "Asyndeton", "", "", "active", ""),
         ("ULR-03010", "bʕlm", "", "N", "active", ""),
         ("ULR-03011", "bʕx", "", "N", "active", ""),
@@ -237,7 +268,7 @@ REGISTRY = {
         ("ULR-03004", "DULAT", "504", "1.000", "auto", "anchor source"),
         ("ULR-03005", "LUPT", "tpky", "1.000", "auto", "only candidate"),
         ("ULR-03006", "LUPT", "ysr", "1.000", "auto", "only candidate"),
-        ("ULR-03008", "LUPT", "aštn", "1.000", "auto", "only candidate"),
+        ("ULR-03008", "LUPT", "ảštn", "1.000", "auto", "only candidate"),
         ("ULR-03009", "LUPT", "Asyndeton", "1.000", "auto", "only candidate"),
     ],
     "lexeme_mapping.tsv": [
@@ -268,7 +299,7 @@ DECISIONS = {
     "lexemes": {
         "ULR-03004": [{"pos": "noun", "uncertain": ["pos"], "evidence": "a measure in an administrative list",
                        "sense": {"pos": "noun", "gloss": {"en": "a measure", "ru": "мера"}, "uncertain": ["gloss"]}}],
-        "ULR-03002": [{"pos": "verb", "sense": {"pos": "verb"}}],
+        "ULR-03002": [{"pos": "adjective", "sense": {"pos": "adjective"}}],
         "ULR-03008": {"mergeInto": "ULR-00349", "note": "LUPT lists this form under the root ytn"},
         "ULR-03009": {"notALexeme": "a grammatical term, not a word"},
         "ULR-03010": {"mergeInto": "ULR-01163", "note": "a plural of bʕl"},
@@ -364,6 +395,8 @@ def test_a_name_and_a_common_noun_become_two_lexemes_linked_to_the_same_dulat_en
 def test_the_id_stays_with_the_category_the_registry_names_first(registry):
     documents, _, report = imported(registry)
     assert documents["ULR-00461.json"]["pos"] == "verb"
+    (name,) = others(documents, "ʕgd", "ULR-00461")
+    assert name["pos"] == "proper_name"
     assert [sense["id"] for sense in documents["ULR-00461.json"]["senses"]] == ["ULR-00461-2"]
     assert "ULR-00461 and ULR-05539 are one lexeme after a merge; the variant pair is left out" in report
 
@@ -464,7 +497,7 @@ def test_eupt_gives_a_category_through_lupt_and_says_when_it_is_not_unanimous(re
     assert mixed["senses"] == [{"id": "ULR-03005-1", "pos": "noun", "gender": ["m"], "decided": "auto",
                                 "evidence": "EUPT (LUPT tpky): noun 3, adjective 1", "uncertain": ["pos"]}]
     verb = documents["ULR-03006.json"]
-    assert (verb["pos"], "uncertain" in verb) == ("verb", False)
+    assert (verb["pos"], verb["uncertain"]) == ("verb", ["lemma"])
     assert verb["senses"][0]["evidence"] == "EUPT (LUPT ysr): verb 2"
 
 
@@ -489,10 +522,10 @@ def test_a_preliminary_decision_can_merge_a_form_into_its_lexeme(registry):
     documents, _, report = everything(registry)
     assert documents["ULR-03008.json"] == {"id": "ULR-03008", "mergedInto": "ULR-00349",
                                            "note": "LUPT lists this form under the root ytn"}
-    (link,) = [link for link in documents["ULR-00349.json"]["sources"] if link["key"] == "aštn"]
+    (link,) = [link for link in documents["ULR-00349.json"]["sources"] if link["key"] == "ảštn"]
     assert (link["decided"], link["by"], link["note"]) == (
         "review", "claude-preliminary", "LUPT lists this form under the root ytn")
-    assert "ULR-03008 aštn: merged into ULR-00349 by the preliminary pass; its links are marked for review" in report
+    assert "ULR-03008 ảštn: merged into ULR-00349 by the preliminary pass; its links are marked for review" in report
 
 
 def test_a_preliminary_decision_can_say_an_entry_is_not_a_word(registry):
@@ -522,7 +555,8 @@ def test_the_import_is_repeatable_and_its_output_passes_the_checks(registry, tmp
         output.mkdir()
         for name, text in files.items():
             (output / name).write_text(text, encoding="utf-8")
-        assert messages(output) == []
+        # Until the decisions say that it is not a word, the check finds the grammatical term among the lemmas.
+        assert [message for message in messages(output) if sources or not message.endswith("not Asyndeton")] == []
 
 
 def test_the_command_line_imports_into_a_new_directory_and_checks_it(registry, tmp_path):

@@ -1,48 +1,5 @@
 {
   "id": "ULR-01933",
-  "language": "ugaritic",
-  "lemma": "ktġḏ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "DULAT refers to /ġ-ḏ-y/: ULR-00375; gloss: DULAT",
-      "gloss": {
-        "de": "sich wenden zu",
-        "en": "to go toward",
-        "he": "לפנות אל",
-        "ru": "направляться к",
-        "uk": "прямувати до"
-      },
-      "id": "ULR-01933-1",
-      "pos": "verb",
-      "uncertain": [
-        "gloss"
-      ]
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "anchor source",
-      "key": "2399",
-      "label": "ktġḏ",
-      "page": "463",
-      "source": "dulat"
-    },
-    {
-      "by": "claude-preliminary",
-      "decided": "review",
-      "key": "530b-604",
-      "label": "ktġḏ",
-      "note": "Richter: perhaps a noun “lance”",
-      "page": "530",
-      "source": "richter"
-    }
-  ],
-  "variants": [
-    "ULR-00375"
-  ]
+  "mergedInto": "ULR-00375",
+  "note": "DULAT only refers from this form to the root"
 }

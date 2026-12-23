@@ -5,15 +5,14 @@
   "pos": "verb",
   "senses": [
     {
-      "by": "claude-preliminary",
+      "by": "claude-review",
       "decided": "auto",
-      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, reviewed CUC",
       "gloss": {
-        "de": "niederwerfen",
-        "en": "to throw down",
-        "he": "להפיל",
-        "ru": "низвергать",
-        "uk": "скидати"
+        "de": "sich hinbegeben, sich wegbewegen; sich stürzen auf",
+        "en": "to go off, betake oneself; to fall upon",
+        "he": "ללכת, לפנות אל; להסתער",
+        "ru": "отправляться; устремляться",
+        "uk": "вирушати; кидатися"
       },
       "id": "ULR-00404-1",
       "pos": "verb"
@@ -37,6 +36,13 @@
       "label": "√šql",
       "page": "122",
       "source": "kwu"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šql",
+      "note": "The verb KWU and LUPT give as šql; DULAT refers from it to /q-l/",
+      "source": "lupt"
     }
   ]
 }

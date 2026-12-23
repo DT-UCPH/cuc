@@ -6,15 +6,14 @@
   "pos": "functor",
   "senses": [
     {
-      "by": "claude-preliminary",
+      "by": "claude-review",
       "decided": "auto",
-      "evidence": "DULAT refers to ʕl (I): ULR-04129; gloss: DULAT, KWU, Halayqa, LUPT",
       "gloss": {
-        "de": "auf, über",
-        "en": "upon, over",
-        "he": "על",
-        "ru": "на, над",
-        "uk": "на, над"
+        "de": "am folgenden Tag; danach",
+        "en": "on the next day; afterwards",
+        "he": "למחרת; אחר כך",
+        "ru": "на следующий день; затем",
+        "uk": "наступного дня; потім"
       },
       "id": "ULR-04138-1",
       "pos": "preposition"
@@ -36,6 +35,14 @@
       "key": "ˁlm-II",
       "note": "'am folgenden/nächsten Tag' = DULAT ʕlm (II), which is a cross-reference to ʕl (I)/(II) and carries no gloss of its own",
       "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "key": "17:9",
+      "label": "ʿlm₂",
+      "page": "17",
+      "source": "kwu"
     }
   ]
 }
