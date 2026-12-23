@@ -1,0 +1,43 @@
+{
+  "id": "ULR-02895",
+  "language": "ugaritic",
+  "lemma": "qq",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kehle",
+        "en": "throat",
+        "he": "גרון",
+        "ru": "горло",
+        "uk": "горло"
+      },
+      "id": "ULR-02895-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3514",
+      "label": "qq",
+      "page": "696–697",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qq",
+      "key": "1:|ḳ-ḳ|#1",
+      "source": "glos"
+    }
+  ]
+}

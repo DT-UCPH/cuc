@@ -1,0 +1,68 @@
+{
+  "id": "ULR-01346",
+  "language": "ugaritic",
+  "lemma": "glb",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "eine Getreideart",
+        "en": "a cereal",
+        "he": "סוג דגן",
+        "ru": "злак",
+        "uk": "злак"
+      },
+      "id": "ULR-01346-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1544",
+      "label": "glb",
+      "page": "294",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 1.00",
+      "key": "1:|g-l-b|#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "glb",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "34:18",
+      "label": "glb*",
+      "page": "34",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "136:2",
+      "label": "glb",
+      "page": "136",
+      "source": "halayqa"
+    }
+  ]
+}

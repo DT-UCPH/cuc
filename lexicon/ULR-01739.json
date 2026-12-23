@@ -1,0 +1,44 @@
+{
+  "homonym": "II",
+  "id": "ULR-01739",
+  "language": "ugaritic",
+  "lemma": "kb",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Eingeweide",
+        "en": "intestines",
+        "he": "מעיים",
+        "ru": "кишки",
+        "uk": "кишки"
+      },
+      "id": "ULR-01739-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2185",
+      "label": "kb (II)",
+      "page": "419",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kb (II)",
+      "key": "1:|k-B-B|#3",
+      "source": "glos"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "homonym": "I",
+  "id": "ULR-01505",
+  "language": "ugaritic",
+  "lemma": "ỉ",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "wehe!, oh!; wahrlich, fürwahr",
+        "en": "woe!, oh!; verily, truly!",
+        "he": "אוי!, הו!; אכן, אמנם",
+        "ru": "увы!, о!; воистину!",
+        "uk": "горе!, о!; воістину!"
+      },
+      "id": "ULR-01505-1",
+      "pos": "interjection"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "0",
+      "label": "ỉ (I)",
+      "page": "3",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉ (I)",
+      "key": "1:|ʔ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "i-II",
+      "note": "'so wahr!, gewiss!' = DULAT ỉ (I) 'verily, true!'",
+      "sense": "ULR-01505-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "8:16",
+      "label": "i₂",
+      "page": "8",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 1, the page of the DULAT article; 3 KTU lines in common with DULAT",
+      "key": "70:1",
+      "label": "(i)y",
+      "page": "70",
+      "source": "halayqa"
+    }
+  ]
+}

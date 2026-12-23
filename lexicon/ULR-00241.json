@@ -1,0 +1,49 @@
+{
+  "id": "ULR-00241",
+  "language": "ugaritic",
+  "lemma": "/p-k-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "weinen",
+        "en": "to weep",
+        "he": "לבכות",
+        "ru": "плакать",
+        "uk": "плакати"
+      },
+      "id": "ULR-00241-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3304",
+      "label": "/p-k-y/",
+      "page": "660",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|p-k-y|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "95:1",
+      "label": "√pky",
+      "page": "95",
+      "source": "kwu"
+    }
+  ]
+}

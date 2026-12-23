@@ -1,0 +1,84 @@
+{
+  "id": "ULR-01663",
+  "language": "ugaritic",
+  "lemma": "ỉršt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Bitte, Wunsch",
+        "en": "request, wish",
+        "he": "בקשה, משאלה",
+        "ru": "просьба, желание",
+        "uk": "прохання, бажання"
+      },
+      "id": "ULR-01663-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "609",
+      "label": "ỉršt",
+      "page": "105–106",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉršt",
+      "key": "1:|ʔ-r-S|#10",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ỉršt",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "iršt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "11:6",
+      "label": "iršt",
+      "page": "11",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 109, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "62:1",
+      "label": "(i)ršt",
+      "page": "62",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "110:3",
+      "label": "ʔrš",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "110",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

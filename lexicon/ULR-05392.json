@@ -1,0 +1,46 @@
+{
+  "id": "ULR-05392",
+  "language": "ugaritic",
+  "lemma": "šrm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT: uncertain; the reading in KTU 1.14 II 5 is rejected",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kind",
+        "en": "child",
+        "he": "ילד",
+        "ru": "ребёнок",
+        "uk": "дитина"
+      },
+      "id": "ULR-05392-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "šrm",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "123:2",
+      "label": "šrm",
+      "page": "123",
+      "source": "kwu"
+    }
+  ]
+}

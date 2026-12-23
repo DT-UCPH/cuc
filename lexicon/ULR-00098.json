@@ -1,0 +1,49 @@
+{
+  "id": "ULR-00098",
+  "language": "ugaritic",
+  "lemma": "/d-ḥ-ṣ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "bedrängt sein, zittern",
+        "en": "to be distressed, tremble",
+        "he": "לחרוד",
+        "ru": "тревожиться, дрожать",
+        "uk": "тривожитися, тремтіти"
+      },
+      "id": "ULR-00098-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1379",
+      "label": "/d-ḥ-ṣ/",
+      "page": "266–267",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|d-ħ-ṣ́|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "29:16",
+      "label": "√dḥṣ",
+      "page": "29",
+      "source": "kwu"
+    }
+  ]
+}

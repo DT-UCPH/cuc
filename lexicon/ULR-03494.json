@@ -1,0 +1,67 @@
+{
+  "id": "ULR-03494",
+  "language": "ugaritic",
+  "lemma": "ủšpġt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "ein Gewand",
+        "en": "a garment",
+        "he": "בגד",
+        "ru": "одеяние",
+        "uk": "одяг"
+      },
+      "id": "ULR-03494-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "673",
+      "label": "ủšpġt",
+      "page": "114–115",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ủšpġt",
+      "key": "1:|ʔ-s1-p-ɣ|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ušpġt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "14:10",
+      "label": "ušpġt",
+      "page": "14",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "519a-555",
+      "label": "ủšpġt",
+      "page": "519",
+      "source": "richter"
+    }
+  ]
+}

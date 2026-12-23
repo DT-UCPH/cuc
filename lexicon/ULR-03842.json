@@ -1,0 +1,40 @@
+{
+  "id": "ULR-03842",
+  "language": "ugaritic",
+  "lemma": "śbl",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT: PN",
+      "gloss": {
+        "de": "Personenname",
+        "en": "personal name",
+        "he": "שם פרטי",
+        "ru": "личное имя",
+        "uk": "особове ім'я"
+      },
+      "id": "ULR-03842-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3721",
+      "label": "śbl",
+      "page": "741",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states śbl",
+      "key": "2:|S-b-l|#8",
+      "source": "glos"
+    }
+  ]
+}

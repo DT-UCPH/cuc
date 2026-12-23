@@ -1,0 +1,64 @@
+{
+  "homonym": "II",
+  "id": "ULR-04192",
+  "language": "ugaritic",
+  "lemma": "ʕnt",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "jetzt",
+        "en": "now",
+        "he": "עכשיו",
+        "ru": "теперь",
+        "uk": "тепер"
+      },
+      "id": "ULR-04192-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "980",
+      "label": "ʕnt (II)",
+      "page": "168",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕnt (II)",
+      "key": "1:|ʕ-n|#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ˁnt-I",
+      "note": "nun, jetzt = now.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "18:8",
+      "label": "ʿnt",
+      "page": "18",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 171, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "86:1",
+      "label": "ʿ(n)t(h)",
+      "page": "86",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00502",
+  "language": "ugaritic",
+  "lemma": "/ḥ-d-ṯ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "neu sein; erneuert werden",
+        "en": "to be new; to be renewed",
+        "he": "להיות חדש; להתחדש",
+        "ru": "быть новым; обновляться",
+        "uk": "бути новим; оновлюватися"
+      },
+      "id": "ULR-00502-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1824",
+      "label": "/ḥ-d-ṯ/",
+      "page": "350",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-d-ṯ/",
+      "key": "1:|ħ-d-θ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥdṯ-I",
+      "note": "CROSS-LEMMA: 'neu sein, erneuert werden' is the VERB = DULAT /ḥ-d-ṯ/, not the adjective",
+      "sense": "ULR-00502-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "44:3",
+      "label": "√ḥdṯ",
+      "page": "44",
+      "source": "kwu"
+    }
+  ]
+}

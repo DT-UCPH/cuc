@@ -1,0 +1,68 @@
+{
+  "id": "ULR-00708",
+  "language": "ugaritic",
+  "lemma": "ảhbt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Liebe",
+        "en": "love",
+        "he": "אהבה",
+        "ru": "любовь",
+        "uk": "любов"
+      },
+      "id": "ULR-00708-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "200",
+      "label": "ảhbt",
+      "page": "30–31",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-h-b|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ahbt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "3:13",
+      "label": "ahbt",
+      "page": "3",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 31, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "39:5",
+      "label": "ʾ(a)hbt/h",
+      "page": "39",
+      "source": "halayqa"
+    }
+  ]
+}

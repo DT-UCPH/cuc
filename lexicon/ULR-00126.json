@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00126",
+  "language": "ugaritic",
+  "lemma": "/k-l-ʔ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "verschließen",
+        "en": "to close, shut",
+        "he": "לכלוא, לסגור",
+        "ru": "закрывать",
+        "uk": "закривати"
+      },
+      "id": "ULR-00126-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2251",
+      "label": "/k-l-ʔ/",
+      "page": "433",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|k-l-ʔ| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "klˀ",
+      "note": "the same verb as /k-l-ʔ/; KWU 57:2 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "57:2",
+      "label": "√klʾ",
+      "page": "57",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 438, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "185:2",
+      "label": "kl’",
+      "page": "185",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00153",
+  "language": "ugaritic",
+  "lemma": "/l-ḥ-k/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "lecken",
+        "en": "to lick",
+        "he": "ללחך",
+        "ru": "лизать",
+        "uk": "лизати"
+      },
+      "id": "ULR-00153-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2488",
+      "label": "/l-ḥ-k/",
+      "page": "491",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /l-ḥ-k/",
+      "key": "2:|l-ħ-k|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "lḥk",
+      "note": "the LUPT root lḥk is the root /l-ḥ-k/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "64:7",
+      "label": "√lḥk",
+      "page": "64",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 495, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "203:1",
+      "label": "lḥk",
+      "page": "203",
+      "source": "halayqa"
+    }
+  ]
+}

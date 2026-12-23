@@ -1,0 +1,43 @@
+{
+  "id": "ULR-02460",
+  "language": "ugaritic",
+  "lemma": "mṣṣ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Säugling",
+        "en": "suckling",
+        "he": "יונק",
+        "ru": "сосущий",
+        "uk": "той, що ссе"
+      },
+      "id": "ULR-02460-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2901",
+      "label": "mṣṣ",
+      "page": "582",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-ṣ-ṣ|#1",
+      "source": "glos"
+    }
+  ]
+}

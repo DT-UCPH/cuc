@@ -1,0 +1,40 @@
+{
+  "id": "ULR-02538",
+  "language": "ugaritic",
+  "lemma": "nmq(n)",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT: PN",
+      "gloss": {
+        "de": "Personenname",
+        "en": "personal name",
+        "he": "שם פרטי",
+        "ru": "личное имя",
+        "uk": "особове ім'я"
+      },
+      "id": "ULR-02538-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3118",
+      "label": "nmq(n)",
+      "page": "623–624",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-m-ḳ|#2",
+      "source": "glos"
+    }
+  ]
+}

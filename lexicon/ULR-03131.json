@@ -1,0 +1,41 @@
+{
+  "homonym": "II",
+  "id": "ULR-03131",
+  "language": "ugaritic",
+  "lemma": "snr",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT: PN",
+      "gloss": {
+        "de": "Personenname",
+        "en": "personal name",
+        "he": "שם פרטי",
+        "ru": "личное имя",
+        "uk": "особове ім'я"
+      },
+      "id": "ULR-03131-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3793",
+      "label": "snr (II)",
+      "page": "753",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states snr (II)",
+      "key": "2:|S-n-r|, |S-r-n| (1)#2",
+      "source": "glos"
+    }
+  ]
+}

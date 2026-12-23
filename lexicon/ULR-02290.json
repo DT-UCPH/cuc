@@ -1,0 +1,59 @@
+{
+  "id": "ULR-02290",
+  "language": "ugaritic",
+  "lemma": "mrʕ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Weide",
+        "en": "pasture",
+        "he": "מרעה",
+        "ru": "пастбище",
+        "uk": "пасовище"
+      },
+      "id": "ULR-02290-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2819",
+      "label": "mrʕ",
+      "page": "565",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|r-ʕ-y| (1)#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mrˁ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "77:2",
+      "label": "mrʿ",
+      "page": "77",
+      "source": "kwu"
+    }
+  ]
+}

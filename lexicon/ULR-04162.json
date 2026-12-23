@@ -1,0 +1,40 @@
+{
+  "id": "ULR-04162",
+  "language": "ugaritic",
+  "lemma": "ʕmqt",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT",
+      "gloss": {
+        "de": "Gottesname",
+        "en": "divine name",
+        "he": "שם אל",
+        "ru": "имя божества",
+        "uk": "ім'я божества"
+      },
+      "id": "ULR-04162-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "950",
+      "label": "ʕmqt",
+      "page": "162",
+      "source": "dulat"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "MOUNTAINS-AND-VALLEYS",
+      "note": "The article is about this name.",
+      "source": "ddd"
+    }
+  ]
+}

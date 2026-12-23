@@ -1,0 +1,45 @@
+{
+  "id": "ULR-03343",
+  "language": "ugaritic",
+  "lemma": "tủ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Wachraum, Kammer",
+        "en": "guardroom, inner room",
+        "he": "תא",
+        "ru": "караульня, внутренняя комната",
+        "uk": "вартівня, внутрішня кімната"
+      },
+      "id": "ULR-03343-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4195",
+      "label": "tủ",
+      "page": "842",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 855, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "335:3",
+      "label": "t’(u)/w",
+      "page": "335",
+      "source": "halayqa"
+    }
+  ]
+}

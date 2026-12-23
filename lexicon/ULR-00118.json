@@ -1,0 +1,58 @@
+{
+  "id": "ULR-00118",
+  "language": "ugaritic",
+  "lemma": "/h-r-g/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "töten",
+        "en": "to kill",
+        "he": "להרוג",
+        "ru": "убивать",
+        "uk": "убивати"
+      },
+      "id": "ULR-00118-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1781",
+      "label": "/h-r-g/",
+      "page": "341",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "1:|h-r-g|#1",
+      "note": "'to kill' = the sole /h-r-g/ root; `unc.` in the target field is a qualifier, not another lemma",
+      "sense": "ULR-00118-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "hrg",
+      "note": "the LUPT root hrg is the root /h-r-g/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "42:11",
+      "label": "√hrg",
+      "page": "42",
+      "source": "kwu"
+    }
+  ]
+}

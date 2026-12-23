@@ -1,0 +1,84 @@
+{
+  "id": "ULR-00109",
+  "language": "ugaritic",
+  "lemma": "/g-ʕ-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "schelten, tadeln oder zurechtweisen",
+        "en": "to reproach, rebuke or scold",
+        "he": "לגעור, לנזוף או להוכיח",
+        "ru": "укорять, порицать или бранить",
+        "uk": "дорікати, докоряти або сварити"
+      },
+      "id": "ULR-00109-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "schnauben, keuchen oder brüllen",
+        "en": "to puff, gasp or roar",
+        "he": "להתנשף, לנשוף או לשאוג",
+        "ru": "пыхтеть, задыхаться или реветь",
+        "uk": "пихкати, задихатися або ревіти"
+      },
+      "id": "ULR-00109-2",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1497",
+      "label": "/g-ʕ-r/",
+      "page": "287",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|g-ʕ-r|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√gʿr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT; same gloss",
+      "key": "33:10",
+      "label": "√gʿr",
+      "page": "33",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 290, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "133:4",
+      "label": "t gʿr",
+      "page": "133",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gˁr",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

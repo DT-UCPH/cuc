@@ -1,0 +1,71 @@
+{
+  "id": "ULR-00512",
+  "language": "ugaritic",
+  "lemma": "/ḥ-r-š/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Zauberformeln sprechen, beschwören",
+        "en": "to make spells or incantations",
+        "he": "ללחוש לחשים, לכשף",
+        "ru": "творить заклинания",
+        "uk": "творити закляття"
+      },
+      "id": "ULR-00512-1",
+      "pos": "root",
+      "stem": "Gt"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1904",
+      "label": "/ḥ-r-š/",
+      "page": "365–366",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-r-š/",
+      "key": "1:|ħ-r-s1|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ḥrš-I",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥrš-I",
+      "note": "'handwerklich tätig sein' = the VERB. Same root as DULAT /ḥ-r-š/, though DULAT records only the Gt 'make spells' sense for it; mapped to the lexeme, not a sense, so no stem is asserted",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "47:1",
+      "label": "√ḥrš",
+      "page": "47",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 370, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "162:4",
+      "label": "ḥrš",
+      "page": "162",
+      "source": "halayqa"
+    }
+  ]
+}

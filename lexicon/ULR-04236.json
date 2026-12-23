@@ -1,0 +1,42 @@
+{
+  "id": "ULR-04236",
+  "language": "ugaritic",
+  "lemma": "ʕry",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT: TN",
+      "gloss": {
+        "de": "Ortsname",
+        "en": "place name",
+        "he": "שם מקום",
+        "ru": "топоним",
+        "uk": "топонім"
+      },
+      "id": "ULR-04236-1",
+      "pos": "toponym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1040",
+      "label": "ʕry",
+      "page": "182",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 185, the page of the DULAT article",
+      "key": "91:2",
+      "label": "ʿry/h",
+      "page": "91",
+      "source": "halayqa"
+    }
+  ]
+}

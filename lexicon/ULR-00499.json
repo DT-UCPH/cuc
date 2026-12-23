@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00499",
+  "language": "ugaritic",
+  "lemma": "/ḥ-b-q/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "umarmen",
+        "en": "to embrace",
+        "he": "לחבק",
+        "ru": "обнимать",
+        "uk": "обіймати"
+      },
+      "id": "ULR-00499-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1811",
+      "label": "/ḥ-b-q/",
+      "page": "347–348",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-b-q/",
+      "key": "1:|ħ-B-G|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥbq",
+      "note": "the same verb as /ḥ-b-q/; KWU 43:9 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "43:9",
+      "label": "√ḥbq",
+      "page": "43",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 352, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "153:2",
+      "label": "ḥbq",
+      "page": "153",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "ULR-04892",
+  "language": "ugaritic",
+  "lemma": "ṯqd",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Mandel",
+        "en": "almond",
+        "he": "שקד",
+        "ru": "миндаль",
+        "uk": "мигдаль"
+      },
+      "id": "ULR-04892-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4610",
+      "label": "ṯqd",
+      "page": "914",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯqd",
+      "key": "2:|θ-ḳ-d| (2)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯqd",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "135:7",
+      "label": "ṯqd",
+      "page": "135",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 927, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "353:1",
+      "label": "ṯ/šqd",
+      "page": "353",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "188:3",
+      "label": "ṯqd",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "188",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

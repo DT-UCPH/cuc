@@ -1,0 +1,75 @@
+{
+  "homonym": "I",
+  "id": "ULR-04191",
+  "language": "ugaritic",
+  "lemma": "ʕnt",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Anat, Kriegsgöttin, Schwester Baʕlus",
+        "en": "Anat, goddess of war, sister of Baal",
+        "he": "ענת, אלת המלחמה, אחות בעל",
+        "ru": "Анат, богиня войны, сестра Ваала",
+        "uk": "Анат, богиня війни, сестра Ваала"
+      },
+      "id": "ULR-04191-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "979",
+      "label": "ʕnt (I)",
+      "page": "167–168",
+      "source": "dulat"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ˁnt-II",
+      "note": "Göttername ˁAnatu = the goddess Anat.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ʿnt",
+      "note": "'Anat.' = the goddess; DULAT ʕnt (I) is DN, glossed by her epithet 'sister'",
+      "sense": "ULR-04191-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "18:9",
+      "label": "ʿnt",
+      "page": "18",
+      "source": "kwu"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "ANAT",
+      "note": "The article is about this name.",
+      "source": "ddd"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "161:1",
+      "label": "ʕnt",
+      "note": "The article is about this name in syllabic spelling.",
+      "page": "161",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

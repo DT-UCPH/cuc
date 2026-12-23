@@ -1,0 +1,84 @@
+{
+  "id": "ULR-03227",
+  "language": "ugaritic",
+  "lemma": "thm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Urflut",
+        "en": "ocean, deep",
+        "he": "תהום",
+        "ru": "бездна, океан",
+        "uk": "безодня, океан"
+      },
+      "id": "ULR-03227-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4265",
+      "label": "thm",
+      "page": "851",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|t-h-m|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "thm",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "127:2",
+      "label": "thm",
+      "page": "127",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 864, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "336:3",
+      "label": "th(w)m",
+      "page": "336",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "TIAMAT",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "184:5",
+      "label": "thm",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "184",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

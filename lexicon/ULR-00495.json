@@ -1,0 +1,49 @@
+{
+  "id": "ULR-00495",
+  "language": "ugaritic",
+  "lemma": "/ʕ-ṭ-p/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "schwach sein",
+        "en": "to be weak",
+        "he": "להתעטף",
+        "ru": "ослабевать",
+        "uk": "слабнути"
+      },
+      "id": "ULR-00495-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1079",
+      "label": "/ʕ-ṭ-p/",
+      "page": "189–190",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-ṭ-p|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 192, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "94:4",
+      "label": "ʿṭp",
+      "page": "94",
+      "source": "halayqa"
+    }
+  ]
+}

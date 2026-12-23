@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00539",
+  "language": "ugaritic",
+  "lemma": "/ḫ-s-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "fehlen",
+        "en": "to lack, be missing",
+        "he": "לחסור",
+        "ru": "недоставать",
+        "uk": "бракувати"
+      },
+      "id": "ULR-00539-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2129",
+      "label": "/ḫ-s-r/",
+      "page": "405",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-s-r/",
+      "key": "1:|x-s-r|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "53:10",
+      "label": "√ḫsr",
+      "page": "53",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 410, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "175:3",
+      "label": "ḫ/ḥsr",
+      "page": "175",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḫsr-I",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00402",
+  "language": "ugaritic",
+  "lemma": "/š-p-l/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "sich bücken, sinken",
+        "en": "to bend down, sink",
+        "he": "להשפיל, לשחות",
+        "ru": "наклоняться, опускаться",
+        "uk": "нахилятися, опускатися"
+      },
+      "id": "ULR-00402-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4117",
+      "label": "/š-p-l/",
+      "page": "823",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-p-l/",
+      "key": "2:|s1-p-l|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "špl",
+      "note": "the same verb as /š-p-l/; KWU 122:2 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "122:2",
+      "label": "√špl",
+      "page": "122",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 836, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "330:3",
+      "label": "t špl",
+      "page": "330",
+      "source": "halayqa"
+    }
+  ]
+}

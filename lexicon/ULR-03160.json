@@ -1,0 +1,68 @@
+{
+  "homonym": "I",
+  "id": "ULR-03160",
+  "language": "ugaritic",
+  "lemma": "ssn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Dattelpalmenzweig, Dattelrispe",
+        "en": "date-palm branch, date cluster",
+        "he": "ענף תמר, אשכול תמרים",
+        "ru": "ветвь финиковой пальмы, гроздь фиников",
+        "uk": "гілка фінікової пальми, гроно фініків"
+      },
+      "id": "ULR-03160-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3827",
+      "label": "ssn (I)",
+      "page": "760",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ssn (I)",
+      "key": "2:|s-n-s-n|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ssn",
+      "note": "'Dattelrispe' = DULAT ssn (I) 'date-palm branch', not the personal name",
+      "sense": "ULR-03160-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "111:12",
+      "label": "ssn",
+      "page": "111",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled ssn in DULAT; cites DUL 772, the page of the DULAT article; same gloss",
+      "key": "298:1",
+      "label": "snn / snsn(h)",
+      "page": "298",
+      "source": "halayqa"
+    }
+  ]
+}

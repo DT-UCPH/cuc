@@ -1,0 +1,59 @@
+{
+  "homonym": "II",
+  "id": "ULR-02937",
+  "language": "ugaritic",
+  "lemma": "qʕl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Weinblüte; erlesener Wein",
+        "en": "vine blossom; choice wine",
+        "he": "פריחת גפן; יין מובחר",
+        "ru": "цвет виноградной лозы; отборное вино",
+        "uk": "цвіт виноградної лози; добірне вино"
+      },
+      "id": "ULR-02937-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3443",
+      "label": "qʕl (II)",
+      "page": "681",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qʕl (II)",
+      "key": "1:|ḳ-ʕ-l| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "qˁl-II",
+      "note": "'Weinblüte, Metapher für erlesenen Wein' = DULAT qʕl (II), not height or summit",
+      "sense": "ULR-02937-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "175:2",
+      "label": "qʕl",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "175",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

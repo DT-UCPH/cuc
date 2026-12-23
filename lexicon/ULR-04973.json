@@ -1,0 +1,52 @@
+{
+  "id": "ULR-04973",
+  "language": "ugaritic",
+  "lemma": "ẓhr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: an allomorph of ṭhr; LUPT refers to ṭhr",
+      "gloss": {
+        "de": "Glanz, Reinheit",
+        "en": "brilliance, purity",
+        "he": "זוהר, טוהר",
+        "ru": "блеск, чистота",
+        "uk": "блиск, чистота"
+      },
+      "id": "ULR-04973-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4976",
+      "label": "ẓhr",
+      "page": "986",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ẓhr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "144:10",
+      "label": "ẓhr(m)",
+      "page": "144",
+      "source": "kwu"
+    }
+  ]
+}

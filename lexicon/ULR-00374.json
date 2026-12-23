@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00374",
+  "language": "ugaritic",
+  "lemma": "/ġ-w-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "sich vergehen; schreien",
+        "en": "to transgress; to shout",
+        "he": "לחטוא; לצעוק",
+        "ru": "согрешать; кричать",
+        "uk": "грішити; кричати"
+      },
+      "id": "ULR-00374-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1717",
+      "label": "/ġ-w-y/",
+      "page": "323",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ġ-w-y/",
+      "key": "1:|ɣ-w-y|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ġwy",
+      "note": "the LUPT root ġwy is the root /ġ-w-y/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "39:7",
+      "label": "√ġwy",
+      "page": "39",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 328, the page of the DULAT article; 1 KTU line in common with DULAT",
+      "key": "144:2",
+      "label": "ġwy / ʿwh",
+      "page": "144",
+      "source": "halayqa"
+    }
+  ]
+}

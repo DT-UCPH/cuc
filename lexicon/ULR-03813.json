@@ -1,0 +1,59 @@
+{
+  "homonym": "IV",
+  "id": "ULR-03813",
+  "language": "ugaritic",
+  "lemma": "ġr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Angreifer, Eindringling",
+        "en": "invader, attacker",
+        "he": "פולש, תוקף",
+        "ru": "захватчик, нападающий",
+        "uk": "загарбник, нападник"
+      },
+      "id": "ULR-03813-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1694",
+      "label": "ġr (IV)",
+      "page": "321",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġr (IV)",
+      "key": "1:|ɣ-w-r| (2)#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ġr-IV",
+      "note": "'Angreifer, Räuber' = DULAT ġr (IV) 'invader, attacker'",
+      "sense": "ULR-03813-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "38:12",
+      "label": "ġr₄*",
+      "page": "38",
+      "source": "kwu"
+    }
+  ]
+}

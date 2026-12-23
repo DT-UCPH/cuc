@@ -1,0 +1,58 @@
+{
+  "homonym": "I",
+  "id": "ULR-01322",
+  "language": "ugaritic",
+  "lemma": "gd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Koriander",
+        "en": "coriander",
+        "he": "כוסבר",
+        "ru": "кориандр",
+        "uk": "коріандр"
+      },
+      "id": "ULR-01322-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1516",
+      "label": "gd (I)",
+      "page": "290",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gd (I)",
+      "key": "1:|g-d(-d)| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "gd-II",
+      "note": "Koriander = coriander.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "34:5",
+      "label": "gd",
+      "page": "34",
+      "source": "kwu"
+    }
+  ]
+}

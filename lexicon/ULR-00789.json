@@ -1,0 +1,67 @@
+{
+  "homonym": "III",
+  "id": "ULR-00789",
+  "language": "ugaritic",
+  "lemma": "ản",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kraft",
+        "en": "strength",
+        "he": "כוח",
+        "ru": "сила",
+        "uk": "сила"
+      },
+      "id": "ULR-00789-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "433",
+      "label": "ản (III)",
+      "page": "73–74",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ản (III)",
+      "key": "1:|ʔ-w-n|#3",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "an-II",
+      "note": "Kraft = strength.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "5:13",
+      "label": "an₂*",
+      "page": "5",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 76, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "68:2",
+      "label": "(a)(w)n",
+      "page": "68",
+      "source": "halayqa"
+    }
+  ]
+}

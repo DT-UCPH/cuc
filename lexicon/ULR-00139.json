@@ -1,0 +1,58 @@
+{
+  "id": "ULR-00139",
+  "language": "ugaritic",
+  "lemma": "/k-ḥ-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "verbergen, leugnen",
+        "en": "to hide, deny",
+        "he": "לכחד, להכחיש",
+        "ru": "скрывать, отрицать",
+        "uk": "приховувати, заперечувати"
+      },
+      "id": "ULR-00139-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2238",
+      "label": "/k-ḥ-d/",
+      "page": "429",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /k-ḥ-d/",
+      "key": "1:|k-ħ-d|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "kḥd",
+      "note": "the LUPT root kḥd is the root /k-ḥ-d/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "56:10",
+      "label": "√kḥd",
+      "page": "56",
+      "source": "kwu"
+    }
+  ]
+}

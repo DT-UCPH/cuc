@@ -1,0 +1,59 @@
+{
+  "id": "ULR-02972",
+  "language": "ugaritic",
+  "lemma": "rbṣ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Aufseher",
+        "en": "overseer",
+        "he": "משגיח",
+        "ru": "надзиратель",
+        "uk": "наглядач"
+      },
+      "id": "ULR-02972-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3616",
+      "label": "rbṣ",
+      "page": "720",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|r-b-ṣ́|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "rbṣ-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "105:1",
+      "label": "rbṣ",
+      "page": "105",
+      "source": "kwu"
+    }
+  ]
+}

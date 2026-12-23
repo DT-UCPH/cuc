@@ -1,0 +1,69 @@
+{
+  "id": "ULR-00142",
+  "language": "ugaritic",
+  "lemma": "/l-m-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "lernen, erfahren, Kenntnis erlangen",
+        "en": "to learn, become aware or informed",
+        "he": "ללמוד, להיוודע, להתעדכן",
+        "ru": "учиться, узнавать, получать сведения",
+        "uk": "вчитися, дізнаватися, одержувати відомості"
+      },
+      "id": "ULR-00142-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "lehren, unterweisen",
+        "en": "to teach, train",
+        "he": "ללמד, להדריך",
+        "ru": "учить, обучать",
+        "uk": "вчити, навчати"
+      },
+      "id": "ULR-00142-2",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2507",
+      "label": "/l-m-d/",
+      "page": "495",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "lmd-I",
+      "note": "the D-stem 'teach, instruct' belongs to /l-m-d/, not the student/apprentice noun",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|l-m-d|#1",
+      "note": "'to learn, become aware, informed' is the G-stem sense of /l-m-d/; DULAT's 'teach, train' is the D stem of the same root",
+      "sense": "ULR-00142-1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "65:9",
+      "label": "√lmd",
+      "page": "65",
+      "source": "kwu"
+    }
+  ]
+}

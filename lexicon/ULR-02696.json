@@ -1,0 +1,55 @@
+{
+  "id": "ULR-02696",
+  "language": "ugaritic",
+  "lemma": "pỉl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "eine Mehlsorte",
+        "en": "a kind of flour",
+        "he": "סוג קמח",
+        "ru": "вид муки",
+        "uk": "вид борошна"
+      },
+      "id": "ULR-02696-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3238",
+      "label": "pỉl",
+      "page": "648",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|p-ʔ-l|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0146",
+      "label": "paʾalu",
+      "note": "The article mentions this word; its relation to the Akkadian word is doubtful.",
+      "page": "98",
+      "source": "eda"
+    }
+  ]
+}

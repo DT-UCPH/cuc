@@ -1,0 +1,41 @@
+{
+  "homonym": "II",
+  "id": "ULR-02676",
+  "language": "ugaritic",
+  "lemma": "pdr",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, KWU, GlOS",
+      "gloss": {
+        "de": "Gottesname",
+        "en": "divine name",
+        "he": "שם אל",
+        "ru": "имя божества",
+        "uk": "ім'я божества"
+      },
+      "id": "ULR-02676-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3267",
+      "label": "pdr (II)",
+      "page": "652–653",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pdr (II)",
+      "key": "2:|p-D-r| (2)#1",
+      "source": "glos"
+    }
+  ]
+}

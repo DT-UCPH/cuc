@@ -1,0 +1,42 @@
+{
+  "id": "ULR-01476",
+  "language": "ugaritic",
+  "lemma": "hnm",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PART; gloss: DULAT, Halayqa, CUC lexicon",
+      "gloss": {
+        "de": "siehe; nun",
+        "en": "behold; now",
+        "he": "הנה; עתה",
+        "ru": "вот; теперь",
+        "uk": "ось; тепер"
+      },
+      "id": "ULR-01476-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1774",
+      "label": "hnm",
+      "page": "340",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 344, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "150:2",
+      "label": "hnm",
+      "page": "150",
+      "source": "halayqa"
+    }
+  ]
+}

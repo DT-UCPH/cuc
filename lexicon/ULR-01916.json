@@ -1,0 +1,59 @@
+{
+  "homonym": "I",
+  "id": "ULR-01916",
+  "language": "ugaritic",
+  "lemma": "kt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Krug, Kanne; Flüssigkeitsmaß",
+        "en": "pitcher, jar; a liquid measure",
+        "he": "כד, קנקן; מידת נוזלים",
+        "ru": "кувшин; мера жидкости",
+        "uk": "глек; міра рідини"
+      },
+      "id": "ULR-01916-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2394",
+      "label": "kt (I)",
+      "page": "463",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kt (I)",
+      "key": "1:|k-ʔ-w/y|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "kt-II",
+      "note": "'(große) Kanne, zugleich ein Flüssigkeitsmaß' = DULAT kt (I) 'pitcher'",
+      "sense": "ULR-01916-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "61:2",
+      "label": "kt₂",
+      "page": "61",
+      "source": "kwu"
+    }
+  ]
+}

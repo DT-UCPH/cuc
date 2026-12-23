@@ -1,0 +1,74 @@
+{
+  "id": "ULR-02762",
+  "language": "ugaritic",
+  "lemma": "prsḥ",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "niederfallen",
+        "en": "to collapse",
+        "he": "לקרוס",
+        "ru": "падать",
+        "uk": "падати"
+      },
+      "id": "ULR-02762-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3383",
+      "label": "prsḥ",
+      "page": "672",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states prsḥ",
+      "key": "2:|p-r-s-ħ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "prsḥ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "96:13",
+      "label": "√prsḥ",
+      "page": "96",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0548",
+      "label": "naParSuƆum",
+      "note": "The article mentions this word; its relation to the Akkadian word is doubtful.",
+      "page": "313",
+      "source": "eda"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0552",
+      "label": "napalsuḫu",
+      "note": "The article compares this verb with an Akkadian word of the same root.",
+      "page": "315",
+      "source": "eda"
+    }
+  ]
+}

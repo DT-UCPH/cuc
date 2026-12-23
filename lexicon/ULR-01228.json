@@ -1,0 +1,39 @@
+{
+  "id": "ULR-01228",
+  "language": "ugaritic",
+  "lemma": "dgt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to mdgt: ULR-02093; gloss: DULAT",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
+      "id": "ULR-01228-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1374",
+      "label": "dgt",
+      "page": "265–266",
+      "source": "dulat"
+    }
+  ],
+  "variants": [
+    "ULR-02093"
+  ]
+}

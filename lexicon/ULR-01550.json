@@ -1,0 +1,51 @@
+{
+  "id": "ULR-01550",
+  "language": "ugaritic",
+  "lemma": "ỉky",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PART; gloss: DULAT, KWU, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "wie?",
+        "en": "what of?, how?",
+        "he": "איך?",
+        "ru": "как же?",
+        "uk": "як же?"
+      },
+      "id": "ULR-01550-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "257",
+      "label": "ỉky",
+      "page": "44",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "9:14",
+      "label": "iky",
+      "page": "9",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 46, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "45:4",
+      "label": "ʾ(i)k(y)",
+      "page": "45",
+      "source": "halayqa"
+    }
+  ]
+}

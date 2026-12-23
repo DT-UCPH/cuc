@@ -1,0 +1,123 @@
+{
+  "homonym": "III",
+  "id": "ULR-02662",
+  "language": "ugaritic",
+  "lemma": "p",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Mund, Maul",
+        "en": "mouth, snout",
+        "he": "פה, לוע",
+        "ru": "рот, пасть",
+        "uk": "рот, паща"
+      },
+      "id": "ULR-02662-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Öffnung, Vulva",
+        "en": "orifice, vulva",
+        "he": "פתח, ערווה",
+        "ru": "отверстие, вульва",
+        "uk": "отвір, вульва"
+      },
+      "id": "ULR-02662-2",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Stimme",
+        "en": "voice",
+        "he": "קול",
+        "ru": "голос",
+        "uk": "голос"
+      },
+      "id": "ULR-02662-3",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3236",
+      "label": "p (III)",
+      "page": "647–648",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states p (III)",
+      "key": "2:|p(-w/y)|#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "p-II",
+      "note": "Mund = mouth.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "p-II",
+      "note": "'mouth' (confirming the auto-link)",
+      "sense": "ULR-02662-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "93:6",
+      "label": "p₂",
+      "page": "93",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 657, the page of the DULAT article; 9 KTU lines in common with DULAT; same gloss",
+      "key": "250:1",
+      "label": "p(y/h)",
+      "page": "250",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 657, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "250:2",
+      "label": "(lp(y)",
+      "page": "250",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0111",
+      "label": "pû",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "76",
+      "source": "eda"
+    }
+  ]
+}

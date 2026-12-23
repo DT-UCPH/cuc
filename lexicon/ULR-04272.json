@@ -1,0 +1,77 @@
+{
+  "id": "ULR-04272",
+  "language": "ugaritic",
+  "lemma": "ʕšt(y)",
+  "pos": "numeral",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "eins",
+        "en": "one",
+        "he": "אחד",
+        "ru": "один",
+        "uk": "один"
+      },
+      "id": "ULR-04272-1",
+      "pos": "numeral"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1065",
+      "label": "ʕšt(y)",
+      "page": "187",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕšt(y)",
+      "key": "1:|ʕ-s1-t-y|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "20:19",
+      "label": "ʿšt",
+      "page": "20",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "20:20",
+      "label": "ʿšty",
+      "page": "20",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 190, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "94:1",
+      "label": "ʿšt(y)",
+      "page": "94",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "521b-538",
+      "label": "ʕšty",
+      "page": "521",
+      "source": "richter"
+    }
+  ],
+  "variants": [
+    "ULR-05454",
+    "ULR-05455"
+  ]
+}

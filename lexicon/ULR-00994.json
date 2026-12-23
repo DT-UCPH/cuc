@@ -1,0 +1,101 @@
+{
+  "homonym": "I",
+  "id": "ULR-00994",
+  "language": "ugaritic",
+  "lemma": "ảṯr",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "danach, später; hinten",
+        "en": "then, afterwards; behind",
+        "he": "אחר כך, לאחר מכן; מאחור",
+        "ru": "затем, потом; позади",
+        "uk": "потім, згодом; позаду"
+      },
+      "id": "ULR-00994-1",
+      "pos": "adverb"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "hinter, nach, im Gefolge von",
+        "en": "behind, after, in the train of",
+        "he": "אחרי, בעקבות",
+        "ru": "за, после, вслед за",
+        "uk": "за, після, услід за"
+      },
+      "id": "ULR-00994-2",
+      "pos": "preposition"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "724",
+      "label": "ảṯr (I)",
+      "page": "124",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảṯr (I)",
+      "key": "1:|ʔ-θ-r|#4",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "aṯr-II",
+      "note": "im Gefolge von, hinter, nach = behind/after.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "aṯr-III",
+      "note": "'hinten, dann, später' = the adverbial sense of DULAT ảṯr (I)",
+      "sense": "ULR-00994-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảṯr",
+      "note": "prep. 'behind, after' = the prepositional sense (confirming the auto-link)",
+      "sense": "ULR-00994-2",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "8:2",
+      "label": "aṯr",
+      "page": "8",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "8:3",
+      "label": "aṯr",
+      "page": "8",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 127, the page of the DULAT article; 9 KTU lines in common with DULAT; same gloss",
+      "key": "66:3",
+      "label": "ʾ(a)ṯ/šr",
+      "page": "66",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "ULR-04392",
+  "language": "ugaritic",
+  "lemma": "ḥnt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Gunst",
+        "en": "favour, kindness",
+        "he": "חנינה, חסד",
+        "ru": "милость",
+        "uk": "ласка"
+      },
+      "id": "ULR-04392-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1880",
+      "label": "ḥnt",
+      "page": "361–362",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥnt",
+      "key": "1:|ħ-n-n|#15",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥnt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "46:4",
+      "label": "ḥnt",
+      "page": "46",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 366, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "161:1",
+      "label": "ḥnt",
+      "page": "161",
+      "source": "halayqa"
+    }
+  ]
+}

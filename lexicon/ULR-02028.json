@@ -1,0 +1,59 @@
+{
+  "id": "ULR-02028",
+  "language": "ugaritic",
+  "lemma": "lpš",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gewand",
+        "en": "garment, cloak",
+        "he": "לבוש",
+        "ru": "одежда, плащ",
+        "uk": "одяг, плащ"
+      },
+      "id": "ULR-02028-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2513",
+      "label": "lpš",
+      "page": "496",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lpš",
+      "key": "2:|l-b-s1|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "lpš",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "65:15",
+      "label": "lpš",
+      "page": "65",
+      "source": "kwu"
+    }
+  ]
+}

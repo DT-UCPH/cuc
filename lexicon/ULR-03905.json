@@ -1,0 +1,64 @@
+{
+  "homonym": "II",
+  "id": "ULR-03905",
+  "language": "ugaritic",
+  "lemma": "šlm",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Heilsopfer, Gemeinschaftsopfer",
+        "en": "peace-offering, communion sacrifice",
+        "he": "זבח שלמים",
+        "ru": "мирная жертва",
+        "uk": "мирна жертва"
+      },
+      "id": "ULR-03905-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4041",
+      "label": "šlm (II)",
+      "page": "808",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šlm (II)",
+      "key": "2:|s1-l-m|#8",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šlm-II",
+      "note": "'ein Opferbegriff' = DULAT šlm (II) 'communion victim / peace-offering'",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "119:12",
+      "label": "šlm₃*",
+      "page": "119",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 819, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "324:2",
+      "label": "šlm₂",
+      "page": "324",
+      "source": "halayqa"
+    }
+  ]
+}

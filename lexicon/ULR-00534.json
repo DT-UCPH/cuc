@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00534",
+  "language": "ugaritic",
+  "lemma": "/ḫ-r-b/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "vertrocknen",
+        "en": "to dry up",
+        "he": "לחרוב",
+        "ru": "высыхать",
+        "uk": "висихати"
+      },
+      "id": "ULR-00534-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2098",
+      "label": "/ḫ-r-b/",
+      "page": "398",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-r-b/",
+      "key": "1:|x-r-b|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "52:9",
+      "label": "√ḫrb",
+      "page": "52",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḫrb-I",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "ULR-00503",
+  "language": "ugaritic",
+  "lemma": "/ḥ-g-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, LUPT, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "gürten",
+        "en": "to gird",
+        "he": "לחגור",
+        "ru": "опоясывать",
+        "uk": "оперізувати"
+      },
+      "id": "ULR-00503-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1838",
+      "label": "/ḥ-g-r/",
+      "page": "353",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥgr",
+      "note": "the LUPT root ḥgr is the root /ḥ-g-r/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "44:10",
+      "label": "√ḥgr",
+      "page": "44",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 358, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "156:2",
+      "label": "ḥgr",
+      "page": "156",
+      "source": "halayqa"
+    }
+  ]
+}

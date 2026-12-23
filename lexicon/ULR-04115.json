@@ -1,0 +1,67 @@
+{
+  "homonym": "I",
+  "id": "ULR-04115",
+  "language": "ugaritic",
+  "lemma": "ʕgl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kalb, Jungstier",
+        "en": "calf, bullock",
+        "he": "עגל",
+        "ru": "телёнок, бычок",
+        "uk": "теля, бичок"
+      },
+      "id": "ULR-04115-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "893",
+      "label": "ʕgl (I)",
+      "page": "149–150",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "1:|ʕ-g-l| (1)#3",
+      "note": "CORRECTION of an auto-link to ULR-04116 (ʕgl (II), a proper name): 'calf' is DULAT ʕgl (I)",
+      "sense": "ULR-04115-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁgl",
+      "note": "'Jungstier, Kalb' = DULAT ʕgl (I)",
+      "sense": "ULR-04115-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 153, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "77:2",
+      "label": "gl",
+      "page": "77",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "CALF",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "ULR-03522",
+  "language": "ugaritic",
+  "lemma": "wn",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to w: ULR-03519; gloss: DULAT, KWU, Halayqa, LUPT",
+      "gloss": {
+        "de": "und siehe",
+        "en": "and behold",
+        "he": "והנה",
+        "ru": "и вот",
+        "uk": "і ось"
+      },
+      "id": "ULR-03522-1",
+      "pos": "conjunction"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4683",
+      "label": "wn",
+      "page": "929",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "wn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "136:12",
+      "label": "wn",
+      "page": "136",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 942, the page of the DULAT article",
+      "key": "150:3",
+      "label": "w(h)n",
+      "page": "150",
+      "source": "halayqa"
+    }
+  ]
+}

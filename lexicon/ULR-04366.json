@@ -1,0 +1,52 @@
+{
+  "id": "ULR-04366",
+  "language": "ugaritic",
+  "lemma": "ḥll",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Entweihung, Reinigung",
+        "en": "purification",
+        "he": "חילול, טיהור",
+        "ru": "очищение",
+        "uk": "очищення"
+      },
+      "id": "ULR-04366-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1850",
+      "label": "ḥll",
+      "page": "355–356",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥll",
+      "key": "1:|ħ-l-l| (1)#7",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 360, the page of the DULAT article; 1 KTU line in common with DULAT",
+      "key": "157:1",
+      "label": "ḥll",
+      "page": "157",
+      "source": "halayqa"
+    }
+  ]
+}

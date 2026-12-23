@@ -1,0 +1,59 @@
+{
+  "homonym": "I",
+  "id": "ULR-02675",
+  "language": "ugaritic",
+  "lemma": "pdr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Stadt, befestigte Stadt",
+        "en": "town, fortified city",
+        "he": "עיר, עיר מבוצרת",
+        "ru": "город, укреплённый город",
+        "uk": "місто, укріплене місто"
+      },
+      "id": "ULR-02675-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3266",
+      "label": "pdr (I)",
+      "page": "652",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pdr (I)",
+      "key": "2:|p-D-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "pdr",
+      "note": "'(befestigte) Stadt' = DULAT pdr (I) 'town, city'",
+      "sense": "ULR-02675-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "94:7",
+      "label": "pdr",
+      "page": "94",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "ULR-01725",
+  "language": "ugaritic",
+  "lemma": "ỉṯl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Speichel",
+        "en": "saliva",
+        "he": "רוק",
+        "ru": "слюна",
+        "uk": "слина"
+      },
+      "id": "ULR-01725-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "717",
+      "label": "ỉṯl",
+      "page": "122",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉṯl",
+      "key": "1:|ʔ-θ-l|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "iṯl",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "12:2",
+      "label": "iṯl",
+      "page": "12",
+      "source": "kwu"
+    }
+  ]
+}

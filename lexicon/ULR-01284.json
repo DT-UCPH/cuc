@@ -1,0 +1,59 @@
+{
+  "homonym": "I",
+  "id": "ULR-01284",
+  "language": "ugaritic",
+  "lemma": "drt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Kleie, Spreu; Futtergetreide",
+        "en": "bran, chaff; a grain used as fodder",
+        "he": "סובין, מוץ; דגן למספוא",
+        "ru": "отруби, мякина; кормовое зерно",
+        "uk": "висівки, полова; кормове зерно"
+      },
+      "id": "ULR-01284-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1447",
+      "label": "drt (I)",
+      "page": "280",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states drt (I)",
+      "key": "1:|ð-r-y|#6",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "drt",
+      "note": "'eine Getreideart, auch Tierfutter, viell. Kleie' = DULAT drt (I) 'bran, chaff'",
+      "sense": "ULR-01284-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "31:15",
+      "label": "drt",
+      "page": "31",
+      "source": "kwu"
+    }
+  ]
+}

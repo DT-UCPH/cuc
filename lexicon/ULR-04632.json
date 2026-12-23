@@ -1,0 +1,65 @@
+{
+  "id": "ULR-04632",
+  "language": "ugaritic",
+  "lemma": "ḫḏ(ḏ)",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Platzregen",
+        "en": "downpour",
+        "he": "סופה",
+        "ru": "ливень",
+        "uk": "злива"
+      },
+      "id": "ULR-04632-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1997",
+      "label": "ḫḏ(ḏ)",
+      "page": "382",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫḏ(ḏ)",
+      "key": "1:|x-ð-ð|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "50:6",
+      "label": "ḫḏ",
+      "page": "50",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "50:7",
+      "label": "ḫḏḏ",
+      "page": "50",
+      "source": "kwu"
+    }
+  ],
+  "variants": [
+    "ULR-05496",
+    "ULR-05497"
+  ]
+}

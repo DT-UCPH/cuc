@@ -1,0 +1,75 @@
+{
+  "id": "ULR-01706",
+  "language": "ugaritic",
+  "lemma": "ỉšd",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Bein",
+        "en": "leg",
+        "he": "רגל",
+        "ru": "нога",
+        "uk": "нога"
+      },
+      "id": "ULR-01706-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "662",
+      "label": "ỉšd",
+      "page": "112–113",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉšd",
+      "key": "1:|ʔ/y-S-D|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ỉšd",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "išd",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "11:10",
+      "label": "išd-",
+      "page": "11",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "111:1",
+      "label": "ʔšd",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "111",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

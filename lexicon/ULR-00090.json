@@ -1,0 +1,49 @@
+{
+  "id": "ULR-00090",
+  "language": "ugaritic",
+  "lemma": "/d-r(-r)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "reichlich fließen",
+        "en": "to flow abundantly",
+        "he": "לזרום בשפע",
+        "ru": "обильно течь",
+        "uk": "рясно текти"
+      },
+      "id": "ULR-00090-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1445",
+      "label": "/d-r(-r)/",
+      "page": "279",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /d-r(-r)/",
+      "key": "1:|d-r-r|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "126:5",
+      "label": "ṭt d(w)r",
+      "page": "126",
+      "source": "halayqa"
+    }
+  ]
+}

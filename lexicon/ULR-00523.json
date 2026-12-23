@@ -1,0 +1,43 @@
+{
+  "homonym": "II",
+  "id": "ULR-00523",
+  "language": "ugaritic",
+  "lemma": "/ḥ-š/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, CUC lexicon",
+      "gloss": {
+        "de": "fühlen",
+        "en": "to feel, sense",
+        "he": "לחוש",
+        "ru": "чувствовать",
+        "uk": "відчувати"
+      },
+      "id": "ULR-00523-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1928",
+      "label": "/ḥ-š/ (II)",
+      "page": "370",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 374, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "164:4",
+      "label": "ḥš",
+      "page": "164",
+      "source": "halayqa"
+    }
+  ]
+}

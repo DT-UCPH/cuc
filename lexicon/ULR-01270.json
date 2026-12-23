@@ -1,0 +1,76 @@
+{
+  "id": "ULR-01270",
+  "language": "ugaritic",
+  "lemma": "dprn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Wacholder",
+        "en": "juniper",
+        "he": "ערער",
+        "ru": "можжевельник",
+        "uk": "ялівець"
+      },
+      "id": "ULR-01270-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1426",
+      "label": "dprn",
+      "page": "275",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|d-p-r| (1)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "dprn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "31:3",
+      "label": "dprn",
+      "page": "31",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "522b-518",
+      "label": "dprn",
+      "page": "522",
+      "source": "richter"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "119:2",
+      "label": "dpr",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "119",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

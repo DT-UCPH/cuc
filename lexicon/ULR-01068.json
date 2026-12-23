@@ -1,0 +1,83 @@
+{
+  "homonym": "I",
+  "id": "ULR-01068",
+  "language": "ugaritic",
+  "lemma": "bn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Sohn",
+        "en": "son",
+        "he": "בן",
+        "ru": "сын",
+        "uk": "син"
+      },
+      "id": "ULR-01068-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1211",
+      "label": "bn (I)",
+      "page": "222–225",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bn (I)",
+      "key": "1:|b-n|#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bn-I",
+      "note": "'son'",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bn-I",
+      "note": "'Sohn' = DULAT bn (I) 'son'",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "25:2",
+      "label": "bn₁",
+      "page": "25",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 224, the page of the DULAT article; 22 KTU lines in common with DULAT; same gloss",
+      "key": "108:1",
+      "label": "bn",
+      "page": "108",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0639",
+      "label": "binu",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "356",
+      "source": "eda"
+    }
+  ]
+}

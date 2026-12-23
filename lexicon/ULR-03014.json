@@ -1,0 +1,69 @@
+{
+  "homonym": "II",
+  "id": "ULR-03014",
+  "language": "ugaritic",
+  "lemma": "rq",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "dünn, fein",
+        "en": "thin, fine",
+        "he": "רק, דק",
+        "ru": "тонкий",
+        "uk": "тонкий"
+      },
+      "id": "ULR-03014-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3680",
+      "label": "rq (II)",
+      "page": "733–734",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rq (II)",
+      "key": "2:|r-ḳ-ḳ| (1)#4",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "rq-I",
+      "note": "dünn, fein = fine/thin.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "107:12",
+      "label": "rq₁",
+      "page": "107",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 745, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "290:1",
+      "label": "rq",
+      "page": "290",
+      "source": "halayqa"
+    }
+  ]
+}

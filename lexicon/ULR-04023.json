@@ -1,0 +1,68 @@
+{
+  "id": "ULR-04023",
+  "language": "ugaritic",
+  "lemma": "ššmn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Sesam",
+        "en": "sesame",
+        "he": "שומשום",
+        "ru": "кунжут",
+        "uk": "кунжут"
+      },
+      "id": "ULR-04023-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4170",
+      "label": "ššmn",
+      "page": "834",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|s1-m-s1-m| (2)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ššmn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "124:3",
+      "label": "ššmn",
+      "page": "124",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 847, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "328:1",
+      "label": "ššmn / š(m)šm(n)",
+      "page": "328",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "ULR-04729",
+  "language": "ugaritic",
+  "lemma": "ṣṣ",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Salzwerk, Saline",
+        "en": "salt works, salt pan",
+        "he": "מפעל מלח, בריכת אידוי למלח",
+        "ru": "соляной промысел, солеварня",
+        "uk": "соляний промисел, солеварня"
+      },
+      "id": "ULR-04729-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3936",
+      "label": "ṣṣ",
+      "page": "781",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṣṣ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "115:9",
+      "label": "ṣṣ",
+      "page": "115",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "310:4",
+      "label": "ṣ(y)ṣ",
+      "page": "310",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "170:2",
+      "label": "ṣyṣ",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "170",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

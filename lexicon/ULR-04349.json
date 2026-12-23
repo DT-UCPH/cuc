@@ -1,0 +1,75 @@
+{
+  "homonym": "II",
+  "id": "ULR-04349",
+  "language": "ugaritic",
+  "lemma": "ḥdṯ",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Neumond",
+        "en": "new moon",
+        "he": "מולד הירח",
+        "ru": "новолуние",
+        "uk": "молодик"
+      },
+      "id": "ULR-04349-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1826",
+      "label": "ḥdṯ (II)",
+      "page": "351",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥdṯ (II)",
+      "key": "1:|ħ-d-θ|#8",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ḥdṯ-III",
+      "note": "Neumond = new moon.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥdṯ-II",
+      "note": "'new moon' (confirming the auto-link)",
+      "sense": "ULR-04349-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "44:5",
+      "label": "ḥdṯ₂",
+      "page": "44",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "5 KTU lines in common with DULAT; same gloss",
+      "key": "155:2",
+      "label": "ḥdḏŠ",
+      "page": "155",
+      "source": "halayqa"
+    }
+  ]
+}

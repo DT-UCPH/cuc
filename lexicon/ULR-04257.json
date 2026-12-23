@@ -1,0 +1,75 @@
+{
+  "homonym": "II",
+  "id": "ULR-04257",
+  "language": "ugaritic",
+  "lemma": "ʕz",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Ziege, Zicklein",
+        "en": "goat, kid, caprine animal",
+        "he": "עז, גדי",
+        "ru": "коза, козлёнок",
+        "uk": "коза, козеня"
+      },
+      "id": "ULR-04257-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1099",
+      "label": "ʕz (II)",
+      "page": "193",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕz (II)",
+      "key": "1:|ʕ-n-z|#3",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ˁz-III",
+      "note": "Ziege = goat.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ʿz-I",
+      "note": "/ʿizzu/ 'goat' (confirming the auto-link)",
+      "sense": "ULR-04257-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "22:2",
+      "label": "ʿz₃",
+      "page": "22",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 196, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "86:2",
+      "label": "ʿz",
+      "page": "86",
+      "source": "halayqa"
+    }
+  ]
+}

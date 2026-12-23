@@ -1,0 +1,43 @@
+{
+  "id": "ULR-03727",
+  "language": "ugaritic",
+  "lemma": "yḥr",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to ḥrn: ULR-04405; gloss: DULAT",
+      "gloss": {
+        "de": "Ḥorān",
+        "en": "Horon",
+        "he": "חורון",
+        "ru": "Хорон",
+        "uk": "Хорон"
+      },
+      "id": "ULR-03727-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4779",
+      "label": "yḥr",
+      "page": "947",
+      "source": "dulat"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "HORON",
+      "note": "The article is about the god Horon; it does not mention the spelling yḥr.",
+      "source": "ddd"
+    }
+  ],
+  "variants": [
+    "ULR-04405"
+  ]
+}

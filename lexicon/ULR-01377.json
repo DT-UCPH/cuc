@@ -1,0 +1,68 @@
+{
+  "homonym": "I",
+  "id": "ULR-01377",
+  "language": "ugaritic",
+  "lemma": "gn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Garten, Obstgarten; Friedhof, königliches Pantheon",
+        "en": "garden, orchard; cemetery, royal pantheon",
+        "he": "גן, פרדס; בית קברות, פנתאון מלכותי",
+        "ru": "сад; кладбище, царский пантеон",
+        "uk": "сад; цвинтар, царський пантеон"
+      },
+      "id": "ULR-01377-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1578",
+      "label": "gn (I)",
+      "page": "299",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gn (I)",
+      "key": "1:|g-n-n| (2)#6",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gn",
+      "note": "'Garten, kultiviertes Land' = DULAT gn (I)",
+      "sense": "ULR-01377-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "35:8",
+      "label": "gn",
+      "page": "35",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 302, the page of the DULAT article; 8 KTU lines in common with DULAT; same gloss",
+      "key": "137:4",
+      "label": "gn",
+      "page": "137",
+      "source": "halayqa"
+    }
+  ]
+}

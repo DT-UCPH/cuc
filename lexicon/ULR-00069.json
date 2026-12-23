@@ -1,0 +1,102 @@
+{
+  "id": "ULR-00069",
+  "language": "ugaritic",
+  "lemma": "/b-ʔ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "eintreten, kommen, ankommen oder erreichen",
+        "en": "to enter, come, arrive or reach",
+        "he": "להיכנס, לבוא, להגיע",
+        "ru": "входить, приходить, прибывать или достигать",
+        "uk": "входити, приходити, прибувати або досягати"
+      },
+      "id": "ULR-00069-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1112",
+      "label": "/b-ʔ/",
+      "page": "200",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-ʔ/",
+      "key": "1:|b-w-ʔ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "bwˀ",
+      "note": "the same verb as /b-ʔ/; Halayqa 116:2 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "√bwʾ",
+      "note": "the same verb as /b-ʔ/; Halayqa 116:2 describes it",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "tbi",
+      "note": "the same verb as /b-ʔ/; Halayqa 116:2 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "27:16",
+      "label": "√bwʾ",
+      "page": "27",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "126:3",
+      "label": "tbi",
+      "page": "126",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 203, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "116:2",
+      "label": "b(w)’",
+      "page": "116",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0119",
+      "label": "bâʾu",
+      "note": "The article compares this verb with an Akkadian word of the same root.",
+      "page": "79",
+      "source": "eda"
+    }
+  ]
+}

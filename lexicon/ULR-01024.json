@@ -1,0 +1,107 @@
+{
+  "id": "ULR-01024",
+  "language": "ugaritic",
+  "lemma": "bdl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Handelsagent, Vertreter oder Stellvertreter",
+        "en": "commercial agent, representative or deputy",
+        "he": "סוכן מסחרי, נציג או ממלא מקום",
+        "ru": "торговый агент, представитель или заместитель",
+        "uk": "торговий агент, представник або заступник"
+      },
+      "id": "ULR-01024-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ersatzmann oder Reservist (weniger wahrscheinliche Deutung)",
+        "en": "substitute or reserve serviceman (less likely interpretation)",
+        "he": "מחליף או איש מילואים (פירוש פחות סביר)",
+        "ru": "заместитель или резервист (менее вероятное толкование)",
+        "uk": "заступник або резервіст (менш імовірне тлумачення)"
+      },
+      "id": "ULR-01024-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1164",
+      "label": "bdl",
+      "page": "214",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|b-d-l|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "bdl",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "23:8",
+      "label": "bdl*",
+      "page": "23",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "521b-653",
+      "label": "bdl",
+      "page": "521",
+      "source": "richter"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "112:3",
+      "label": "bdl",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "112",
+      "source": "huehnergard-syllabic"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0928",
+      "label": "PaT(a)lum",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "501",
+      "source": "eda"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0941",
+      "label": "bidālu",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "507",
+      "source": "eda"
+    }
+  ]
+}

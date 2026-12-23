@@ -1,0 +1,43 @@
+{
+  "id": "ULR-05311",
+  "language": "ugaritic",
+  "lemma": "tʕrrk",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT lists tʕrrk as a D form of the root ʕwr",
+      "gloss": {
+        "de": "wecken",
+        "en": "to rouse",
+        "he": "לעורר",
+        "ru": "будить",
+        "uk": "будити"
+      },
+      "id": "ULR-05311-1",
+      "pos": "verb",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "tˁrrk",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "126:1",
+      "label": "tʿrr-k",
+      "page": "126",
+      "source": "kwu"
+    }
+  ]
+}

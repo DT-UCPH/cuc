@@ -1,0 +1,84 @@
+{
+  "id": "ULR-00395",
+  "language": "ugaritic",
+  "lemma": "/š-m-ʕ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "hören, zuhören, bemerken",
+        "en": "to hear, listen to, notice",
+        "he": "לשמוע, להקשיב, להבחין",
+        "ru": "слышать, слушать, замечать",
+        "uk": "чути, слухати, помічати"
+      },
+      "id": "ULR-00395-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "aufhorchen, Acht geben",
+        "en": "to pay attention, take note",
+        "he": "לשים לב, לתת את הדעת",
+        "ru": "обращать внимание, принимать к сведению",
+        "uk": "звертати увагу, брати до відома"
+      },
+      "id": "ULR-00395-2",
+      "pos": "root",
+      "stem": "Gt"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4059",
+      "label": "/š-m-ʕ/",
+      "page": "811–812",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-m-ʕ/",
+      "key": "2:|s1-m| (2)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√šmʿ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "120:6",
+      "label": "√šmʿ",
+      "page": "120",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 823, the page of the DULAT article; 8 KTU lines in common with DULAT; same gloss",
+      "key": "326:1",
+      "label": "šmʿ",
+      "page": "326",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šmˁ",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

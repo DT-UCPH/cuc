@@ -1,0 +1,49 @@
+{
+  "id": "ULR-00547",
+  "language": "ugaritic",
+  "lemma": "/ḫ-ṭ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "erwachen",
+        "en": "to wake up",
+        "he": "להתעורר",
+        "ru": "просыпаться",
+        "uk": "прокидатися"
+      },
+      "id": "ULR-00547-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2159",
+      "label": "/ḫ-ṭ/",
+      "page": "409–410",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-ṭ/",
+      "key": "1:|x-y-ṭ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫyṭ",
+      "note": "the same verb as /ḫ-ṭ/, with the root written differently",
+      "source": "lupt"
+    }
+  ]
+}

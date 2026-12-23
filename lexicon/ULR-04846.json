@@ -1,0 +1,40 @@
+{
+  "homonym": "I",
+  "id": "ULR-04846",
+  "language": "ugaritic",
+  "lemma": "ṯmq",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Ṯamiqu, eine niedere Gottheit der rpủm",
+        "en": "Ṯamiqu, a lesser deity of the rpủm",
+        "he": "תמקו, אל משני מבני הרפאים",
+        "ru": "Тамику, младшее божество из рапиума",
+        "uk": "Таміку, молодше божество з рапіума"
+      },
+      "id": "ULR-04846-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4560",
+      "label": "ṯmq (I)",
+      "page": "904",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯmq",
+      "note": "'Göttername' = DULAT ṯmq (I), a lesser deity of the rpủm; ṯmq (II) carries no gloss",
+      "sense": "ULR-04846-1",
+      "source": "lupt"
+    }
+  ]
+}

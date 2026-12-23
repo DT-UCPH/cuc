@@ -1,0 +1,40 @@
+{
+  "id": "ULR-02927",
+  "language": "ugaritic",
+  "lemma": "qsrm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: broken context; KTU reads otherwise",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
+      "id": "ULR-02927-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3550",
+      "label": "qsrm",
+      "page": "705",
+      "source": "dulat"
+    }
+  ],
+  "uncertain": [
+    "pos"
+  ]
+}

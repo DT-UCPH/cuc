@@ -1,0 +1,71 @@
+{
+  "id": "ULR-01203",
+  "language": "ugaritic",
+  "lemma": "db",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schwelle; Bär",
+        "en": "threshold; bear",
+        "he": "מפתן; דוב",
+        "ru": "порог; медведь",
+        "uk": "поріг; ведмідь"
+      },
+      "id": "ULR-01203-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1344",
+      "label": "db",
+      "page": "258",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|d-B-B| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "db",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "28:13",
+      "label": "db",
+      "page": "28",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 260, the page of the DULAT article; same gloss",
+      "key": "119:5",
+      "label": "db",
+      "page": "119",
+      "source": "halayqa"
+    }
+  ]
+}

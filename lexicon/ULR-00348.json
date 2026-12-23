@@ -1,0 +1,84 @@
+{
+  "id": "ULR-00348",
+  "language": "ugaritic",
+  "lemma": "/y-r-ṯ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "erben, besitzen",
+        "en": "to inherit, possess",
+        "he": "לרשת, להחזיק ב־",
+        "ru": "наследовать, владеть",
+        "uk": "успадковувати, володіти"
+      },
+      "id": "ULR-00348-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "in Besitz nehmen",
+        "en": "to take possession",
+        "he": "לתפוס חזקה, להשתלט על",
+        "ru": "вступать во владение, завладевать",
+        "uk": "вступати у володіння, заволодівати"
+      },
+      "id": "ULR-00348-2",
+      "pos": "root",
+      "stem": "Gt"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4877",
+      "label": "/y-r-ṯ/",
+      "page": "967",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-r-ṯ/",
+      "key": "2:|w-r-θ| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√yrṯ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "yrṯ-I",
+      "note": "'*wrṯ, in Besitz nehmen, für sich beanspruchen' is the verbal root /y-r-ṯ/, not either yrṯ noun; the wording does not isolate its G from Gt stem",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "141:8",
+      "label": "√yrṯ",
+      "page": "141",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 982, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "367:4",
+      "label": "yrṯ/š",
+      "page": "367",
+      "source": "halayqa"
+    }
+  ]
+}

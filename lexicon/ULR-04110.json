@@ -1,0 +1,99 @@
+{
+  "homonym": "I",
+  "id": "ULR-04110",
+  "language": "ugaritic",
+  "lemma": "ʕdt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Zusammenkunft, Versammlung; Zusammenfluss",
+        "en": "assembly, gathering; confluence",
+        "he": "אספה, כינוס; מפגש זרמים",
+        "ru": "собрание, сход; слияние потоков",
+        "uk": "зібрання, сход; злиття потоків"
+      },
+      "id": "ULR-04110-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Überfließen, Überschwemmung",
+        "en": "overflowing, flooding",
+        "he": "שפע, הצפה",
+        "ru": "разлив, наводнение",
+        "uk": "розлив, повінь"
+      },
+      "id": "ULR-04110-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "882",
+      "label": "ʕdt (I)",
+      "page": "148",
+      "source": "dulat"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 3.00",
+      "key": "2:|w-ʕ-d|#3",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ˁdt-I",
+      "note": "'Zusammenkunft, Versammlung' = DULAT ʕdt (I) 'assembly'",
+      "sense": "ULR-04110-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "16:12",
+      "label": "ʿdt₁",
+      "page": "16",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; kwu 16:12 fits better",
+      "key": "16:14",
+      "label": "ʿdt₃",
+      "page": "16",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 151, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "356:2",
+      "label": "ʿdt/h",
+      "page": "356",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "COUNCIL",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

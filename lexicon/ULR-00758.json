@@ -1,0 +1,75 @@
+{
+  "homonym": "I",
+  "id": "ULR-00758",
+  "language": "ugaritic",
+  "lemma": "ảlḫn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Quartiermeister, Versorgungsoffizial",
+        "en": "quartermaster, supply official",
+        "he": "אפסנאי, פקיד אספקה",
+        "ru": "квартирмейстер, чиновник по снабжению",
+        "uk": "квартирмейстер, урядовець із постачання"
+      },
+      "id": "ULR-00758-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Müller (zugrunde liegende Berufsbezeichnung)",
+        "en": "miller (underlying occupational sense)",
+        "he": "טוחן (משמעות מקצועית יסודית)",
+        "ru": "мельник (исходное значение профессии)",
+        "uk": "мірошник (первісне значення професії)"
+      },
+      "id": "ULR-00758-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "299",
+      "label": "ảlḫn (I)",
+      "page": "53",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "1:|(ʔ-)l-x-n|#2",
+      "note": "'miller' is the underlying occupational interpretation explicitly recorded under DULAT ảlḫn (I) 'quartermaster', not the personal name",
+      "sense": "ULR-00758-2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "514b-391",
+      "label": "ảlḫn",
+      "page": "514",
+      "source": "richter"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "107:2",
+      "label": "ʔlḫn",
+      "note": "The article compares a syllabic spelling that may not belong to this word.",
+      "page": "107",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

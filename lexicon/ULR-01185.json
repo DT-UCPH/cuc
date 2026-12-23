@@ -1,0 +1,68 @@
+{
+  "id": "ULR-01185",
+  "language": "ugaritic",
+  "lemma": "bḫr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Bursche, junger Mann",
+        "en": "lad, young man",
+        "he": "בחור",
+        "ru": "юноша",
+        "uk": "юнак"
+      },
+      "id": "ULR-01185-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1178",
+      "label": "bḫr",
+      "page": "216",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bḫr",
+      "key": "1:|b-ħ-r|#8",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "bḫr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 219, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "105:3",
+      "label": "bḫ/ḥr",
+      "page": "105",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "113:1",
+      "label": "bḫr/bḥr2",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "113",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ULR-04298",
+  "language": "ugaritic",
+  "lemma": "ʕṯty",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: a scribal exercise, perhaps an error for ʕṯtry",
+      "gloss": {
+        "de": "Gottesname",
+        "en": "divine name",
+        "he": "שם אל",
+        "ru": "имя божества",
+        "uk": "ім'я божества"
+      },
+      "id": "ULR-04298-1",
+      "pos": "divine_name",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1086",
+      "label": "ʕṯty",
+      "page": "192",
+      "source": "dulat"
+    }
+  ],
+  "uncertain": [
+    "pos"
+  ]
+}

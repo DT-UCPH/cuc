@@ -1,0 +1,49 @@
+{
+  "homonym": "III",
+  "id": "ULR-01391",
+  "language": "ugaritic",
+  "lemma": "gpn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gapnu, einer der Boten Baʕlus",
+        "en": "Gapnu, one of Baʕlu's messenger-boys",
+        "he": "גפנֻ, אחד ממשרתי בעל",
+        "ru": "Гапну, вестник Ваала",
+        "uk": "Гапну, вісник Ваала"
+      },
+      "id": "ULR-01391-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1592",
+      "label": "gpn (III)",
+      "page": "301",
+      "source": "dulat"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "gpn",
+      "note": "The unnumbered LUPT deity entry is DULAT's DN homonym III.",
+      "source": "lupt"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "GEPEN",
+      "note": "The article is about this name.",
+      "source": "ddd"
+    }
+  ]
+}

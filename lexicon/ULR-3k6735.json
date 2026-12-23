@@ -1,0 +1,64 @@
+{
+  "id": "ULR-3k6735",
+  "language": "ugaritic",
+  "lemma": "ršp",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Flamme, Feuerschein",
+        "en": "flame, blaze",
+        "he": "להבה, בערה",
+        "ru": "пламя, вспышка",
+        "uk": "полум'я, спалах"
+      },
+      "id": "ULR-3k6735-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Pest, Seuche",
+        "en": "pestilence",
+        "he": "מגפה",
+        "ru": "мор, эпидемия",
+        "uk": "мор, пошесть"
+      },
+      "id": "ULR-3k6735-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3695",
+      "label": "ršp",
+      "page": "736–737",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ršp",
+      "key": "2:|r-S-p|#4",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ršp",
+      "note": "'flame' = the common-noun flame/blaze sense associated with ršp",
+      "sense": "ULR-3k6735-1",
+      "source": "huehnergard"
+    }
+  ]
+}

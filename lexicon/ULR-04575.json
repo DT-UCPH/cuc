@@ -1,0 +1,68 @@
+{
+  "id": "ULR-04575",
+  "language": "ugaritic",
+  "lemma": "ḫrk",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gitter",
+        "en": "lattice",
+        "he": "סריג",
+        "ru": "решётка",
+        "uk": "ґрати"
+      },
+      "id": "ULR-04575-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2105",
+      "label": "ḫrk",
+      "page": "399–400",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫrk",
+      "key": "1:|x-r-k|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫrk",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "52:12",
+      "label": "ḫrk",
+      "page": "52",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "174:3",
+      "label": "ḫ/ḥrk",
+      "page": "174",
+      "source": "halayqa"
+    }
+  ]
+}

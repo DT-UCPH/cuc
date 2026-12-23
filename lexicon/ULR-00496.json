@@ -1,0 +1,40 @@
+{
+  "id": "ULR-00496",
+  "language": "ugaritic",
+  "lemma": "/ḏ-k-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, CUC lexicon",
+      "gloss": {
+        "de": "gedenken, nennen",
+        "en": "to remember, name",
+        "he": "לזכור",
+        "ru": "помнить, называть",
+        "uk": "пам'ятати, називати"
+      },
+      "id": "ULR-00496-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1470",
+      "label": "/ḏ-k-r/",
+      "page": "283",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḏkr",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

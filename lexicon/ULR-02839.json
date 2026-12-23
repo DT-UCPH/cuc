@@ -1,0 +1,46 @@
+{
+  "id": "ULR-02839",
+  "language": "ugaritic",
+  "lemma": "qbl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT and GlOS: by Akkadian cognate",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schlacht",
+        "en": "battle",
+        "he": "קרב",
+        "ru": "битва",
+        "uk": "битва"
+      },
+      "id": "ULR-02839-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3449",
+      "label": "qbl",
+      "page": "681–682",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qbl",
+      "key": "1:|ḳ-b-l| (2)#2",
+      "source": "glos"
+    }
+  ]
+}

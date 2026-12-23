@@ -1,0 +1,50 @@
+{
+  "id": "ULR-01359",
+  "language": "ugaritic",
+  "lemma": "glṯ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Sturm",
+        "en": "storm",
+        "he": "סערה",
+        "ru": "буря",
+        "uk": "буря"
+      },
+      "id": "ULR-01359-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1557",
+      "label": "glṯ",
+      "page": "296",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|g-l-s1|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "glṯ-II",
+      "source": "lupt"
+    }
+  ]
+}

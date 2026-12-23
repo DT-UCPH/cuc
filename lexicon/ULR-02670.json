@@ -1,0 +1,59 @@
+{
+  "homonym": "I",
+  "id": "ULR-02670",
+  "language": "ugaritic",
+  "lemma": "pd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Haarlocke",
+        "en": "lock of hair",
+        "he": "תלתל שיער",
+        "ru": "прядь волос",
+        "uk": "пасмо волосся"
+      },
+      "id": "ULR-02670-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3255",
+      "label": "pd (I)",
+      "page": "651",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "2:|p-w-d| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "pd",
+      "note": "'Locke(n)' = DULAT pd (I) 'lock (of hair)'",
+      "sense": "ULR-02670-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "94:5",
+      "label": "pd",
+      "page": "94",
+      "source": "kwu"
+    }
+  ]
+}

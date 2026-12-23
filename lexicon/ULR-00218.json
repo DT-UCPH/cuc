@@ -1,0 +1,63 @@
+{
+  "id": "ULR-00218",
+  "language": "ugaritic",
+  "lemma": "/n-t-k/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "ausgießen, fließen",
+        "en": "to pour out, flow",
+        "he": "לשפוך, לנגר",
+        "ru": "проливать, течь",
+        "uk": "проливати, текти"
+      },
+      "id": "ULR-00218-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3211",
+      "label": "/n-t-k/",
+      "page": "642",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-t-k|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ntk",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 651, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "244:6",
+      "label": "ntk",
+      "page": "244",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ntk",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

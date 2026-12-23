@@ -1,0 +1,68 @@
+{
+  "id": "ULR-6hs80k",
+  "language": "ugaritic",
+  "lemma": "lsm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ;N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Renner, Kurier",
+        "en": "steed, courier",
+        "he": "סוס מהיר, רץ",
+        "ru": "скакун, гонец",
+        "uk": "скакун, гонець"
+      },
+      "id": "ULR-6hs80k-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2521",
+      "label": "lsm",
+      "page": "499–500",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|l-s-m|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "lsm-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "65:20",
+      "label": "lsm*",
+      "page": "65",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "143:1",
+      "label": "lsm",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "143",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

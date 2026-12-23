@@ -1,0 +1,53 @@
+{
+  "homonym": "II",
+  "id": "ULR-02140",
+  "language": "ugaritic",
+  "lemma": "mỉḫd",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Zoll",
+        "en": "customs duty",
+        "he": "מכס",
+        "ru": "пошлина",
+        "uk": "мито"
+      },
+      "id": "ULR-02140-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2559",
+      "label": "mỉḫd (II)",
+      "page": "508",
+      "source": "dulat"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "miḫd",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "105:4",
+      "label": "ʔḫd",
+      "note": "The article compares this word but takes it to mean something else.",
+      "page": "105",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

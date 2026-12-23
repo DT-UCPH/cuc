@@ -1,0 +1,56 @@
+{
+  "homonym": "I",
+  "id": "ULR-00074",
+  "language": "ugaritic",
+  "lemma": "/b-ṣ-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "genau hinsehen, prüfen oder lauern",
+        "en": "to watch closely, inspect, check or lie in wait",
+        "he": "להתבונן היטב, לבדוק, לבחון או לארוב",
+        "ru": "внимательно наблюдать, осматривать, проверять или подстерегать",
+        "uk": "уважно спостерігати, оглядати, перевіряти або підстерігати"
+      },
+      "id": "ULR-00074-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1295",
+      "label": "/b-ṣ-r/ (I)",
+      "page": "239",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-ṣ-r/ (I)",
+      "key": "1:|b-ṣ-r|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "bṣr",
+      "note": "the verbal 'inspect, watch, lie in wait' belongs to /b-ṣ-r/ (I), not the place name bṣr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "27:6",
+      "label": "√bṣr",
+      "page": "27",
+      "source": "kwu"
+    }
+  ]
+}

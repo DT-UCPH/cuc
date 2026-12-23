@@ -1,0 +1,64 @@
+{
+  "id": "ULR-02360",
+  "language": "ugaritic",
+  "lemma": "mšlḥ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Rammbock",
+        "en": "battering ram",
+        "he": "איל ניגוח",
+        "ru": "таран",
+        "uk": "таран"
+      },
+      "id": "ULR-02360-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2916",
+      "label": "mšlḥ",
+      "page": "584",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mšlḥ",
+      "key": "2:|s1-l-ħ| (1)#9",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 592, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "323:1",
+      "label": "mšlḥ",
+      "page": "323",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "181:4",
+      "label": "šlḥ",
+      "note": "The article compares this word but takes it to mean something else.",
+      "page": "181",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

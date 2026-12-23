@@ -1,0 +1,83 @@
+{
+  "id": "ULR-00327",
+  "language": "ugaritic",
+  "lemma": "/w-s-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "belehren",
+        "en": "to teach, instruct",
+        "he": "ללמד, ליסר",
+        "ru": "учить, наставлять",
+        "uk": "навчати, наставляти"
+      },
+      "id": "ULR-00327-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4689",
+      "label": "/w-s-r/",
+      "page": "930",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|w-s-r|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√wsr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ysr",
+      "note": "the same verb as /w-s-r/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "√ysr",
+      "note": "the same verb as /w-s-r/, with the root written differently",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "142:1",
+      "label": "√ysr",
+      "page": "142",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 943, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "369:1",
+      "label": "y/wsr",
+      "page": "369",
+      "source": "halayqa"
+    }
+  ]
+}

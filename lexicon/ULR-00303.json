@@ -1,0 +1,63 @@
+{
+  "id": "ULR-00303",
+  "language": "ugaritic",
+  "lemma": "/r-ḥ-q/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "fern sein, sich entfernen",
+        "en": "to be far, go away",
+        "he": "להתרחק",
+        "ru": "быть далеко, удаляться",
+        "uk": "бути далеко, віддалятися"
+      },
+      "id": "ULR-00303-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3640",
+      "label": "/r-ḥ-q/",
+      "page": "726",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-ḥ-q/",
+      "key": "2:|r-ħ-b|#10",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√rḥq",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "106:9",
+      "label": "√rḥq",
+      "page": "106",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "rḥq-I",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "ULR-02084",
+  "language": "ugaritic",
+  "lemma": "mdbr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Steppe, Wüste",
+        "en": "steppe, desert",
+        "he": "מדבר",
+        "ru": "степь, пустыня",
+        "uk": "степ, пустеля"
+      },
+      "id": "ULR-02084-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2605",
+      "label": "mdbr",
+      "page": "520",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|d-b-r| (1)#7",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mdbr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "69:6",
+      "label": "mdbr",
+      "page": "69",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 525, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "120:2",
+      "label": "mdbr",
+      "page": "120",
+      "source": "halayqa"
+    }
+  ]
+}

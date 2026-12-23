@@ -1,0 +1,48 @@
+{
+  "id": "ULR-04527",
+  "language": "ugaritic",
+  "lemma": "ḫlġl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to yṣḥm",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
+      "id": "ULR-04527-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2030",
+      "label": "ḫlġl",
+      "page": "387",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "525a-375",
+      "label": "ḫlġl",
+      "page": "525",
+      "source": "richter"
+    }
+  ],
+  "uncertain": [
+    "pos"
+  ]
+}

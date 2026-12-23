@@ -1,0 +1,72 @@
+{
+  "homonym": "I",
+  "id": "ULR-03373",
+  "language": "ugaritic",
+  "lemma": "tḥt",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "unter, unterhalb; untergeordnet",
+        "en": "under, beneath; subordinate to",
+        "he": "תחת, מתחת ל־; כפוף ל־",
+        "ru": "под; в подчинении у",
+        "uk": "під; у підпорядкуванні"
+      },
+      "id": "ULR-03373-1",
+      "pos": "preposition"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4269",
+      "label": "tḥt (I)",
+      "page": "852–853",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tḥt (I)",
+      "key": "2:|t-ħ-t|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 7.0,
+      "decided": "auto",
+      "evidence": "scored 7.00 vs 1.00",
+      "key": "tḥt",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "tḥt",
+      "note": "'an der Unterseite von, unter' = DULAT tḥt (I) prep.",
+      "sense": "ULR-03373-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "127:7",
+      "label": "tḥt",
+      "page": "127",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 865, the page of the DULAT article; 9 KTU lines in common with DULAT; same gloss",
+      "key": "336:5",
+      "label": "tḥt",
+      "page": "336",
+      "source": "halayqa"
+    }
+  ]
+}

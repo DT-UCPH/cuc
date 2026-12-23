@@ -1,0 +1,103 @@
+{
+  "id": "ULR-00560",
+  "language": "ugaritic",
+  "lemma": "/ṣ-ḥ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "ausrufen, schreien",
+        "en": "to exclaim, shout",
+        "he": "לקרוא, לצעוק",
+        "ru": "восклицать, кричать",
+        "uk": "вигукувати, кричати"
+      },
+      "id": "ULR-00560-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "einladen, rufen, sagen",
+        "en": "to invite, call, say",
+        "he": "להזמין, לקרוא, לומר",
+        "ru": "приглашать, звать, говорить",
+        "uk": "запрошувати, кликати, говорити"
+      },
+      "id": "ULR-00560-2",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "beanspruchen, behaupten",
+        "en": "to claim",
+        "he": "לטעון",
+        "ru": "заявлять, претендовать",
+        "uk": "заявляти, претендувати"
+      },
+      "id": "ULR-00560-3",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3882",
+      "label": "/ṣ-ḥ/",
+      "page": "770–771",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṣyḥ",
+      "note": "the same verb as /ṣ-ḥ/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|ṣ-w/y-ħ|#1",
+      "note": "the same verb as /ṣ-ḥ/, with the root written differently",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "√ṣyḥ",
+      "note": "the same verb as /ṣ-ḥ/, with the root written differently",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "115:15",
+      "label": "√ṣy/wḥ",
+      "page": "115",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 781, the page of the DULAT article; 12 KTU lines in common with DULAT; same gloss",
+      "key": "309:4",
+      "label": "ṣ(w)ḥ",
+      "page": "309",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "ULR-00349",
+  "language": "ugaritic",
+  "lemma": "/y-t-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "geben, übergeben, gewähren",
+        "en": "to give, hand over, grant",
+        "he": "לתת, למסור, להעניק",
+        "ru": "давать, передавать",
+        "uk": "давати, передавати"
+      },
+      "id": "ULR-00349-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4914",
+      "label": "/y-t-n/",
+      "page": "974–977",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "2:|n/w/y-D-n|#3",
+      "note": "CORRECTION of an auto-link to ULR-03678 (ytn (II), a proper name): the entry is the verb |w/y-t-n| 'to give' with its G, N/Gpass and C forms, DULAT /y-t-n/ (pp. 974ff.). GlOS names ytn (II) only in the entry's onomastic line, beside bʕltn, bʕlytn, mlkytn and tnản",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ytn",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ytn",
+      "note": "CROSS-LEMMA: '*wtn, geben' is the VERB = DULAT /y-t-n/ p.974, not ytn (I) 'a group or social class'",
+      "sense": "ULR-00349-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "aštn",
+      "note": "LUPT lists aštn as a Š form of the root ytn",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ištn",
+      "note": "LUPT lists ištn as a Š form of the root ytn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "7:16",
+      "label": "aštn",
+      "page": "7",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "11:16",
+      "label": "ištn",
+      "page": "11",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "6 KTU lines in common with DULAT; same gloss",
+      "key": "142:20",
+      "label": "√ytn",
+      "page": "142",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 990, the page of the DULAT article; 19 KTU lines in common with DULAT; same gloss",
+      "key": "371:5",
+      "label": "y/ntn",
+      "page": "371",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ttn",
+      "note": "the article is about the verb \"to give\"",
+      "source": "lupt"
+    }
+  ]
+}

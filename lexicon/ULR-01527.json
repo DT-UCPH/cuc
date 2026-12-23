@@ -1,0 +1,68 @@
+{
+  "id": "ULR-01527",
+  "language": "ugaritic",
+  "lemma": "ỉbsn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Vorratskammer",
+        "en": "storehouse",
+        "he": "מחסן",
+        "ru": "кладовая",
+        "uk": "комора"
+      },
+      "id": "ULR-01527-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "67",
+      "label": "ỉbsn",
+      "page": "14",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-b-s|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ibsn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "9:3",
+      "label": "ibsn",
+      "page": "9",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 13, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "34:2",
+      "label": "ʾ(i)bsn/t",
+      "page": "34",
+      "source": "halayqa"
+    }
+  ]
+}

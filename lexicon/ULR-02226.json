@@ -1,0 +1,42 @@
+{
+  "id": "ULR-02226",
+  "language": "ugaritic",
+  "lemma": "mny",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT: PN",
+      "gloss": {
+        "de": "Personenname",
+        "en": "personal name",
+        "he": "שם פרטי",
+        "ru": "личное имя",
+        "uk": "особове ім'я"
+      },
+      "id": "ULR-02226-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2787",
+      "label": "mny",
+      "page": "559",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 565, the page of the DULAT article",
+      "key": "219:3",
+      "label": "mny/h",
+      "page": "219",
+      "source": "halayqa"
+    }
+  ]
+}

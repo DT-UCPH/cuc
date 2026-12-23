@@ -1,0 +1,47 @@
+{
+  "id": "ULR-05071",
+  "language": "ugaritic",
+  "lemma": "ilhm",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT: a divine name",
+      "gloss": {
+        "de": "die Ilāhūma-Götter",
+        "en": "the Ilāhūma gods",
+        "he": "אלוהים, האלים אִלָהוּמַה",
+        "ru": "боги Илахума",
+        "uk": "боги Ілахума"
+      },
+      "id": "ULR-05071-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ilhm",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "9:19",
+      "label": "ilhm",
+      "page": "9",
+      "source": "kwu"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "ELOAH",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00368",
+  "language": "ugaritic",
+  "lemma": "/ġ-m-ʔ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "dürsten",
+        "en": "to be thirsty",
+        "he": "לצמוא",
+        "ru": "жаждать",
+        "uk": "відчувати спрагу"
+      },
+      "id": "ULR-00368-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1681",
+      "label": "/ġ-m-ʔ/",
+      "page": "318",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|θ̣-m-ʔ|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ġmʾ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ġmˀ",
+      "note": "the same verb as /ġ-m-ʔ/; KWU 38:6 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "38:6",
+      "label": "√ġmʾ",
+      "page": "38",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 322, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "380:5",
+      "label": "ġ/ṣm’",
+      "page": "380",
+      "source": "halayqa"
+    }
+  ]
+}

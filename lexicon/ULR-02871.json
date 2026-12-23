@@ -1,0 +1,68 @@
+{
+  "homonym": "I",
+  "id": "ULR-02871",
+  "language": "ugaritic",
+  "lemma": "qlt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Niedertracht; Erniedrigung, Schmach",
+        "en": "vileness; humiliation, disgrace",
+        "he": "נבזות; השפלה, חרפה",
+        "ru": "мерзость; унижение, позор",
+        "uk": "мерзота; приниження, ганьба"
+      },
+      "id": "ULR-02871-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3488",
+      "label": "qlt (I)",
+      "page": "691",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qlt (I)",
+      "key": "1:|ḳ-l-l|#6",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "qlt",
+      "note": "'Verdorbenes, Minderwertiges; Erniedrigung, Schmach' = DULAT qlt (I) 'vileness, humiliation'",
+      "sense": "ULR-02871-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "100:1",
+      "label": "qlt",
+      "page": "100",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 701, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "267:5",
+      "label": "ql(l)t/h",
+      "page": "267",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -10,6 +10,7 @@ from uuid import NAMESPACE_URL, UUID, uuid5
 from ..reviewed_schema import reviewed_record_error
 from .upgrade import LANGUAGE_SENTENCE
 from .comments import make_comments
+from .lexemes import default_lexicon, dulat_label, filled, recorded_references
 from .source import TabletSource, normalized_surface, reviewed_surface
 from .validation import annotation_metadata, strict_json
 
@@ -40,7 +41,7 @@ def analysis(fields: dict, links: dict, comments: list[dict] | None = None) -> d
         or links.keys() - {"dulat", "glos", "richter"}
     ):
         raise ValueError("Invalid analysis fields or dictionary references")
-    record = {key: value for key, value in fields.items() if key != "comment"}
+    record: dict = {key: filled(fields[key]) for key in ("analysis", "pos", "gloss")}
     for source, link in links.items():
         if (
             not isinstance(link, dict)
@@ -49,11 +50,12 @@ def analysis(fields: dict, links: dict, comments: list[dict] | None = None) -> d
             or link["label"] != fields.get(source, link["label"])
         ):
             raise ValueError(f"{source} link does not match its label")
-    for source in ("dulat", "glos"):
-        record[source] = dict(links.get(source) or {"label": fields[source]})
     # Richter's Hurrian glossary has no TSV column, only an explicit link.
-    if "richter" in links:
-        record["richter"] = dict(links["richter"])
+    references = dict(links)
+    if fields["glos"].strip():
+        references.setdefault("glos", {"label": fields["glos"]})
+    if fields["dulat"].strip() or references:
+        record["lexemes"] = default_lexicon().resolve(fields["dulat"], fields["pos"], fields["gloss"], references)
     # A TSV of TF 0.4.0 from before December 2026 may hold the parser's sentence about the word's language.
     text = re.sub(r"\s*" + LANGUAGE_SENTENCE.pattern, "", fields["comment"]).strip()
     record["comments"] = make_comments(text) if comments is None else comments
@@ -87,18 +89,24 @@ class LegacyRow:
 def join_alternatives(first: list[dict], second: list[dict]) -> list[dict]:
     """Pair copied analyses and keep distinct whole-word variants on the range."""
     remaining = list(second)
-    lexical_keys = {*FIELDS, "richter"} - {"comment"}
-    identity_keys = ("analysis", "dulat", "glos", "richter")
+
+    def entries(row):
+        items = row.get("lexemes", [])
+        return row["analysis"], dulat_label(row), recorded_references(items)
+
+    def wording(row):
+        return entries(row), row["pos"], row["gloss"], row["parallels"]
+
     pairs = {}
-    for keys in (lexical_keys, identity_keys):
+    for content in (wording, entries):
         for index, preferred in enumerate(first):
             if index in pairs:
                 continue
-            matches = [row for row in remaining if all(row.get(key) == preferred.get(key) for key in keys)]
+            matches = [row for row in remaining if content(row) == content(preferred)]
             if len(matches) == 1:
-                pairs[index] = (matches[0], keys is lexical_keys)
+                pairs[index] = (matches[0], content is wording)
                 remaining.remove(matches[0])
-            elif matches or keys is identity_keys:
+            elif matches or content is entries:
                 raise ValueError("Paired MERGE rows disagree on the analysis or its references")
     if remaining:
         raise ValueError("Paired MERGE rows have unmatched alternatives")
@@ -191,7 +199,7 @@ def legacy_range(source: TabletSource, record: dict) -> dict:
 
 def import_tablet(text: str, source: TabletSource) -> tuple[dict, list[dict]]:
     document = {
-        "schemaVersion": 2, "tablet": source.tablet, "corpus": source.corpus, "annotations": [],
+        "schemaVersion": 3, "tablet": source.tablet, "corpus": source.corpus, "annotations": [],
     }
     records: dict[int, list[LegacyRow]] = defaultdict(list)
     problems = []

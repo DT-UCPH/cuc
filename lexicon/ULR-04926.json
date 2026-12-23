@@ -1,0 +1,76 @@
+{
+  "homonym": "I",
+  "id": "ULR-04926",
+  "language": "ugaritic",
+  "lemma": "ṯryn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Panzer, Schuppenpanzer",
+        "en": "suit of armour, scale corselet",
+        "he": "שריון, שריון קשקשים",
+        "ru": "доспех, чешуйчатый панцирь",
+        "uk": "обладунок, лускатий панцир"
+      },
+      "id": "ULR-04926-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4653",
+      "label": "ṯryn (I)",
+      "page": "921",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯryn (I)",
+      "key": "2:|S-r-(y-)n|#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯryn",
+      "note": "'eine Art Panzer(hemd), Schuppenpanzer' = DULAT ṯryn (I) '(suit of) armour'",
+      "sense": "ULR-04926-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "135:13",
+      "label": "ṯryn",
+      "page": "135",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 934, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "353:4",
+      "label": "ṯ/šryn",
+      "page": "353",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "543b-731",
+      "label": "ṯryn (auch: θryn)",
+      "page": "543",
+      "source": "richter"
+    }
+  ]
+}

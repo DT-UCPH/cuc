@@ -1,0 +1,83 @@
+{
+  "id": "ULR-00543",
+  "language": "ugaritic",
+  "lemma": "/ḫ-t-ʔ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "zerdrücken, zermahlen; zermalmt, vernichtet werden",
+        "en": "to crush, grind up; to be crushed, annihilated",
+        "he": "לרסק, לטחון; להימחץ, להישמד",
+        "ru": "дробить, размалывать; быть сокрушённым, уничтоженным",
+        "uk": "дробити, розмелювати; бути розтрощеним, знищеним"
+      },
+      "id": "ULR-00543-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2146",
+      "label": "/ḫ-t-ʔ/",
+      "page": "408",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ḫtʾ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "1:|x-t-ʔ|#1",
+      "note": "'to crush, grind up' = DULAT /ḫ-t-ʔ/ 'be ground up, crushed, annihilated'",
+      "sense": "ULR-00543-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫtˀ",
+      "note": "the same verb as /ḫ-t-ʔ/; KWU 54:1 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "54:1",
+      "label": "√ḫtʾ",
+      "page": "54",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 413, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "176:3",
+      "label": "ḫ/ḥt’",
+      "page": "176",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 413, the page of the DULAT article; 1 KTU line in common with DULAT",
+      "key": "176:4",
+      "label": "ḫ/ḥt’",
+      "page": "176",
+      "source": "halayqa"
+    }
+  ]
+}

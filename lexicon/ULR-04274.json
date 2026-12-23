@@ -1,0 +1,68 @@
+{
+  "id": "ULR-04274",
+  "language": "ugaritic",
+  "lemma": "ʕḏbt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Karawane, Ware",
+        "en": "caravan, merchandise",
+        "he": "שיירה, סחורה",
+        "ru": "караван, товар",
+        "uk": "караван, товар"
+      },
+      "id": "ULR-04274-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "888",
+      "label": "ʕḏbt",
+      "page": "149",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-ð-b|#11",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁḏbt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "16:16",
+      "label": "ʿḏbt",
+      "page": "16",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 152, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "76:2",
+      "label": "ʿḏ/bt / ʿzb(w)n",
+      "page": "76",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00162",
+  "language": "ugaritic",
+  "lemma": "/m-l-l/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "reiben, streicheln",
+        "en": "to rub, caress",
+        "he": "למולל, ללטף",
+        "ru": "тереть, ласкать",
+        "uk": "терти, пестити"
+      },
+      "id": "ULR-00162-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2743",
+      "label": "/m-l-l/",
+      "page": "551",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-l-l|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "73:13",
+      "label": "√mll",
+      "page": "73",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mll-I",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

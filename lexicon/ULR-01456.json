@@ -1,0 +1,43 @@
+{
+  "id": "ULR-01456",
+  "language": "ugaritic",
+  "lemma": "hlkt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Wandel, Verhalten",
+        "en": "conduct, way",
+        "he": "הליכה, דרך",
+        "ru": "поведение, путь",
+        "uk": "поведінка, шлях"
+      },
+      "id": "ULR-01456-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1750",
+      "label": "hlkt",
+      "page": "333",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|h-l-k|#6",
+      "source": "glos"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00424",
+  "language": "ugaritic",
+  "lemma": "/š-ḥ-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS",
+      "gloss": {
+        "de": "sich niederbeugen",
+        "en": "to bow down",
+        "he": "להשתחוות",
+        "ru": "кланяться",
+        "uk": "вклонятися"
+      },
+      "id": "ULR-00424-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4008",
+      "label": "/š-ḥ-y/",
+      "page": "800",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-ḥ-y/",
+      "key": "2:|s1-ħ-y|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "šḥy",
+      "note": "the same verb as /š-ḥ-y/; KWU 118:15 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "118:15",
+      "label": "√šḥy",
+      "page": "118",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 812, the page of the DULAT article; 1 KTU line in common with DULAT",
+      "key": "320:5",
+      "label": "šḥy/h",
+      "page": "320",
+      "source": "halayqa"
+    }
+  ]
+}

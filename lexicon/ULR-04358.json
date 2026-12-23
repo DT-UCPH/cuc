@@ -1,0 +1,68 @@
+{
+  "id": "ULR-04358",
+  "language": "ugaritic",
+  "lemma": "ḥkm",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "weise",
+        "en": "wise",
+        "he": "חכם",
+        "ru": "мудрый",
+        "uk": "мудрий"
+      },
+      "id": "ULR-04358-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1841",
+      "label": "ḥkm",
+      "page": "353",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥkm",
+      "key": "1:|ħ-k-m|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥkm-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "44:12",
+      "label": "ḥkm",
+      "page": "44",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 358, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "156:4",
+      "label": "ḥkm",
+      "page": "156",
+      "source": "halayqa"
+    }
+  ]
+}

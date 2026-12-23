@@ -1,0 +1,47 @@
+{
+  "homonym": "II",
+  "id": "ULR-02774",
+  "language": "ugaritic",
+  "lemma": "prʕ",
+  "pos": "adjective",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "erster, bester",
+        "en": "first, best",
+        "he": "ראשון, מיטב",
+        "ru": "первый, лучший",
+        "uk": "перший, найкращий"
+      },
+      "id": "ULR-02774-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3354",
+      "label": "prʕ (II)",
+      "page": "668",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states prʕ (II)",
+      "key": "2:|p-r-ʕ| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "prˁ-II",
+      "note": "'der/das erste, Beste' = DULAT prʕ (II) 'first'; the entry also carries 'erste Frucht', which is prʕ (I), but it leads with the adjective",
+      "sense": "ULR-02774-1",
+      "source": "lupt"
+    }
+  ]
+}

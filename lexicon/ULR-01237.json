@@ -1,0 +1,59 @@
+{
+  "homonym": "I",
+  "id": "ULR-01237",
+  "language": "ugaritic",
+  "lemma": "dll",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Bote, Vermittler",
+        "en": "courier, messenger, mediator",
+        "he": "שליח, מתווך",
+        "ru": "гонец, посредник",
+        "uk": "гонець, посередник"
+      },
+      "id": "ULR-01237-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1387",
+      "label": "dll (I)",
+      "page": "268",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dll (I)",
+      "key": "1:|d-l-l| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dll-II",
+      "note": "'Vermittler, Bote' = DULAT dll (I) 'courier, mediator'",
+      "sense": "ULR-01237-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "30:3",
+      "label": "dll",
+      "page": "30",
+      "source": "kwu"
+    }
+  ]
+}

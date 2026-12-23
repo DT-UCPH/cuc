@@ -1,0 +1,47 @@
+{
+  "id": "ULR-02390",
+  "language": "ugaritic",
+  "lemma": "mʕms",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to /ʕ-m-s/: ULR-00469; gloss: DULAT, GlOS",
+      "gloss": {
+        "de": "beladen",
+        "en": "loaded",
+        "he": "עמוס",
+        "ru": "нагруженный",
+        "uk": "навантажений"
+      },
+      "id": "ULR-02390-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2579",
+      "label": "mʕms",
+      "page": "515",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-m-s|#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mʿms",
+      "source": "huehnergard"
+    }
+  ]
+}

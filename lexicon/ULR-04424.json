@@ -1,0 +1,68 @@
+{
+  "id": "ULR-04424",
+  "language": "ugaritic",
+  "lemma": "ḥsp",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "geklärt (Wein)",
+        "en": "decanted (wine)",
+        "he": "מסונן",
+        "ru": "процеженный (о вине)",
+        "uk": "процiджений (про вино)"
+      },
+      "id": "ULR-04424-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1919",
+      "label": "ḥsp",
+      "page": "369",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥsp",
+      "key": "1:|ħ-S-p| (1)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥsp-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "47:11",
+      "label": "ḥsp",
+      "page": "47",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 373, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "164:1",
+      "label": "(ḥsp",
+      "page": "164",
+      "source": "halayqa"
+    }
+  ]
+}

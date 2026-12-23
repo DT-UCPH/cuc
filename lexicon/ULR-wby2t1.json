@@ -1,0 +1,58 @@
+{
+  "homonym": "I",
+  "id": "ULR-wby2t1",
+  "language": "ugaritic",
+  "lemma": "ṣdq",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gerechtigkeit, Rechtmäßigkeit",
+        "en": "justice, legitimacy",
+        "he": "צדק, חוקיות",
+        "ru": "справедливость, законность",
+        "uk": "справедливість, законність"
+      },
+      "id": "ULR-wby2t1-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3867",
+      "label": "ṣdq (I)",
+      "page": "768",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ṣdq",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "2:|ṣ-d-ḳ|#5",
+      "note": "CORRECTION of an auto-link to ULR-04667 (ṣdqn, a proper name): 'justice, legitimacy; DN' matches DULAT's ṣdq (I) word for word",
+      "sense": "ULR-wby2t1-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṣdq-I",
+      "note": "'Gerechtigkeit, Rechtschaffenheit' = the noun sense",
+      "sense": "ULR-wby2t1-1",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "homonym": "I",
+  "id": "ULR-01231",
+  "language": "ugaritic",
+  "lemma": "dỉy",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Falke, Raubvogel",
+        "en": "hawk, bird of prey",
+        "he": "נץ, עוף דורס",
+        "ru": "ястреб, хищная птица",
+        "uk": "яструб, хижий птах"
+      },
+      "id": "ULR-01231-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1337",
+      "label": "dỉy (I)",
+      "page": "257",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dỉy (I)",
+      "key": "1:|d-ʔ-w/y|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "diy-I",
+      "note": "'ein Raubvogel' = DULAT dỉy (I) 'hawk'",
+      "sense": "ULR-01231-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "28:7",
+      "label": "diy₁",
+      "page": "28",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 259, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "119:3",
+      "label": "dʾy/h",
+      "page": "119",
+      "source": "halayqa"
+    }
+  ]
+}

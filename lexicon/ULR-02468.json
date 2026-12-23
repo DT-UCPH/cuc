@@ -1,0 +1,68 @@
+{
+  "id": "ULR-02468",
+  "language": "ugaritic",
+  "lemma": "mṭḫr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
+      "id": "ULR-02468-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2966",
+      "label": "mṭḫr",
+      "page": "594–595",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mṭḫr",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḫr-II",
+      "note": "CROSS-LEMMA: 'siehe mṭḫr' points at another headword; DULAT's mṭḫr is p.595 (glossed '?')",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "82:13",
+      "label": "mṭḫr",
+      "page": "82",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 603, the page of the DULAT article",
+      "key": "341:6",
+      "label": "mṭḫ/ḥr",
+      "page": "341",
+      "source": "halayqa"
+    }
+  ]
+}

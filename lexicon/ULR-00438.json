@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00438",
+  "language": "ugaritic",
+  "lemma": "/ʔ-p-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "backen",
+        "en": "to bake",
+        "he": "לאפות",
+        "ru": "печь",
+        "uk": "пекти"
+      },
+      "id": "ULR-00438-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "518",
+      "label": "/ʔ-p-y/",
+      "page": "89",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-p-y|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ʾpy",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˀpy",
+      "note": "the same verb as /ʔ-p-y/; KWU 2:3 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "2:3",
+      "label": "√ʾpy",
+      "page": "2",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "108:5",
+      "label": "ʔpy",
+      "note": "The article is about a word of this root in syllabic spelling.",
+      "page": "108",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "ULR-03864",
+  "language": "ugaritic",
+  "lemma": "šbt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "graues Haar, Alter",
+        "en": "grey hair, old age",
+        "he": "שיבה",
+        "ru": "седина, старость",
+        "uk": "сивина, старість"
+      },
+      "id": "ULR-03864-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3991",
+      "label": "šbt",
+      "page": "795",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šbt",
+      "key": "2:|s2-y-b|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "šbt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "118:3",
+      "label": "šbt",
+      "page": "118",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 807, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "316:1",
+      "label": "š/śbt/h",
+      "page": "316",
+      "source": "halayqa"
+    }
+  ]
+}

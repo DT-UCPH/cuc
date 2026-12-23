@@ -1,0 +1,58 @@
+{
+  "homonym": "III",
+  "id": "ULR-03094",
+  "language": "ugaritic",
+  "lemma": "skn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gefahr, gefährlicher Augenblick",
+        "en": "danger, dangerous moment",
+        "he": "סכנה, רגע מסוכן",
+        "ru": "опасность",
+        "uk": "небезпека"
+      },
+      "id": "ULR-03094-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3755",
+      "label": "skn (III)",
+      "page": "748",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "2:|s-k-n| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "skn-IV",
+      "note": "Gefahr = danger.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "110:7",
+      "label": "skn₃",
+      "page": "110",
+      "source": "kwu"
+    }
+  ]
+}

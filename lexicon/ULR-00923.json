@@ -1,0 +1,104 @@
+{
+  "id": "ULR-00923",
+  "language": "ugaritic",
+  "lemma": "ảtm",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PRON; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "ihr",
+        "en": "you (pl.)",
+        "he": "אתם",
+        "ru": "вы",
+        "uk": "ви"
+      },
+      "id": "ULR-00923-1",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "695",
+      "label": "ảtm",
+      "page": "118–119",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảtm",
+      "key": "1:|ʔ-n-t|#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ảtm",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "atm-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "atm-II",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "atm-III",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "7:19",
+      "label": "atm₁",
+      "page": "7",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "7:20",
+      "label": "atm₂",
+      "page": "7",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "7:21",
+      "label": "atm",
+      "page": "7",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 121, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "56:2",
+      "label": "(a)tm",
+      "page": "56",
+      "source": "halayqa"
+    }
+  ]
+}

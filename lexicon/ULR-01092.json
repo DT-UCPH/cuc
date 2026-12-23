@@ -1,0 +1,67 @@
+{
+  "homonym": "III",
+  "id": "ULR-01092",
+  "language": "ugaritic",
+  "lemma": "bnt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Tamariske",
+        "en": "tamarisk",
+        "he": "אשל",
+        "ru": "тамариск",
+        "uk": "тамариск"
+      },
+      "id": "ULR-01092-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1240",
+      "label": "bnt (III)",
+      "page": "230",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bnt (III)",
+      "key": "1:|b-y-n| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "bnt-II",
+      "note": "Tamariske = tamarisk.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "25:9",
+      "label": "bnt₂",
+      "page": "25",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0155",
+      "label": "bīnu",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "104",
+      "source": "eda"
+    }
+  ]
+}

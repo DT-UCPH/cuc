@@ -1,0 +1,40 @@
+{
+  "homonym": "II",
+  "id": "ULR-03789",
+  "language": "ugaritic",
+  "lemma": "ġll",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Ġll (Ortsname)",
+        "en": "Ġll (place name)",
+        "he": "ġll (שם מקום)",
+        "ru": "ġll (топоним)",
+        "uk": "ġll (топонім)"
+      },
+      "id": "ULR-03789-1",
+      "pos": "toponym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1665",
+      "label": "ġll (II)",
+      "page": "315",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ġll-II",
+      "note": "'Ortsname' = DULAT ġll (II), the place name",
+      "sense": "ULR-03789-1",
+      "source": "lupt"
+    }
+  ]
+}

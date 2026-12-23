@@ -1,0 +1,58 @@
+{
+  "id": "ULR-04547",
+  "language": "ugaritic",
+  "lemma": "ḫnpt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Brüstung",
+        "en": "parapet",
+        "he": "מעקה",
+        "ru": "парапет",
+        "uk": "парапет"
+      },
+      "id": "ULR-04547-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2071",
+      "label": "ḫnpt",
+      "page": "394",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫnpt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "the only lexeme spelled so",
+      "key": "51:13",
+      "label": "ḫnpt",
+      "page": "51",
+      "source": "kwu"
+    }
+  ],
+  "variants": [
+    "ULR-02641"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "homonym": "II",
+  "id": "ULR-00046",
+  "language": "ugaritic",
+  "lemma": "-y",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "emphatische Diskurspartikel; markiert direkte Rede; ja, wirklich",
+        "en": "emphatic discourse particle; marks direct speech; indeed, really",
+        "he": "חלקיק שיח מדגיש; מסמן דיבור ישיר; אכן, באמת",
+        "ru": "усилительная дискурсивная частица; маркирует прямую речь; действительно, воистину",
+        "uk": "підсилювальна дискурсивна частка; позначає пряму мову; справді, воістину"
+      },
+      "id": "ULR-00046-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4693",
+      "label": "-y (II)",
+      "page": "931–932",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "-y",
+      "note": "/-ya/ optional enclitic marking direct speech = DULAT -y (II), the emphatic discourse particle, not the first-person suffix",
+      "sense": "ULR-00046-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "y-I",
+      "note": "'enklitische Partikel ... am Beginn von wörtlichen Reden' is the emphatic/direct-speech enclitic -y, not the vocative y selected by spelling alone",
+      "sense": "ULR-00046-1",
+      "source": "lupt"
+    }
+  ]
+}

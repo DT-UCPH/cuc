@@ -1,0 +1,104 @@
+{
+  "id": "ULR-02965",
+  "language": "ugaritic",
+  "lemma": "rb(b)t",
+  "pos": "numeral",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "zehntausend, Myriade",
+        "en": "ten thousand, myriad",
+        "he": "רבבה",
+        "ru": "десять тысяч, мириада",
+        "uk": "десять тисяч, міріада"
+      },
+      "id": "ULR-02965-1",
+      "pos": "numeral"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3613",
+      "label": "rb(b)t",
+      "page": "719–720",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rb(b)t",
+      "key": "2:|r-b-b| (1), |r-b-y|#12",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "rbt",
+      "note": "likewise a cross-reference, 'rbt see √rbb and rbbt'; rbbt is the myriad",
+      "sense": "ULR-02965-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "rbt-II",
+      "note": "'zehntausend, Myriade' = DULAT rb(b)t",
+      "sense": "ULR-02965-1",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3619",
+      "label": "rb(b)t",
+      "page": "721",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "the only lexeme spelled so; kwu 105:3 fits better",
+      "key": "104:14",
+      "label": "rbbt",
+      "page": "104",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "105:3",
+      "label": "rbt₂",
+      "page": "105",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "7 KTU lines in common with DULAT; same gloss",
+      "key": "283:3",
+      "label": "rb(b)t/h",
+      "page": "283",
+      "source": "halayqa"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 2.00",
+      "key": "rbbt",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "rbbt",
+      "source": "lupt"
+    }
+  ]
+}

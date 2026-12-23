@@ -1,0 +1,73 @@
+{
+  "homonym": "I",
+  "id": "ULR-00332",
+  "language": "ugaritic",
+  "lemma": "/y-d-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "werfen, ausstoßen, vertreiben",
+        "en": "to throw, eject, expel, banish",
+        "he": "להשליך, לגרש",
+        "ru": "бросать, изгонять",
+        "uk": "кидати, виганяти"
+      },
+      "id": "ULR-00332-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4755",
+      "label": "/y-d-y/ (I)",
+      "page": "944",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-d-y/ (I)",
+      "key": "2:|w-d-y| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "√ydy",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ydy-IV",
+      "note": "CROSS-LEMMA: 'vertreiben, verbannen, entfernen' = DULAT /y-d-y/ (I) 'to throw, eject, expel'",
+      "sense": "ULR-00332-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "139:1",
+      "label": "√ydy₄",
+      "page": "139",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 958, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "361:5",
+      "label": "ydy/h",
+      "page": "361",
+      "source": "halayqa"
+    }
+  ]
+}

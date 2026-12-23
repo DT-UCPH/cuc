@@ -1,0 +1,190 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/DT-UCPH/cuc/agent/lexicon/schema-v1.json",
+  "title": "CUC lexicon: one lexeme",
+  "description": "One file per lexeme in lexicon/. A merged lexeme stays as a redirect to the lexeme it was merged into.",
+  "if": {"type": "object", "required": ["mergedInto"]},
+  "then": {"$ref": "#/$defs/redirect"},
+  "else": {"$ref": "#/$defs/lexeme"},
+  "$defs": {
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "not": {"pattern": "[\\x00-\\x1f\\x7f\\x85\\u2028\\u2029]"}
+    },
+    "lexemeId": {
+      "description": "ULR-00042 for a lexeme of the Ugaritic Lexeme Registry; six random letters and digits for one made since.",
+      "type": "string",
+      "pattern": "^ULR-([0-9]{5}|[0-9a-hjkmnp-tv-z]{6})$"
+    },
+    "senseId": {
+      "description": "The lexeme's id and a number. A number is never given to a second sense.",
+      "type": "string",
+      "pattern": "^ULR-([0-9]{5}|[0-9a-hjkmnp-tv-z]{6})-[1-9][0-9]*$"
+    },
+    "language": {
+      "enum": ["ugaritic", "hurrian", "akkadian", "sumerian", "hittite", "egyptian"]
+    },
+    "category": {
+      "description": "What kind of word the lexeme is. A word of another category is another lexeme.",
+      "enum": ["noun", "adjective", "numeral", "verb", "pronoun", "proper_name", "gentilic", "functor", "morpheme"]
+    },
+    "pos": {
+      "description": "The part of speech of one sense. It must belong to the lexeme's category.",
+      "enum": [
+        "noun", "adjective", "numeral", "root", "verb", "pronoun",
+        "personal_name", "divine_name", "toponym", "ethnonym", "month_name", "name_element",
+        "gentilic",
+        "adverb", "preposition", "conjunction", "particle", "interjection", "functor",
+        "morpheme"
+      ]
+    },
+    "gender": {"enum": ["m", "f", "c"]},
+    "stem": {"enum": ["G", "Gt", "Gp", "D", "Dt", "Dp", "tD", "Š", "Št", "Šp", "N", "R", "L", "Lt"]},
+    "source": {
+      "description": "A dictionary or word list whose entries link to lexemes.",
+      "enum": ["dulat", "glos", "richter", "lupt", "huehnergard", "kwu", "halayqa", "dnwsi", "ddd", "eda", "huehnergard-syllabic"]
+    },
+    "decision": {
+      "description": "auto: a program or a preliminary pass decided and nobody has confirmed it. review: a person must look at it, because a program found too little evidence or a later change put the decision in doubt. reviewed: a person decided.",
+      "enum": ["auto", "review", "reviewed"]
+    },
+    "gloss": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "en": {"$ref": "#/$defs/text"},
+        "ru": {"$ref": "#/$defs/text"},
+        "uk": {"$ref": "#/$defs/text"},
+        "he": {"$ref": "#/$defs/text"},
+        "de": {"$ref": "#/$defs/text"}
+      }
+    },
+    "sense": {
+      "description": "One meaning of the lexeme. A word the sources gloss once has one sense.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "decided"],
+      "properties": {
+        "id": {"$ref": "#/$defs/senseId"},
+        "pos": {"$ref": "#/$defs/pos"},
+        "gender": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"$ref": "#/$defs/gender"}
+        },
+        "stem": {"$ref": "#/$defs/stem"},
+        "gloss": {"$ref": "#/$defs/gloss"},
+        "uncertain": {
+          "description": "Fields of this sense that are a guess. The field still holds the best answer.",
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"enum": ["pos", "gender", "stem", "gloss"]}
+        },
+        "decided": {"$ref": "#/$defs/decision"},
+        "by": {"$ref": "#/$defs/text"},
+        "evidence": {
+          "description": "Why the program or the preliminary pass chose the part of speech and the gloss.",
+          "$ref": "#/$defs/text"
+        },
+        "retired": {
+          "description": "The sense was removed. Its id stays so that nothing points to a number given to another sense.",
+          "const": true
+        }
+      }
+    },
+    "link": {
+      "description": "An entry of a dictionary that names this lexeme, or one of its senses. An entry can link to several lexemes.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source", "key", "decided"],
+      "properties": {
+        "source": {"$ref": "#/$defs/source"},
+        "key": {"$ref": "#/$defs/text"},
+        "label": {"$ref": "#/$defs/text"},
+        "page": {"description": "The page or pages of the entry in the printed dictionary, such as 213 or 213–214.",
+                 "$ref": "#/$defs/text"},
+        "sense": {"$ref": "#/$defs/senseId"},
+        "decided": {"$ref": "#/$defs/decision"},
+        "by": {"$ref": "#/$defs/text"},
+        "confidence": {
+          "description": "The program's score: 1 where the dictionary states the lexeme itself, higher for a clear winner among several candidates.",
+          "type": "number",
+          "minimum": 0
+        },
+        "evidence": {"$ref": "#/$defs/text"},
+        "note": {"$ref": "#/$defs/text"}
+      }
+    },
+    "check": {
+      "description": "Somebody, or a program, looked for this lexeme in a dictionary and it is not there. A dictionary with neither a link nor a check has not been checked.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source", "result", "decided"],
+      "properties": {
+        "source": {"$ref": "#/$defs/source"},
+        "result": {"const": "absent"},
+        "decided": {"$ref": "#/$defs/decision"},
+        "by": {"$ref": "#/$defs/text"},
+        "note": {"$ref": "#/$defs/text"}
+      }
+    },
+    "comment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text"],
+      "properties": {
+        "author": {"$ref": "#/$defs/text"},
+        "created": {"type": "string", "format": "date-time"},
+        "text": {"type": "string", "minLength": 1}
+      }
+    },
+    "lexeme": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "language", "lemma", "senses", "sources"],
+      "properties": {
+        "id": {"$ref": "#/$defs/lexemeId"},
+        "language": {"$ref": "#/$defs/language"},
+        "lemma": {"$ref": "#/$defs/text"},
+        "homonym": {
+          "description": "Tells apart lexemes of one language with the same lemma.",
+          "$ref": "#/$defs/text"
+        },
+        "pos": {
+          "description": "Absent until somebody decides it.",
+          "$ref": "#/$defs/category"
+        },
+        "uncertain": {
+          "description": "Fields of this lexeme that are a guess. The field still holds the best answer.",
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"enum": ["pos"]}
+        },
+        "senses": {"type": "array", "items": {"$ref": "#/$defs/sense"}},
+        "variants": {
+          "description": "Lexemes that are other spellings of this word. Each names the other.",
+          "type": "array",
+          "uniqueItems": true,
+          "items": {"$ref": "#/$defs/lexemeId"}
+        },
+        "sources": {"type": "array", "items": {"$ref": "#/$defs/link"}},
+        "checked": {"type": "array", "items": {"$ref": "#/$defs/check"}},
+        "comments": {"type": "array", "items": {"$ref": "#/$defs/comment"}}
+      }
+    },
+    "redirect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "mergedInto"],
+      "properties": {
+        "id": {"$ref": "#/$defs/lexemeId"},
+        "mergedInto": {"$ref": "#/$defs/lexemeId"},
+        "note": {"$ref": "#/$defs/text"}
+      }
+    }
+  }
+}

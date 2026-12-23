@@ -1,0 +1,49 @@
+{
+  "id": "ULR-04141",
+  "language": "ugaritic",
+  "lemma": "ʕln",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to ʕl (I): ULR-04129; gloss: DULAT, KWU, LUPT",
+      "gloss": {
+        "de": "oben",
+        "en": "above",
+        "he": "מעל",
+        "ru": "наверху",
+        "uk": "нагорі"
+      },
+      "id": "ULR-04141-1",
+      "pos": "preposition"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "922",
+      "label": "ʕln",
+      "page": "155",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁln",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "17:11",
+      "label": "ʿln",
+      "page": "17",
+      "source": "kwu"
+    }
+  ]
+}

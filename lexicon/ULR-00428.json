@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00428",
+  "language": "ugaritic",
+  "lemma": "/ʔ-d-m/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "rot sein, sich röten",
+        "en": "to be red, redden",
+        "he": "להאדים",
+        "ru": "быть красным, румяниться",
+        "uk": "бути червоним, рум'янитися"
+      },
+      "id": "ULR-00428-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "99",
+      "label": "/ʔ-d-m/",
+      "page": "17–18",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʔ-d-m/",
+      "key": "1:|ʔ-d-m| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ʾdm",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˀdm",
+      "note": "the same verb as /ʔ-d-m/; KWU 1:2 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "1:2",
+      "label": "√ʾdm",
+      "page": "1",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "104:2",
+      "label": "ʔdm",
+      "note": "The article is about a word of this root in syllabic spelling.",
+      "page": "104",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

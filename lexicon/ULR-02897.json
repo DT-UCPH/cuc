@@ -1,0 +1,60 @@
+{
+  "homonym": "I",
+  "id": "ULR-02897",
+  "language": "ugaritic",
+  "lemma": "qr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Quelle",
+        "en": "spring, well",
+        "he": "מקור",
+        "ru": "источник, колодец",
+        "uk": "джерело, колодязь"
+      },
+      "id": "ULR-02897-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3516",
+      "label": "qr (I)",
+      "page": "697",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qr (I)",
+      "key": "1:|ḳ-w-r|#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "qr-II",
+      "note": "Quelle = source/spring.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 707, the page of the DULAT article; same gloss",
+      "key": "276:3",
+      "label": "qr",
+      "page": "276",
+      "source": "halayqa"
+    }
+  ]
+}

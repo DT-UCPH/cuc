@@ -1,0 +1,55 @@
+{
+  "id": "ULR-01885",
+  "language": "ugaritic",
+  "lemma": "krs/śn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "kleiner Weinschlauch",
+        "en": "small wineskin",
+        "he": "נאד קטן",
+        "ru": "малый бурдюк",
+        "uk": "малий бурдюк"
+      },
+      "id": "ULR-01885-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2356",
+      "label": "krs/śn",
+      "page": "453",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states krs/śn",
+      "key": "1:G-r-S(-ʔ)|#3",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "59:13",
+      "label": "krsn*",
+      "page": "59",
+      "source": "kwu"
+    }
+  ],
+  "variants": [
+    "ULR-05087"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "ULR-01046",
+  "language": "ugaritic",
+  "lemma": "bkyt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Klagefrauen",
+        "en": "mourning women",
+        "he": "מקוננות",
+        "ru": "плакальщицы",
+        "uk": "плакальниці"
+      },
+      "id": "ULR-01046-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1185",
+      "label": "bkyt",
+      "page": "218",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|b-k-y|#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "bkyt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "24:7",
+      "label": "bkyt*",
+      "page": "24",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 221, the page of the DULAT article; 1 KTU line in common with DULAT",
+      "key": "106:3",
+      "label": "bky/h",
+      "page": "106",
+      "source": "halayqa"
+    }
+  ]
+}

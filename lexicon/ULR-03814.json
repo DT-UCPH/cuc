@@ -1,0 +1,50 @@
+{
+  "homonym": "V",
+  "id": "ULR-03814",
+  "language": "ugaritic",
+  "lemma": "ġr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Summe, Gesamtzahl",
+        "en": "total, sum",
+        "he": "סך הכול",
+        "ru": "итог, сумма",
+        "uk": "підсумок, сума"
+      },
+      "id": "ULR-03814-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1695",
+      "label": "ġr (V)",
+      "page": "321",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "1:|ɣ-y-r|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "526a-815",
+      "label": "ḫr I (auch: ġr, ǵr)",
+      "page": "526",
+      "source": "richter"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ULR-03186",
+  "language": "ugaritic",
+  "lemma": "tbk",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Leder",
+        "en": "tanned leather",
+        "he": "עור מעובד",
+        "ru": "дублёная кожа",
+        "uk": "вичинена шкіра"
+      },
+      "id": "ULR-03186-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4216",
+      "label": "tbk",
+      "page": "845",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|t-b-k| (2)#1",
+      "source": "glos"
+    }
+  ]
+}

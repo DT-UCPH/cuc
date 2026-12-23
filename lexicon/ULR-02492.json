@@ -1,0 +1,76 @@
+{
+  "homonym": "I",
+  "id": "ULR-02492",
+  "language": "ugaritic",
+  "lemma": "nb/pk",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Quelle",
+        "en": "spring",
+        "he": "מעיין",
+        "ru": "источник",
+        "uk": "джерело"
+      },
+      "id": "ULR-02492-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3036",
+      "label": "nb/pk (I)",
+      "page": "609",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nb/pk (I)",
+      "key": "2:|n-b-k|#2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "85:11",
+      "label": "nbk",
+      "page": "85",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 617, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "231:1",
+      "label": "nb/pk",
+      "page": "231",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "nbk",
+      "note": "the article means a spring",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "npk",
+      "note": "the article refers to nbk, a spring",
+      "source": "lupt"
+    }
+  ]
+}

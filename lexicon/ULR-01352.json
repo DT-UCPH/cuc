@@ -1,0 +1,39 @@
+{
+  "id": "ULR-01352",
+  "language": "ugaritic",
+  "lemma": "gll",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to glltky: ULR-01355; gloss: DULAT, Halayqa",
+      "gloss": {
+        "de": "Personenname",
+        "en": "personal name",
+        "he": "שם פרטי",
+        "ru": "личное имя",
+        "uk": "особове ім'я"
+      },
+      "id": "ULR-01352-1",
+      "pos": "personal_name",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1551",
+      "label": "gll",
+      "page": "295",
+      "source": "dulat"
+    }
+  ],
+  "variants": [
+    "ULR-01355"
+  ]
+}

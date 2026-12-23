@@ -1,0 +1,67 @@
+{
+  "id": "ULR-04478",
+  "language": "ugaritic",
+  "lemma": "ḫbrṯ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kochtopf",
+        "en": "cooking pot",
+        "he": "סיר",
+        "ru": "котёл",
+        "uk": "казан"
+      },
+      "id": "ULR-04478-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1977",
+      "label": "ḫbrṯ",
+      "page": "380",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫbrṯ",
+      "key": "1:|x-B-r-| (2)#7",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫbrṯ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "49:12",
+      "label": "ḫbrṯ",
+      "page": "49",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "523b-537",
+      "label": "ḫbrṯ (auch: ḫbrs, ḫbrš)",
+      "page": "523",
+      "source": "richter"
+    }
+  ]
+}

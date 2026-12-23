@@ -1,0 +1,89 @@
+{
+  "id": "ULR-03436",
+  "language": "ugaritic",
+  "lemma": "ủm",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Mutter",
+        "en": "mother",
+        "he": "אם",
+        "ru": "мать",
+        "uk": "мати"
+      },
+      "id": "ULR-03436-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "396",
+      "label": "ủm",
+      "page": "67–68",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-m-m| (1)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ủm",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "um",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "umht",
+      "note": "LUPT refers this form to ủm",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "13:15",
+      "label": "um",
+      "page": "13",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 69, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "50:1",
+      "label": "(u)m",
+      "page": "50",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "MOTHER",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

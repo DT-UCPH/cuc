@@ -1,0 +1,76 @@
+{
+  "homonym": "I",
+  "id": "ULR-00743",
+  "language": "ugaritic",
+  "lemma": "ảlp",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Rind, Stück Vieh",
+        "en": "ox, head of cattle",
+        "he": "שור, ראש בקר",
+        "ru": "бык, голова скота",
+        "uk": "бик, голова худоби"
+      },
+      "id": "ULR-00743-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "340",
+      "label": "ảlp (I)",
+      "page": "58–59",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảlp (I)",
+      "key": "1:|ʔ-l-p|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảlp-I",
+      "note": "'ox'",
+      "sense": "ULR-00743-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "alp-I",
+      "note": "'Rind' = cattle",
+      "sense": "ULR-00743-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "5:1",
+      "label": "alp₁",
+      "page": "5",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 60, the page of the DULAT article; 20 KTU lines in common with DULAT; same gloss",
+      "key": "48:5",
+      "label": "(a)lp",
+      "page": "48",
+      "source": "halayqa"
+    }
+  ]
+}

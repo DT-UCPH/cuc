@@ -1,0 +1,59 @@
+{
+  "id": "ULR-03128",
+  "language": "ugaritic",
+  "lemma": "snnt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Schwalbe",
+        "en": "swallow",
+        "he": "סנונית",
+        "ru": "ласточка",
+        "uk": "ластівка"
+      },
+      "id": "ULR-03128-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3790",
+      "label": "snnt",
+      "page": "752",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|s-n-n|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "snnt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "110:11",
+      "label": "snnt",
+      "page": "110",
+      "source": "kwu"
+    }
+  ]
+}

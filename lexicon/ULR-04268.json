@@ -1,0 +1,56 @@
+{
+  "id": "ULR-04268",
+  "language": "ugaritic",
+  "lemma": "ʕšrỉd",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADV; gloss: DULAT, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "zehnmal",
+        "en": "ten times",
+        "he": "עשר פעמים",
+        "ru": "десять раз",
+        "uk": "десять разів"
+      },
+      "id": "ULR-04268-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1060",
+      "label": "ʕšrỉd",
+      "page": "186",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕšrỉd",
+      "key": "1:|ʕ-s2-r| (2)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁšrid",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "20:13",
+      "label": "ʿšrid",
+      "page": "20",
+      "source": "kwu"
+    }
+  ]
+}

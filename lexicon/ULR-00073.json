@@ -1,0 +1,42 @@
+{
+  "id": "ULR-00073",
+  "language": "ugaritic",
+  "lemma": "/b-ṣ-q/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, LUPT, CUC lexicon",
+      "gloss": {
+        "de": "sprießen",
+        "en": "to sprout",
+        "he": "לנבוט",
+        "ru": "прорастать",
+        "uk": "проростати"
+      },
+      "id": "ULR-00073-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1293",
+      "label": "/b-ṣ-q/",
+      "page": "239",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "bṣq",
+      "note": "the LUPT root bṣq is the root /b-ṣ-q/",
+      "source": "lupt"
+    }
+  ]
+}

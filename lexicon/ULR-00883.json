@@ -1,0 +1,59 @@
+{
+  "homonym": "I",
+  "id": "ULR-00883",
+  "language": "ugaritic",
+  "lemma": "ảrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Schild",
+        "en": "shield, buckler",
+        "he": "מגן, צינה",
+        "ru": "щит",
+        "uk": "щит"
+      },
+      "id": "ULR-00883-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "611",
+      "label": "ảrt (I)",
+      "page": "106",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảrt (I)",
+      "key": "1:|h-r-y| (2)#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "art",
+      "note": "'Schild' = DULAT ảrt (I) 'shield'",
+      "sense": "ULR-00883-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "7:8",
+      "label": "art*",
+      "page": "7",
+      "source": "kwu"
+    }
+  ]
+}

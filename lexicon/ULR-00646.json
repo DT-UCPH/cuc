@@ -1,0 +1,68 @@
+{
+  "id": "ULR-00646",
+  "language": "ugaritic",
+  "lemma": "ảbyn",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "arm",
+        "en": "poor",
+        "he": "אביון",
+        "ru": "бедный",
+        "uk": "бідний"
+      },
+      "id": "ULR-00646-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "81",
+      "label": "ảbyn",
+      "page": "15",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-b-y|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "abyn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "3:3",
+      "label": "abyn",
+      "page": "3",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 14, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "34:3",
+      "label": "(a)by(w)n",
+      "page": "34",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "ULR-02425",
+  "language": "ugaritic",
+  "lemma": "mḫmšt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "fünfte (Frau)",
+        "en": "fifth (wife)",
+        "he": "החמישית",
+        "ru": "пятая (жена)",
+        "uk": "п'ята (дружина)"
+      },
+      "id": "ULR-02425-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2678",
+      "label": "mḫmšt",
+      "page": "533",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mḫmšt",
+      "key": "1:|x-m-s1|#8",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mḫmšt",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mḫmšt-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mḫmšt-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "71:8",
+      "label": "mḫmšt",
+      "page": "71",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "the only lexeme spelled so",
+      "key": "71:9",
+      "label": "mḫmšt",
+      "page": "71",
+      "source": "kwu"
+    }
+  ]
+}

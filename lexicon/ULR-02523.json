@@ -1,0 +1,68 @@
+{
+  "id": "ULR-02523",
+  "language": "ugaritic",
+  "lemma": "nhqt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Eselsgeschrei",
+        "en": "braying",
+        "he": "נהיקה",
+        "ru": "рёв (осла)",
+        "uk": "ревіння (осла)"
+      },
+      "id": "ULR-02523-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3085",
+      "label": "nhqt",
+      "page": "617–618",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-h-ḳ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "nhqt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "87:6",
+      "label": "nhqt",
+      "page": "87",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 626, the page of the DULAT article; same gloss",
+      "key": "234:2",
+      "label": "nhq(t)",
+      "page": "234",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "homonym": "I",
+  "id": "ULR-04520",
+  "language": "ugaritic",
+  "lemma": "ḫlpn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m",
+        "f"
+      ],
+      "gloss": {
+        "de": "Art Mantel oder Umhang",
+        "en": "type of cloak or cape",
+        "he": "סוג של גלימה או כמייה",
+        "ru": "тип плаща или накидки",
+        "uk": "тип плаща або накидки"
+      },
+      "id": "ULR-04520-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2040",
+      "label": "ḫlpn (I)",
+      "page": "388",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫlpn (I)",
+      "key": "1:|x-l-p| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ḫlpn",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ḫlpn",
+      "note": "'Textilgewebe, Decke, ein Gewandtyp (Umhang, Mantel)' = DULAT ḫlpn (I) 'type of cloak or cape', not the personal name",
+      "sense": "ULR-04520-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT; same gloss",
+      "key": "50:13",
+      "label": "ḫlpn",
+      "page": "50",
+      "source": "kwu"
+    }
+  ]
+}

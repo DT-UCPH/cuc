@@ -1,0 +1,91 @@
+{
+  "id": "ULR-02888",
+  "language": "ugaritic",
+  "lemma": "qn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schilfrohr",
+        "en": "reed",
+        "he": "קנה",
+        "ru": "тростник",
+        "uk": "очерет"
+      },
+      "id": "ULR-02888-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3504",
+      "label": "qn",
+      "page": "694–695",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qn",
+      "key": "1:|ḳ-n-w/y| (1)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "qn-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "qn-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "100:4",
+      "label": "qn",
+      "page": "100",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "5 KTU lines in common with DULAT; same gloss",
+      "key": "100:5",
+      "label": "qn",
+      "page": "100",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 705, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "269:1",
+      "label": "qn(h)",
+      "page": "269",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "CAIN",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

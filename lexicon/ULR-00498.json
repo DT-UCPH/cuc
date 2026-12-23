@@ -1,0 +1,59 @@
+{
+  "homonym": "II",
+  "id": "ULR-00498",
+  "language": "ugaritic",
+  "lemma": "/ḏ-m-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "singen, preisen, musizieren",
+        "en": "to sing, praise, make music",
+        "he": "לשיר, להלל, לנגן",
+        "ru": "петь, славить, музицировать",
+        "uk": "співати, славити, музикувати"
+      },
+      "id": "ULR-00498-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1476",
+      "label": "/ḏ-m-r/ (II)",
+      "page": "284",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḏmr-II",
+      "note": "CROSS-LEMMA: 'singen, musizieren' is the VERB = DULAT /ḏ-m-r/ (II) 'to sing, praise' — a different root from the guarding one",
+      "sense": "ULR-00498-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "32:14",
+      "label": "√ḏmr₂",
+      "page": "32",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 287, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "132:2",
+      "label": "ḏ/zmr",
+      "page": "132",
+      "source": "halayqa"
+    }
+  ]
+}

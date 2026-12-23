@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00588",
+  "language": "ugaritic",
+  "lemma": "/ṯ-t-ʕ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "sich fürchten",
+        "en": "to be afraid",
+        "he": "לפחד",
+        "ru": "бояться",
+        "uk": "боятися"
+      },
+      "id": "ULR-00588-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4656",
+      "label": "/ṯ-t-ʕ/",
+      "page": "921",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-t-ʕ/",
+      "key": "2:|θ-t-ʕ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯtˁ",
+      "note": "the same verb as /ṯ-t-ʕ/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "136:2",
+      "label": "√ṯtʿ",
+      "page": "136",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 935, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "354:2",
+      "label": "ṯ/štʿ",
+      "page": "354",
+      "source": "halayqa"
+    }
+  ]
+}

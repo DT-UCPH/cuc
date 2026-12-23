@@ -1,0 +1,116 @@
+{
+  "homonym": "I",
+  "id": "ULR-02223",
+  "language": "ugaritic",
+  "lemma": "mnt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Anteil, Portion; Teil, Glied",
+        "en": "portion, ration; part, member",
+        "he": "מנה, חלק; אבר",
+        "ru": "доля, порция; часть, член",
+        "uk": "частка, порція; частина, член"
+      },
+      "id": "ULR-02223-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Aufzählung, Rezitation; Beschwörung",
+        "en": "enumeration, recitation; incantation",
+        "he": "מניין, דקלום; לחש",
+        "ru": "перечисление, речитация; заклинание",
+        "uk": "перелік, речитація; закляття"
+      },
+      "id": "ULR-02223-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2784",
+      "label": "mnt (I)",
+      "page": "558",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mnt (I)",
+      "key": "2:|m-n-w/y| (1)#7",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mnt (I)",
+      "key": "2:|m-n-w/y| (1)#8",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mnt-I",
+      "note": "'Teil, Anteil, Portion; Körperteil' = the portion sense (confirming the auto-link)",
+      "sense": "ULR-02223-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mnt-II",
+      "note": "'Aufzählung; Rezitation, Beschwörungsformel' = the enumeration sense, which DULAT keeps inside mnt (I)",
+      "sense": "ULR-02223-2",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "75:9",
+      "label": "mnt₁",
+      "page": "75",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "75:10",
+      "label": "mnt₂",
+      "page": "75",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 564, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "220:1",
+      "label": "mnt/h",
+      "page": "220",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 565, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "220:3",
+      "label": "mth(t)",
+      "page": "220",
+      "source": "halayqa"
+    }
+  ]
+}

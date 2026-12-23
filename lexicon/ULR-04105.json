@@ -1,0 +1,65 @@
+{
+  "homonym": "III",
+  "id": "ULR-04105",
+  "language": "ugaritic",
+  "lemma": "ʕdn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Truppe, Schar",
+        "en": "troop, party, gang",
+        "he": "גדוד, חבורה",
+        "ru": "отряд, войско",
+        "uk": "загін, військо"
+      },
+      "id": "ULR-04105-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "876",
+      "label": "ʕdn (III)",
+      "page": "147",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕdn (III)",
+      "key": "1:|ʕ-d-n| (2)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ʿdn",
+      "source": "huehnergard"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ˁdn-II",
+      "note": "(Heeres-)Truppe = party/troops.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "16:9",
+      "label": "ʿdn₁",
+      "page": "16",
+      "source": "kwu"
+    }
+  ]
+}

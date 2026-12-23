@@ -1,0 +1,76 @@
+{
+  "id": "ULR-00248",
+  "language": "ugaritic",
+  "lemma": "/p-q-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "befehlen",
+        "en": "to command",
+        "he": "לצוות, לפקוד",
+        "ru": "приказывать",
+        "uk": "наказувати"
+      },
+      "id": "ULR-00248-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3347",
+      "label": "/p-q-d/",
+      "page": "667",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-q-d/",
+      "key": "2:|p-ḳ-d|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "pqd",
+      "note": "the same verb as /p-q-d/; Halayqa 257:3 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "96:1",
+      "label": "√pqd",
+      "page": "96",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 677, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "257:3",
+      "label": "pqd",
+      "page": "257",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0296",
+      "label": "paḳādu",
+      "note": "The article compares this verb with an Akkadian word of the same root.",
+      "page": "177",
+      "source": "eda"
+    }
+  ]
+}

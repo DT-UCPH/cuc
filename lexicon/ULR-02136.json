@@ -1,0 +1,68 @@
+{
+  "id": "ULR-02136",
+  "language": "ugaritic",
+  "lemma": "mỉspt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "eine Schüssel",
+        "en": "a bowl",
+        "he": "קערה",
+        "ru": "миска",
+        "uk": "миска"
+      },
+      "id": "ULR-02136-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2564",
+      "label": "mỉspt",
+      "page": "509",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-s-p|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mispt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "67:12",
+      "label": "mispt*",
+      "page": "67",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 515, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "63:2",
+      "label": "m’(i)sp(t)",
+      "page": "63",
+      "source": "halayqa"
+    }
+  ]
+}

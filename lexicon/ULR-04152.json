@@ -1,0 +1,52 @@
+{
+  "id": "ULR-04152",
+  "language": "ugaritic",
+  "lemma": "ʕmd",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Stütze",
+        "en": "support, base",
+        "he": "עמוד",
+        "ru": "опора, основание",
+        "uk": "опора, основа"
+      },
+      "id": "ULR-04152-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "935",
+      "label": "ʕmd",
+      "page": "160–161",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-m-d|#6",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled ʕmd in DULAT; cites DUL 164, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "83:1",
+      "label": "ʔ ʿmd",
+      "page": "83",
+      "source": "halayqa"
+    }
+  ]
+}

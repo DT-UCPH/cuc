@@ -1,0 +1,74 @@
+{
+  "homonym": "I",
+  "id": "ULR-03039",
+  "language": "ugaritic",
+  "lemma": "rḥ",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Wind, Windstoß; Atem",
+        "en": "wind, gust; breath",
+        "he": "רוח, משב; נשימה",
+        "ru": "ветер, порыв; дыхание",
+        "uk": "вітер, порив; подих"
+      },
+      "id": "ULR-03039-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3630",
+      "label": "rḥ (I)",
+      "page": "724",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rḥ (I)",
+      "key": "2:|r-w-ħ|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "rḥ",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "rḥ-I",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "105:13",
+      "label": "rḥ₁",
+      "page": "105",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 736, the page of the DULAT article; 7 KTU lines in common with DULAT; same gloss",
+      "key": "291:3",
+      "label": "r(w)ḥ",
+      "page": "291",
+      "source": "halayqa"
+    }
+  ]
+}

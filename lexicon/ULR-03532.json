@@ -1,0 +1,67 @@
+{
+  "homonym": "I",
+  "id": "ULR-03532",
+  "language": "ugaritic",
+  "lemma": "ybl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ertrag (von Feldern und Bäumen)",
+        "en": "produce (of fields and trees)",
+        "he": "תנובה (של שדות ועצים)",
+        "ru": "урожай, продукт",
+        "uk": "врожай, продукт"
+      },
+      "id": "ULR-03532-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4716",
+      "label": "ybl (I)",
+      "page": "936",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ybl (I)",
+      "key": "2:|w-b-l| (1)#7",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ybl-II",
+      "note": "Bodenertrag/Produkt = produce.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "137:14",
+      "label": "ybl₁",
+      "page": "137",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "132:3",
+      "label": "ybl",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "132",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

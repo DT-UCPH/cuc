@@ -1,0 +1,59 @@
+{
+  "id": "ULR-02182",
+  "language": "ugaritic",
+  "lemma": "mll",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Krümel",
+        "en": "crumbs, scraps",
+        "he": "פירורים",
+        "ru": "крошки, остатки",
+        "uk": "крихти, залишки"
+      },
+      "id": "ULR-02182-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2744",
+      "label": "mll",
+      "page": "551",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-l-l|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mll-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 558, the page of the DULAT article; same gloss",
+      "key": "218:1",
+      "label": "mll",
+      "page": "218",
+      "source": "halayqa"
+    }
+  ]
+}

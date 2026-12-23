@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00146",
+  "language": "ugaritic",
+  "lemma": "/l-s-m/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "laufen, eilen",
+        "en": "to run, hurry",
+        "he": "לרוץ, למהר",
+        "ru": "бежать, спешить",
+        "uk": "бігти, поспішати"
+      },
+      "id": "ULR-00146-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2520",
+      "label": "/l-s-m/",
+      "page": "499",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|l-s-m|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "65:19",
+      "label": "√lsm",
+      "page": "65",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "143:1",
+      "label": "lsm",
+      "note": "The article is about a word of this root in syllabic spelling.",
+      "page": "143",
+      "source": "huehnergard-syllabic"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "lsm-I",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

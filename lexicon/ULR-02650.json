@@ -1,0 +1,68 @@
+{
+  "id": "ULR-02650",
+  "language": "ugaritic",
+  "lemma": "nṣp",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Halbschekel",
+        "en": "half shekel",
+        "he": "חצי שקל",
+        "ru": "полсикля",
+        "uk": "півшекеля"
+      },
+      "id": "ULR-02650-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3192",
+      "label": "nṣp",
+      "page": "638",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-ṣ-p|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "nṣp",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "91:1",
+      "label": "nṣp",
+      "page": "91",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 647, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "242:3",
+      "label": "(nṣp",
+      "page": "242",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "ULR-00474",
+  "language": "ugaritic",
+  "lemma": "/ʕ-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sehen, blicken, schauen",
+        "en": "to see, look at, watch",
+        "he": "לראות, להביט, לצפות",
+        "ru": "видеть, смотреть",
+        "uk": "бачити, дивитися"
+      },
+      "id": "ULR-00474-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "966",
+      "label": "/ʕ-n/",
+      "page": "164–165",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-n/",
+      "key": "1:|ʕ-y-n|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "√ʿyn",
+      "note": "the same verb as /ʕ-n/, with the root written differently",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "21:16",
+      "label": "√ʿyn",
+      "page": "21",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 167, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "97:3",
+      "label": "(y)n",
+      "page": "97",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁyn",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

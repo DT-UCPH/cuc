@@ -1,0 +1,59 @@
+{
+  "homonym": "II",
+  "id": "ULR-00715",
+  "language": "ugaritic",
+  "lemma": "ảklt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Brache, Stoppelfeld",
+        "en": "waste land, stubble field",
+        "he": "שממה, שדה שלף",
+        "ru": "пустошь, стерня",
+        "uk": "пустка, стерня"
+      },
+      "id": "ULR-00715-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "249",
+      "label": "ảklt (II)",
+      "page": "43",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảklt (II)",
+      "key": "1:|ʔ-k-l|#5",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "aklt",
+      "note": "'Bruchfeld' = DULAT ảklt (II) 'waste land, stubble', not ảklt (I) 'devouring'",
+      "sense": "ULR-00715-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "4:13",
+      "label": "aklt",
+      "page": "4",
+      "source": "kwu"
+    }
+  ]
+}

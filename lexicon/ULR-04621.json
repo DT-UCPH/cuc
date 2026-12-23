@@ -1,0 +1,36 @@
+{
+  "id": "ULR-04621",
+  "language": "ugaritic",
+  "lemma": "ḫytr",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT",
+      "gloss": {
+        "de": "Monatsname",
+        "en": "month name",
+        "he": "שם חודש",
+        "ru": "название месяца",
+        "uk": "назва місяця"
+      },
+      "id": "ULR-04621-1",
+      "pos": "month_name",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2168",
+      "label": "ḫytr",
+      "page": "412",
+      "source": "dulat"
+    }
+  ]
+}

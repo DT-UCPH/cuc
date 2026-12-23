@@ -1,0 +1,68 @@
+{
+  "id": "ULR-03025",
+  "language": "ugaritic",
+  "lemma": "rủm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Wildstier",
+        "en": "wild bull",
+        "he": "ראם",
+        "ru": "дикий бык",
+        "uk": "дикий бик"
+      },
+      "id": "ULR-03025-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3590",
+      "label": "rủm",
+      "page": "712",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|r-ʔ-m| (1)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "rum",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "104:2",
+      "label": "rum",
+      "page": "104",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 723, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "278:1",
+      "label": "r’(u)m",
+      "page": "278",
+      "source": "halayqa"
+    }
+  ]
+}

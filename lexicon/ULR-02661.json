@@ -1,0 +1,64 @@
+{
+  "homonym": "II",
+  "id": "ULR-02661",
+  "language": "ugaritic",
+  "lemma": "p",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "hier",
+        "en": "here",
+        "he": "כאן",
+        "ru": "здесь",
+        "uk": "тут"
+      },
+      "id": "ULR-02661-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3235",
+      "label": "p (II)",
+      "page": "647",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states p (II)",
+      "key": "2:|p-w|#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "p-III",
+      "note": "hier = here.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "93:7",
+      "label": "p₃",
+      "page": "93",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0004",
+      "label": "pā",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "32",
+      "source": "eda"
+    }
+  ]
+}

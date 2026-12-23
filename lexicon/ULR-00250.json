@@ -1,0 +1,76 @@
+{
+  "id": "ULR-00250",
+  "language": "ugaritic",
+  "lemma": "/p-r(-r)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "brechen",
+        "en": "to break",
+        "he": "לשבור, להפר",
+        "ru": "ломать",
+        "uk": "ламати"
+      },
+      "id": "ULR-00250-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3376",
+      "label": "/p-r(-r)/",
+      "page": "670–671",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-r(-r)/",
+      "key": "2:|p-r-r| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "prr",
+      "note": "the same verb as /p-r(-r)/; KWU 96:12 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "96:12",
+      "label": "√prr",
+      "page": "96",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 681, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "258:6",
+      "label": "prr",
+      "page": "258",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0335",
+      "label": "parāru",
+      "note": "The article compares this verb with an Akkadian word of the same root.",
+      "page": "200",
+      "source": "eda"
+    }
+  ]
+}

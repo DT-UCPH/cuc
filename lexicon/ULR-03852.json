@@ -1,0 +1,61 @@
+{
+  "id": "ULR-03852",
+  "language": "ugaritic",
+  "lemma": "šả:ỉb",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Wasserträger",
+        "en": "water carrier",
+        "he": "שואב מים",
+        "ru": "водонос",
+        "uk": "водонос"
+      },
+      "id": "ULR-03852-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3946",
+      "label": "šả:ỉb",
+      "page": "784",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šả:ỉb",
+      "key": "2:|s1-ʔ-b|#3",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "the only lexeme spelled so",
+      "key": "116:8",
+      "label": "šib",
+      "page": "116",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 795, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "316:4",
+      "label": "š’(a/i)b",
+      "page": "316",
+      "source": "halayqa"
+    }
+  ]
+}

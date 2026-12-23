@@ -1,0 +1,144 @@
+{
+  "homonym": "I",
+  "id": "ULR-03548",
+  "language": "ugaritic",
+  "lemma": "yd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Hand, Unterarm",
+        "en": "hand, forearm",
+        "he": "יד, אמה",
+        "ru": "рука, предплечье",
+        "uk": "рука, передпліччя"
+      },
+      "id": "ULR-03548-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Macht",
+        "en": "power",
+        "he": "כוח, שלטון",
+        "ru": "власть, сила",
+        "uk": "влада, сила"
+      },
+      "id": "ULR-03548-2",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Teil, Ration, Anteil",
+        "en": "part, ration, portion",
+        "he": "חלק, מנה",
+        "ru": "часть, доля, паёк",
+        "uk": "частина, частка, пайок"
+      },
+      "id": "ULR-03548-3",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Penis",
+        "en": "penis",
+        "he": "אבר מין",
+        "ru": "фаллос",
+        "uk": "фалос"
+      },
+      "id": "ULR-03548-4",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Denkmal, Mausoleum",
+        "en": "monument, mausoleum",
+        "he": "יד זיכרון, מצבה",
+        "ru": "памятник, мавзолей",
+        "uk": "пам'ятник, мавзолей"
+      },
+      "id": "ULR-03548-5",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4732",
+      "label": "yd (I)",
+      "page": "938–941",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yd (I)",
+      "key": "2:|y-d|#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "review",
+      "key": "yd-I",
+      "note": "'Hand, Unterarm; euphemistisch für Penis' covers DULAT's senses 1 and 4",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "yd",
+      "note": "'hand; handle'",
+      "sense": "ULR-03548-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "6 KTU lines in common with DULAT; same gloss",
+      "key": "138:4",
+      "label": "yd₁",
+      "page": "138",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; kwu 138:4 fits better",
+      "key": "138:5",
+      "label": "yd₂",
+      "page": "138",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 952, the page of the DULAT article; 7 KTU lines in common with DULAT; same gloss",
+      "key": "358:5",
+      "label": "yd",
+      "page": "358",
+      "source": "halayqa"
+    }
+  ]
+}

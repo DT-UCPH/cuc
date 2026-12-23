@@ -1,0 +1,75 @@
+{
+  "id": "ULR-02728",
+  "language": "ugaritic",
+  "lemma": "pnt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Gelenk, Wirbel",
+        "en": "joint, vertebra",
+        "he": "פרק, חוליה",
+        "ru": "сустав, позвонок",
+        "uk": "суглоб, хребець"
+      },
+      "id": "ULR-02728-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3338",
+      "label": "pnt",
+      "page": "665–666",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|p-n-n|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "pnt",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "pnt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT",
+      "key": "95:14",
+      "label": "pnt",
+      "page": "95",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 676, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "255:5",
+      "label": "pnt/h",
+      "page": "255",
+      "source": "halayqa"
+    }
+  ]
+}

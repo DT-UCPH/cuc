@@ -1,0 +1,77 @@
+{
+  "id": "ULR-02386",
+  "language": "ugaritic",
+  "lemma": "mʕbr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Furt, Pass",
+        "en": "ford, pass",
+        "he": "מעבר",
+        "ru": "брод, перевал",
+        "uk": "брід, перевал"
+      },
+      "id": "ULR-02386-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2574",
+      "label": "mʕbr",
+      "page": "514",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-b-r|#7",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mˁbr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "the only lexeme spelled so",
+      "key": "68:7",
+      "label": "mʿbr",
+      "page": "68",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 520, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "75:1",
+      "label": "mʿbr",
+      "page": "75",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "158:3",
+      "label": "ʕbr",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "158",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

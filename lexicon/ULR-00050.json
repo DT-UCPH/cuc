@@ -1,0 +1,125 @@
+{
+  "id": "ULR-00050",
+  "language": "ugaritic",
+  "lemma": "/b-k-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "weinen, klagen, trauern",
+        "en": "to weep, cry, mourn",
+        "he": "לבכות, להתאבל",
+        "ru": "плакать, рыдать, оплакивать",
+        "uk": "плакати, ридати, оплакувати"
+      },
+      "id": "ULR-00050-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1183",
+      "label": "/b-k-y/",
+      "page": "217–218",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|b-k-y|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√bky",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "bkt",
+      "note": "the feminine participle of /b-k-y/",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "pky",
+      "note": "LUPT reads pky as a form of the root bky",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "tpky",
+      "note": "LUPT lists tpky as a prefix form of the root bky",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "24:4",
+      "label": "bkt",
+      "page": "24",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "24:5",
+      "label": "√bky",
+      "page": "24",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "128:12",
+      "label": "tpky",
+      "page": "128",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 220, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "106:2",
+      "label": "bky/h",
+      "page": "106",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0240",
+      "label": "bakû",
+      "note": "The article compares this verb with an Akkadian word of the same root.",
+      "page": "148",
+      "source": "eda"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bky-I",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00493",
+  "language": "ugaritic",
+  "lemma": "/ʕ-š-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "machen, bearbeiten",
+        "en": "to make, process",
+        "he": "לעשות",
+        "ru": "делать, обрабатывать",
+        "uk": "робити, обробляти"
+      },
+      "id": "ULR-00493-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1066",
+      "label": "/ʕ-š-y/",
+      "page": "187–188",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-š-y/",
+      "key": "1:|ɣ-s2-y|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-š-y/",
+      "key": "1:|ʕ-s2-y|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁšy",
+      "note": "the same verb as /ʕ-š-y/; Halayqa 93:2 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 190, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "93:2",
+      "label": "šy",
+      "page": "93",
+      "source": "halayqa"
+    }
+  ]
+}

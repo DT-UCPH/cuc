@@ -1,0 +1,52 @@
+{
+  "id": "ULR-02906",
+  "language": "ugaritic",
+  "lemma": "qrht",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Stadt",
+        "en": "city",
+        "he": "קריה",
+        "ru": "город",
+        "uk": "місто"
+      },
+      "id": "ULR-02906-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3527",
+      "label": "qrht",
+      "page": "700",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "qrht",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "101:2",
+      "label": "qrht",
+      "page": "101",
+      "source": "kwu"
+    }
+  ]
+}

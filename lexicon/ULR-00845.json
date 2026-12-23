@@ -1,0 +1,52 @@
+{
+  "id": "ULR-00845",
+  "language": "ugaritic",
+  "lemma": "ảqhr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT",
+      "gloss": {
+        "de": "Nahrungsmittel oder Gewürz",
+        "en": "a foodstuff or spice",
+        "he": "מאכל או תבלין",
+        "ru": "продукт или пряность",
+        "uk": "продукт або прянощі"
+      },
+      "id": "ULR-00845-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "520",
+      "label": "ảqhr",
+      "page": "89",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "aqhr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "6:14",
+      "label": "aqhr",
+      "page": "6",
+      "source": "kwu"
+    }
+  ]
+}

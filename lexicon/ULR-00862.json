@@ -1,0 +1,75 @@
+{
+  "id": "ULR-00862",
+  "language": "ugaritic",
+  "lemma": "ảrkt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Länge",
+        "en": "length, long arm",
+        "he": "אורך",
+        "ru": "длина, длинная рука",
+        "uk": "довжина, довга рука"
+      },
+      "id": "ULR-00862-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "568",
+      "label": "ảrkt",
+      "page": "99",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-r-k|#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "arkt",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "arkt~2",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "7:3",
+      "label": "arkt",
+      "page": "7",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 103, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "60:3",
+      "label": "(a)rkt/h",
+      "page": "60",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "ULR-02196",
+  "language": "ugaritic",
+  "lemma": "mlḥt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Salz",
+        "en": "salt",
+        "he": "מלח",
+        "ru": "соль",
+        "uk": "сіль"
+      },
+      "id": "ULR-02196-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2724",
+      "label": "mlḥt",
+      "page": "542–543",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mlḥt",
+      "key": "2:|m-l-ħ|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mlḥt-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mlḥt-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "73:6",
+      "label": "mlḥ(t)₁",
+      "page": "73",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; kwu 73:6 fits better",
+      "key": "73:7",
+      "label": "mlḥt₂",
+      "page": "73",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 549, the page of the DULAT article; 1 KTU line in common with DULAT",
+      "key": "216:1",
+      "label": "mlḥ(t)",
+      "page": "216",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 549, the page of the DULAT article; 1 KTU line in common with DULAT",
+      "key": "216:2",
+      "label": "mlḥt/h",
+      "page": "216",
+      "source": "halayqa"
+    }
+  ]
+}

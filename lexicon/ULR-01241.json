@@ -1,0 +1,66 @@
+{
+  "homonym": "I",
+  "id": "ULR-01241",
+  "language": "ugaritic",
+  "lemma": "dlt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Tür, Türflügel",
+        "en": "door, door-leaf",
+        "he": "דלת, כנף דלת",
+        "ru": "дверь, дверная створка",
+        "uk": "двері, дверна стулка"
+      },
+      "id": "ULR-01241-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1392",
+      "label": "dlt (I)",
+      "page": "269",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dlt (I)",
+      "key": "1:|d-l|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "dlt",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dlt",
+      "note": "'Türflügel' = DULAT dlt (I) 'door'",
+      "sense": "ULR-01241-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 271, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "123:1",
+      "label": "dlt",
+      "page": "123",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "homonym": "I",
+  "id": "ULR-00497",
+  "language": "ugaritic",
+  "lemma": "/ḏ-m-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "bewachen, schützen",
+        "en": "to protect, guard",
+        "he": "לשמור, להגן",
+        "ru": "защищать, охранять",
+        "uk": "захищати, охороняти"
+      },
+      "id": "ULR-00497-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1475",
+      "label": "/ḏ-m-r/ (I)",
+      "page": "283–284",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "1:|ð-m-r| (1)#1",
+      "note": "'to protect, guard' = /ḏ-m-r/ (I), not (II) 'sing, praise'",
+      "sense": "ULR-00497-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḏmr-I",
+      "note": "CROSS-LEMMA: 'bewachen, schützen' is the VERB = DULAT /ḏ-m-r/ (I) 'to protect, guard'",
+      "sense": "ULR-00497-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "32:13",
+      "label": "√ḏmr₁",
+      "page": "32",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 287, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "131:4",
+      "label": "ḏ/zmr",
+      "page": "131",
+      "source": "halayqa"
+    }
+  ]
+}

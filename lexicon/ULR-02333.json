@@ -1,0 +1,52 @@
+{
+  "id": "ULR-02333",
+  "language": "ugaritic",
+  "lemma": "mủỉd",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "the reviewed CUC analysis; DULAT refers to mỉ/ủd",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Überfluss",
+        "en": "abundance, plenty",
+        "he": "שפע",
+        "ru": "изобилие",
+        "uk": "достаток, рясність"
+      },
+      "id": "ULR-02333-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2552",
+      "label": "mủỉd",
+      "page": "507",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "muid",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "68:4",
+      "label": "muid",
+      "page": "68",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,511 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CUC tablet annotations, version 3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "tablet",
+    "corpus",
+    "annotations"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 3
+    },
+    "tablet": {
+      "type": "string",
+      "pattern": "^KTU [0-9]+\\.[0-9]+$"
+    },
+    "corpus": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tfVersion",
+        "transcription",
+        "sha256"
+      ],
+      "properties": {
+        "tfVersion": {
+          "type": "string",
+          "pattern": "^[0-9]+(\\.[0-9]+)+$"
+        },
+        "transcription": {
+          "enum": [
+            "cuc-sign-span-v1",
+            "cuc-reviewer-reading-v1"
+          ]
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "annotations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/annotation"
+      }
+    }
+  },
+  "$defs": {
+    "field": {
+      "type": "string",
+      "not": {
+        "pattern": "[\\x00-\\x1f\\x7f\\x85\\u2028\\u2029]"
+      }
+    },
+    "value": {
+      "description": "Empty when nothing is known. A question mark is not a value.",
+      "$ref": "#/$defs/field",
+      "not": {
+        "pattern": "^\\s*[?？]+\\s*$"
+      }
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}$"
+    },
+    "point": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "line",
+        "occurrence",
+        "offset"
+      ],
+      "properties": {
+        "line": {
+          "type": "string",
+          "minLength": 1
+        },
+        "occurrence": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start",
+        "end",
+        "exact",
+        "prefix",
+        "suffix"
+      ],
+      "properties": {
+        "start": {
+          "$ref": "#/$defs/point"
+        },
+        "end": {
+          "$ref": "#/$defs/point"
+        },
+        "exact": {
+          "type": "string",
+          "minLength": 1
+        },
+        "prefix": {
+          "type": "string",
+          "maxLength": 24
+        },
+        "suffix": {
+          "type": "string",
+          "maxLength": 24
+        }
+      }
+    },
+    "word": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tokenId",
+        "surface",
+        "signSpan"
+      ],
+      "properties": {
+        "tokenId": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "surface": {
+          "$ref": "#/$defs/field"
+        },
+        "signSpan": {
+          "$ref": "#/$defs/field"
+        }
+      }
+    },
+    "dictionaryReference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label"
+      ],
+      "dependentRequired": {
+        "key": [
+          "locator"
+        ],
+        "locator": [
+          "key"
+        ]
+      },
+      "properties": {
+        "label": {
+          "$ref": "#/$defs/field"
+        },
+        "key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "dictionaryLink": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label",
+        "key",
+        "locator"
+      ],
+      "properties": {
+        "label": {
+          "$ref": "#/$defs/field",
+          "minLength": 1
+        },
+        "key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "commentPart": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind",
+            "text"
+          ],
+          "properties": {
+            "kind": {
+              "const": "text"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind",
+            "text",
+            "source",
+            "locator"
+          ],
+          "properties": {
+            "kind": {
+              "const": "citation"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            },
+            "locator": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "comment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "content"
+      ],
+      "properties": {
+        "author": {
+          "description": "Absent when the author is not recorded. \"CUC parser\" wrote the comments of the automatic parsing.",
+          "type": "string",
+          "minLength": 1
+        },
+        "created": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "internal": {
+          "description": "A remark for the project, not for users of the corpus.",
+          "const": true
+        },
+        "content": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/commentPart"
+          }
+        }
+      }
+    },
+    "alternative": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "language",
+        "writingSystem",
+        "analysis",
+        "pos",
+        "gloss",
+        "comments",
+        "parallels"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "language": {
+          "description": "The language this analysis reads the word in. Analyses of one word can differ.",
+          "enum": [
+            "ugaritic",
+            "hurrian",
+            "akkadian",
+            "sumerian",
+            "hittite",
+            "egyptian",
+            "unassigned",
+            "non-linguistic"
+          ],
+          "default": "ugaritic"
+        },
+        "writingSystem": {
+          "description": "The writing system this analysis reads the signs in.",
+          "enum": [
+            "alphabetic",
+            "alphabetic-short",
+            "logosyllabic",
+            "hieroglyphic",
+            "unassigned",
+            "non-linguistic"
+          ],
+          "default": "alphabetic"
+        },
+        "analysis": {
+          "$ref": "#/$defs/value"
+        },
+        "lexemes": {
+          "description": "One item for each lexeme of the corpus lexicon that the analysis names, in order. Without this field nobody has looked yet.",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/lexeme"
+          }
+        },
+        "pos": {
+          "$ref": "#/$defs/value"
+        },
+        "gloss": {
+          "$ref": "#/$defs/value"
+        },
+        "comments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/comment"
+          }
+        },
+        "parallels": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/field",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "annotation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "role",
+        "target",
+        "alternatives"
+      ],
+      "anyOf": [
+        {
+          "required": [
+            "words"
+          ]
+        },
+        {
+          "required": [
+            "editedSurface"
+          ]
+        }
+      ],
+      "if": {
+        "required": [
+          "reconstruction"
+        ]
+      },
+      "then": {
+        "required": [
+          "words"
+        ],
+        "properties": {
+          "words": {
+            "minItems": 2
+          }
+        },
+        "not": {
+          "required": [
+            "editedSurface"
+          ]
+        }
+      },
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "role": {
+          "enum": [
+            "primary",
+            "secondary"
+          ]
+        },
+        "target": {
+          "$ref": "#/$defs/target"
+        },
+        "words": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/word"
+          }
+        },
+        "editedSurface": {
+          "$ref": "#/$defs/field"
+        },
+        "reconstruction": {
+          "const": "legacy-combined-surface"
+        },
+        "alternatives": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/alternative"
+          }
+        },
+        "attribution": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "reviewer"
+          ],
+          "properties": {
+            "reviewer": {
+              "type": "string",
+              "minLength": 1
+            },
+            "updated": {
+              "type": "string",
+              "format": "date-time"
+            }
+          }
+        }
+      }
+    },
+    "references": {
+      "description": "What a reviewer named in a dictionary and the lexicon does not say: an entry chosen by hand, or a label that leads to no lexeme.",
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "dulat": {
+          "$ref": "#/$defs/dictionaryReference"
+        },
+        "glos": {
+          "$ref": "#/$defs/dictionaryReference"
+        },
+        "richter": {
+          "description": "Entry in Th. Richter, Bibliographisches Glossar des Hurritischen (2012).",
+          "$ref": "#/$defs/dictionaryLink"
+        }
+      }
+    },
+    "lexeme": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^ULR-[0-9a-z]+$"
+            },
+            "sense": {
+              "description": "The sense of the lexeme, when it has several and the meaning is known.",
+              "type": "string",
+              "pattern": "^ULR-[0-9a-z]+-[0-9]+$"
+            },
+            "references": {
+              "$ref": "#/$defs/references"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "unresolved"
+          ],
+          "properties": {
+            "unresolved": {
+              "description": "not-found: a program found no lexeme for the label. ambiguous: the label fits several lexemes. unidentified: a reviewer could not identify the word.",
+              "enum": [
+                "not-found",
+                "ambiguous",
+                "unidentified"
+              ]
+            },
+            "by": {
+              "type": "string",
+              "minLength": 1
+            },
+            "references": {
+              "$ref": "#/$defs/references"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

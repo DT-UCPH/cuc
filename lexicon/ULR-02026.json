@@ -1,0 +1,58 @@
+{
+  "id": "ULR-02026",
+  "language": "ugaritic",
+  "lemma": "ln",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to l (I): ULR-01983; gloss: DULAT, Halayqa, LUPT",
+      "gloss": {
+        "de": "zu, für",
+        "en": "to, for",
+        "he": "ל־",
+        "ru": "к, для",
+        "uk": "до, для"
+      },
+      "id": "ULR-02026-1",
+      "pos": "preposition"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2512",
+      "label": "ln",
+      "page": "496",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ln",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "65:12",
+      "label": "ln",
+      "page": "65",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "81:2",
+      "label": "y(wn)",
+      "page": "81",
+      "source": "halayqa"
+    }
+  ]
+}

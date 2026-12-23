@@ -1,0 +1,99 @@
+{
+  "homonym": "I",
+  "id": "ULR-00917",
+  "language": "ugaritic",
+  "lemma": "ảt",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "du (m.)",
+        "en": "you (masculine singular)",
+        "he": "אתה",
+        "ru": "ты (м. р.)",
+        "uk": "ти (ч. р.)"
+      },
+      "id": "ULR-00917-1",
+      "pos": "pronoun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "du (f.)",
+        "en": "you (feminine singular)",
+        "he": "את",
+        "ru": "ты (ж. р.)",
+        "uk": "ти (ж. р.)"
+      },
+      "id": "ULR-00917-2",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "687",
+      "label": "ảt (I)",
+      "page": "116–117",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảt (I)",
+      "key": "1:|ʔ-n-t|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảt",
+      "note": "'you (ms)' = the masculine",
+      "sense": "ULR-00917-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "at-I",
+      "note": "'du (m.)' = the masculine",
+      "sense": "ULR-00917-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "at-II",
+      "note": "'du (f.)' = the feminine; DULAT prints one ảt (I) 'you' for both",
+      "sense": "ULR-00917-2",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 120, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "56:1",
+      "label": "(a)t",
+      "page": "56",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "108:3",
+      "label": "ʔnt",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "108",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

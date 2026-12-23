@@ -1,0 +1,100 @@
+{
+  "homonym": "I",
+  "id": "ULR-01551",
+  "language": "ugaritic",
+  "lemma": "ỉl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gott, Gottheit",
+        "en": "god, deity",
+        "he": "אל, אלוהות",
+        "ru": "бог, божество",
+        "uk": "бог, божество"
+      },
+      "id": "ULR-01551-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "264",
+      "label": "ỉl (I)",
+      "page": "46–50",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉl (I)",
+      "key": "1:|ʔ-l| (2)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ỉl",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "il-I",
+      "note": "'Gott' = the common noun 'god' sense of DULAT ỉl (I)",
+      "sense": "ULR-01551-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "9:15",
+      "label": "il₁",
+      "page": "9",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 48, the page of the DULAT article; 5 KTU lines in common with DULAT",
+      "key": "47:1",
+      "label": "(i)l",
+      "page": "47",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 52, the page of the DULAT article; 2 KTU lines in common with DULAT",
+      "key": "71:1",
+      "label": "(i)yl",
+      "page": "71",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "GOD (I)",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "107:1",
+      "label": "ʔl",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "107",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

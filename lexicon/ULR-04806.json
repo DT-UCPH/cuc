@@ -1,0 +1,66 @@
+{
+  "id": "ULR-04806",
+  "language": "ugaritic",
+  "lemma": "ṯl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: meaning unknown; one DULAT entry is an allograph of ỉl",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
+      "id": "ULR-04806-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4516",
+      "label": "ṯl",
+      "page": "892",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4517",
+      "label": "ṯl",
+      "page": "892",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "337:3",
+      "label": "(tl(y)",
+      "page": "337",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "542a-700",
+      "label": "ṯl",
+      "page": "542",
+      "source": "richter"
+    }
+  ],
+  "uncertain": [
+    "pos"
+  ]
+}

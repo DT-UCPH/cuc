@@ -1,0 +1,74 @@
+{
+  "homonym": "II",
+  "id": "ULR-01462",
+  "language": "ugaritic",
+  "lemma": "hm",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "wenn, falls, sobald",
+        "en": "if, as soon as",
+        "he": "אם, כאשר",
+        "ru": "если, как только",
+        "uk": "якщо, щойно"
+      },
+      "id": "ULR-01462-1",
+      "pos": "conjunction"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "etwa…? (Frage)",
+        "en": "perhaps…? (interrogative)",
+        "he": "האם…? (שאלה)",
+        "ru": "разве…? (вопросительная)",
+        "uk": "хіба…? (питальна)"
+      },
+      "id": "ULR-01462-2",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1758",
+      "label": "hm (II)",
+      "page": "335–337",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hm (II)",
+      "key": "1:|h-m|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "hm-I",
+      "note": "conj. 'if; whether, or' covers both senses of DULAT hm (II)",
+      "source": "huehnergard"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "hm-III",
+      "note": "wenn, falls, ob = if/whether.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "41:9",
+      "label": "hm₁",
+      "page": "41",
+      "source": "kwu"
+    }
+  ]
+}

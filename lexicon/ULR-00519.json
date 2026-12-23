@@ -1,0 +1,73 @@
+{
+  "homonym": "II",
+  "id": "ULR-00519",
+  "language": "ugaritic",
+  "lemma": "/ḥ-w-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sich niederwerfen, sich verbeugen",
+        "en": "to prostrate oneself, bow down",
+        "he": "להשתחוות",
+        "ru": "падать ниц, кланяться",
+        "uk": "падати ниц, вклонятися"
+      },
+      "id": "ULR-00519-1",
+      "pos": "root",
+      "stem": "Št"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1954",
+      "label": "/ḥ-w-y/ (II)",
+      "page": "375–376",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-w-y/ (II)",
+      "key": "1:|ħ-w-y| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "√ḥwy-I",
+      "note": "Huehnergard's first ḥwy root is Št 'to prostrate oneself'",
+      "sense": "ULR-00519-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "48:11",
+      "label": "√ḥwy₂",
+      "page": "48",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 380, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "167:1",
+      "label": "ḥwy/h",
+      "page": "167",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥwy-II",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

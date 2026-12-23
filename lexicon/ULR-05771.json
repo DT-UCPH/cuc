@@ -1,0 +1,84 @@
+{
+  "homonym": "I",
+  "id": "ULR-05771",
+  "language": "ugaritic",
+  "lemma": "mlk",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "König, Herrscher",
+        "en": "king, sovereign",
+        "he": "מלך, שליט",
+        "ru": "царь, государь",
+        "uk": "цар, володар"
+      },
+      "id": "ULR-05771-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2727",
+      "label": "mlk (I)",
+      "page": "544–548",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "review",
+      "key": "mlk-II",
+      "note": "SHIFT: 'König' = DULAT mlk (I) 'king, sovereign' p.544, recovered by the #106 parser fix",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "2:|m-l-k|#11",
+      "note": "CORRECTION of an auto-link to ULR-02168: 'king; dead king(s); DN' is DULAT mlk (I), whose gloss is 'king, sovereign / royal / dead king(s)'. GlOS STATES mlk (IV), which is DULAT's PN — the stated target disagrees with the gloss, and the gloss decides",
+      "sense": "ULR-05771-1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "73:10",
+      "label": "mlk₁",
+      "page": "73",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 550, the page of the DULAT article; 17 KTU lines in common with DULAT; same gloss",
+      "key": "216:4",
+      "label": "mlk",
+      "page": "216",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "KING",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "147:1",
+      "label": "mlk",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "147",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

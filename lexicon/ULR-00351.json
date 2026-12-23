@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00351",
+  "language": "ugaritic",
+  "lemma": "/y-ʕ-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sich fürchten, erschrecken, verzagt sein",
+        "en": "to be frightened, afraid, dismayed",
+        "he": "לפחד, להיבהל, להיות מיואש",
+        "ru": "бояться, пугаться, падать духом",
+        "uk": "боятися, лякатися, занепадати духом"
+      },
+      "id": "ULR-00351-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4706",
+      "label": "/y-ʕ-r/",
+      "page": "934",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|w-ʕ-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "yˁr-I",
+      "note": "'*y/wrˁ (Metathese), furchtsam, verzagt sein' is the verbal root /y-ʕ-r/, not any yʕr noun",
+      "sense": "ULR-00351-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "137:9",
+      "label": "√yʿr",
+      "page": "137",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 947, the page of the DULAT article; same gloss",
+      "key": "365:6",
+      "label": "yʿr",
+      "page": "365",
+      "source": "halayqa"
+    }
+  ]
+}

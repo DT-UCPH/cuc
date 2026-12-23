@@ -1,0 +1,50 @@
+{
+  "homonym": "II",
+  "id": "ULR-00383",
+  "language": "ugaritic",
+  "lemma": "/š-d-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "verwüsten",
+        "en": "to devastate",
+        "he": "לשדוד, להחריב",
+        "ru": "опустошать",
+        "uk": "спустошувати"
+      },
+      "id": "ULR-00383-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3997",
+      "label": "/š-d-d/ (II)",
+      "page": "799",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-d-d/ (II)",
+      "key": "2:|S-d-d|#3",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 810, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "320:1",
+      "label": "šdd",
+      "page": "320",
+      "source": "halayqa"
+    }
+  ]
+}

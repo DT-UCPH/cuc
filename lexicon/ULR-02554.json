@@ -1,0 +1,45 @@
+{
+  "id": "ULR-02554",
+  "language": "ugaritic",
+  "lemma": "npk",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to nb/pk: ULR-02492; gloss: DULAT, LUPT",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Quelle",
+        "en": "spring",
+        "he": "מעיין",
+        "ru": "источник",
+        "uk": "джерело"
+      },
+      "id": "ULR-02554-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3136",
+      "label": "npk",
+      "page": "626",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "151:1",
+      "label": "nbk",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "151",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

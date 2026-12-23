@@ -1,0 +1,68 @@
+{
+  "id": "ULR-04674",
+  "language": "ugaritic",
+  "lemma": "ṣlm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Bild, Statue",
+        "en": "statue, image",
+        "he": "צלם",
+        "ru": "статуя, образ",
+        "uk": "статуя, образ"
+      },
+      "id": "ULR-04674-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3890",
+      "label": "ṣlm",
+      "page": "772",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|ṣ-l-m|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṣlm",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "113:11",
+      "label": "ṣlm",
+      "page": "113",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 783, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "305:2",
+      "label": "ṣlm",
+      "page": "305",
+      "source": "halayqa"
+    }
+  ]
+}

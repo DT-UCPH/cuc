@@ -1,0 +1,68 @@
+{
+  "homonym": "I",
+  "id": "ULR-02913",
+  "language": "ugaritic",
+  "lemma": "qrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Stadt",
+        "en": "city",
+        "he": "עיר",
+        "ru": "город",
+        "uk": "місто"
+      },
+      "id": "ULR-02913-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3537",
+      "label": "qrt (I)",
+      "page": "702",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qrt (I)",
+      "key": "1:|ḳ-r-(y)| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "qrt",
+      "note": "'Stadt' = city",
+      "sense": "ULR-02913-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 712, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "272:3",
+      "label": "qrt",
+      "page": "272",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "175:3",
+      "label": "qry",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "175",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

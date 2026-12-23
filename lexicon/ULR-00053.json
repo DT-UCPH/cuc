@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00053",
+  "language": "ugaritic",
+  "lemma": "/b-l-ʕ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "verschlingen",
+        "en": "to swallow",
+        "he": "לבלוע",
+        "ru": "глотать",
+        "uk": "ковтати"
+      },
+      "id": "ULR-00053-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1190",
+      "label": "/b-l-ʕ/",
+      "page": "219",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|b-l-ʕ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "blˁ",
+      "note": "the LUPT root blʕ is the root /b-l-ʕ/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "24:10",
+      "label": "√blʿ",
+      "page": "24",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 222, the page of the DULAT article; same gloss",
+      "key": "106:5",
+      "label": "blʿ",
+      "page": "106",
+      "source": "halayqa"
+    }
+  ]
+}

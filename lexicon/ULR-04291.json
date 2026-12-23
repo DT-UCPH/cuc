@@ -1,0 +1,57 @@
+{
+  "id": "ULR-04291",
+  "language": "ugaritic",
+  "lemma": "ʕṯtr",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Athtar, mit dem Morgenstern verbundener Gott",
+        "en": "Athtar, god associated with the morning star",
+        "he": "עתתר, אל הקשור לכוכב הבוקר",
+        "ru": "Аттар, бог, связанный с утренней звездой",
+        "uk": "Аттар, бог, пов'язаний із ранковою зорею"
+      },
+      "id": "ULR-04291-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1088",
+      "label": "ʕṯtr",
+      "page": "190–191",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁṯtr",
+      "source": "lupt"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "ASTARTE",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "164:2",
+      "label": "ʕṯtr",
+      "note": "The article is about this name in syllabic spelling.",
+      "page": "164",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

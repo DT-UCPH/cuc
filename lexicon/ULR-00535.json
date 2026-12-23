@@ -1,0 +1,58 @@
+{
+  "id": "ULR-00535",
+  "language": "ugaritic",
+  "lemma": "/ḫ-r-m/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "durchbohren",
+        "en": "to pierce",
+        "he": "לנקב",
+        "ru": "пронзать",
+        "uk": "пронизувати"
+      },
+      "id": "ULR-00535-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2106",
+      "label": "/ḫ-r-m/",
+      "page": "400",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-r-m/",
+      "key": "1:|x-r-m|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫrm",
+      "note": "the LUPT root ḫrm is the root /ḫ-r-m/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "52:13",
+      "label": "√ḫrm",
+      "page": "52",
+      "source": "kwu"
+    }
+  ]
+}

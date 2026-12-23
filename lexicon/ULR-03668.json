@@ -1,0 +1,59 @@
+{
+  "homonym": "I",
+  "id": "ULR-03668",
+  "language": "ugaritic",
+  "lemma": "ysm",
+  "pos": "adjective",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "schön, anmutig, angenehm",
+        "en": "handsome, beautiful, pleasant",
+        "he": "נאה, יפה, נעים",
+        "ru": "красивый, приятный",
+        "uk": "вродливий, приємний"
+      },
+      "id": "ULR-03668-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4885",
+      "label": "ysm (I)",
+      "page": "968",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ysm (I)",
+      "key": "2:|w-s-m|#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ysm",
+      "note": "'lieblich, angenehm' = adjective ysm (I) 'handsome, pleasant', not ysm (II) 'elegance'",
+      "sense": "ULR-03668-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "141:12",
+      "label": "ysm",
+      "page": "141",
+      "source": "kwu"
+    }
+  ]
+}

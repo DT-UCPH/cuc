@@ -1,0 +1,76 @@
+{
+  "id": "ULR-04625",
+  "language": "ugaritic",
+  "lemma": "ḫzr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gehilfe",
+        "en": "assistant",
+        "he": "עוזר",
+        "ru": "помощник",
+        "uk": "помічник"
+      },
+      "id": "ULR-04625-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2172",
+      "label": "ḫzr",
+      "page": "412–413",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫzr",
+      "key": "1:|ʕ-ð-r|#9",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫzr-I",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "55:1",
+      "label": "ḫzr₂",
+      "page": "55",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "179:1",
+      "label": "ḫ/ḥzr",
+      "page": "179",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "528a-490",
+      "label": "ḫzr",
+      "page": "528",
+      "source": "richter"
+    }
+  ]
+}

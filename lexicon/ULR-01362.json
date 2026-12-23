@@ -1,0 +1,82 @@
+{
+  "homonym": "I",
+  "id": "ULR-01362",
+  "language": "ugaritic",
+  "lemma": "gml",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Erstes Mondviertel; Mondsichel",
+        "en": "first quarter of the moon; crescent moon",
+        "he": "רבע ראשון של הירח; סהר",
+        "ru": "первая четверть луны; лунный серп",
+        "uk": "перша чверть місяця; місячний серп"
+      },
+      "id": "ULR-01362-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Sichel",
+        "en": "sickle",
+        "he": "מגל",
+        "ru": "серп",
+        "uk": "серп"
+      },
+      "id": "ULR-01362-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1564",
+      "label": "gml (I)",
+      "page": "297",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gml (I)",
+      "key": "1:|g-m-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "gml",
+      "note": "'Sichel, Mondsichel' belongs with DULAT gml (I), the curved lunar/first-quarter term, not gml (II) 'together'",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "35:4",
+      "label": "gml",
+      "page": "35",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 300, the page of the DULAT article; 1 KTU line in common with DULAT",
+      "key": "211:1",
+      "label": "gml / mgl",
+      "page": "211",
+      "source": "halayqa"
+    }
+  ]
+}

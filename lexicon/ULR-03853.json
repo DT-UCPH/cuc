@@ -1,0 +1,75 @@
+{
+  "id": "ULR-03853",
+  "language": "ugaritic",
+  "lemma": "šảl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Forderung",
+        "en": "claim",
+        "he": "שאלה, תביעה",
+        "ru": "требование",
+        "uk": "вимога"
+      },
+      "id": "ULR-03853-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3949",
+      "label": "šảl",
+      "page": "785",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šảl",
+      "key": "2:|s1-ʔ-l|#8",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "šal-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "šal-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "116:7",
+      "label": "ša/il₂*",
+      "page": "116",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 796, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "317:2",
+      "label": "šʾ(a)l(h)",
+      "page": "317",
+      "source": "halayqa"
+    }
+  ]
+}

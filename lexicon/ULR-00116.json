@@ -1,0 +1,92 @@
+{
+  "id": "ULR-00116",
+  "language": "ugaritic",
+  "lemma": "/h-l-m/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "schlagen, treffen",
+        "en": "to hit, strike",
+        "he": "להכות, לחבוט",
+        "ru": "бить, ударять",
+        "uk": "бити, ударяти"
+      },
+      "id": "ULR-00116-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1752",
+      "label": "/h-l-m/",
+      "page": "333",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|h-l-m| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "hlm-I",
+      "note": "the verbal 'schlagen' belongs to /h-l-m/, not the conjunction hlm selected by spelling alone",
+      "sense": "ULR-00116-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ylm",
+      "note": "LUPT refers this form to /h-l-m/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "41:4",
+      "label": "√hlm",
+      "page": "41",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "139:11",
+      "label": "ylm",
+      "page": "139",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled /h-l-m/ in DULAT; cites DUL 339, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "148:2",
+      "label": "hlm",
+      "page": "148",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "121:1",
+      "label": "hlm",
+      "note": "The article is about a word of this root in syllabic spelling.",
+      "page": "121",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

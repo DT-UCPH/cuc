@@ -1,0 +1,56 @@
+{
+  "id": "ULR-04859",
+  "language": "ugaritic",
+  "lemma": "ṯnỉd",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADV; gloss: DULAT, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "zweimal",
+        "en": "twice",
+        "he": "פעמיים",
+        "ru": "дважды",
+        "uk": "двічі"
+      },
+      "id": "ULR-04859-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4573",
+      "label": "ṯnỉd",
+      "page": "908",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯnỉd",
+      "key": "2:|θ-n|#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯnid",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "134:11",
+      "label": "ṯnid",
+      "page": "134",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ULR-03208",
+  "language": "ugaritic",
+  "lemma": "tdtt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Brustschmuck",
+        "en": "pectoral",
+        "he": "חושן",
+        "ru": "нагрудное украшение",
+        "uk": "нагрудна прикраса"
+      },
+      "id": "ULR-03208-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4239",
+      "label": "tdtt",
+      "page": "847",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|D-D(-w)|#2",
+      "source": "glos"
+    }
+  ]
+}

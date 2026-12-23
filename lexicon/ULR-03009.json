@@ -1,0 +1,137 @@
+{
+  "id": "ULR-03009",
+  "language": "ugaritic",
+  "lemma": "rpủ",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Heiler; vergöttlichter Ahnenheld",
+        "en": "healer; divine ancestral hero",
+        "he": "מרפא; גיבור־אב מואלה",
+        "ru": "целитель; обожествлённый герой-предок",
+        "uk": "цілитель; обожнений герой-предок"
+      },
+      "id": "ULR-03009-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "die Rephaim, Gruppe vergöttlichter königlicher Ahnen",
+        "en": "the Rephaim, group of deified royal ancestors",
+        "he": "הרפאים, קבוצת האבות המלכותיים המואלהים",
+        "ru": "Рефаимы, группа обожествлённых царских предков",
+        "uk": "Рефаїми, група обожнених царських предків"
+      },
+      "id": "ULR-03009-2",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "„Mann des Rapiu“, Titel König Daniils",
+        "en": "man of Rapiu, title of King Daniil",
+        "he": "„איש רפאו“, תוארו של המלך דנאל",
+        "ru": "«человек Рапиу», титул царя Даниила",
+        "uk": "«муж Рапіу», титул царя Даніїла"
+      },
+      "id": "ULR-03009-4",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3668",
+      "label": "rpủ",
+      "page": "731–732",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|r-p-ʔ|#7",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "rpủ",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "rpu",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "rpi",
+      "note": "the plural of rpủ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "107:10",
+      "label": "rpu",
+      "page": "107",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 742, the page of the DULAT article; 7 KTU lines in common with DULAT; same gloss",
+      "key": "288:3",
+      "label": "rp’(u)",
+      "page": "288",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled rpủ in DULAT; cites DUL 744, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "288:4",
+      "label": "p’(u)",
+      "page": "288",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "REPHAIM",
+      "note": "The article is about this name.",
+      "source": "ddd"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "179:3",
+      "label": "rpʔ",
+      "note": "The article compares a syllabic spelling that may not belong to this word.",
+      "page": "179",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

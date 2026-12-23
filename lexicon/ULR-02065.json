@@ -1,0 +1,94 @@
+{
+  "id": "ULR-02065",
+  "language": "ugaritic",
+  "lemma": "m(h)",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "was?",
+        "en": "what?",
+        "he": "מה?",
+        "ru": "что?",
+        "uk": "що?"
+      },
+      "id": "ULR-02065-1",
+      "pos": "pronoun"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "irgendetwas, etwas",
+        "en": "anything, something",
+        "he": "דבר כלשהו, משהו",
+        "ru": "что-либо, нечто",
+        "uk": "що-небудь, щось"
+      },
+      "id": "ULR-02065-2",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2653",
+      "label": "m(h)",
+      "page": "528–529",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 1.00",
+      "key": "2:|m| (2)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "mh",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "70:7",
+      "label": "mh",
+      "page": "70",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "211:4",
+      "label": "mh",
+      "page": "211",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 534, the page of the DULAT article; 2 KTU lines in common with DULAT; halayqa 211:4 fits better",
+      "key": "212:1",
+      "label": "mh/y",
+      "page": "212",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mh-I",
+      "note": "the same question word",
+      "source": "lupt"
+    }
+  ],
+  "variants": [
+    "ULR-05114"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00157",
+  "language": "ugaritic",
+  "lemma": "/m-d-l/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "zäumen, anschirren",
+        "en": "to bridle, harness",
+        "he": "לרסן, לרתום",
+        "ru": "взнуздывать, запрягать",
+        "uk": "загнуздувати, запрягати"
+      },
+      "id": "ULR-00157-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2615",
+      "label": "/m-d-l/",
+      "page": "521",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-d-l/",
+      "key": "2:|m-d-l(-l)|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mdl-I",
+      "note": "CROSS-LEMMA: 'anschirren' is the VERB = DULAT /m-d-l/ 'to bridle'",
+      "sense": "ULR-00157-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "69:10",
+      "label": "√mdl",
+      "page": "69",
+      "source": "kwu"
+    }
+  ]
+}

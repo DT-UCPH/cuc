@@ -1,0 +1,59 @@
+{
+  "id": "ULR-02979",
+  "language": "ugaritic",
+  "lemma": "rỉb",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ersatz, Preis",
+        "en": "compensation, price",
+        "he": "תמורה, מחיר",
+        "ru": "возмещение, цена",
+        "uk": "відшкодування, ціна"
+      },
+      "id": "ULR-02979-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3587",
+      "label": "rỉb",
+      "page": "712",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rỉb",
+      "key": "2:|r-y-b|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "rib",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "103:9",
+      "label": "rib",
+      "page": "103",
+      "source": "kwu"
+    }
+  ]
+}

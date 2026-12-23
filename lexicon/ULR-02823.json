@@ -1,0 +1,86 @@
+{
+  "homonym": "I",
+  "id": "ULR-02823",
+  "language": "ugaritic",
+  "lemma": "pḫr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Versammlung, Rat; Gruppe, Familie",
+        "en": "assembly, council; group, family",
+        "he": "אספה, מועצה; קבוצה, משפחה",
+        "ru": "собрание, совет; группа, род",
+        "uk": "зібрання, рада; група, рід"
+      },
+      "id": "ULR-02823-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3299",
+      "label": "pḫr (I)",
+      "page": "659",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pḫr (I)",
+      "key": "2:|p-x-r| (2)#7",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "pḫr",
+      "note": "'assembly' (confirming the auto-link)",
+      "sense": "ULR-02823-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "pḫr-I",
+      "note": "'Versammlung' = assembly",
+      "sense": "ULR-02823-1",
+      "source": "lupt"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "COUNCIL",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "166:4",
+      "label": "pḫr",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "166",
+      "source": "huehnergard-syllabic"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0198",
+      "label": "paḫāru",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "129",
+      "source": "eda"
+    }
+  ],
+  "variants": [
+    "ULR-02694"
+  ]
+}

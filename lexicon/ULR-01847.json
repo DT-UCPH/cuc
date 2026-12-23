@@ -1,0 +1,43 @@
+{
+  "id": "ULR-01847",
+  "language": "ugaritic",
+  "lemma": "knt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Beständigkeit",
+        "en": "constancy",
+        "he": "כנות, יציבות",
+        "ru": "постоянство",
+        "uk": "сталість"
+      },
+      "id": "ULR-01847-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2314",
+      "label": "knt",
+      "page": "446",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|k-w-n|#11",
+      "source": "glos"
+    }
+  ]
+}

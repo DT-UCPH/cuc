@@ -1,0 +1,73 @@
+{
+  "id": "ULR-00678",
+  "language": "ugaritic",
+  "lemma": "ảdt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Herrin, Gebieterin",
+        "en": "lady, mistress",
+        "he": "גבירה",
+        "ru": "госпожа, владычица",
+        "uk": "пані, володарка"
+      },
+      "id": "ULR-00678-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "128",
+      "label": "ảdt",
+      "page": "23",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ảdt",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "adt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "3:9",
+      "label": "adt",
+      "page": "3",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 23, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "36:1",
+      "label": "(a)dt",
+      "page": "36",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "ADAT",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "ULR-02591",
+  "language": "ugaritic",
+  "lemma": "ntk",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "ein Mineral",
+        "en": "a mineral or frit",
+        "he": "מינרל",
+        "ru": "минерал или фритта",
+        "uk": "мінерал або фрита"
+      },
+      "id": "ULR-02591-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3212",
+      "label": "ntk",
+      "page": "642",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-t-k|#3",
+      "source": "glos"
+    }
+  ]
+}

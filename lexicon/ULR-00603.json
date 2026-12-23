@@ -1,0 +1,49 @@
+{
+  "id": "ULR-00603",
+  "language": "ugaritic",
+  "lemma": "ả/ỉrġn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "variant of ULR-05715; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "unreife Dattel",
+        "en": "unripe date",
+        "he": "תמר בוסר",
+        "ru": "незрелый финик",
+        "uk": "незрілий фінік"
+      },
+      "id": "ULR-00603-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "553",
+      "label": "ả/ỉrġn",
+      "page": "98",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ả/ỉrġn",
+      "key": "1:|ʔ-r-ɣ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "518b-472",
+      "label": "ảrġn, ỉrġn",
+      "note": "Richter: a medicinal substance",
+      "page": "518",
+      "source": "richter"
+    }
+  ]
+}

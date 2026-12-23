@@ -1,0 +1,55 @@
+{
+  "homonym": "IV",
+  "id": "ULR-03143",
+  "language": "ugaritic",
+  "lemma": "spr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Bronze",
+        "en": "bronze",
+        "he": "ארד",
+        "ru": "бронза",
+        "uk": "бронза"
+      },
+      "id": "ULR-03143-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3808",
+      "label": "spr (IV)",
+      "page": "757–758",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states spr (IV)",
+      "key": "2:|s-p-r| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "spr-V",
+      "note": "Bronze = bronze.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "111:6",
+      "label": "spr₄",
+      "page": "111",
+      "source": "kwu"
+    }
+  ]
+}

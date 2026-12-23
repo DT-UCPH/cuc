@@ -1,0 +1,85 @@
+{
+  "id": "ULR-00411",
+  "language": "ugaritic",
+  "lemma": "/š-r-y/w/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "loslassen",
+        "en": "to release, let loose",
+        "he": "לשחרר",
+        "ru": "освобождать, отпускать",
+        "uk": "звільняти, відпускати"
+      },
+      "id": "ULR-00411-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4163",
+      "label": "/š-r-y/w/",
+      "page": "833",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-r-y/w/",
+      "key": "2:|s1-r-w/y|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "šrh",
+      "note": "LUPT refers šrh to the root šry/w",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "šrw",
+      "note": "the same verb as /š-r-y/w/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "šry",
+      "note": "the LUPT root šry is the root /š-r-y/w/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "123:7",
+      "label": "šrh",
+      "page": "123",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 846, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "332:4",
+      "label": "šry/w/h",
+      "page": "332",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "ULR-00221",
+  "language": "ugaritic",
+  "lemma": "/n-ġ-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "beschützen, bewachen",
+        "en": "to protect, guard",
+        "he": "להגן, לשמור",
+        "ru": "защищать, охранять",
+        "uk": "захищати, охороняти"
+      },
+      "id": "ULR-00221-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Acht geben, sich kümmern",
+        "en": "to watch out, take care",
+        "he": "להיזהר, לדאוג",
+        "ru": "быть настороже, заботиться",
+        "uk": "стерегтися, дбати"
+      },
+      "id": "ULR-00221-2",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sich verteidigen, sich in Acht nehmen",
+        "en": "to defend oneself, be on one's guard",
+        "he": "להתגונן, להישמר",
+        "ru": "защищаться, быть настороже",
+        "uk": "захищатися, бути насторожі"
+      },
+      "id": "ULR-00221-3",
+      "pos": "root",
+      "stem": "Gt"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3076",
+      "label": "/n-ġ-r/",
+      "page": "616",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-θ̣-r|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√nġr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "nġr-I",
+      "note": "the verbal protect/watch/be on guard senses belong to /n-ġ-r/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 624, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "249:1",
+      "label": "nġ/ṣr",
+      "page": "249",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "153:4",
+      "label": "nġr",
+      "note": "The article is about a word of this root in syllabic spelling.",
+      "page": "153",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

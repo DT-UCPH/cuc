@@ -1,0 +1,112 @@
+{
+  "id": "ULR-01003",
+  "language": "ugaritic",
+  "lemma": "ảṯt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Frau",
+        "en": "woman",
+        "he": "אישה",
+        "ru": "женщина",
+        "uk": "жінка"
+      },
+      "id": "ULR-01003-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "verheiratete Frau, Ehefrau",
+        "en": "married woman, wife",
+        "he": "אישה נשואה, רעיה",
+        "ru": "замужняя женщина, жена",
+        "uk": "заміжня жінка, дружина"
+      },
+      "id": "ULR-01003-2",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Herrin, Dame",
+        "en": "lady",
+        "he": "גבירה",
+        "ru": "госпожа",
+        "uk": "пані"
+      },
+      "id": "ULR-01003-3",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "734",
+      "label": "ảṯt",
+      "page": "126–127",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảṯt",
+      "key": "1:|ʔ-n-θ| (1)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "ảṯt",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "aṯt-I",
+      "note": "'(Ehe-)Frau' spans the woman and wife senses, as distinct from the leather-strap homonym",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "8:7",
+      "label": "aṯt₁",
+      "page": "8",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; kwu 8:7 fits better",
+      "key": "8:8",
+      "label": "aṯt₂",
+      "page": "8",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 129, the page of the DULAT article; 15 KTU lines in common with DULAT; same gloss",
+      "key": "56:3",
+      "label": "(a)ṯ/št",
+      "page": "56",
+      "source": "halayqa"
+    }
+  ]
+}

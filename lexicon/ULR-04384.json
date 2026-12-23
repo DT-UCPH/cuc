@@ -1,0 +1,77 @@
+{
+  "id": "ULR-04384",
+  "language": "ugaritic",
+  "lemma": "ḥmḥmt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Empfängnis",
+        "en": "conception, heat",
+        "he": "הריון, ייחום",
+        "ru": "зачатие, жар",
+        "uk": "зачаття, жар"
+      },
+      "id": "ULR-04384-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1861",
+      "label": "ḥmḥmt",
+      "page": "357–358",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥmḥmt",
+      "key": "1:|ħ-m-m|#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥmḥmt",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥmḥ",
+      "note": "LUPT refers this form to ḥmḥmt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "45:8",
+      "label": "ḥmḥ",
+      "page": "45",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT",
+      "key": "45:9",
+      "label": "ḥmḥmt",
+      "page": "45",
+      "source": "kwu"
+    }
+  ]
+}

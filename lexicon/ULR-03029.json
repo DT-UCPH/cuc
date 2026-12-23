@@ -1,0 +1,65 @@
+{
+  "id": "ULR-03029",
+  "language": "ugaritic",
+  "lemma": "ršp",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Reschef (Raschapu), Gott der Seuche",
+        "en": "Resheph (Rashapu), god of pestilence",
+        "he": "רשף (רשפו), אל המגפה",
+        "ru": "Решеф (Рашапу), бог мора",
+        "uk": "Решеф (Рашапу), бог мору"
+      },
+      "id": "ULR-03029-3",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3695",
+      "label": "ršp",
+      "page": "736–737",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ršp",
+      "key": "2:|r-S-p|#4",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ršp",
+      "note": "'Göttername Rašapu' = the divine-name Resheph sense",
+      "sense": "ULR-03029-3",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "108:4",
+      "label": "ršp",
+      "page": "108",
+      "source": "kwu"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "RESHEPH",
+      "note": "The article is about this name.",
+      "source": "ddd"
+    }
+  ]
+}

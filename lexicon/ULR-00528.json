@@ -1,0 +1,42 @@
+{
+  "id": "ULR-00528",
+  "language": "ugaritic",
+  "lemma": "/ḫ-m-s/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, CUC lexicon",
+      "gloss": {
+        "de": "Gewalt antun",
+        "en": "to do violence",
+        "he": "לחמוס",
+        "ru": "совершать насилие",
+        "uk": "чинити насильство"
+      },
+      "id": "ULR-00528-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2056",
+      "label": "/ḫ-m-s/",
+      "page": "391",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 396, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "171:3",
+      "label": "ḫ/ḥms",
+      "page": "171",
+      "source": "halayqa"
+    }
+  ]
+}

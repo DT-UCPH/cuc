@@ -1,0 +1,51 @@
+{
+  "id": "ULR-04597",
+  "language": "ugaritic",
+  "lemma": "ḫs/św(n)",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Knoblauch",
+        "en": "garlic, onion",
+        "he": "שום",
+        "ru": "чеснок, лук",
+        "uk": "часник, цибуля"
+      },
+      "id": "ULR-04597-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2134",
+      "label": "ḫs/św(n)",
+      "page": "406",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫs/św(n)",
+      "key": "1:|H-S-(w-)n|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "527a-847",
+      "label": "ḫs/śwn",
+      "page": "527",
+      "source": "richter"
+    }
+  ]
+}

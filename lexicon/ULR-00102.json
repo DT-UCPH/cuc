@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00102",
+  "language": "ugaritic",
+  "lemma": "/g-l/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "jubeln",
+        "en": "to rejoice",
+        "he": "לגיל",
+        "ru": "ликовать",
+        "uk": "тріумфувати"
+      },
+      "id": "ULR-00102-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1539",
+      "label": "/g-l/",
+      "page": "293–294",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /g-l/",
+      "key": "1:|g-w/y-l|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 297, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "140:1",
+      "label": "g(y)l",
+      "page": "140",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gwl",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "36:15",
+      "label": "√gwl",
+      "note": "the article is about the verb",
+      "page": "36",
+      "source": "kwu"
+    }
+  ]
+}

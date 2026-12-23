@@ -1,0 +1,61 @@
+{
+  "id": "ULR-02892",
+  "language": "ugaritic",
+  "lemma": "qnủy",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Lapislazuli-Arbeiter",
+        "en": "lapis-lazuli worker",
+        "he": "אומן ספיר",
+        "ru": "мастер по лазуриту",
+        "uk": "майстер з лазуриту"
+      },
+      "id": "ULR-02892-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3507",
+      "label": "qnủy",
+      "page": "695",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qnủy",
+      "key": "1:|(ʔ-)ḳ-n-ʔ|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "qnuym",
+      "note": "the plural of qnủy",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "100:7",
+      "label": "qnuym",
+      "page": "100",
+      "source": "kwu"
+    }
+  ]
+}

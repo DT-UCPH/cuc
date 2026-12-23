@@ -1,0 +1,45 @@
+{
+  "id": "ULR-01534",
+  "language": "ugaritic",
+  "lemma": "ỉdm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: meaning disputed; the most cited proposal",
+      "gloss": {
+        "de": "roter Trank, Rotwein",
+        "en": "red drink, red wine",
+        "he": "משקה אדום, יין אדום",
+        "ru": "красный напиток, красное вино",
+        "uk": "червоний напій, червоне вино"
+      },
+      "id": "ULR-01534-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "102",
+      "label": "ỉdm",
+      "page": "18",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "35:1",
+      "label": "(i)dm",
+      "page": "35",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00414",
+  "language": "ugaritic",
+  "lemma": "/š-t(-t)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "zerbrechen, verwüsten",
+        "en": "to break, ruin",
+        "he": "לשבור",
+        "ru": "ломать, разорять",
+        "uk": "ламати, руйнувати"
+      },
+      "id": "ULR-00414-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4185",
+      "label": "/š-t(-t)/",
+      "page": "839",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-t(-t)/",
+      "key": "2:|s2-t-t|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "124:10",
+      "label": "√štt",
+      "page": "124",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-review",
+      "decided": "review",
+      "key": "štt",
+      "note": "the article is about a verb with the same root and a close meaning",
+      "source": "lupt"
+    }
+  ]
+}

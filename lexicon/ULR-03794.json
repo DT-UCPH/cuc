@@ -1,0 +1,77 @@
+{
+  "homonym": "II",
+  "id": "ULR-03794",
+  "language": "ugaritic",
+  "lemma": "ġlmt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Verhüllung, Dunkelheit",
+        "en": "concealment, darkness",
+        "he": "הסתר, אפלה",
+        "ru": "мрак, тьма",
+        "uk": "морок, темрява"
+      },
+      "id": "ULR-03794-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1670",
+      "label": "ġlmt (II)",
+      "page": "316",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġlmt (II)",
+      "key": "1:|ɣ-l-m| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ġlmt-II",
+      "note": "'Dunkelheit' = DULAT ġlmt (II) 'darkness'",
+      "sense": "ULR-03794-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "38:1",
+      "label": "ġlmt₂",
+      "page": "38",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 320, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "380:3",
+      "label": "ġ/ṣlm(t)",
+      "page": "380",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "164:4",
+      "label": "ġlm",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "164",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

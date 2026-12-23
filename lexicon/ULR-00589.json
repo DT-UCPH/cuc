@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00589",
+  "language": "ugaritic",
+  "lemma": "/ṯ-w-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "bleiben; bewirten",
+        "en": "to stay; to host",
+        "he": "לשהות; לארח",
+        "ru": "оставаться; принимать гостей",
+        "uk": "залишатися; приймати гостей"
+      },
+      "id": "ULR-00589-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4670",
+      "label": "/ṯ-w-y/",
+      "page": "925",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-w-y/",
+      "key": "2:|θ-w-y|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯwy",
+      "note": "the same verb as /ṯ-w-y/; KWU 136:8 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "136:8",
+      "label": "√ṯwy",
+      "page": "136",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 938, the page of the DULAT article; 2 KTU lines in common with DULAT",
+      "key": "355:2",
+      "label": "ṯ/šwy/h",
+      "page": "355",
+      "source": "halayqa"
+    }
+  ]
+}

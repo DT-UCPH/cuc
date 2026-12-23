@@ -1,0 +1,68 @@
+{
+  "id": "ULR-02098",
+  "language": "ugaritic",
+  "lemma": "mdnt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Stadt",
+        "en": "town",
+        "he": "מדינה, עיר",
+        "ru": "город",
+        "uk": "місто"
+      },
+      "id": "ULR-02098-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2621",
+      "label": "mdnt",
+      "page": "522",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|d-y-n|#9",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mdnt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "69:14",
+      "label": "mdnt",
+      "page": "69",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 528, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "128:2",
+      "label": "md(y)nt/h",
+      "page": "128",
+      "source": "halayqa"
+    }
+  ]
+}

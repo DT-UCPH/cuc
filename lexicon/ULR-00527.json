@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00527",
+  "language": "ugaritic",
+  "lemma": "/ḫ-l/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "sich winden",
+        "en": "to writhe (in labour)",
+        "he": "לחול",
+        "ru": "корчиться (в родах)",
+        "uk": "корчитися (в пологах)"
+      },
+      "id": "ULR-00527-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2012",
+      "label": "/ḫ-l/",
+      "page": "384",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-l/",
+      "key": "1:|x-y-l| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫyl",
+      "note": "the same verb as /ḫ-l/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "54:12",
+      "label": "√ḫyl",
+      "page": "54",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 389, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "178:4",
+      "label": "ḫ/ḥ(y)l",
+      "page": "178",
+      "source": "halayqa"
+    }
+  ]
+}

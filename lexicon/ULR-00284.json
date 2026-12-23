@@ -1,0 +1,84 @@
+{
+  "id": "ULR-00284",
+  "language": "ugaritic",
+  "lemma": "/r-g-m/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sagen, erzählen, ankündigen, mitteilen, informieren; antworten; rezitieren",
+        "en": "to say, tell, announce, communicate, inform; to answer; to recite",
+        "he": "לומר, לספר, להכריז, למסור, להודיע; להשיב; לדקלם",
+        "ru": "говорить, сказать, объявлять, сообщать, информировать; отвечать; декламировать",
+        "uk": "говорити, сказати, оголошувати, повідомляти, інформувати; відповідати; декламувати"
+      },
+      "id": "ULR-00284-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "gesagt oder rezitiert werden",
+        "en": "to be said or recited",
+        "he": "להיאמר או להיקרא",
+        "ru": "быть сказанным или продекламированным",
+        "uk": "бути сказаним або продекламованим"
+      },
+      "id": "ULR-00284-2",
+      "pos": "root",
+      "stem": "Gp"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3625",
+      "label": "/r-g-m/",
+      "page": "721–722",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-g-m/",
+      "key": "2:|r-g-m|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√rgm",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "rgm-I",
+      "note": "'sprechen, sagen, reden' and the passive forms belong to the verbal root /r-g-m/, not the noun rgm selected by spelling alone",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "105:7",
+      "label": "√rgm",
+      "page": "105",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "177:1",
+      "label": "rgm",
+      "note": "The article is about a word of this root in syllabic spelling.",
+      "page": "177",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

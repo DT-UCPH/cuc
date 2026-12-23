@@ -1,0 +1,52 @@
+{
+  "id": "ULR-00699",
+  "language": "ugaritic",
+  "lemma": "ảgrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Herrin, Mieterin",
+        "en": "mistress, hirer",
+        "he": "גבירה, שוכרת",
+        "ru": "хозяйка, нанимательница",
+        "uk": "господиня, наймачка"
+      },
+      "id": "ULR-00699-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "169",
+      "label": "ảgrt",
+      "page": "27",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-g-r| (1)#6",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 27, the page of the DULAT article",
+      "key": "39:3",
+      "label": "ʾ(a)grt",
+      "page": "39",
+      "source": "halayqa"
+    }
+  ]
+}

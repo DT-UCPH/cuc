@@ -1,0 +1,61 @@
+{
+  "homonym": "I",
+  "id": "ULR-02440",
+  "language": "ugaritic",
+  "lemma": "mṣd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Jagdbeute; Wildbretmahl; Proviant",
+        "en": "game, hunting spoil; a feast of game; provisions",
+        "he": "ציד, שלל ציד; משתה ציד; צידה",
+        "ru": "дичь, добыча; пиршество из дичи; провиант",
+        "uk": "дичина, здобич; бенкет з дичини; провіант"
+      },
+      "id": "ULR-02440-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2880",
+      "label": "mṣd (I)",
+      "page": "578",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mṣd-I",
+      "note": "'Speise, Proviant; Jagdbeute' = DULAT mṣd (I), the game/banquet word",
+      "sense": "ULR-02440-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "79:13",
+      "label": "mṣd₁",
+      "page": "79",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 585, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "309:3",
+      "label": "mṣd",
+      "page": "309",
+      "source": "halayqa"
+    }
+  ]
+}

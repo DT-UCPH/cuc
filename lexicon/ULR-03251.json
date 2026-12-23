@@ -1,0 +1,75 @@
+{
+  "id": "ULR-03251",
+  "language": "ugaritic",
+  "lemma": "tlỉyt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Sieg",
+        "en": "victory",
+        "he": "ניצחון",
+        "ru": "победа",
+        "uk": "перемога"
+      },
+      "id": "ULR-03251-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4287",
+      "label": "tlỉyt",
+      "page": "856",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|l-ʔ-w/y| (1)#11",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "tliyt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT; same gloss",
+      "key": "127:12",
+      "label": "tliyt",
+      "page": "127",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 869, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "200:1",
+      "label": "tlyt/h",
+      "page": "200",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "ALIYAN",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

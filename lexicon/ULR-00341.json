@@ -1,0 +1,49 @@
+{
+  "id": "ULR-00341",
+  "language": "ugaritic",
+  "lemma": "/y-p-q/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "erlangen",
+        "en": "to obtain, win",
+        "he": "להשיג",
+        "ru": "получать, обретать",
+        "uk": "отримувати, здобувати"
+      },
+      "id": "ULR-00341-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4834",
+      "label": "/y-p-q/",
+      "page": "959–960",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|y-p-ḳ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 974, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "364:4",
+      "label": "YPq",
+      "page": "364",
+      "source": "halayqa"
+    }
+  ]
+}

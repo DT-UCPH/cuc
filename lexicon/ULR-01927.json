@@ -1,0 +1,75 @@
+{
+  "homonym": "I",
+  "id": "ULR-01927",
+  "language": "ugaritic",
+  "lemma": "ktp",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Schulter, Schulterblatt; Sichelschwert",
+        "en": "shoulder, shoulder blade; scimitar",
+        "he": "כתף, שכם; חרב מגל",
+        "ru": "плечо, лопатка; серповидный меч",
+        "uk": "плече, лопатка; серпоподібний меч"
+      },
+      "id": "ULR-01927-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2407",
+      "label": "ktp (I)",
+      "page": "465",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ktp (I)",
+      "key": "1:|k-t-p|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ktp",
+      "note": "'Schulter, Schulterblatt' = DULAT ktp (I)",
+      "sense": "ULR-01927-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ktp~2",
+      "note": "'eine Waffe' = the scimitar sense DULAT keeps in ktp (I)",
+      "sense": "ULR-01927-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "61:6",
+      "label": "ktp",
+      "page": "61",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "530b-767",
+      "label": "ktp",
+      "page": "530",
+      "source": "richter"
+    }
+  ]
+}

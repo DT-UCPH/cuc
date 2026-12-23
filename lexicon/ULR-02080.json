@@ -1,0 +1,69 @@
+{
+  "homonym": "II",
+  "id": "ULR-02080",
+  "language": "ugaritic",
+  "lemma": "md",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Eingeweihter, Kundiger; eine Klasse der Fachleute",
+        "en": "initiate, expert; a social class of the skilled",
+        "he": "מומחה, יודע; מעמד של בעלי מקצוע",
+        "ru": "посвящённый, знаток; сословие умельцев",
+        "uk": "втаємничений, знавець; стан умільців"
+      },
+      "id": "ULR-02080-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2598",
+      "label": "md (II)",
+      "page": "518–519",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "2:|w-d-ʕ|#13",
+      "note": "'class or corporation (knowing, wise, experienced)' = DULAT md (II) 'skilled, initiate, expert'",
+      "sense": "ULR-02080-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "md-II",
+      "note": "'Bez. einer sozialen Klasse' = DULAT md (II)",
+      "sense": "ULR-02080-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "69:1",
+      "label": "md*₂",
+      "page": "69",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "144:3",
+      "label": "md/ydʕ",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "144",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

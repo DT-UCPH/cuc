@@ -1,0 +1,83 @@
+{
+  "id": "ULR-00107",
+  "language": "ugaritic",
+  "lemma": "/g-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "weilen, Zuflucht nehmen",
+        "en": "to dwell, take refuge",
+        "he": "לגור, לחסות",
+        "ru": "жить, находить убежище",
+        "uk": "жити, знаходити притулок"
+      },
+      "id": "ULR-00107-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1600",
+      "label": "/g-r/",
+      "page": "302",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /g-r/",
+      "key": "1:|g-w-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "gwr-I",
+      "note": "the same verb as /g-r/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "gwr-II",
+      "note": "the same verb as /g-r/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "36:16",
+      "label": "√gwr",
+      "page": "36",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "grgr-I",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "36:5",
+      "label": "√grgr",
+      "note": "the article is about the verb",
+      "page": "36",
+      "source": "kwu"
+    }
+  ]
+}

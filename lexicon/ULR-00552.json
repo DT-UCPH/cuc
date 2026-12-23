@@ -1,0 +1,63 @@
+{
+  "id": "ULR-00552",
+  "language": "ugaritic",
+  "lemma": "/ṣ-m-t/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "vernichten, zum Schweigen bringen",
+        "en": "to destroy, silence",
+        "he": "להצמית",
+        "ru": "уничтожать, заставлять умолкнуть",
+        "uk": "знищувати, змушувати замовкнути"
+      },
+      "id": "ULR-00552-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3901",
+      "label": "/ṣ-m-t/",
+      "page": "775",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|ṣ-m-t| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ṣmt",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "114:5",
+      "label": "√ṣmt",
+      "page": "114",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṣmt",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

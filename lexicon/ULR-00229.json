@@ -1,0 +1,85 @@
+{
+  "id": "ULR-00229",
+  "language": "ugaritic",
+  "lemma": "/n-ḥ-t/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "herunternehmen, nach etwas greifen, an sich nehmen",
+        "en": "to take down, reach for, take for oneself",
+        "he": "להוריד, להושיט יד אל, לקחת לעצמו",
+        "ru": "снимать, тянуться за чем-либо, брать себе",
+        "uk": "знімати, тягнутися по щось, брати собі"
+      },
+      "id": "ULR-00229-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3095",
+      "label": "/n-ḥ-t/",
+      "page": "620",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|n-ħ-t|#1",
+      "note": "'to take down' = the sole /n-ḥ-t/ root; `/n-ḥt/` in the target field omits only a separator",
+      "sense": "ULR-00229-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nḥt",
+      "note": "the same verb as /n-ḥ-t/; KWU 87:13 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nḥt-II",
+      "note": "the same verb as /n-ḥ-t/; KWU 87:13 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; kwu 87:14 fits better",
+      "key": "87:13",
+      "label": "√nḥt₁",
+      "page": "87",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "87:14",
+      "label": "√nḥt₂",
+      "page": "87",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 628, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "235:1",
+      "label": "nḥt",
+      "page": "235",
+      "source": "halayqa"
+    }
+  ]
+}

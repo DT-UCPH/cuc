@@ -1,0 +1,43 @@
+{
+  "id": "ULR-00316",
+  "language": "ugaritic",
+  "lemma": "/s-ḫ-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "the lemma is a verbal root; gloss: DULAT, GlOS",
+      "gloss": {
+        "de": "sich umwenden, suchen",
+        "en": "to turn round, search",
+        "he": "לסחור, לחפש",
+        "ru": "оборачиваться, искать",
+        "uk": "обертатися, шукати"
+      },
+      "id": "ULR-00316-1",
+      "pos": "root",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3745",
+      "label": "/s-ḫ-r/",
+      "page": "745",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|s-x-r|#1",
+      "source": "glos"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "ULR-00294",
+  "language": "ugaritic",
+  "lemma": "/r-q-ṣ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "springen, tanzen",
+        "en": "to leap, dance",
+        "he": "לרקד, לקפץ",
+        "ru": "прыгать, плясать",
+        "uk": "стрибати, танцювати"
+      },
+      "id": "ULR-00294-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3689",
+      "label": "/r-q-ṣ/",
+      "page": "735",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-q-ṣ/",
+      "key": "2:|r-ḳ-ṣ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "rqṣ",
+      "note": "the same verb as /r-q-ṣ/; KWU 108:1 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "108:1",
+      "label": "√rqṣ",
+      "page": "108",
+      "source": "kwu"
+    }
+  ]
+}

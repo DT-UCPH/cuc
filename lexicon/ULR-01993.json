@@ -1,0 +1,81 @@
+{
+  "homonym": "I",
+  "id": "ULR-01993",
+  "language": "ugaritic",
+  "lemma": "lbn",
+  "pos": "adjective",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "weiß",
+        "en": "white",
+        "he": "לבן",
+        "ru": "белый",
+        "uk": "білий"
+      },
+      "id": "ULR-01993-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2467",
+      "label": "lbn (I)",
+      "page": "486–487",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lbn (I)",
+      "key": "2:|l-b-n| (1)#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "lbn",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "lbn-II",
+      "note": "'weiß (Adjektiv)' = DULAT lbn (I) 'white'",
+      "sense": "ULR-01993-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "63:10",
+      "label": "lbn₁",
+      "page": "63",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "63:11",
+      "label": "lbn₂",
+      "page": "63",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "142:2",
+      "label": "lbn1",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "142",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

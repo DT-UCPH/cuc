@@ -1,0 +1,48 @@
+{
+  "id": "ULR-01852",
+  "language": "ugaritic",
+  "lemma": "knḫ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: meaning unknown; proposals a building or purple dye",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
+      "id": "ULR-01852-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2305",
+      "label": "knḫ",
+      "page": "444",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "530a-620",
+      "label": "knḫ",
+      "page": "530",
+      "source": "richter"
+    }
+  ],
+  "uncertain": [
+    "pos"
+  ]
+}

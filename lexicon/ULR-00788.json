@@ -1,0 +1,81 @@
+{
+  "homonym": "II",
+  "id": "ULR-00788",
+  "language": "ugaritic",
+  "lemma": "ản",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "wo, wohin",
+        "en": "where, whither, anywhere",
+        "he": "היכן, לאן",
+        "ru": "где, куда",
+        "uk": "де, куди"
+      },
+      "id": "ULR-00788-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "432",
+      "label": "ản (II)",
+      "page": "73",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ản (II)",
+      "key": "1:|ʔ-y-y| (1)#11",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "an-III",
+      "note": "wo? = wherever/anywhere.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ản-II",
+      "note": "adv. 'whither?' = DULAT ản (II) (confirming the auto-link)",
+      "sense": "ULR-00788-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "5:14",
+      "label": "an₃",
+      "page": "5",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "5:15",
+      "label": "an₄",
+      "page": "5",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 76, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "53:1",
+      "label": "ʾ(a)n",
+      "page": "53",
+      "source": "halayqa"
+    }
+  ]
+}

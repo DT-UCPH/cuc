@@ -1,0 +1,52 @@
+{
+  "id": "ULR-05807",
+  "language": "ugaritic",
+  "lemma": "/l-ḥ-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "the lemma is a verbal root; gloss: LUPT, GlOS",
+      "gloss": {
+        "de": "verständig sein",
+        "en": "to be wise",
+        "he": "להבין",
+        "ru": "быть разумным",
+        "uk": "бути розумним"
+      },
+      "id": "ULR-05807-1",
+      "pos": "root",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|l-ħ-n|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "lḥn",
+      "note": "the LUPT root lḥn is the root /l-ḥ-n/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "64:12",
+      "label": "√lḥn",
+      "page": "64",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "ULR-00304",
+  "language": "ugaritic",
+  "lemma": "/r-ḥ-ṣ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "waschen",
+        "en": "to wash",
+        "he": "לרחוץ",
+        "ru": "мыть",
+        "uk": "мити"
+      },
+      "id": "ULR-00304-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sich waschen",
+        "en": "to wash oneself",
+        "he": "להתרחץ",
+        "ru": "мыться",
+        "uk": "митися"
+      },
+      "id": "ULR-00304-2",
+      "pos": "root",
+      "stem": "Gt"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "reinigen, säubern",
+        "en": "to clean, cleanse",
+        "he": "לנקות, לטהר",
+        "ru": "чистить, очищать",
+        "uk": "чистити, очищати"
+      },
+      "id": "ULR-00304-3",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3642",
+      "label": "/r-ḥ-ṣ/",
+      "page": "726–727",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|r-ħ-ṣ́|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√rḥṣ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "rḥṣ",
+      "note": "the same verb as /r-ḥ-ṣ/; KWU 106:11 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "106:11",
+      "label": "√rḥṣ",
+      "page": "106",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 738, the page of the DULAT article; 9 KTU lines in common with DULAT; same gloss",
+      "key": "286:3",
+      "label": "rḥṣ/ṣ",
+      "page": "286",
+      "source": "halayqa"
+    }
+  ]
+}

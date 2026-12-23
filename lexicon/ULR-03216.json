@@ -1,0 +1,49 @@
+{
+  "id": "ULR-03216",
+  "language": "ugaritic",
+  "lemma": "tgml",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kultanlage",
+        "en": "a cultic installation",
+        "he": "מתקן פולחני",
+        "ru": "культовое сооружение",
+        "uk": "культова споруда"
+      },
+      "id": "ULR-03216-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4247",
+      "label": "tgml",
+      "page": "848",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|g-m-l| (2)#9",
+      "source": "glos"
+    }
+  ],
+  "variants": [
+    "ULR-04120"
+  ]
+}

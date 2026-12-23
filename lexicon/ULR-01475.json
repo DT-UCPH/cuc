@@ -1,0 +1,46 @@
+{
+  "id": "ULR-01475",
+  "language": "ugaritic",
+  "lemma": "hnkt",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT; DULAT refers to the demonstrative hnk",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "jene; Folgendes",
+        "en": "that (fem.); the following",
+        "he": "ההיא; הבא",
+        "ru": "та, то; следующее",
+        "uk": "та, те; наступне"
+      },
+      "id": "ULR-01475-1",
+      "pos": "pronoun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1773",
+      "label": "hnkt",
+      "page": "340",
+      "source": "dulat"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "hnkt",
+      "source": "lupt"
+    }
+  ]
+}

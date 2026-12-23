@@ -1,0 +1,93 @@
+{
+  "homonym": "I",
+  "id": "ULR-02282",
+  "language": "ugaritic",
+  "lemma": "mryn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Marjannu, Wagenkämpfer; Angehöriger einer Standesklasse",
+        "en": "maryannu, chariot warrior; member of a social class",
+        "he": "מריאנו, לוחם מרכבה; בן מעמד חברתי",
+        "ru": "марианну, колесничий воин",
+        "uk": "маріанну, колісничий воїн"
+      },
+      "id": "ULR-02282-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2858",
+      "label": "mryn (I)",
+      "page": "572–573",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mryn (I)",
+      "key": "2:|m-r-y-n|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mryn",
+      "note": "'charioteer' = DULAT mryn (I) 'member of a social group'",
+      "sense": "ULR-02282-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mryn",
+      "note": "'Bezeichnung einer sozialen Klasse' = the same",
+      "sense": "ULR-02282-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "78:11",
+      "label": "mryn",
+      "page": "78",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "5 KTU lines in common with DULAT; same gloss",
+      "key": "292:6",
+      "label": "mryn",
+      "page": "292",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "533b-797",
+      "label": "mryn, pl. mrynm",
+      "page": "533",
+      "source": "richter"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "149:1",
+      "label": "mryn",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "149",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "homonym": "I",
+  "id": "ULR-02115",
+  "language": "ugaritic",
+  "lemma": "mgn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Geschenk, Gabe",
+        "en": "gift, present",
+        "he": "מתנה, שי",
+        "ru": "подарок, дар",
+        "uk": "подарунок, дар"
+      },
+      "id": "ULR-02115-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2642",
+      "label": "mgn (I)",
+      "page": "525–526",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mgn (I)",
+      "key": "2:|m-g-n|#4",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "mgn-II",
+      "note": "'Geschenk' = DULAT mgn (I) 'gift, present', not mgn (II) 'shield'",
+      "sense": "ULR-02115-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 531, the page of the DULAT article; same gloss",
+      "key": "211:3",
+      "label": "mgn",
+      "page": "211",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "533a-457",
+      "label": "mgn",
+      "page": "533",
+      "source": "richter"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "SHIELD OF ABRAHAM",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

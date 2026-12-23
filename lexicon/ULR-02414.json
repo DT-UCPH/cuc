@@ -1,0 +1,46 @@
+{
+  "id": "ULR-02414",
+  "language": "ugaritic",
+  "lemma": "mḥ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Wohnraum",
+        "en": "living room",
+        "he": "חדר מגורים",
+        "ru": "жилая комната",
+        "uk": "житлова кімната"
+      },
+      "id": "ULR-02414-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2665",
+      "label": "mḥ",
+      "page": "531",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ħ-w/y-w/y| (1)#6",
+      "source": "glos"
+    }
+  ]
+}

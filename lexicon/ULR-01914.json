@@ -1,0 +1,71 @@
+{
+  "id": "ULR-01914",
+  "language": "ugaritic",
+  "lemma": "kst",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Gewand, Mantel",
+        "en": "cloak, garment",
+        "he": "כסות",
+        "ru": "плащ, одеяние",
+        "uk": "плащ, одяг"
+      },
+      "id": "ULR-01914-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2383",
+      "label": "kst",
+      "page": "461",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kst",
+      "key": "1:|k-s-w/y| (1)#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "kst",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "60:9",
+      "label": "kst",
+      "page": "60",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 466, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "193:1",
+      "label": "kst",
+      "page": "193",
+      "source": "halayqa"
+    }
+  ],
+  "variants": [
+    "ULR-01950"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "homonym": "I",
+  "id": "ULR-00479",
+  "language": "ugaritic",
+  "lemma": "/ʕ-r-b/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "eintreten, hineingehen",
+        "en": "to enter, go in",
+        "he": "להיכנס, לבוא",
+        "ru": "входить",
+        "uk": "входити"
+      },
+      "id": "ULR-00479-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1016",
+      "label": "/ʕ-r-b/ (I)",
+      "page": "176–178",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-r-b/ (I)",
+      "key": "1:|ɣ-r-b| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "√ʿrb",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁrb-I",
+      "note": "CROSS-LEMMA: 'eintreten, hineingehen' is the VERB = DULAT /ʕ-r-b/ (I), not the noun ʕrb (I)",
+      "sense": "ULR-00479-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 179, the page of the DULAT article; 12 KTU lines in common with DULAT; same gloss",
+      "key": "88:3",
+      "label": "(ʿrb",
+      "page": "88",
+      "source": "halayqa"
+    }
+  ]
+}

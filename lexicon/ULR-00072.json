@@ -1,0 +1,81 @@
+{
+  "homonym": "II",
+  "id": "ULR-00072",
+  "language": "ugaritic",
+  "lemma": "/b-ʕ-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "verlassen, aufgeben",
+        "en": "to abandon, forsake, leave",
+        "he": "לעזוב, לנטוש",
+        "ru": "оставлять, покидать",
+        "uk": "залишати, полишати"
+      },
+      "id": "ULR-00072-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1147",
+      "label": "/b-ʕ-r/ (II)",
+      "page": "209–210",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "√bʿr-I",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; kwu 23:3 fits better",
+      "key": "23:2",
+      "label": "√bʿr₃",
+      "page": "23",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "23:3",
+      "label": "√bʿr₄",
+      "page": "23",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 212, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "103:2",
+      "label": "bʿr",
+      "page": "103",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bˁr-III",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bˁr-IV",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

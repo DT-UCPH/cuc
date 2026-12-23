@@ -1,0 +1,72 @@
+{
+  "id": "ULR-01113",
+  "language": "ugaritic",
+  "lemma": "br(r)",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Zinn (auch als Marmor oder Silber gelesen)",
+        "en": "tin (also read as marble or silver)",
+        "he": "בדיל (נקרא גם שיש או כסף)",
+        "ru": "олово (также читается как мрамор или серебро)",
+        "uk": "олово (також читається як мармур або срібло)"
+      },
+      "id": "ULR-01113-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1278",
+      "label": "br(r)",
+      "page": "237",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states br(r)",
+      "key": "1:|b-r-r| (1)#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "br",
+      "note": "'Marmor, Zinn, Silber' = DULAT br(r) 'tin'; the material is read differently but it is one word",
+      "sense": "ULR-01113-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "brr-III",
+      "note": "'Zinn' belongs to DULAT br(r) 'tin', not adjective brr",
+      "sense": "ULR-01113-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "27:2",
+      "label": "brr₂",
+      "page": "27",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0320",
+      "label": "burru",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "193",
+      "source": "eda"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "ULR-04593",
+  "language": "ugaritic",
+  "lemma": "ḫrṣ",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gold",
+        "en": "gold",
+        "he": "זהב",
+        "ru": "золото",
+        "uk": "золото"
+      },
+      "id": "ULR-04593-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ring (Wiktionary-Bedeutung)",
+        "en": "ring (Wiktionary sense)",
+        "he": "טבעת (משמעות בוויקימילון)",
+        "ru": "кольцо (значение в Wiktionary)",
+        "uk": "каблучка (значення у Wiktionary)"
+      },
+      "id": "ULR-04593-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2116",
+      "label": "ḫrṣ",
+      "page": "401–402",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫrṣ",
+      "key": "1:|x-r-ṣ|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫrṣ",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫrṣ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "53:1",
+      "label": "ḫrṣ",
+      "page": "53",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 406, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "174:5",
+      "label": "ḫ/ḥr(w)ṣ",
+      "page": "174",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "130:2",
+      "label": "ḫrṣ1",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "130",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

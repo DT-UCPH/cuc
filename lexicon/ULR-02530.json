@@ -1,0 +1,75 @@
+{
+  "id": "ULR-02530",
+  "language": "ugaritic",
+  "lemma": "nkr",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "fremd, Fremder",
+        "en": "foreign, stranger",
+        "he": "נכרי",
+        "ru": "чужой, чужеземец",
+        "uk": "чужий, чужинець"
+      },
+      "id": "ULR-02530-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3108",
+      "label": "nkr",
+      "page": "622",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-k-r|#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "nkr",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "nkr-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "88:7",
+      "label": "nkr",
+      "page": "88",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 631, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "236:1",
+      "label": "nkr",
+      "page": "236",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "ULR-03662",
+  "language": "ugaritic",
+  "lemma": "yrḫ",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Mond",
+        "en": "moon",
+        "he": "ירח",
+        "ru": "луна",
+        "uk": "місяць"
+      },
+      "id": "ULR-03662-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Monat",
+        "en": "month",
+        "he": "חודש",
+        "ru": "месяц",
+        "uk": "місяць"
+      },
+      "id": "ULR-03662-3",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4862",
+      "label": "yrḫ",
+      "page": "963–965",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|w-r-x|#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "review",
+      "key": "yrḫ-I",
+      "note": "'Mond, Monat' spans the moon and month senses",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "yrḫ",
+      "note": "'month' = the calendrical sense of yrḫ",
+      "sense": "ULR-03662-3",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "141:4",
+      "label": "yrḫ",
+      "page": "141",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "366:3",
+      "label": "yrḫ/ḥ",
+      "page": "366",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 979, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "366:4",
+      "label": "yrḫ/ḥ",
+      "page": "366",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "544b-378",
+      "label": "yrḫ",
+      "note": "Richter doubts a Hurrian origin",
+      "page": "544",
+      "source": "richter"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "MOON",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

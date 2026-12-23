@@ -1,0 +1,75 @@
+{
+  "homonym": "I",
+  "id": "ULR-01335",
+  "language": "ugaritic",
+  "lemma": "gg",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Dach, Flachdach, Dachterrasse",
+        "en": "roof, flat roof, roof terrace",
+        "he": "גג, גג שטוח, מרפסת גג",
+        "ru": "крыша, плоская кровля, терраса на крыше",
+        "uk": "дах, плоска покрівля, тераса на даху"
+      },
+      "id": "ULR-01335-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1529",
+      "label": "gg (I)",
+      "page": "292",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gg (I)",
+      "key": "1:|g-g(-g)|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "gg",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "gg",
+      "note": "'Dach(terrasse)' = DULAT gg (I) 'roof, flat roof, roof terrace', not the personal name; the XML's verbal POS is inconsistent with its noun gloss",
+      "sense": "ULR-01335-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "34:14",
+      "label": "gg",
+      "page": "34",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 296, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "136:1",
+      "label": "gg",
+      "page": "136",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "ULR-04751",
+  "language": "ugaritic",
+  "lemma": "ṭḥl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Milz",
+        "en": "spleen",
+        "he": "טחול",
+        "ru": "селезёнка",
+        "uk": "селезінка"
+      },
+      "id": "ULR-04751-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4417",
+      "label": "ṭḥl",
+      "page": "875",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṭḥl",
+      "key": "2:|ṭ-ħ-l|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṭḥl",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "130:10",
+      "label": "ṭḥl",
+      "page": "130",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "ULR-00464",
+  "language": "ugaritic",
+  "lemma": "/ʕ-l-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "hinaufgehen, aufsteigen",
+        "en": "to go up, rise, ascend",
+        "he": "לעלות",
+        "ru": "подниматься, восходить",
+        "uk": "підійматися, сходити"
+      },
+      "id": "ULR-00464-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "927",
+      "label": "/ʕ-l-y/",
+      "page": "156–157",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ʿly",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁlw",
+      "note": "the same verb as /ʕ-l-y/; KWU 17:12 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "17:12",
+      "label": "√ʿlw/y",
+      "page": "17",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "160:1",
+      "label": "ʕly",
+      "note": "The article is about a word of this root in syllabic spelling.",
+      "page": "160",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

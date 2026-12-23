@@ -1,0 +1,73 @@
+{
+  "id": "ULR-02137",
+  "language": "ugaritic",
+  "lemma": "mỉt",
+  "pos": "numeral",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "hundert",
+        "en": "one hundred, hundred",
+        "he": "מאה",
+        "ru": "сто, сотня",
+        "uk": "сто, сотня"
+      },
+      "id": "ULR-02137-1",
+      "pos": "numeral"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2567",
+      "label": "mỉt",
+      "page": "509–513",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-ʔ-d|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mỉt",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mit",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT; same gloss",
+      "key": "209:4",
+      "label": "m’(i)t/h",
+      "page": "209",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "144:1",
+      "label": "mʔ",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "144",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

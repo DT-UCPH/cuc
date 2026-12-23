@@ -1,0 +1,65 @@
+{
+  "id": "ULR-p3c61z",
+  "language": "ugaritic",
+  "lemma": "yrḫ",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Jarichu, ugaritischer Mondgott",
+        "en": "Yarikhu, Ugaritic moon god",
+        "he": "ירח׳ו, אל הירח האוגריתי",
+        "ru": "Яриху, угаритский бог луны",
+        "uk": "Яріху, угаритський бог місяця"
+      },
+      "id": "ULR-p3c61z-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4862",
+      "label": "yrḫ",
+      "page": "963–965",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|w-r-x|#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "yrḫ-II",
+      "note": "'Göttername Yariḫu' = the moon-god sense",
+      "sense": "ULR-p3c61z-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "141:5",
+      "label": "yrḫ",
+      "page": "141",
+      "source": "kwu"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "MOON",
+      "note": "The article is about this name.",
+      "source": "ddd"
+    }
+  ]
+}

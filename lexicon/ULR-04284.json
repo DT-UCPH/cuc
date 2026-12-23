@@ -1,0 +1,68 @@
+{
+  "id": "ULR-04284",
+  "language": "ugaritic",
+  "lemma": "ʕṭrṭrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Kranz, Krone",
+        "en": "crown, wreath",
+        "he": "עטרה",
+        "ru": "венец",
+        "uk": "вінець"
+      },
+      "id": "ULR-04284-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1080",
+      "label": "ʕṭrṭrt",
+      "page": "190",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-ṭ-r|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁṭrṭrt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "21:6",
+      "label": "ʿṭrṭrt",
+      "page": "21",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 192, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "94:5",
+      "label": "ʿṭrṭrt / ʿṭrṭ/h",
+      "page": "94",
+      "source": "halayqa"
+    }
+  ]
+}

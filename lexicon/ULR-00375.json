@@ -1,0 +1,61 @@
+{
+  "id": "ULR-00375",
+  "language": "ugaritic",
+  "lemma": "/ġ-ḏ-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "sich bewegen, springen",
+        "en": "to move, spring",
+        "he": "לזנק",
+        "ru": "двигаться, прыгать",
+        "uk": "рухатися, стрибати"
+      },
+      "id": "ULR-00375-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1655",
+      "label": "/ġ-ḏ-y/",
+      "page": "313–314",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ġ-ḏ-y/",
+      "key": "1:|ɣ-ð-ð|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ġḏḏ",
+      "note": "the same verb as /ġ-ḏ-y/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "37:8",
+      "label": "√ġḏḏ",
+      "page": "37",
+      "source": "kwu"
+    }
+  ],
+  "variants": [
+    "ULR-01933"
+  ]
+}

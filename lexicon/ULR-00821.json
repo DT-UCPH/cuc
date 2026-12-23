@@ -1,0 +1,59 @@
+{
+  "id": "ULR-00821",
+  "language": "ugaritic",
+  "lemma": "ảnš",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Sehne",
+        "en": "sinew, tendon",
+        "he": "גיד",
+        "ru": "сухожилие",
+        "uk": "сухожилля"
+      },
+      "id": "ULR-00821-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "480",
+      "label": "ảnš",
+      "page": "80–81",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảnš",
+      "key": "2:|n-s1-y| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "anš",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "6:1",
+      "label": "anš",
+      "page": "6",
+      "source": "kwu"
+    }
+  ]
+}

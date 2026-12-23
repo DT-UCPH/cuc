@@ -1,0 +1,58 @@
+{
+  "id": "ULR-00305",
+  "language": "ugaritic",
+  "lemma": "/r-ḫ-p/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "schweben",
+        "en": "to hover",
+        "he": "לרחף",
+        "ru": "парить",
+        "uk": "ширяти"
+      },
+      "id": "ULR-00305-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3645",
+      "label": "/r-ḫ-p/",
+      "page": "727–728",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-ḫ-p/",
+      "key": "2:|r-x-p|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "rḫp",
+      "note": "the same verb as /r-ḫ-p/; Halayqa 286:5 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 739, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "286:5",
+      "label": "rḫ/ḥp",
+      "page": "286",
+      "source": "halayqa"
+    }
+  ]
+}

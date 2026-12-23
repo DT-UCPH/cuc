@@ -1,0 +1,58 @@
+{
+  "id": "ULR-01792",
+  "language": "ugaritic",
+  "lemma": "kkrdn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Bäcker",
+        "en": "baker",
+        "he": "אופה",
+        "ru": "пекарь",
+        "uk": "пекар"
+      },
+      "id": "ULR-01792-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2248",
+      "label": "kkrdn",
+      "page": "431–432",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|k-r(-r)| (1)#8",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "kkrdn",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "529a-312",
+      "label": "kkrdn",
+      "page": "529",
+      "source": "richter"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "ULR-00196",
+  "language": "ugaritic",
+  "lemma": "/n-d-ʔ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, CUC lexicon",
+      "gloss": {
+        "de": "verscheuchen",
+        "en": "to scare away",
+        "he": "להבריח",
+        "ru": "отпугивать",
+        "uk": "відлякувати"
+      },
+      "id": "ULR-00196-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3047",
+      "label": "/n-d-ʔ/",
+      "page": "611",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ndˀ-I",
+      "note": "the same verb as /n-d-ʔ/; Halayqa 231:6 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "231:6",
+      "label": "nd’",
+      "page": "231",
+      "source": "halayqa"
+    }
+  ]
+}

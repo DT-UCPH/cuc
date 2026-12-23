@@ -1,0 +1,78 @@
+{
+  "homonym": "II",
+  "id": "ULR-00381",
+  "language": "ugaritic",
+  "lemma": "/š-b-ʕ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "satt sein, gesättigt sein",
+        "en": "to be sated, glutted",
+        "he": "לשבוע",
+        "ru": "быть сытым, пресыщенным",
+        "uk": "бути ситим, пересиченим"
+      },
+      "id": "ULR-00381-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sättigen",
+        "en": "to sate, satiate",
+        "he": "להשביע",
+        "ru": "насыщать",
+        "uk": "насичувати"
+      },
+      "id": "ULR-00381-2",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3971",
+      "label": "/š-b-ʕ/ (II)",
+      "page": "790",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-b-ʕ/ (II)",
+      "key": "2:|s2-b-ʕ|#2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "117:9",
+      "label": "√šbʿ₁",
+      "page": "117",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "311:4",
+      "label": "Š/šbʿ",
+      "page": "311",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šbˁ-I",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

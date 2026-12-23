@@ -1,0 +1,71 @@
+{
+  "id": "ULR-02366",
+  "language": "ugaritic",
+  "lemma": "mšpy",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Anhöhe",
+        "en": "elevated place",
+        "he": "מקום גבוה",
+        "ru": "возвышенность",
+        "uk": "підвищення"
+      },
+      "id": "ULR-02366-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2924",
+      "label": "mšpy",
+      "page": "585",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mšpy",
+      "key": "2:|s1-p-y|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mšpy",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "81:1",
+      "label": "mšpy",
+      "page": "81",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 593, the page of the DULAT article; 1 KTU line in common with DULAT",
+      "key": "331:1",
+      "label": "(m)špy",
+      "page": "331",
+      "source": "halayqa"
+    }
+  ]
+}

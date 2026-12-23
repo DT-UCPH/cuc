@@ -1,0 +1,86 @@
+{
+  "homonym": "I",
+  "id": "ULR-04568",
+  "language": "ugaritic",
+  "lemma": "ḫr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Loch, Höhle; Grab",
+        "en": "hole, cave, fossa; tomb",
+        "he": "חור, מערה; קבר",
+        "ru": "дыра, пещера; гробница",
+        "uk": "діра, печера; гробниця"
+      },
+      "id": "ULR-04568-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2093",
+      "label": "ḫr (I)",
+      "page": "397–398",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫr (I)",
+      "key": "1:|x-r-r/y| (1)#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḫr-I",
+      "note": "'Loch, Höhle' = DULAT ḫr (I) 'cave, fossa'",
+      "sense": "ULR-04568-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "52:4",
+      "label": "ḫr",
+      "page": "52",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; kwu 52:4 fits better",
+      "key": "52:5",
+      "label": "ḫr",
+      "page": "52",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; kwu 52:4 fits better",
+      "key": "52:6",
+      "label": "ḫr",
+      "page": "52",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 402, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "175:1",
+      "label": "ḫ/ḥr",
+      "page": "175",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "ULR-01564",
+  "language": "ugaritic",
+  "lemma": "ỉlh",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "der Göttliche",
+        "en": "the Divine One",
+        "he": "האלוהי",
+        "ru": "Божественный",
+        "uk": "Божественний"
+      },
+      "id": "ULR-01564-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "293",
+      "label": "ỉlh",
+      "page": "53",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-l| (2)#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ilh",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "9:18",
+      "label": "ilh",
+      "page": "9",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 55, the page of the DULAT article; 9 KTU lines in common with DULAT; same gloss",
+      "key": "47:2",
+      "label": "(i)lh",
+      "page": "47",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "ELOAH",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

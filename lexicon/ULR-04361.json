@@ -1,0 +1,109 @@
+{
+  "homonym": "I",
+  "id": "ULR-04361",
+  "language": "ugaritic",
+  "lemma": "ḥl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kraft, Stärke",
+        "en": "strength, vigour",
+        "he": "כוח, עוצמה",
+        "ru": "сила, мощь",
+        "uk": "сила, міць"
+      },
+      "id": "ULR-04361-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Festung, Burg; Turm, Gehöft",
+        "en": "fortress, stronghold; tower, farmstead",
+        "he": "מבצר, מצודה; מגדל, חווה",
+        "ru": "крепость, твердыня; башня, усадьба",
+        "uk": "фортеця, твердиня; вежа, садиба"
+      },
+      "id": "ULR-04361-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1845",
+      "label": "ḥl (I)",
+      "page": "354",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥl (I)",
+      "key": "1:|H-y-l|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥl-II",
+      "note": "'Kraft' = the strength sense of the same lexeme",
+      "sense": "ULR-04361-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥl-I",
+      "note": "'Festung' = the fortress sense DULAT keeps inside ḥl (I)",
+      "sense": "ULR-04361-2",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "44:14",
+      "label": "ḥl₁",
+      "page": "44",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "44:15",
+      "label": "ḥl₂",
+      "page": "44",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 359, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "167:4",
+      "label": "ḥ(y)l",
+      "page": "167",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 359, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "167:5",
+      "label": "ḥ(y)l",
+      "page": "167",
+      "source": "halayqa"
+    }
+  ]
+}

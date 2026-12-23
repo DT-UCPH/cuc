@@ -1,0 +1,46 @@
+{
+  "homonym": "I",
+  "id": "ULR-00794",
+  "language": "ugaritic",
+  "lemma": "ảnn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, KWU",
+      "gloss": {
+        "de": "Gottesname",
+        "en": "divine name",
+        "he": "שם אל",
+        "ru": "имя божества",
+        "uk": "ім'я божества"
+      },
+      "id": "ULR-00794-1",
+      "pos": "divine_name",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "451",
+      "label": "ảnn (I)",
+      "page": "77–78",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "517b-342",
+      "label": "ảnn",
+      "note": "Richter leaves the word open",
+      "page": "517",
+      "source": "richter"
+    }
+  ]
+}

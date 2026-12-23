@@ -1,0 +1,70 @@
+{
+  "id": "ULR-02247",
+  "language": "ugaritic",
+  "lemma": "mqḥ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Zange",
+        "en": "tongs",
+        "he": "מלקחיים",
+        "ru": "щипцы",
+        "uk": "щипці"
+      },
+      "id": "ULR-02247-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2798",
+      "label": "mqḥ",
+      "page": "560",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mqḥ",
+      "key": "2:|l-ḳ-ħ|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "mqḥm",
+      "note": "the dual of mqḥ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "76:4",
+      "label": "mqḥm",
+      "page": "76",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 568, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "206:1",
+      "label": "m(l)qḥ",
+      "page": "206",
+      "source": "halayqa"
+    }
+  ]
+}

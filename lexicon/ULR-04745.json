@@ -1,0 +1,56 @@
+{
+  "id": "ULR-04745",
+  "language": "ugaritic",
+  "lemma": "ṭly",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, LUPT, reviewed CUC",
+      "gloss": {
+        "de": "Ṭallay (Tochter Baals)",
+        "en": "Tallay (daughter of Baal)",
+        "he": "טלי (בת בעל)",
+        "ru": "Таллай (дочь Баала)",
+        "uk": "Таллай (дочка Баала)"
+      },
+      "id": "ULR-04745-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4426",
+      "label": "ṭly",
+      "page": "876",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṭly",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "130:14",
+      "label": "ṭly",
+      "page": "130",
+      "source": "kwu"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "DEW",
+      "note": "The article is about this name.",
+      "source": "ddd"
+    }
+  ]
+}

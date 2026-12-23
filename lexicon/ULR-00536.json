@@ -1,0 +1,58 @@
+{
+  "id": "ULR-00536",
+  "language": "ugaritic",
+  "lemma": "/ḫ-r-ʔ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "den Darm entleeren",
+        "en": "to defecate",
+        "he": "לעשות צרכים",
+        "ru": "испражняться",
+        "uk": "випорожнятися"
+      },
+      "id": "ULR-00536-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2095",
+      "label": "/ḫ-r-ʔ/",
+      "page": "398",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-r-ʔ/",
+      "key": "1:|x-r-ʔ/y|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫrˀ",
+      "note": "the LUPT root ḫrʔ is the root /ḫ-r-ʔ/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "52:7",
+      "label": "√ḫrʾ",
+      "page": "52",
+      "source": "kwu"
+    }
+  ]
+}

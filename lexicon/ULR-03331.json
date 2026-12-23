@@ -1,0 +1,50 @@
+{
+  "id": "ULR-03331",
+  "language": "ugaritic",
+  "lemma": "trḫt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Brautpreis",
+        "en": "bride price",
+        "he": "מוהר",
+        "ru": "выкуп за невесту",
+        "uk": "викуп за наречену"
+      },
+      "id": "ULR-03331-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4365",
+      "label": "trḫt",
+      "page": "866",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states trḫt",
+      "key": "2:|t-r-x| (1)#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "trḫt",
+      "source": "lupt"
+    }
+  ]
+}

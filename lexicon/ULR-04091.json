@@ -1,0 +1,75 @@
+{
+  "homonym": "II",
+  "id": "ULR-04091",
+  "language": "ugaritic",
+  "lemma": "ʕd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Zeit, Periode; Dauer",
+        "en": "time, period; duration",
+        "he": "זמן, תקופה; משך",
+        "ru": "время, период; длительность",
+        "uk": "час, період; тривалість"
+      },
+      "id": "ULR-04091-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "859",
+      "label": "ʕd (II)",
+      "page": "143",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕd (II)",
+      "key": "1:|ʕ-w-d| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ˁd-I",
+      "note": "Dauer, Zeit = time, period.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁd-VI",
+      "note": "'lange, immerfort' = DULAT ʕd (II) 'time, period' used adverbially",
+      "sense": "ULR-04091-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "15:10",
+      "label": "ʿd₁",
+      "page": "15",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 147, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "96:1",
+      "label": "ʿd",
+      "page": "96",
+      "source": "halayqa"
+    }
+  ]
+}

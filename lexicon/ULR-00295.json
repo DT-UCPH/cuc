@@ -1,0 +1,61 @@
+{
+  "id": "ULR-00295",
+  "language": "ugaritic",
+  "lemma": "/r-t-q/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "fesseln",
+        "en": "to tie up, fetter",
+        "he": "לרתק, לכבול",
+        "ru": "связывать, сковывать",
+        "uk": "зв'язувати, сковувати"
+      },
+      "id": "ULR-00295-1",
+      "pos": "verb",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3703",
+      "label": "/r-t-q/",
+      "page": "737–738",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-t-q/",
+      "key": "2:|r-t-ḳ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "rtq",
+      "note": "the LUPT root rtq is the root /r-t-q/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "108:5",
+      "label": "√rtq",
+      "page": "108",
+      "source": "kwu"
+    }
+  ]
+}

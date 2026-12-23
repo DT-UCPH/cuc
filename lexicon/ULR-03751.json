@@ -1,0 +1,83 @@
+{
+  "homonym": "III",
+  "id": "ULR-03751",
+  "language": "ugaritic",
+  "lemma": "zbl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kranker, Siecher",
+        "en": "invalid, sick person",
+        "he": "חולה, נכה",
+        "ru": "больной, немощный",
+        "uk": "хворий, немічний"
+      },
+      "id": "ULR-03751-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4948",
+      "label": "zbl (III)",
+      "page": "982",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states zbl (III)",
+      "key": "2:|S-b-l|#11",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "zbl-III",
+      "note": "'sick, ill (person)' (confirming the auto-link)",
+      "sense": "ULR-03751-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "zbl-III",
+      "note": "'krank, siech; Kranker' = DULAT zbl (III)",
+      "sense": "ULR-03751-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "143:10",
+      "label": "zbl₃",
+      "page": "143",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 998, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "294:2",
+      "label": "s/zbl",
+      "page": "294",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "BAAL ZEBUB",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "homonym": "II",
+  "id": "ULR-00473",
+  "language": "ugaritic",
+  "lemma": "/ʕ-n-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "singen, preisen",
+        "en": "to sing, praise",
+        "he": "לשיר, להלל",
+        "ru": "петь, восхвалять",
+        "uk": "співати, прославляти"
+      },
+      "id": "ULR-00473-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "984",
+      "label": "/ʕ-n-y/ (II)",
+      "page": "169–170",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "1:|ʕ-n-y| (2)#1",
+      "note": "'to sing' = /ʕ-n-y/ (II), not (I) 'answer'",
+      "sense": "ULR-00473-1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "18:12",
+      "label": "√ʿny₂",
+      "page": "18",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "85:4",
+      "label": "ʿny/h",
+      "page": "85",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "ULR-00548",
+  "language": "ugaritic",
+  "lemma": "/ṣ-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "jagen; durchkämmen",
+        "en": "to hunt; to scour, comb",
+        "he": "לצוד; לסרוק",
+        "ru": "охотиться; прочёсывать",
+        "uk": "полювати; прочісувати"
+      },
+      "id": "ULR-00548-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3862",
+      "label": "/ṣ-d/",
+      "page": "767",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṣ-d/",
+      "key": "2:|ṣ-w/y-d|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṣwd",
+      "note": "the same verb as /ṣ-d/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 778, the page of the DULAT article; 9 KTU lines in common with DULAT; same gloss",
+      "key": "309:1",
+      "label": "ṣ(y)d",
+      "page": "309",
+      "source": "halayqa"
+    }
+  ]
+}

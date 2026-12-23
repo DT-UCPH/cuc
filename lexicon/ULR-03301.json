@@ -1,0 +1,79 @@
+{
+  "homonym": "I",
+  "id": "ULR-03301",
+  "language": "ugaritic",
+  "lemma": "tr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Stange",
+        "en": "pole",
+        "he": "מוט",
+        "ru": "шест",
+        "uk": "жердина"
+      },
+      "id": "ULR-03301-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4344",
+      "label": "tr (I)",
+      "page": "863",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tr (I)",
+      "key": "2:|t-w-r|#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "tr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "tr-II",
+      "note": "Deichsel = steering pole.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "128:16",
+      "label": "tr₂",
+      "page": "128",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 876, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "340:4",
+      "label": "t(w)r",
+      "page": "340",
+      "source": "halayqa"
+    }
+  ]
+}

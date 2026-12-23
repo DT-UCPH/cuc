@@ -1,0 +1,43 @@
+{
+  "id": "ULR-01648",
+  "language": "ugaritic",
+  "lemma": "ỉrbṣ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N;PROP; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ruheplatz",
+        "en": "resting place",
+        "he": "מרבץ",
+        "ru": "место отдыха",
+        "uk": "місце спочинку"
+      },
+      "id": "ULR-01648-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "538",
+      "label": "ỉrbṣ",
+      "page": "96",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|r-b-ṣ́|#4",
+      "source": "glos"
+    }
+  ]
+}

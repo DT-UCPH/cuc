@@ -1,0 +1,49 @@
+{
+  "id": "ULR-00417",
+  "language": "ugaritic",
+  "lemma": "/š-t-m/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "verschließen",
+        "en": "to shut (the mouth), muzzle",
+        "he": "לסתום (פה)",
+        "ru": "затыкать (рот)",
+        "uk": "затуляти (рота)"
+      },
+      "id": "ULR-00417-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4183",
+      "label": "/š-t-m/",
+      "page": "839",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-t-m/",
+      "key": "2:|s2-t-m|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "štm",
+      "note": "the LUPT root štm is the root /š-t-m/",
+      "source": "lupt"
+    }
+  ]
+}

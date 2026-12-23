@@ -1,0 +1,59 @@
+{
+  "id": "ULR-03489",
+  "language": "ugaritic",
+  "lemma": "ủšk",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Hoden",
+        "en": "testicle",
+        "he": "אשך",
+        "ru": "яичко",
+        "uk": "яєчко"
+      },
+      "id": "ULR-03489-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "666",
+      "label": "ủšk",
+      "page": "113",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ủšk",
+      "key": "1:|ʔ-s1-k|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ušk",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "14:8",
+      "label": "ušk*",
+      "page": "14",
+      "source": "kwu"
+    }
+  ]
+}

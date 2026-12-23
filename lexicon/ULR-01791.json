@@ -1,0 +1,82 @@
+{
+  "id": "ULR-01791",
+  "language": "ugaritic",
+  "lemma": "kkr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Talent, Metallbarren als Gewichtseinheit",
+        "en": "talent, metal ingot used as a unit of weight",
+        "he": "כיכר, מטיל מתכת כיחידת משקל",
+        "ru": "талант, металлический слиток как единица веса",
+        "uk": "талант, металевий злиток як одиниця ваги"
+      },
+      "id": "ULR-01791-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2247",
+      "label": "kkr",
+      "page": "430–431",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|k-r(-r)| (1)#7",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "kkr",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "kkr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "56:14",
+      "label": "kkr",
+      "page": "56",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "6 KTU lines in common with DULAT; same gloss",
+      "key": "189:4",
+      "label": "(kkr",
+      "page": "189",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "136:3",
+      "label": "kkr",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "136",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

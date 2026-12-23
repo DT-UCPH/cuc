@@ -1,0 +1,43 @@
+{
+  "id": "ULR-04726",
+  "language": "ugaritic",
+  "lemma": "ṣʕṣ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schrecken",
+        "en": "terror",
+        "he": "זעזוע",
+        "ru": "ужас",
+        "uk": "жах"
+      },
+      "id": "ULR-04726-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3854",
+      "label": "ṣʕṣ",
+      "page": "765",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|ṣ-ʕ-ṣ|#1",
+      "source": "glos"
+    }
+  ]
+}

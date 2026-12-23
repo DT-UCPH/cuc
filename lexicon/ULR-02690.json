@@ -1,0 +1,54 @@
+{
+  "id": "ULR-02690",
+  "language": "ugaritic",
+  "lemma": "pgm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schaden",
+        "en": "harm",
+        "he": "נזק",
+        "ru": "вред",
+        "uk": "шкода"
+      },
+      "id": "ULR-02690-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3280",
+      "label": "pgm",
+      "page": "654–655",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 665, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "253:5",
+      "label": "pgm",
+      "page": "253",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0276",
+      "label": "PiKmu",
+      "note": "The article mentions this word; its relation to the Akkadian word is doubtful.",
+      "page": "167",
+      "source": "eda"
+    }
+  ]
+}

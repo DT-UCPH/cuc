@@ -1,0 +1,59 @@
+{
+  "homonym": "II",
+  "id": "ULR-02995",
+  "language": "ugaritic",
+  "lemma": "rm",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Errichtung, Bau; Höhe",
+        "en": "erection, structure; height",
+        "he": "הקמה, מבנה; גובה",
+        "ru": "возведение, постройка; высота",
+        "uk": "зведення, будова; висота"
+      },
+      "id": "ULR-02995-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3656",
+      "label": "rm (II)",
+      "page": "730",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rm (II)",
+      "key": "2:|r-w/y-m|#5",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "rm-I",
+      "note": "'Errichtung, Bau; Höhe' = DULAT rm (II) 'erection, height', not the adjective",
+      "sense": "ULR-02995-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 741, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "292:3",
+      "label": "r(w)m",
+      "page": "292",
+      "source": "halayqa"
+    }
+  ]
+}

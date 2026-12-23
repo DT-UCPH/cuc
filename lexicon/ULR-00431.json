@@ -1,0 +1,92 @@
+{
+  "id": "ULR-00431",
+  "language": "ugaritic",
+  "lemma": "/ʔ-g-g/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "murmeln, stöhnen",
+        "en": "to moan, mutter",
+        "he": "להמהם",
+        "ru": "стонать, бормотать",
+        "uk": "стогнати, бурмотіти"
+      },
+      "id": "ULR-00431-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "152",
+      "label": "/ʔ-g-g/",
+      "page": "25",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʔ-g-g/",
+      "key": "1:|ʔ-g-g|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ʾgg",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "hgg",
+      "note": "LUPT refers hgg to the root ʔgg",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "tiggn",
+      "note": "LUPT lists tiggn as a form of the root ʔgg",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˀgg",
+      "note": "the LUPT root ʔgg is the root /ʔ-g-g/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "1:4",
+      "label": "√ʾgg",
+      "page": "1",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "125:3",
+      "label": "tiggn",
+      "page": "125",
+      "source": "kwu"
+    }
+  ]
+}

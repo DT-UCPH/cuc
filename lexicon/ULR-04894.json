@@ -1,0 +1,82 @@
+{
+  "id": "ULR-04894",
+  "language": "ugaritic",
+  "lemma": "ṯql",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schekel, Gewichts- und Zahlungseinheit",
+        "en": "shekel, unit of weight and payment",
+        "he": "שקל, יחידת משקל ותשלום",
+        "ru": "сикль, единица веса и платежа",
+        "uk": "шекель, одиниця ваги й платежу"
+      },
+      "id": "ULR-04894-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4613",
+      "label": "ṯql",
+      "page": "914–916",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯql",
+      "key": "2:|θ-ḳ-l|#8",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯql",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯql",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "135:8",
+      "label": "ṯql",
+      "page": "135",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 928, the page of the DULAT article; 17 KTU lines in common with DULAT; same gloss",
+      "key": "353:2",
+      "label": "ṯ/šql",
+      "page": "353",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "184:1",
+      "label": "šql/ṯql",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "184",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

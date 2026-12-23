@@ -1,0 +1,75 @@
+{
+  "id": "ULR-03308",
+  "language": "ugaritic",
+  "lemma": "trbyt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Zins, Gewinn",
+        "en": "interest, profit",
+        "he": "תרבית, ריבית",
+        "ru": "прибыль, процент",
+        "uk": "прибуток, відсоток"
+      },
+      "id": "ULR-03308-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4353",
+      "label": "trbyt",
+      "page": "864–865",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|r-b-b| (1), |r-b-y|#16",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "trbyt",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "trbyt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "128:18",
+      "label": "trbyt",
+      "page": "128",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 877, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "284:1",
+      "label": "trbyt",
+      "page": "284",
+      "source": "halayqa"
+    }
+  ]
+}

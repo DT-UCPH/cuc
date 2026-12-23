@@ -1,0 +1,50 @@
+{
+  "id": "ULR-02302",
+  "language": "ugaritic",
+  "lemma": "msg",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Haut, Fell, Leder",
+        "en": "skin, hide, leather",
+        "he": "עור, עור מעובד",
+        "ru": "кожа, шкура, выделанная кожа",
+        "uk": "шкіра, шкура, вичинена шкіра"
+      },
+      "id": "ULR-02302-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2864",
+      "label": "msg",
+      "page": "574",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-s1-k| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "224:1",
+      "label": "msg / mšk",
+      "page": "224",
+      "source": "halayqa"
+    }
+  ]
+}

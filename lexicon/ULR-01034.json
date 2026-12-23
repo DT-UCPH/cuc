@@ -1,0 +1,59 @@
+{
+  "id": "ULR-01034",
+  "language": "ugaritic",
+  "lemma": "bhṯ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Scham",
+        "en": "shame",
+        "he": "בושה",
+        "ru": "стыд",
+        "uk": "сором"
+      },
+      "id": "ULR-01034-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1177",
+      "label": "bhṯ",
+      "page": "216",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bhṯ",
+      "key": "1:|b-w/h-θ|#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "bhṯ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "23:14",
+      "label": "bhṯ",
+      "page": "23",
+      "source": "kwu"
+    }
+  ]
+}

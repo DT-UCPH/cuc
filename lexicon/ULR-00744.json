@@ -1,0 +1,73 @@
+{
+  "homonym": "II",
+  "id": "ULR-00744",
+  "language": "ugaritic",
+  "lemma": "ảlp",
+  "pos": "numeral",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "tausend",
+        "en": "thousand",
+        "he": "אלף",
+        "ru": "тысяча",
+        "uk": "тисяча"
+      },
+      "id": "ULR-00744-1",
+      "pos": "numeral"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "341",
+      "label": "ảlp (II)",
+      "page": "59–61",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảlp (II)",
+      "key": "1:|ʔ-l-p|#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảlp-II",
+      "note": "'thousand'",
+      "sense": "ULR-00744-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "alp-II",
+      "note": "'1000'",
+      "sense": "ULR-00744-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "5 KTU lines in common with DULAT",
+      "key": "5:2",
+      "label": "alp₂",
+      "page": "5",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 62, the page of the DULAT article; 9 KTU lines in common with DULAT; same gloss",
+      "key": "49:1",
+      "label": "(a)lp",
+      "page": "49",
+      "source": "halayqa"
+    }
+  ]
+}

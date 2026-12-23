@@ -1,0 +1,72 @@
+{
+  "homonym": "I",
+  "id": "ULR-02104",
+  "language": "ugaritic",
+  "lemma": "mdʕ",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "warum?",
+        "en": "why?",
+        "he": "למה?",
+        "ru": "почему?",
+        "uk": "чому?"
+      },
+      "id": "ULR-02104-1",
+      "pos": "functor"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2600",
+      "label": "mdʕ (I)",
+      "page": "519",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "2:|m| (2)#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mdʕ (I)",
+      "key": "2:|w-d-ʕ|#14",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "mdˁ",
+      "note": "'warum?' = DULAT mdʕ (I), the interrogative functor, not mdʕ (II) 'royal family'",
+      "sense": "ULR-02104-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "69:3",
+      "label": "mdʿ",
+      "page": "69",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 525, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "360:3",
+      "label": "m(w)dʿ",
+      "page": "360",
+      "source": "halayqa"
+    }
+  ]
+}

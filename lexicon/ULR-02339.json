@@ -1,0 +1,75 @@
+{
+  "id": "ULR-02339",
+  "language": "ugaritic",
+  "lemma": "mzn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gewicht, Waage",
+        "en": "weight, scales",
+        "he": "משקל, מאזניים",
+        "ru": "вес, весы",
+        "uk": "вага, терези"
+      },
+      "id": "ULR-02339-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2996",
+      "label": "mzn",
+      "page": "599–600",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|w-z-n|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mzn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "84:4",
+      "label": "mzn",
+      "page": "84",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 608, the page of the DULAT article; 8 KTU lines in common with DULAT; same gloss",
+      "key": "376:3",
+      "label": "m(’)zn",
+      "page": "376",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "LIBRA",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

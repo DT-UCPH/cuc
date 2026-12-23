@@ -1,0 +1,67 @@
+{
+  "homonym": "I",
+  "id": "ULR-00412",
+  "language": "ugaritic",
+  "lemma": "/š-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "singen",
+        "en": "to sing",
+        "he": "לשיר",
+        "ru": "петь",
+        "uk": "співати"
+      },
+      "id": "ULR-00412-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4137",
+      "label": "/š-r/ (I)",
+      "page": "828",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-r/ (I)",
+      "key": "2:|s1-y-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "šyr",
+      "note": "the same verb as /š-r/ (I), with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "124:12",
+      "label": "√šyr",
+      "page": "124",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 840, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "334:5",
+      "label": "š(y)r",
+      "page": "334",
+      "source": "halayqa"
+    }
+  ]
+}

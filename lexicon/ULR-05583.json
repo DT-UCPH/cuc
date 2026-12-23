@@ -1,0 +1,40 @@
+{
+  "id": "ULR-05583",
+  "language": "ugaritic",
+  "lemma": "pgrm",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "Huehnergard: a month name",
+      "gloss": {
+        "de": "Pagrūma (Monat)",
+        "en": "Pagrūma (month)",
+        "he": "פגרומה (חודש)",
+        "ru": "Пагрума (месяц)",
+        "uk": "Пагрума (місяць)"
+      },
+      "id": "ULR-05583-1",
+      "pos": "month_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "pgrm",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0268",
+      "label": "pagru",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "163",
+      "source": "eda"
+    }
+  ]
+}

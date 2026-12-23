@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00508",
+  "language": "ugaritic",
+  "lemma": "/ḥ-m-ṣ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "sauer werden",
+        "en": "to turn sour",
+        "he": "להחמיץ",
+        "ru": "скисать",
+        "uk": "скисати"
+      },
+      "id": "ULR-00508-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1867",
+      "label": "/ḥ-m-ṣ/",
+      "page": "359",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-m-ṣ/",
+      "key": "1:|ħ-m-ṣ́|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "45:13",
+      "label": "√ḥmṣ",
+      "page": "45",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥmṣ-I",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

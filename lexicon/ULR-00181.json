@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00181",
+  "language": "ugaritic",
+  "lemma": "/m-ḥ(-w:y)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "abwischen, auslöschen",
+        "en": "to wipe, erase",
+        "he": "למחות",
+        "ru": "вытирать, стирать",
+        "uk": "витирати, стирати"
+      },
+      "id": "ULR-00181-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2673",
+      "label": "/m-ḥ(-w:y)/",
+      "page": "532",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-ḥ(-w:y)/",
+      "key": "2:|m-ħ-w/y|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "mḥy",
+      "note": "the same verb as /m-ḥ(-w:y)/; KWU 71:4 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "71:4",
+      "label": "√mḥy",
+      "page": "71",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 538, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "213:2",
+      "label": "mḥ(y)/h",
+      "page": "213",
+      "source": "halayqa"
+    }
+  ]
+}

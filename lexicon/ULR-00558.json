@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00558",
+  "language": "ugaritic",
+  "lemma": "/ṣ-ḥ-q/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "lachen",
+        "en": "to laugh",
+        "he": "לצחוק",
+        "ru": "смеяться",
+        "uk": "сміятися"
+      },
+      "id": "ULR-00558-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3883",
+      "label": "/ṣ-ḥ-q/",
+      "page": "771",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṣ-ḥ-q/",
+      "key": "2:|ṣ́-ħ-ḳ|#2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "113:7",
+      "label": "√ṣḥq",
+      "page": "113",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 782, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "304:2",
+      "label": "ṣḥq",
+      "page": "304",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṣḥq",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "homonym": "I",
+  "id": "ULR-04097",
+  "language": "ugaritic",
+  "lemma": "ʕdd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Herold, Bote, Dolmetscher (eigentlich: Zeuge)",
+        "en": "herald, messenger, interpreter (literally: witness)",
+        "he": "כרוז, שליח, מתורגמן (מילולית: עד)",
+        "ru": "глашатай, посланник, переводчик (буквально: свидетель)",
+        "uk": "оповісник, посланець, перекладач (буквально: свідок)"
+      },
+      "id": "ULR-04097-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "867",
+      "label": "ʕdd (I)",
+      "page": "145–146",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕdd (I)",
+      "key": "1:|ʕ-d-d|#6",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ˁdd-II",
+      "note": "'Bote, eig. Zeuge' = DULAT ʕdd (I) 'herald', not the personal name",
+      "sense": "ULR-04097-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "16:6",
+      "label": "ʿdd",
+      "page": "16",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 149, the page of the DULAT article; same gloss",
+      "key": "95:1",
+      "label": "ʿd(d)",
+      "page": "95",
+      "source": "halayqa"
+    }
+  ]
+}

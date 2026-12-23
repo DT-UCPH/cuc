@@ -1,0 +1,46 @@
+{
+  "id": "ULR-05016",
+  "language": "ugaritic",
+  "lemma": "brky",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "variant of ULR-01118; gloss: KWU, Halayqa, LUPT",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Teich",
+        "en": "pool",
+        "he": "בריכה",
+        "ru": "пруд",
+        "uk": "ставок"
+      },
+      "id": "ULR-05016-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "brky",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0420",
+      "label": "PiriK(K)atu",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "244",
+      "source": "eda"
+    }
+  ],
+  "variants": [
+    "ULR-01118"
+  ]
+}

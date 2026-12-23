@@ -1,0 +1,77 @@
+{
+  "homonym": "I",
+  "id": "ULR-127pgr",
+  "language": "ugaritic",
+  "lemma": "ṯrtn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gerichtsdiener, Amtmann; Beruf oder soziale Klasse",
+        "en": "bailiff, sheriff; an occupation or social class",
+        "he": "פקיד, ממונה; מקצוע או מעמד חברתי",
+        "ru": "судебный пристав, шериф; профессия или социальный класс",
+        "uk": "судовий пристав, шериф; фах або соціальна верства"
+      },
+      "id": "ULR-127pgr-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4646",
+      "label": "ṯrtn (I)",
+      "page": "920",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|θ-r-t-n-n|#2",
+      "note": "'a kind of bailiff / sheriff' is the magistrate interpretation of DULAT ṯrtn (I)'s same attestations, not the personal name",
+      "sense": "ULR-127pgr-1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ṯrtn",
+      "note": "'eine Berufsbezeichnung od. eine soziale Klasse' is the occupational interpretation of DULAT ṯrtn (I), not the personal name",
+      "sense": "ULR-127pgr-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "135:12",
+      "label": "ṯrtn*",
+      "page": "135",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 933, the page of the DULAT article; 5 KTU lines in common with DULAT",
+      "key": "353:3",
+      "label": "ṯ/trtn",
+      "page": "353",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "543b-406",
+      "label": "ṯrtn",
+      "page": "543",
+      "source": "richter"
+    }
+  ]
+}

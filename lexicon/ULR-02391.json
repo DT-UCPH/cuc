@@ -1,0 +1,43 @@
+{
+  "id": "ULR-02391",
+  "language": "ugaritic",
+  "lemma": "mʕmʕ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Krampf",
+        "en": "convulsion",
+        "he": "עווית",
+        "ru": "судорога",
+        "uk": "судома"
+      },
+      "id": "ULR-02391-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2578",
+      "label": "mʕmʕ",
+      "page": "515",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-ʕ-y| (2)#2",
+      "source": "glos"
+    }
+  ]
+}

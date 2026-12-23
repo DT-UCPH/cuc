@@ -1,0 +1,49 @@
+{
+  "id": "ULR-02097",
+  "language": "ugaritic",
+  "lemma": "mdll",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to /d-l-l/: ULR-00082; gloss: DULAT, LUPT",
+      "gloss": {
+        "de": "erniedrigen",
+        "en": "to humble",
+        "he": "להשפיל",
+        "ru": "смирять",
+        "uk": "упокорювати"
+      },
+      "id": "ULR-02097-1",
+      "pos": "root"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2619",
+      "label": "mdll",
+      "page": "522",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mdll",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "69:13",
+      "label": "mdll",
+      "page": "69",
+      "source": "kwu"
+    }
+  ]
+}

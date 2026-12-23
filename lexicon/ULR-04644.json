@@ -1,0 +1,67 @@
+{
+  "id": "ULR-04644",
+  "language": "ugaritic",
+  "lemma": "ḫḏġl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Pfeilmacher",
+        "en": "arrow maker",
+        "he": "עושה חצים",
+        "ru": "изготовитель стрел",
+        "uk": "виробник стріл"
+      },
+      "id": "ULR-04644-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1999",
+      "label": "ḫḏġl",
+      "page": "382–383",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ħ-θ̣-θ̣| (1)#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫḏġl",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "50:8",
+      "label": "ḫḏġl",
+      "page": "50",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "524a-702",
+      "label": "ḫḏġl (auch: ḫdğl, ḫḏḫl, ḫδġl)",
+      "page": "524",
+      "source": "richter"
+    }
+  ]
+}

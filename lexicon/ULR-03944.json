@@ -1,0 +1,60 @@
+{
+  "homonym": "II",
+  "id": "ULR-03944",
+  "language": "ugaritic",
+  "lemma": "šmt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Karneol, Rot",
+        "en": "carnelian, red colour",
+        "he": "אודם",
+        "ru": "сердолик, красный цвет",
+        "uk": "сердолік, червоний колір"
+      },
+      "id": "ULR-03944-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4093",
+      "label": "šmt (II)",
+      "page": "818–819",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šmt (II)",
+      "key": "2:|S-y-m|#5",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "šmt-I",
+      "note": "rote Farbe = reddish shade.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "121:1",
+      "label": "šmt₁",
+      "page": "121",
+      "source": "kwu"
+    }
+  ]
+}

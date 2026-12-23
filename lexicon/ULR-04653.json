@@ -1,0 +1,75 @@
+{
+  "id": "ULR-04653",
+  "language": "ugaritic",
+  "lemma": "ṣảt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to mh/y: ULR-02120; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Ausgang, Äußerung",
+        "en": "issue, utterance",
+        "he": "מוצא",
+        "ru": "исход, изречение",
+        "uk": "вихід, вислів"
+      },
+      "id": "ULR-04653-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3850",
+      "label": "ṣảt",
+      "page": "764",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|w-ṣ́-ʔ|#8",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṣảt",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṣat",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "112:1",
+      "label": "ṣat",
+      "page": "112",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 776, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "369:3",
+      "label": "ṣ’(a)t",
+      "page": "369",
+      "source": "halayqa"
+    }
+  ]
+}

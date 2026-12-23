@@ -1,0 +1,66 @@
+{
+  "id": "ULR-00737",
+  "language": "ugaritic",
+  "lemma": "ảlmnt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Witwe",
+        "en": "widow",
+        "he": "אלמנה",
+        "ru": "вдова",
+        "uk": "вдова"
+      },
+      "id": "ULR-00737-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "322",
+      "label": "ảlmnt",
+      "page": "56",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-l-m|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ảlmnt",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "almnt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 58, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "48:3",
+      "label": "(a)lmnt/h",
+      "page": "48",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ULR-05007",
+  "language": "ugaritic",
+  "lemma": "blmlk",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "EUPT (LUPT blmlk): functor 1; gloss: KWU, LUPT, GlOS",
+      "gloss": {
+        "de": "Gemeiner (Nicht-König)",
+        "en": "commoner (not a king)",
+        "he": "בל-מלך, פשוטי עם",
+        "ru": "простолюдин (не царь)",
+        "uk": "простолюдин (не цар)"
+      },
+      "id": "ULR-05007-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|b-l-y| (2)#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "blmlk",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "24:13",
+      "label": "blmlk",
+      "page": "24",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "ULR-00569",
+  "language": "ugaritic",
+  "lemma": "/ṯ-b-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "brechen, zerschmettern",
+        "en": "to break, shatter",
+        "he": "לשבור, לנפץ",
+        "ru": "ломать, разбивать",
+        "uk": "ламати, розбивати"
+      },
+      "id": "ULR-00569-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "mahlen, pulverisieren (alternative Deutung)",
+        "en": "to grind, pulverise (alternative interpretation)",
+        "he": "לטחון, לכתוש (פירוש חלופי)",
+        "ru": "молоть, измельчать (альтернативное толкование)",
+        "uk": "молоти, подрібнювати (альтернативне тлумачення)"
+      },
+      "id": "ULR-00569-2",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "brechen, zerschmettert werden oder einknicken",
+        "en": "to break, be shattered or buckle",
+        "he": "להישבר, להתנפץ או לקרוס",
+        "ru": "ломаться, быть разбитым или подгибаться",
+        "uk": "ламатися, бути розбитим або підгинатися"
+      },
+      "id": "ULR-00569-3",
+      "pos": "root",
+      "stem": "N"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4467",
+      "label": "/ṯ-b-r/",
+      "page": "884–885",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-b-r/",
+      "key": "2:|θ-b-r|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ṯbr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "132:3",
+      "label": "√ṯbr",
+      "page": "132",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 897, the page of the DULAT article; 9 KTU lines in common with DULAT; same gloss",
+      "key": "343:1",
+      "label": "ṯ/šbr",
+      "page": "343",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯbr-I",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "homonym": "I",
+  "id": "ULR-02654",
+  "language": "ugaritic",
+  "lemma": "nṯk",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Beißer",
+        "en": "biter",
+        "he": "נושך",
+        "ru": "кусающий",
+        "uk": "той, хто кусає"
+      },
+      "id": "ULR-02654-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3219",
+      "label": "nṯk (I)",
+      "page": "643–644",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nṯk (I)",
+      "key": "2:|n-θ-k|#3",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "nṯk-II",
+      "note": "Beißer = biter.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "92:6",
+      "label": "nṯk₁",
+      "page": "92",
+      "source": "kwu"
+    }
+  ]
+}

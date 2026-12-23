@@ -1,0 +1,81 @@
+{
+  "id": "ULR-00308",
+  "language": "ugaritic",
+  "lemma": "/s-g-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "schließen, verschließen",
+        "en": "to close, shut",
+        "he": "לסגור",
+        "ru": "закрывать, запирать",
+        "uk": "закривати, замикати"
+      },
+      "id": "ULR-00308-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3733",
+      "label": "/s-g-r/",
+      "page": "743",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /s-g-r/",
+      "key": "2:|s-G-r|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√sgr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "sgr-I",
+      "note": "'verschließen' = the verbal root /s-g-r/, not any sgr noun",
+      "sense": "ULR-00308-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "109:8",
+      "label": "√sgr",
+      "page": "109",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "295:3",
+      "label": "sgr",
+      "page": "295",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "155:3",
+      "label": "sgr/skr",
+      "note": "The article is about a word of this root in syllabic spelling.",
+      "page": "155",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

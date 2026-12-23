@@ -1,0 +1,94 @@
+{
+  "homonym": "I",
+  "id": "ULR-04413",
+  "language": "ugaritic",
+  "lemma": "ḥrš",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Handwerker, Hersteller, Baumeister",
+        "en": "craftsman, artisan, builder",
+        "he": "אומן, חרש, בנאי",
+        "ru": "ремесленник, мастер, строитель",
+        "uk": "ремісник, майстер, будівничий"
+      },
+      "id": "ULR-04413-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1905",
+      "label": "ḥrš (I)",
+      "page": "366–367",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥrš (I)",
+      "key": "1:|ħ-r-s1|#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥrš-II",
+      "note": "'artisan, craftsman' (confirming the auto-link)",
+      "sense": "ULR-04413-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥrš-II",
+      "note": "'Handwerker, Hersteller' = DULAT ḥrš (I)",
+      "sense": "ULR-04413-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "47:2",
+      "label": "ḥrš₁",
+      "page": "47",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; kwu 47:2 fits better",
+      "key": "47:3",
+      "label": "ḥrš₂",
+      "page": "47",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 370, the page of the DULAT article; 13 KTU lines in common with DULAT; same gloss",
+      "key": "162:6",
+      "label": "ḥrš",
+      "page": "162",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "126:3",
+      "label": "ḥrš",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "126",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

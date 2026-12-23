@@ -1,0 +1,68 @@
+{
+  "id": "ULR-03877",
+  "language": "ugaritic",
+  "lemma": "šdmt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Terrassenfeld",
+        "en": "terraced field",
+        "he": "שדמה",
+        "ru": "террасное поле",
+        "uk": "терасове поле"
+      },
+      "id": "ULR-03877-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3999",
+      "label": "šdmt",
+      "page": "799",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šdmt",
+      "key": "2:|s1-d-m|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "šdmt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "118:8",
+      "label": "šdmt",
+      "page": "118",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 810, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "320:2",
+      "label": "šdmt/h",
+      "page": "320",
+      "source": "halayqa"
+    }
+  ]
+}

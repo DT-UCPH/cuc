@@ -1,0 +1,50 @@
+{
+  "id": "ULR-03275",
+  "language": "ugaritic",
+  "lemma": "tmtt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Mannschaft",
+        "en": "crew, team",
+        "he": "צוות",
+        "ru": "команда",
+        "uk": "команда"
+      },
+      "id": "ULR-03275-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4318",
+      "label": "tmtt",
+      "page": "859",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-t|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "tmtt",
+      "source": "huehnergard"
+    }
+  ]
+}

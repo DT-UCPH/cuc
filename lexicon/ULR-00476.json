@@ -1,0 +1,49 @@
+{
+  "id": "ULR-00476",
+  "language": "ugaritic",
+  "lemma": "/ʕ-p-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "versorgen",
+        "en": "to provide (food)",
+        "he": "לכלכל",
+        "ru": "снабжать (пищей)",
+        "uk": "постачати (їжу)"
+      },
+      "id": "ULR-00476-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "990",
+      "label": "/ʕ-p-r/",
+      "page": "170–171",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-p-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled /ʕ-p-r/ in DULAT; cites DUL 173, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "87:2",
+      "label": "ʿp/br",
+      "page": "87",
+      "source": "halayqa"
+    }
+  ]
+}

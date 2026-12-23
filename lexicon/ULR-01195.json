@@ -1,0 +1,89 @@
+{
+  "id": "ULR-01195",
+  "language": "ugaritic",
+  "lemma": "bṯn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schlange, Drache",
+        "en": "serpent, snake, dragon",
+        "he": "נחש, תנין, דרקון",
+        "ru": "змея, змей, дракон",
+        "uk": "змія, змій, дракон"
+      },
+      "id": "ULR-01195-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1323",
+      "label": "bṯn",
+      "page": "250",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bṯn",
+      "key": "1:|b-θ-n|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "bṯn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "27:14",
+      "label": "bṯn",
+      "page": "27",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 252, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "116:1",
+      "label": "b/pṯ/tn",
+      "page": "116",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "SERPENT",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "BASHAN",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0842",
+      "label": "bašmu",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "460",
+      "source": "eda"
+    }
+  ]
+}

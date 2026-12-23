@@ -1,0 +1,75 @@
+{
+  "homonym": "I",
+  "id": "ULR-00827",
+  "language": "ugaritic",
+  "lemma": "ảp",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "auch, sogar, außerdem",
+        "en": "also, even, besides",
+        "he": "גם, אף, מלבד זאת",
+        "ru": "также, даже, кроме того",
+        "uk": "також, навіть, крім того"
+      },
+      "id": "ULR-00827-1",
+      "pos": "adverb"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "und auch; noch; aber, dann",
+        "en": "and also, and besides; nor; but, then",
+        "he": "וגם; אף לא; אבל, אז",
+        "ru": "и также; ни; но, тогда",
+        "uk": "і також; ні; але, тоді"
+      },
+      "id": "ULR-00827-2",
+      "pos": "conjunction"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "491",
+      "label": "ảp (I)",
+      "page": "83–84",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảp (I)",
+      "key": "1:|ʔ-p(-p)| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ap-I",
+      "note": "'auch, ebenso, sogar, ja, fürwahr' covers the adverb and the conjunction",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảp-II",
+      "note": "adv. 'also, moreover, besides' (confirming the auto-link)",
+      "sense": "ULR-00827-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "6:4",
+      "label": "ap₁",
+      "page": "6",
+      "source": "kwu"
+    }
+  ]
+}

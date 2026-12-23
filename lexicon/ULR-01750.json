@@ -1,0 +1,59 @@
+{
+  "homonym": "I",
+  "id": "ULR-01750",
+  "language": "ugaritic",
+  "lemma": "kbl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gamaschen; Band, Gewandgurt",
+        "en": "leggings, gaiters; garment strap",
+        "he": "חותלות; רצועה לבגד",
+        "ru": "поножи, гамаши; ремешок для одежды",
+        "uk": "наголінники, гамаші; ремінець для одягу"
+      },
+      "id": "ULR-01750-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2197",
+      "label": "kbl (I)",
+      "page": "423",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "1:|k-b-l|#7",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "kbl",
+      "note": "'Band, Gurt (für Gewänder); Gamasche' = DULAT kbl (I) 'leggings', not the personal name",
+      "sense": "ULR-01750-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "55:13",
+      "label": "kbl",
+      "page": "55",
+      "source": "kwu"
+    }
+  ]
+}

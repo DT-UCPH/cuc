@@ -1,0 +1,60 @@
+{
+  "id": "ULR-04832",
+  "language": "ugaritic",
+  "lemma": "ṯmdl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Vernichtung",
+        "en": "destruction",
+        "he": "השמדה",
+        "ru": "истребление",
+        "uk": "знищення"
+      },
+      "id": "ULR-04832-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4544",
+      "label": "ṯmdl",
+      "page": "900",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯmdl",
+      "key": "2:|θ-d-l|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 914, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "349:1",
+      "label": "ṯ/šmd(l)",
+      "page": "349",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "542b-293",
+      "label": "ṯmdl",
+      "page": "542",
+      "source": "richter"
+    }
+  ]
+}

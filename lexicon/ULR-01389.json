@@ -1,0 +1,68 @@
+{
+  "homonym": "I",
+  "id": "ULR-01389",
+  "language": "ugaritic",
+  "lemma": "gpn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Weinstock, Weinberg",
+        "en": "vine, vine-stock, vineyard",
+        "he": "גפן, כרם",
+        "ru": "лоза, виноградник",
+        "uk": "лоза, виноградник"
+      },
+      "id": "ULR-01389-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1590",
+      "label": "gpn (I)",
+      "page": "301",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gpn (I)",
+      "key": "1:|g-p-n|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gpn-I",
+      "note": "'Weinrebe, Weinstock' = DULAT gpn (I) 'vine'",
+      "sense": "ULR-01389-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "35:12",
+      "label": "gpn₁",
+      "page": "35",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 304, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "138:1",
+      "label": "gpn",
+      "page": "138",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "ULR-02454",
+  "language": "ugaritic",
+  "lemma": "mṣrr(t)",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Stoffstück oder Kleidungsstück",
+        "en": "piece of fabric or garment",
+        "he": "פיסת בד או בגד",
+        "ru": "кусок ткани или предмет одежды",
+        "uk": "шматок тканини або предмет одягу"
+      },
+      "id": "ULR-02454-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Bündel, Paket (alternative Deutung)",
+        "en": "bundle, parcel (alternate interpretation)",
+        "he": "צרור, חבילה (פירוש חלופי)",
+        "ru": "свёрток, узел (альтернативное толкование)",
+        "uk": "згорток, пакунок (альтернативне тлумачення)"
+      },
+      "id": "ULR-02454-2",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Gefäß, Behälter (alternative Deutung)",
+        "en": "vessel, container (alternate interpretation)",
+        "he": "כלי, מיכל (פירוש חלופי)",
+        "ru": "сосуд, ёмкость (альтернативное толкование)",
+        "uk": "посудина, вмістище (альтернативне тлумачення)"
+      },
+      "id": "ULR-02454-3",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2897",
+      "label": "mṣrr(t)",
+      "page": "581",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|ṣ-r-r| (1), |ṣ-w-r|#2",
+      "note": "'bundle, parcel' is an alternate interpretation explicitly supported by the wrapping etymology under the sole DULAT mṣrr(t) fabric/garment lexeme",
+      "sense": "ULR-02454-2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "mṣrrt",
+      "note": "'evtl. ein Gefäß' is the vessel interpretation explicitly recorded under DULAT mṣrr(t), not a separate source-only lexeme",
+      "sense": "ULR-02454-3",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "80:10",
+      "label": "mṣrrt",
+      "page": "80",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00433",
+  "language": "ugaritic",
+  "lemma": "/ʔ-k-l/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "essen, fressen",
+        "en": "to eat, devour",
+        "he": "לאכול",
+        "ru": "есть, пожирать",
+        "uk": "їсти, пожирати"
+      },
+      "id": "ULR-00433-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "244",
+      "label": "/ʔ-k-l/",
+      "page": "41–42",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-k-l|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ʾkl",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˀkl",
+      "note": "the same verb as /ʔ-k-l/; KWU 1:9 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "1:9",
+      "label": "√ʾkl",
+      "page": "1",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "45:5",
+      "label": "kl",
+      "page": "45",
+      "source": "halayqa"
+    }
+  ]
+}

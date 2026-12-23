@@ -1,0 +1,57 @@
+{
+  "id": "ULR-00435",
+  "language": "ugaritic",
+  "lemma": "/ʔ-n-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "seufzen, stöhnen oder klagen",
+        "en": "to sigh, groan or mourn",
+        "he": "להיאנח, לגנוח או לקונן",
+        "ru": "вздыхать, стонать или оплакивать",
+        "uk": "зітхати, стогнати або оплакувати"
+      },
+      "id": "ULR-00435-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "487",
+      "label": "/ʔ-n-y/",
+      "page": "82",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|(ʔ-)n-H|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˀny",
+      "note": "the same verb as /ʔ-n-y/; KWU 2:1 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "2:1",
+      "label": "√ʾny",
+      "page": "2",
+      "source": "kwu"
+    }
+  ]
+}

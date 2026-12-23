@@ -1,0 +1,92 @@
+{
+  "id": "ULR-03655",
+  "language": "ugaritic",
+  "lemma": "yrq",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "gelbgrün (Gold)",
+        "en": "yellow-green (gold)",
+        "he": "ירקרק",
+        "ru": "жёлто-зелёный (золото)",
+        "uk": "жовто-зелений (золото)"
+      },
+      "id": "ULR-03655-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4874",
+      "label": "yrq",
+      "page": "966–967",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yrq",
+      "key": "2:|w-r-ḳ|#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "yrq",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "yrq",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "141:6",
+      "label": "yrq",
+      "page": "141",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 982, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "367:3",
+      "label": "t yrq",
+      "page": "367",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "544b-457",
+      "label": "yrq",
+      "page": "544",
+      "source": "richter"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "134:4",
+      "label": "yrq",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "134",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

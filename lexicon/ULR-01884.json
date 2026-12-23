@@ -1,0 +1,61 @@
+{
+  "id": "ULR-01884",
+  "language": "ugaritic",
+  "lemma": "krs",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to k (I): ULR-01732; gloss: DULAT, KWU, Halayqa, LUPT",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
+      "id": "ULR-01884-1",
+      "pos": "preposition",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2354",
+      "label": "krs",
+      "page": "452",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "krs",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "59:12",
+      "label": "krs",
+      "page": "59",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 457, the page of the DULAT article; 1 KTU line in common with DULAT",
+      "key": "190:4",
+      "label": "krs/ś",
+      "page": "190",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "homonym": "I",
+  "id": "ULR-03778",
+  "language": "ugaritic",
+  "lemma": "ġdyn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Götterattribut oder Art Opfergabe",
+        "en": "divine attribute or kind of offering",
+        "he": "תכונה אלוהית או סוג מנחה",
+        "ru": "божественный атрибут или вид приношения",
+        "uk": "божественний атрибут або вид приношення"
+      },
+      "id": "ULR-03778-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Speisung, Verköstigung (alternative Deutung)",
+        "en": "feeding, catering (alternate interpretation)",
+        "he": "האכלה, הסעדה (פירוש חלופי)",
+        "ru": "кормление, угощение (альтернативное толкование)",
+        "uk": "годування, частування (альтернативне тлумачення)"
+      },
+      "id": "ULR-03778-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1653",
+      "label": "ġdyn (I)",
+      "page": "313",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġdyn (I)",
+      "key": "1:|ɣ-ð-w|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ġdyn",
+      "note": "'Speisung, Verköstigung' is the feeding/offering interpretation of DULAT ġdyn (I), not the personal name",
+      "sense": "ULR-03778-2",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "37:7",
+      "label": "ġdyn",
+      "page": "37",
+      "source": "kwu"
+    }
+  ]
+}

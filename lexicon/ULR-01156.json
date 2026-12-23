@@ -1,0 +1,55 @@
+{
+  "id": "ULR-01156",
+  "language": "ugaritic",
+  "lemma": "bz",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Euter",
+        "en": "udder",
+        "he": "עטין",
+        "ru": "вымя",
+        "uk": "вим'я"
+      },
+      "id": "ULR-01156-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1331",
+      "label": "bz",
+      "page": "251",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|b-z-z|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "28:3",
+      "label": "bz",
+      "page": "28",
+      "source": "kwu"
+    }
+  ]
+}

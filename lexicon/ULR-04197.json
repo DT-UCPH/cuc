@@ -1,0 +1,68 @@
+{
+  "homonym": "I",
+  "id": "ULR-04197",
+  "language": "ugaritic",
+  "lemma": "ʕpr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Staub, Erde, Boden",
+        "en": "dust, earth, ground",
+        "he": "עפר, אדמה",
+        "ru": "прах, земля",
+        "uk": "порох, земля"
+      },
+      "id": "ULR-04197-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "991",
+      "label": "ʕpr (I)",
+      "page": "171",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕpr (I)",
+      "key": "1:|ʕ-p-r| (2)#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁpr",
+      "note": "'Staub, Unterwelt' = DULAT ʕpr (I) 'dust, earth'",
+      "sense": "ULR-04197-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "18:15",
+      "label": "ʿpr",
+      "page": "18",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled ʕpr in DULAT; cites DUL 174, the page of the DULAT article; 9 KTU lines in common with DULAT; same gloss",
+      "key": "86:3",
+      "label": "(ʿpr",
+      "page": "86",
+      "source": "halayqa"
+    }
+  ]
+}

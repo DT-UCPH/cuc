@@ -1,0 +1,59 @@
+{
+  "homonym": "I",
+  "id": "ULR-04340",
+  "language": "ugaritic",
+  "lemma": "ḥby",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Dämon mit zwei Hörnern und einem Schwanz",
+        "en": "demon with two horns and a tail",
+        "he": "שד בעל שתי קרניים וזנב",
+        "ru": "демон с двумя рогами и хвостом",
+        "uk": "демон із двома рогами та хвостом"
+      },
+      "id": "ULR-04340-1",
+      "pos": "divine_name"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "der Kriecher (Deutung des Dämonennamens)",
+        "en": "the Crawler (interpretation of the demon's name)",
+        "he": "הזוחל (פירוש שם השד)",
+        "ru": "Ползущий (толкование имени демона)",
+        "uk": "Повзун (тлумачення імені демона)"
+      },
+      "id": "ULR-04340-2",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1818",
+      "label": "ḥby (I)",
+      "page": "349",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "1:|ħ-b-y|#1",
+      "note": "'crawler' is an interpretation explicitly recorded by DULAT under ḥby (I), the demon with horns and a tail, not the personal name",
+      "sense": "ULR-04340-2",
+      "source": "glos"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "HABY",
+      "note": "The article is about this name.",
+      "source": "ddd"
+    }
+  ]
+}

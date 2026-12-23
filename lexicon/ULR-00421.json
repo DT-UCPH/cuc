@@ -1,0 +1,73 @@
+{
+  "id": "ULR-00421",
+  "language": "ugaritic",
+  "lemma": "/š-ʔ-l/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "fragen, bitten",
+        "en": "to ask, request",
+        "he": "לשאול, לבקש",
+        "ru": "спрашивать, просить",
+        "uk": "питати, просити"
+      },
+      "id": "ULR-00421-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3948",
+      "label": "/š-ʔ-l/",
+      "page": "784–785",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|s1-ʔ-l|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√šʾl",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "šˀl",
+      "note": "the same verb as /š-ʔ-l/; KWU 116:3 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "116:3",
+      "label": "√šʾl",
+      "page": "116",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "180:1",
+      "label": "šʔl",
+      "note": "The article is about a word of this root in syllabic spelling.",
+      "page": "180",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

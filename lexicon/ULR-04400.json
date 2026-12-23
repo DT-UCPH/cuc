@@ -1,0 +1,51 @@
+{
+  "homonym": "I",
+  "id": "ULR-04400",
+  "language": "ugaritic",
+  "lemma": "ḥr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Darm",
+        "en": "intestine",
+        "he": "מעי",
+        "ru": "кишка",
+        "uk": "кишка"
+      },
+      "id": "ULR-04400-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1888",
+      "label": "ḥr (I)",
+      "page": "362–363",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "1:|H-r(-r)| (4)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥr (I)",
+      "key": "1:|ħ-r-r| (2)#1",
+      "source": "glos"
+    }
+  ]
+}

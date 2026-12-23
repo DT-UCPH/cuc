@@ -1,0 +1,97 @@
+{
+  "id": "ULR-02935",
+  "language": "ugaritic",
+  "lemma": "qšt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Bogen",
+        "en": "bow",
+        "he": "קשת",
+        "ru": "лук",
+        "uk": "лук"
+      },
+      "id": "ULR-02935-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Bogenschütze",
+        "en": "archer",
+        "he": "קַשָּׁת",
+        "ru": "лучник",
+        "uk": "лучник"
+      },
+      "id": "ULR-02935-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3564",
+      "label": "qšt",
+      "page": "707–708",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qšt",
+      "key": "1:|ḳ-s1|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "qšt",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "qšt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "102:9",
+      "label": "qšt",
+      "page": "102",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "277:1",
+      "label": "QŠt",
+      "page": "277",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "175:5",
+      "label": "qš",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "175",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

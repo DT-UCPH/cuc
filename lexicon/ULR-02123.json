@@ -1,0 +1,45 @@
+{
+  "id": "ULR-02123",
+  "language": "ugaritic",
+  "lemma": "mhmrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "the reviewed CUC analysis, the Ukrainian lexicon; DULAT refers to hmrt",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Grube, Abgrund",
+        "en": "pit, abyss",
+        "he": "תהום, בור",
+        "ru": "пропасть, бездна",
+        "uk": "провалля, безодня"
+      },
+      "id": "ULR-02123-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2657",
+      "label": "mhmrt",
+      "page": "529",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "70:10",
+      "label": "mhmr(t)*",
+      "page": "70",
+      "source": "kwu"
+    }
+  ]
+}

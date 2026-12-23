@@ -1,0 +1,62 @@
+{
+  "id": "ULR-04326",
+  "language": "ugaritic",
+  "lemma": "ḏrq",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Brocken; Innereien",
+        "en": "lump; innards",
+        "he": "רסיס; קרביים",
+        "ru": "кусок; потроха",
+        "uk": "шматок; тельбухи"
+      },
+      "id": "ULR-04326-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1490",
+      "label": "ḏrq",
+      "page": "285–286",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḏrq",
+      "key": "1:|ð-r-ḳ|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḏrq",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "33:6",
+      "label": "ḏrq*",
+      "page": "33",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "ULR-00044",
+  "language": "ugaritic",
+  "lemma": "-ny",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PRON; gloss: DULAT, CUC lexicon",
+      "gloss": {
+        "de": "unser beider",
+        "en": "our (dual)",
+        "he": "שלנו (זוגי)",
+        "ru": "наш (двоих)",
+        "uk": "наш (двох)"
+      },
+      "id": "ULR-00044-1",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3227",
+      "label": "-ny",
+      "page": "644",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ny-I",
+      "note": "the same word as -ny",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ny-II",
+      "note": "the same word as -ny",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "93:1",
+      "label": "-ny",
+      "page": "93",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "93:2",
+      "label": "-ny-",
+      "page": "93",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "85:2",
+      "label": "(ny/h",
+      "page": "85",
+      "source": "halayqa"
+    }
+  ]
+}

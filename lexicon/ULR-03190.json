@@ -1,0 +1,75 @@
+{
+  "id": "ULR-03190",
+  "language": "ugaritic",
+  "lemma": "tbrrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Abgabenfreiheit",
+        "en": "tax exemption",
+        "he": "פטור",
+        "ru": "освобождение (от податей)",
+        "uk": "звільнення (від податків)"
+      },
+      "id": "ULR-03190-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4220",
+      "label": "tbrrt",
+      "page": "845",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|b-r-r| (1)#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "tbrrt",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "tbrrt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "the only lexeme spelled so",
+      "key": "126:7",
+      "label": "tbrrt",
+      "page": "126",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0334",
+      "label": "purri",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "200",
+      "source": "eda"
+    }
+  ]
+}

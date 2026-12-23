@@ -1,0 +1,58 @@
+{
+  "id": "ULR-00119",
+  "language": "ugaritic",
+  "lemma": "/h-r-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "beben; begehren",
+        "en": "to tremble; to crave",
+        "he": "לרעוד; לחשוק",
+        "ru": "дрожать; жаждать",
+        "uk": "тремтіти; прагнути"
+      },
+      "id": "ULR-00119-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1784",
+      "label": "/h-r-r/",
+      "page": "342",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|h-r-r| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "hrr",
+      "note": "the LUPT root hrr is the root /h-r-r/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "42:14",
+      "label": "√hrr",
+      "page": "42",
+      "source": "kwu"
+    }
+  ]
+}

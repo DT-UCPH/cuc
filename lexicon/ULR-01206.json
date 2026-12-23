@@ -1,0 +1,59 @@
+{
+  "homonym": "II",
+  "id": "ULR-01206",
+  "language": "ugaritic",
+  "lemma": "dbb",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Beschwörer; Widersacher, Ankläger",
+        "en": "sorcerer, conjurer; adversary, accuser",
+        "he": "מכשף, משביע; יריב, מקטרג",
+        "ru": "заклинатель; противник, обвинитель",
+        "uk": "заклинач; супротивник, обвинувач"
+      },
+      "id": "ULR-01206-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1348",
+      "label": "dbb (II)",
+      "page": "258–259",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "1:|d-b-b| (3)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dbb-II",
+      "note": "'Beschwörer' = DULAT dbb (II), the sorcerer/accuser",
+      "sense": "ULR-01206-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "29:1",
+      "label": "dbb₂*",
+      "page": "29",
+      "source": "kwu"
+    }
+  ]
+}

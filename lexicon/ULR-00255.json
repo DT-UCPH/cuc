@@ -1,0 +1,86 @@
+{
+  "id": "ULR-00255",
+  "language": "ugaritic",
+  "lemma": "/p-t-ḥ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "öffnen",
+        "en": "to open",
+        "he": "לפתוח",
+        "ru": "открывать",
+        "uk": "відкривати"
+      },
+      "id": "ULR-00255-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "geöffnet werden",
+        "en": "to be opened",
+        "he": "להיפתח",
+        "ru": "быть открытым",
+        "uk": "бути відкритим"
+      },
+      "id": "ULR-00255-2",
+      "pos": "root",
+      "stem": "Gp"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3413",
+      "label": "/p-t-ḥ/",
+      "page": "675–676",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-t-ḥ/",
+      "key": "2:|p-t-ħ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ptḥ-I",
+      "note": "the G/Gp verb 'open, be opened' belongs to /p-t-ḥ/, not the door noun",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "97:8",
+      "label": "√ptḥ",
+      "page": "97",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 686, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "260:4",
+      "label": "ptḥ",
+      "page": "260",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0905",
+      "label": "petû",
+      "note": "The article compares this verb with an Akkadian word of the same root.",
+      "page": "488",
+      "source": "eda"
+    }
+  ]
+}

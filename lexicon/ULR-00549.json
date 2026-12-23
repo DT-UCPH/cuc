@@ -1,0 +1,58 @@
+{
+  "id": "ULR-00549",
+  "language": "ugaritic",
+  "lemma": "/ṣ-h-l/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "glänzen",
+        "en": "to shine",
+        "he": "לצהול, להבהיק",
+        "ru": "сиять",
+        "uk": "сяяти"
+      },
+      "id": "ULR-00549-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3881",
+      "label": "/ṣ-h-l/",
+      "page": "770",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|ṣ-h-l|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṣhl",
+      "note": "the same verb as /ṣ-h-l/; KWU 113:6 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "113:6",
+      "label": "√ṣhl",
+      "page": "113",
+      "source": "kwu"
+    }
+  ]
+}

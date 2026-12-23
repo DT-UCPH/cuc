@@ -1,0 +1,68 @@
+{
+  "id": "ULR-01441",
+  "language": "ugaritic",
+  "lemma": "hbn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ebenholz",
+        "en": "ebony",
+        "he": "הובנה",
+        "ru": "эбен",
+        "uk": "ебенове дерево"
+      },
+      "id": "ULR-01441-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1730",
+      "label": "hbn",
+      "page": "328",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|h-b-n|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "hbn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "40:1",
+      "label": "hbn",
+      "page": "40",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 333, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "146:2",
+      "label": "hbn",
+      "page": "146",
+      "source": "halayqa"
+    }
+  ]
+}

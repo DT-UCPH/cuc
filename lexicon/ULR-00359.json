@@ -1,0 +1,51 @@
+{
+  "id": "ULR-00359",
+  "language": "ugaritic",
+  "lemma": "/y-ẓ-ʔ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, LUPT",
+      "gloss": {
+        "de": "hinausgehen",
+        "en": "to go out",
+        "he": "לצאת",
+        "ru": "выходить",
+        "uk": "виходити"
+      },
+      "id": "ULR-00359-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4944",
+      "label": "/y-ẓ-ʔ/",
+      "page": "981–982",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "yẓˀ",
+      "note": "the LUPT entry yẓʔ is the root /y-ẓ-ʔ/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "143:7",
+      "label": "√yẓʾ",
+      "page": "143",
+      "source": "kwu"
+    }
+  ]
+}

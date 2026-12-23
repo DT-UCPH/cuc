@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00568",
+  "language": "ugaritic",
+  "lemma": "/ṭ-ḫ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "verputzen",
+        "en": "to plaster",
+        "he": "לטוח",
+        "ru": "штукатурить",
+        "uk": "тинькувати"
+      },
+      "id": "ULR-00568-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4419",
+      "label": "/ṭ-ḫ/",
+      "page": "875–876",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṭ-ḫ/",
+      "key": "2:|ṭ-w-x|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṭwḫ",
+      "note": "the same verb as /ṭ-ḫ/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "131:1",
+      "label": "√ṭwḫ",
+      "page": "131",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 889, the page of the DULAT article; same gloss",
+      "key": "342:4",
+      "label": "ṭ(w)ḫ/ḥ",
+      "page": "342",
+      "source": "halayqa"
+    }
+  ]
+}

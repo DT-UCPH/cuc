@@ -1,0 +1,76 @@
+{
+  "homonym": "I",
+  "id": "ULR-04657",
+  "language": "ugaritic",
+  "lemma": "ṣbủ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Heer",
+        "en": "army, troops",
+        "he": "צבא",
+        "ru": "войско",
+        "uk": "військо"
+      },
+      "id": "ULR-04657-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3855",
+      "label": "ṣbủ (I)",
+      "page": "765–766",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṣbủ (I)",
+      "key": "2:|ṣ́-b-ʔ|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ṣbủ-I",
+      "source": "huehnergard"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ṣbu-II",
+      "note": "Heer, Soldaten = army/troops.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "112:6",
+      "label": "ṣbu₂",
+      "page": "112",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 777, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "302:1",
+      "label": "ṣbʾ(u)",
+      "page": "302",
+      "source": "halayqa"
+    }
+  ]
+}

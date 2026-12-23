@@ -1,0 +1,62 @@
+{
+  "id": "ULR-01952",
+  "language": "ugaritic",
+  "lemma": "kš",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Dattel",
+        "en": "date (fruit)",
+        "he": "תמר",
+        "ru": "финик",
+        "uk": "фінік"
+      },
+      "id": "ULR-01952-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2389",
+      "label": "kš",
+      "page": "462",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kš",
+      "key": "1:|G-S-S|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "kš",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "60:11",
+      "label": "kš",
+      "page": "60",
+      "source": "kwu"
+    }
+  ]
+}

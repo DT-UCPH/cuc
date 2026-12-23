@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00226",
+  "language": "ugaritic",
+  "lemma": "/n-ʔ-ṣ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "verachten",
+        "en": "to despise",
+        "he": "לנאץ",
+        "ru": "презирать",
+        "uk": "зневажати"
+      },
+      "id": "ULR-00226-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3012",
+      "label": "/n-ʔ-ṣ/",
+      "page": "603–604",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-ʔ-ṣ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√nʾṣ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nˀṣ",
+      "note": "the same verb as /n-ʔ-ṣ/; KWU 84:8 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "84:12",
+      "label": "√nʾṣ",
+      "page": "84",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 612, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "228:2",
+      "label": "n’ṣ",
+      "page": "228",
+      "source": "halayqa"
+    }
+  ]
+}

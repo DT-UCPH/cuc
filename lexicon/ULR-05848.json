@@ -1,0 +1,58 @@
+{
+  "id": "ULR-05848",
+  "language": "ugaritic",
+  "lemma": "/ḥ-ṣ-ṣ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "the lemma is a verbal root; gloss: KWU, Halayqa, LUPT, GlOS",
+      "gloss": {
+        "de": "zuteilen",
+        "en": "to allot",
+        "he": "לחלק",
+        "ru": "наделять",
+        "uk": "наділяти"
+      },
+      "id": "ULR-05848-1",
+      "pos": "root"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ħ-ṣ-ṣ| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥṣṣ",
+      "note": "the LUPT root ḥṣṣ is the root /ḥ-ṣ-ṣ/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "47:12",
+      "label": "√ḥṣṣ",
+      "page": "47",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "164:2",
+      "label": "ḥṣṣ",
+      "page": "164",
+      "source": "halayqa"
+    }
+  ]
+}

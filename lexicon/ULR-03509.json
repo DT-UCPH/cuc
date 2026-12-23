@@ -1,0 +1,68 @@
+{
+  "id": "ULR-03509",
+  "language": "ugaritic",
+  "lemma": "ủḫryt",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Ende, Schicksal",
+        "en": "end, destiny",
+        "he": "אחרית",
+        "ru": "конец, судьба",
+        "uk": "кінець, доля"
+      },
+      "id": "ULR-03509-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "233",
+      "label": "ủḫryt",
+      "page": "39",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ủḫryt",
+      "key": "1:|ʔ-x-r|#13",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "uḫryt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "13:8",
+      "label": "uḫryt",
+      "page": "13",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 41, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "44:4",
+      "label": "(u)ḫ/ḥry/t",
+      "page": "44",
+      "source": "halayqa"
+    }
+  ]
+}

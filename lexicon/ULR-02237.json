@@ -1,0 +1,77 @@
+{
+  "id": "ULR-02237",
+  "language": "ugaritic",
+  "lemma": "mpḫ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Blasebalg",
+        "en": "bellows",
+        "he": "מפוח",
+        "ru": "мехи (кузнечные)",
+        "uk": "міх (ковальський)"
+      },
+      "id": "ULR-02237-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2790",
+      "label": "mpḫ",
+      "page": "559",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mpḫ",
+      "key": "2:|n-p-x|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mpḫ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "75:11",
+      "label": "mpḫ*",
+      "page": "75",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 566, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "236:3",
+      "label": "mpḫ/ḥ",
+      "page": "236",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 566, the page of the DULAT article",
+      "key": "254:3",
+      "label": "mpḫ/ḥr(h)",
+      "page": "254",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "ULR-04374",
+  "language": "ugaritic",
+  "lemma": "ḥm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Hitze",
+        "en": "heat",
+        "he": "חום",
+        "ru": "жар",
+        "uk": "жар"
+      },
+      "id": "ULR-04374-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1858",
+      "label": "ḥm",
+      "page": "357",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥm",
+      "key": "1:|ħ-m-m|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥm",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "45:5",
+      "label": "ḥm",
+      "page": "45",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 362, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "159:1",
+      "label": "ḥm",
+      "page": "159",
+      "source": "halayqa"
+    }
+  ]
+}

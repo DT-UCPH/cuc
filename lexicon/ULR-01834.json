@@ -1,0 +1,47 @@
+{
+  "id": "ULR-01834",
+  "language": "ugaritic",
+  "lemma": "kmṯ",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT",
+      "gloss": {
+        "de": "Bestandteil eines Gottesnamens",
+        "en": "an element of a divine name",
+        "he": "רכיב בשם אל",
+        "ru": "элемент имени божества",
+        "uk": "елемент імені божества"
+      },
+      "id": "ULR-01834-1",
+      "pos": "name_element"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2295",
+      "label": "kmṯ",
+      "page": "442",
+      "source": "dulat"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "CLAY",
+      "note": "The article is about this name.",
+      "source": "ddd"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "CHEMOSH",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

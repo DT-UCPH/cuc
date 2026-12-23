@@ -1,0 +1,58 @@
+{
+  "homonym": "I",
+  "id": "ULR-02626",
+  "language": "ugaritic",
+  "lemma": "nʕr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Junge, Bursche; Diener",
+        "en": "boy, lad; assistant, serving lad",
+        "he": "נער, בחור; משרת",
+        "ru": "мальчик, юноша; слуга",
+        "uk": "хлопець, юнак; слуга"
+      },
+      "id": "ULR-02626-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3028",
+      "label": "nʕr (I)",
+      "page": "607–608",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nʕr (I)",
+      "key": "2:|n-ʕ-r| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "nˁr-II",
+      "note": "Junge, Diener = boy/serving lad.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "85:8",
+      "label": "nʿr₁",
+      "page": "85",
+      "source": "kwu"
+    }
+  ]
+}

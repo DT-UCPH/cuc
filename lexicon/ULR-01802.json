@@ -1,0 +1,52 @@
+{
+  "homonym": "I",
+  "id": "ULR-01802",
+  "language": "ugaritic",
+  "lemma": "kld",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Bogen",
+        "en": "bow",
+        "he": "קשת",
+        "ru": "лук",
+        "uk": "лук"
+      },
+      "id": "ULR-01802-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2260",
+      "label": "kld (I)",
+      "page": "434",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "1:|ḳ-s1|#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "529a-867",
+      "label": "kld (II)",
+      "page": "529",
+      "source": "richter"
+    }
+  ]
+}

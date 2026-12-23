@@ -1,0 +1,50 @@
+{
+  "homonym": "III",
+  "id": "ULR-01263",
+  "language": "ugaritic",
+  "lemma": "dn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Stärke, Kraft",
+        "en": "strength, potency",
+        "he": "כוח, עוצמה",
+        "ru": "сила, мощь",
+        "uk": "сила, міць"
+      },
+      "id": "ULR-01263-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1417",
+      "label": "dn (III)",
+      "page": "273–274",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dn (III)",
+      "key": "1:|d-n-n| (1)#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dn-III",
+      "note": "'Stärke, Kraft' = DULAT dn (III) 'strength'",
+      "sense": "ULR-01263-1",
+      "source": "lupt"
+    }
+  ]
+}

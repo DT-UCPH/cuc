@@ -1,0 +1,68 @@
+{
+  "id": "ULR-02552",
+  "language": "ugaritic",
+  "lemma": "np",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Höhe",
+        "en": "height, peak",
+        "he": "נוף, פסגה",
+        "ru": "высота, вершина",
+        "uk": "висота, вершина"
+      },
+      "id": "ULR-02552-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3134",
+      "label": "np",
+      "page": "625",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-w-p|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "np",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "88:15",
+      "label": "np",
+      "page": "88",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 634, the page of the DULAT article; 1 KTU line in common with DULAT",
+      "key": "247:5",
+      "label": "n(w)p",
+      "page": "247",
+      "source": "halayqa"
+    }
+  ]
+}

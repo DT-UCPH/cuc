@@ -1,0 +1,76 @@
+{
+  "homonym": "I",
+  "id": "ULR-01947",
+  "language": "ugaritic",
+  "lemma": "kzy",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Pferdeknecht, Wagenlenker, Knappe",
+        "en": "groom, charioteer, squire",
+        "he": "סייס, רכב, נושא כלים",
+        "ru": "конюх, колесничий, оруженосец",
+        "uk": "конюх, колісничий, зброєносець"
+      },
+      "id": "ULR-01947-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2447",
+      "label": "kzy (I)",
+      "page": "470",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kzy (I)",
+      "key": "1:|G-S|#4",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "kzy",
+      "note": "'Berufsgruppe, vielleicht Pferdeknecht, Streitwagenfahrer' = DULAT kzy (I) 'groom, squire', not the personal name",
+      "sense": "ULR-01947-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "62:4",
+      "label": "kzy*",
+      "page": "62",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT; same gloss",
+      "key": "196:5",
+      "label": "kz/sy",
+      "page": "196",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "531a-619",
+      "label": "kzy",
+      "page": "531",
+      "source": "richter"
+    }
+  ]
+}

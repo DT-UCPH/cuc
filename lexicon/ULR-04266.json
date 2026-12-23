@@ -1,0 +1,57 @@
+{
+  "homonym": "II",
+  "id": "ULR-04266",
+  "language": "ugaritic",
+  "lemma": "ʕšr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Amt, Gruppe oder Klasse",
+        "en": "an office, group or class",
+        "he": "משרה, קבוצה או מעמד",
+        "ru": "должность, группа или разряд",
+        "uk": "посада, група або розряд"
+      },
+      "id": "ULR-04266-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1059",
+      "label": "ʕšr (II)",
+      "page": "186",
+      "source": "dulat"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ˁšr-IV",
+      "note": "Berufsbezeichnung = office/group/class.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "5 KTU lines in common with DULAT",
+      "key": "92:1",
+      "label": "šr",
+      "page": "92",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "163:2",
+      "label": "ʕšr1",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "163",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

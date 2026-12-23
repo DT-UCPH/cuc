@@ -1,0 +1,67 @@
+{
+  "id": "ULR-05545",
+  "language": "ugaritic",
+  "lemma": "/d-ḥ-l/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "the lemma is a verbal root; gloss: KWU, Halayqa, LUPT",
+      "gloss": {
+        "de": "sich fürchten",
+        "en": "to fear",
+        "he": "לחשוש",
+        "ru": "бояться",
+        "uk": "боятися"
+      },
+      "id": "ULR-05545-1",
+      "pos": "root"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√dḥl",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "dḥl",
+      "note": "the LUPT root dḥl is the root /d-ḥ-l/",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "dḥṣ",
+      "note": "LUPT refers dḥṣ to the root dḥl",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "29:15",
+      "label": "√dḥl",
+      "page": "29",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "122:1",
+      "label": "d/zḥl",
+      "page": "122",
+      "source": "halayqa"
+    }
+  ]
+}

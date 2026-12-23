@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00590",
+  "language": "ugaritic",
+  "lemma": "/ṯ-ʔ-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "rächen; schützen",
+        "en": "to avenge; to protect",
+        "he": "לנקום; להגן",
+        "ru": "мстить; защищать",
+        "uk": "мститися; захищати"
+      },
+      "id": "ULR-00590-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4436",
+      "label": "/ṯ-ʔ-r/",
+      "page": "878",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-ʔ-r/",
+      "key": "2:|θ-ʔ-r|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯˀr-I",
+      "note": "the same verb as /ṯ-ʔ-r/; KWU 131:2 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯˀr-II",
+      "note": "the same verb as /ṯ-ʔ-r/; KWU 131:2 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "131:2",
+      "label": "√ṯʾr₁",
+      "page": "131",
+      "source": "kwu"
+    }
+  ]
+}

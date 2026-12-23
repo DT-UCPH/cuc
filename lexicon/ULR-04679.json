@@ -1,0 +1,130 @@
+{
+  "id": "ULR-04679",
+  "language": "ugaritic",
+  "lemma": "ṣmd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Paar; Gespann, angeschirrtes Paar",
+        "en": "pair; yoked pair or team",
+        "he": "זוג; צמד רתום, צוות",
+        "ru": "пара; упряжка, запряжённая пара",
+        "uk": "пара; запряжена пара, упряж"
+      },
+      "id": "ULR-04679-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Landjoch, Flächenmaß",
+        "en": "yoke of land, unit of area",
+        "he": "צמד קרקע, יחידת שטח",
+        "ru": "ярмо земли, мера площади",
+        "uk": "ярмо землі, міра площі"
+      },
+      "id": "ULR-04679-2",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Keule oder Doppelaxt",
+        "en": "mace or double axe",
+        "he": "אלה או גרזן דו־צדדי",
+        "ru": "булава или двусторонний топор",
+        "uk": "булава або двобічна сокира"
+      },
+      "id": "ULR-04679-3",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3895",
+      "label": "ṣmd",
+      "page": "773–774",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|ṣ́-m-d|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṣmd",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ṣmd-II",
+      "note": "'Zugtiergespann, Paar' = the noun's pair/team sense",
+      "sense": "ULR-04679-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ṣmd-III",
+      "note": "'Keule' = the noun's mace/double-axe sense",
+      "sense": "ULR-04679-3",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "114:2",
+      "label": "ṣmd₁",
+      "page": "114",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "114:3",
+      "label": "ṣmd₂",
+      "page": "114",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 785, the page of the DULAT article; 10 KTU lines in common with DULAT; same gloss",
+      "key": "305:4",
+      "label": "ṣmd",
+      "page": "305",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 785, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "306:1",
+      "label": "ṣmd",
+      "page": "306",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00237",
+  "language": "ugaritic",
+  "lemma": "/n-ṯ-k/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "beißen",
+        "en": "to bite",
+        "he": "לנשוך",
+        "ru": "кусать",
+        "uk": "кусати"
+      },
+      "id": "ULR-00237-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3218",
+      "label": "/n-ṯ-k/",
+      "page": "643",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-θ-k|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "nṯk-I",
+      "note": "CROSS-LEMMA: 'beißen' is the VERB = DULAT /n-ṯ-k/ 'to bite', not either nṯk noun",
+      "sense": "ULR-00237-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "92:5",
+      "label": "√nṯk",
+      "page": "92",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 653, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "245:4",
+      "label": "nṯ/šk",
+      "page": "245",
+      "source": "halayqa"
+    }
+  ]
+}

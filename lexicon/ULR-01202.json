@@ -1,0 +1,75 @@
+{
+  "id": "ULR-01202",
+  "language": "ugaritic",
+  "lemma": "d/ḏrʕ",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Same, Saatgut, Aussaat; Nachkommen",
+        "en": "seed, seed-grain, sowing; offspring",
+        "he": "זרע, זרעים, זריעה; צאצאים",
+        "ru": "семя, зерно, посев; потомство",
+        "uk": "сім'я, зерно, посів; нащадки"
+      },
+      "id": "ULR-01202-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1437",
+      "label": "d/ḏrʕ",
+      "page": "278",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states d/ḏrʕ",
+      "key": "1:|ð-r-ʕ| (2)#9",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḏrʿ-I",
+      "note": "'seed(-grain)' = DULAT d/ḏrʕ, the seed word, not the arm",
+      "sense": "ULR-01202-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḏrˁ",
+      "note": "'Same, Getreide' = DULAT d/ḏrʕ 'seed, seed-grain'",
+      "sense": "ULR-01202-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "31:10",
+      "label": "drʿ",
+      "page": "31",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "33:5",
+      "label": "ḏrʿ",
+      "page": "33",
+      "source": "kwu"
+    }
+  ]
+}

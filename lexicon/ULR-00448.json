@@ -1,0 +1,60 @@
+{
+  "id": "ULR-00448",
+  "language": "ugaritic",
+  "lemma": "/ʔ-ḫ-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, LUPT, CUC lexicon",
+      "gloss": {
+        "de": "zurückbleiben; verzögern",
+        "en": "to go behind; to delay",
+        "he": "להתאחר; לעכב",
+        "ru": "идти позади; задерживать",
+        "uk": "йти позаду; затримувати"
+      },
+      "id": "ULR-00448-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "227",
+      "label": "/ʔ-ḫ-r/",
+      "page": "38",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˀḫr",
+      "note": "the LUPT root ʔḫr is the root /ʔ-ḫ-r/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "1:8",
+      "label": "√ʾḫr",
+      "page": "1",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 39, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "43:2",
+      "label": "ʾḫ/ḥr",
+      "page": "43",
+      "source": "halayqa"
+    }
+  ]
+}

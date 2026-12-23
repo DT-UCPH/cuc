@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00242",
+  "language": "ugaritic",
+  "lemma": "/p-l(-l)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "rissig sein",
+        "en": "to be parched, cracked",
+        "he": "להיסדק",
+        "ru": "трескаться от засухи",
+        "uk": "тріскатися від посухи"
+      },
+      "id": "ULR-00242-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3312",
+      "label": "/p-l(-l)/",
+      "page": "661",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-l(-l)/",
+      "key": "2:|p-l-l| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "95:6",
+      "label": "√pll",
+      "page": "95",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0326",
+      "label": "palālu",
+      "note": "The article mentions this word; its relation to the Akkadian word is doubtful.",
+      "page": "196",
+      "source": "eda"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "pll",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

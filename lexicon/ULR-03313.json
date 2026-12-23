@@ -1,0 +1,52 @@
+{
+  "id": "ULR-03313",
+  "language": "ugaritic",
+  "lemma": "trmmt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to trmt: ULR-03315; gloss: DULAT, KWU",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Opfergabe",
+        "en": "offering",
+        "he": "תרומה",
+        "ru": "приношение",
+        "uk": "приношення"
+      },
+      "id": "ULR-03313-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4366",
+      "label": "trmmt",
+      "page": "866",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "trmmt",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "the only lexeme spelled so",
+      "key": "129:2",
+      "label": "trmmt",
+      "page": "129",
+      "source": "kwu"
+    }
+  ]
+}

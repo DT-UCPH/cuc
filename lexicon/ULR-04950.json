@@ -1,0 +1,59 @@
+{
+  "homonym": "I",
+  "id": "ULR-04950",
+  "language": "ugaritic",
+  "lemma": "ṯʕ",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Opfergabe, ein Opferbegriff",
+        "en": "offering, a sacrificial term",
+        "he": "מנחה, מונח קורבני",
+        "ru": "приношение, жертвенный термин",
+        "uk": "приношення, жертовний термін"
+      },
+      "id": "ULR-04950-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4443",
+      "label": "ṯʕ (I)",
+      "page": "879",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯʕ (I)",
+      "key": "2:|θ-ʕ-y|#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯˁ-I",
+      "note": "'ein Opferbegriff' = DULAT ṯʕ (I) 'offering'",
+      "sense": "ULR-04950-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "131:9",
+      "label": "ṯʿ₁",
+      "page": "131",
+      "source": "kwu"
+    }
+  ]
+}

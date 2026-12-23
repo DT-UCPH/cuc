@@ -1,0 +1,82 @@
+{
+  "homonym": "I",
+  "id": "ULR-pby3d7",
+  "language": "ugaritic",
+  "lemma": "ỉl",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "El (ʾIlu), oberster Gott des ugaritischen Pantheons",
+        "en": "El (ʾIlu), supreme god of the Ugaritic pantheon",
+        "he": "אל (אִלוּ), האל העליון בפנתאון האוגריתי",
+        "ru": "Эль (Илу), верховный бог угаритского пантеона",
+        "uk": "Ел (Ілу), верховний бог угаритського пантеону"
+      },
+      "id": "ULR-pby3d7-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "264",
+      "label": "ỉl (I)",
+      "page": "46–50",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉl (I)",
+      "key": "1:|ʔ-l| (2)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ỉl",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "il-III",
+      "note": "'ʾIlu (GN)' = the divine-name El sense of DULAT ỉl (I)",
+      "sense": "ULR-pby3d7-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "9:15",
+      "label": "il₁",
+      "page": "9",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "9:17",
+      "label": "il",
+      "page": "9",
+      "source": "kwu"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "EL",
+      "note": "The article is about this name.",
+      "source": "ddd"
+    }
+  ]
+}

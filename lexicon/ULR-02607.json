@@ -1,0 +1,59 @@
+{
+  "id": "ULR-02607",
+  "language": "ugaritic",
+  "lemma": "nšb",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Stück, Keule",
+        "en": "portion, haunch",
+        "he": "נתח, ירך",
+        "ru": "кусок, бедро",
+        "uk": "шматок, стегно"
+      },
+      "id": "ULR-02607-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3199",
+      "label": "nšb",
+      "page": "640",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-s1-b| (2)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "nšb",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "91:6",
+      "label": "nšb",
+      "page": "91",
+      "source": "kwu"
+    }
+  ]
+}

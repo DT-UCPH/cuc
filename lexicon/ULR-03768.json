@@ -1,0 +1,60 @@
+{
+  "homonym": "I",
+  "id": "ULR-03768",
+  "language": "ugaritic",
+  "lemma": "ġb",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Opfergrube",
+        "en": "sacrificial pit",
+        "he": "בור קורבן",
+        "ru": "жертвенная яма",
+        "uk": "жертовна яма"
+      },
+      "id": "ULR-03768-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1640",
+      "label": "ġb (I)",
+      "page": "312",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "1:|ɣ-b-b|#2",
+      "note": "'(sacrificial) pit' = DULAT ġb (I)",
+      "sense": "ULR-03768-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ġb",
+      "note": "'Opfergrube' = DULAT ġb (I)",
+      "sense": "ULR-03768-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "37:4",
+      "label": "ġb",
+      "page": "37",
+      "source": "kwu"
+    }
+  ]
+}

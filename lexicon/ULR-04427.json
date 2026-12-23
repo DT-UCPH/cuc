@@ -1,0 +1,59 @@
+{
+  "homonym": "I",
+  "id": "ULR-04427",
+  "language": "ugaritic",
+  "lemma": "ḥtk",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Herrscher; Stammvater, Vater, Patriarch",
+        "en": "ruler; progenitor, father, patriarch",
+        "he": "שליט; אב קדמון, אב, פטריארך",
+        "ru": "правитель; прародитель, отец, патриарх",
+        "uk": "володар; пращур, батько, патріарх"
+      },
+      "id": "ULR-04427-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1934",
+      "label": "ḥtk (I)",
+      "page": "371",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥtk (I)",
+      "key": "1:|ħ-t-k|#3",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ḥtk-II",
+      "note": "'Herrscher, Gebieter' = DULAT ḥtk (I) 'ruler, progenitor, father'",
+      "sense": "ULR-04427-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "47:14",
+      "label": "ḥtk₁",
+      "page": "47",
+      "source": "kwu"
+    }
+  ]
+}

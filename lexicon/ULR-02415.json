@@ -1,0 +1,52 @@
+{
+  "id": "ULR-02415",
+  "language": "ugaritic",
+  "lemma": "mḥll",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Entweiher",
+        "en": "desacralizer",
+        "he": "מחלל",
+        "ru": "освобождающий от святости",
+        "uk": "той, що знімає святість"
+      },
+      "id": "ULR-02415-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2666",
+      "label": "mḥll",
+      "page": "531",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mḥll",
+      "key": "1:|ħ-l-l| (1)#11",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 537, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "157:3",
+      "label": "mḥll",
+      "page": "157",
+      "source": "halayqa"
+    }
+  ]
+}

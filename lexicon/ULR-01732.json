@@ -1,0 +1,71 @@
+{
+  "homonym": "I",
+  "id": "ULR-01732",
+  "language": "ugaritic",
+  "lemma": "k",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "wie, als",
+        "en": "like, as",
+        "he": "כמו, כ־",
+        "ru": "как, подобно",
+        "uk": "як, подібно"
+      },
+      "id": "ULR-01732-1",
+      "pos": "preposition"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2178",
+      "label": "k (I)",
+      "page": "415–417",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states k (I)",
+      "key": "1:|k| (2)#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "k-I",
+      "note": "prep. 'like, as' = DULAT k (I)",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "k-IV",
+      "note": "SHIFT: 'wie, entsprechend' = DULAT k (I) prep. 'like, as'",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "55:5",
+      "label": "k₂",
+      "page": "55",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 420, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "179:3",
+      "label": "K",
+      "page": "179",
+      "source": "halayqa"
+    }
+  ]
+}

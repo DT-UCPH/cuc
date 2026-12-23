@@ -1,0 +1,46 @@
+{
+  "homonym": "III",
+  "id": "ULR-02899",
+  "language": "ugaritic",
+  "lemma": "qr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Wand",
+        "en": "wall",
+        "he": "קיר",
+        "ru": "стена",
+        "uk": "стіна"
+      },
+      "id": "ULR-02899-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3518",
+      "label": "qr (III)",
+      "page": "697",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 707, the page of the DULAT article; same gloss",
+      "key": "277:3",
+      "label": "q(y)r",
+      "page": "277",
+      "source": "halayqa"
+    }
+  ]
+}

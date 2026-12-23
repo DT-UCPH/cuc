@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00307",
+  "language": "ugaritic",
+  "lemma": "/r-ẓ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "laufen, wettlaufen",
+        "en": "to run, race",
+        "he": "לרוץ",
+        "ru": "бежать, состязаться",
+        "uk": "бігти, змагатися"
+      },
+      "id": "ULR-00307-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3711",
+      "label": "/r-ẓ/",
+      "page": "738–740",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-ẓ/",
+      "key": "2:|r-w-θ̣|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "rwẓ",
+      "note": "the same verb as /r-ẓ/; Halayqa 293:2 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "108:11",
+      "label": "√rwẓ",
+      "page": "108",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 750, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "293:2",
+      "label": "r(w)ẓ/ṣ",
+      "page": "293",
+      "source": "halayqa"
+    }
+  ]
+}

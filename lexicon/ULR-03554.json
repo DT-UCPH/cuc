@@ -1,0 +1,73 @@
+{
+  "homonym": "I",
+  "id": "ULR-03554",
+  "language": "ugaritic",
+  "lemma": "ydd",
+  "pos": "adjective",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "geliebt, Liebling",
+        "en": "loved, beloved; darling",
+        "he": "אהוב, יקיר",
+        "ru": "любимый; любимец",
+        "uk": "коханий; улюбленець"
+      },
+      "id": "ULR-03554-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4742",
+      "label": "ydd (I)",
+      "page": "943",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "2:|w-d-d|#6",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ydd",
+      "note": "'beloved' = DULAT ydd (I) 'loved'",
+      "sense": "ULR-03554-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ydd-I",
+      "note": "'Liebling' = darling",
+      "sense": "ULR-03554-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "138:9",
+      "label": "ydd",
+      "page": "138",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 956, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "361:4",
+      "label": "yd(y)d",
+      "page": "361",
+      "source": "halayqa"
+    }
+  ]
+}

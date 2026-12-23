@@ -1,0 +1,68 @@
+{
+  "id": "ULR-02306",
+  "language": "ugaritic",
+  "lemma": "mslmt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Rampe",
+        "en": "stairway, ramp",
+        "he": "מסילה, מעלה",
+        "ru": "лестница, пандус",
+        "uk": "сходи, пандус"
+      },
+      "id": "ULR-02306-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2869",
+      "label": "mslmt",
+      "page": "575",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|s-l-m| (2)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mslmt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "79:4",
+      "label": "mslmt",
+      "page": "79",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "297:3",
+      "label": "(m)slmt/h",
+      "page": "297",
+      "source": "halayqa"
+    }
+  ]
+}

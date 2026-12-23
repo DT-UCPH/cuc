@@ -1,0 +1,59 @@
+{
+  "homonym": "I",
+  "id": "ULR-02435",
+  "language": "ugaritic",
+  "lemma": "mṣb",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Waagebalken, Zeiger; Gestell",
+        "en": "beam, pointer (of a balance); stand",
+        "he": "קורה, מחוג (של מאזניים); כן",
+        "ru": "коромысло, стрелка (весов); подставка",
+        "uk": "коромисло, стрілка (терезів); підставка"
+      },
+      "id": "ULR-02435-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2875",
+      "label": "mṣb (I)",
+      "page": "577",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṣb (I)",
+      "key": "2:|n-ṣ-b| Cf |w-ṣ-b|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mṣb-I",
+      "note": "'Ständer, Gestell (einer Waage)' = DULAT mṣb (I) 'beam, pointer'",
+      "sense": "ULR-02435-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "79:10",
+      "label": "mṣb₁",
+      "page": "79",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "homonym": "II",
+  "id": "ULR-03141",
+  "language": "ugaritic",
+  "lemma": "spr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schriftstück, Liste, Verzeichnis",
+        "en": "document, register, list, inventory",
+        "he": "מסמך, רשימה, מצאי",
+        "ru": "документ, список, реестр",
+        "uk": "документ, список, реєстр"
+      },
+      "id": "ULR-03141-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3806",
+      "label": "spr (II)",
+      "page": "756–757",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states spr (II)",
+      "key": "2:|S-p-r| (1)#7",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "spr-III",
+      "note": "Schriftstück, Liste = tablet/register/document.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "sprn",
+      "note": "a form with enclitic -n of spr (II)",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "111:4",
+      "label": "spr₂",
+      "page": "111",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "111:7",
+      "label": "sprn",
+      "page": "111",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 769, the page of the DULAT article; 9 KTU lines in common with DULAT; same gloss",
+      "key": "299:3",
+      "label": "pr",
+      "page": "299",
+      "source": "halayqa"
+    }
+  ]
+}

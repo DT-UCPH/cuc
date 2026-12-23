@@ -1,0 +1,57 @@
+{
+  "id": "ULR-02647",
+  "language": "ugaritic",
+  "lemma": "nṣbt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Vorliebe, Bevorzugung",
+        "en": "predilection, preference",
+        "he": "העדפה, חיבה",
+        "ru": "предпочтение, расположение",
+        "uk": "уподобання, прихильність"
+      },
+      "id": "ULR-02647-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Aufstellung, Stütze, Stele (alternative Deutung)",
+        "en": "display, support, stela (alternate interpretation)",
+        "he": "תצוגה, תמך, מצבה (פירוש חלופי)",
+        "ru": "выставление, опора, стела (альтернативное толкование)",
+        "uk": "виставлення, опора, стела (альтернативне тлумачення)"
+      },
+      "id": "ULR-02647-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3187",
+      "label": "nṣbt",
+      "page": "637",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|n-ṣ-b| Cf |w-ṣ-b|#11",
+      "note": "'display, support' is an alternate interpretation of the sole nṣbt attestation; DULAT records the competing 'stela' analysis",
+      "sense": "ULR-02647-2",
+      "source": "glos"
+    }
+  ]
+}

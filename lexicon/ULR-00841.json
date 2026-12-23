@@ -1,0 +1,84 @@
+{
+  "id": "ULR-00841",
+  "language": "ugaritic",
+  "lemma": "ảpy",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Bäcker",
+        "en": "baker",
+        "he": "אופה",
+        "ru": "пекарь",
+        "uk": "пекар"
+      },
+      "id": "ULR-00841-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "519",
+      "label": "ảpy",
+      "page": "89",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-p-y|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ảpy",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "apy",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "6:13",
+      "label": "apy",
+      "page": "6",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 92, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "59:3",
+      "label": "(a)py",
+      "page": "59",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "108:5",
+      "label": "ʔpy",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "108",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

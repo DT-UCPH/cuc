@@ -1,0 +1,71 @@
+{
+  "id": "ULR-02476",
+  "language": "ugaritic",
+  "lemma": "mṯpd",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schicht; Schritt",
+        "en": "layer; step",
+        "he": "שכבה; פסיעה",
+        "ru": "слой; шаг",
+        "uk": "шар; крок"
+      },
+      "id": "ULR-02476-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2981",
+      "label": "mṯpd",
+      "page": "597",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṯpd",
+      "key": "2:|θ-n-y|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mṯpd",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "83:10",
+      "label": "mṯpd",
+      "page": "83",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled mṯpd in DULAT; cites DUL 605, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "352:1",
+      "label": "mṯpdt / mšpt",
+      "page": "352",
+      "source": "halayqa"
+    }
+  ]
+}

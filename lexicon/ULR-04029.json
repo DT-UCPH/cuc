@@ -1,0 +1,85 @@
+{
+  "homonym": "I",
+  "id": "ULR-04029",
+  "language": "ugaritic",
+  "lemma": "šʕrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Wolle, Haar; Wollstoff",
+        "en": "wool, hair; woollen textile",
+        "he": "צמר, שיער; אריג צמר",
+        "ru": "шерсть, волос; шерстяная ткань",
+        "uk": "вовна, волос; вовняна тканина"
+      },
+      "id": "ULR-04029-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3964",
+      "label": "šʕrt (I)",
+      "page": "788–789",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šʕrt (I)",
+      "key": "2:|s2-ʕ-r| (1)#6",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šʿrt",
+      "note": "'wool' (confirming the auto-link)",
+      "sense": "ULR-04029-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šˁrt",
+      "note": "'Haar, Schurwolle' = DULAT šʕrt (I)",
+      "sense": "ULR-04029-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "117:6",
+      "label": "šʿrt",
+      "page": "117",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 799, the page of the DULAT article; 8 KTU lines in common with DULAT; same gloss",
+      "key": "311:2",
+      "label": "š/śʿrt/h",
+      "page": "311",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "183:1",
+      "label": "šʕr",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "183",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

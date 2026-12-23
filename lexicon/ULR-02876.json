@@ -1,0 +1,52 @@
+{
+  "id": "ULR-02876",
+  "language": "ugaritic",
+  "lemma": "qlḫt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Kochtopf",
+        "en": "cooking pot",
+        "he": "קלחת",
+        "ru": "котёл",
+        "uk": "казан"
+      },
+      "id": "ULR-02876-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3482",
+      "label": "qlḫt",
+      "page": "690–691",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qlḫt",
+      "key": "1:|ḳ-l-ħ|#4",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 701, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "267:1",
+      "label": "qlḫ/ḥt",
+      "page": "267",
+      "source": "halayqa"
+    }
+  ]
+}

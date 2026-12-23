@@ -1,0 +1,77 @@
+{
+  "homonym": "I",
+  "id": "ULR-04380",
+  "language": "ugaritic",
+  "lemma": "ḥmt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Mauer",
+        "en": "wall",
+        "he": "חומה",
+        "ru": "стена",
+        "uk": "стіна"
+      },
+      "id": "ULR-04380-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1869",
+      "label": "ḥmt (I)",
+      "page": "360",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥmt (I)",
+      "key": "1:|ħ-m-y|#6",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥmt-I",
+      "note": "'Mauer' = DULAT ḥmt (I) 'wall'",
+      "sense": "ULR-04380-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "45:15",
+      "label": "ḥmt₁",
+      "page": "45",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 365, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "160:1",
+      "label": "ḥ(w)mt/h",
+      "page": "160",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "125:3",
+      "label": "ḥmy",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "125",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

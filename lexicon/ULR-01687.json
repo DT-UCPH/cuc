@@ -1,0 +1,72 @@
+{
+  "id": "ULR-01687",
+  "language": "ugaritic",
+  "lemma": "ỉy",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADV; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "wo?",
+        "en": "where?",
+        "he": "איה?",
+        "ru": "где?",
+        "uk": "де?"
+      },
+      "id": "ULR-01687-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "769",
+      "label": "ỉy",
+      "page": "130",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉy",
+      "key": "1:|ʔ-y-y| (1)#8",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ỉy",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "iy-I",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "12:5",
+      "label": "iy₁",
+      "page": "12",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "12:6",
+      "label": "iy₂*",
+      "page": "12",
+      "source": "kwu"
+    }
+  ]
+}

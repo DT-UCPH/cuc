@@ -1,0 +1,43 @@
+{
+  "id": "ULR-01477",
+  "language": "ugaritic",
+  "lemma": "hnmt",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to hn(h)mt: ULR-01468; gloss: DULAT, LUPT",
+      "gloss": {
+        "de": "diese",
+        "en": "these",
+        "he": "אלה",
+        "ru": "эти",
+        "uk": "ці"
+      },
+      "id": "ULR-01477-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1775",
+      "label": "hnmt",
+      "page": "340",
+      "source": "dulat"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "hnmt",
+      "source": "lupt"
+    }
+  ],
+  "variants": [
+    "ULR-01468"
+  ]
+}

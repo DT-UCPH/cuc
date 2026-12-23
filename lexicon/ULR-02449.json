@@ -1,0 +1,68 @@
+{
+  "id": "ULR-02449",
+  "language": "ugaritic",
+  "lemma": "mṣqt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Bedrängnis",
+        "en": "distress",
+        "he": "מצוקה",
+        "ru": "беда, стеснение",
+        "uk": "скрута, утиск"
+      },
+      "id": "ULR-02449-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2892",
+      "label": "mṣqt",
+      "page": "580",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|ṣ́-w/y-ḳ|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mṣqt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "80:7",
+      "label": "mṣqt",
+      "page": "80",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 587, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "310:2",
+      "label": "mṣq(w)t/h",
+      "page": "310",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "homonym": "II",
+  "id": "ULR-00413",
+  "language": "ugaritic",
+  "lemma": "/š-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "bedrohen, belagern",
+        "en": "to threaten, besiege",
+        "he": "לאיים, לצור",
+        "ru": "угрожать, осаждать",
+        "uk": "погрожувати, облягати"
+      },
+      "id": "ULR-00413-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4138",
+      "label": "/š-r/ (II)",
+      "page": "828",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /š-r/ (II)",
+      "key": "2:|s1-w-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 841, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "315:3",
+      "label": "š/śr(h)",
+      "page": "315",
+      "source": "halayqa"
+    }
+  ]
+}

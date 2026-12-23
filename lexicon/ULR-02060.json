@@ -1,0 +1,72 @@
+{
+  "id": "ULR-02060",
+  "language": "ugaritic",
+  "lemma": "lṭpn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "der Gütige, Milde — ein Beiname Ilus",
+        "en": "the Benevolent, gentle — an epithet of Ilu",
+        "he": "החנון, הרך — כינוי לאל אִלֻ",
+        "ru": "Благосклонный, кроткий — эпитет Илу",
+        "uk": "Прихильний, лагідний — епітет Ілу"
+      },
+      "id": "ULR-02060-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2536",
+      "label": "lṭpn",
+      "page": "502",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "lṭpn",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "lṭpn",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "2:|l-ṭ-p|#3",
+      "note": "'gentle', stated '“Benevolent”' = DULAT lṭpn, the epithet of Ilu",
+      "sense": "ULR-02060-1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "66:7",
+      "label": "lṭpn",
+      "page": "66",
+      "source": "kwu"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "EL",
+      "note": "The article discusses this epithet.",
+      "source": "ddd"
+    }
+  ],
+  "variants": [
+    "ULR-02061"
+  ]
+}

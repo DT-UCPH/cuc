@@ -1,0 +1,51 @@
+{
+  "id": "ULR-00009",
+  "language": "ugaritic",
+  "lemma": "*/q-b-b/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU",
+      "gloss": {
+        "de": "biegen, (Bogen) spannen",
+        "en": "to bend, draw (a bow)",
+        "he": "לכופף, לדרוך (קשת)",
+        "ru": "сгибать, натягивать (лук)",
+        "uk": "згинати, натягати (лук)"
+      },
+      "id": "ULR-00009-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3448",
+      "label": "*/q-b-b/",
+      "page": "681",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "qbb",
+      "note": "the same verb as */q-b-b/; KWU 98:6 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "98:6",
+      "label": "√qbb",
+      "page": "98",
+      "source": "kwu"
+    }
+  ]
+}

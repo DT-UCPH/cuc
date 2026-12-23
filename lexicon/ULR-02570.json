@@ -1,0 +1,40 @@
+{
+  "id": "ULR-02570",
+  "language": "ugaritic",
+  "lemma": "nql",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, GlOS",
+      "gloss": {
+        "de": "Monatsname",
+        "en": "month name",
+        "he": "שם חודש",
+        "ru": "название месяца",
+        "uk": "назва місяця"
+      },
+      "id": "ULR-02570-1",
+      "pos": "month_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3158",
+      "label": "nql",
+      "page": "631",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "2:|n-ḳ-l|#2",
+      "note": "GlOS attests nql inside the month name yrḫ nql and in nqly; the composite target's yrḫ is not the headword lexeme",
+      "source": "glos"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "ULR-02923",
+  "language": "ugaritic",
+  "lemma": "qrš",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Wohnstatt, Kammer",
+        "en": "dwelling, chamber",
+        "he": "מעון, חדר",
+        "ru": "жилище, покой",
+        "uk": "житло, покій"
+      },
+      "id": "ULR-02923-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3536",
+      "label": "qrš",
+      "page": "701–702",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qrš",
+      "key": "1:|ḳ-r-S|#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "qrš",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "101:5",
+      "label": "qrš",
+      "page": "101",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "272:1",
+      "label": "qrš",
+      "page": "272",
+      "source": "halayqa"
+    }
+  ]
+}

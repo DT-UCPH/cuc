@@ -1,0 +1,91 @@
+{
+  "id": "ULR-01044",
+  "language": "ugaritic",
+  "lemma": "bkr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Erstgeborener",
+        "en": "firstborn",
+        "he": "בכור",
+        "ru": "первенец",
+        "uk": "первісток"
+      },
+      "id": "ULR-01044-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1182",
+      "label": "bkr",
+      "page": "217",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|b-k-r|#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "bkr",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "bkr-I",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "24:2",
+      "label": "bkr",
+      "page": "24",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 220, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "106:1",
+      "label": "bk(W)r",
+      "page": "106",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "FIRST-BORN OF DEATH",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0255",
+      "label": "bukru",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "156",
+      "source": "eda"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "ULR-02601",
+  "language": "ugaritic",
+  "lemma": "nġr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Bewachung, Wache, Schutz",
+        "en": "guarding, watch, protection",
+        "he": "שמירה, משמר, הגנה",
+        "ru": "охрана, караул, защита",
+        "uk": "охорона, варта, захист"
+      },
+      "id": "ULR-02601-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Wächter, Beschützer",
+        "en": "guard, guardian, watchman",
+        "he": "שומר, מאבטח",
+        "ru": "страж, охранник, караульный",
+        "uk": "страж, охоронець, вартовий"
+      },
+      "id": "ULR-02601-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3077",
+      "label": "nġr",
+      "page": "616–617",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nġr",
+      "key": "2:|n-θ̣-r|#7",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "nġr-II",
+      "note": "'Bewachung' is the abstract noun 'guarding, watch'",
+      "sense": "ULR-02601-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "nġr-III",
+      "note": "'Wächter' is the agent noun 'guard, guardian'",
+      "sense": "ULR-02601-2",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "87:1",
+      "label": "nġr₁**",
+      "page": "87",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "87:2",
+      "label": "nġr₂",
+      "page": "87",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 625, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "249:2",
+      "label": "nġ/ṣr",
+      "page": "249",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "153:4",
+      "label": "nġr",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "153",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

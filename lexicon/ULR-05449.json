@@ -1,0 +1,43 @@
+{
+  "id": "ULR-05449",
+  "language": "ugaritic",
+  "lemma": "ʕwrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "EUPT (LUPT ˁwrt): noun 1; gloss: KWU, LUPT",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Blindheit",
+        "en": "blindness",
+        "he": "עיוורון",
+        "ru": "слепота",
+        "uk": "сліпота"
+      },
+      "id": "ULR-05449-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁwrt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "21:13",
+      "label": "ʿwrt",
+      "page": "21",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ULR-04013",
+  "language": "ugaritic",
+  "lemma": "štt",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "gesponnen",
+        "en": "spun, woven",
+        "he": "טווי",
+        "ru": "пряденый, тканый",
+        "uk": "прядений, тканий"
+      },
+      "id": "ULR-04013-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4186",
+      "label": "štt",
+      "page": "839–840",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states štt",
+      "key": "2:|s1-t-y| (2)#3",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 852, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "334:2",
+      "label": "ṭ štt/h",
+      "page": "334",
+      "source": "halayqa"
+    }
+  ]
+}

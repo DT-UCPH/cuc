@@ -1,0 +1,84 @@
+{
+  "id": "ULR-04988",
+  "language": "ugaritic",
+  "lemma": "ẓrw",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Balsam",
+        "en": "balsam",
+        "he": "צרי",
+        "ru": "бальзам",
+        "uk": "бальзам"
+      },
+      "id": "ULR-04988-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4991",
+      "label": "ẓrw",
+      "page": "988–989",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ẓrw",
+      "key": "2:|ṣ́-r-w|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ẓrw",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ẓrw",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "145:5",
+      "label": "ẓrw",
+      "page": "145",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "381:1",
+      "label": "ẓ/ṣrw/y",
+      "page": "381",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "131:3",
+      "label": "ẓrw",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "131",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

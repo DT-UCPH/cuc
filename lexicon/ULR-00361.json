@@ -1,0 +1,76 @@
+{
+  "id": "ULR-00361",
+  "language": "ugaritic",
+  "lemma": "/z-b-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "(Reben) beschneiden",
+        "en": "to prune",
+        "he": "לזמור",
+        "ru": "подрезать (лозу)",
+        "uk": "обрізати (лозу)"
+      },
+      "id": "ULR-00361-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4951",
+      "label": "/z-b-r/",
+      "page": "983",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|z-b/m-r|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "zbr",
+      "note": "the same verb as /z-b-r/; KWU 143:12 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "143:12",
+      "label": "√zbr",
+      "page": "143",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled /z-b-r/ in DULAT; cites DUL 998, the page of the DULAT article",
+      "key": "377:1",
+      "label": "d/zbb",
+      "page": "377",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 999, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "377:3",
+      "label": "zb/mr",
+      "page": "377",
+      "source": "halayqa"
+    }
+  ]
+}

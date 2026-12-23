@@ -1,0 +1,40 @@
+{
+  "id": "ULR-01460",
+  "language": "ugaritic",
+  "lemma": "hlny",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "siehe!, schau!",
+        "en": "behold!, look!",
+        "he": "הנה!, הבט!",
+        "ru": "вот!, смотри!",
+        "uk": "ось!, дивись!"
+      },
+      "id": "ULR-01460-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1755",
+      "label": "hlny",
+      "page": "334",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "121:2",
+      "label": "hlny",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "121",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

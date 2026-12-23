@@ -1,0 +1,66 @@
+{
+  "id": "ULR-02611",
+  "language": "ugaritic",
+  "lemma": "nšm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Leute",
+        "en": "people",
+        "he": "אנשים",
+        "ru": "люди",
+        "uk": "люди"
+      },
+      "id": "ULR-02611-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3203",
+      "label": "nšm",
+      "page": "640",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nšm",
+      "key": "1:|(ʔ-)n-s1| (2)#7",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "nšm",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "155:1",
+      "label": "nš",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "155",
+      "source": "huehnergard-syllabic"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "nš",
+      "note": "the article means people",
+      "source": "lupt"
+    }
+  ]
+}

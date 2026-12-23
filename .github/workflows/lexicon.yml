@@ -1,0 +1,36 @@
+name: Lexicon
+
+on:
+  pull_request:
+    paths:
+      - "lexicon/**"
+      - "agent/lexicon/**"
+      - "requirements.txt"
+      - ".github/workflows/lexicon.yml"
+  push:
+    branches: [main]
+    paths:
+      - "lexicon/**"
+      - "agent/lexicon/**"
+      - "requirements.txt"
+      - ".github/workflows/lexicon.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Lexicon schema and references
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install the corpus requirements
+        run: python -m pip install -r requirements.txt
+      - name: Check every lexeme
+        run: python -m agent.lexicon check lexicon
+      - name: Check that the annotations name existing lexemes
+        run: python -m agent.annotations lint annotations/*.json

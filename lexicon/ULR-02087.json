@@ -1,0 +1,75 @@
+{
+  "homonym": "I",
+  "id": "ULR-02087",
+  "language": "ugaritic",
+  "lemma": "mdd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Geliebter, Liebling, Freund",
+        "en": "beloved, darling, friend",
+        "he": "אהוב, ידיד",
+        "ru": "любимый, друг",
+        "uk": "коханий, друг"
+      },
+      "id": "ULR-02087-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2606",
+      "label": "mdd (I)",
+      "page": "520",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mdd (I)",
+      "key": "2:|w-d-d|#8",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "mdd",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mdd",
+      "note": "'Liebling' = DULAT mdd (I) 'beloved, friend'",
+      "sense": "ULR-02087-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "69:7",
+      "label": "mdd",
+      "page": "69",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 526, the page of the DULAT article",
+      "key": "210:2",
+      "label": "mdd(t)",
+      "page": "210",
+      "source": "halayqa"
+    }
+  ]
+}

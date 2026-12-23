@@ -1,0 +1,59 @@
+{
+  "id": "ULR-04467",
+  "language": "ugaritic",
+  "lemma": "ḥẓt",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "glücklich",
+        "en": "fortunate",
+        "he": "מאושרת",
+        "ru": "счастливая",
+        "uk": "щаслива"
+      },
+      "id": "ULR-04467-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1968",
+      "label": "ḥẓt",
+      "page": "378–379",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥẓt",
+      "key": "1:|ħ-θ̣-θ̣| (2)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥẓt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "49:8",
+      "label": "ḥẓt",
+      "page": "49",
+      "source": "kwu"
+    }
+  ]
+}

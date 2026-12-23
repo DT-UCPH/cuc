@@ -1,0 +1,50 @@
+{
+  "id": "ULR-01052",
+  "language": "ugaritic",
+  "lemma": "bld",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Land",
+        "en": "land, country",
+        "he": "ארץ",
+        "ru": "земля, страна",
+        "uk": "земля, країна"
+      },
+      "id": "ULR-01052-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1192",
+      "label": "bld",
+      "page": "219–220",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|b-l-d|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "bld",
+      "source": "lupt"
+    }
+  ]
+}

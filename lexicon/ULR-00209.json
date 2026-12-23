@@ -1,0 +1,58 @@
+{
+  "id": "ULR-00209",
+  "language": "ugaritic",
+  "lemma": "/n-q-h/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "sich erheben, aufleben",
+        "en": "to rise, revive",
+        "he": "להתעורר",
+        "ru": "подниматься, оживать",
+        "uk": "підводитися, оживати"
+      },
+      "id": "ULR-00209-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3157",
+      "label": "/n-q-h/",
+      "page": "631",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-q-h/",
+      "key": "2:|n-ḳ-h|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nqh",
+      "note": "the LUPT root nqh is the root /n-q-h/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "90:1",
+      "label": "√nqh",
+      "page": "90",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "homonym": "II",
+  "id": "ULR-03408",
+  "language": "ugaritic",
+  "lemma": "ủgr",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, KWU, LUPT, reviewed CUC",
+      "gloss": {
+        "de": "Ugar (Bote Baals)",
+        "en": "Ugar (Baal's messenger)",
+        "he": "אוגר (שליח בעל)",
+        "ru": "Угар (вестник Баала)",
+        "uk": "Угар (вісник Баала)"
+      },
+      "id": "ULR-03408-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "166",
+      "label": "ủgr (II)",
+      "page": "27",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ugr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "13:3",
+      "label": "ugr",
+      "page": "13",
+      "source": "kwu"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "GEPEN",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

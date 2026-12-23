@@ -1,0 +1,46 @@
+{
+  "id": "ULR-01700",
+  "language": "ugaritic",
+  "lemma": "ỉzr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "ein Gewand",
+        "en": "a garment",
+        "he": "אזור, בגד",
+        "ru": "одеяние",
+        "uk": "одяг"
+      },
+      "id": "ULR-01700-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "803",
+      "label": "ỉzr",
+      "page": "134",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-z-r|#4",
+      "source": "glos"
+    }
+  ]
+}

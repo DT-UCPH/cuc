@@ -1,0 +1,43 @@
+{
+  "id": "ULR-01840",
+  "language": "ugaritic",
+  "lemma": "knkt",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "versiegelt",
+        "en": "sealed",
+        "he": "חתומה",
+        "ru": "запечатанная",
+        "uk": "запечатана"
+      },
+      "id": "ULR-01840-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2307",
+      "label": "knkt",
+      "page": "445",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states knkt",
+      "key": "1:|k-n-k|#2",
+      "source": "glos"
+    }
+  ]
+}

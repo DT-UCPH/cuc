@@ -1,0 +1,76 @@
+{
+  "id": "ULR-00231",
+  "language": "ugaritic",
+  "lemma": "/n-ḫ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "ruhen",
+        "en": "to rest",
+        "he": "לנוח",
+        "ru": "отдыхать, успокаиваться",
+        "uk": "відпочивати, заспокоюватися"
+      },
+      "id": "ULR-00231-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3097",
+      "label": "/n-ḫ/",
+      "page": "620–621",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-ḫ/",
+      "key": "2:|n-w-x|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nwḫ",
+      "note": "the same verb as /n-ḫ/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "√nwḫ",
+      "note": "the same verb as /n-ḫ/, with the root written differently",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "92:12",
+      "label": "√nwḫ",
+      "page": "92",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 629, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "246:3",
+      "label": "nḫ/ḥ",
+      "page": "246",
+      "source": "halayqa"
+    }
+  ]
+}

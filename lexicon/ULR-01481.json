@@ -1,0 +1,77 @@
+{
+  "homonym": "II",
+  "id": "ULR-01481",
+  "language": "ugaritic",
+  "lemma": "hr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Empfängnis",
+        "en": "conception",
+        "he": "התעברות",
+        "ru": "зачатие",
+        "uk": "зачаття"
+      },
+      "id": "ULR-01481-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1780",
+      "label": "hr (II)",
+      "page": "341",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states hr (II)",
+      "key": "1:|h-r-y| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "hr-II",
+      "note": "'Empfängnis' = DULAT hr (II) 'conception'",
+      "sense": "ULR-01481-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "42:9",
+      "label": "hr₂",
+      "page": "42",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; kwu 42:9 fits better",
+      "key": "42:10",
+      "label": "hr₃*",
+      "page": "42",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 345, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "152:3",
+      "label": "hr/h",
+      "page": "152",
+      "source": "halayqa"
+    }
+  ]
+}

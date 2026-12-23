@@ -1,0 +1,58 @@
+{
+  "id": "ULR-05048",
+  "language": "ugaritic",
+  "lemma": "gdt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT",
+      "gloss": {
+        "de": "Zerschnittenes",
+        "en": "cut pieces",
+        "he": "נתחים",
+        "ru": "нарезанные куски",
+        "uk": "нарізані шматки"
+      },
+      "id": "ULR-05048-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "gdt",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "gdm",
+      "note": "LUPT refers gdm to gdt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "34:10",
+      "label": "gdm",
+      "page": "34",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "34:12",
+      "label": "gdt",
+      "page": "34",
+      "source": "kwu"
+    }
+  ]
+}

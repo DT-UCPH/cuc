@@ -117,7 +117,7 @@ def scan(path: Path):
             outstanding[column].append((tid, surface, "seeded"))
             continue
 
-        if analysis == "?" or pos == "?":
+        if analysis == "?" or pos in ("", "?"):
             if is_broken(surface, sign_span):
                 stat["q_broken"] += 1
             elif not comment:

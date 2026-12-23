@@ -1,0 +1,40 @@
+{
+  "id": "ULR-05203",
+  "language": "ugaritic",
+  "lemma": "nḫš",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "EUPT (LUPT nḫš): verb 3; gloss: KWU, LUPT",
+      "gloss": {
+        "de": "zurückweichen",
+        "en": "to retreat",
+        "he": "לסגת",
+        "ru": "отступать",
+        "uk": "відступати"
+      },
+      "id": "ULR-05203-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "nḫš",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "88:2",
+      "label": "√nḫš",
+      "page": "88",
+      "source": "kwu"
+    }
+  ]
+}

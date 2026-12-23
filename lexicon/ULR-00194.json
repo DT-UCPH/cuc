@@ -1,0 +1,58 @@
+{
+  "id": "ULR-00194",
+  "language": "ugaritic",
+  "lemma": "/n-d-p/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "werfen",
+        "en": "to throw",
+        "he": "לזרוק",
+        "ru": "бросать",
+        "uk": "кидати"
+      },
+      "id": "ULR-00194-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3054",
+      "label": "/n-d-p/",
+      "page": "612",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|n-d-p|#1",
+      "note": "'to throw' = the sole /n-d-p/ root; the malformed target delimiter does not denote another word",
+      "sense": "ULR-00194-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ndp",
+      "note": "the same verb as /n-d-p/; KWU 86:4 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "86:4",
+      "label": "√ndp",
+      "page": "86",
+      "source": "kwu"
+    }
+  ]
+}

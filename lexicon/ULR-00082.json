@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00082",
+  "language": "ugaritic",
+  "lemma": "/d-l-l/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "unterdrücken, unterwerfen",
+        "en": "to oppress, subdue, subjugate",
+        "he": "לדכא, להכניע",
+        "ru": "угнетать, покорять",
+        "uk": "гнобити, підкорювати"
+      },
+      "id": "ULR-00082-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1386",
+      "label": "/d-l-l/",
+      "page": "268",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ð-l-l|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "dll-I",
+      "note": "CROSS-LEMMA: 'unterdrücken, unterwerfen' is the VERB = DULAT /d-l-l/",
+      "sense": "ULR-00082-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "30:2",
+      "label": "√dll",
+      "page": "30",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 270, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "122:2",
+      "label": "dll",
+      "page": "122",
+      "source": "halayqa"
+    }
+  ]
+}

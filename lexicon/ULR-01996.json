@@ -1,0 +1,56 @@
+{
+  "homonym": "I",
+  "id": "ULR-01996",
+  "language": "ugaritic",
+  "lemma": "lbnn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Libanon, der Weiße Berg",
+        "en": "Lebanon, the White Mountain",
+        "he": "לבנון, ההר הלבן",
+        "ru": "Ливан, Белая гора",
+        "uk": "Ліван, Біла гора"
+      },
+      "id": "ULR-01996-1",
+      "pos": "toponym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2470",
+      "label": "lbnn (I)",
+      "page": "487",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "lbnn",
+      "note": "'Libanon(gebirge)' = DULAT lbnn (I) 'Lebanon'",
+      "sense": "ULR-01996-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "63:13",
+      "label": "lbnn",
+      "page": "63",
+      "source": "kwu"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "LEBANON",
+      "note": "The article is about this name.",
+      "source": "ddd"
+    }
+  ]
+}

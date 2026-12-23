@@ -1,0 +1,68 @@
+{
+  "id": "ULR-02775",
+  "language": "ugaritic",
+  "lemma": "prʕt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Gipfel",
+        "en": "peak",
+        "he": "פסגה",
+        "ru": "вершина",
+        "uk": "вершина"
+      },
+      "id": "ULR-02775-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3355",
+      "label": "prʕt",
+      "page": "668",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states prʕt",
+      "key": "2:|p-r-ʕ| (1)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "prˁt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "96:7",
+      "label": "prʿt",
+      "page": "96",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 679, the page of the DULAT article; 1 KTU line in common with DULAT",
+      "key": "257:5",
+      "label": "t prʿ(t)",
+      "page": "257",
+      "source": "halayqa"
+    }
+  ]
+}

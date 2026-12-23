@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00056",
+  "language": "ugaritic",
+  "lemma": "/b-q-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "untersuchen, prüfen",
+        "en": "to examine, scrutinise",
+        "he": "לבדוק, לחקור",
+        "ru": "исследовать, осматривать",
+        "uk": "досліджувати, оглядати"
+      },
+      "id": "ULR-00056-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1253",
+      "label": "/b-q-r/",
+      "page": "232",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-q-r/",
+      "key": "1:|b-ḳ-r| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bqr-I",
+      "note": "CROSS-LEMMA: 'genau untersucht werden (Leber)' is the VERB = DULAT /b-q-r/ 'to examine, scrutinise'",
+      "sense": "ULR-00056-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "26:1",
+      "label": "√bqr",
+      "page": "26",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "111:5",
+      "label": "bqr",
+      "page": "111",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0251",
+      "label": "Paḳāru",
+      "note": "The article compares this verb with an Akkadian word of the same root.",
+      "page": "153",
+      "source": "eda"
+    }
+  ]
+}

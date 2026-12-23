@@ -1,0 +1,71 @@
+{
+  "id": "ULR-00837",
+  "language": "ugaritic",
+  "lemma": "ảpq",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Quelle, Bachbett",
+        "en": "spring, stream-bed",
+        "he": "אפיק",
+        "ru": "источник, русло",
+        "uk": "джерело, русло"
+      },
+      "id": "ULR-00837-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "507",
+      "label": "ảpq",
+      "page": "87–88",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảpq",
+      "key": "1:|ʔ-p-ḳ| (1)#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "apq",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "6:11",
+      "label": "apq",
+      "page": "6",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 91, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "59:1",
+      "label": "(a)pq",
+      "page": "59",
+      "source": "halayqa"
+    }
+  ],
+  "variants": [
+    "ULR-00832"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "homonym": "II",
+  "id": "ULR-00834",
+  "language": "ugaritic",
+  "lemma": "ảpn",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "und außerdem, und auch",
+        "en": "and in addition, and also",
+        "he": "ונוסף על כך, וגם",
+        "ru": "и притом, и также",
+        "uk": "і до того ж, і також"
+      },
+      "id": "ULR-00834-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "503",
+      "label": "ảpn (II)",
+      "page": "87",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảpn (II)",
+      "key": "1:|ʔ-p(-p)| (1)#5",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "apn-II",
+      "note": "'auch, ebenso' = DULAT ảpn (II) 'and in addition, and also'",
+      "sense": "ULR-00834-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "6:9",
+      "label": "apn₂",
+      "page": "6",
+      "source": "kwu"
+    }
+  ]
+}

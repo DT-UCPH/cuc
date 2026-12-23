@@ -1,0 +1,40 @@
+{
+  "id": "ULR-03300",
+  "language": "ugaritic",
+  "lemma": "tqʕt",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "Klatscherin (eine der Kotharat)",
+        "en": "Applauder (one of the Kotharat)",
+        "he": "המוחאת (מן הכושרות)",
+        "ru": "Рукоплещущая (одна из Кошарот)",
+        "uk": "Та, що плеще (одна з Кошарот)"
+      },
+      "id": "ULR-03300-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4340",
+      "label": "tqʕt",
+      "page": "862",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tqʕt",
+      "key": "2:|t-ḳ-ʕ|#1",
+      "source": "glos"
+    }
+  ]
+}

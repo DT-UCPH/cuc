@@ -1,0 +1,57 @@
+{
+  "id": "ULR-00111",
+  "language": "ugaritic",
+  "lemma": "/h-b-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sich verneigen, sich bücken oder niederwerfen",
+        "en": "to bow, bend down or prostrate oneself",
+        "he": "להשתחוות, להתכופף או ליפול אפיים ארצה",
+        "ru": "кланяться, нагибаться или падать ниц",
+        "uk": "кланятися, нахилятися або падати ниць"
+      },
+      "id": "ULR-00111-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1731",
+      "label": "/h-b-r/",
+      "page": "328",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|h-b-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "hbr",
+      "note": "the same verb as /h-b-r/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "40:2",
+      "label": "√hbr",
+      "page": "40",
+      "source": "kwu"
+    }
+  ]
+}

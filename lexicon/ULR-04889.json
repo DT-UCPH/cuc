@@ -1,0 +1,55 @@
+{
+  "id": "ULR-04889",
+  "language": "ugaritic",
+  "lemma": "ṯqb",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Esche",
+        "en": "ash (tree)",
+        "he": "מילה",
+        "ru": "ясень",
+        "uk": "ясен"
+      },
+      "id": "ULR-04889-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4607",
+      "label": "ṯqb",
+      "page": "913",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯqb",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "135:6",
+      "label": "ṯqb*",
+      "page": "135",
+      "source": "kwu"
+    }
+  ]
+}

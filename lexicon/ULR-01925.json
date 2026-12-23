@@ -1,0 +1,68 @@
+{
+  "homonym": "I",
+  "id": "ULR-01925",
+  "language": "ugaritic",
+  "lemma": "ktn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "ein Leinengewand",
+        "en": "a linen tunic",
+        "he": "כותונת פשתן",
+        "ru": "льняная туника",
+        "uk": "лляна туніка"
+      },
+      "id": "ULR-01925-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2405",
+      "label": "ktn (I)",
+      "page": "464–465",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ktn (I)",
+      "key": "1:|G-D-n|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ktn",
+      "note": "'Leinen, Leinenstoff, -gewand' = DULAT ktn (I) 'a type of tunic'",
+      "sense": "ULR-01925-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "61:5",
+      "label": "ktn",
+      "page": "61",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "194:2",
+      "label": "ktn(t)",
+      "page": "194",
+      "source": "halayqa"
+    }
+  ]
+}

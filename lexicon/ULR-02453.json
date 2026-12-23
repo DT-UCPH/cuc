@@ -1,0 +1,48 @@
+{
+  "id": "ULR-02453",
+  "language": "ugaritic",
+  "lemma": "mṣrp",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to mṣr: ULR-02450; gloss: DULAT, Halayqa",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schmelztiegel",
+        "en": "crucible",
+        "he": "מצרף",
+        "ru": "тигель",
+        "uk": "тигель"
+      },
+      "id": "ULR-02453-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2896",
+      "label": "mṣrp",
+      "page": "581",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 588, the page of the DULAT article; same gloss",
+      "key": "308:6",
+      "label": "mṣrp",
+      "page": "308",
+      "source": "halayqa"
+    }
+  ],
+  "variants": [
+    "ULR-02450"
+  ]
+}

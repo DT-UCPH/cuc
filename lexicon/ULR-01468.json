@@ -1,0 +1,60 @@
+{
+  "id": "ULR-01468",
+  "language": "ugaritic",
+  "lemma": "hn(h)mt",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "diese",
+        "en": "these",
+        "he": "אלה",
+        "ru": "эти",
+        "uk": "ці"
+      },
+      "id": "ULR-01468-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1771",
+      "label": "hn(h)mt",
+      "page": "339",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 1.00",
+      "key": "1:|h-n-n|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 1.00",
+      "key": "1:|h-w| (1)#5",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "42:1",
+      "label": "hnhmt",
+      "page": "42",
+      "source": "kwu"
+    }
+  ],
+  "variants": [
+    "ULR-01477",
+    "ULR-05065"
+  ]
+}

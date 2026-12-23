@@ -1,0 +1,56 @@
+{
+  "homonym": "I",
+  "id": "ULR-04267",
+  "language": "ugaritic",
+  "lemma": "ʕšr(t)",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Gastmahl; Opfermahl",
+        "en": "banquet; banquet offering",
+        "he": "משתה; זבח משתה",
+        "ru": "пир; пиршественное приношение",
+        "uk": "бенкет; бенкетне приношення"
+      },
+      "id": "ULR-04267-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1062",
+      "label": "ʕšr(t) (I)",
+      "page": "187",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁšrt-III",
+      "note": "CROSS-LEMMA: 'Bankett, Trinkgelage' = DULAT ʕšr(t) (I) 'banquet, banquet offering' p.187 — the (I) my #106 scan mistook for missing",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "1:|ʕ-s2-r| (1)#5",
+      "note": "'banquet' = DULAT ʕšr(t) (I), which GlOS states as ʕšrt (I)",
+      "sense": "ULR-04267-1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "20:18",
+      "label": "ʿšrt₃",
+      "page": "20",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "homonym": "II",
+  "id": "ULR-04146",
+  "language": "ugaritic",
+  "lemma": "ʕly",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Opferstätte; erhöhter Ort, Obergeschoss",
+        "en": "place of sacrifice; an elevated place, upper storey",
+        "he": "מקום זבח; מקום גבוה, קומה עליונה",
+        "ru": "место жертвоприношения; возвышение, верхний этаж",
+        "uk": "місце жертвоприношення; підвищення, верхній поверх"
+      },
+      "id": "ULR-04146-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "929",
+      "label": "ʕly (II)",
+      "page": "157–158",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕly (II)",
+      "key": "1:|ʕ-l-y|#11",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁly-II",
+      "note": "'Oberes, erhöhter Ort, Podest' = DULAT ʕly (II), the elevated place",
+      "sense": "ULR-04146-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "17:14",
+      "label": "ʿly*",
+      "page": "17",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled ʕly in DULAT; cites DUL 161, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "82:1",
+      "label": "(ʿly/h",
+      "page": "82",
+      "source": "halayqa"
+    }
+  ]
+}

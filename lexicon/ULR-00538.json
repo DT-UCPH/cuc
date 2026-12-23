@@ -1,0 +1,58 @@
+{
+  "id": "ULR-00538",
+  "language": "ugaritic",
+  "lemma": "/ḫ-s-p/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "niedersinken, welken",
+        "en": "to sink, wilt",
+        "he": "לשקוע, לנבול",
+        "ru": "опускаться, вянуть",
+        "uk": "опускатися, в'янути"
+      },
+      "id": "ULR-00538-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2128",
+      "label": "/ḫ-s-p/",
+      "page": "404–405",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-s-p/",
+      "key": "1:|x-s-p|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫsp",
+      "note": "the same verb as /ḫ-s-p/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "53:9",
+      "label": "√ḫsp",
+      "page": "53",
+      "source": "kwu"
+    }
+  ]
+}

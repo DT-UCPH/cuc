@@ -1,0 +1,59 @@
+{
+  "homonym": "I",
+  "id": "ULR-04598",
+  "language": "ugaritic",
+  "lemma": "ḫsn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Klientel; Klient, Abhängiger",
+        "en": "clientele; client, dependent",
+        "he": "בני חסות; בן חסות, תלוי",
+        "ru": "клиентела; клиент, зависимый",
+        "uk": "клієнтела; клієнт, залежний"
+      },
+      "id": "ULR-04598-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2126",
+      "label": "ḫsn (I)",
+      "page": "404",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫsn (I)",
+      "key": "1:|x-S-n|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ḫsn",
+      "note": "'eine Berufsbezeichnung' belongs with DULAT ḫsn (I) 'clientele, dependent(s)', supported more specifically by GlOS 'client, dependent', not the personal name",
+      "sense": "ULR-04598-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "53:8",
+      "label": "ḫsn",
+      "page": "53",
+      "source": "kwu"
+    }
+  ]
+}

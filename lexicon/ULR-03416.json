@@ -1,0 +1,75 @@
+{
+  "id": "ULR-03416",
+  "language": "ugaritic",
+  "lemma": "ủl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kraft, Heer",
+        "en": "strength, army",
+        "he": "און, חיל",
+        "ru": "сила, войско",
+        "uk": "сила, військо"
+      },
+      "id": "ULR-03416-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "265",
+      "label": "ủl",
+      "page": "50",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-w-l|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ủl",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ul",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "13:10",
+      "label": "ul",
+      "page": "13",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 52, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "68:1",
+      "label": "ʾ(u)l",
+      "page": "68",
+      "source": "halayqa"
+    }
+  ]
+}

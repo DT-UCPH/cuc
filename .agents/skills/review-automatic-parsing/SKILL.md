@@ -41,7 +41,7 @@ to justify a decision. When reconciling expert comments, first read
 python3 <skill-dir>/scripts/review_status.py 1.14
 ```
 
-Columns flagged `<-` have rows still marked `SEEDED from auto-parse`, or `?` on
+Columns flagged `<-` have rows still marked `SEEDED from auto-parse`, or no analysis on
 a legible surface with no explanation. Both are unfinished work.
 
 ## Start a New Column
@@ -213,7 +213,7 @@ For each token:
    pipeline bugs, notation gaps — after a `##` at the end, where it can be
    stripped automatically. See `references/comment-conventions.md`. Most reviewed
    rows on 1.5 carry no comment at all, so do not invent one to fill the space;
-   every `?` on a legible surface does need its reason.
+   every empty analysis of a legible surface does need its reason.
 
 Escalate rather than improvise:
 

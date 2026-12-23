@@ -1,0 +1,62 @@
+{
+  "id": "ULR-02946",
+  "language": "ugaritic",
+  "lemma": "qṣʕt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Pfeile; Bogen",
+        "en": "arrows; bow",
+        "he": "חצים; קשת",
+        "ru": "стрелы; лук",
+        "uk": "стріли; лук"
+      },
+      "id": "ULR-02946-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3552",
+      "label": "qṣʕt",
+      "page": "705",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qṣʕt",
+      "key": "1:|ḳ-θ̣-ʕ|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "qṣˁt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "101:11",
+      "label": "qṣʿt",
+      "page": "101",
+      "source": "kwu"
+    }
+  ]
+}

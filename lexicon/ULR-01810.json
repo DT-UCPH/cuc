@@ -1,0 +1,67 @@
+{
+  "homonym": "I",
+  "id": "ULR-01810",
+  "language": "ugaritic",
+  "lemma": "klt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Braut, Schwiegertochter",
+        "en": "bride, daughter-in-law",
+        "he": "כלה, כלתו",
+        "ru": "невеста, невестка",
+        "uk": "наречена, невістка"
+      },
+      "id": "ULR-01810-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2269",
+      "label": "klt (I)",
+      "page": "436",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states klt (I)",
+      "key": "1:|k-l-l| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "klt-II",
+      "note": "Braut, Schwiegertochter = bride/daughter-in-law.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "57:12",
+      "label": "klt₂",
+      "page": "57",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 441, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "186:2",
+      "label": "klt/h",
+      "page": "186",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "ULR-02049",
+  "language": "ugaritic",
+  "lemma": "lšn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Zunge",
+        "en": "tongue",
+        "he": "לשון",
+        "ru": "язык",
+        "uk": "язик"
+      },
+      "id": "ULR-02049-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2528",
+      "label": "lšn",
+      "page": "501",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|l-s1-n|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "lšn",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "lšn-I",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "66:3",
+      "label": "lšn",
+      "page": "66",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "7 KTU lines in common with DULAT; same gloss",
+      "key": "207:1",
+      "label": "(lš(w)n",
+      "page": "207",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "143:3",
+      "label": "lšn",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "143",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

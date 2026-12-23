@@ -1,0 +1,89 @@
+{
+  "homonym": "I",
+  "id": "ULR-00672",
+  "language": "ugaritic",
+  "lemma": "ảdr",
+  "pos": "adjective",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "stark, prächtig; edel, vornehm",
+        "en": "strong, magnificent; noble, notable",
+        "he": "חזק, אדיר; נכבד, נעלה",
+        "ru": "сильный, великолепный; знатный",
+        "uk": "сильний, чудовий; знатний"
+      },
+      "id": "ULR-00672-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "118",
+      "label": "ảdr (I)",
+      "page": "21",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 1.00",
+      "key": "ảdr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "1:|ʔ-d-r| (1)#5",
+      "note": "'strong; noble, notable' = DULAT ảdr (I)",
+      "sense": "ULR-00672-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "adr",
+      "note": "'groß, mächtig, vornehm' = DULAT ảdr (I)",
+      "sense": "ULR-00672-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "3:8",
+      "label": "adr",
+      "page": "3",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 20, the page of the DULAT article; 10 KTU lines in common with DULAT",
+      "key": "37:5",
+      "label": "(a)dr",
+      "page": "37",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "NOBLE ONES",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "104:4",
+      "label": "ʔdr",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "104",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "homonym": "II",
+  "id": "ULR-04104",
+  "language": "ugaritic",
+  "lemma": "ʕdn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Vorratshaus, Silo",
+        "en": "store, silo",
+        "he": "מחסן, ממגורה",
+        "ru": "хранилище, силос",
+        "uk": "сховище, силос"
+      },
+      "id": "ULR-04104-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "875",
+      "label": "ʕdn (II)",
+      "page": "147",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕdn (II)",
+      "key": "1:|ʕ-d-n| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ˁdn-IV",
+      "note": "Vorratsbehälter = store, silo.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "16:11",
+      "label": "ʿdn₃",
+      "page": "16",
+      "source": "kwu"
+    }
+  ]
+}

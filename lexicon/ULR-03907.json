@@ -1,0 +1,71 @@
+{
+  "homonym": "IV",
+  "id": "ULR-03907",
+  "language": "ugaritic",
+  "lemma": "šlm",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Šalimu, der Gott der Dämmerung",
+        "en": "Šalimu, the god of dusk",
+        "he": "שלימו, אל בין הערביים",
+        "ru": "Шалиму, бог сумерек",
+        "uk": "Шаліму, бог сутінків"
+      },
+      "id": "ULR-03907-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4043",
+      "label": "šlm (IV)",
+      "page": "809",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šlm (IV)",
+      "key": "2:|s-l-m| (1)#11",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šlm-VI",
+      "note": "SHIFT: 'Göttername' = DULAT šlm (IV) DN, the god of dusk",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT",
+      "key": "120:1",
+      "label": "šlm",
+      "page": "120",
+      "source": "kwu"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "SHALEM",
+      "note": "The article is about this name.",
+      "source": "ddd"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "181:5",
+      "label": "šlm",
+      "note": "The article is about this name in syllabic spelling.",
+      "page": "181",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

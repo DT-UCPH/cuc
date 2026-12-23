@@ -1,0 +1,64 @@
+{
+  "id": "ULR-0w9d8k",
+  "language": "ugaritic",
+  "lemma": "bʕlt",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Baalat, „Herrin“, Göttin oder Göttertitel",
+        "en": "Baalat, “Lady”, goddess or divine title",
+        "he": "בעלת, „הגבירה“, אלה או תואר אלוהי",
+        "ru": "Баалат, «Госпожа», богиня или божественный титул",
+        "uk": "Баалат, «Пані», богиня або божественний титул"
+      },
+      "id": "ULR-0w9d8k-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1140",
+      "label": "bʕlt",
+      "page": "208",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|b-ʕ-l| (2)#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "bˁlt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "22:15",
+      "label": "bʿlt",
+      "page": "22",
+      "source": "kwu"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "BAALAT",
+      "note": "The article is about this name.",
+      "source": "ddd"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "ULR-03049",
+  "language": "ugaritic",
+  "lemma": "rḥt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Handfläche",
+        "en": "palm (of the hand)",
+        "he": "כף",
+        "ru": "ладонь",
+        "uk": "долоня"
+      },
+      "id": "ULR-03049-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3643",
+      "label": "rḥt",
+      "page": "727",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rḥt",
+      "key": "2:|r-ħ|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "rḥt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "106:12",
+      "label": "rḥt*",
+      "page": "106",
+      "source": "kwu"
+    }
+  ]
+}

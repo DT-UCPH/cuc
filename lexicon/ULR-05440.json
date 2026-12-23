@@ -1,0 +1,40 @@
+{
+  "id": "ULR-05440",
+  "language": "ugaritic",
+  "lemma": "ʕpp",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "EUPT (LUPT ˁpp): verb 1; gloss: KWU, LUPT",
+      "gloss": {
+        "de": "umsorgen",
+        "en": "to care for",
+        "he": "לטפל",
+        "ru": "заботиться",
+        "uk": "піклуватися"
+      },
+      "id": "ULR-05440-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁpp",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "18:14",
+      "label": "√ʿpp",
+      "page": "18",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "ULR-04619",
+  "language": "ugaritic",
+  "lemma": "ḫyr",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, KWU, LUPT",
+      "gloss": {
+        "de": "Ḫiyaru (Monat)",
+        "en": "Hiyaru (a month)",
+        "he": "חיירו (חודש)",
+        "ru": "Хияру (месяц)",
+        "uk": "Хіяру (місяць)"
+      },
+      "id": "ULR-04619-1",
+      "pos": "month_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2166",
+      "label": "ḫyr",
+      "page": "411–412",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫyr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "54:14",
+      "label": "ḫyr",
+      "page": "54",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "527b-863",
+      "label": "ḫyr",
+      "page": "527",
+      "source": "richter"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "128:3",
+      "label": "ḫyr",
+      "note": "The article is about this name in syllabic spelling.",
+      "page": "128",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

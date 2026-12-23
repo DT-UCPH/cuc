@@ -1,0 +1,68 @@
+{
+  "id": "ULR-02636",
+  "language": "ugaritic",
+  "lemma": "nḥlt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Erbteil",
+        "en": "inheritance",
+        "he": "נחלה",
+        "ru": "наследие",
+        "uk": "спадщина"
+      },
+      "id": "ULR-02636-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3092",
+      "label": "nḥlt",
+      "page": "619",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nḥlt",
+      "key": "2:|n-ħ-l|#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "nḥlt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "87:11",
+      "label": "nḥlt",
+      "page": "87",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 628, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "234:5",
+      "label": "nḥlt/h",
+      "page": "234",
+      "source": "halayqa"
+    }
+  ]
+}

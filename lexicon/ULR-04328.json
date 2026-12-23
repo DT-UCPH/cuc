@@ -1,0 +1,59 @@
+{
+  "id": "ULR-04328",
+  "language": "ugaritic",
+  "lemma": "ḏrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Vision",
+        "en": "vision",
+        "he": "חזיון",
+        "ru": "видение",
+        "uk": "видіння"
+      },
+      "id": "ULR-04328-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1492",
+      "label": "ḏrt",
+      "page": "286",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḏrt",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḏrt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "33:7",
+      "label": "ḏrt",
+      "page": "33",
+      "source": "kwu"
+    }
+  ]
+}

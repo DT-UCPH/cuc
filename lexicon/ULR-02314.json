@@ -1,0 +1,48 @@
+{
+  "homonym": "IV",
+  "id": "ULR-02314",
+  "language": "ugaritic",
+  "lemma": "mt",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "gewiss, fürwahr",
+        "en": "certainly, indeed",
+        "he": "אכן, בוודאי",
+        "ru": "конечно, воистину",
+        "uk": "звісно, воістину"
+      },
+      "id": "ULR-02314-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2942",
+      "label": "mt (IV)",
+      "page": "591",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "1:|ʔ-m-n|#7",
+      "note": "'certainly' is DULAT mt (IV); GlOS's stated mt (V) target reflects incompatible homonym numbering and otherwise inflates the personal name",
+      "sense": "ULR-02314-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mt-IV",
+      "note": "'wahrlich!' = DULAT mt (IV) adv. 'certainly'",
+      "sense": "ULR-02314-1",
+      "source": "lupt"
+    }
+  ]
+}

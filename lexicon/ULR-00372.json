@@ -1,0 +1,50 @@
+{
+  "homonym": "II",
+  "id": "ULR-00372",
+  "language": "ugaritic",
+  "lemma": "/ġ-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "angreifen",
+        "en": "to attack, confront",
+        "he": "לתקוף",
+        "ru": "нападать, противостоять",
+        "uk": "нападати, протистояти"
+      },
+      "id": "ULR-00372-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1690",
+      "label": "/ġ-r/ (II)",
+      "page": "319",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "1:|ɣ-w-r| (2)#1",
+      "note": "the same verb as /ġ-r/ (II), with the root written differently",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "144:3",
+      "label": "ġ/ʿyr",
+      "page": "144",
+      "source": "halayqa"
+    }
+  ]
+}

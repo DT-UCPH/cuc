@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00567",
+  "language": "ugaritic",
+  "lemma": "/ṭ-ḥ-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "mahlen",
+        "en": "to grind",
+        "he": "לטחון",
+        "ru": "молоть",
+        "uk": "молоти"
+      },
+      "id": "ULR-00567-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4418",
+      "label": "/ṭ-ḥ-n/",
+      "page": "875",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṭ-ḥ-n/",
+      "key": "2:|ṭ-ħ-n|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṭḥn",
+      "note": "the same verb as /ṭ-ḥ-n/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "130:11",
+      "label": "√ṭḥn",
+      "page": "130",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 888, the page of the DULAT article; 1 KTU line in common with DULAT",
+      "key": "341:5",
+      "label": "ṭḫn",
+      "page": "341",
+      "source": "halayqa"
+    }
+  ]
+}

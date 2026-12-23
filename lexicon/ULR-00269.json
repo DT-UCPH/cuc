@@ -1,0 +1,76 @@
+{
+  "id": "ULR-00269",
+  "language": "ugaritic",
+  "lemma": "/q-n(-n)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "sich einrollen",
+        "en": "to coil, curl up",
+        "he": "להתפתל",
+        "ru": "свёртываться",
+        "uk": "згортатися"
+      },
+      "id": "ULR-00269-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3510",
+      "label": "/q-n(-n)/",
+      "page": "695",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ḳ-n-n| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "qwn",
+      "note": "the same verb as /q-n(-n)/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "qnn",
+      "note": "the same verb as /q-n(-n)/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "100:8",
+      "label": "√qnn",
+      "page": "100",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "103:3",
+      "label": "√qwn/qyn",
+      "page": "103",
+      "source": "kwu"
+    }
+  ]
+}

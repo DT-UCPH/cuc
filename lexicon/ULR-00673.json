@@ -1,0 +1,43 @@
+{
+  "homonym": "II",
+  "id": "ULR-00673",
+  "language": "ugaritic",
+  "lemma": "ảdr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Speicher, Scheune",
+        "en": "granary, barn",
+        "he": "אסם, ממגורה",
+        "ru": "амбар, житница",
+        "uk": "комора, житниця"
+      },
+      "id": "ULR-00673-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "119",
+      "label": "ảdr (II)",
+      "page": "21",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "1:|ʔ-d-r| (2)#1",
+      "note": "'granary, barn' = DULAT ảdr (II) 'granary'",
+      "sense": "ULR-00673-1",
+      "source": "glos"
+    }
+  ]
+}

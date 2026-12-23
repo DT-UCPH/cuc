@@ -1,0 +1,68 @@
+{
+  "id": "ULR-03057",
+  "language": "ugaritic",
+  "lemma": "rṯt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Netz",
+        "en": "net",
+        "he": "רשת",
+        "ru": "сеть",
+        "uk": "сітка"
+      },
+      "id": "ULR-03057-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3708",
+      "label": "rṯt",
+      "page": "738",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|r-S-y|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "rṯt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "108:8",
+      "label": "rṯt",
+      "page": "108",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 750, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "291:1",
+      "label": "rṯ/št",
+      "page": "291",
+      "source": "halayqa"
+    }
+  ]
+}

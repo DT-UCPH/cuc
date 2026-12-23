@@ -1,0 +1,80 @@
+{
+  "homonym": "I",
+  "id": "ULR-00334",
+  "language": "ugaritic",
+  "lemma": "/y-d-ʕ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "wissen, erkennen, unterscheiden, erwägen",
+        "en": "to know, recognise, distinguish, consider",
+        "he": "לדעת, להכיר, להבחין, לשקול",
+        "ru": "знать, узнавать, различать, обдумывать",
+        "uk": "знати, розпізнавати, розрізняти, обмірковувати"
+      },
+      "id": "ULR-00334-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4734",
+      "label": "/y-d-ʕ/ (I)",
+      "page": "941–942",
+      "source": "dulat"
+    },
+    {
+      "confidence": 6.0,
+      "decided": "auto",
+      "evidence": "scored 6.00 vs 3.00",
+      "key": "2:|w-d-ʕ|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "√ydʿ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "dʿt",
+      "note": "explicit cross-reference 'see √ydʿ' = DULAT /y-d-ʕ/ (I) 'to know', not either dʕt noun",
+      "sense": "ULR-00334-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "138:7",
+      "label": "√ydʿ₁",
+      "page": "138",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 954, the page of the DULAT article; 7 KTU lines in common with DULAT; same gloss",
+      "key": "360:1",
+      "label": "ydʿ",
+      "page": "360",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ydˁ-I",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ULR-05003",
+  "language": "ugaritic",
+  "lemma": "aḥdm",
+  "pos": "numeral",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT",
+      "gloss": {
+        "de": "ein Paar",
+        "en": "a pair",
+        "he": "זוג",
+        "ru": "пара",
+        "uk": "пара"
+      },
+      "id": "ULR-05003-1",
+      "pos": "numeral"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "aḥdm",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "4:2",
+      "label": "aḥdm",
+      "page": "4",
+      "source": "kwu"
+    }
+  ]
+}

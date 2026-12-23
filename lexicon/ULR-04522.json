@@ -1,0 +1,58 @@
+{
+  "id": "ULR-04522",
+  "language": "ugaritic",
+  "lemma": "ḫlq",
+  "pos": "adjective",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "verdorben, unbrauchbar; sauer (von Wein)",
+        "en": "ruined, spoilt; sour (of wine)",
+        "he": "מקולקל, פגום; חמוץ (על יין)",
+        "ru": "испорченный, негодный; прокисший (о вине)",
+        "uk": "зіпсований, непридатний; скислий (про вино)"
+      },
+      "id": "ULR-04522-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2043",
+      "label": "ḫlq",
+      "page": "389",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫlq",
+      "key": "1:|x-l-ḳ|#2",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ḫlq-II",
+      "note": "'verdorben' is the ruined/spoilt adjective ḫlq",
+      "sense": "ULR-04522-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "51:2",
+      "label": "ḫlq",
+      "page": "51",
+      "source": "kwu"
+    }
+  ]
+}

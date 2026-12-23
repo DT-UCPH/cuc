@@ -1,0 +1,67 @@
+{
+  "homonym": "I",
+  "id": "ULR-00734",
+  "language": "ugaritic",
+  "lemma": "ảll",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Obergewand, Mantel",
+        "en": "outer garment, cloak",
+        "he": "בגד עליון, מעיל",
+        "ru": "верхняя одежда, плащ",
+        "uk": "верхній одяг, плащ"
+      },
+      "id": "ULR-00734-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "306",
+      "label": "ảll (I)",
+      "page": "54",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "1:|ʔ-l-l| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "all",
+      "note": "'eine Art Mantel' = DULAT ảll (I) 'outer garment'",
+      "sense": "ULR-00734-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "4:19",
+      "label": "all",
+      "page": "4",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "514b-815",
+      "label": "ảll",
+      "page": "514",
+      "source": "richter"
+    }
+  ]
+}

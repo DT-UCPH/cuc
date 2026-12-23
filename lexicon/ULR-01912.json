@@ -1,0 +1,82 @@
+{
+  "id": "ULR-01912",
+  "language": "ugaritic",
+  "lemma": "ksp",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Silber; Silbergeld, Kapital; Preis, Wert, Zahlung",
+        "en": "silver; silver money, capital; price, value, payment",
+        "he": "כסף; ממון, הון; מחיר, ערך, תשלום",
+        "ru": "серебро; серебряные деньги, капитал; цена, стоимость, платёж",
+        "uk": "срібло; срібні гроші, капітал; ціна, вартість, платіж"
+      },
+      "id": "ULR-01912-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2381",
+      "label": "ksp",
+      "page": "458–461",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|k-s-p| (1)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ksp",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ksp",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "60:8",
+      "label": "ksp",
+      "page": "60",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 463, the page of the DULAT article; 20 KTU lines in common with DULAT; same gloss",
+      "key": "192:2",
+      "label": "(Ksp",
+      "page": "192",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "139:2",
+      "label": "ksp",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "139",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

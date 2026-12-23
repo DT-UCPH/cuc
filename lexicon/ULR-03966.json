@@ -1,0 +1,68 @@
+{
+  "id": "ULR-03966",
+  "language": "ugaritic",
+  "lemma": "šnủ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Feind",
+        "en": "enemy",
+        "he": "שונא",
+        "ru": "враг",
+        "uk": "ворог"
+      },
+      "id": "ULR-03966-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4102",
+      "label": "šnủ",
+      "page": "820",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šnủ",
+      "key": "2:|s2-n-ʔ|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "šnu",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "121:5",
+      "label": "šnu*",
+      "page": "121",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 832, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "314:1",
+      "label": "š/śn(’)(u)",
+      "page": "314",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ULR-04455",
+  "language": "ugaritic",
+  "lemma": "ḥṣn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT: PN",
+      "gloss": {
+        "de": "Personenname",
+        "en": "personal name",
+        "he": "שם פרטי",
+        "ru": "личное имя",
+        "uk": "особове ім'я"
+      },
+      "id": "ULR-04455-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1925",
+      "label": "ḥṣn",
+      "page": "369–370",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 374, the page of the DULAT article",
+      "key": "164:3",
+      "label": "t ḥṣ(ṣ)",
+      "page": "164",
+      "source": "halayqa"
+    }
+  ]
+}

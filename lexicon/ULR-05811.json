@@ -1,0 +1,49 @@
+{
+  "id": "ULR-05811",
+  "language": "ugaritic",
+  "lemma": "/m-y-ʕ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "the lemma is a verbal root; gloss: KWU, LUPT, GlOS",
+      "gloss": {
+        "de": "einweichen, waschen",
+        "en": "to soak, wash",
+        "he": "להשרות",
+        "ru": "замачивать, мыть",
+        "uk": "замочувати, мити"
+      },
+      "id": "ULR-05811-1",
+      "pos": "root"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-y-ʕ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "myˁ",
+      "note": "the LUPT root myʕ is the root /m-y-ʕ/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "84:1",
+      "label": "√myʿ/mwʿ",
+      "page": "84",
+      "source": "kwu"
+    }
+  ]
+}

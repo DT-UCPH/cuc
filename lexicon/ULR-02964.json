@@ -1,0 +1,78 @@
+{
+  "id": "ULR-02964",
+  "language": "ugaritic",
+  "lemma": "rb(b)",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Nieselregen, Sprühregen",
+        "en": "drizzle, fine rain",
+        "he": "טפטוף, גשם דק",
+        "ru": "морось, мелкий дождь",
+        "uk": "мряка, дрібний дощ"
+      },
+      "id": "ULR-02964-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3612",
+      "label": "rb(b)",
+      "page": "719",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states rb(b)",
+      "key": "2:|r-b-b| (1), |r-b-y|#5",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "rb-II",
+      "note": "'Teil des Epithetons der Ṭallayu, vielleicht identisch mit RBB Tauregen' = DULAT rb(b) 'drizzle'",
+      "sense": "ULR-02964-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "104:13",
+      "label": "rbb",
+      "page": "104",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 730, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "281:4",
+      "label": "rb(b)",
+      "page": "281",
+      "source": "halayqa"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "rbb-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "rbb-II",
+      "source": "lupt"
+    }
+  ]
+}

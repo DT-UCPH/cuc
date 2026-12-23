@@ -1,0 +1,47 @@
+{
+  "id": "ULR-05408",
+  "language": "ugaritic",
+  "lemma": "ʔgr",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "EUPT (LUPT ˀgr): verb 2; gloss: KWU, LUPT",
+      "gloss": {
+        "de": "mieten",
+        "en": "to hire",
+        "he": "לשכור",
+        "ru": "нанимать",
+        "uk": "наймати"
+      },
+      "id": "ULR-05408-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˀgr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "1:5",
+      "label": "√ʾgr*",
+      "page": "1",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "agr",
+      "note": "the article is about the verb, as a participle",
+      "source": "lupt"
+    }
+  ]
+}

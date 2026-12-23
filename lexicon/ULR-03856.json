@@ -1,0 +1,59 @@
+{
+  "id": "ULR-03856",
+  "language": "ugaritic",
+  "lemma": "šblt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Ähre",
+        "en": "ear of grain",
+        "he": "שיבולת",
+        "ru": "колос",
+        "uk": "колос"
+      },
+      "id": "ULR-03856-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3979",
+      "label": "šblt",
+      "page": "793",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šblt",
+      "key": "2:|s1-b-l|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "šblt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 805, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "319:3",
+      "label": "šblt",
+      "page": "319",
+      "source": "halayqa"
+    }
+  ]
+}

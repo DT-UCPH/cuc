@@ -1,0 +1,85 @@
+{
+  "id": "ULR-00553",
+  "language": "ugaritic",
+  "lemma": "/ṣ-p-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "überziehen",
+        "en": "to overlay, plate",
+        "he": "לצפות",
+        "ru": "покрывать, обкладывать",
+        "uk": "покривати, обкладати"
+      },
+      "id": "ULR-00553-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3914",
+      "label": "/ṣ-p-y/",
+      "page": "778",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|ṣ-p-y| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṣpy-I",
+      "note": "the same verb as /ṣ-p-y/; KWU 114:10 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṣpy-II",
+      "note": "the same verb as /ṣ-p-y/; KWU 114:10 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "114:10",
+      "label": "√ṣpy",
+      "page": "114",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "114:11",
+      "label": "ṣpy*",
+      "page": "114",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 789, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "308:2",
+      "label": "ṣpy/h",
+      "page": "308",
+      "source": "halayqa"
+    }
+  ]
+}

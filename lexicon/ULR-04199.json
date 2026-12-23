@@ -1,0 +1,52 @@
+{
+  "id": "ULR-04199",
+  "language": "ugaritic",
+  "lemma": "ʕprt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Blei",
+        "en": "lead",
+        "he": "עופרת",
+        "ru": "свинец",
+        "uk": "свинець"
+      },
+      "id": "ULR-04199-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "993",
+      "label": "ʕprt",
+      "page": "172",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-p-r| (4)#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled ʕprt in DULAT; cites DUL 175, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "87:1",
+      "label": "ʿprt/h",
+      "page": "87",
+      "source": "halayqa"
+    }
+  ]
+}

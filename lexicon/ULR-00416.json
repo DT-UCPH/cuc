@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00416",
+  "language": "ugaritic",
+  "lemma": "/š-t-k/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "weggehen, zurückweichen, aufhören, still sein; abtreten",
+        "en": "to leave, go back, cease, be quiet; to cede",
+        "he": "לעזוב, לסגת, לחדול, לשתוק; לוותר",
+        "ru": "уходить, отступать, прекращать, затихать; уступать",
+        "uk": "відходити, відступати, припиняти, стихати; поступатися"
+      },
+      "id": "ULR-00416-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4181",
+      "label": "/š-t-k/",
+      "page": "838–839",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|s1-D-G|, |s1-G-D|#3",
+      "note": "'to cease, be quiet; cede' = the cessation/cession senses of DULAT /š-t-k/",
+      "sense": "ULR-00416-1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "124:8",
+      "label": "√štk",
+      "page": "124",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 852, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "333:3",
+      "label": "štk/q",
+      "page": "333",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "štk",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

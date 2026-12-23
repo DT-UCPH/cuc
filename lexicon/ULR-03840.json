@@ -1,0 +1,50 @@
+{
+  "id": "ULR-03840",
+  "language": "ugaritic",
+  "lemma": "ġṣr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Grenze",
+        "en": "border, limit",
+        "he": "גבול",
+        "ru": "предел",
+        "uk": "межа"
+      },
+      "id": "ULR-03840-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1712",
+      "label": "ġṣr",
+      "page": "323",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġṣr",
+      "key": "1:|ɣ-ś ̣-r|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ġṣr-II",
+      "source": "lupt"
+    }
+  ]
+}

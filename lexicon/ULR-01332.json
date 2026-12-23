@@ -1,0 +1,68 @@
+{
+  "id": "ULR-01332",
+  "language": "ugaritic",
+  "lemma": "gdrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Mauer, Zaun",
+        "en": "wall, fence",
+        "he": "גדר",
+        "ru": "стена, изгородь",
+        "uk": "стіна, огорожа"
+      },
+      "id": "ULR-01332-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1526",
+      "label": "gdrt",
+      "page": "292",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|g-d-r|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "gdrt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "34:11",
+      "label": "gdrt",
+      "page": "34",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "135:3",
+      "label": "gdrt/h",
+      "page": "135",
+      "source": "halayqa"
+    }
+  ]
+}

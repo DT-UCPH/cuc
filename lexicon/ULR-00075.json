@@ -1,0 +1,51 @@
+{
+  "homonym": "II",
+  "id": "ULR-00075",
+  "language": "ugaritic",
+  "lemma": "/b-ṣ-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "abtrennen, abschneiden oder scheiden",
+        "en": "to sever, cut off or separate",
+        "he": "לנתק, לכרות או להפריד",
+        "ru": "отсекать, отрезать или отделять",
+        "uk": "відтинати, відрізати або відокремлювати"
+      },
+      "id": "ULR-00075-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1296",
+      "label": "/b-ṣ-r/ (II)",
+      "page": "239–240",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 242, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "114:6",
+      "label": "bṣr",
+      "page": "114",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0811",
+      "label": "baṣāru",
+      "note": "The article compares this verb with an Akkadian word of the same root.",
+      "page": "442",
+      "source": "eda"
+    }
+  ]
+}

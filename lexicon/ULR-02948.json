@@ -1,0 +1,52 @@
+{
+  "homonym": "I",
+  "id": "ULR-02948",
+  "language": "ugaritic",
+  "lemma": "qṭ",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Flachs, Leinsamen",
+        "en": "flax, flax seed",
+        "he": "פשתן, זרעי פשתן",
+        "ru": "лён, льняное семя",
+        "uk": "льон, насіння льону"
+      },
+      "id": "ULR-02948-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3566",
+      "label": "qṭ (I)",
+      "page": "708",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "qṭ",
+      "note": "'Flachs' = DULAT qṭ (I) 'flax, flax seed', not the place name",
+      "sense": "ULR-02948-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "102:10",
+      "label": "qṭ",
+      "page": "102",
+      "source": "kwu"
+    }
+  ]
+}

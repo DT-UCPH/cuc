@@ -1,0 +1,86 @@
+{
+  "id": "ULR-ejdtsp",
+  "language": "ugaritic",
+  "lemma": "mỉ/ủd",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "reichlich, sehr, in hohem Maße, unablässig",
+        "en": "abundantly, greatly, very much, incessantly",
+        "he": "בשפע, מאוד, במידה רבה, בלי הרף",
+        "ru": "обильно, чрезвычайно, очень, непрестанно",
+        "uk": "рясно, надзвичайно, дуже, безперестанку"
+      },
+      "id": "ULR-ejdtsp-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2551",
+      "label": "mỉ/ủd",
+      "page": "506–507",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 1.00",
+      "key": "2:|m-ʔ-d|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mud",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "67:9",
+      "label": "mid₂",
+      "page": "67",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "68:3",
+      "label": "mud",
+      "page": "68",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 512, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "209:3",
+      "label": "m’(i/u)d",
+      "page": "209",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mid-II",
+      "note": "the same adverb",
+      "source": "lupt"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 2.00",
+      "key": "mỉd",
+      "source": "huehnergard"
+    }
+  ]
+}

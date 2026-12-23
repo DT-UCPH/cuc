@@ -1,0 +1,59 @@
+{
+  "id": "ULR-04462",
+  "language": "ugaritic",
+  "lemma": "ḥṯb",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Rechnung",
+        "en": "account",
+        "he": "חשבון",
+        "ru": "счёт",
+        "uk": "рахунок"
+      },
+      "id": "ULR-04462-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1949",
+      "label": "ḥṯb",
+      "page": "373",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥṯb",
+      "key": "1:|ħ-S-b|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥṯb",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "48:5",
+      "label": "ḥṯb",
+      "page": "48",
+      "source": "kwu"
+    }
+  ]
+}

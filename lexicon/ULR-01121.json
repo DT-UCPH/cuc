@@ -1,0 +1,91 @@
+{
+  "homonym": "I",
+  "id": "ULR-01121",
+  "language": "ugaritic",
+  "lemma": "brq",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Blitz; Strahl",
+        "en": "lightning; ray",
+        "he": "ברק; קרן אור",
+        "ru": "молния; луч",
+        "uk": "блискавка; промінь"
+      },
+      "id": "ULR-01121-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1272",
+      "label": "brq (I)",
+      "page": "236",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states brq (I)",
+      "key": "1:|b-r-ḳ|#7",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "brq",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "brq",
+      "note": "'Blitz' = lightning",
+      "sense": "ULR-01121-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "26:18",
+      "label": "brq",
+      "page": "26",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "114:1",
+      "label": "brq",
+      "page": "114",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "LIGHTNING",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0431",
+      "label": "barāḳu",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "250",
+      "source": "eda"
+    }
+  ]
+}

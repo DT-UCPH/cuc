@@ -1,0 +1,67 @@
+{
+  "homonym": "II",
+  "id": "ULR-02655",
+  "language": "ugaritic",
+  "lemma": "nṯk",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Biss; Zins, Ertrag",
+        "en": "bite; interest, yield",
+        "he": "נשיכה; ריבית, תשואה",
+        "ru": "укус; процент, доход",
+        "uk": "укус; відсоток, дохід"
+      },
+      "id": "ULR-02655-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3220",
+      "label": "nṯk (II)",
+      "page": "644",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nṯk (II)",
+      "key": "2:|n-θ-k|#4",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "nṯk-III",
+      "note": "Beißen, Biss = bite.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "92:7",
+      "label": "nṯk₂",
+      "page": "92",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 653, the page of the DULAT article; 4 KTU lines in common with DULAT",
+      "key": "245:5",
+      "label": "nṯ/šk",
+      "page": "245",
+      "source": "halayqa"
+    }
+  ]
+}

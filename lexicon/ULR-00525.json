@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00525",
+  "language": "ugaritic",
+  "lemma": "/ḫ-b-ṯ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "fliehen",
+        "en": "to flee, run off",
+        "he": "לברוח",
+        "ru": "бежать, убегать",
+        "uk": "тікати"
+      },
+      "id": "ULR-00525-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1984",
+      "label": "/ḫ-b-ṯ/",
+      "page": "381",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|x-B-θ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "50:2",
+      "label": "√ḫbṯ",
+      "page": "50",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "169:1",
+      "label": "ḫbṯ / ḥpš",
+      "page": "169",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḫbṯ-I",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

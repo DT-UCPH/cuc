@@ -1,0 +1,53 @@
+{
+  "homonym": "VI",
+  "id": "ULR-02253",
+  "language": "ugaritic",
+  "lemma": "mr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Jungtier, Fohlen",
+        "en": "young animal, foal",
+        "he": "עייר",
+        "ru": "детёныш, жеребёнок",
+        "uk": "маля, лоша"
+      },
+      "id": "ULR-02253-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2809",
+      "label": "mr (VI)",
+      "page": "562–563",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mr (VI)",
+      "key": "2:|m-h-r| (3)#3",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same gloss",
+      "key": "222:1",
+      "label": "mr / rm(h)",
+      "page": "222",
+      "source": "halayqa"
+    }
+  ]
+}

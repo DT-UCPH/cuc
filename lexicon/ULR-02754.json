@@ -1,0 +1,68 @@
+{
+  "id": "ULR-02754",
+  "language": "ugaritic",
+  "lemma": "prqt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Sack, Stoff",
+        "en": "sack, fabric",
+        "he": "שק",
+        "ru": "мешок, ткань",
+        "uk": "мішок, тканина"
+      },
+      "id": "ULR-02754-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3375",
+      "label": "prqt",
+      "page": "670",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states prqt",
+      "key": "2:|p-r-ḳ| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "prqt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "the only lexeme spelled so",
+      "key": "96:11",
+      "label": "prqt",
+      "page": "96",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0456",
+      "label": "parāḳu",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "265",
+      "source": "eda"
+    }
+  ]
+}

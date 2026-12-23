@@ -1,0 +1,51 @@
+{
+  "id": "ULR-00470",
+  "language": "ugaritic",
+  "lemma": "/ʕ-m-t/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, CUC lexicon",
+      "gloss": {
+        "de": "schlagen",
+        "en": "to strike",
+        "he": "להכות",
+        "ru": "бить",
+        "uk": "бити"
+      },
+      "id": "ULR-00470-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "957",
+      "label": "/ʕ-m-t/",
+      "page": "163",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁmt",
+      "note": "the same verb as /ʕ-m-t/; KWU 18:4 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "18:4",
+      "label": "√ʿmt",
+      "page": "18",
+      "source": "kwu"
+    }
+  ]
+}

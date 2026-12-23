@@ -1,0 +1,63 @@
+{
+  "id": "ULR-01886",
+  "language": "ugaritic",
+  "lemma": "krs/śu",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "ein Hohlmaß",
+        "en": "a measure of capacity",
+        "he": "מידת נפח",
+        "ru": "мера объёма",
+        "uk": "міра об'єму"
+      },
+      "id": "ULR-01886-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2355",
+      "label": "krs/śu",
+      "page": "452–453",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states krs/śủ",
+      "key": "1:G-r-S(-ʔ)|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 457, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "190:3",
+      "label": "krs",
+      "page": "190",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "530b-473",
+      "label": "krsu",
+      "page": "530",
+      "source": "richter"
+    }
+  ],
+  "variants": [
+    "ULR-05088"
+  ]
+}

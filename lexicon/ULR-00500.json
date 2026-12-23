@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00500",
+  "language": "ugaritic",
+  "lemma": "/ḥ-b-ṭ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "umkommen",
+        "en": "to perish",
+        "he": "לאבוד",
+        "ru": "погибать",
+        "uk": "гинути"
+      },
+      "id": "ULR-00500-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1817",
+      "label": "/ḥ-b-ṭ/",
+      "page": "349",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ħ-b-ṭ| (2)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ḥbṭ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 354, the page of the DULAT article; 1 KTU line in common with DULAT",
+      "key": "154:1",
+      "label": "ḥbṭ",
+      "page": "154",
+      "source": "halayqa"
+    }
+  ]
+}

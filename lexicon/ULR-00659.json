@@ -1,0 +1,75 @@
+{
+  "id": "ULR-00659",
+  "language": "ugaritic",
+  "lemma": "ảd",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Vater",
+        "en": "father",
+        "he": "אב",
+        "ru": "отец",
+        "uk": "батько"
+      },
+      "id": "ULR-00659-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "86",
+      "label": "ảd",
+      "page": "16",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-d|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ad",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "3:4",
+      "label": "ad",
+      "page": "3",
+      "source": "kwu"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "LORD",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "104:3",
+      "label": "ʔdn/ʔd",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "104",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

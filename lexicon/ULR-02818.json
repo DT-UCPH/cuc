@@ -1,0 +1,68 @@
+{
+  "id": "ULR-02818",
+  "language": "ugaritic",
+  "lemma": "pḥl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Hengst",
+        "en": "stallion, jackass",
+        "he": "עיר, סוס",
+        "ru": "жеребец, осёл",
+        "uk": "жеребець, осел"
+      },
+      "id": "ULR-02818-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3294",
+      "label": "pḥl",
+      "page": "657",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pḥl",
+      "key": "2:|p-ħ-l|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "pḥl",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "94:15",
+      "label": "pḥl",
+      "page": "94",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0197",
+      "label": "puḫālu",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "128",
+      "source": "eda"
+    }
+  ]
+}

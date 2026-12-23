@@ -1,0 +1,52 @@
+{
+  "id": "ULR-01935",
+  "language": "ugaritic",
+  "lemma": "kw",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "ein Behälter",
+        "en": "a container",
+        "he": "מכל",
+        "ru": "сосуд",
+        "uk": "посудина"
+      },
+      "id": "ULR-01935-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2434",
+      "label": "kw",
+      "page": "469",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kw",
+      "key": "1:|k-ʔ-w/y|#3",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 473, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "179:2",
+      "label": "K(’)W",
+      "page": "179",
+      "source": "halayqa"
+    }
+  ]
+}

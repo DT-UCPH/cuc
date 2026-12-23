@@ -1,0 +1,82 @@
+{
+  "id": "ULR-03233",
+  "language": "ugaritic",
+  "lemma": "tk",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Zentrum, Mitte",
+        "en": "centre, middle",
+        "he": "מרכז, אמצע",
+        "ru": "центр, середина",
+        "uk": "центр, середина"
+      },
+      "id": "ULR-03233-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4274",
+      "label": "tk",
+      "page": "853–854",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|t-w-k|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "tk",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "tk",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "127:9",
+      "label": "tk",
+      "page": "127",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 867, the page of the DULAT article; 10 KTU lines in common with DULAT; same gloss",
+      "key": "340:2",
+      "label": "t(w)k(t)",
+      "page": "340",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "185:1",
+      "label": "twk",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "185",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

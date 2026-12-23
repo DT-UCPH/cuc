@@ -1,0 +1,58 @@
+{
+  "homonym": "I",
+  "id": "ULR-02094",
+  "language": "ugaritic",
+  "lemma": "mdl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Teil des Geschirrs, Halfter",
+        "en": "part of the harness, halter",
+        "he": "חלק מהרתמה, רסן",
+        "ru": "часть упряжи, недоуздок",
+        "uk": "частина збруї, недоуздок"
+      },
+      "id": "ULR-02094-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2616",
+      "label": "mdl (I)",
+      "page": "521",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mdl (I)",
+      "key": "2:|m-d-l(-l)|#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "mdl-II",
+      "note": "Zaumzeug, Zugtiergeschirr = riding gear/harness.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "69:11",
+      "label": "mdl₁",
+      "page": "69",
+      "source": "kwu"
+    }
+  ]
+}

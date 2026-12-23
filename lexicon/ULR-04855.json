@@ -1,0 +1,107 @@
+{
+  "homonym": "I",
+  "id": "ULR-04855",
+  "language": "ugaritic",
+  "lemma": "ṯn",
+  "pos": "numeral",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "zwei; Paar",
+        "en": "two; a pair",
+        "he": "שניים; זוג",
+        "ru": "два; пара",
+        "uk": "два; пара"
+      },
+      "id": "ULR-04855-1",
+      "pos": "numeral"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4570",
+      "label": "ṯn (I)",
+      "page": "905–907",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯn(I)",
+      "key": "2:|θ-n|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯn-I",
+      "note": "num. 'two'",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯn-I",
+      "note": "'zwei, das Zweifache' = DULAT ṯn (I) 'two'",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯt-I",
+      "note": "the feminine of ṯn (I)",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯt-II",
+      "note": "the feminine of ṯn (I)",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "136:1",
+      "label": "ṯt₁",
+      "page": "136",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "136:3",
+      "label": "ṯt",
+      "page": "136",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 918, the page of the DULAT article; 26 KTU lines in common with DULAT; same gloss",
+      "key": "350:3",
+      "label": "ṯ/šn",
+      "page": "350",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 918, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "350:4",
+      "label": "ṯt / št(y)m",
+      "page": "350",
+      "source": "halayqa"
+    }
+  ]
+}

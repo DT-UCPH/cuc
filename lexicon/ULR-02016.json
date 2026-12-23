@@ -1,0 +1,55 @@
+{
+  "homonym": "II",
+  "id": "ULR-02016",
+  "language": "ugaritic",
+  "lemma": "ll",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "der mythische Berg der Götterversammlung",
+        "en": "the mythical mountain where the gods assemble",
+        "he": "ההר המיתולוגי שבו נאספים האלים",
+        "ru": "мифическая гора собрания богов",
+        "uk": "міфічна гора зібрання богів"
+      },
+      "id": "ULR-02016-1",
+      "pos": "toponym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2500",
+      "label": "ll (II)",
+      "page": "493–494",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ll",
+      "note": "the print reads 'the name of the mountain where the assembly of the gods meets' = DULAT ll (II), marked mythical — the reader's POS field caught the sentence's last word",
+      "sense": "ULR-02016-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ll-II",
+      "note": "'TN mythisch' = DULAT ll (II)",
+      "sense": "ULR-02016-1",
+      "source": "lupt"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "LEL",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "homonym": "III",
+  "id": "ULR-04429",
+  "language": "ugaritic",
+  "lemma": "ḥtk",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Herrschaft, Hoheit, Macht",
+        "en": "sovereignty, dominion, power",
+        "he": "ריבונות, שלטון, כוח",
+        "ru": "власть, господство, могущество",
+        "uk": "влада, панування, могутність"
+      },
+      "id": "ULR-04429-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1936",
+      "label": "ḥtk (III)",
+      "page": "371",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "1:|ħ-t-k|#4",
+      "note": "'sovereignty, dominion' = DULAT ḥtk (III), whose target GlOS leaves unnumbered",
+      "sense": "ULR-04429-1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ḥtk-III",
+      "note": "'Herrschaft' = DULAT ḥtk (III) 'sovereignty, power'",
+      "sense": "ULR-04429-1",
+      "source": "lupt"
+    }
+  ]
+}

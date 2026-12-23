@@ -1,0 +1,43 @@
+{
+  "id": "ULR-05159",
+  "language": "ugaritic",
+  "lemma": "mṯnn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Wiederholer, Briefbote",
+        "en": "messenger who repeats the words",
+        "he": "שליח, חוזר",
+        "ru": "вестник, повторяющий слова",
+        "uk": "вісник, що повторює слова"
+      },
+      "id": "ULR-05159-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mṯnn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "83:9",
+      "label": "mṯnn",
+      "page": "83",
+      "source": "kwu"
+    }
+  ]
+}

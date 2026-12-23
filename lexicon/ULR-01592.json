@@ -1,0 +1,85 @@
+{
+  "homonym": "I",
+  "id": "ULR-01592",
+  "language": "ugaritic",
+  "lemma": "ỉlt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Göttin",
+        "en": "goddess",
+        "he": "אלה",
+        "ru": "богиня",
+        "uk": "богиня"
+      },
+      "id": "ULR-01592-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "369",
+      "label": "ỉlt (I)",
+      "page": "63–64",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉlt (I)",
+      "key": "1:|ʔ-l| (2)#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ỉlt",
+      "note": "'goddess' (confirming the auto-link)",
+      "sense": "ULR-01592-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ilt",
+      "note": "'Göttin' = goddess",
+      "sense": "ULR-01592-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ilht",
+      "note": "LUPT refers this form to ỉlt (I)",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "10:1",
+      "label": "ilht",
+      "page": "10",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "10:5",
+      "label": "ilt",
+      "page": "10",
+      "source": "kwu"
+    }
+  ]
+}

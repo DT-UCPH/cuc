@@ -1,0 +1,52 @@
+{
+  "id": "ULR-02222",
+  "language": "ugaritic",
+  "lemma": "mnrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Leuchter",
+        "en": "lampstand",
+        "he": "מנורה",
+        "ru": "светильник",
+        "uk": "світильник"
+      },
+      "id": "ULR-02222-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2783",
+      "label": "mnrt",
+      "page": "558",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-w-r|#18",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "248:5",
+      "label": "mn(w)rt/h",
+      "page": "248",
+      "source": "halayqa"
+    }
+  ]
+}

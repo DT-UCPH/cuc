@@ -1,0 +1,68 @@
+{
+  "id": "ULR-04027",
+  "language": "ugaritic",
+  "lemma": "šʕr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Haar, Vlies",
+        "en": "hair, fleece",
+        "he": "שיער",
+        "ru": "волосы, руно",
+        "uk": "волосся, руно"
+      },
+      "id": "ULR-04027-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3962",
+      "label": "šʕr",
+      "page": "787",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šʕr",
+      "key": "2:|s2-ʕ-r| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "šˁr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "117:4",
+      "label": "šʿr",
+      "page": "117",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled šʕr in DULAT; cites DUL 798, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "311:1",
+      "label": "š/ś ʿr",
+      "page": "311",
+      "source": "halayqa"
+    }
+  ]
+}

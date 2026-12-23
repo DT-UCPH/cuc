@@ -1,0 +1,40 @@
+{
+  "id": "ULR-05453",
+  "language": "ugaritic",
+  "lemma": "ʕšrh",
+  "pos": "numeral",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT",
+      "gloss": {
+        "de": "-zehn",
+        "en": "-teen (ten in 11 to 19)",
+        "he": "־עשרה",
+        "ru": "-надцать",
+        "uk": "-надцять"
+      },
+      "id": "ULR-05453-1",
+      "pos": "numeral"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁšrh",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "the only lexeme spelled so",
+      "key": "20:14",
+      "label": "ʿšrh",
+      "page": "20",
+      "source": "kwu"
+    }
+  ]
+}

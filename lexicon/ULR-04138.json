@@ -1,0 +1,41 @@
+{
+  "homonym": "II",
+  "id": "ULR-04138",
+  "language": "ugaritic",
+  "lemma": "ʕlm",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to ʕl (I): ULR-04129; gloss: DULAT, KWU, Halayqa, LUPT",
+      "gloss": {
+        "de": "auf, über",
+        "en": "upon, over",
+        "he": "על",
+        "ru": "на, над",
+        "uk": "на, над"
+      },
+      "id": "ULR-04138-1",
+      "pos": "preposition"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "919",
+      "label": "ʕlm (II)",
+      "page": "155",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁlm-II",
+      "note": "'am folgenden/nächsten Tag' = DULAT ʕlm (II), which is a cross-reference to ʕl (I)/(II) and carries no gloss of its own",
+      "source": "lupt"
+    }
+  ]
+}

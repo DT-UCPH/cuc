@@ -1,0 +1,41 @@
+{
+  "homonym": "I",
+  "id": "ULR-02021",
+  "language": "ugaritic",
+  "lemma": "lm",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to l (I): ULR-01983; gloss: DULAT, KWU, Halayqa, LUPT",
+      "gloss": {
+        "de": "zu, für",
+        "en": "to, for",
+        "he": "ל־",
+        "ru": "к, для",
+        "uk": "до, для"
+      },
+      "id": "ULR-02021-1",
+      "pos": "preposition"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2505",
+      "label": "lm (I)",
+      "page": "494",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "lm-II",
+      "note": "'siehe l I' = DULAT lm (I), which is itself a cross-reference to l (I)",
+      "source": "lupt"
+    }
+  ]
+}

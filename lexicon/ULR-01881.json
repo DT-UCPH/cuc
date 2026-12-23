@@ -1,0 +1,65 @@
+{
+  "id": "ULR-01881",
+  "language": "ugaritic",
+  "lemma": "krpn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Becher, Kelch, Trinkgefäß",
+        "en": "cup, goblet, drinking vessel",
+        "he": "כוס, גביע, כלי שתייה",
+        "ru": "чаша, кубок, сосуд для питья",
+        "uk": "чаша, келих, посудина для пиття"
+      },
+      "id": "ULR-01881-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2350",
+      "label": "krpn",
+      "page": "452",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|k-r-p|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "krpn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "59:10",
+      "label": "krpn",
+      "page": "59",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "530b-360",
+      "label": "krpn",
+      "page": "530",
+      "source": "richter"
+    }
+  ]
+}

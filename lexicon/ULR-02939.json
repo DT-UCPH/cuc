@@ -1,0 +1,100 @@
+{
+  "id": "ULR-02939",
+  "language": "ugaritic",
+  "lemma": "qṣ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ende, Rand",
+        "en": "end, edge",
+        "he": "קץ, קצה",
+        "ru": "конец, край",
+        "uk": "кінець, край"
+      },
+      "id": "ULR-02939-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3551",
+      "label": "qṣ",
+      "page": "705",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qṣ",
+      "key": "1:|G-ṣ-ṣ| (1)#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "qṣ-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "qṣ-II",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "qṣ-III",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "101:8",
+      "label": "qṣ₁",
+      "page": "101",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; kwu 101:8 fits better",
+      "key": "101:9",
+      "label": "qṣ₂",
+      "page": "101",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "101:10",
+      "label": "qṣ₃",
+      "page": "101",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 715, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "274:1",
+      "label": "qṣ(h/t)",
+      "page": "274",
+      "source": "halayqa"
+    }
+  ]
+}

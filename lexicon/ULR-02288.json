@@ -1,0 +1,59 @@
+{
+  "id": "ULR-02288",
+  "language": "ugaritic",
+  "lemma": "mrġṯ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Säugling (Lamm)",
+        "en": "suckling (lamb)",
+        "he": "יונק",
+        "ru": "сосунок (ягнёнок)",
+        "uk": "ссунець (ягня)"
+      },
+      "id": "ULR-02288-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2829",
+      "label": "mrġṯ",
+      "page": "566–567",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mrġṯ",
+      "key": "2:|r-γ-θ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mrġṯ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT",
+      "key": "77:9",
+      "label": "mrġṯ",
+      "page": "77",
+      "source": "kwu"
+    }
+  ]
+}

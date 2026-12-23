@@ -1,0 +1,67 @@
+{
+  "homonym": "II",
+  "id": "ULR-01301",
+  "language": "ugaritic",
+  "lemma": "dʕt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Schweiß",
+        "en": "sweat",
+        "he": "זיעה",
+        "ru": "пот",
+        "uk": "піт"
+      },
+      "id": "ULR-01301-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1343",
+      "label": "dʕt (II)",
+      "page": "258",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dʕt (II)",
+      "key": "2:|w-ð-ʕ|#3",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "dˁt-III",
+      "note": "Schweiß = sweat.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "28:12",
+      "label": "dʿt₃",
+      "page": "28",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 260, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "361:2",
+      "label": "d/zʿt",
+      "page": "361",
+      "source": "halayqa"
+    }
+  ]
+}

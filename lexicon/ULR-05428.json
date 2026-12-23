@@ -1,0 +1,46 @@
+{
+  "id": "ULR-05428",
+  "language": "ugaritic",
+  "lemma": "ʔṯy",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "EUPT (LUPT ˀṯy): verb 2, functor 1; gloss: KWU, LUPT",
+      "gloss": {
+        "de": "es gibt, sein",
+        "en": "there is, to be",
+        "he": "יש",
+        "ru": "есть, быть",
+        "uk": "є, бути"
+      },
+      "id": "ULR-05428-1",
+      "pos": "verb",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˀṯy",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "2:10",
+      "label": "√ʾṯ(y)",
+      "page": "2",
+      "source": "kwu"
+    }
+  ],
+  "uncertain": [
+    "pos"
+  ]
+}

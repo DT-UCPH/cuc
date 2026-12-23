@@ -1,0 +1,79 @@
+{
+  "id": "ULR-00168",
+  "language": "ugaritic",
+  "lemma": "/m-r-ḫ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "bestrichen sein",
+        "en": "to be coated",
+        "he": "להימרח",
+        "ru": "быть покрытым",
+        "uk": "бути покритим"
+      },
+      "id": "ULR-00168-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2834",
+      "label": "/m-r-ḫ/",
+      "page": "567–568",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-r-ḫ/",
+      "key": "2:|m-r-x|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "mrg",
+      "note": "LUPT refers mrg to the root mrḫ",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "mrḫ",
+      "note": "the same verb as /m-r-ḫ/; KWU 77:13 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "77:7",
+      "label": "√mrg",
+      "page": "77",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "77:13",
+      "label": "√mrḫ",
+      "page": "77",
+      "source": "kwu"
+    }
+  ],
+  "variants": [
+    "ULR-03942"
+  ]
+}

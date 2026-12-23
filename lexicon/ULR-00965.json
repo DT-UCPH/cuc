@@ -1,0 +1,60 @@
+{
+  "id": "ULR-00965",
+  "language": "ugaritic",
+  "lemma": "ảškrr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Wachs",
+        "en": "wax",
+        "he": "שעווה",
+        "ru": "воск",
+        "uk": "віск"
+      },
+      "id": "ULR-00965-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "670",
+      "label": "ảškrr",
+      "page": "114",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảškrr",
+      "key": "1:|ʔ-s1-k-r-r|#2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "322:5",
+      "label": "ʾ(a)škr(r)",
+      "page": "322",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "519a-360",
+      "label": "ảškrr",
+      "page": "519",
+      "source": "richter"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "ULR-02024",
+  "language": "ugaritic",
+  "lemma": "lmdt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Schülerin",
+        "en": "apprentice (female)",
+        "he": "תלמידה",
+        "ru": "ученица",
+        "uk": "учениця"
+      },
+      "id": "ULR-02024-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2509",
+      "label": "lmdt",
+      "page": "495–496",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|l-m-d|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "lmdt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "65:11",
+      "label": "lmdt",
+      "page": "65",
+      "source": "kwu"
+    }
+  ]
+}

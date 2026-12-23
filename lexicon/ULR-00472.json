@@ -1,0 +1,74 @@
+{
+  "homonym": "I",
+  "id": "ULR-00472",
+  "language": "ugaritic",
+  "lemma": "/ʕ-n-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "antworten, erwidern, sagen",
+        "en": "to answer, reply, say",
+        "he": "לענות, להשיב, לומר",
+        "ru": "отвечать, говорить",
+        "uk": "відповідати, говорити"
+      },
+      "id": "ULR-00472-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "983",
+      "label": "/ʕ-n-y/ (I)",
+      "page": "169",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "1:|ʕ-n-y| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "√ʿny",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁny-I",
+      "note": "the same verb as /ʕ-n-y/ (I); KWU 18:11 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁny-II",
+      "note": "the same verb as /ʕ-n-y/ (I); KWU 18:11 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "18:11",
+      "label": "√ʿny₁",
+      "page": "18",
+      "source": "kwu"
+    }
+  ]
+}

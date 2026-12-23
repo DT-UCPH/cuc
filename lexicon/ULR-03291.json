@@ -1,0 +1,68 @@
+{
+  "homonym": "I",
+  "id": "ULR-03291",
+  "language": "ugaritic",
+  "lemma": "tp",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Trommel, Tamburin",
+        "en": "drum, tambourine",
+        "he": "תוף, תוף מסגרת",
+        "ru": "барабан, тамбурин",
+        "uk": "барабан, тамбурин"
+      },
+      "id": "ULR-03291-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4333",
+      "label": "tp (I)",
+      "page": "861",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tp (I)",
+      "key": "2:|t-p-p|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "tp-I",
+      "note": "'Handpauke, Tamburin' = DULAT tp (I) 'drum'",
+      "sense": "ULR-03291-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "128:8",
+      "label": "tp₁",
+      "page": "128",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 874, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "339:1",
+      "label": "(t(w)p",
+      "page": "339",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00108",
+  "language": "ugaritic",
+  "lemma": "/g-z-z/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "scheren",
+        "en": "to shear",
+        "he": "לגזוז",
+        "ru": "стричь",
+        "uk": "стригти"
+      },
+      "id": "ULR-00108-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1638",
+      "label": "/g-z-z/",
+      "page": "311",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|g-z-z|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "37:2",
+      "label": "√gzz",
+      "page": "37",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 315, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "141:4",
+      "label": "gzz",
+      "page": "141",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gzz-I",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

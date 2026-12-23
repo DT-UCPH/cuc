@@ -1,0 +1,43 @@
+{
+  "id": "ULR-05524",
+  "language": "ugaritic",
+  "lemma": "ṯnnt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "EUPT (LUPT ṯnnt): noun 1; gloss: KWU, LUPT",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "das Doppelte",
+        "en": "double",
+        "he": "כפל",
+        "ru": "двойное",
+        "uk": "подвійне"
+      },
+      "id": "ULR-05524-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯnnt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "134:15",
+      "label": "ṯnnt",
+      "page": "134",
+      "source": "kwu"
+    }
+  ]
+}

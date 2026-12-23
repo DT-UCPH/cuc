@@ -1,0 +1,94 @@
+{
+  "id": "ULR-00251",
+  "language": "ugaritic",
+  "lemma": "/p-r-q/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "lösen",
+        "en": "to release, loosen",
+        "he": "לפרק, להתיר",
+        "ru": "освобождать, ослаблять",
+        "uk": "звільняти, послаблювати"
+      },
+      "id": "ULR-00251-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3373",
+      "label": "/p-r-q/",
+      "page": "670",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-r-q/",
+      "key": "2:|p-r-ḳ| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "prq-I",
+      "note": "the same verb as /p-r-q/; KWU 96:9 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "prq-II",
+      "note": "the same verb as /p-r-q/; KWU 96:9 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "96:9",
+      "label": "√prq",
+      "page": "96",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "96:10",
+      "label": "prq*",
+      "page": "96",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 681, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "258:3",
+      "label": "prq",
+      "page": "258",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0456",
+      "label": "parāḳu",
+      "note": "The article compares this verb with an Akkadian word of the same root.",
+      "page": "265",
+      "source": "eda"
+    }
+  ]
+}

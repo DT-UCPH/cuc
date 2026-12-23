@@ -1,0 +1,76 @@
+{
+  "id": "ULR-00152",
+  "language": "ugaritic",
+  "lemma": "/l-ḥ(-ḥ)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "befeuchten",
+        "en": "to moisten",
+        "he": "להרטיב",
+        "ru": "увлажнять",
+        "uk": "зволожувати"
+      },
+      "id": "ULR-00152-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2487",
+      "label": "/l-ḥ(-ḥ)/",
+      "page": "491",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /l-ḥ(-ḥ)/",
+      "key": "2:|l-ħ-ħ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "lḥḥ",
+      "note": "the same verb as /l-ḥ(-ḥ)/; KWU 64:6 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "yšlḥ",
+      "note": "LUPT refers this form to /l-ḥ(-ḥ)/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "64:6",
+      "label": "√lḥḥ",
+      "page": "64",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "142:10",
+      "label": "yšlḥ",
+      "page": "142",
+      "source": "kwu"
+    }
+  ]
+}

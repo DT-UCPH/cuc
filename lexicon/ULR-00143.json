@@ -1,0 +1,69 @@
+{
+  "id": "ULR-00143",
+  "language": "ugaritic",
+  "lemma": "/l-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, CUC lexicon",
+      "gloss": {
+        "de": "übernachten",
+        "en": "to spend the night",
+        "he": "ללון",
+        "ru": "ночевать",
+        "uk": "ночувати"
+      },
+      "id": "ULR-00143-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2511",
+      "label": "/l-n/",
+      "page": "496",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "lyn",
+      "note": "the same verb as /l-n/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|l-y-l(-y)|#1",
+      "note": "the same verb as /l-n/, with the root written differently",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "√lyn",
+      "note": "the same verb as /l-n/, with the root written differently",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "66:10",
+      "label": "√lyn",
+      "page": "66",
+      "source": "kwu"
+    }
+  ]
+}

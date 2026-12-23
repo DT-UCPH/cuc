@@ -1,0 +1,59 @@
+{
+  "id": "ULR-02772",
+  "language": "ugaritic",
+  "lemma": "prś/s",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "ein Trockenmaß (Halbkor)",
+        "en": "a dry measure (half-kor)",
+        "he": "מידת יבש (חצי כור)",
+        "ru": "мера сыпучих тел (полукор)",
+        "uk": "міра сипких тіл (півкор)"
+      },
+      "id": "ULR-02772-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3381",
+      "label": "prś/s",
+      "page": "671–672",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "2:|p-r-s| (2)#2",
+      "note": "'a dry measure' = DULAT prś/s, not any of the three prs entries",
+      "sense": "ULR-02772-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "prs",
+      "note": "'Hohlmaß für Getreide (Halbkor)' = DULAT prś/s",
+      "sense": "ULR-02772-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 682, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "258:7",
+      "label": "(prś/s",
+      "page": "258",
+      "source": "halayqa"
+    }
+  ]
+}

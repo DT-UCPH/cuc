@@ -1,0 +1,53 @@
+{
+  "homonym": "I",
+  "id": "ULR-04764",
+  "language": "ugaritic",
+  "lemma": "ṯbrn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Öffnung",
+        "en": "opening, breach",
+        "he": "פרצה",
+        "ru": "пролом",
+        "uk": "пролом"
+      },
+      "id": "ULR-04764-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4469",
+      "label": "ṯbrn (I)",
+      "page": "885",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯbrn (I)",
+      "key": "2:|θ-b-r|#3",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 898, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "343:3",
+      "label": "ṯ/šbrn",
+      "page": "343",
+      "source": "halayqa"
+    }
+  ]
+}

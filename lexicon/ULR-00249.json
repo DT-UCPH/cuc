@@ -1,0 +1,119 @@
+{
+  "id": "ULR-00249",
+  "language": "ugaritic",
+  "lemma": "/p-q/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "erlangen, erwerben oder zur Verfügung haben",
+        "en": "to obtain, acquire or have at one's disposal",
+        "he": "להשיג, לרכוש או להחזיק ברשות",
+        "ru": "получать, приобретать или иметь в распоряжении",
+        "uk": "здобувати, набувати або мати у своєму розпорядженні"
+      },
+      "id": "ULR-00249-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sich beschaffen (Bedeutung unsicher)",
+        "en": "to procure for oneself (uncertain)",
+        "he": "להשיג לעצמו (המשמעות מסופקת)",
+        "ru": "добывать для себя (значение неясно)",
+        "uk": "здобувати для себе (значення непевне)"
+      },
+      "id": "ULR-00249-2",
+      "pos": "root",
+      "stem": "Gt"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "versorgen oder ausstatten",
+        "en": "to supply or provide with",
+        "he": "לספק או לצייד",
+        "ru": "снабжать, обеспечивать",
+        "uk": "постачати, забезпечувати"
+      },
+      "id": "ULR-00249-3",
+      "pos": "root",
+      "stem": "Š"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3346",
+      "label": "/p-q/",
+      "page": "666–667",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-q/",
+      "key": "2:|p-w-ḳ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "pwq",
+      "note": "the same verb as /p-q/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "√pwq",
+      "note": "the same verb as /p-q/, with the root written differently",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "špq",
+      "note": "the same verb as /p-q/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "5 KTU lines in common with DULAT; same gloss",
+      "key": "97:15",
+      "label": "√pwq",
+      "page": "97",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "122:3",
+      "label": "špq",
+      "page": "122",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 677, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "262:1",
+      "label": "p(w)q",
+      "page": "262",
+      "source": "halayqa"
+    }
+  ]
+}

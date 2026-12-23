@@ -1,0 +1,99 @@
+{
+  "id": "ULR-00354",
+  "language": "ugaritic",
+  "lemma": "/y-ṣ-q/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "gießen, ausgießen, einschenken",
+        "en": "to pour out, serve",
+        "he": "לצקת, למזוג, להגיש",
+        "ru": "лить, наливать, подавать",
+        "uk": "лити, наливати, подавати"
+      },
+      "id": "ULR-00354-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Metall schmelzen oder gießen",
+        "en": "to smelt or cast metal",
+        "he": "להתיך או לצקת מתכת",
+        "ru": "плавить или отливать металл",
+        "uk": "плавити або відливати метал"
+      },
+      "id": "ULR-00354-2",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "ausgegossen oder eingeschenkt werden",
+        "en": "to be poured out or served",
+        "he": "להיות ניצק או נמזג",
+        "ru": "быть налитым или поданным",
+        "uk": "бути налитим або поданим"
+      },
+      "id": "ULR-00354-3",
+      "pos": "root",
+      "stem": "Gp"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4900",
+      "label": "/y-ṣ-q/",
+      "page": "972",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-ṣ-q/",
+      "key": "2:|y-ṣ-ḳ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√yṣq",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "yṣq",
+      "note": "the same verb as /y-ṣ-q/; KWU 142:7 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "142:7",
+      "label": "√yṣq",
+      "page": "142",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled /y-ṣ-q/ in DULAT; cites DUL 987, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "370:2",
+      "label": "YṢq",
+      "page": "370",
+      "source": "halayqa"
+    }
+  ]
+}

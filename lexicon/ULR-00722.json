@@ -1,0 +1,73 @@
+{
+  "homonym": "I",
+  "id": "ULR-00722",
+  "language": "ugaritic",
+  "lemma": "ảl",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "nicht (prohibitiv)",
+        "en": "no, not (prohibitive)",
+        "he": "אל, לא (איסור)",
+        "ru": "не, нет (запретительная)",
+        "uk": "не, ні (заборонна)"
+      },
+      "id": "ULR-00722-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "260",
+      "label": "ảl (I)",
+      "page": "44–45",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảl (I)",
+      "key": "1:|ʔ-l| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảl-I",
+      "note": "CORRECTION of an auto-link to ULR-00725 (ảl (IV), a proper name): adv. 'not' is DULAT ảl (I)",
+      "sense": "ULR-00722-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "al-I",
+      "note": "'nicht' = DULAT ảl (I)",
+      "sense": "ULR-00722-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "4:14",
+      "label": "al₁",
+      "page": "4",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 46, the page of the DULAT article; 9 KTU lines in common with DULAT; same gloss",
+      "key": "46:3",
+      "label": "(a)l",
+      "page": "46",
+      "source": "halayqa"
+    }
+  ]
+}

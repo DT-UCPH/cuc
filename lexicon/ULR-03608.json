@@ -1,0 +1,68 @@
+{
+  "id": "ULR-03608",
+  "language": "ugaritic",
+  "lemma": "ynt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Taube",
+        "en": "dove",
+        "he": "יונה",
+        "ru": "голубка",
+        "uk": "голубка"
+      },
+      "id": "ULR-03608-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4818",
+      "label": "ynt",
+      "page": "957",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|y-w-n|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ynt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "140:8",
+      "label": "ynt",
+      "page": "140",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 971, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "376:1",
+      "label": "y(w)nt/h",
+      "page": "376",
+      "source": "halayqa"
+    }
+  ]
+}

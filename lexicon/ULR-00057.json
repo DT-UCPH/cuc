@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00057",
+  "language": "ugaritic",
+  "lemma": "/b-q-ʕ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "spalten",
+        "en": "to split open",
+        "he": "לבקע",
+        "ru": "раскалывать",
+        "uk": "розколювати"
+      },
+      "id": "ULR-00057-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1247",
+      "label": "/b-q-ʕ/",
+      "page": "231–232",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-q-ʕ/",
+      "key": "1:|b-ḳ-ʕ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 234, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "111:3",
+      "label": "bqʿ",
+      "page": "111",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bqˁ",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

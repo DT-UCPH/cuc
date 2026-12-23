@@ -1,0 +1,67 @@
+{
+  "homonym": "I",
+  "id": "ULR-04959",
+  "language": "ugaritic",
+  "lemma": "ṯʕy",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kultdiener, Opferpriester; königlicher Schreiber",
+        "en": "officiant, sacrificing priest; royal secretary",
+        "he": "משרת פולחן, כהן מקריב; סופר המלך",
+        "ru": "служитель, жрец; царский писец",
+        "uk": "служитель, жрець; царський писар"
+      },
+      "id": "ULR-04959-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4454",
+      "label": "ṯʕy (I)",
+      "page": "881",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯʕy (I)",
+      "key": "2:|θ-ʕ-y|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯʿy",
+      "note": "'an official, royal secretary' = DULAT ṯʕy (I) 'minister, officiant'",
+      "sense": "ULR-04959-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯˁy-II",
+      "note": "'Opferpriester' = DULAT ṯʕy (I)",
+      "sense": "ULR-04959-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "132:2",
+      "label": "ṯʿy",
+      "page": "132",
+      "source": "kwu"
+    }
+  ]
+}

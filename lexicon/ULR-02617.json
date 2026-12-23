@@ -1,0 +1,65 @@
+{
+  "homonym": "I",
+  "id": "ULR-02617",
+  "language": "ugaritic",
+  "lemma": "nʕm",
+  "pos": "adjective",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "schön, angenehm, gnädig",
+        "en": "handsome, pleasant, gracious",
+        "he": "נאה, נעים, חנון",
+        "ru": "красивый, приятный, милостивый",
+        "uk": "гарний, приємний, милостивий"
+      },
+      "id": "ULR-02617-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3018",
+      "label": "nʕm (I)",
+      "page": "605",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nʕm (I)",
+      "key": "2:|n-ʕ-m|#8",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "nˁm-I",
+      "note": "'gut, angenehm, lieblich' = DULAT nʕm (I) adj.",
+      "sense": "ULR-02617-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "85:2",
+      "label": "nʿm₁",
+      "page": "85",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 613, the page of the DULAT article; 10 KTU lines in common with DULAT; same gloss",
+      "key": "228:6",
+      "label": "nʿm",
+      "page": "228",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "ULR-01764",
+  "language": "ugaritic",
+  "lemma": "kdd",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kind",
+        "en": "child",
+        "he": "ילד",
+        "ru": "дитя",
+        "uk": "дитя"
+      },
+      "id": "ULR-01764-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2211",
+      "label": "kdd",
+      "page": "426",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|k-d-d| (2)#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "kdd",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "56:3",
+      "label": "kdd",
+      "page": "56",
+      "source": "kwu"
+    }
+  ]
+}

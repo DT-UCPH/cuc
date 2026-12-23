@@ -1,0 +1,85 @@
+{
+  "id": "ULR-03139",
+  "language": "ugaritic",
+  "lemma": "spl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schale",
+        "en": "bowl",
+        "he": "ספל",
+        "ru": "чаша",
+        "uk": "чаша"
+      },
+      "id": "ULR-03139-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3803",
+      "label": "spl",
+      "page": "754–755",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|s-p-l|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "spl",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "111:1",
+      "label": "spl",
+      "page": "111",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 766, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "298:4",
+      "label": "spl",
+      "page": "298",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "538a-178",
+      "label": "spl",
+      "page": "538",
+      "source": "richter"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "157:3",
+      "label": "spl",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "157",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

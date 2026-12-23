@@ -1,0 +1,128 @@
+{
+  "id": "ULR-00272",
+  "language": "ugaritic",
+  "lemma": "/q-r-b/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "nah sein, sich nähern",
+        "en": "to be near, approach",
+        "he": "להיות קרוב, להתקרב",
+        "ru": "быть близко, приближаться",
+        "uk": "бути близько, наближатися"
+      },
+      "id": "ULR-00272-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "im Begriff sein, nahe daran sein",
+        "en": "to be about to, be close to",
+        "he": "לעמוד לעשות, להיות קרוב ל־",
+        "ru": "собираться, быть близким к тому, чтобы",
+        "uk": "збиратися, бути близьким до того, щоб"
+      },
+      "id": "ULR-00272-2",
+      "pos": "root",
+      "stem": "N"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "heranbringen, heranführen, vorstellen",
+        "en": "to bring near, introduce",
+        "he": "לקרב, להציג",
+        "ru": "приближать, подводить, представлять",
+        "uk": "наближати, підводити, представляти"
+      },
+      "id": "ULR-00272-3",
+      "pos": "root",
+      "stem": "D"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "darbieten, als Geschenk oder Opfer darbringen",
+        "en": "to offer, present as a gift or sacrifice",
+        "he": "להגיש, להקריב כמתנה או כקורבן",
+        "ru": "подносить, преподносить как дар или жертву",
+        "uk": "підносити, подавати як дар або жертву"
+      },
+      "id": "ULR-00272-4",
+      "pos": "root",
+      "stem": "Š"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3521",
+      "label": "/q-r-b/",
+      "page": "698–699",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-r-b/",
+      "key": "1:|ḳ-r-b|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√qrb-I",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "qrb-I",
+      "note": "the G/D/Š verbal entry belongs to /q-r-b/, not the noun qrb 'inside' selected by spelling alone",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "uqrb",
+      "note": "LUPT lists uqrb as an imperative of the root qrb",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "14:1",
+      "label": "uqrb",
+      "page": "14",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "5 KTU lines in common with DULAT; same gloss",
+      "key": "100:14",
+      "label": "√qrb",
+      "page": "100",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 708, the page of the DULAT article; 12 KTU lines in common with DULAT; same gloss",
+      "key": "270:2",
+      "label": "(qrb",
+      "page": "270",
+      "source": "halayqa"
+    }
+  ]
+}

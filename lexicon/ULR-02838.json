@@ -1,0 +1,68 @@
+{
+  "id": "ULR-02838",
+  "language": "ugaritic",
+  "lemma": "pẓġ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ritzer",
+        "en": "lacerator",
+        "he": "שורט",
+        "ru": "терзающий",
+        "uk": "роздирач"
+      },
+      "id": "ULR-02838-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3439",
+      "label": "pẓġ",
+      "page": "679",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pẓġ",
+      "key": "2:|p-θ̣-ɣ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "pẓġ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "98:1",
+      "label": "pẓġ",
+      "page": "98",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 689, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "262:2",
+      "label": "pẓġ / pṣʿ",
+      "page": "262",
+      "source": "halayqa"
+    }
+  ]
+}

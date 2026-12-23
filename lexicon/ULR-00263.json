@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00263",
+  "language": "ugaritic",
+  "lemma": "/q-d-m/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "hinzutreten, vorrücken; darbringen",
+        "en": "to step forward, advance; to present, offer",
+        "he": "להתקדם, לגשת; להגיש, להקריב",
+        "ru": "выступать вперёд; подносить, приносить",
+        "uk": "виступати вперед; підносити, приносити"
+      },
+      "id": "ULR-00263-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3459",
+      "label": "/q-d-m/",
+      "page": "683",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-d-m/",
+      "key": "1:|ḳ-d-m|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "qdm-I",
+      "note": "CROSS-LEMMA: 'hinzutreten, vorrücken; (Opfer) darbringen' is the VERB, DULAT's /q-d-m/",
+      "sense": "ULR-00263-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "98:11",
+      "label": "√qdm",
+      "page": "98",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 693, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "264:1",
+      "label": "qdm",
+      "page": "264",
+      "source": "halayqa"
+    }
+  ]
+}

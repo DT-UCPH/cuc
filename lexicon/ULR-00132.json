@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00132",
+  "language": "ugaritic",
+  "lemma": "/k-r-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU",
+      "gloss": {
+        "de": "graben",
+        "en": "to dig",
+        "he": "לכרות",
+        "ru": "копать",
+        "uk": "копати"
+      },
+      "id": "ULR-00132-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2351",
+      "label": "/k-r-r/",
+      "page": "452",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√krr",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "59:11",
+      "label": "√krr",
+      "page": "59",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "krr",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

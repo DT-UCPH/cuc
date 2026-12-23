@@ -1,0 +1,48 @@
+{
+  "id": "ULR-03369",
+  "language": "ugaritic",
+  "lemma": "tʕr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to tʕrt: ULR-03370; gloss: DULAT, Halayqa",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Scheide",
+        "en": "sheath",
+        "he": "תער",
+        "ru": "ножны",
+        "uk": "піхви"
+      },
+      "id": "ULR-03369-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4209",
+      "label": "tʕr",
+      "page": "844",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 857, the page of the DULAT article; same gloss",
+      "key": "336:2",
+      "label": "tʿr(t)",
+      "page": "336",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ULR-02053",
+  "language": "ugaritic",
+  "lemma": "lḥmd",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: to be read mḥmd",
+      "gloss": {
+        "de": "Kostbares",
+        "en": "choice, desirable thing",
+        "he": "מחמד",
+        "ru": "отборное, желанное",
+        "uk": "добірне, бажане"
+      },
+      "id": "ULR-02053-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss",
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2492",
+      "label": "lḥmd",
+      "page": "493",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "lḥmd",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "64:11",
+      "label": "lḥmd",
+      "page": "64",
+      "source": "kwu"
+    }
+  ],
+  "uncertain": [
+    "pos"
+  ]
+}

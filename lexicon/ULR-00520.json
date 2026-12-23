@@ -1,0 +1,143 @@
+{
+  "homonym": "I",
+  "id": "ULR-00520",
+  "language": "ugaritic",
+  "lemma": "/ḥ-w/y-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "leben, am Leben sein",
+        "en": "to live, be alive",
+        "he": "לחיות, להיות בחיים",
+        "ru": "жить, быть живым",
+        "uk": "жити, бути живим"
+      },
+      "id": "ULR-00520-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "wiederbeleben, am Leben lassen, ins Leben zurückrufen",
+        "en": "to give back life, revive, leave alive, resuscitate",
+        "he": "להחיות, להשאיר בחיים, להקים לתחייה",
+        "ru": "возвращать к жизни, оживлять, оставлять в живых, воскрешать",
+        "uk": "повертати до життя, оживляти, залишати живим, воскрешати"
+      },
+      "id": "ULR-00520-2",
+      "pos": "root",
+      "stem": "D"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "instand setzen, reparieren",
+        "en": "to repair",
+        "he": "לתקן",
+        "ru": "чинить, восстанавливать",
+        "uk": "чинити, відновлювати"
+      },
+      "id": "ULR-00520-3",
+      "pos": "root",
+      "stem": "D"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "wiederbelebt werden",
+        "en": "to be revived",
+        "he": "לחזור לחיים",
+        "ru": "быть возвращённым к жизни, оживать",
+        "uk": "бути поверненим до життя, оживати"
+      },
+      "id": "ULR-00520-4",
+      "pos": "root",
+      "stem": "Dp"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1953",
+      "label": "/ḥ-w/y-y/ (I)",
+      "page": "374–375",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-w/y-y/ (I)",
+      "key": "1:|ħ-w/y-w/y| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "√ḥwy-II",
+      "note": "Huehnergard explicitly redirects the second ḥwy root to √ḥyy, DULAT's /ḥ-w/y-y/ living root",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "√ḥyy",
+      "note": "Huehnergard treats √ḥyy and √ḥwy II as the same 'live; revive' root represented by DULAT /ḥ-w/y-y/",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ḥy-II",
+      "note": "CROSS-LEMMA: 'siehe (Wurzel) ḥyy' points to DULAT's existing /ḥ-w/y-y/ (I) 'live; revive'; the separately minted ULR-05574 was a notation-only duplicate",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥyy",
+      "note": "the same verb as /ḥ-w/y-y/ (I); KWU 49:5 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "48:10",
+      "label": "√ḥwy₁",
+      "page": "48",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "49:5",
+      "label": "√ḥyy",
+      "page": "49",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 379, the page of the DULAT article; 12 KTU lines in common with DULAT; same gloss",
+      "key": "165:6",
+      "label": "ḥwy/h",
+      "page": "165",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥwy-I",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

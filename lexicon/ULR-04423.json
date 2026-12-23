@@ -1,0 +1,68 @@
+{
+  "id": "ULR-04423",
+  "language": "ugaritic",
+  "lemma": "ḥsn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Heuschrecken",
+        "en": "locusts",
+        "he": "חסיל",
+        "ru": "саранча",
+        "uk": "сарана"
+      },
+      "id": "ULR-04423-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1917",
+      "label": "ḥsn",
+      "page": "368",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥsn",
+      "key": "1:|ħ-s-n| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥsn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "47:9",
+      "label": "ḥsn",
+      "page": "47",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 373, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "163:5",
+      "label": "ḥsn/l",
+      "page": "163",
+      "source": "halayqa"
+    }
+  ]
+}

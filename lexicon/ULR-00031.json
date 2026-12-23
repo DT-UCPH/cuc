@@ -1,0 +1,63 @@
+{
+  "id": "ULR-00031",
+  "language": "ugaritic",
+  "lemma": "-ỉd",
+  "pos": "morpheme",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Mal, Vorkommnis; bildet Iterativzahlen mit der Bedeutung „-mal“",
+        "en": "time, occurrence; used to form iterative numerals meaning “times”",
+        "he": "פעם, מקרה; משמש ליצירת מספרים חזרתיים במשמעות „פעמים“",
+        "ru": "раз, случай; служит для образования кратных числительных со значением «раз»",
+        "uk": "раз, випадок; уживається для творення кратних числівників зі значенням «разів»"
+      },
+      "id": "ULR-00031-1",
+      "pos": "morpheme"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "87",
+      "label": "-ỉd",
+      "page": "16",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ỉd",
+      "note": "'times' belongs to the iterative morpheme -ỉd, not the conjunction ỉd 'when'",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "id-I",
+      "note": "'Mal, in Iterativzahlen' belongs to the iterative morpheme -ỉd",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-ð|#1",
+      "note": "the same word as -ỉd",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "9:5",
+      "label": "-id",
+      "page": "9",
+      "source": "kwu"
+    }
+  ]
+}

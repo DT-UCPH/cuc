@@ -1,0 +1,114 @@
+{
+  "id": "ULR-00975",
+  "language": "ugaritic",
+  "lemma": "ảḥd",
+  "pos": "numeral",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "eins",
+        "en": "one",
+        "he": "אחד",
+        "ru": "один",
+        "uk": "один"
+      },
+      "id": "ULR-00975-1",
+      "pos": "numeral"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "205",
+      "label": "ảḥd",
+      "page": "31–32",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảḥd",
+      "note": "num. 'one'",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "aḥd-I",
+      "note": "'eins, einer' = DULAT ảḥd 'one'",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "2:|w-ħ-d|#2",
+      "note": "'one, oneself; together with'. GlOS states ảḥd (I), which does not resolve: DULAT prints this entry with NO homonym numeral though an (II) follows — its own inconsistency, the class #106 turned up. The unlabelled entry is the one meant",
+      "sense": "ULR-00975-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "aḥt",
+      "note": "the feminine of ảḥd",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "3:15",
+      "label": "aḥd₁",
+      "page": "3",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "4:4",
+      "label": "aḥt",
+      "page": "4",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 32, the page of the DULAT article; 14 KTU lines in common with DULAT; same gloss",
+      "key": "40:1",
+      "label": "(a)ḥd",
+      "page": "40",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 32, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "40:2",
+      "label": "(a)ḥd",
+      "page": "40",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "ONE",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "105:2",
+      "label": "ʔḥd",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "105",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

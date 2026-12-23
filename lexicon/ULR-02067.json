@@ -1,0 +1,65 @@
+{
+  "id": "ULR-02067",
+  "language": "ugaritic",
+  "lemma": "m/bqr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Quelle, Brunnen",
+        "en": "spring, well",
+        "he": "מעיין, באר",
+        "ru": "источник, колодец",
+        "uk": "джерело, криниця"
+      },
+      "id": "ULR-02067-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2801",
+      "label": "m/bqr",
+      "page": "561",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states m/bqr",
+      "key": "1:|ḳ-w-r|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "bqr-III",
+      "note": "'siehe mqr' = DULAT m/bqr 'spring, well'",
+      "sense": "ULR-02067-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "76:7",
+      "label": "mqr",
+      "page": "76",
+      "source": "kwu"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "mqr",
+      "source": "lupt"
+    }
+  ]
+}

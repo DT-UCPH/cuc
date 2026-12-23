@@ -1,0 +1,68 @@
+{
+  "id": "ULR-00823",
+  "language": "ugaritic",
+  "lemma": "ảnḫ",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "seufzend, müde",
+        "en": "sighing, weary",
+        "he": "נאנח",
+        "ru": "вздыхающий, усталый",
+        "uk": "зітхаючий, утомлений"
+      },
+      "id": "ULR-00823-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "446",
+      "label": "ảnḫ",
+      "page": "76",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảnḫ",
+      "key": "1:|(ʔ-)n-H|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "anḫ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "5:17",
+      "label": "anḫ",
+      "page": "5",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 79, the page of the DULAT article; same gloss",
+      "key": "53:2",
+      "label": "ʾ(a)nḫ/ ʾnḥ(h)",
+      "page": "53",
+      "source": "halayqa"
+    }
+  ]
+}

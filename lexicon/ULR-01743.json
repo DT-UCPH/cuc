@@ -1,0 +1,76 @@
+{
+  "homonym": "I",
+  "id": "ULR-01743",
+  "language": "ugaritic",
+  "lemma": "kbd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Leber; Inneres, Sitz des Gefühls",
+        "en": "liver; innards, seat of feeling",
+        "he": "כבד; קרביים, מושב הרגש",
+        "ru": "печень; внутренности",
+        "uk": "печінка; нутрощі"
+      },
+      "id": "ULR-01743-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2190",
+      "label": "kbd (I)",
+      "page": "420–421",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states kbd (I)",
+      "key": "1:|k-b-d|#15",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "kbd-III",
+      "note": "Leber, Inneres = liver, innards.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "55:10",
+      "label": "kbd₂",
+      "page": "55",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 424, the page of the DULAT article; 12 KTU lines in common with DULAT; same gloss",
+      "key": "182:3",
+      "label": "kbd",
+      "page": "182",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "135:2",
+      "label": "kbd",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "135",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

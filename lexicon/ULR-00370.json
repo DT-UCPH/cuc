@@ -1,0 +1,49 @@
+{
+  "id": "ULR-00370",
+  "language": "ugaritic",
+  "lemma": "/ġ-p-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "beobachten",
+        "en": "to watch, observe",
+        "he": "לצפות",
+        "ru": "следить, наблюдать",
+        "uk": "стежити, спостерігати"
+      },
+      "id": "ULR-00370-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1689",
+      "label": "/ġ-p-y/",
+      "page": "319",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ġ-p-y/",
+      "key": "2:|ṣ-p-y| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled /ġ-p-y/ in DULAT; cites DUL 323, the page of the DULAT article; same gloss",
+      "key": "307:3",
+      "label": "ġ/ṣpy/li",
+      "page": "307",
+      "source": "halayqa"
+    }
+  ]
+}

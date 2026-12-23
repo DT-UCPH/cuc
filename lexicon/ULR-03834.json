@@ -1,0 +1,66 @@
+{
+  "id": "ULR-03834",
+  "language": "ugaritic",
+  "lemma": "ġzl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Spinner",
+        "en": "spinner",
+        "he": "טווה",
+        "ru": "прядильщик",
+        "uk": "прядильник"
+      },
+      "id": "ULR-03834-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1721",
+      "label": "ġzl",
+      "page": "324",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġzl",
+      "key": "1:|ɣ-z-l| (1)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "1:|ɣ-z-l| (2)#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 1.00",
+      "key": "ġzl",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "39:10",
+      "label": "ġzl*",
+      "page": "39",
+      "source": "kwu"
+    }
+  ]
+}

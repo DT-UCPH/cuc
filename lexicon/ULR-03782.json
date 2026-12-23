@@ -1,0 +1,68 @@
+{
+  "homonym": "I",
+  "id": "ULR-03782",
+  "language": "ugaritic",
+  "lemma": "ġl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Niederung, Dickicht, Röhricht",
+        "en": "low ground, thicket, reedbed",
+        "he": "שפלה, סבך, קני סוף",
+        "ru": "низина, заросли, тростник",
+        "uk": "низина, хащі, очерет"
+      },
+      "id": "ULR-03782-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1657",
+      "label": "ġl (I)",
+      "page": "314",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ġl (I)",
+      "key": "1:|ɣ-w-l|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ġl",
+      "note": "'Dickicht' = DULAT ġl (I), 'term for a type of terrain'",
+      "sense": "ULR-03782-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "37:9",
+      "label": "ġl",
+      "page": "37",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "164:3",
+      "label": "ġwl",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "164",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

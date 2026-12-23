@@ -1,0 +1,71 @@
+{
+  "id": "ULR-02045",
+  "language": "ugaritic",
+  "lemma": "lyt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Gefolge; Kranz",
+        "en": "retinue; wreath",
+        "he": "פמליה; זר",
+        "ru": "свита; венок",
+        "uk": "почет; вінок"
+      },
+      "id": "ULR-02045-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2541",
+      "label": "lyt",
+      "page": "503",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|l-w-y|#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "lyt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "66:11",
+      "label": "lyt",
+      "page": "66",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "208:1",
+      "label": "lwyh / lyt",
+      "page": "208",
+      "source": "halayqa"
+    }
+  ]
+}

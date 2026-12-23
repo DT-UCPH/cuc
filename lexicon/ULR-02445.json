@@ -1,0 +1,58 @@
+{
+  "homonym": "II",
+  "id": "ULR-02445",
+  "language": "ugaritic",
+  "lemma": "mṣlt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Geklirr, Klirren",
+        "en": "clang, clanging",
+        "he": "צלצול, קרקוש",
+        "ru": "лязг, звон",
+        "uk": "брязкіт, дзвін"
+      },
+      "id": "ULR-02445-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2887",
+      "label": "mṣlt (II)",
+      "page": "579",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mṣlt (II)",
+      "key": "2:|ṣ-l-l| (2)#5",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "mṣlt-I",
+      "note": "Geklirre = clang.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 586, the page of the DULAT article; same gloss",
+      "key": "305:1",
+      "label": "mṣlt/h",
+      "page": "305",
+      "source": "halayqa"
+    }
+  ]
+}

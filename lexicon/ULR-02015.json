@@ -1,0 +1,82 @@
+{
+  "homonym": "I",
+  "id": "ULR-02015",
+  "language": "ugaritic",
+  "lemma": "ll",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Nacht, Einbruch der Nacht",
+        "en": "night, nightfall",
+        "he": "לילה, רדת הלילה",
+        "ru": "ночь, наступление ночи",
+        "uk": "ніч, настання ночі"
+      },
+      "id": "ULR-02015-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2499",
+      "label": "ll (I)",
+      "page": "493",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ll (I)",
+      "key": "2:|l-y-l(-y)|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ll-I",
+      "note": "'Nacht' = DULAT ll (I) 'night'",
+      "sense": "ULR-02015-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "65:5",
+      "label": "ll",
+      "page": "65",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 497, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "208:3",
+      "label": "l(y)l(h)",
+      "page": "208",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "LEL",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "NIGHT",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

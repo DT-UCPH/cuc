@@ -1,0 +1,59 @@
+{
+  "id": "ULR-01630",
+  "language": "ugaritic",
+  "lemma": "ỉnr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Hund",
+        "en": "dog",
+        "he": "כלב",
+        "ru": "пёс",
+        "uk": "пес"
+      },
+      "id": "ULR-01630-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "474",
+      "label": "ỉnr",
+      "page": "79–80",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-n/r-r/n|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "inr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "10:13",
+      "label": "inr",
+      "page": "10",
+      "source": "kwu"
+    }
+  ]
+}

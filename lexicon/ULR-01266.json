@@ -1,0 +1,83 @@
+{
+  "homonym": "I",
+  "id": "ULR-01266",
+  "language": "ugaritic",
+  "lemma": "dnt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Unzucht, Hurerei, Prostitution",
+        "en": "lechery, fornication, prostitution",
+        "he": "זימה, ניאוף, זנות",
+        "ru": "распутство, блуд, проституция",
+        "uk": "розпуста, блуд, проституція"
+      },
+      "id": "ULR-01266-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Minderwertigkeit, Niedrigkeit (alternative Deutung)",
+        "en": "baseness, inferiority (alternate interpretation)",
+        "he": "שפלות, נחיתות (פירוש חלופי)",
+        "ru": "низость, неполноценность (альтернативное толкование)",
+        "uk": "ницість, меншовартість (альтернативне тлумачення)"
+      },
+      "id": "ULR-01266-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1420",
+      "label": "dnt (I)",
+      "page": "274",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dnt (I)",
+      "key": "2:|z-n-y|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "dnt",
+      "note": "'Unzucht, Prostitution; Minderwertigkeit' = DULAT dnt (I) 'lechery, fornication'; its baseness etymology is also recorded by DULAT",
+      "sense": "ULR-01266-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "31:2",
+      "label": "dnt",
+      "page": "31",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 276, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "132:4",
+      "label": "d/zn(w)t",
+      "page": "132",
+      "source": "halayqa"
+    }
+  ]
+}

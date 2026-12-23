@@ -1,0 +1,59 @@
+{
+  "id": "ULR-02439",
+  "language": "ugaritic",
+  "lemma": "mṣbṭ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Griff",
+        "en": "handle",
+        "he": "ידית",
+        "ru": "рукоять",
+        "uk": "руків'я"
+      },
+      "id": "ULR-02439-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2879",
+      "label": "mṣbṭ",
+      "page": "577–578",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|ṣ́-b-ṭ|#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mṣbṭ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "79:12",
+      "label": "mṣbṭ*",
+      "page": "79",
+      "source": "kwu"
+    }
+  ]
+}

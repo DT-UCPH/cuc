@@ -1,0 +1,58 @@
+{
+  "id": "ULR-00306",
+  "language": "ugaritic",
+  "lemma": "/r-ṯ-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "erhalten, besitzen",
+        "en": "to receive, possess",
+        "he": "לקבל, להחזיק",
+        "ru": "получать, владеть",
+        "uk": "отримувати, володіти"
+      },
+      "id": "ULR-00306-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3709",
+      "label": "/r-ṯ-y/",
+      "page": "738",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /r-ṯ-y/",
+      "key": "2:|r-S-y|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "rṯy",
+      "note": "the LUPT root rṯy is the root /r-ṯ-y/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "108:9",
+      "label": "√rṯy",
+      "page": "108",
+      "source": "kwu"
+    }
+  ]
+}

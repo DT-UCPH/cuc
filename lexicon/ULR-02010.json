@@ -1,0 +1,73 @@
+{
+  "homonym": "I",
+  "id": "ULR-02010",
+  "language": "ugaritic",
+  "lemma": "lỉm",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Volk, Sippe",
+        "en": "people, clan",
+        "he": "עם, שבט",
+        "ru": "народ, род",
+        "uk": "народ, рід"
+      },
+      "id": "ULR-02010-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2455",
+      "label": "lỉm (I)",
+      "page": "483–484",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "2:|l-ʔ-m| (1)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "lỉm",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "lim",
+      "note": "'Volk' = DULAT lỉm (I) 'people, clan'",
+      "sense": "ULR-02010-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "63:4",
+      "label": "lim",
+      "page": "63",
+      "source": "kwu"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "LIM",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

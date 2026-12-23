@@ -1,0 +1,55 @@
+{
+  "id": "ULR-00572",
+  "language": "ugaritic",
+  "lemma": "/ṯ-d-ṯ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "zum sechsten Mal tun oder wiederholen",
+        "en": "to do for the sixth time, repeat a sixth time",
+        "he": "לעשות בפעם השישית, לחזור בפעם השישית",
+        "ru": "делать в шестой раз, повторять в шестой раз",
+        "uk": "робити вшосте, повторювати вшосте"
+      },
+      "id": "ULR-00572-1",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4485",
+      "label": "/ṯ-d-ṯ/",
+      "page": "887",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ṯ-d-ṯ/",
+      "key": "2:|s1-d-θ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ṯdṯ-I",
+      "note": "the D-stem 'do for the sixth time' belongs to /ṯ-d-ṯ/, not the ordinal numeral",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "132:8",
+      "label": "√ṯdṯ",
+      "page": "132",
+      "source": "kwu"
+    }
+  ]
+}

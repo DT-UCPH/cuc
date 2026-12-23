@@ -1,0 +1,59 @@
+{
+  "id": "ULR-03072",
+  "language": "ugaritic",
+  "lemma": "sbbyn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schwarzkümmel",
+        "en": "black cumin",
+        "he": "קצח",
+        "ru": "чернушка",
+        "uk": "чорнушка"
+      },
+      "id": "ULR-03072-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3719",
+      "label": "sbbyn",
+      "page": "741",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|S-b-b-y-n|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "sbbyn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "109:5",
+      "label": "sbbyn",
+      "page": "109",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "ULR-00594",
+  "language": "ugaritic",
+  "lemma": "/ẓ-ḥ-q/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, LUPT, GlOS",
+      "gloss": {
+        "de": "lachen",
+        "en": "to laugh",
+        "he": "לצחוק",
+        "ru": "смеяться",
+        "uk": "сміятися"
+      },
+      "id": "ULR-00594-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4977",
+      "label": "/ẓ-ḥ-q/",
+      "page": "986",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ẓ-ḥ-q/",
+      "key": "2:|ṣ́-ħ-ḳ|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ẓḥq",
+      "note": "the LUPT root ẓḥq is the root /ẓ-ḥ-q/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "144:11",
+      "label": "√ẓḥq",
+      "page": "144",
+      "source": "kwu"
+    }
+  ]
+}

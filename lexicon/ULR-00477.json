@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00477",
+  "language": "ugaritic",
+  "lemma": "/ʕ-p/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "fliegen",
+        "en": "to fly",
+        "he": "לעוף",
+        "ru": "летать",
+        "uk": "літати"
+      },
+      "id": "ULR-00477-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "985",
+      "label": "/ʕ-p/",
+      "page": "170",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʕ-p/",
+      "key": "1:|ʕ-w-p|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁwp",
+      "note": "the same verb as /ʕ-p/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "21:10",
+      "label": "√ʿwp",
+      "page": "21",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 173, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "96:5",
+      "label": "(w)p",
+      "page": "96",
+      "source": "halayqa"
+    }
+  ]
+}

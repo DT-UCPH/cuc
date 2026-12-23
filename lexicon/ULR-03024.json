@@ -1,0 +1,44 @@
+{
+  "id": "ULR-03024",
+  "language": "ugaritic",
+  "lemma": "rtn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT",
+      "gloss": {
+        "de": "ungeklärtes Wort",
+        "en": "unexplained word",
+        "he": "מילה לא מבוארת",
+        "ru": "неясное слово",
+        "uk": "незрозуміле слово"
+      },
+      "id": "ULR-03024-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3702",
+      "label": "rtn",
+      "page": "737",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "537b-97",
+      "label": "rtn",
+      "page": "537",
+      "source": "richter"
+    }
+  ]
+}

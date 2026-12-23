@@ -1,0 +1,80 @@
+{
+  "homonym": "I",
+  "id": "ULR-04137",
+  "language": "ugaritic",
+  "lemma": "ʕlm",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Ewigkeit, Dauer",
+        "en": "eternity, perpetuity",
+        "he": "נצח, עולם",
+        "ru": "вечность",
+        "uk": "вічність"
+      },
+      "id": "ULR-04137-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "918",
+      "label": "ʕlm (I)",
+      "page": "155",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕlm (I)",
+      "key": "1:|ʕ-l-m| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ʿlm-II",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁlm-I",
+      "note": "'ferne Zeit, Ewigkeit' = DULAT ʕlm (I)",
+      "sense": "ULR-04137-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT; same gloss",
+      "key": "17:8",
+      "label": "ʿlm₁",
+      "page": "17",
+      "source": "kwu"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "EL-OLAM",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "ETERNITY",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

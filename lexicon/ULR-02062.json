@@ -1,0 +1,55 @@
+{
+  "id": "ULR-02062",
+  "language": "ugaritic",
+  "lemma": "lẓt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Spott",
+        "en": "scorn",
+        "he": "לצון",
+        "ru": "презрение",
+        "uk": "зневага"
+      },
+      "id": "ULR-02062-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2545",
+      "label": "lẓt",
+      "page": "503–504",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states lẓt",
+      "key": "2:|l-y-θ̣|#2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 508, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "208:5",
+      "label": "l(y)ẓ/ṣ(t)",
+      "page": "208",
+      "source": "halayqa"
+    }
+  ],
+  "variants": [
+    "ULR-04989"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "ULR-01444",
+  "language": "ugaritic",
+  "lemma": "hd(d)",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Hadad, Wettergott und alternativer Name Baals",
+        "en": "Hadad, storm god and alternative name of Baal",
+        "he": "הדד, אל הסערה ושם חלופי לבעל",
+        "ru": "Хадад, бог грозы и другое имя Баала",
+        "uk": "Хадад, бог грози й інше ім'я Баала"
+      },
+      "id": "ULR-01444-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1735",
+      "label": "hd(d)",
+      "page": "329",
+      "source": "dulat"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "1:|h-d-d|#3",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "40:5",
+      "label": "hd",
+      "page": "40",
+      "source": "kwu"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "HADAD",
+      "note": "The article is about this name.",
+      "source": "ddd"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 2.00",
+      "key": "hd",
+      "source": "lupt"
+    }
+  ]
+}

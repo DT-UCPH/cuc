@@ -1,0 +1,63 @@
+{
+  "id": "ULR-00350",
+  "language": "ugaritic",
+  "lemma": "/y-š-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "schlafen",
+        "en": "to sleep",
+        "he": "לישון",
+        "ru": "спать",
+        "uk": "спати"
+      },
+      "id": "ULR-00350-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4905",
+      "label": "/y-š-n/",
+      "page": "973",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y-š-n/",
+      "key": "2:|w-s1-n|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√yšn",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "142:11",
+      "label": "√yšn",
+      "page": "142",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "yšn",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

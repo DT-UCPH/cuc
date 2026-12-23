@@ -1,0 +1,43 @@
+{
+  "id": "ULR-03319",
+  "language": "ugaritic",
+  "lemma": "trq",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kessel, Schale",
+        "en": "kettle, bowl",
+        "he": "קדרה",
+        "ru": "котёл, чаша",
+        "uk": "казан, чаша"
+      },
+      "id": "ULR-03319-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4372",
+      "label": "trq",
+      "page": "867",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states trq",
+      "key": "2:|r-ḳ-ḳ| (1)#12",
+      "source": "glos"
+    }
+  ]
+}

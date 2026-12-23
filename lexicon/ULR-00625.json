@@ -1,0 +1,42 @@
+{
+  "id": "ULR-00625",
+  "language": "ugaritic",
+  "lemma": "ảbdy",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Untergang, Verderben",
+        "en": "ruin, destruction",
+        "he": "חורבן, אבדון",
+        "ru": "гибель, разорение",
+        "uk": "загибель, руїна"
+      },
+      "id": "ULR-00625-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "20",
+      "label": "ảbdy",
+      "page": "8",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "1:|ʔ-b-D| (1)#3",
+      "note": "'ruin' = DULAT ảbdy 'ruin, destruction' p.8. GlOS's lemma reads `ảdy` while its own evidence line reads `abdy` — the same dropped `b` as row #2",
+      "sense": "ULR-00625-1",
+      "source": "glos"
+    }
+  ]
+}

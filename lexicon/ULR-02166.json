@@ -1,0 +1,64 @@
+{
+  "homonym": "II",
+  "id": "ULR-02166",
+  "language": "ugaritic",
+  "lemma": "mlk",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Königtum, Königsherrschaft",
+        "en": "kingdom, kingship",
+        "he": "מלכות, מלוכה",
+        "ru": "царство, царская власть",
+        "uk": "царство, царська влада"
+      },
+      "id": "ULR-02166-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2728",
+      "label": "mlk (II)",
+      "page": "548",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mlk (II)",
+      "key": "2:|m-l-k|#13",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mlk-III",
+      "note": "SHIFT: 'Königtum, Königsherrschaft' = DULAT mlk (II) 'kingdom, kingship', not mlk (III) which is a TN",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "73:11",
+      "label": "mlk₂",
+      "page": "73",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 555, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "217:1",
+      "label": "mlk",
+      "page": "217",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "homonym": "II",
+  "id": "ULR-04722",
+  "language": "ugaritic",
+  "lemma": "ṣġrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Säuglingsalter, zartes Alter, Kindheit",
+        "en": "babyhood, tender years, infancy",
+        "he": "ינקות, גיל רך",
+        "ru": "младенчество, ранние годы, детство",
+        "uk": "немовляцтво, ранні роки, дитинство"
+      },
+      "id": "ULR-04722-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3880",
+      "label": "ṣġrt (II)",
+      "page": "770",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṣġrt (II)",
+      "key": "2:|ṣ-γ-r|#10",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ṣġrt",
+      "note": "'Kindheit' = DULAT ṣġrt (II) 'babyhood, infancy', not ṣġrt (I) 'youngest, girl'",
+      "sense": "ULR-04722-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "113:5",
+      "label": "ṣġrt",
+      "page": "113",
+      "source": "kwu"
+    }
+  ]
+}

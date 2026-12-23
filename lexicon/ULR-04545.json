@@ -1,0 +1,41 @@
+{
+  "id": "ULR-04545",
+  "language": "ugaritic",
+  "lemma": "ḫnnġ",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT",
+      "gloss": {
+        "de": "eine Göttergruppe",
+        "en": "a group of deities",
+        "he": "קבוצת אלים",
+        "ru": "группа божеств",
+        "uk": "група божеств"
+      },
+      "id": "ULR-04545-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2068",
+      "label": "ḫnnġ",
+      "page": "393",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "525b-863",
+      "label": "ḫnnġ",
+      "page": "525",
+      "source": "richter"
+    }
+  ]
+}

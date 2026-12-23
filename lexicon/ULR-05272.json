@@ -1,0 +1,58 @@
+{
+  "id": "ULR-05272",
+  "language": "ugaritic",
+  "lemma": "rḫ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT",
+      "gloss": {
+        "de": "Geist, Gesinnung",
+        "en": "spirit, mind",
+        "he": "רוח",
+        "ru": "дух, настрой",
+        "uk": "дух, настрій"
+      },
+      "id": "ULR-05272-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "rḫ",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "rḫnat",
+      "note": "LUPT reads rḫnat as rḫ followed by nat",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "106:13",
+      "label": "rḫ",
+      "page": "106",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "106:14",
+      "label": "rḫnat",
+      "page": "106",
+      "source": "kwu"
+    }
+  ]
+}

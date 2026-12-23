@@ -1,0 +1,40 @@
+{
+  "id": "ULR-05492",
+  "language": "ugaritic",
+  "lemma": "ḫws",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "EUPT (LUPT ḫws): verb 1; gloss: KWU, LUPT",
+      "gloss": {
+        "de": "erregen",
+        "en": "to arouse",
+        "he": "לעורר",
+        "ru": "возбуждать",
+        "uk": "збуджувати"
+      },
+      "id": "ULR-05492-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫws",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "54:10",
+      "label": "√ḫws",
+      "page": "54",
+      "source": "kwu"
+    }
+  ]
+}

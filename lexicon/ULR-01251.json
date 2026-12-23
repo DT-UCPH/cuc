@@ -1,0 +1,40 @@
+{
+  "id": "ULR-01251",
+  "language": "ugaritic",
+  "lemma": "dmqt",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "die Gute (eine der Kotharat)",
+        "en": "the Good One (one of the Kotharat)",
+        "he": "הטובה (מן הכושרות)",
+        "ru": "Добрая (одна из Кошарот)",
+        "uk": "Добра (одна з Кошарот)"
+      },
+      "id": "ULR-01251-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1405",
+      "label": "dmqt",
+      "page": "271",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dmqt",
+      "key": "1:|d-m-ḳ|#3",
+      "source": "glos"
+    }
+  ]
+}

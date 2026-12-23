@@ -1,0 +1,77 @@
+{
+  "homonym": "I",
+  "id": "ULR-02124",
+  "language": "ugaritic",
+  "lemma": "mhr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Krieger, Soldat",
+        "en": "warrior, soldier, combatant",
+        "he": "לוחם, חייל",
+        "ru": "воин, солдат",
+        "uk": "воїн, солдат"
+      },
+      "id": "ULR-02124-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2658",
+      "label": "mhr (I)",
+      "page": "529–530",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mhr (I)",
+      "key": "2:|m-h-r| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mhr-I",
+      "note": "'(Elite-)Kämpfer, Krieger, Soldat' = DULAT mhr (I) 'warrior'",
+      "sense": "ULR-02124-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT; same gloss",
+      "key": "70:11",
+      "label": "mhr₁",
+      "page": "70",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 536, the page of the DULAT article; 8 KTU lines in common with DULAT; same gloss",
+      "key": "212:4",
+      "label": "mhr",
+      "page": "212",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0657",
+      "label": "pamaḫâ",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "368",
+      "source": "eda"
+    }
+  ]
+}

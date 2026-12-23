@@ -1,0 +1,57 @@
+{
+  "id": "ULR-02387",
+  "language": "ugaritic",
+  "lemma": "mʕd",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Versammlung",
+        "en": "assembly",
+        "he": "מועד",
+        "ru": "собрание",
+        "uk": "збори"
+      },
+      "id": "ULR-02387-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2575",
+      "label": "mʕd",
+      "page": "514",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|w-ʕ-d|#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mʿd",
+      "source": "huehnergard"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "COUNCIL",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

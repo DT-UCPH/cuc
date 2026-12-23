@@ -1,0 +1,76 @@
+{
+  "id": "ULR-00275",
+  "language": "ugaritic",
+  "lemma": "/q-r-ṣ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "abkneifen",
+        "en": "to nip, pinch off",
+        "he": "לקרוץ",
+        "ru": "отщипывать",
+        "uk": "відщипувати"
+      },
+      "id": "ULR-00275-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3535",
+      "label": "/q-r-ṣ/",
+      "page": "701",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-r-ṣ/",
+      "key": "1:|ḳ-r-ṣ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "qrṣ",
+      "note": "the same verb as /q-r-ṣ/; KWU 101:4 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "101:4",
+      "label": "√qrṣ",
+      "page": "101",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same gloss",
+      "key": "271:3",
+      "label": "qrṣ",
+      "page": "271",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "175:4",
+      "label": "qrṣ",
+      "note": "The article is about a word of this root in syllabic spelling.",
+      "page": "175",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

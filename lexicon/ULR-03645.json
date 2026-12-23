@@ -1,0 +1,52 @@
+{
+  "id": "ULR-03645",
+  "language": "ugaritic",
+  "lemma": "yrk",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Flanke, Schenkel",
+        "en": "flank, thigh",
+        "he": "ירך",
+        "ru": "бок, бедро",
+        "uk": "бік, стегно"
+      },
+      "id": "ULR-03645-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4864",
+      "label": "yrk",
+      "page": "965",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|w-r-k|#2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 980, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "367:1",
+      "label": "yrk",
+      "page": "367",
+      "source": "halayqa"
+    }
+  ]
+}

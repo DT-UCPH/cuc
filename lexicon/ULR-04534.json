@@ -1,0 +1,68 @@
+{
+  "id": "ULR-04534",
+  "language": "ugaritic",
+  "lemma": "ḫmr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "(gärender) Wein",
+        "en": "wine (fermenting)",
+        "he": "חמר, יין",
+        "ru": "вино (бродящее)",
+        "uk": "вино (бродильне)"
+      },
+      "id": "ULR-04534-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2053",
+      "label": "ḫmr",
+      "page": "390",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|x-m-r| (1)#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫmr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "51:5",
+      "label": "ḫmr",
+      "page": "51",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 395, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "171:2",
+      "label": "(ḫ/ḥmr",
+      "page": "171",
+      "source": "halayqa"
+    }
+  ]
+}

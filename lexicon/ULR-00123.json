@@ -1,0 +1,58 @@
+{
+  "id": "ULR-00123",
+  "language": "ugaritic",
+  "lemma": "/k-h-p/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "ermatten",
+        "en": "to droop, be exhausted",
+        "he": "לכהות, לדעוך",
+        "ru": "поникнуть, изнемогать",
+        "uk": "никнути, знемагати"
+      },
+      "id": "ULR-00123-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2237",
+      "label": "/k-h-p/",
+      "page": "429",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /k-h-p/",
+      "key": "1:|k-h-p|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "khp",
+      "note": "the LUPT root khp is the root /k-h-p/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "56:9",
+      "label": "√khp",
+      "page": "56",
+      "source": "kwu"
+    }
+  ]
+}

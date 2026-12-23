@@ -1,0 +1,58 @@
+{
+  "homonym": "I",
+  "id": "ULR-04294",
+  "language": "ugaritic",
+  "lemma": "ʕṯtrt",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "ʕAṯtartu (Astarte), Göttin der Liebe und des Krieges",
+        "en": "ʕAṯtartu (Astarte), goddess of love and war",
+        "he": "עשתרת, אלת האהבה והמלחמה",
+        "ru": "Астарта, богиня любви и войны",
+        "uk": "Астарта, богиня кохання і війни"
+      },
+      "id": "ULR-04294-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1092",
+      "label": "ʕṯtrt (I)",
+      "page": "191–192",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ʿṯtrt",
+      "note": "glossary prints 'DN, the goddess Ashtart', so ʕṯtrt (I), which DULAT marks DN — not (II), which it marks TN",
+      "sense": "ULR-04294-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁṯtrt",
+      "note": "'ˁAṯtartu (Göttin)' = the goddess",
+      "sense": "ULR-04294-1",
+      "source": "lupt"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "ASTARTE",
+      "note": "The article is about this name.",
+      "source": "ddd"
+    }
+  ]
+}

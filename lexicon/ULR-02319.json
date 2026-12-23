@@ -1,0 +1,68 @@
+{
+  "homonym": "II",
+  "id": "ULR-02319",
+  "language": "ugaritic",
+  "lemma": "mtn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Geschenk",
+        "en": "gift",
+        "he": "מתנה",
+        "ru": "дар, подарок",
+        "uk": "дар, подарунок"
+      },
+      "id": "ULR-02319-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2950",
+      "label": "mtn (II)",
+      "page": "592",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "2:|n/w/y-D-n|#12",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mtn-II",
+      "note": "'Geschenk' = DULAT mtn (II) 'gift'",
+      "sense": "ULR-02319-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "82:3",
+      "label": "mtn₂",
+      "page": "82",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 600, the page of the DULAT article; same gloss",
+      "key": "373:1",
+      "label": "mtn(t)",
+      "page": "373",
+      "source": "halayqa"
+    }
+  ]
+}

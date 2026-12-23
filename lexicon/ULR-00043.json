@@ -1,0 +1,42 @@
+{
+  "id": "ULR-00043",
+  "language": "ugaritic",
+  "lemma": "-nn",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to -n (I): ULR-00038; gloss: DULAT",
+      "gloss": {
+        "de": "Energikus -nn",
+        "en": "energic -nn",
+        "he": "נון אנרגיקוס",
+        "ru": "энергическое -nn",
+        "uk": "енергійне -nn"
+      },
+      "id": "ULR-00043-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3124",
+      "label": "-nn",
+      "page": "624",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "88:14",
+      "label": "-nn",
+      "page": "88",
+      "source": "kwu"
+    }
+  ]
+}

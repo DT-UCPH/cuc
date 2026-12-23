@@ -1,0 +1,57 @@
+{
+  "homonym": "I",
+  "id": "ULR-05360",
+  "language": "ugaritic",
+  "lemma": "ġwr",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "EUPT (LUPT ġwr-I): verb 1; gloss: KWU, Halayqa, LUPT",
+      "gloss": {
+        "de": "niedersinken",
+        "en": "to sink",
+        "he": "לשקוע",
+        "ru": "опускаться",
+        "uk": "опускатися"
+      },
+      "id": "ULR-05360-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ġwr-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ġwr-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "39:5",
+      "label": "√ġwr₁",
+      "page": "39",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "39:6",
+      "label": "√ġwr₂",
+      "page": "39",
+      "source": "kwu"
+    }
+  ]
+}

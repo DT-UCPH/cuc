@@ -1,0 +1,47 @@
+{
+  "id": "ULR-01504",
+  "language": "ugaritic",
+  "lemma": "hzpḫ",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT refers to hzpy (II): ULR-01503; gloss: DULAT",
+      "gloss": {
+        "de": "Gentilname",
+        "en": "gentilic (name of a people or clan)",
+        "he": "שם עם",
+        "ru": "этноним",
+        "uk": "етнонім"
+      },
+      "id": "ULR-01504-1",
+      "pos": "ethnonym",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1805",
+      "label": "hzpḫ",
+      "page": "346",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "523a-748",
+      "label": "hzpḫ",
+      "page": "523",
+      "source": "richter"
+    }
+  ],
+  "variants": [
+    "ULR-01503"
+  ]
+}

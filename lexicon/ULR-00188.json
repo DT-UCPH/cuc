@@ -1,0 +1,58 @@
+{
+  "id": "ULR-00188",
+  "language": "ugaritic",
+  "lemma": "/m-ṯ-k/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "fassen, nehmen",
+        "en": "to take, hold",
+        "he": "לאחוז, לקחת",
+        "ru": "брать, держать",
+        "uk": "брати, тримати"
+      },
+      "id": "ULR-00188-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2976",
+      "label": "/m-ṯ-k/",
+      "page": "596–597",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-ṯ-k/",
+      "key": "2:|m-s1-k| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "mṯk",
+      "note": "the same verb as /m-ṯ-k/; KWU 83:5 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "83:5",
+      "label": "√mṯk",
+      "page": "83",
+      "source": "kwu"
+    }
+  ]
+}

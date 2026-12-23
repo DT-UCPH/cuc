@@ -1,0 +1,60 @@
+{
+  "id": "ULR-00092",
+  "language": "ugaritic",
+  "lemma": "/d-r-q/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, LUPT",
+      "gloss": {
+        "de": "schreiten",
+        "en": "to stride",
+        "he": "לצעוד",
+        "ru": "шагать",
+        "uk": "крокувати"
+      },
+      "id": "ULR-00092-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1444",
+      "label": "/d-r-q/",
+      "page": "279",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "drq",
+      "note": "the LUPT root drq is the root /d-r-q/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "31:14",
+      "label": "√drq",
+      "page": "31",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "cites DUL 282, the page of the DULAT article",
+      "key": "125:3",
+      "label": "drq/k",
+      "page": "125",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "homonym": "I",
+  "id": "ULR-03984",
+  "language": "ugaritic",
+  "lemma": "šr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Lied, Gesang",
+        "en": "song",
+        "he": "שיר",
+        "ru": "песня",
+        "uk": "пісня"
+      },
+      "id": "ULR-03984-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4139",
+      "label": "šr (I)",
+      "page": "828",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šr (I)",
+      "key": "2:|s1-y-r| (1)#5",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šr",
+      "note": "'song' (confirming the auto-link)",
+      "sense": "ULR-03984-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šr-I",
+      "note": "'Gesang, Lied' = song",
+      "sense": "ULR-03984-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "181:1",
+      "label": "šyr",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "181",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

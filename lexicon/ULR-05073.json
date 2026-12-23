@@ -1,0 +1,40 @@
+{
+  "id": "ULR-05073",
+  "language": "ugaritic",
+  "lemma": "inn",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT",
+      "gloss": {
+        "de": "es gibt nicht",
+        "en": "there is not",
+        "he": "אין",
+        "ru": "нет, не существует",
+        "uk": "немає, не існує"
+      },
+      "id": "ULR-05073-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "inn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "10:12",
+      "label": "inn",
+      "page": "10",
+      "source": "kwu"
+    }
+  ]
+}

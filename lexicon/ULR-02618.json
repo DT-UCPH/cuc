@@ -1,0 +1,76 @@
+{
+  "homonym": "II",
+  "id": "ULR-02618",
+  "language": "ugaritic",
+  "lemma": "nʕm",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Anmut, Lieblichkeit, Schönheit",
+        "en": "grace, elegance, comeliness",
+        "he": "חן, נועם, יופי",
+        "ru": "прелесть, изящество",
+        "uk": "звабність, витонченість"
+      },
+      "id": "ULR-02618-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3019",
+      "label": "nʕm (II)",
+      "page": "605–606",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nʕm (II)",
+      "key": "2:|n-ʕ-m|#9",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "nʿm-I",
+      "note": "'goodness, beauty, charm' = the NOUN, DULAT nʕm (II), not the adjective",
+      "sense": "ULR-02618-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "nˁm-II",
+      "note": "'Lieblichkeit, Liebreiz, Schönheit' = DULAT nʕm (II) n.",
+      "sense": "ULR-02618-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "85:3",
+      "label": "nʿm₂",
+      "page": "85",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "6 KTU lines in common with DULAT; same gloss",
+      "key": "229:1",
+      "label": "nʿm",
+      "page": "229",
+      "source": "halayqa"
+    }
+  ]
+}

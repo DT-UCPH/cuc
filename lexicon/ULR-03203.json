@@ -1,0 +1,61 @@
+{
+  "id": "ULR-03203",
+  "language": "ugaritic",
+  "lemma": "tdmm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schandtat",
+        "en": "degrading treatment",
+        "he": "זימה",
+        "ru": "позорное обращение",
+        "uk": "ганебне поводження"
+      },
+      "id": "ULR-03203-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4234",
+      "label": "tdmm",
+      "page": "847",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "tdmm",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "the only lexeme spelled so",
+      "key": "126:11",
+      "label": "tdmm",
+      "page": "126",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 860, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "124:1",
+      "label": "tdmm / zmmh",
+      "page": "124",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "ULR-00537",
+  "language": "ugaritic",
+  "lemma": "/ḫ-r-ṭ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "rupfen",
+        "en": "to pluck, pull out",
+        "he": "לתלוש",
+        "ru": "выщипывать, выдёргивать",
+        "uk": "вищипувати, висмикувати"
+      },
+      "id": "ULR-00537-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2124",
+      "label": "/ḫ-r-ṭ/",
+      "page": "404",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḫ-r-ṭ/",
+      "key": "1:|x-r-ṭ|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫrṭ",
+      "note": "the same verb as /ḫ-r-ṭ/; KWU 53:4 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "53:4",
+      "label": "√ḫrṭ",
+      "page": "53",
+      "source": "kwu"
+    }
+  ]
+}

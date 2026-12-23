@@ -1,0 +1,45 @@
+{
+  "id": "ULR-00012",
+  "language": "ugaritic",
+  "lemma": "*/r-q-q/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "the lemma is a verbal root; gloss: DULAT",
+      "gloss": {
+        "de": "dünn sein",
+        "en": "to be thin, fine",
+        "he": "להיות דק",
+        "ru": "быть тонким",
+        "uk": "бути тонким"
+      },
+      "id": "ULR-00012-1",
+      "pos": "root",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3688",
+      "label": "*/r-q-q/",
+      "page": "735",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|r-ḳ-ḳ| (1)#1",
+      "note": "the same verb as */r-q-q/, with the root written differently",
+      "source": "glos"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "ULR-03309",
+  "language": "ugaritic",
+  "lemma": "trbṣ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Hof, Stall",
+        "en": "yard, stable",
+        "he": "חצר, דיר",
+        "ru": "двор, хлев",
+        "uk": "двір, хлів"
+      },
+      "id": "ULR-03309-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4351",
+      "label": "trbṣ",
+      "page": "864",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states trbṣ",
+      "key": "2:|r-b-ṣ́|#7",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "trbṣ",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "trbṣ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "128:17",
+      "label": "trbṣ",
+      "page": "128",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "176:2",
+      "label": "rbṣ",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "176",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "homonym": "I",
+  "id": "ULR-02318",
+  "language": "ugaritic",
+  "lemma": "mtn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Hüften, Lenden; Rückensehnen",
+        "en": "loins, hips; tendons of the lower back",
+        "he": "מותניים, חלציים; גידי הגב",
+        "ru": "бёдра, поясница; сухожилия",
+        "uk": "стегна, поперек; сухожилля"
+      },
+      "id": "ULR-02318-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2949",
+      "label": "mtn (I)",
+      "page": "592",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mtn (I)",
+      "key": "2:|m-t-n| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mtn-I",
+      "note": "'Hüfte, Lende, Sehnen' = DULAT mtn (I) 'tendon, loin'",
+      "sense": "ULR-02318-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "82:2",
+      "label": "mtn*₁",
+      "page": "82",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 600, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "224:5",
+      "label": "mtn",
+      "page": "224",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "ULR-04202",
+  "language": "ugaritic",
+  "lemma": "ʕpʕp",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Augenlid",
+        "en": "eyelid",
+        "he": "עפעף",
+        "ru": "веко",
+        "uk": "повіка"
+      },
+      "id": "ULR-04202-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "987",
+      "label": "ʕpʕp",
+      "page": "170",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-w-p|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁpˁp",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "18:13",
+      "label": "ʿpʿp-",
+      "page": "18",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0689",
+      "label": "pappu",
+      "note": "The article mentions this word; its relation to the Akkadian word is doubtful.",
+      "page": "383",
+      "source": "eda"
+    }
+  ]
+}

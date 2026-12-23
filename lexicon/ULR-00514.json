@@ -1,0 +1,72 @@
+{
+  "id": "ULR-00514",
+  "language": "ugaritic",
+  "lemma": "/ḥ-r-ṯ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "pflügen",
+        "en": "to plough",
+        "he": "לחרוש",
+        "ru": "пахать",
+        "uk": "орати"
+      },
+      "id": "ULR-00514-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1909",
+      "label": "/ḥ-r-ṯ/",
+      "page": "367",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-r-ṯ/",
+      "key": "1:|ħ-r-θ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ḥrṯ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "47:5",
+      "label": "√ḥrṯ",
+      "page": "47",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 371, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "163:1",
+      "label": "ḥrṯ/š",
+      "page": "163",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥrṯ-I",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "homonym": "I",
+  "id": "ULR-03403",
+  "language": "ugaritic",
+  "lemma": "ủdn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Ohr",
+        "en": "ear",
+        "he": "אוזן",
+        "ru": "ухо",
+        "uk": "вухо"
+      },
+      "id": "ULR-03403-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "110",
+      "label": "ủdn (I)",
+      "page": "20",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ủdn (I)",
+      "key": "1:|ʔ-ð-n|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ủdn",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "udn-I",
+      "note": "'Ohr' = DULAT ủdn (I) 'ear'",
+      "sense": "ULR-03403-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 20, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "37:3",
+      "label": "(u)d/zn",
+      "page": "37",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "ULR-02101",
+  "language": "ugaritic",
+  "lemma": "mdrʕ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Saatland",
+        "en": "sown land",
+        "he": "שדה זרוע",
+        "ru": "засеянное поле",
+        "uk": "засіяне поле"
+      },
+      "id": "ULR-02101-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2623",
+      "label": "mdrʕ",
+      "page": "522",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ð-r-ʕ| (2)#11",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mdrˁ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "69:15",
+      "label": "mdrʿ",
+      "page": "69",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 528, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "378:1",
+      "label": "md/zrʿ",
+      "page": "378",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "119:4",
+      "label": "drʕ",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "119",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

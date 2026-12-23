@@ -1,0 +1,74 @@
+{
+  "homonym": "I",
+  "id": "ULR-02311",
+  "language": "ugaritic",
+  "lemma": "mt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Toter; Sterblicher",
+        "en": "dead person; mortal",
+        "he": "מת; בן תמותה",
+        "ru": "мертвец; смертный",
+        "uk": "мрець; смертний"
+      },
+      "id": "ULR-02311-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2939",
+      "label": "mt (I)",
+      "page": "589",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mt (I)",
+      "key": "2:|m-w-t|#5",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "mt-II",
+      "note": "tot, Toter = dead person/deceased.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "81:11",
+      "label": "mt₂",
+      "page": "81",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 596, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "226:2",
+      "label": "mt",
+      "page": "226",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "DEAD",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

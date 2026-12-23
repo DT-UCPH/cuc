@@ -1,0 +1,86 @@
+{
+  "id": "ULR-02705",
+  "language": "ugaritic",
+  "lemma": "plk",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Spindel",
+        "en": "spindle",
+        "he": "פלך",
+        "ru": "веретено",
+        "uk": "веретено"
+      },
+      "id": "ULR-02705-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3310",
+      "label": "plk",
+      "page": "661",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|p-l-G-G|#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "plk",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "95:5",
+      "label": "plk",
+      "page": "95",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same gloss",
+      "key": "255:2",
+      "label": "plk",
+      "page": "255",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "168:2",
+      "label": "plk1",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "168",
+      "source": "huehnergard-syllabic"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0434",
+      "label": "pilaKKu",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "252",
+      "source": "eda"
+    }
+  ]
+}

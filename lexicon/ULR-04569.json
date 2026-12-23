@@ -1,0 +1,48 @@
+{
+  "homonym": "II",
+  "id": "ULR-04569",
+  "language": "ugaritic",
+  "lemma": "ḫr",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Hurri, das Land der Hurriter",
+        "en": "Hurri, the land of the Hurrians",
+        "he": "חורי, ארץ החורים",
+        "ru": "Хурри, страна хурритов",
+        "uk": "Хуррі, країна хурритів"
+      },
+      "id": "ULR-04569-1",
+      "pos": "toponym"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2094",
+      "label": "ḫr (II)",
+      "page": "398",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḫr-III",
+      "note": "'Hurri, (Land der) Hurriter' = DULAT ḫr (II), which is marked PROP and carries no gloss",
+      "sense": "ULR-04569-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "526b-211",
+      "label": "ḫr II",
+      "page": "526",
+      "source": "richter"
+    }
+  ]
+}

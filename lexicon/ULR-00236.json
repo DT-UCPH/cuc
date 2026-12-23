@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00236",
+  "language": "ugaritic",
+  "lemma": "/n-ṭ-ṭ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "zittern",
+        "en": "to shake",
+        "he": "לרעוד",
+        "ru": "трястись",
+        "uk": "трястися"
+      },
+      "id": "ULR-00236-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3216",
+      "label": "/n-ṭ-ṭ/",
+      "page": "643",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|n-ṭ-ṭ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√nṭṭ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nṭṭ",
+      "note": "the same verb as /n-ṭ-ṭ/; KWU 92:4 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "92:4",
+      "label": "√nṭṭ",
+      "page": "92",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 653, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "245:3",
+      "label": "nṭṭ",
+      "page": "245",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00101",
+  "language": "ugaritic",
+  "lemma": "/g-l-ṯ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "springen, wallen",
+        "en": "to jump, seethe",
+        "he": "לקפץ, לרתוח",
+        "ru": "прыгать, кипеть",
+        "uk": "стрибати, кипіти"
+      },
+      "id": "ULR-00101-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1556",
+      "label": "/g-l-ṯ/",
+      "page": "295–296",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|g-l-s1|#2",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 299, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "136:5",
+      "label": "glṯ/š",
+      "page": "136",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "glṯ-I",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

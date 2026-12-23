@@ -1,0 +1,56 @@
+{
+  "homonym": "I",
+  "id": "ULR-05962",
+  "language": "ugaritic",
+  "lemma": "ġlm",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "dunkel sein",
+        "en": "to be dark",
+        "he": "להיות חשוך",
+        "ru": "быть тёмным",
+        "uk": "бути темним"
+      },
+      "id": "ULR-05962-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ġlm-I",
+      "note": "Huehnergard's first ġlm homonym is the root 'be dark', not the noun selected by spelling alone",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "ġlm-I",
+      "note": "the verbal 'dunkel sein' is a distinct root absent from DULAT, not the noun ġlm 'boy'",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "37:11",
+      "label": "√ġlm",
+      "page": "37",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "164:4",
+      "label": "ġlm",
+      "note": "The article is about a word of this root in syllabic spelling.",
+      "page": "164",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

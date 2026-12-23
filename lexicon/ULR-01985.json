@@ -1,0 +1,71 @@
+{
+  "homonym": "III",
+  "id": "ULR-01985",
+  "language": "ugaritic",
+  "lemma": "l",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "wahrlich, gewiss",
+        "en": "truly, certainly (asseverative)",
+        "he": "אכן, בוודאי",
+        "ru": "истинно, воистину",
+        "uk": "справді, воістину"
+      },
+      "id": "ULR-01985-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2451",
+      "label": "l (III)",
+      "page": "481",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states l (III)",
+      "key": "2:|l| (3)#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "l-II",
+      "note": "'/la-/ asseverative/topicalizing particle' = DULAT l (III)",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "l-IV",
+      "note": "SWAP: 'fürwahr, gewiss' = DULAT l (III) 'certainly', not l (IV)",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "62:8",
+      "label": "l₄",
+      "page": "62",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 484, the page of the DULAT article; 9 KTU lines in common with DULAT; same gloss",
+      "key": "198:2",
+      "label": "l",
+      "page": "198",
+      "source": "halayqa"
+    }
+  ]
+}

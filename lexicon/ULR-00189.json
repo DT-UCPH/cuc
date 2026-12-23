@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00189",
+  "language": "ugaritic",
+  "lemma": "/m-ẓ-ʔ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "antreffen, finden",
+        "en": "to meet, find",
+        "he": "למצוא",
+        "ru": "встречать, находить",
+        "uk": "зустрічати, знаходити"
+      },
+      "id": "ULR-00189-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3002",
+      "label": "/m-ẓ-ʔ/",
+      "page": "600",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-ẓ-ʔ/",
+      "key": "2:|m-θ̣-ʔ/y|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√mẓʾ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "mẓˀ",
+      "note": "the LUPT root mẓʔ is the root /m-ẓ-ʔ/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "84:5",
+      "label": "√mẓʾ",
+      "page": "84",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 608, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "227:3",
+      "label": "mẓ/ṣ’",
+      "page": "227",
+      "source": "halayqa"
+    }
+  ]
+}

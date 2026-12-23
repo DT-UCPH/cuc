@@ -1,0 +1,76 @@
+{
+  "homonym": "II",
+  "id": "ULR-04884",
+  "language": "ugaritic",
+  "lemma": "ṯpṭ",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Richter; Herrscher",
+        "en": "judge; ruler",
+        "he": "שופט; שליט",
+        "ru": "судья; правитель",
+        "uk": "суддя; володар"
+      },
+      "id": "ULR-04884-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4602",
+      "label": "ṯpṭ (II)",
+      "page": "913",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "2:|θ-p-ṭ|#8",
+      "note": "'judge, ruler' = DULAT ṯpṭ (II)",
+      "sense": "ULR-04884-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṯpṭ-II",
+      "note": "'Richter, Herrscher' = DULAT ṯpṭ (II) 'judge, ruler'",
+      "sense": "ULR-04884-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "135:4",
+      "label": "ṯpṭ",
+      "page": "135",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 926, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "352:4",
+      "label": "ṯ/š(w)pṭ",
+      "page": "352",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "ID",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

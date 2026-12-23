@@ -1,0 +1,58 @@
+{
+  "id": "ULR-00259",
+  "language": "ugaritic",
+  "lemma": "/p-ẓ-l/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "sich zurückziehen",
+        "en": "to withdraw",
+        "he": "לסגת",
+        "ru": "отступать",
+        "uk": "відступати"
+      },
+      "id": "ULR-00259-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3440",
+      "label": "/p-ẓ-l/",
+      "page": "679",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-ẓ-l/",
+      "key": "2:|p-θ̣-l|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "pẓl",
+      "note": "the LUPT root pẓl is the root /p-ẓ-l/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "98:2",
+      "label": "√pẓl",
+      "page": "98",
+      "source": "kwu"
+    }
+  ]
+}

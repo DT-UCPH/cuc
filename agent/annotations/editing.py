@@ -5,6 +5,7 @@ from __future__ import annotations
 from uuid import UUID, uuid5
 
 from .comments import comment_form, edited_comments
+from .lexemes import chosen_lexemes, default_lexicon, dulat_label, edited_lexemes, filled, recorded_references
 from .legacy import FIELDS, analysis, legacy_id, legacy_range, range_tokens
 from .source import TabletSource, reviewed_surface
 from .validation import annotation_metadata, format_document
@@ -17,13 +18,12 @@ def editor_fields(alternative: dict) -> dict:
         parallels="; ".join(alternative["parallels"]),
         links={},
     )
-    for key in ("dulat", "glos"):
-        reference = alternative[key]
-        fields[key] = reference["label"]
-        if "key" in reference:
-            fields["links"][key] = reference
-    if "richter" in alternative:
-        fields["links"]["richter"] = alternative["richter"]
+    # GlOS shows only what a reviewer entered. The lexicon's own links to it are not part of the analysis.
+    references = recorded_references(alternative.get("lexemes", []))
+    fields["lexemes"] = alternative.get("lexemes", [])
+    fields["dulat"] = filled(dulat_label(alternative))
+    fields["glos"] = references.get("glos", {}).get("label", "")
+    fields["links"] = {source: reference for source, reference in references.items() if "key" in reference}
     return fields
 
 
@@ -102,20 +102,39 @@ def updated_alternatives(item: dict, original: dict | None, forms: list[dict], i
     previous_fields = {key: editor_fields(row) for key, row in before.items()}
     for index, (form, identifier, values) in enumerate(zip(forms, identifiers, metadata)):
         comments = edited_comments(form["comments"], known, attribution.get("reviewer"), attribution.get("updated"))
-        fields = {key: "" if key == "comment" else form[key] for key in FIELDS}
-        proposed = analysis(fields, form.get("links", {}), comments)
+        chosen = "lexemes" in form
+        links = {key: link for key, link in form.get("links", {}).items() if key == "richter" or not chosen}
+        fields = {key: "" if key == "comment" or chosen and key in ("dulat", "glos") else form[key] for key in FIELDS}
+        proposed = analysis(fields, links, comments)
         if identifier is not None and (not isinstance(identifier, str) or identifier not in before or identifier in used):
             raise ValueError("An analysis identifier changed. Reopen the edit.")
         proposed = {**annotation_metadata(before.get(identifier) or default, overrides=values), **proposed}
         if identifier is not None:
             used.add(identifier)
-            if form["parallels"] == previous_fields[identifier]["parallels"]:
+            previous = previous_fields[identifier]
+            if form["parallels"] == previous["parallels"]:
                 proposed["parallels"] = before[identifier]["parallels"]
+            old = before[identifier].get("lexemes", [])
+            # An editor looks up the DULAT entry of a label by itself. That is not an edit.
+            links = {source: link for source, link in links.items()
+                     if source != "dulat" or not default_lexicon().says(old, source, link)}
+            lexemes = chosen_lexemes(form["lexemes"], links, attribution.get("reviewer")) if chosen else edited_lexemes(
+                old, proposed.pop("lexemes", []),
+                {"dulat": fields["dulat"], "glos": fields["glos"], "links": links}
+                == {key: previous[key] for key in ("dulat", "glos", "links")},
+                all(filled(form[key]) == previous[key] for key in ("pos", "gloss")))
+            proposed.pop("lexemes", None)
+            if lexemes:
+                proposed["lexemes"] = lexemes
         else:
             matches = [key for key, old in previous_fields.items() if old == form]
             if len(matches) == 1:
                 proposed = {key: value for key, value in before[matches[0]].items() if key != "id"}
                 proposed.update(annotation_metadata(proposed, overrides=values))
+            if chosen:
+                proposed.pop("lexemes", None)
+                if lexemes := chosen_lexemes(form["lexemes"], links, attribution.get("reviewer")):
+                    proposed["lexemes"] = lexemes
             name = f"edit/{index}/{format_document(proposed)}"
             identifier = str(uuid5(namespace, name))
             while identifier in allocated:

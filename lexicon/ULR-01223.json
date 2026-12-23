@@ -1,0 +1,59 @@
+{
+  "id": "ULR-01223",
+  "language": "ugaritic",
+  "lemma": "ddym",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Liebesäpfel",
+        "en": "mandrakes, love fruits",
+        "he": "דודאים",
+        "ru": "мандрагоры, любовные плоды",
+        "uk": "мандрагори, любовні плоди"
+      },
+      "id": "ULR-01223-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1368",
+      "label": "ddym",
+      "page": "264",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|d-w/y-d|#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ddym",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "29:10",
+      "label": "ddym",
+      "page": "29",
+      "source": "kwu"
+    }
+  ]
+}

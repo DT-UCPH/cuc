@@ -1,0 +1,55 @@
+{
+  "id": "ULR-01397",
+  "language": "ugaritic",
+  "lemma": "gpt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "EUPT (LUPT gpt): noun 1; gloss: DULAT, KWU, LUPT",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Olivenpressrückstand; Abhang",
+        "en": "olive pulp; slope",
+        "he": "גפת; מורד",
+        "ru": "оливковые выжимки; склон",
+        "uk": "оливкові вичавки; схил"
+      },
+      "id": "ULR-01397-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1599",
+      "label": "gpt",
+      "page": "302",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "gpt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "36:2",
+      "label": "gpt",
+      "page": "36",
+      "source": "kwu"
+    }
+  ]
+}

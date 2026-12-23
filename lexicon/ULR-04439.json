@@ -1,0 +1,64 @@
+{
+  "homonym": "I",
+  "id": "ULR-04439",
+  "language": "ugaritic",
+  "lemma": "ḥy",
+  "pos": "adjective",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "lebendig, am Leben",
+        "en": "alive, living",
+        "he": "חי",
+        "ru": "живой",
+        "uk": "живий"
+      },
+      "id": "ULR-04439-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1956",
+      "label": "ḥy (I)",
+      "page": "376",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "1:|ħ-w/y-w/y| (1)#3",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 380, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "166:1",
+      "label": "ḥy",
+      "page": "166",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "123:4",
+      "label": "ḥyy1/ḥwy1",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "123",
+      "source": "huehnergard-syllabic"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥwy-IV",
+      "note": "the article means a living one",
+      "source": "lupt"
+    }
+  ]
+}

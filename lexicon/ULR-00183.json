@@ -1,0 +1,90 @@
+{
+  "id": "ULR-00183",
+  "language": "ugaritic",
+  "lemma": "/m-ḫ-ṣ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "schlagen; weben",
+        "en": "to strike, beat; to weave",
+        "he": "להכות; לארוג",
+        "ru": "бить, ударять; ткать",
+        "uk": "бити, ударяти; ткати"
+      },
+      "id": "ULR-00183-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2684",
+      "label": "/m-ḫ-ṣ/",
+      "page": "534–535",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /m-ḫ-ṣ/",
+      "key": "2:|m-x-ṣ́|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√mḫṣ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mḫṣ-I",
+      "note": "CROSS-LEMMA: 'schlagen, weben' is the VERB = DULAT /m-ḫ-ṣ/, not the noun mḫṣ (I)",
+      "sense": "ULR-00183-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "mḫšt",
+      "note": "LUPT lists mḫšt as a form of the root mḫṣ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT; same gloss",
+      "key": "71:13",
+      "label": "√mḫṣ",
+      "page": "71",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "71:16",
+      "label": "mḫšt",
+      "page": "71",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 540, the page of the DULAT article; 7 KTU lines in common with DULAT; same gloss",
+      "key": "214:1",
+      "label": "mḫ/ḥṣ",
+      "page": "214",
+      "source": "halayqa"
+    }
+  ]
+}

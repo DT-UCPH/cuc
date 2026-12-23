@@ -1,0 +1,76 @@
+{
+  "id": "ULR-00360",
+  "language": "ugaritic",
+  "lemma": "/y/w-ḥ-l/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "verzweifeln",
+        "en": "to despair",
+        "he": "להתייאש",
+        "ru": "отчаиваться",
+        "uk": "впадати у відчай"
+      },
+      "id": "ULR-00360-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4773",
+      "label": "/y/w-ḥ-l/",
+      "page": "946",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /y/w-ḥ-l/",
+      "key": "2:|w-ħ-d|#11",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 3.0,
+      "decided": "review",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "√wḥl",
+      "note": "the same verb as /y/w-ḥ-l/, with the root written differently",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 3.0,
+      "decided": "review",
+      "evidence": "scored 3.00 vs 2.00",
+      "key": "√yḥl",
+      "note": "the same verb as /y/w-ḥ-l/, with the root written differently",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "yḥl",
+      "note": "the same verb as /y/w-ḥ-l/, with the root written differently",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "139:5",
+      "label": "√yḥl",
+      "page": "139",
+      "source": "kwu"
+    }
+  ]
+}

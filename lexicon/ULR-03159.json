@@ -1,0 +1,40 @@
+{
+  "id": "ULR-03159",
+  "language": "ugaritic",
+  "lemma": "ssm",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "DULAT: element, PNN; gloss: DULAT",
+      "gloss": {
+        "de": "Bestandteil von Personennamen",
+        "en": "an element of personal names",
+        "he": "רכיב בשמות פרטיים",
+        "ru": "элемент личных имён",
+        "uk": "елемент особових імен"
+      },
+      "id": "ULR-03159-1",
+      "pos": "name_element"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3826",
+      "label": "ssm",
+      "page": "760",
+      "source": "dulat"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "SASAM",
+      "note": "The article is about this name.",
+      "source": "ddd"
+    }
+  ]
+}

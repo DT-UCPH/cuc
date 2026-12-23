@@ -1,0 +1,68 @@
+{
+  "homonym": "I",
+  "id": "ULR-05066",
+  "language": "ugaritic",
+  "lemma": "hnk",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "GlOS, Huehnergard and LUPT: a demonstrative or an adverb",
+      "gloss": {
+        "de": "jener; dort",
+        "en": "that; there",
+        "he": "ההוא; שם",
+        "ru": "тот; там",
+        "uk": "той; там"
+      },
+      "id": "ULR-05066-1",
+      "pos": "pronoun",
+      "uncertain": [
+        "pos"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "1:|h-n-n|#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs -1.00",
+      "key": "hnk",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "hnk-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "hnk-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "42:3",
+      "label": "hnk₂",
+      "page": "42",
+      "source": "kwu"
+    }
+  ],
+  "uncertain": [
+    "pos"
+  ]
+}

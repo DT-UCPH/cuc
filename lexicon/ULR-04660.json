@@ -1,0 +1,99 @@
+{
+  "homonym": "I",
+  "id": "ULR-04660",
+  "language": "ugaritic",
+  "lemma": "ṣd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Jagd",
+        "en": "hunt, hunting",
+        "he": "ציד",
+        "ru": "охота",
+        "uk": "полювання"
+      },
+      "id": "ULR-04660-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Wild, Jagdbeute; Wildbret; Proviant, Nahrung",
+        "en": "game, quarry; game meat; provisions, sustenance",
+        "he": "ציד, שלל; בשר ציד; צידה, מזון",
+        "ru": "дичь, добыча; мясо дичи; провизия, пропитание",
+        "uk": "дичина, здобич; м’ясо дичини; провізія, пожива"
+      },
+      "id": "ULR-04660-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3863",
+      "label": "ṣd (I)",
+      "page": "767",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṣd (I)",
+      "key": "2:|ṣ-w/y-d|#5",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ṣd-II",
+      "note": "'Jagd, Spiel' = the hunt sense of DULAT ṣd (I), not ṣd (II) 'roamer'",
+      "sense": "ULR-04660-1",
+      "source": "lupt"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ṣd",
+      "note": "'provisions, sustenance or game' = the game/provisions sense of DULAT ṣd (I), not ṣd (II) 'roamer'",
+      "sense": "ULR-04660-2",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ṣd-I",
+      "note": "'Jagdbeute, Wildbret' = the game/venison sense of DULAT ṣd (I)",
+      "sense": "ULR-04660-2",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "112:10",
+      "label": "ṣd",
+      "page": "112",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 778, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "309:2",
+      "label": "ṣ(y)d",
+      "page": "309",
+      "source": "halayqa"
+    }
+  ]
+}

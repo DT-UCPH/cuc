@@ -1,0 +1,79 @@
+{
+  "id": "ULR-02216",
+  "language": "ugaritic",
+  "lemma": "mnk",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PRON; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "wer auch immer",
+        "en": "whoever, anyone",
+        "he": "מי שהוא",
+        "ru": "кто бы ни, кто-либо",
+        "uk": "будь-хто"
+      },
+      "id": "ULR-02216-1",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2777",
+      "label": "mnk",
+      "page": "556",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m| (2)#14",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m| (2)#15",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mnk-I",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mnk-II",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; kwu 75:3 fits better",
+      "key": "75:2",
+      "label": "mnk(-m)₁",
+      "page": "75",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "75:3",
+      "label": "mnk₂",
+      "page": "75",
+      "source": "kwu"
+    }
+  ]
+}

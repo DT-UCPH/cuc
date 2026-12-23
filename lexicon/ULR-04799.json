@@ -1,0 +1,75 @@
+{
+  "id": "ULR-04799",
+  "language": "ugaritic",
+  "lemma": "ṯkm",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schulter",
+        "en": "shoulder",
+        "he": "שכם",
+        "ru": "плечо",
+        "uk": "плече"
+      },
+      "id": "ULR-04799-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4507",
+      "label": "ṯkm",
+      "page": "890",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯkm",
+      "key": "2:|θ-k-m|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯkm",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯkm-I",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "132:17",
+      "label": "ṯkm",
+      "page": "132",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 903, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "346:3",
+      "label": "ṯ/škm",
+      "page": "346",
+      "source": "halayqa"
+    }
+  ]
+}

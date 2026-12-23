@@ -1,0 +1,63 @@
+{
+  "id": "ULR-00483",
+  "language": "ugaritic",
+  "lemma": "/ʕ-r-w/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "aufgezehrt sein",
+        "en": "to be consumed",
+        "he": "להיכלות",
+        "ru": "истощаться",
+        "uk": "виснажуватися"
+      },
+      "id": "ULR-00483-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1038",
+      "label": "/ʕ-r-w/",
+      "page": "182",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-r-w|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ʿrw",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "20:5",
+      "label": "√ʿrw",
+      "page": "20",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁrw",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

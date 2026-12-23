@@ -1,0 +1,45 @@
+{
+  "id": "ULR-fas9p7",
+  "language": "ugaritic",
+  "lemma": "ảdrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ;N; gloss: DULAT, Halayqa, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "edle Herrin",
+        "en": "noble lady",
+        "he": "אדירה",
+        "ru": "знатная госпожа",
+        "uk": "шляхетна пані"
+      },
+      "id": "ULR-fas9p7-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "127",
+      "label": "ảdrt",
+      "page": "22–23",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 22, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "38:1",
+      "label": "(a)drt",
+      "page": "38",
+      "source": "halayqa"
+    }
+  ]
+}

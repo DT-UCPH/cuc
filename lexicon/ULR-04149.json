@@ -1,0 +1,57 @@
+{
+  "id": "ULR-04149",
+  "language": "ugaritic",
+  "lemma": "ʕlṣ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Jubel",
+        "en": "rejoicing",
+        "he": "עליצות",
+        "ru": "ликование",
+        "uk": "радіння"
+      },
+      "id": "ULR-04149-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "925",
+      "label": "ʕlṣ",
+      "page": "155–156",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-l-ṣ|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ʿlṣ",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁlṣ",
+      "source": "lupt"
+    }
+  ]
+}

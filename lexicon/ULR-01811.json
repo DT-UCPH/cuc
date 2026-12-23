@@ -1,0 +1,75 @@
+{
+  "homonym": "II",
+  "id": "ULR-01811",
+  "language": "ugaritic",
+  "lemma": "klt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Gesamtheit, alles; Maß, Menge",
+        "en": "entirety, the whole; measure, quantity",
+        "he": "כלל, הכול; מידה, כמות",
+        "ru": "совокупность, всё; мера",
+        "uk": "сукупність, усе; міра"
+      },
+      "id": "ULR-01811-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2270",
+      "label": "klt (II)",
+      "page": "436",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states klt (II)",
+      "key": "1:|k-l-l| (1)#8",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "klt-I",
+      "note": "Gesamtheit, Alles = measure/amount/quantity.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "klt",
+      "note": "'all, entirety' = DULAT klt (II), which LUPT's klt-I 'Gesamtheit, Alles' already points at — not the bride",
+      "sense": "ULR-01811-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "57:11",
+      "label": "klt₁",
+      "page": "57",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 441, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "196:4",
+      "label": "k(y)l",
+      "page": "196",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "homonym": "II",
+  "id": "ULR-00062",
+  "language": "ugaritic",
+  "lemma": "/b-r-k/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "segnen; gesegnet sein",
+        "en": "to bless; to be blessed",
+        "he": "לברך; להיות מבורך",
+        "ru": "благословлять; быть благословенным",
+        "uk": "благословляти; бути благословенним"
+      },
+      "id": "ULR-00062-1",
+      "pos": "root"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1267",
+      "label": "/b-r-k/ (II)",
+      "page": "234–235",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /b-r-k/ (II)",
+      "key": "1:|b-r-k| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "√brk",
+      "note": "'to bless' = /b-r-k/ (II), not /b-r-k/ (I) 'to kneel'",
+      "sense": "ULR-00062-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 237, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "113:2",
+      "label": "brk",
+      "page": "113",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "brk-I",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

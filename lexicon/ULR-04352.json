@@ -1,0 +1,52 @@
+{
+  "id": "ULR-04352",
+  "language": "ugaritic",
+  "lemma": "ḥgb",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Heuschrecke",
+        "en": "locust",
+        "he": "חגב",
+        "ru": "саранча",
+        "uk": "сарана"
+      },
+      "id": "ULR-04352-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1832",
+      "label": "ḥgb",
+      "page": "352",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥgb",
+      "key": "1:|ħ-g-b|#3",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 357, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "156:1",
+      "label": "ḥgb",
+      "page": "156",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "ULR-01545",
+  "language": "ugaritic",
+  "lemma": "ỉht",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Inseln, Küstenland",
+        "en": "islands, coastland",
+        "he": "איים",
+        "ru": "острова, побережье",
+        "uk": "острови, узбережжя"
+      },
+      "id": "ULR-01545-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "204",
+      "label": "ỉht",
+      "page": "31",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉht",
+      "key": "1:|ʔ-y-y| (2)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "iht",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "9:9",
+      "label": "iht",
+      "page": "9",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 32, the page of the DULAT article; same gloss",
+      "key": "70:2",
+      "label": "(i)y/h(t)",
+      "page": "70",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "homonym": "I",
+  "id": "ULR-01016",
+  "language": "ugaritic",
+  "lemma": "bd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gesang, Klagelied, Klagegeschrei",
+        "en": "song, dirge, lamentation",
+        "he": "שיר, קינה, מספד",
+        "ru": "песня, погребальный плач, причитание",
+        "uk": "пісня, голосіння, плач"
+      },
+      "id": "ULR-01016-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1156",
+      "label": "bd (I)",
+      "page": "211",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bd (I)",
+      "key": "1:|b-d-y(?)|#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "bd-II",
+      "note": "Klagegesang = song, dirge.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "23:5",
+      "label": "bd₂",
+      "page": "23",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 214, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "104:2",
+      "label": "bd",
+      "page": "104",
+      "source": "halayqa"
+    }
+  ]
+}

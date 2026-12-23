@@ -1,0 +1,146 @@
+{
+  "id": "ULR-00129",
+  "language": "ugaritic",
+  "lemma": "/k-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "dasein, bestehen, fest bleiben; haben",
+        "en": "to be, exist, remain stable; to have",
+        "he": "להיות, להתקיים, להישאר יציב; להיות בעל",
+        "ru": "быть, существовать, оставаться устойчивым; иметь",
+        "uk": "бути, існувати, залишатися стійким; мати"
+      },
+      "id": "ULR-00129-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "gründen, dazwischenstellen, vorbringen",
+        "en": "to establish, interpose, bring up",
+        "he": "לכונן, להציב בין, להעלות",
+        "ru": "устанавливать, помещать между, выдвигать",
+        "uk": "установлювати, ставити між, висувати"
+      },
+      "id": "ULR-00129-2",
+      "pos": "root",
+      "stem": "L"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "bereiten, schaffen",
+        "en": "to prepare, create",
+        "he": "להכין, ליצור",
+        "ru": "готовить, создавать",
+        "uk": "готувати, створювати"
+      },
+      "id": "ULR-00129-3",
+      "pos": "root",
+      "stem": "Š"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2298",
+      "label": "/k-n/",
+      "page": "442–443",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|k-w-n|#1",
+      "note": "the same verb as /k-n/; Halayqa 195:2 describes it",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "√kwn",
+      "note": "the same verb as /k-n/; Halayqa 195:2 describes it",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "yknn",
+      "note": "the same verb as /k-n/; Halayqa 195:2 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "yštkn",
+      "note": "the same verb as /k-n/; Halayqa 195:2 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "61:12",
+      "label": "√kwn",
+      "page": "61",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "142:13",
+      "label": "yštkn",
+      "page": "142",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 447, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "195:1",
+      "label": "K(w)n₁",
+      "page": "195",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "195:2",
+      "label": "k(w)n₂",
+      "page": "195",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 448, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "195:3",
+      "label": "K(W)n₃",
+      "page": "195",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "kwn",
+      "note": "the article is about the verb",
+      "source": "lupt"
+    }
+  ]
+}

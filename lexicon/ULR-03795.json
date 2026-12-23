@@ -1,0 +1,59 @@
+{
+  "id": "ULR-03795",
+  "language": "ugaritic",
+  "lemma": "ġlp",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Hülse",
+        "en": "husk, shell",
+        "he": "קליפה",
+        "ru": "шелуха, раковина",
+        "uk": "лушпиння, мушля"
+      },
+      "id": "ULR-03795-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1671",
+      "label": "ġlp",
+      "page": "316–317",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ɣ-l-p|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ġlp",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "38:2",
+      "label": "ġlp",
+      "page": "38",
+      "source": "kwu"
+    }
+  ]
+}

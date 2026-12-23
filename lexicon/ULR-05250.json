@@ -1,0 +1,52 @@
+{
+  "id": "ULR-05250",
+  "language": "ugaritic",
+  "lemma": "rgl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Fuß, Bein",
+        "en": "foot, leg",
+        "he": "רגל",
+        "ru": "нога",
+        "uk": "нога"
+      },
+      "id": "ULR-05250-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "rgl",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "105:6",
+      "label": "rgl**",
+      "page": "105",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "176:4",
+      "label": "rgl",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "176",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

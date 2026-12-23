@@ -1,0 +1,73 @@
+{
+  "homonym": "I",
+  "id": "ULR-04663",
+  "language": "ugaritic",
+  "lemma": "ṣdq",
+  "pos": "adjective",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "rechtmäßig, gerecht",
+        "en": "lawful, righteous",
+        "he": "צודק, ישר",
+        "ru": "законный, праведный",
+        "uk": "законний, праведний"
+      },
+      "id": "ULR-04663-2",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3867",
+      "label": "ṣdq (I)",
+      "page": "768",
+      "source": "dulat"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ṣdq",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "2:|ṣ-d-ḳ|#6",
+      "note": "'lawful, righteous; DN' = the adjectival sense of DULAT ṣdq (I)",
+      "sense": "ULR-04663-2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ṣdq-II",
+      "note": "'gerecht, rechtmäßig' = the adjectival sense; DULAT keeps both in ṣdq (I)",
+      "sense": "ULR-04663-2",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "113:1",
+      "label": "ṣdq₂",
+      "page": "113",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 779, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "303:1",
+      "label": "ṣdq",
+      "page": "303",
+      "source": "halayqa"
+    }
+  ]
+}

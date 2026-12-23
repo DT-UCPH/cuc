@@ -1,0 +1,59 @@
+{
+  "id": "ULR-03761",
+  "language": "ugaritic",
+  "lemma": "znt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Verpflegung",
+        "en": "provisions",
+        "he": "מזון",
+        "ru": "припасы",
+        "uk": "припаси"
+      },
+      "id": "ULR-03761-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4962",
+      "label": "znt",
+      "page": "984",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|z-w-n|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "znt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "144:3",
+      "label": "znt",
+      "page": "144",
+      "source": "kwu"
+    }
+  ]
+}

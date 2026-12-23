@@ -1,0 +1,114 @@
+{
+  "id": "ULR-00442",
+  "language": "ugaritic",
+  "lemma": "/ʔ-s-p/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "auflesen, pflücken, einsammeln",
+        "en": "to gather, pick up, collect",
+        "he": "לאסוף, ללקט",
+        "ru": "собирать, подбирать",
+        "uk": "збирати, підбирати"
+      },
+      "id": "ULR-00442-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "ausreißen, an sich reißen, hinwegraffen",
+        "en": "to tear out, seize, sweep away",
+        "he": "לעקור, לתפוס, לסחוף",
+        "ru": "вырывать, захватывать, уносить",
+        "uk": "виривати, захоплювати, змітати"
+      },
+      "id": "ULR-00442-2",
+      "pos": "root",
+      "stem": "Gt"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "wegraffen, entfernen oder tilgen",
+        "en": "to sweep away, remove or erase",
+        "he": "לסלק, להסיר או למחוק",
+        "ru": "уносить, удалять или стирать",
+        "uk": "змітати, усувати або стирати"
+      },
+      "id": "ULR-00442-3",
+      "pos": "root",
+      "stem": "D"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sammeln, zusammenführen",
+        "en": "to gather, bring together",
+        "he": "לאסוף, לקבץ",
+        "ru": "собирать, сводить вместе",
+        "uk": "збирати, зводити разом"
+      },
+      "id": "ULR-00442-4",
+      "pos": "root",
+      "stem": "Š"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "gesammelt werden, sich sammeln",
+        "en": "to be gathered, gather together",
+        "he": "להיאסף, להתאסף",
+        "ru": "быть собранным, собираться",
+        "uk": "бути зібраним, збиратися"
+      },
+      "id": "ULR-00442-5",
+      "pos": "root",
+      "stem": "N"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "642",
+      "label": "/ʔ-s-p/",
+      "page": "110",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-s-p|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ʾsp",
+      "source": "huehnergard"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "3 KTU lines in common with DULAT; same gloss",
+      "key": "2:6",
+      "label": "√ʾsp",
+      "page": "2",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˀsp",
+      "note": "the same verb",
+      "source": "lupt"
+    }
+  ]
+}

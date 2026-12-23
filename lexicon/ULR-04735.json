@@ -1,0 +1,68 @@
+{
+  "id": "ULR-04735",
+  "language": "ugaritic",
+  "lemma": "ṭbn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Lieblichkeit",
+        "en": "sweetness",
+        "he": "טוב, נועם",
+        "ru": "сладость",
+        "uk": "солодкість"
+      },
+      "id": "ULR-04735-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4410",
+      "label": "ṭbn",
+      "page": "874",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|ṭ-w/y-b|#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṭbn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "130:7",
+      "label": "ṭbn",
+      "page": "130",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 887, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "342:3",
+      "label": "ṭbn/h",
+      "page": "342",
+      "source": "halayqa"
+    }
+  ]
+}

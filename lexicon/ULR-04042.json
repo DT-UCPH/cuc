@@ -1,0 +1,75 @@
+{
+  "id": "ULR-04042",
+  "language": "ugaritic",
+  "lemma": "šḫṭ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schlächter",
+        "en": "slaughterer",
+        "he": "שוחט",
+        "ru": "мясник",
+        "uk": "різник"
+      },
+      "id": "ULR-04042-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4016",
+      "label": "šḫṭ",
+      "page": "802",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šḫṭ",
+      "key": "2:|s1-x-ṭ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "šḫṭ",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "šḫṭ-I",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "118:17",
+      "label": "šḫṭ",
+      "page": "118",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 813, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "321:1",
+      "label": "šḫ/ḥṭ",
+      "page": "321",
+      "source": "halayqa"
+    }
+  ]
+}

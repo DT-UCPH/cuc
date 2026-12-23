@@ -1,0 +1,59 @@
+{
+  "homonym": "I",
+  "id": "ULR-00029",
+  "language": "ugaritic",
+  "lemma": "-hn",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PRON; gloss: DULAT, CUC lexicon",
+      "gloss": {
+        "de": "ihr, sie (fem.)",
+        "en": "their, them (fem.)",
+        "he": "שלהן, אותן",
+        "ru": "их (жен.)",
+        "uk": "їх (жін.)"
+      },
+      "id": "ULR-00029-1",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1763",
+      "label": "-hn (I)",
+      "page": "337",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|h-y|#5",
+      "note": "the same word as -hn (I)",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "hn-I",
+      "note": "the same word as -hn (I)",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "41:15",
+      "label": "-hn",
+      "page": "41",
+      "source": "kwu"
+    }
+  ]
+}

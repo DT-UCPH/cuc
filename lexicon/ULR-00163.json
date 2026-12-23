@@ -1,0 +1,117 @@
+{
+  "id": "ULR-00163",
+  "language": "ugaritic",
+  "lemma": "/m-l-ʔ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "voll sein oder werden",
+        "en": "to be or become full",
+        "he": "להיות או להתמלא",
+        "ru": "быть или становиться полным",
+        "uk": "бути або ставати повним"
+      },
+      "id": "ULR-00163-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "füllen, anfüllen",
+        "en": "to fill or fill up",
+        "he": "למלא",
+        "ru": "наполнять, заполнять",
+        "uk": "наповнювати, заповнювати"
+      },
+      "id": "ULR-00163-2",
+      "pos": "root",
+      "stem": "D"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "erfüllen, ausführen oder einlösen",
+        "en": "to fulfil, carry out or redeem",
+        "he": "לקיים, לבצע או לפרוע",
+        "ru": "исполнять, осуществлять или погашать",
+        "uk": "виконувати, здійснювати або сплачувати"
+      },
+      "id": "ULR-00163-3",
+      "pos": "root",
+      "stem": "D"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2706",
+      "label": "/m-l-ʔ/",
+      "page": "539",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m-l-ʔ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√mlʾ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "mlˀ",
+      "note": "the same verb as /m-l-ʔ/; KWU 72:9 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "mmlat",
+      "note": "LUPT lists mmlat as a D form of the root mlʔ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "72:9",
+      "label": "√mlʾ",
+      "page": "72",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "74:3",
+      "label": "mmlat",
+      "page": "74",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 545, the page of the DULAT article; 7 KTU lines in common with DULAT; same gloss",
+      "key": "215:2",
+      "label": "ml’",
+      "page": "215",
+      "source": "halayqa"
+    }
+  ]
+}

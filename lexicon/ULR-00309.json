@@ -1,0 +1,73 @@
+{
+  "id": "ULR-00309",
+  "language": "ugaritic",
+  "lemma": "/s-k-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sich kümmern, versorgen, bereiten",
+        "en": "to take care of, provide, prepare",
+        "he": "לדאוג, לספק, להכין",
+        "ru": "заботиться, снабжать, готовить",
+        "uk": "дбати, постачати, готувати"
+      },
+      "id": "ULR-00309-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3752",
+      "label": "/s-k-n/",
+      "page": "745–746",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /s-k-n/",
+      "key": "2:|s1-k-n|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "skn-I",
+      "note": "CROSS-LEMMA: 'sich um etwas kümmern, versorgen' is the VERB = DULAT /s-k-n/",
+      "sense": "ULR-00309-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "škn",
+      "note": "'sich niederlassen, wohnen' is the VERB. DULAT's škn (I) is a cross-reference to skn, and its root /s-k-n/ is glossed 'to place, take care of, prepare'; LUPT reads the same root as 'to dwell'",
+      "sense": "ULR-00309-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "110:4",
+      "label": "√skn",
+      "page": "110",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 757, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "296:1",
+      "label": "skn",
+      "page": "296",
+      "source": "halayqa"
+    }
+  ]
+}

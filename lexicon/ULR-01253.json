@@ -1,0 +1,56 @@
+{
+  "id": "ULR-01253",
+  "language": "ugaritic",
+  "lemma": "dmrn",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PROP; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "der Tapfere",
+        "en": "the Valiant One",
+        "he": "הגיבור",
+        "ru": "Доблестный",
+        "uk": "Звитяжний"
+      },
+      "id": "ULR-01253-1",
+      "pos": "divine_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1407",
+      "label": "dmrn",
+      "page": "271–272",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ð-m-r| (1)#13",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "dmrn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "30:13",
+      "label": "dmrn",
+      "page": "30",
+      "source": "kwu"
+    }
+  ]
+}

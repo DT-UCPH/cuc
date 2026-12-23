@@ -1,0 +1,68 @@
+{
+  "homonym": "I",
+  "id": "ULR-04219",
+  "language": "ugaritic",
+  "lemma": "ʕrb",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Eintritt, Eingang; Sonnenuntergang",
+        "en": "entry, entering; sunset",
+        "he": "כניסה; שקיעה",
+        "ru": "вход, вхождение; заход солнца",
+        "uk": "вхід, входження; захід сонця"
+      },
+      "id": "ULR-04219-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1018",
+      "label": "ʕrb (I)",
+      "page": "178",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕrb (I)",
+      "key": "1:|ɣ-r-b| (1)#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁrb-II",
+      "note": "'Eintreten, Eintritt' = DULAT ʕrb (I) 'entry'",
+      "sense": "ULR-04219-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "19:11",
+      "label": "ʿrb",
+      "page": "19",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 181, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "88:4",
+      "label": "ʿrb",
+      "page": "88",
+      "source": "halayqa"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "homonym": "II",
+  "id": "ULR-01326",
+  "language": "ugaritic",
+  "lemma": "gdl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "ausgewachsen, groß; eine Getreidesorte",
+        "en": "fully grown, large; a type of grain",
+        "he": "בוגר, גדול; סוג של דגן",
+        "ru": "взрослый, крупный; сорт зерна",
+        "uk": "дорослий, великий; сорт зерна"
+      },
+      "id": "ULR-01326-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1520",
+      "label": "gdl (II)",
+      "page": "291",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gdl (II)",
+      "key": "1:|g-d-l|#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gdl-II",
+      "note": "'eine Getreidesorte' = DULAT gdl (II); GlOS reads the same entry as 'a type of grain or flour'",
+      "sense": "ULR-01326-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 294, the page of the DULAT article; 4 KTU lines in common with DULAT",
+      "key": "135:1",
+      "label": "gdl",
+      "page": "135",
+      "source": "halayqa"
+    }
+  ]
+}

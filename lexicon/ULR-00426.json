@@ -1,0 +1,83 @@
+{
+  "id": "ULR-00426",
+  "language": "ugaritic",
+  "lemma": "/ʔ-b-d/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "zugrunde gehen",
+        "en": "to perish, be lost",
+        "he": "לאבוד",
+        "ru": "погибать, пропадать",
+        "uk": "гинути, пропадати"
+      },
+      "id": "ULR-00426-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "11",
+      "label": "/ʔ-b-d/",
+      "page": "7",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ʔ-b-d/",
+      "key": "1:|ʔ-b-D| (1)#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√ʾbd",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˀbd",
+      "note": "the same verb as /ʔ-b-d/; KWU 1:1 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "1:1",
+      "label": "√ʾbd",
+      "page": "1",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 5, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "32:3",
+      "label": "(a)bd",
+      "page": "32",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "104:1",
+      "label": "ʔbd",
+      "note": "The article is about a word of this root in syllabic spelling.",
+      "page": "104",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "homonym": "II",
+  "id": "ULR-01308",
+  "language": "ugaritic",
+  "lemma": "gb",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Rückgrat, Rücken; Lende; Rumpf",
+        "en": "spine, back; loin; body",
+        "he": "עמוד השדרה, גב; חלציים; גוף",
+        "ru": "позвоночник, спина; поясница; туловище",
+        "uk": "хребет, спина; поперек; тулуб"
+      },
+      "id": "ULR-01308-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1502",
+      "label": "gb (II)",
+      "page": "288",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gb (II)",
+      "key": "1:|g-n-b| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "gb",
+      "note": "'Rumpf, Körper' = DULAT gb (II) 'spine, back; loin; body', not the cult installation",
+      "sense": "ULR-01308-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT; same gloss",
+      "key": "33:12",
+      "label": "gb",
+      "page": "33",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "4 KTU lines in common with DULAT; same gloss",
+      "key": "134:1",
+      "label": "gb",
+      "page": "134",
+      "source": "halayqa"
+    }
+  ]
+}

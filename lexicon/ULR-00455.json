@@ -1,0 +1,51 @@
+{
+  "id": "ULR-00455",
+  "language": "ugaritic",
+  "lemma": "/ʕ-b-t/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, LUPT",
+      "gloss": {
+        "de": "zusammendrehen",
+        "en": "to twist, tie",
+        "he": "לעבות, לקלוע",
+        "ru": "скручивать, связывать",
+        "uk": "скручувати, зв'язувати"
+      },
+      "id": "ULR-00455-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "856",
+      "label": "/ʕ-b-t/",
+      "page": "142",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ˁbt",
+      "note": "the LUPT root ʕbt is the root /ʕ-b-t/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "15:9",
+      "label": "√ʿbt",
+      "page": "15",
+      "source": "kwu"
+    }
+  ]
+}

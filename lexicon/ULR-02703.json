@@ -1,0 +1,93 @@
+{
+  "id": "ULR-02703",
+  "language": "ugaritic",
+  "lemma": "pld",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "eine Stoff- oder Gewandart",
+        "en": "a type of cloth or garment",
+        "he": "סוג של אריג או בגד",
+        "ru": "вид ткани или одежды",
+        "uk": "вид тканини або одягу"
+      },
+      "id": "ULR-02703-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3306",
+      "label": "pld",
+      "page": "660",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|p-l-d|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "pld",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "95:2",
+      "label": "pld",
+      "page": "95",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 670, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "254:5",
+      "label": "pld(h)",
+      "page": "254",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "167:2",
+      "label": "pld",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "167",
+      "source": "huehnergard-syllabic"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0598",
+      "label": "palāTu",
+      "note": "The article mentions this word; its relation to the Akkadian word is doubtful.",
+      "page": "338",
+      "source": "eda"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0599",
+      "label": "palidu",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "339",
+      "source": "eda"
+    }
+  ]
+}

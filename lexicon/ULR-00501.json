@@ -1,0 +1,93 @@
+{
+  "id": "ULR-00501",
+  "language": "ugaritic",
+  "lemma": "/ḥ-d-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sehen, schauen, beobachten, erspähen",
+        "en": "to see, look, observe, spot",
+        "he": "לראות, להביט, להתבונן, להבחין",
+        "ru": "видеть, смотреть, наблюдать, замечать",
+        "uk": "бачити, дивитися, спостерігати, помічати"
+      },
+      "id": "ULR-00501-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1829",
+      "label": "/ḥ-d-y/",
+      "page": "351–352",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-d-y/",
+      "key": "1:|ħ-ð-w/y| (1)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥdy-I",
+      "note": "the same verb as /ḥ-d-y/; Halayqa 155:4 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḥdy-II",
+      "note": "the same verb as /ḥ-d-y/; Halayqa 155:4 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "44:7",
+      "label": "√ḥdy₁",
+      "page": "44",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "44:8",
+      "label": "√ḥdy₂",
+      "page": "44",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "155:3",
+      "label": "ḥdy",
+      "page": "155",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 356, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "155:4",
+      "label": "ḥd/Zy",
+      "page": "155",
+      "source": "halayqa"
+    }
+  ]
+}

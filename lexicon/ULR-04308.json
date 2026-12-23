@@ -1,0 +1,68 @@
+{
+  "homonym": "II",
+  "id": "ULR-04308",
+  "language": "ugaritic",
+  "lemma": "ḏd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Grotte, Höhle; Wohnstatt",
+        "en": "grotto, cave; a dwelling",
+        "he": "מערה, נקרה; משכן",
+        "ru": "грот, пещера; жилище",
+        "uk": "грот, печера; житло"
+      },
+      "id": "ULR-04308-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1464",
+      "label": "ḏd (II)",
+      "page": "282",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḏd (II)",
+      "key": "1:|ð-d|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḏd-I",
+      "note": "'Wohnstatt, Zelt' = DULAT ḏd (II) 'grotto, cave' — the same word read as a dwelling rather than the cave itself",
+      "sense": "ULR-04308-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "32:10",
+      "label": "ḏd₁",
+      "page": "32",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 285, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "131:2",
+      "label": "ḏ/zd",
+      "page": "131",
+      "source": "halayqa"
+    }
+  ]
+}

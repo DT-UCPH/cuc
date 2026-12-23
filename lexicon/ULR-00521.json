@@ -1,0 +1,49 @@
+{
+  "id": "ULR-00521",
+  "language": "ugaritic",
+  "lemma": "/ḥ-š-k/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "packen",
+        "en": "to seize, grasp",
+        "he": "לאחוז",
+        "ru": "хватать",
+        "uk": "хапати"
+      },
+      "id": "ULR-00521-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1930",
+      "label": "/ḥ-š-k/",
+      "page": "370",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /ḥ-š-k/",
+      "key": "1:|ħ-w-s1|#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 375, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "164:5",
+      "label": "ḥš/śk",
+      "page": "164",
+      "source": "halayqa"
+    }
+  ]
+}

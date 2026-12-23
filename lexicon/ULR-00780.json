@@ -1,0 +1,76 @@
+{
+  "homonym": "II",
+  "id": "ULR-00780",
+  "language": "ugaritic",
+  "lemma": "ảmt",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Ellbogen, Unterarm; Elle",
+        "en": "elbow, forearm; cubit",
+        "he": "מרפק, אמה; אמה (מידה)",
+        "ru": "локоть, предплечье; локоть (мера)",
+        "uk": "лікоть, передпліччя; лікоть (міра)"
+      },
+      "id": "ULR-00780-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "424",
+      "label": "ảmt (II)",
+      "page": "71–72",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảmt (II)",
+      "key": "1:|ʔ-m-m| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảmt-II",
+      "note": "'elbow, cubit' (confirming the auto-link)",
+      "sense": "ULR-00780-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "amt-II",
+      "note": "'Ellbogen, Elle' = DULAT ảmt (II)",
+      "sense": "ULR-00780-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "5:11",
+      "label": "amt₂",
+      "page": "5",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 74, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "51:2",
+      "label": "(a)mt/h",
+      "page": "51",
+      "source": "halayqa"
+    }
+  ]
+}

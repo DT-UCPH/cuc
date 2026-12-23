@@ -1,0 +1,64 @@
+{
+  "homonym": "III",
+  "id": "ULR-04131",
+  "language": "ugaritic",
+  "lemma": "ʕl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "Nachkomme, Junges",
+        "en": "offspring, young",
+        "he": "צאצא, ולד",
+        "ru": "потомство, детёныш",
+        "uk": "потомство, дитинча"
+      },
+      "id": "ULR-04131-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "910",
+      "label": "ʕl (III)",
+      "page": "153–154",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕl (III)",
+      "key": "1:|ʕ-w-l|#7",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁl-III",
+      "note": "'Säugling, Tierjunges' = DULAT ʕl (III) 'offspring'",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "17:6",
+      "label": "ʿl₃",
+      "page": "17",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "159:1",
+      "label": "ʕwl",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "159",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ULR-02218",
+  "language": "ugaritic",
+  "lemma": "mnmn",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PRON; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "irgendjemand",
+        "en": "anyone",
+        "he": "מישהו",
+        "ru": "кто-нибудь",
+        "uk": "хтось"
+      },
+      "id": "ULR-02218-1",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2779",
+      "label": "mnmn",
+      "page": "557",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|m| (2)#19",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mnmn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "75:6",
+      "label": "mnmn",
+      "page": "75",
+      "source": "kwu"
+    }
+  ]
+}

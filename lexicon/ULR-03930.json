@@ -1,0 +1,92 @@
+{
+  "homonym": "I",
+  "id": "ULR-03930",
+  "language": "ugaritic",
+  "lemma": "šmm",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Himmel",
+        "en": "heavens, sky",
+        "he": "שמיים",
+        "ru": "небеса, небо",
+        "uk": "небеса, небо"
+      },
+      "id": "ULR-03930-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4075",
+      "label": "šmm (I)",
+      "page": "814–815",
+      "source": "dulat"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "2:|s1-m-w/y|#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šmm",
+      "note": "'sky, heaven(s)' (confirming the auto-link)",
+      "sense": "ULR-03930-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šmm",
+      "note": "'Himmel' = heavens",
+      "sense": "ULR-03930-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "120:11",
+      "label": "šmm",
+      "page": "120",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 826, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "328:2",
+      "label": "šm(y)m",
+      "page": "328",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "HEAVEN",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "182:1",
+      "label": "šmy",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "182",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

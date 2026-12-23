@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00566",
+  "language": "ugaritic",
+  "lemma": "/ṭ-ʕ-n/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "durchbohren, erstechen, verletzen, schlagen, zerstören",
+        "en": "to run through, stab, hurt, smite, destroy",
+        "he": "לדקור, לשפד, לפצוע, להכות, להשמיד",
+        "ru": "пронзать, закалывать, ранить, поражать, уничтожать",
+        "uk": "проколювати, заколювати, ранити, уражати, знищувати"
+      },
+      "id": "ULR-00566-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4406",
+      "label": "/ṭ-ʕ-n/",
+      "page": "873",
+      "source": "dulat"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "2:|ṭ-ʕ-n|#1",
+      "note": "'to run through, stab to death; hurt' = DULAT /ṭ-ʕ-n/ 'smite, destroy'",
+      "sense": "ULR-00566-1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṭˁn",
+      "note": "the same verb as /ṭ-ʕ-n/; KWU 130:4 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "130:4",
+      "label": "√ṭʿn",
+      "page": "130",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled /ṭ-ʕ-n/ in DULAT; cites DUL 886, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "341:1",
+      "label": "ṭʿn",
+      "page": "341",
+      "source": "halayqa"
+    }
+  ]
+}

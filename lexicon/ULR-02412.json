@@ -1,0 +1,51 @@
+{
+  "id": "ULR-02412",
+  "language": "ugaritic",
+  "lemma": "mḏrn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Schwert",
+        "en": "broadsword",
+        "he": "חרב",
+        "ru": "меч",
+        "uk": "меч"
+      },
+      "id": "ULR-02412-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2635",
+      "label": "mḏrn",
+      "page": "524",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mḏrn",
+      "key": "2:|m-S-r| (1)#3",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "532b-309",
+      "label": "mḏrn",
+      "page": "532",
+      "source": "richter"
+    }
+  ]
+}

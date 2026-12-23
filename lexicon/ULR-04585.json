@@ -1,0 +1,75 @@
+{
+  "id": "ULR-04585",
+  "language": "ugaritic",
+  "lemma": "ḫrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Höhle, Grab",
+        "en": "cave, grave",
+        "he": "מערה, קבר",
+        "ru": "пещера, могила",
+        "uk": "печера, могила"
+      },
+      "id": "ULR-04585-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2123",
+      "label": "ḫrt",
+      "page": "403–404",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫrt",
+      "key": "1:|x-r-r/y| (1)#9",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫrt",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫrt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "53:3",
+      "label": "ḫrt",
+      "page": "53",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "129:4",
+      "label": "ḫry",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "129",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

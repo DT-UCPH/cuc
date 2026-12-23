@@ -1,0 +1,64 @@
+{
+  "homonym": "I",
+  "id": "ULR-04867",
+  "language": "ugaritic",
+  "lemma": "ṯnt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "ein Ledergegenstand",
+        "en": "a leather object",
+        "he": "חפץ עור",
+        "ru": "кожаное изделие",
+        "uk": "шкіряний виріб"
+      },
+      "id": "ULR-04867-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4585",
+      "label": "ṯnt (I)",
+      "page": "910",
+      "source": "dulat"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "ṯnt-II",
+      "note": "Textilerzeugnis = leather/textile object.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "134:17",
+      "label": "ṯnt₂",
+      "page": "134",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "key": "543a-325",
+      "label": "ṯnt",
+      "page": "543",
+      "source": "richter"
+    }
+  ]
+}

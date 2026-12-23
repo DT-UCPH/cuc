@@ -1,0 +1,52 @@
+{
+  "id": "ULR-04359",
+  "language": "ugaritic",
+  "lemma": "ḥkmt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Weisheit",
+        "en": "wisdom",
+        "he": "חכמה",
+        "ru": "мудрость",
+        "uk": "мудрість"
+      },
+      "id": "ULR-04359-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1842",
+      "label": "ḥkmt",
+      "page": "353",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥkmt",
+      "key": "1:|ħ-k-m|#6",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 358, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "156:5",
+      "label": "(ḥkmt/h",
+      "page": "156",
+      "source": "halayqa"
+    }
+  ]
+}

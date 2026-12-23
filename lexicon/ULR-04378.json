@@ -1,0 +1,117 @@
+{
+  "homonym": "I",
+  "id": "ULR-04378",
+  "language": "ugaritic",
+  "lemma": "ḥmr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Esel",
+        "en": "donkey",
+        "he": "חמור",
+        "ru": "осёл",
+        "uk": "осел"
+      },
+      "id": "ULR-04378-1",
+      "pos": "noun"
+    },
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Eselslast (Hohlmaß); Haufen",
+        "en": "donkey-load (a measure of capacity); heap",
+        "he": "משא חמור (מידת נפח); ערמה",
+        "ru": "ослиный вьюк (мера); куча",
+        "uk": "ослячий в'юк (міра); купа"
+      },
+      "id": "ULR-04378-2",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1865",
+      "label": "ḥmr (I)",
+      "page": "358–359",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥmr (I)",
+      "key": "1:|ħ-m-r| (1)#4",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥmr",
+      "note": "'donkey' (confirming the auto-link)",
+      "sense": "ULR-04378-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥmr-I",
+      "note": "'Esel' = donkey",
+      "sense": "ULR-04378-1",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥmr-II",
+      "note": "'ein Hohlmaß (im Umfang einer Eselslast); Haufen' — DULAT keeps this inside ḥmr (I), whose gloss is 'donkey, load (measure of capacity), heap'",
+      "sense": "ULR-04378-2",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "45:11",
+      "label": "ḥmr₁",
+      "page": "45",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "45:12",
+      "label": "ḥmr₂",
+      "page": "45",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 363, the page of the DULAT article; 9 KTU lines in common with DULAT; same gloss",
+      "key": "159:2",
+      "label": "ḥmr",
+      "page": "159",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 364, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "159:3",
+      "label": "ḥmr",
+      "page": "159",
+      "source": "halayqa"
+    }
+  ]
+}

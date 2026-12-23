@@ -1,0 +1,63 @@
+{
+  "homonym": "II",
+  "id": "ULR-01017",
+  "language": "ugaritic",
+  "lemma": "bd",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Trennung, Absonderung; allein",
+        "en": "separation, isolation; alone",
+        "he": "הפרדה, בידוד; לבד",
+        "ru": "отделение, изоляция; в одиночестве",
+        "uk": "відокремлення, ізоляція; на самоті"
+      },
+      "id": "ULR-01017-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1157",
+      "label": "bd (II)",
+      "page": "211",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states bd (II)",
+      "key": "1:|b-d-d|#3",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 214, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "103:4",
+      "label": "bd",
+      "page": "103",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0886",
+      "label": "buddudu",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "480",
+      "source": "eda"
+    }
+  ],
+  "variants": [
+    "ULR-01990"
+  ]
+}

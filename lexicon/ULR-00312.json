@@ -1,0 +1,74 @@
+{
+  "id": "ULR-00312",
+  "language": "ugaritic",
+  "lemma": "/s-r-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "untergehen",
+        "en": "to set (of the sun), sink",
+        "he": "לשקוע",
+        "ru": "заходить (о солнце)",
+        "uk": "заходити (про сонце)"
+      },
+      "id": "ULR-00312-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3818",
+      "label": "/s-r-r/",
+      "page": "759",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|s-r-r| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "111:10",
+      "label": "√srr",
+      "page": "111",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "142:2",
+      "label": "ystrn",
+      "page": "142",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 771, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "301:1",
+      "label": "srr / swr",
+      "page": "301",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "srr-II",
+      "note": "the article is about the setting of the sun",
+      "source": "lupt"
+    }
+  ]
+}

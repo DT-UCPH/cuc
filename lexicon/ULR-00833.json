@@ -1,0 +1,76 @@
+{
+  "homonym": "I",
+  "id": "ULR-00833",
+  "language": "ugaritic",
+  "lemma": "ảpn",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Rad",
+        "en": "wheel",
+        "he": "גלגל",
+        "ru": "колесо",
+        "uk": "колесо"
+      },
+      "id": "ULR-00833-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "502",
+      "label": "ảpn (I)",
+      "page": "86–87",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảpn (I)",
+      "key": "1:|ʔ-p-n| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ảpn",
+      "note": "'wheel' (confirming the auto-link)",
+      "sense": "ULR-00833-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "apn-I",
+      "note": "'Rad' = wheel",
+      "sense": "ULR-00833-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "6:8",
+      "label": "apn₁",
+      "page": "6",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 90, the page of the DULAT article; 5 KTU lines in common with DULAT; same gloss",
+      "key": "58:3",
+      "label": "ʾ(a)pn",
+      "page": "58",
+      "source": "halayqa"
+    }
+  ]
+}

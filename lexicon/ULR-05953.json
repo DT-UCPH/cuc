@@ -1,0 +1,48 @@
+{
+  "homonym": "II",
+  "id": "ULR-05953",
+  "language": "ugaritic",
+  "lemma": "mảt",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "was?",
+        "en": "what?",
+        "he": "מה?",
+        "ru": "что?",
+        "uk": "що?"
+      },
+      "id": "ULR-05953-1",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "mảt",
+      "note": "'what?' is an interrogative homonym, not DULAT's cross-reference to plural numeral mảt",
+      "sense": "ULR-05953-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "mat",
+      "note": "'was?' is the same interrogative homonym as Huehnergard mảt, distinct from the plural numeral",
+      "sense": "ULR-05953-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "67:7",
+      "label": "mat",
+      "page": "67",
+      "source": "kwu"
+    }
+  ]
+}

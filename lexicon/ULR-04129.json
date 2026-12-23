@@ -1,0 +1,62 @@
+{
+  "homonym": "I",
+  "id": "ULR-04129",
+  "language": "ugaritic",
+  "lemma": "ʕl",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "auf, über; gegen; betreffs",
+        "en": "upon, on; against; concerning",
+        "he": "על, מעל; נגד; בעניין",
+        "ru": "на; против; относительно",
+        "uk": "на; проти; щодо"
+      },
+      "id": "ULR-04129-1",
+      "pos": "preposition"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "908",
+      "label": "ʕl (I)",
+      "page": "151–153",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ʕl (I)",
+      "key": "1:|ʕ-l-y|#8",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ʿl",
+      "note": "prep. 'on, upon; over, against; concerning'",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ˁl-I",
+      "note": "'auf, zu Lasten von' = DULAT ʕl (I) prep.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 155, the page of the DULAT article; 20 KTU lines in common with DULAT; same gloss",
+      "key": "78:1",
+      "label": "ʿl",
+      "page": "78",
+      "source": "halayqa"
+    }
+  ]
+}

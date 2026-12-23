@@ -1,0 +1,59 @@
+{
+  "id": "ULR-04579",
+  "language": "ugaritic",
+  "lemma": "ḫrn",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Karawane",
+        "en": "caravan",
+        "he": "שיירה",
+        "ru": "караван",
+        "uk": "караван"
+      },
+      "id": "ULR-04579-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2109",
+      "label": "ḫrn",
+      "page": "400",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḫrn",
+      "key": "1:|x-r(-n)|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "ḫrn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "52:15",
+      "label": "ḫrn",
+      "page": "52",
+      "source": "kwu"
+    }
+  ]
+}

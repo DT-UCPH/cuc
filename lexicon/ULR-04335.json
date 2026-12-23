@@ -1,0 +1,84 @@
+{
+  "homonym": "I",
+  "id": "ULR-04335",
+  "language": "ugaritic",
+  "lemma": "ḥbl",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Seil, Strick; Verband, Schwarm",
+        "en": "cord, rope, mooring rope; band, flock",
+        "he": "חבל; להקה, קבוצה",
+        "ru": "верёвка, канат; связка, стая",
+        "uk": "мотузка, канат; в'язка, зграя"
+      },
+      "id": "ULR-04335-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1809",
+      "label": "ḥbl (I)",
+      "page": "347",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ḥbl (I)",
+      "key": "1:|ħ-b-l|#7",
+      "source": "glos"
+    },
+    {
+      "confidence": 4.0,
+      "decided": "auto",
+      "evidence": "scored 4.00 vs 3.00",
+      "key": "ḥbl",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "ḥbl-I",
+      "note": "'Seil, Strick; Verband = Schwarm, Gruppe' = DULAT ḥbl (I)",
+      "sense": "ULR-04335-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "43:7",
+      "label": "ḥbl₁",
+      "page": "43",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 352, the page of the DULAT article; 6 KTU lines in common with DULAT; same gloss",
+      "key": "152:4",
+      "label": "ḥbl",
+      "page": "152",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "123:1",
+      "label": "ḥbl",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "123",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

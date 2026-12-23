@@ -1,0 +1,82 @@
+{
+  "homonym": "I",
+  "id": "ULR-01578",
+  "language": "ugaritic",
+  "lemma": "ỉln",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Gottheit, Gott",
+        "en": "deity, god; divine being",
+        "he": "אלוהות, אל",
+        "ru": "божество, бог",
+        "uk": "божество, бог"
+      },
+      "id": "ULR-01578-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "327",
+      "label": "ỉln (I)",
+      "page": "57",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ỉln (I)",
+      "key": "1:|ʔ-l| (2)#7",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "iln",
+      "note": "'Gott, Göttlicher' = DULAT ỉln (I) 'deity, god'",
+      "sense": "ULR-01578-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "10:2",
+      "label": "iln",
+      "page": "10",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 59, the page of the DULAT article; 4 KTU lines in common with DULAT; same gloss",
+      "key": "47:3",
+      "label": "(i)ln",
+      "page": "47",
+      "source": "halayqa"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "GOD (I)",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "OAK",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

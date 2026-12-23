@@ -1,0 +1,47 @@
+{
+  "id": "ULR-05303",
+  "language": "ugaritic",
+  "lemma": "trp",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "EUPT (LUPT trp): verb 2; gloss: KWU, LUPT",
+      "gloss": {
+        "de": "verachten, verderben",
+        "en": "to despise, ruin",
+        "he": "לבזות",
+        "ru": "презирать, губить",
+        "uk": "зневажати, губити"
+      },
+      "id": "ULR-05303-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "trp",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "129:5",
+      "label": "√trp",
+      "page": "129",
+      "source": "kwu"
+    },
+    {
+      "by": "ddd-links",
+      "decided": "review",
+      "key": "TERAPHIM",
+      "note": "The article discusses this word.",
+      "source": "ddd"
+    }
+  ]
+}

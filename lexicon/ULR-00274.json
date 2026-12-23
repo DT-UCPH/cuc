@@ -1,0 +1,86 @@
+{
+  "id": "ULR-00274",
+  "language": "ugaritic",
+  "lemma": "/q-r-ʔ/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "rufen, schreien, herbeirufen oder einladen",
+        "en": "to call, shout, summon or invite",
+        "he": "לקרוא, לצעוק, לזמן או להזמין",
+        "ru": "звать, кричать, призывать или приглашать",
+        "uk": "кликати, кричати, скликати або запрошувати"
+      },
+      "id": "ULR-00274-1",
+      "pos": "root",
+      "stem": "G"
+    },
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "anrufen, beschwören oder verkünden",
+        "en": "to invoke, conjure or proclaim",
+        "he": "להזעיק, להשביע או להכריז",
+        "ru": "взывать, заклинать или провозглашать",
+        "uk": "взивати, заклинати або проголошувати"
+      },
+      "id": "ULR-00274-2",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3519",
+      "label": "/q-r-ʔ/",
+      "page": "697–698",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /q-r-ʔ/",
+      "key": "1:|ḳ-r-ʔ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "√qrʾ",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "qrˀ",
+      "note": "the same verb as /q-r-ʔ/; KWU 100:12 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT; same gloss",
+      "key": "100:12",
+      "label": "√qrʾ",
+      "page": "100",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 708, the page of the DULAT article; 11 KTU lines in common with DULAT; same gloss",
+      "key": "269:2",
+      "label": "qr’",
+      "page": "269",
+      "source": "halayqa"
+    }
+  ]
+}

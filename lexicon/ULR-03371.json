@@ -1,0 +1,59 @@
+{
+  "id": "ULR-03371",
+  "language": "ugaritic",
+  "lemma": "tʕḏr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Hilfe",
+        "en": "help",
+        "he": "עזרה",
+        "ru": "помощь",
+        "uk": "допомога"
+      },
+      "id": "ULR-03371-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4206",
+      "label": "tʕḏr",
+      "page": "843",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-ð-r|#17",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "tˁḏr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "125:9",
+      "label": "tʿḏr",
+      "page": "125",
+      "source": "kwu"
+    }
+  ]
+}

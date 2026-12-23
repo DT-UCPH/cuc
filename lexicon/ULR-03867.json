@@ -1,0 +1,89 @@
+{
+  "homonym": "I",
+  "id": "ULR-03867",
+  "language": "ugaritic",
+  "lemma": "šbʕ",
+  "pos": "numeral",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "sieben",
+        "en": "seven",
+        "he": "שבע",
+        "ru": "семь",
+        "uk": "сім"
+      },
+      "id": "ULR-03867-1",
+      "pos": "numeral"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3972",
+      "label": "šbʕ (I)",
+      "page": "790–792",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states šbʕ (I)",
+      "key": "2:|s1-b-ʕ|#3",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "šbˁ-IV",
+      "note": "sieben = seven.",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šbʿ-I",
+      "note": "num. 'seven'",
+      "sense": "ULR-03867-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "šbˁ-VI",
+      "note": "'Siebenzahl' = a collective use of the numeral seven, which DULAT keeps in šbʕ (I)",
+      "sense": "ULR-03867-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "117:12",
+      "label": "šbʿ₂",
+      "page": "117",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 801, the page of the DULAT article; 24 KTU lines in common with DULAT; same gloss",
+      "key": "318:1",
+      "label": "šbʿ",
+      "page": "318",
+      "source": "halayqa"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled šbʕ in DULAT; cites DUL 802, the page of the DULAT article; 7 KTU lines in common with DULAT; same gloss",
+      "key": "318:2",
+      "label": "šbʿt/h",
+      "page": "318",
+      "source": "halayqa"
+    }
+  ]
+}

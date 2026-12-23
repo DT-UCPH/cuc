@@ -1,0 +1,43 @@
+{
+  "id": "ULR-04246",
+  "language": "ugaritic",
+  "lemma": "ʕtgr",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "enteignet",
+        "en": "expropriated",
+        "he": "מופקע",
+        "ru": "лишённый имущества",
+        "uk": "позбавлений майна"
+      },
+      "id": "ULR-04246-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1069",
+      "label": "ʕtgr",
+      "page": "188",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-g-r|#2",
+      "source": "glos"
+    }
+  ]
+}

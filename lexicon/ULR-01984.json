@@ -1,0 +1,80 @@
+{
+  "homonym": "II",
+  "id": "ULR-01984",
+  "language": "ugaritic",
+  "lemma": "l",
+  "pos": "functor",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "nicht",
+        "en": "not",
+        "he": "לא",
+        "ru": "не",
+        "uk": "не"
+      },
+      "id": "ULR-01984-1",
+      "pos": "adverb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2450",
+      "label": "l (II)",
+      "page": "478–481",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states l (II)",
+      "key": "2:|l| (2)#2",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "l-III",
+      "note": "SHIFT: adv. 'not' = DULAT l (II), not l (III)",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "l-II",
+      "note": "'nicht (Negation)' = DULAT l (II) 'no, not'",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "62:6",
+      "label": "l₂",
+      "page": "62",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 482, the page of the DULAT article; 8 KTU lines in common with DULAT; same gloss",
+      "key": "198:1",
+      "label": "l()",
+      "page": "198",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "141:2",
+      "label": "l1",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "141",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

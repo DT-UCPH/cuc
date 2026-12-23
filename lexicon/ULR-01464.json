@@ -1,0 +1,43 @@
+{
+  "id": "ULR-01464",
+  "language": "ugaritic",
+  "lemma": "hmrt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Grube",
+        "en": "pit, sink",
+        "he": "מהמורה",
+        "ru": "яма, сток",
+        "uk": "яма, стік"
+      },
+      "id": "ULR-01464-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1760",
+      "label": "hmrt",
+      "page": "337",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|h-m-r|#1",
+      "source": "glos"
+    }
+  ]
+}

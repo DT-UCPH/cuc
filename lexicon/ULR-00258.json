@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00258",
+  "language": "ugaritic",
+  "lemma": "/p-ʕ-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon, reviewed CUC",
+      "gloss": {
+        "de": "den Mund auftun, ausrufen",
+        "en": "to open the mouth, proclaim",
+        "he": "לפעור פה, להכריז",
+        "ru": "раскрывать рот, возглашать",
+        "uk": "розкривати рота, проголошувати"
+      },
+      "id": "ULR-00258-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3249",
+      "label": "/p-ʕ-r/",
+      "page": "650",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-ʕ-r/",
+      "key": "2:|p-ʕ-r|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "pˁr",
+      "note": "the same verb as /p-ʕ-r/; KWU 94:4 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "94:4",
+      "label": "√pʿr",
+      "page": "94",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0126",
+      "label": "PaƆrītu",
+      "note": "The article compares this verb with an Akkadian word of the same root.",
+      "page": "84",
+      "source": "eda"
+    }
+  ]
+}

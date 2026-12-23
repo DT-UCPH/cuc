@@ -1,0 +1,56 @@
+{
+  "id": "ULR-00831",
+  "language": "ugaritic",
+  "lemma": "ảphn",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PART; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "dann, sogleich",
+        "en": "then, thereupon",
+        "he": "אז, מיד",
+        "ru": "затем, тотчас",
+        "uk": "потім, одразу"
+      },
+      "id": "ULR-00831-1",
+      "pos": "particle"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "500",
+      "label": "ảphn",
+      "page": "86",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʔ-p(-p)| (1)#4",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "aphn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common with DULAT",
+      "key": "6:7",
+      "label": "aphn",
+      "page": "6",
+      "source": "kwu"
+    }
+  ]
+}

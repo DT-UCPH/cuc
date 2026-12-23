@@ -1,0 +1,59 @@
+{
+  "id": "ULR-03695",
+  "language": "ugaritic",
+  "lemma": "yġl",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "unfruchtbares Land",
+        "en": "barren land",
+        "he": "אדמה בור",
+        "ru": "бесплодная земля",
+        "uk": "неродюча земля"
+      },
+      "id": "ULR-03695-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4768",
+      "label": "yġl",
+      "page": "945–946",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states yġl",
+      "key": "2:|w-γ-l|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "yġl",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "139:3",
+      "label": "yġl*",
+      "page": "139",
+      "source": "kwu"
+    }
+  ]
+}

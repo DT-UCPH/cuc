@@ -1,0 +1,40 @@
+{
+  "id": "ULR-05100",
+  "language": "ugaritic",
+  "lemma": "lpn",
+  "pos": "functor",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "LUPT: l (I) with pn; Wiktionary: a preposition",
+      "gloss": {
+        "de": "vor",
+        "en": "before",
+        "he": "לפני",
+        "ru": "перед",
+        "uk": "перед"
+      },
+      "id": "ULR-05100-1",
+      "pos": "preposition"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "lpn",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "65:14",
+      "label": "lpn",
+      "page": "65",
+      "source": "kwu"
+    }
+  ]
+}

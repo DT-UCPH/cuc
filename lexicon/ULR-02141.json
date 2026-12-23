@@ -1,0 +1,67 @@
+{
+  "homonym": "I",
+  "id": "ULR-02141",
+  "language": "ugaritic",
+  "lemma": "mk",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Grube, Senke; Pfütze, Sumpf",
+        "en": "pit, hollow; large puddle, bog",
+        "he": "בור, שקע; שלולית, ביצה",
+        "ru": "яма, впадина; лужа, топь",
+        "uk": "яма, западина; калюжа, багно"
+      },
+      "id": "ULR-02141-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2690",
+      "label": "mk (I)",
+      "page": "536",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states mk (I)",
+      "key": "2:|m-k(-k)|#2",
+      "source": "glos"
+    },
+    {
+      "by": "lupt_dulat_homonyms.json",
+      "decided": "reviewed",
+      "key": "mk-II",
+      "note": "Grube, Senke = puddle/bog.",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "72:1",
+      "label": "mk₂",
+      "page": "72",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 542, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "236:2",
+      "label": "mk(h)",
+      "page": "236",
+      "source": "halayqa"
+    }
+  ]
+}

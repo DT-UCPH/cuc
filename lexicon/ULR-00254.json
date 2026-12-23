@@ -1,0 +1,67 @@
+{
+  "id": "ULR-00254",
+  "language": "ugaritic",
+  "lemma": "/p-t(-y)/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "verführen",
+        "en": "to seduce",
+        "he": "לפתות",
+        "ru": "соблазнять",
+        "uk": "спокушати"
+      },
+      "id": "ULR-00254-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3418",
+      "label": "/p-t(-y)/",
+      "page": "676",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /p-t(-y)/",
+      "key": "2:|p-t-y|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "pty",
+      "note": "the same verb as /p-t(-y)/; KWU 97:10 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "97:10",
+      "label": "√pty",
+      "page": "97",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "spelled /p-t(-y)/ in DULAT; cites DUL 687, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "261:3",
+      "label": "pty/h",
+      "page": "261",
+      "source": "halayqa"
+    }
+  ]
+}

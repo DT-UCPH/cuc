@@ -1,0 +1,68 @@
+{
+  "homonym": "II",
+  "id": "ULR-03292",
+  "language": "ugaritic",
+  "lemma": "tp",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Aussehen, Schönheit, Antlitz",
+        "en": "aspect, beauty, countenance",
+        "he": "מראה, יופי, פנים",
+        "ru": "облик, красота, внешность",
+        "uk": "вигляд, краса, обличчя"
+      },
+      "id": "ULR-03292-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4334",
+      "label": "tp (II)",
+      "page": "861",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states tp (II)",
+      "key": "2:|w-p-y|#6",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "tp-II",
+      "note": "'Schönheit' = DULAT tp (II) 'aspect', supported by GlOS 'beauty; countenance'",
+      "sense": "ULR-03292-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "128:9",
+      "label": "tp₂",
+      "page": "128",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "1 KTU line in common with DULAT; kwu 128:9 fits better",
+      "key": "128:10",
+      "label": "tp",
+      "page": "128",
+      "source": "kwu"
+    }
+  ]
+}

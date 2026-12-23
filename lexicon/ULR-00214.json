@@ -1,0 +1,59 @@
+{
+  "homonym": "II",
+  "id": "ULR-00214",
+  "language": "ugaritic",
+  "lemma": "/n-s-y/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "entfernen",
+        "en": "to remove",
+        "he": "להסיע, להרחיק",
+        "ru": "удалять",
+        "uk": "віддаляти"
+      },
+      "id": "ULR-00214-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3183",
+      "label": "/n-s-y/ (II)",
+      "page": "636–637",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states /n-s-y/ (II)",
+      "key": "2:|n-s-y| (2)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "nsy",
+      "note": "the LUPT root nsy is the root /n-s-y/ (II); the homonym needs checking",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "90:11",
+      "label": "√nsy/w",
+      "page": "90",
+      "source": "kwu"
+    }
+  ]
+}

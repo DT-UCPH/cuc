@@ -1,0 +1,75 @@
+{
+  "id": "ULR-03366",
+  "language": "ugaritic",
+  "lemma": "tʕdt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Bezeugung, Gesandtschaft",
+        "en": "testimony, embassy",
+        "he": "תעודה",
+        "ru": "свидетельство, посольство",
+        "uk": "свідчення, посольство"
+      },
+      "id": "ULR-03366-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4205",
+      "label": "tʕdt",
+      "page": "843",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|w-ʕ-d|#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "tʿdt",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "tˁdt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "125:8",
+      "label": "tʿdt",
+      "page": "125",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 856, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "95:2",
+      "label": "tʿ(w)dt/h",
+      "page": "95",
+      "source": "halayqa"
+    }
+  ]
+}

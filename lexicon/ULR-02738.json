@@ -1,0 +1,85 @@
+{
+  "homonym": "I",
+  "id": "ULR-02738",
+  "language": "ugaritic",
+  "lemma": "pr",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Frucht",
+        "en": "fruit",
+        "he": "פרי",
+        "ru": "плод, фрукт",
+        "uk": "плід, фрукт"
+      },
+      "id": "ULR-02738-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3349",
+      "label": "pr (I)",
+      "page": "667",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pr (I)",
+      "key": "2:|p-r(-w/y)| (1)#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "pr",
+      "note": "'fruit' (confirming the auto-link)",
+      "sense": "ULR-02738-1",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "pr-I",
+      "note": "'(Baum-)Frucht, Obst' = fruit",
+      "sense": "ULR-02738-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "96:3",
+      "label": "pr₁",
+      "page": "96",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 678, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "259:3",
+      "label": "pr",
+      "page": "259",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0388",
+      "label": "parû",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "228",
+      "source": "eda"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ULR-00706",
+  "language": "ugaritic",
+  "lemma": "ảgzrt",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, Halayqa, GlOS, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "begierig, sehnsüchtig",
+        "en": "eager, longing",
+        "he": "להוטה, משתוקקת",
+        "ru": "жаждущая, тоскующая",
+        "uk": "жадібна, тужлива"
+      },
+      "id": "ULR-00706-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "180",
+      "label": "ảgzrt",
+      "page": "28",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ảgzrt",
+      "key": "1:|g-z-r|#7",
+      "source": "glos"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 29, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
+      "key": "141:3",
+      "label": "(ʾa)gzr(t)",
+      "page": "141",
+      "source": "halayqa"
+    }
+  ]
+}

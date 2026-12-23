@@ -1,0 +1,52 @@
+{
+  "id": "ULR-02146",
+  "language": "ugaritic",
+  "lemma": "mknpt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, CUC lexicon",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Spannweite; Zinnen",
+        "en": "span; battlements",
+        "he": "מוטת כנפיים; חומה",
+        "ru": "размах; зубцы стены",
+        "uk": "розмах; зубці стіни"
+      },
+      "id": "ULR-02146-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2697",
+      "label": "mknpt",
+      "page": "537",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mknpt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "72:4",
+      "label": "mknpt",
+      "page": "72",
+      "source": "kwu"
+    }
+  ]
+}

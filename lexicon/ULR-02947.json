@@ -1,0 +1,68 @@
+{
+  "id": "ULR-02947",
+  "language": "ugaritic",
+  "lemma": "qṣḥ",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Kreuzkümmel",
+        "en": "cumin",
+        "he": "קצח",
+        "ru": "тмин",
+        "uk": "кмин"
+      },
+      "id": "ULR-02947-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3553",
+      "label": "qṣḥ",
+      "page": "705",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states qṣḥ",
+      "key": "1:|ḳ-ṣ-ħ|#1",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "qṣḥ",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "102:1",
+      "label": "qṣḥ*",
+      "page": "102",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "273:2",
+      "label": "qṣḥ",
+      "page": "273",
+      "source": "halayqa"
+    }
+  ]
+}

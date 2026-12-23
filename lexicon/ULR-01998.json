@@ -1,0 +1,68 @@
+{
+  "id": "ULR-01998",
+  "language": "ugaritic",
+  "lemma": "lbnt",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon, reviewed CUC",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Ziegel",
+        "en": "brick",
+        "he": "לבנה",
+        "ru": "кирпич",
+        "uk": "цегла"
+      },
+      "id": "ULR-01998-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2472",
+      "label": "lbnt",
+      "page": "487–488",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|l-b-n| (2)#5",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "lbnt",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "63:14",
+      "label": "lbnt",
+      "page": "63",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "201:2",
+      "label": "lbnt/h",
+      "page": "201",
+      "source": "halayqa"
+    }
+  ]
+}

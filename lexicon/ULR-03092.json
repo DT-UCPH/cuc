@@ -1,0 +1,68 @@
+{
+  "homonym": "II",
+  "id": "ULR-03092",
+  "language": "ugaritic",
+  "lemma": "sk",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Höhle, Lager; Dickicht",
+        "en": "den, lair; thicket",
+        "he": "מאורה; סבך",
+        "ru": "логово; чаща",
+        "uk": "лігво; хащі"
+      },
+      "id": "ULR-03092-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3750",
+      "label": "sk (II)",
+      "page": "745",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states sk (II)",
+      "key": "2:|s-k-k| (1)#5",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "sk-II",
+      "note": "'Dickicht' belongs with DULAT sk (II) 'den, cove', not the garment",
+      "sense": "ULR-03092-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "110:3",
+      "label": "sk₂",
+      "page": "110",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 756, the page of the DULAT article; 1 KTU line in common with DULAT",
+      "key": "295:7",
+      "label": "sk",
+      "page": "295",
+      "source": "halayqa"
+    }
+  ]
+}

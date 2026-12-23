@@ -1,0 +1,59 @@
+{
+  "id": "ULR-04807",
+  "language": "ugaritic",
+  "lemma": "ṯlb",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: N; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "Flöte",
+        "en": "flute",
+        "he": "חליל",
+        "ru": "флейта",
+        "uk": "флейта"
+      },
+      "id": "ULR-04807-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4518",
+      "label": "ṯlb",
+      "page": "892",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states ṯlb",
+      "key": "2:|θ-l-b|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ṯlb",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "133:5",
+      "label": "ṯlb",
+      "page": "133",
+      "source": "kwu"
+    }
+  ]
+}

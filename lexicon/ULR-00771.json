@@ -1,0 +1,46 @@
+{
+  "homonym": "III",
+  "id": "ULR-00771",
+  "language": "ugaritic",
+  "lemma": "ảmn",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, Halayqa, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "treu",
+        "en": "faithful",
+        "he": "נאמן",
+        "ru": "верный",
+        "uk": "вірний"
+      },
+      "id": "ULR-00771-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "409",
+      "label": "ảmn (III)",
+      "page": "69",
+      "source": "dulat"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 71, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "51:3",
+      "label": "(a)mn",
+      "page": "51",
+      "source": "halayqa"
+    }
+  ]
+}

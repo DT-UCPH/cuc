@@ -1,0 +1,58 @@
+{
+  "id": "ULR-00564",
+  "language": "ugaritic",
+  "lemma": "/ṭ-l-l/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, KWU, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "tauen",
+        "en": "to fall as dew",
+        "he": "לטלל",
+        "ru": "выпадать росой",
+        "uk": "випадати росою"
+      },
+      "id": "ULR-00564-1",
+      "pos": "verb"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4423",
+      "label": "/ṭ-l-l/",
+      "page": "876",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|ṭ-l-l|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ṭll",
+      "note": "the same verb as /ṭ-l-l/; KWU 130:13 describes it",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "130:13",
+      "label": "√ṭll",
+      "page": "130",
+      "source": "kwu"
+    }
+  ]
+}

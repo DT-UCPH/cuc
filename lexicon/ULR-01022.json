@@ -1,0 +1,68 @@
+{
+  "id": "ULR-01022",
+  "language": "ugaritic",
+  "lemma": "bddy",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, KWU, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "allein",
+        "en": "alone",
+        "he": "בודד",
+        "ru": "одинокий",
+        "uk": "самотній"
+      },
+      "id": "ULR-01022-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1163",
+      "label": "bddy",
+      "page": "214",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|b-d-d|#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "bddy",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "23:7",
+      "label": "bddy",
+      "page": "23",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "P0886",
+      "label": "buddudu",
+      "note": "The article compares this word with an Akkadian one.",
+      "page": "480",
+      "source": "eda"
+    }
+  ]
+}

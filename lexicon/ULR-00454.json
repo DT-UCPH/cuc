@@ -1,0 +1,65 @@
+{
+  "id": "ULR-00454",
+  "language": "ugaritic",
+  "lemma": "/ʕ-b-r/",
+  "pos": "verb",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "vorübergehen, durchqueren, überqueren",
+        "en": "to pass, go through, cross",
+        "he": "לעבור, לחצות",
+        "ru": "проходить, проезжать, пересекать",
+        "uk": "проходити, проїжджати, перетинати"
+      },
+      "id": "ULR-00454-1",
+      "pos": "root",
+      "stem": "G"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "849",
+      "label": "/ʕ-b-r/",
+      "page": "141–142",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-b-r|#1",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "ˁbr",
+      "note": "'vorübergehen, vorbeifahren, überqueren' is the verbal root /ʕ-b-r/, not passer-by or the personal name",
+      "sense": "ULR-00454-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "15:5",
+      "label": "√ʿbr",
+      "page": "15",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 145, the page of the DULAT article; 3 KTU lines in common with DULAT; same gloss",
+      "key": "74:2",
+      "label": "br",
+      "page": "74",
+      "source": "halayqa"
+    }
+  ]
+}

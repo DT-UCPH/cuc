@@ -1,0 +1,58 @@
+{
+  "id": "ULR-gt9cr2",
+  "language": "ugaritic",
+  "lemma": "pġt",
+  "pos": "proper_name",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Pughat, Schwester Aqhats und Tochter Daniils",
+        "en": "Pughat, sister of Aqhat and daughter of Daniil",
+        "he": "פגת, אחותו של אקהת ובתו של דנאל",
+        "ru": "Пугхат, сестра Акхата и дочь Даниила",
+        "uk": "Пугат, сестра Акхата й донька Даніїла"
+      },
+      "id": "ULR-gt9cr2-1",
+      "pos": "personal_name"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3288",
+      "label": "pġt",
+      "page": "656",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states pġt",
+      "key": "2:|p-γ-y|#3",
+      "source": "glos"
+    },
+    {
+      "by": "codex-audit",
+      "decided": "reviewed",
+      "key": "pġt-II",
+      "note": "'Pūġâ/îtu, Schwester Aqhatus' is the personal-name Pughat sense",
+      "sense": "ULR-gt9cr2-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "94:12",
+      "label": "pġt",
+      "page": "94",
+      "source": "kwu"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "homonym": "I",
+  "id": "ULR-01325",
+  "language": "ugaritic",
+  "lemma": "gdl",
+  "pos": "adjective",
+  "senses": [
+    {
+      "decided": "auto",
+      "gloss": {
+        "de": "breit, weit; dick, groß",
+        "en": "broad, wide; thick, great",
+        "he": "רחב; עבה, גדול",
+        "ru": "широкий; толстый, большой",
+        "uk": "широкий; товстий, великий"
+      },
+      "id": "ULR-01325-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1519",
+      "label": "gdl (I)",
+      "page": "291",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states gdl (I)",
+      "key": "1:|g-d-l|#2",
+      "source": "glos"
+    },
+    {
+      "confidence": 5.0,
+      "decided": "auto",
+      "evidence": "scored 5.00 vs 3.00",
+      "key": "gdl",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gdl-I",
+      "note": "'dick, groß, mächtig' = DULAT gdl (I) 'broad, wide'",
+      "sense": "ULR-01325-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "34:6",
+      "label": "gdl₁",
+      "page": "34",
+      "source": "kwu"
+    }
+  ]
+}

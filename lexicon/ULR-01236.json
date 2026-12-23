@@ -1,0 +1,77 @@
+{
+  "id": "ULR-01236",
+  "language": "ugaritic",
+  "lemma": "dl",
+  "pos": "adjective",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: ADJ; gloss: DULAT, KWU, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gender": [
+        "m"
+      ],
+      "gloss": {
+        "de": "arm, schwach",
+        "en": "poor, weak",
+        "he": "דל",
+        "ru": "бедный, слабый",
+        "uk": "бідний, слабкий"
+      },
+      "id": "ULR-01236-1",
+      "pos": "adjective"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1384",
+      "label": "dl",
+      "page": "268",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states dl",
+      "key": "1:|ð-l-l|#3",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "dl",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "30:1",
+      "label": "dl",
+      "page": "30",
+      "source": "kwu"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "cites DUL 270, the page of the DULAT article; 1 KTU line in common with DULAT; same gloss",
+      "key": "122:3",
+      "label": "dl",
+      "page": "122",
+      "source": "halayqa"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "118:5",
+      "label": "dll",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "118",
+      "source": "huehnergard-syllabic"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "ULR-00034",
+  "language": "ugaritic",
+  "lemma": "-km",
+  "pos": "pronoun",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: PRON; gloss: DULAT, CUC lexicon",
+      "gloss": {
+        "de": "euer, euch",
+        "en": "your, you (pl.)",
+        "he": "שלכם, אתכם",
+        "ru": "ваш, вас",
+        "uk": "ваш, вас"
+      },
+      "id": "ULR-00034-1",
+      "pos": "pronoun"
+    },
+    {
+      "by": "Alex",
+      "decided": "reviewed",
+      "gloss": {
+        "de": "euer, euch",
+        "en": "your, you (dual)",
+        "he": "שלכם",
+        "ru": "ваш, вас",
+        "uk": "ваш, вас"
+      },
+      "id": "ULR-00034-2",
+      "pos": "pronoun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2278",
+      "label": "-km",
+      "page": "438",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "km-I",
+      "note": "the same word as -km",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|k| (1)#6",
+      "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|k| (1)#7",
+      "source": "glos"
+    },
+    {
+      "by": "Alex",
+      "decided": "reviewed",
+      "key": "km",
+      "source": "huehnergard"
+    }
+  ]
+}

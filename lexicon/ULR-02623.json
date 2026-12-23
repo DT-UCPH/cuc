@@ -1,0 +1,59 @@
+{
+  "homonym": "I",
+  "id": "ULR-02623",
+  "language": "ugaritic",
+  "lemma": "nʕmy",
+  "pos": "noun",
+  "senses": [
+    {
+      "decided": "auto",
+      "gender": [
+        "f"
+      ],
+      "gloss": {
+        "de": "Lieblichkeit; Freude, Güte, Schönheit",
+        "en": "loveliness; delight, goodness, beauty",
+        "he": "חן; עונג, טובה, יופי",
+        "ru": "прелесть; наслаждение, благо, красота",
+        "uk": "принадність; насолода, благо, краса"
+      },
+      "id": "ULR-02623-1",
+      "pos": "noun"
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3024",
+      "label": "nʕmy (I)",
+      "page": "607",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "states nʕmy (I)",
+      "key": "2:|n-ʕ-m|#13",
+      "source": "glos"
+    },
+    {
+      "by": "codex-review",
+      "decided": "reviewed",
+      "key": "nˁmy",
+      "note": "'die (überaus) Liebliche; Lieblichkeit' = DULAT nʕmy (I) 'delight, goodness, beauty', not the personal name",
+      "sense": "ULR-02623-1",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT; same gloss",
+      "key": "85:6",
+      "label": "nʿmy",
+      "page": "85",
+      "source": "kwu"
+    }
+  ]
+}

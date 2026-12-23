@@ -1,0 +1,61 @@
+{
+  "id": "ULR-00301",
+  "language": "ugaritic",
+  "lemma": "/r-ʔ-š/",
+  "pos": "verb",
+  "senses": [
+    {
+      "by": "claude-preliminary",
+      "decided": "auto",
+      "evidence": "ULR: V; gloss: DULAT, Halayqa, LUPT, GlOS, CUC lexicon",
+      "gloss": {
+        "de": "den Kopf schütteln",
+        "en": "to toss the head",
+        "he": "לנענע ראש",
+        "ru": "мотать головой",
+        "uk": "мотати головою"
+      },
+      "id": "ULR-00301-1",
+      "pos": "verb",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3592",
+      "label": "/r-ʔ-š/",
+      "page": "713",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "2:|r-ʔ-s1|#1",
+      "source": "glos"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "rˀš",
+      "note": "the LUPT root rʔš is the root /r-ʔ-š/",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "1 KTU line in common with DULAT",
+      "key": "103:7",
+      "label": "√rʾš",
+      "page": "103",
+      "source": "kwu"
+    }
+  ]
+}
