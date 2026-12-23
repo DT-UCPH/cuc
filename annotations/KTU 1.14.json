@@ -8552,7 +8552,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num.",
+          "pos": "num. card. m. sg. abs. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -8927,6 +8927,31 @@
     {
       "alternatives": [
         {
+          "analysis": "bn(I)/m",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Alt. DULAT attestation: ]bnm aqny 'may I procreate offspring'; the corpus text has ṯ where this reading has b (Martijn/Tania note the alternate reading bnm)."
+                }
+              ]
+            }
+          ],
+          "gloss": "offspring",
+          "id": "a35de558-dbf1-5e56-9e21-36e6619af685",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. acc.",
+          "reading": "bnm",
+          "writingSystem": "alphabetic"
+        },
+        {
           "analysis": "ṯn(I)&m",
           "comments": [
             {
@@ -8956,32 +8981,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "bn(I)/m",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Alt. DULAT attestation: ]bnm aqny 'may I procreate offspring'; the corpus text has ṯ where this reading has b (Martijn/Tania note the alternate reading bnm)."
-                }
-              ]
-            }
-          ],
-          "gloss": "offspring",
-          "id": "a35de558-dbf1-5e56-9e21-36e6619af685",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-01068"
-            }
-          ],
-          "parallels": [],
-          "pos": "n. m. pl. abs. acc.",
-          "reading": "bnm",
+          "pos": "num. card. m. du. abs. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -9021,6 +9021,29 @@
                   "text": "aqny 'may I procreate' (DULAT/EUPT G-PKKe 1 c. sg.)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A wish of the first person: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "725"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 725"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:22:18+00:00"
             }
           ],
           "gloss": "to acquire, procreate",
@@ -9032,7 +9055,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg.",
+          "pos": "vb G prefc. vol. 1 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -9175,6 +9198,29 @@
                 }
               ],
               "internal": true
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A wish of the first person: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "725"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 725"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:22:18+00:00"
             }
           ],
           "gloss": "to make numerous",
@@ -9186,7 +9232,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 1 c. sg.",
+          "pos": "vb D prefc. vol. 1 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -9277,15 +9323,17 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!ṯ(wb[",
+          "analysis": "!y!ṯb[",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "Weak-medial /ṯ-w-b/: preformative y is written and radical w is unexpressed; w yṯb ṯr abh il 'and the Bull, his father El, replied' (EUPT G-PKL; Huehnergard)."
+                  "text": "yṯb “he answered”, from ṯ-b “to return”: EUPT; Huehnergard."
                 }
-              ]
+              ],
+              "created": "2026-12-23T01:22:18+00:00"
             }
           ],
           "gloss": "to answer, reply",
@@ -9293,16 +9341,11 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "references": {
-                "dulat": {
-                  "label": "/ṯ-w-b/"
-                }
-              },
-              "unresolved": "not-found"
+              "id": "ULR-00571"
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -9758,7 +9801,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf.",
+          "pos": "vb G inf. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -9952,6 +9995,42 @@
                   "text": "trtḥṣ w tadm 'wash yourself and rouge yourself' (EUPT: 2 m. sg.)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An order to Kirta in the short form, beside the imperative rḥṣ: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "524"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 524"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "724"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 724"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:22:18+00:00"
             }
           ],
           "gloss": "to wash oneself",
@@ -9964,7 +10043,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Gt prefc. 2 m. sg.",
+          "pos": "vb Gt prefc. juss. 2 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -10047,7 +10126,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!(]n](ʔ&adm[",
+          "analysis": "!t=!(]n](ʔ&adm[",
           "comments": [
             {
               "content": [
@@ -10056,6 +10135,42 @@
                   "text": "Assimilated N-stem nun is reconstructed before the aleph-initial root: trtḥṣ w tadm 'wash and rouge yourself' (DULAT/EUPT; Martijn/Tania)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An order in the short form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "536"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 536"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "724"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 724"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:22:18+00:00"
             }
           ],
           "gloss": "to rouge oneself",
@@ -10067,7 +10182,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb N prefc. 2 m. sg.",
+          "pos": "vb N prefc. juss. 2 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -11194,7 +11309,7 @@
             }
           ],
           "parallels": [],
-          "pos": "rel. pn.",
+          "pos": "rel. pn. m. sg. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -13914,7 +14029,7 @@
             }
           ],
           "parallels": [],
-          "pos": "TN sg. abs. gen.",
+          "pos": "TN gender? sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -14067,7 +14182,7 @@
             }
           ],
           "parallels": [],
-          "pos": "rel. pn.",
+          "pos": "rel. pn. m. sg. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -14249,7 +14364,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num. m. sg. cstr. gen.",
+          "pos": "num. coll. m. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -14413,6 +14528,58 @@
           ],
           "parallels": [],
           "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ngb[:pass",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Let (the troops) be provisioned”, a suffix conjugation used for a wish: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "517"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 517"
+                },
+                {
+                  "kind": "text",
+                  "text": "; EUPT. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "533"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 533"
+                },
+                {
+                  "kind": "text",
+                  "text": " also considers the N stem of g-b-b, “to gather”."
+                }
+              ],
+              "created": "2026-12-23T01:22:18+00:00"
+            }
+          ],
+          "gloss": "to be provisioned",
+          "id": "8896a4fa-92c3-4fba-bf1a-ec899eb3fd30",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05551"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Gpass suffc. 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -14688,6 +14855,58 @@
           ],
           "parallels": [],
           "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ngb[:pass",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Let (the troops) be provisioned”, a suffix conjugation used for a wish: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "517"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 517"
+                },
+                {
+                  "kind": "text",
+                  "text": "; EUPT. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "533"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 533"
+                },
+                {
+                  "kind": "text",
+                  "text": " also considers the N stem of g-b-b, “to gather”."
+                }
+              ],
+              "created": "2026-12-23T01:22:18+00:00"
+            }
+          ],
+          "gloss": "to be provisioned",
+          "id": "0bfff3de-e674-435a-8623-fc8b69b29653",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05551"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Gpass suffc. 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -15138,7 +15357,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num. m. sg. abs. nom.",
+          "pos": "num. card. m. sg. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -15249,7 +15468,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num. f. pl. abs. gen.",
+          "pos": "num. card. f. pl. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -15342,7 +15561,7 @@
             }
           ],
           "parallels": [],
-          "pos": "rel. pn.",
+          "pos": "rel. pn. m. sg. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -15435,7 +15654,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr. gen.",
+          "pos": "n. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -15528,7 +15747,7 @@
             }
           ],
           "parallels": [],
-          "pos": "rel. pn.",
+          "pos": "rel. pn. m. sg. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -15621,7 +15840,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr. gen.",
+          "pos": "n. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -15651,6 +15870,53 @@
     },
     {
       "alternatives": [
+        {
+          "analysis": "hlk[:w",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "EUPT: halakū 3 m. pl."
+                }
+              ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A suffix conjugation used for a wish, “let them march”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "726"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 726"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:22:18+00:00"
+            }
+          ],
+          "gloss": "to go, march",
+          "id": "e8928110-ae9f-5149-b237-b836540d86f9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00115"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. pl.",
+          "writingSystem": "alphabetic"
+        },
         {
           "analysis": "hlk[/",
           "comments": [
@@ -15682,30 +15948,6 @@
           ],
           "parallels": [],
           "pos": "vb G act. ptcpl. m. pl. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "hlk[:w",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "EUPT: halakū 3 m. pl."
-                }
-              ]
-            }
-          ],
-          "gloss": "to go, march",
-          "id": "e8928110-ae9f-5149-b237-b836540d86f9",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00115"
-            }
-          ],
-          "parallels": [],
-          "pos": "vb G suffc. 3 m. pl.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -15798,7 +16040,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num. pl. abs.",
+          "pos": "num. card. m. pl. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -15984,7 +16226,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num. f. pl. abs. gen.",
+          "pos": "num. card. f. pl. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -16162,7 +16404,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf.",
+          "pos": "vb G inf. abs. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -16204,7 +16446,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num.",
+          "pos": "num. card. m. du. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -16246,7 +16488,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num.",
+          "pos": "num. card. m. du. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -16390,7 +16632,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf.",
+          "pos": "vb G inf. abs. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -16441,7 +16683,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num.",
+          "pos": "num. card. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -16738,7 +16980,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf.",
+          "pos": "vb G inf. abs. loc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -16770,7 +17012,31 @@
       "alternatives": [
         {
           "analysis": "!t!škr(I)[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Let the widow hire a hireling”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "726"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 726"
+                },
+                {
+                  "kind": "text",
+                  "text": "; the long form is less likely in this series of orders."
+                }
+              ],
+              "created": "2026-12-23T01:22:18+00:00"
+            }
+          ],
           "gloss": "to hire out",
           "id": "a052d919-605b-5bd7-bd27-b2cf41b104a0",
           "language": "ugaritic",
@@ -16780,7 +17046,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. juss. 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -16916,32 +17182,40 @@
           "analysis": "!y!(nš(ʔ[&u",
           "comments": [
             {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "yšu 'let him carry' (juss.)."
-                }
-              ]
-            },
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Earlier review: the form is probably passive"
-                }
-              ],
-              "internal": true
-            },
-            {
               "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "To check: Is this a jussive? The final aleph with u points to the long form, which EUPT has here (active or passive). A jussive of the singular has no vowel after the aleph. The same question is open for KTU 1.14 IV:24."
+                  "text": "The letter u shows the long form, “the sick man will take up his bed”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "621"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 621"
+                },
+                {
+                  "kind": "text",
+                  "text": ", "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "687"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 687"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
                 }
               ],
-              "created": "2026-12-22T19:00:00+00:00",
-              "internal": true
+              "created": "2026-12-23T01:22:18+00:00"
             }
           ],
           "gloss": "to lift, carry",
@@ -16954,7 +17228,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. juss. 3 m. sg.",
+          "pos": "vb G prefc. long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -17073,7 +17347,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf.",
+          "pos": "vb G inf. abs. loc.",
           "reading": "m[[s]]zl[[ym]]",
           "writingSystem": "alphabetic"
         }
@@ -17119,6 +17393,29 @@
                   "text": "Primary DULAT/EUPT G-stem reading in the paronomastic construction mzl ymzl."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Will grope his way”, parallel to the long form yšu: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "435"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 435"
+                },
+                {
+                  "kind": "text",
+                  "text": ". A wish is also possible, as in the lines around it."
+                }
+              ],
+              "created": "2026-12-23T01:22:18+00:00"
             }
           ],
           "gloss": "to grope one's way",
@@ -17130,7 +17427,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. juss. 3 m. sg.",
+          "pos": "vb G prefc. juss./long 3 m. sg.",
           "writingSystem": "alphabetic"
         },
         {
@@ -17163,7 +17460,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. juss. 3 m. sg.",
+          "pos": "vb D prefc. juss./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -17824,6 +18121,29 @@
                 }
               ],
               "internal": true
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Let them settle on the field”, without -n: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "723"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 723"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:22:18+00:00"
             }
           ],
           "gloss": "to settle",
@@ -17836,7 +18156,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. pl.",
+          "pos": "vb G prefc. juss. 3 m. pl.",
           "writingSystem": "alphabetic"
         }
       ],
