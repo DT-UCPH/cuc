@@ -92,7 +92,7 @@ rows = collections.defaultdict(list)
 loc = None
 sys.path.insert(0, f"{R}/agent")
 from tablet_json import table_lines  # noqa: E402
-for raw in table_lines(Path(f"{R}/annotations/KTU {TABLET}.json")):
+for raw in table_lines(pathlib.Path(f"{R}/annotations/KTU {TABLET}.json")):
     f = raw.split("\t")
     if f[0].startswith("#"):
         m = HDR.match(f[0]); loc = (m.group(1), int(m.group(2))) if m else None
