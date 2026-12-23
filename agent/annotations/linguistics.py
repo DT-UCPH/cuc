@@ -7,6 +7,7 @@ from pathlib import Path
 import sys
 
 from .lexemes import dulat_label
+from .pos import problems as pos_problems
 from .readings import letters, word_analyses
 
 
@@ -112,5 +113,14 @@ def lint_morphology(document: dict) -> list[dict]:
         row for row in item["alternatives"]
         if is_checked(row.get("language", "ugaritic"), annotation_fields(item, word_analyses(row)[0])[0])])]
     lines, locations = lint_rows(checked)
-    return [{**locations.get(line, {}), "severity": level, "message": message, "field": field}
-            for line, level, message, field in table_issues(document["tablet"], tuple(lines))]
+    found = [{**locations.get(line, {}), "severity": level, "message": message, "field": field}
+             for line, level, message, field in table_issues(document["tablet"], tuple(lines))]
+    return found + pos_issues(checked)
+
+
+def pos_issues(annotations: list[dict]) -> list[dict]:
+    """Where a POS does not follow the list of categories or its own analysis."""
+    return [{"annotation": item["id"], "target": item["target"]["start"], "alternative": row["id"],
+             **({"part": number} if "parts" in row else {}), "severity": severity, "message": message, "field": "pos"}
+            for item in annotations for row in item["alternatives"]
+            for number, word in enumerate(word_analyses(row)) for severity, message in pos_problems(word)]

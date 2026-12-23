@@ -3,7 +3,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!!ḥš(I)[/+k",
+          "analysis": "!!ḥš(I)[/+k=",
           "comments": [
             {
               "content": [
@@ -23,7 +23,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. + 2 m. sg. suff.",
+          "pos": "vb G inf. cstr. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
@@ -47,7 +47,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G impv. m. sg.",
+          "pos": "vb G impv. f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -78,7 +78,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!!ˤṣ(ṣ[/+k",
+          "analysis": "!!ˤṣ(ṣ[/+k=",
           "comments": [
             {
               "content": [
@@ -98,11 +98,11 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. + 2 m. sg. suff.",
+          "pos": "vb G inf. cstr. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "ˤṣ/+k",
+          "analysis": "ˤṣ/+k=",
           "comments": [
             {
               "content": [
@@ -123,7 +123,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr. acc. + 2 m. sg. suff.",
+          "pos": "n. m. sg. cstr. acc. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -154,7 +154,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!!ˤbṣ[/+k",
+          "analysis": "!!ˤbṣ[/+k=",
           "comments": [
             {
               "content": [
@@ -174,11 +174,11 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. + 2 m. sg. suff.",
+          "pos": "vb G inf. cstr. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "ˤbṣ(I)/+k",
+          "analysis": "ˤbṣ(I)/+k=",
           "comments": [
             {
               "content": [
@@ -198,7 +198,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr. acc. + 2 m. sg. suff.",
+          "pos": "n. m. sg. cstr. acc. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -271,7 +271,7 @@
     {
       "alternatives": [
         {
-          "analysis": "pˤn/+k",
+          "analysis": "pˤn/+k=",
           "comments": [
             {
               "content": [
@@ -292,7 +292,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. du. cstr. nom. + 2 m. sg. suff.",
+          "pos": "n. f. du. cstr. nom. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -343,7 +343,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. du.",
+          "pos": "vb G prefc. long 3 f. du.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -458,7 +458,7 @@
     {
       "alternatives": [
         {
-          "analysis": "išd/+k",
+          "analysis": "išd/+k=",
           "comments": [],
           "gloss": "leg",
           "id": "e6696842-ad6e-5def-8e59-c84baadfdd9b",
@@ -469,7 +469,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. du. cstr. nom. + 2 m. sg. suff.",
+          "pos": "n. m. du. cstr. nom. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -678,7 +678,7 @@
     {
       "alternatives": [
         {
-          "analysis": "tḥm/+k",
+          "analysis": "tḥm/+k=",
           "comments": [
             {
               "content": [
@@ -699,7 +699,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. cstr. nom.",
+          "pos": "n. m. cstr. nom. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1897,7 +1897,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G act. ptcpl.",
+          "pos": "vb G act. ptcpl. m.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2147,7 +2147,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G act. ptcpl.",
+          "pos": "vb G act. ptcpl. m.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2240,7 +2240,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc.",
+          "pos": "vb G prefc. long",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2948,8 +2948,20 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!]š]]t]ḥwy(II)[+n",
-          "comments": [],
+          "analysis": "!y!]š]]t]ḥwy(II)[~n",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: EUPT takes the restored form as 3 m. du., “the two of them bow down”, with -n of the dual or the energic -n. Is it singular or dual?"
+                }
+              ],
+              "created": "2026-12-22T15:00:00+00:00",
+              "internal": true
+            }
+          ],
           "gloss": "to prostrate oneself",
           "id": "63804d81-1d41-5dd0-bf31-68044b1a8afe",
           "language": "ugaritic",
@@ -2959,7 +2971,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Št prefc. 3 m. sg.",
+          "pos": "vb Št prefc. 3 m. sg. + energic -n",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3032,13 +3044,13 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!kbd[:d+nh",
+          "analysis": "!y!kbd[:d~n+h=",
           "comments": [
             {
               "content": [
                 {
                   "kind": "text",
-                  "text": "y+kbdnh = ykbdnh 'and he honours him'."
+                  "text": "y+kbdnh = ykbdnh 'and he honours her' (Anat)."
                 }
               ]
             }
@@ -3052,7 +3064,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 3 m. sg. + 3 m. sg. suff.",
+          "pos": "vb D prefc. 3 m. sg. + energic -n + 3 f. sg. suff.",
           "reading": "y[kbdnh]",
           "writingSystem": "alphabetic"
         }
@@ -3386,7 +3398,7 @@
     {
       "alternatives": [
         {
-          "analysis": "ab/+k",
+          "analysis": "ab/+k=",
           "comments": [],
           "gloss": "father",
           "id": "946b6357-782b-5cd8-8fc8-3c94bb43932a",
@@ -3397,7 +3409,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr. gen. + 2 m. sg. suff.",
+          "pos": "n. m. sg. cstr. gen. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3521,7 +3533,7 @@
     {
       "alternatives": [
         {
-          "analysis": "ḥtk(I)/+k",
+          "analysis": "ḥtk(I)/+k=",
           "comments": [],
           "gloss": "ruler > progenitor",
           "id": "946c87d8-7b5d-5479-b603-2ab578106f71",
@@ -3532,7 +3544,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr. gen. + 2 m. sg. suff.",
+          "pos": "n. m. sg. cstr. gen. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -4322,7 +4334,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!!ḥš(I)[/+k",
+          "analysis": "!!ḥš(I)[/+k=",
           "comments": [
             {
               "content": [
@@ -4342,7 +4354,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. + 2 m. sg. suff.",
+          "pos": "vb G inf. cstr. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
@@ -4366,7 +4378,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G impv. m. sg.",
+          "pos": "vb G impv. f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -4397,7 +4409,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!!ˤṣ(ṣ[/+k",
+          "analysis": "!!ˤṣ(ṣ[/+k=",
           "comments": [
             {
               "content": [
@@ -4417,11 +4429,11 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. + 2 m. sg. suff.",
+          "pos": "vb G inf. cstr. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "ˤṣ/+k",
+          "analysis": "ˤṣ/+k=",
           "comments": [
             {
               "content": [
@@ -4442,7 +4454,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr. acc. + 2 m. sg. suff.",
+          "pos": "n. m. sg. cstr. acc. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -4473,7 +4485,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!!ˤbṣ[/+k",
+          "analysis": "!!ˤbṣ[/+k=",
           "comments": [
             {
               "content": [
@@ -4493,11 +4505,11 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. + 2 m. sg. suff.",
+          "pos": "vb G inf. cstr. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "ˤbṣ(I)/+k",
+          "analysis": "ˤbṣ(I)/+k=",
           "comments": [
             {
               "content": [
@@ -4517,7 +4529,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr. acc. + 2 m. sg. suff.",
+          "pos": "n. m. sg. cstr. acc. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -4590,7 +4602,7 @@
     {
       "alternatives": [
         {
-          "analysis": "pˤn/+k",
+          "analysis": "pˤn/+k=",
           "comments": [],
           "gloss": "foot",
           "id": "cb1dabe4-d250-557d-92c2-4f314c211583",
@@ -4602,7 +4614,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. du. cstr. nom. + 2 m. sg. suff.",
+          "pos": "n. f. du. cstr. nom. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -4644,7 +4656,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. du.",
+          "pos": "vb G prefc. long 3 f. du.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -4759,7 +4771,7 @@
     {
       "alternatives": [
         {
-          "analysis": "išd/+k",
+          "analysis": "išd/+k=",
           "comments": [],
           "gloss": "leg",
           "id": "4865f340-1605-5734-9faa-a45fb6c57c9d",
@@ -4770,7 +4782,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. du. cstr. nom. + 2 m. sg. suff.",
+          "pos": "n. m. du. cstr. nom. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -5731,7 +5743,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num. cstr. gen.",
+          "pos": "num. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -5931,7 +5943,7 @@
             }
           ],
           "parallels": [],
-          "pos": "DN/element sg. abs. gen.",
+          "pos": "DN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -6801,7 +6813,7 @@
             }
           ],
           "parallels": [],
-          "pos": "pers. pn.",
+          "pos": "pers. pn. 3 m. sg. obl.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -7118,7 +7130,7 @@
             }
           ],
           "parallels": [],
-          "pos": "DN/element sg. abs. gen.",
+          "pos": "DN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -7225,7 +7237,7 @@
             }
           ],
           "parallels": [],
-          "pos": "DN/element sg. abs. gen.",
+          "pos": "DN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -7430,7 +7442,7 @@
             }
           ],
           "parallels": [],
-          "pos": "det. or rel. functor",
+          "pos": "rel. pn.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -8211,7 +8223,7 @@
             }
           ],
           "parallels": [],
-          "pos": "DN/element sg. abs. nom.",
+          "pos": "DN m. sg. abs. case? voc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -9220,7 +9232,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. + 2 m. sg. suff.",
+          "pos": "vb G inf. cstr. + 2 m. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
@@ -9381,7 +9393,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. + 2 m. sg. suff.",
+          "pos": "vb G inf. cstr. + 2 m. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
@@ -9489,7 +9501,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. + 2 m. sg. suff.",
+          "pos": "vb G inf. cstr. + 2 m. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
@@ -9644,7 +9656,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. du.",
+          "pos": "vb G prefc. long 3 f. du.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -10217,7 +10229,7 @@
             }
           ],
           "parallels": [],
-          "pos": "functor",
+          "pos": "conj.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -10330,7 +10342,7 @@
             }
           ],
           "parallels": [],
-          "pos": "existential functor",
+          "pos": "exist.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -11415,7 +11427,7 @@
             }
           ],
           "parallels": [],
-          "pos": "neg. adv.",
+          "pos": "neg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -11596,7 +11608,7 @@
             }
           ],
           "parallels": [],
-          "pos": "neg. adv.",
+          "pos": "neg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -11927,7 +11939,7 @@
             }
           ],
           "parallels": [],
-          "pos": "pers. pn. 2 m. sg.",
+          "pos": "pers. pn. 2 m. sg. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -12024,7 +12036,7 @@
             }
           ],
           "parallels": [],
-          "pos": "pers. pn.",
+          "pos": "pers. pn. 1 c. sg. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -12238,7 +12250,7 @@
             }
           ],
           "parallels": [],
-          "pos": "DN/element sg. abs. nom.",
+          "pos": "DN m. sg. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -12322,7 +12334,7 @@
             }
           ],
           "parallels": [],
-          "pos": "DN/element sg. abs. nom.",
+          "pos": "DN m. sg. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -12496,7 +12508,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. du. cstr. nom.",
+          "pos": "n. m. du. cstr. case? voc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -12645,7 +12657,7 @@
             }
           ],
           "parallels": [],
-          "pos": "pers. pn. 2 m. du.",
+          "pos": "pers. pn. 2 m. du. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -12836,7 +12848,7 @@
             }
           ],
           "parallels": [],
-          "pos": "pers. pn.",
+          "pos": "pers. pn. 1 c. sg. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -13125,7 +13137,7 @@
             }
           ],
           "parallels": [],
-          "pos": "functor",
+          "pos": "emph.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -13343,7 +13355,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. abs. nom.",
+          "pos": "n. m. pl. abs. case? voc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -13548,7 +13560,7 @@
             }
           ],
           "parallels": [],
-          "pos": "functor",
+          "pos": "emph.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -13757,7 +13769,7 @@
             }
           ],
           "parallels": [],
-          "pos": "adj. m. pl. abs. nom.",
+          "pos": "adj. m. pl. abs. case? voc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -14234,7 +14246,7 @@
             }
           ],
           "parallels": [],
-          "pos": "narrative adv. functor",
+          "pos": "narr.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -14276,7 +14288,7 @@
             }
           ],
           "parallels": [],
-          "pos": "functor",
+          "pos": "emph.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -14538,7 +14550,7 @@
             }
           ],
           "parallels": [],
-          "pos": "det. or rel. functor",
+          "pos": "rel. pn.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -15758,7 +15770,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!y!kbd[:d+nh",
+          "analysis": "!y!kbd[:d~n+h",
           "comments": [],
           "gloss": "to honour",
           "id": "f227d076-2138-5a55-bdff-f6839292d6bd",
@@ -15769,7 +15781,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 3 m. sg. + 3 m. sg. suff.",
+          "pos": "vb D prefc. 3 m. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -17001,7 +17013,7 @@
             }
           ],
           "parallels": [],
-          "pos": "TN/DN sg. cstr. gen.",
+          "pos": "DN/TN m. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -17904,7 +17916,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. nom + encl. -m",
+          "pos": "n. m. sg. abs. nom. + encl. -m",
           "writingSystem": "alphabetic"
         }
       ],
@@ -18081,7 +18093,7 @@
             }
           ],
           "parallels": [],
-          "pos": "det. or rel. functor",
+          "pos": "rel. pn.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -18123,7 +18135,7 @@
             }
           ],
           "parallels": [],
-          "pos": "adv.",
+          "pos": "neg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -18174,7 +18186,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. pl.",
+          "pos": "vb G prefc. long 3 m. pl.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -18562,7 +18574,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. pl. abs. gen.",
+          "pos": "n. f. pl. abs. gen. + encl. -m",
           "writingSystem": "alphabetic"
         }
       ],
@@ -19845,7 +19857,7 @@
             }
           ],
           "parallels": [],
-          "pos": "det. or rel. functor",
+          "pos": "rel. pn.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -20126,7 +20138,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. sg. abs. nom.",
+          "pos": "n. f. sg. abs. case? voc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -20355,11 +20367,11 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. pl.",
+          "pos": "vb G prefc. long 3 m. pl.",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!t!ˤny(I)[+n",
+          "analysis": "!t!ˤny(I)[~n+(h",
           "comments": [],
           "gloss": "to answer",
           "id": "246793f4-dd64-5260-b301-70feb48454a0",
@@ -20370,7 +20382,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg. + 3 m. sg. suff.",
+          "pos": "vb G prefc. 3 f. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -20505,7 +20517,7 @@
             }
           ],
           "parallels": [],
-          "pos": "pers. pn.",
+          "pos": "pers. pn. 2 sg. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -20640,7 +20652,7 @@
             }
           ],
           "parallels": [],
-          "pos": "pers. pn.",
+          "pos": "pers. pn. 1 c. sg. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -20775,7 +20787,7 @@
             }
           ],
           "parallels": [],
-          "pos": "det. or rel. functor",
+          "pos": "rel. pn.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -21318,7 +21330,7 @@
             }
           ],
           "parallels": [],
-          "pos": "det. / rel. functor + encl. -t",
+          "pos": "rel. pn. + encl. -t",
           "writingSystem": "alphabetic"
         }
       ],
@@ -21597,7 +21609,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg. + 1 c. suff.",
+          "pos": "vb G prefc. 3 m. sg. + 1 c. sg./pl. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -21628,7 +21640,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!!grš[+nn",
+          "analysis": "!!grš[~n+(h&n",
           "comments": [
             {
               "content": [
@@ -21649,11 +21661,11 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G impv. m. sg. + 3 m. sg. suff.",
+          "pos": "vb G impv. m. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!!grš[+nn:d",
+          "analysis": "!!grš[~n+(h&n:d",
           "comments": [
             {
               "content": [
@@ -21674,7 +21686,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D impv. m. sg. + 3 m. sg. suff.",
+          "pos": "vb D impv. m. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -22188,7 +22200,7 @@
             }
           ],
           "parallels": [],
-          "pos": "conj./interr. functor",
+          "pos": "conj./interr.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -22231,7 +22243,7 @@
             }
           ],
           "parallels": [],
-          "pos": "adv./conj.",
+          "pos": "conj./adv.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -22282,7 +22294,7 @@
             }
           ],
           "parallels": [],
-          "pos": "neg. adv.",
+          "pos": "neg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -22764,7 +22776,7 @@
             }
           ],
           "parallels": [],
-          "pos": "adv./conj.",
+          "pos": "conj./adv.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -23211,7 +23223,7 @@
             }
           ],
           "parallels": [],
-          "pos": "det. / rel. functor + encl. -t",
+          "pos": "rel. pn. + encl. -t",
           "writingSystem": "alphabetic"
         }
       ],
@@ -23709,7 +23721,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. du.",
+          "pos": "vb G prefc. long 3 m. du.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -23897,7 +23909,7 @@
             }
           ],
           "parallels": [],
-          "pos": "DN sg. abs. gen.",
+          "pos": "DN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -23928,7 +23940,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!ngṯ[+nh",
+          "analysis": "!t!ngṯ[~n+h",
           "comments": [
             {
               "content": [
@@ -23948,11 +23960,11 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. + 3 m. sg. suff.",
+          "pos": "vb G prefc. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!t!ngṯ[+nh:d",
+          "analysis": "!t!ngṯ[~n+h:d",
           "comments": [
             {
               "content": [
@@ -23972,7 +23984,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. + 3 m. sg. suff.",
+          "pos": "vb D prefc. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -24098,7 +24110,7 @@
             }
           ],
           "parallels": [],
-          "pos": "TN/DN sg. abs. gen.",
+          "pos": "DN/TN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -24562,7 +24574,7 @@
             }
           ],
           "parallels": [],
-          "pos": "neg. adv.",
+          "pos": "neg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -24679,7 +24691,7 @@
             }
           ],
           "parallels": [],
-          "pos": "Subordinating / completive functor",
+          "pos": "compl.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -24730,11 +24742,11 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 m. sg.",
+          "pos": "vb G prefc. 2 m. sg. + energic -n",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!t=!(ʔ&asr[+n",
+          "analysis": "!t=!(ʔ&asr[~n+(h",
           "comments": [],
           "gloss": "to tie",
           "id": "a3ded2d6-d8c0-5124-a1eb-9b129d6fe2ce",
@@ -24745,7 +24757,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 m. sg. + 3 m. sg. suff.",
+          "pos": "vb G prefc. 2 m. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -24898,7 +24910,7 @@
             }
           ],
           "parallels": [],
-          "pos": "Subordinating / completive functor",
+          "pos": "compl.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -25330,7 +25342,7 @@
             }
           ],
           "parallels": [],
-          "pos": "pers. pn.",
+          "pos": "pers. pn. 2 sg. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -25889,7 +25901,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. du.",
+          "pos": "vb G prefc. long 3 m. du.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -26138,7 +26150,7 @@
             }
           ],
           "parallels": [],
-          "pos": "DN sg. abs. gen.",
+          "pos": "DN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -26169,7 +26181,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!ngṯ[+nh",
+          "analysis": "!t!ngṯ[~n+h",
           "comments": [
             {
               "content": [
@@ -26189,11 +26201,11 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. + 3 m. sg. suff.",
+          "pos": "vb G prefc. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!t!ngṯ[+nh:d",
+          "analysis": "!t!ngṯ[~n+h:d",
           "comments": [
             {
               "content": [
@@ -26213,7 +26225,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. + 3 m. sg. suff.",
+          "pos": "vb D prefc. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -26264,7 +26276,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. cstr. nom.",
+          "pos": "n. m. cstr. nom. + 2 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -26348,7 +26360,7 @@
             }
           ],
           "parallels": [],
-          "pos": "TN/DN sg. abs. gen.",
+          "pos": "DN/TN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -26777,7 +26789,7 @@
             }
           ],
           "parallels": [],
-          "pos": "adv.",
+          "pos": "neg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -26894,11 +26906,11 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 m. sg.",
+          "pos": "vb G prefc. 2 m. sg. + energic -n",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!t=!(ʔ&asr[+n",
+          "analysis": "!t=!(ʔ&asr[~n+(h",
           "comments": [],
           "gloss": "to tie",
           "id": "551f06ea-021c-503b-8140-8686845c45e4",
@@ -26909,7 +26921,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 m. sg. + 3 m. sg. suff.",
+          "pos": "vb G prefc. 2 m. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -27491,7 +27503,7 @@
             }
           ],
           "parallels": [],
-          "pos": "pers. pn.",
+          "pos": "pers. pn. 2 sg. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -27729,7 +27741,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. (n. f.)",
+          "pos": "vb G inf.",
           "reading": "šit",
           "writingSystem": "alphabetic"
         }
@@ -27786,7 +27798,7 @@
             }
           ],
           "parallels": [],
-          "pos": "neg. adv.",
+          "pos": "neg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -27870,7 +27882,7 @@
             }
           ],
           "parallels": [],
-          "pos": "neg. adv.",
+          "pos": "neg.",
           "writingSystem": "alphabetic"
         }
       ],

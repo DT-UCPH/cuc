@@ -66,7 +66,7 @@ class LinterFeatureValidationTest(unittest.TestCase):
 
     def test_fused_energic_nun_is_distinct_from_an_invalid_clitic(self) -> None:
         messages = self._lint_messages(
-            "1\ttluan\t!t!l(ʔ&u(y(I)[~+(n&an\t/l-ʔ-y/\tvb G prefc. 3 f. sg. + energic-suff.\tto overcome\t\n"
+            "1\ttluan\t!t!l(ʔ&u(y(I)[~(n&a+(h&n\t/l-ʔ-y/\tvb G prefc. 3 f. sg. + energic -n + 3 m. sg. suff.\tto overcome\t\n"
         )
         self.assertFalse(any("Enclitic marker" in m for m in messages), messages)
         messages = self._lint_messages("1\tbˤdn\tbˤd~+n\tbʕd\tprep.\tafter\t\n")

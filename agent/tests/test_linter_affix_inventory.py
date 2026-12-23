@@ -49,7 +49,7 @@ class InvalidAffixSegmentsTest(unittest.TestCase):
     def test_segments_with_reconstruction_marks_are_skipped(self) -> None:
         # Energic+suffix fusions and reconstructed payloads are shaped by the
         # reconstruction checks, not the inventory check.
-        self.assertEqual(invalid_affix_segments("!t!l(ʔ&u(y(I)[~+(n&an"), [])
+        self.assertEqual(invalid_affix_segments("!t!l(ʔ&u(y(I)[~(n&a+(h&n"), [])
 
     def test_placeholder_rows_are_skipped(self) -> None:
         self.assertEqual(invalid_affix_segments("?"), [])

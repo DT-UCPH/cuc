@@ -21,6 +21,8 @@ If aleph letters are part of the nominal root and do not show different variants
 * If a form is deverbal noun (as infinitive or participle), the order is [/.
 * Prepositions, particles, pronouns are without a special sign at the end.
 
+The field POS has a fixed list of categories in a fixed order, e.g. `n. m. sg. cstr. gen. + 3 f. sg. suff.` or `vb G prefc. juss. 3 m. sg.` Alternatives are divided by a slash (`gen./acc.`, `pret./juss.`), and a category that cannot be determined is written as `case?`. The list, the order and the rules are in the section "Parts of speech and their categories" of `lexicon_and_grammar/tagging_conventions_cuc.md`.
+
 E.g.: Suppose in a text you find the word "il", meaning "God". DULAT adds "(I)" to it. This means that we encode the word as: il(I)/.
 
 ## Suffixes and enclitics
@@ -29,7 +31,7 @@ Pronominal suffixes are prefixed with "+": mlk/+h "his king"
 ~ appears before the postclitic consonants: !y!rgm[~n "he says"
 If feminine ending -t  of nouns (both sing or plur) is part of the lexeme, we leave it unmarked  at this stage. A noun that appears without the feminine -t in singular, but with -t in plural, e.g. gg, is tagged: gg/t= “roofs”. 
 
-For pluralia tantum, keep plural ending explicit in analysis and mark POS with `pl. tant.`/`pl. tant.?` (e.g. hml(t/t=; nš(m/m). 
+For pluralia tantum, keep plural ending explicit in analysis and mark POS with `pl. tant.` (e.g. hml(t/t=; nš(m/m). 
 
 But adjectives and participles tag feminine ending -t, e.g. mru "fattened: 
 ```
@@ -86,7 +88,7 @@ am(t/t (I) for the lexeme amt (I) "female slave". This is similar to >WL(T/T א�
 The plural of feminine words ending on -t is am(t/t=. -t= is the feminine plural marker.
 A noun that appears without the feminine -t in singular, but has it in plural gg, gg/t= "roof". 
 
-In pluralia tantum, keep this split ending explicit and mark POS as `pl. tant.`/`pl. tant.?`.
+In pluralia tantum, keep this split ending explicit and mark POS as `pl. tant.`
 
 Adjectives and participles, e.g. dl "poor". The feminine singular form is dl/t and the feminine plural is dl/t=.
 
@@ -144,13 +146,9 @@ Singular
 	+n=
 	+ny
 2ms	+k
-	+nk
 2fs	+k=
 3ms	+h
-	+nh
-	+nn
 3fs	+h=
-	+nh=
 
 Dual
 1cd	+ny=
@@ -242,19 +240,32 @@ qtl[/
 
 The enclitic particles are prefixed with “~” in the encoding.
 
-### Energic nun
+### Energic nun and the other endings -n on verbs
 
-Energic nun is a mysterious enclitic particle in the Ugaritic language. It can occur as single or double nun:
-```
-~n
-~nn
-```
+An *-n* at the end of a verb can be four different things. Each has its own spelling, so that the forms can be counted later.
 
-A special case of energic nun is when it incorporates a pronominal suffix with a fusion. In this case, we use a combination of ~ and +. E.g.:
+| The *-n* is | Analysis | POS |
+|---|---|---|
+| the ending of the long form in the dual, the masculine plural and 2 f. sg. (*yaqtulūna*) | `!y!qtl[n` | `long` |
+| energic *-n* without a suffix | `!y!qtl[~n` | `+ energic -n` |
+| the suffix "me" | `!y!qtl[+n=` | `+ 1 c. sg. suff.` |
+| the suffix "us" | `!y!qtl[+n` | `+ 1 c. pl. suff.` |
 
-```
-85856 tluan !t!l(ʔ&u(y(I)[~+(n&an #an is a variant of nn
-```
+The suffix of the third person can follow the energic *-n* or merge with it. The *h* of the suffix is always in the analysis, with `(` when it is not written. In this way *-h*, *-nh*, *-nn* and *-n* "him" are all found as `+h` or `+(h`.
+
+| Written | "him" | "her" |
+|---|---|---|
+| *-h* | `!y!qtl[+h` | `!y!qtl[+h=` |
+| *-nh* | `!y!qtl[~n+h` | `!y!qtl[~n+h=` |
+| *-nn* | `!y!qtl[~n+(h&n` | `!y!qtl[~n+(h=&n` |
+| *-n* | `!y!qtl[~n+(h` | `!y!qtl[~n+(h=` |
+
+`tluan` "she became weary of him" (KTU 1.14 I:33), where *-an* stands for *-ann*, is `!t!l(ʔ&u(y(I)[~(n&a+(h&n`.
+
+* The feminine plural has the *-n* in the short form too, so `!t!qtl[n` 3 f. pl. does not show whether the form is long.
+* A written *-nn* normally has a suffix. Write `~nn` without one, `+ energic -nn`, only as an alternative or where the text does not show whether there is a suffix.
+* On a noun, a preposition or a particle `~n` is the enclitic *-n*: `ˤm(I)~n+y` "with me" is `prep. + 1 c. sg. suff. + encl. -n`.
+* On a verb `~n` is the energic *-n*; on an infinitive or a participle only before a suffix. If you take it as the enclitic *-n*, say so in POS.
 
 ### Directive h
 

@@ -115,7 +115,19 @@
       "alternatives": [
         {
           "analysis": "ˤšr(I)+h",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "To check: What is the -h of ʿšrh here? With the numeral “ten” it does not have to be the suffix “his”."
+                }
+              ],
+              "created": "2026-12-22T15:00:00+00:00",
+              "internal": true
+            }
+          ],
           "gloss": "ten",
           "id": "961f29dd-0c0f-50c2-bda9-416e66ba374d",
           "language": "ugaritic",
@@ -136,7 +148,7 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "ˤšr[:d:pass+h",
+          "analysis": "ˤšr[:d+h",
           "comments": [],
           "gloss": "to invite",
           "id": "b26ec7e3-b2ef-5b2c-858f-552633475332",
@@ -154,7 +166,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D suffc.",
+          "pos": "vb D suffc. 3 + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
@@ -176,7 +188,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Dpass suffc.",
+          "pos": "vb Dpass suffc. 3 + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
@@ -191,7 +203,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. cstr. nom.",
+          "pos": "n. m. cstr. nom. + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1614,7 +1626,7 @@
             }
           ],
           "parallels": [],
-          "pos": "prep.",
+          "pos": "prep. + encl. -m",
           "writingSystem": "alphabetic"
         },
         {
@@ -1689,7 +1701,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num./adj. sg.",
+          "pos": "adj./num. m. sg.",
           "writingSystem": "alphabetic"
         },
         {
@@ -2930,7 +2942,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num./adj. sg.",
+          "pos": "adj./num. m. sg.",
           "writingSystem": "alphabetic"
         },
         {
@@ -3278,7 +3290,7 @@
             }
           ],
           "parallels": [],
-          "pos": "functor",
+          "pos": "neg.",
           "writingSystem": "alphabetic"
         }
       ],

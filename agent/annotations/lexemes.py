@@ -25,13 +25,14 @@ CATEGORIES = (
     (re.compile(r"\b(?:DN|PN|GN|TN|RN|MN)\b"), {"proper_name"}),
     (re.compile(r"\bgent\."), {"gentilic"}),
     (re.compile(r"\binterr\."), {"functor", "pronoun"}),
+    (re.compile(r"^\s*(?:det|rel)\."), {"functor", "pronoun"}),
     (re.compile(r"\bpn\.|\bdem\b"), {"pronoun"}),
     # The tables write "num." for "third" too, which is an adjective in the lexicon.
     (re.compile(r"^\s*(?:n\. )?num\."), {"numeral", "adjective"}),
     (re.compile(r"^\s*adj\."), {"adjective"}),
     (re.compile(r"^\s*(?:n|subst)\."), {"noun"}),
-    (re.compile(r"^\s*det\."), {"functor", "pronoun"}),
-    (re.compile(r"\b(?:prep|conj|adv|interj|neg|voc|emph|aff|encl)\b|functor|particle", re.I), {"functor"}),
+    (re.compile(r"\b(?:prep|conj|compl|adv|narr|deict|exist|interj|neg|voc|emph|aff|encl)\b|functor|particle", re.I),
+     {"functor"}),
 )
 STEM = re.compile(r"^\s*vb (\S+)")
 
@@ -43,7 +44,9 @@ def filled(value: str) -> str:
 
 def categories(pos: str) -> set[str]:
     """The lexicon's categories that a part of speech of an analysis can stand for. Empty if it says nothing."""
-    return next((found for pattern, found in CATEGORIES if pattern.search(pos)), set())
+    head, _, rest = pos.strip().partition(" ")
+    return set().union(*(next((found for pattern, found in CATEGORIES if pattern.search(f"{name} {rest}")), set())
+                         for name in head.split("/")))
 
 
 def phrases(gloss: str) -> set[str]:
