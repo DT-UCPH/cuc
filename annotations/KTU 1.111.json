@@ -5,50 +5,6 @@
         {
           "analysis": "il(I)/",
           "comments": [],
-          "gloss": "ʾIlu/Ilu/El",
-          "id": "5ee0eada-a1f7-5793-a136-584a2d2800f3",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-pby3d7",
-              "references": {
-                "glos": {
-                  "key": "1:|ʔ-l| (2)#2",
-                  "label": "|ʔ-l| (2) → ỉl",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "DN m. sg. cstr. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "il(I)/",
-          "comments": [],
-          "gloss": "ʾIlu/Ilu/El",
-          "id": "82488af7-1cb8-5269-b13d-7b62b1872f2b",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-pby3d7",
-              "references": {
-                "glos": {
-                  "key": "1:|ʔ-l| (2)#2",
-                  "label": "|ʔ-l| (2) → ỉl",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "DN m. sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "il(I)/",
-          "comments": [],
           "gloss": "god",
           "id": "21d7df37-4216-5e58-8541-c36d80d931a0",
           "language": "ugaritic",
@@ -70,24 +26,28 @@
         },
         {
           "analysis": "il(I)/",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The god PRZ”, with prz as a name: Pardee 2002, p. 92."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
           "gloss": "god",
-          "id": "b11e7346-c351-5889-97bf-01abea117022",
+          "id": "beb13204-ac14-4ad0-afef-840e68436e82",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-01551",
-              "references": {
-                "glos": {
-                  "key": "1:|ʔ-l| (2)#2",
-                  "label": "|ʔ-l| (2) → ỉl",
-                  "locator": "vol. 1"
-                }
-              }
+              "id": "ULR-01551"
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
+          "pos": "n. m. sg. abs. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -140,7 +100,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
+          "pos": "n. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -175,52 +135,60 @@
     {
       "alternatives": [
         {
-          "analysis": "lmd/",
-          "comments": [],
-          "gloss": "trained",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“For the space of three days”: Pardee 2002, p. 92; DULAT, md (III)."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
           "id": "533a9970-ccb3-5a92-bb73-b45d56a6e362",
           "language": "ugaritic",
-          "lexemes": [
+          "parallels": [],
+          "parts": [
             {
-              "id": "ULR-02023",
-              "references": {
-                "glos": {
-                  "key": "2:|l-m-d|#2",
-                  "label": "|l-m-d| → lmd",
-                  "locator": "vol. 2"
+              "analysis": "l(I)",
+              "gloss": "to, for",
+              "lexemes": [
+                {
+                  "id": "ULR-01983"
                 }
-              }
+              ],
+              "pos": "prep."
+            },
+            {
+              "analysis": "md(III)/",
+              "gloss": "duration",
+              "lexemes": [
+                {
+                  "id": "ULR-02081"
+                }
+              ],
+              "pos": "n. m. sg. cstr. gen."
             }
           ],
-          "parallels": [],
-          "pos": "adj. m. sg. cstr. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "lmd/",
-          "comments": [],
-          "gloss": "trained",
-          "id": "b7a79254-e424-549c-a5dc-25563da868e2",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-02023",
-              "references": {
-                "glos": {
-                  "key": "2:|l-m-d|#2",
-                  "label": "|l-m-d| → lmd",
-                  "locator": "vol. 2"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "adj. m. sg. abs. nom.",
+          "reading": "l md",
           "writingSystem": "alphabetic"
         },
         {
           "analysis": "lmd[:d",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The god has given the (following) instruction”, a different division of the text that DULAT mentions: DULAT, md (III)."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
           "gloss": "to teach",
           "id": "f7a61d24-c7c7-5474-83cf-abf64abb497f",
           "language": "ugaritic",
@@ -232,22 +200,6 @@
           ],
           "parallels": [],
           "pos": "vb D suffc. 3 m. sg.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "lmd[:d:w",
-          "comments": [],
-          "gloss": "to teach",
-          "id": "7e9c0f1d-f9ed-5d08-8a44-463d5b3e3d69",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00142",
-              "sense": "ULR-00142-2"
-            }
-          ],
-          "parallels": [],
-          "pos": "vb D suffc. 3 m. pl.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -300,7 +252,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num.",
+          "pos": "num. card. m. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -353,29 +305,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "ym(II)/~m",
-          "comments": [],
-          "gloss": "sea",
-          "id": "56814d82-ea2c-5b2f-b553-6af7794024a4",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-03591",
-              "references": {
-                "glos": {
-                  "key": "2:|y-m-m|#3",
-                  "label": "|y-m-m| → ym (A)",
-                  "locator": "vol. 2"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "n. m. sg. abs. nom. + encl. -m",
+          "pos": "n. m. pl. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -457,7 +387,31 @@
       "alternatives": [
         {
           "analysis": "!y!ˤrb(I)[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A rule for the ritual, “the king enters”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "311"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 311"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
           "gloss": "4) to enter",
           "id": "bd27b8cd-3e77-5c38-9c42-50a25970106b",
           "language": "ugaritic",
@@ -474,7 +428,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -556,7 +510,31 @@
       "alternatives": [
         {
           "analysis": "šrp/~m",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“As a burnt offering”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "334"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 334"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
           "gloss": "1) burnt sacrifice",
           "id": "6e0d9504-bb21-5f99-b73e-08c2fe2a2d78",
           "language": "ugaritic",
@@ -573,7 +551,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. nom. + encl. -m",
+          "pos": "n. m. sg. abs. acc. + encl. -m",
           "writingSystem": "alphabetic"
         }
       ],
@@ -608,8 +586,32 @@
     {
       "alternatives": [
         {
-          "analysis": "ˤṣr(I)/~m",
-          "comments": [],
+          "analysis": "ˤṣr(I)/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Two birds”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "334"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 334"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
           "gloss": "2) espec. domestic fowl",
           "id": "d6772198-8f2b-5951-9516-d0fa91edc9f6",
           "language": "ugaritic",
@@ -626,7 +628,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. abs. nom. + encl. -m",
+          "pos": "n. f. du. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -661,21 +663,25 @@
     {
       "alternatives": [
         {
-          "analysis": "gd(I)/m",
-          "comments": [],
-          "gloss": "coriander",
+          "analysis": "gd(y/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, kl."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
+          "gloss": "kid",
           "id": "3e798393-916d-5bb6-86df-23f44ebb32f4",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-01322",
-              "references": {
-                "glos": {
-                  "key": "1:|g-d(-d)| (1)#1",
-                  "label": "|g-d(-d)| (1) → gd (A)",
-                  "locator": "vol. 1"
-                }
-              }
+              "id": "ULR-0t7c8a"
             }
           ],
           "parallels": [],
@@ -683,23 +689,43 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "gd(II)/m",
-          "comments": [],
-          "gloss": "sinew",
-          "id": "96f1fd9a-67bc-5504-9db8-07b06f19f0a9",
+          "analysis": "gd(t/t=",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper and Pardee read gdt, “(birds,) all of them cut into pieces”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "245"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 245"
+                },
+                {
+                  "kind": "text",
+                  "text": "; Pardee 2002, p. 92."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
+          "gloss": "cut pieces",
+          "id": "a1a8ef78-31ed-48b5-b84f-b537d04035ae",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-01323",
-              "references": {
-                "glos": {
-                  "label": "|g-d(-d)| (2) → gd (B); |g-y-d| (1) → gd (C)"
-                }
-              }
+              "id": "ULR-05048"
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. abs. nom.",
+          "pos": "n. f. pl. abs. nom.",
+          "reading": "gdt",
           "writingSystem": "alphabetic"
         }
       ],
@@ -752,7 +778,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. cstr. nom. + 3 f. pl. suff.",
+          "pos": "n. m. sg. cstr. nom. + 3 f. pl. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -909,27 +935,7 @@
             }
           ],
           "parallels": [],
-          "pos": "DN m. sg. cstr. gen.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "yrḫ/",
-          "comments": [],
-          "gloss": "2) DN",
-          "id": "824597a7-e2d8-50a8-bd53-0a30f042ceaf",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-03662",
-              "references": {
-                "glos": {
-                  "label": "|n-ḳ-l| → nḳl; |w-r-x| → yrx"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "n. m. sg. cstr. gen.",
+          "pos": "DN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -963,6 +969,32 @@
     },
     {
       "alternatives": [
+        {
+          "analysis": "š(lm(II)/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee corrects the text to š<l>mm, “as a peace-offering”: Pardee 2002, p. 92."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
+          "gloss": "peace-offering, communion sacrifice",
+          "id": "9abd6cee-7d57-463f-a093-8d84fc4bc8d5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03905"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. case?",
+          "writingSystem": "alphabetic"
+        },
         {
           "analysis": "šm(m(I)/m",
           "comments": [],

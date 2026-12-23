@@ -4,7 +4,31 @@
       "alternatives": [
         {
           "analysis": "dbḥ/",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Sacrifice of ʕAṯtartu”, the title of the text: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "850"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 850"
+                },
+                {
+                  "kind": "text",
+                  "text": "; Pardee 2002, p. 94."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
           "gloss": "sacrifice",
           "id": "224efb80-0c8e-5f7b-8d1b-fabfefa24dcf",
           "language": "ugaritic",
@@ -23,107 +47,6 @@
           ],
           "parallels": [],
           "pos": "n. m. sg. cstr. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "dbḥ/",
-          "comments": [],
-          "gloss": "sacrifice",
-          "id": "b3e93b98-c5bc-5e31-b327-10d3119b2d85",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-01212",
-              "references": {
-                "glos": {
-                  "key": "1:|ð-b-ħ|#4",
-                  "label": "|ð-b-ħ| → dbħ",
-                  "locator": "vol. 1"
-                }
-              },
-              "sense": "ULR-01212-1"
-            }
-          ],
-          "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "dbḥ[",
-          "comments": [],
-          "gloss": "to sacrifice",
-          "id": "98d8d40c-c3d3-538d-aa75-bfbf583d460e",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00081",
-              "references": {
-                "glos": {
-                  "key": "1:|ð-b-ħ|#1",
-                  "label": "|ð-b-ħ| → |d-b-ħ|",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "vb G suffc. 3 m. sg.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "!!dbḥ[",
-          "comments": [
-            {
-              "author": "Claude",
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "To check: This imperative has no gender. Is it masculine, or should the analysis be removed?"
-                }
-              ],
-              "created": "2026-12-22T13:00:00+00:00",
-              "internal": true
-            }
-          ],
-          "gloss": "to sacrifice",
-          "id": "fd14c2e7-b2dd-5ea9-996d-2028e4f03f51",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00081",
-              "references": {
-                "glos": {
-                  "key": "1:|ð-b-ħ|#1",
-                  "label": "|ð-b-ħ| → |d-b-ħ|",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "vb G impv.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "dbḥ[/",
-          "comments": [],
-          "gloss": "to sacrifice",
-          "id": "127b99e8-9ca3-5b08-8b9a-67f4d36047f6",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00081",
-              "references": {
-                "glos": {
-                  "key": "1:|ð-b-ħ|#1",
-                  "label": "|ð-b-ħ| → |d-b-ħ|",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "vb G act. ptcpl. m. sg. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -179,32 +102,7 @@
             }
           ],
           "parallels": [],
-          "pos": "DN f. sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "ˤṯtrt(II)/",
-          "comments": [
-            {
-              "author": "CUC parser",
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Edited reading: ʿṯtrt"
-                }
-              ]
-            }
-          ],
-          "gloss": "ʿṯtrt (II)",
-          "id": "85532ed4-1362-5e3e-aede-ee737a796b43",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-04295"
-            }
-          ],
-          "parallels": [],
-          "pos": "TN sg. abs. nom.",
+          "pos": "DN f. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -257,37 +155,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "ḫr[",
-          "comments": [],
-          "gloss": "to have spasms (of diarrhoea)",
-          "id": "cfdf4d7d-e507-5900-b1ff-f997d3c4cd36",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00533"
-            }
-          ],
-          "parallels": [],
-          "pos": "vb G suffc. 3 m. sg.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "ḫr[/",
-          "comments": [],
-          "gloss": "to have spasms (of diarrhoea)",
-          "id": "41e4af82-5272-55fa-b23a-9a65bf852c67",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00533"
-            }
-          ],
-          "parallels": [],
-          "pos": "vb G act. ptcpl./pass. ptcpl. m. sg. abs. nom.",
+          "pos": "n. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -446,29 +314,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "grn(II)/",
-          "comments": [],
-          "gloss": "current",
-          "id": "746b2eaa-4eb7-58c7-bf50-4173344032e7",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-01411",
-              "references": {
-                "glos": {
-                  "key": "1:|g-r-n| (2)#2",
-                  "label": "|g-r-n| (2) → grn (B)",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "adj. m. sg. abs. nom.",
+          "pos": "n. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -560,7 +406,7 @@
             }
           ],
           "parallels": [],
-          "pos": "DN sg. abs. nom.",
+          "pos": "DN f. sg. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -596,7 +442,18 @@
       "alternatives": [
         {
           "analysis": "!t!(ʔ&izr[:pass",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Will be veiled”: DULAT, /ʔ-z-r/."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
           "gloss": "to be girded, veiled",
           "id": "6042a985-7409-5cb5-9bed-6321489662be",
           "language": "ugaritic",
@@ -613,7 +470,72 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Gpass prefc.",
+          "pos": "vb Gpass prefc. long 3 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!(ʔ&izr[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The goddess Ṯaʔuṯka veils her face”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "872"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 872"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
+          "gloss": "to veil",
+          "id": "e17a816d-1f6e-4ce8-89d7-d4c85e7bd00f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00445"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t=!(ʔ&izr[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee takes it as an instruction to the officiant, “you”: Pardee 2002, p. 95."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
+          "gloss": "to veil",
+          "id": "42a6f0c9-ff1a-43a5-b51b-17cd622e9311",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00445"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. juss./long 2 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -650,7 +572,7 @@
         {
           "analysis": "pn(m/m",
           "comments": [],
-          "gloss": "3) adv. use b) l pnm “in front” (cf. Hb. l pnym )",
+          "gloss": "face",
           "id": "dc3c759c-17d5-53f4-b240-984f075842fe",
           "language": "ugaritic",
           "lexemes": [
@@ -666,7 +588,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. abs. nom.",
+          "pos": "n. m. pl. tant. abs. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -800,25 +722,18 @@
     {
       "alternatives": [
         {
-          "analysis": "b(t(I)/t",
+          "analysis": "bt(II)/",
           "comments": [],
-          "gloss": "daughter",
+          "gloss": "house, temple",
           "id": "10b59cdd-bf37-5a71-9e58-a05fc840abca",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-01138",
-              "references": {
-                "glos": {
-                  "key": "1:|b-n|#5",
-                  "label": "|b-n| → bt (A)",
-                  "locator": "vol. 1"
-                }
-              }
+              "id": "ULR-01139"
             }
           ],
           "parallels": [],
-          "pos": "n. f. sg. abs. gen.",
+          "pos": "n. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
