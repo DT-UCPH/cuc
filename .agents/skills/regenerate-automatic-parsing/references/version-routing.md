@@ -17,7 +17,7 @@
 
 Use `regenerate_tablets_and_reports.py` with explicit empty staging paths for output and
 reports. Its internal pipeline uses `include_existing=True`: pointing it at the tracked
-output directory refines existing TSVs rather than bootstrapping them again.
+output directory refines existing tables rather than bootstrapping them again.
 
 Enable `--enforce-step-change-limit`; the full-regeneration CLI otherwise permits large step changes by default.
 
@@ -29,7 +29,7 @@ Export with `export_text_fabric_tablet_sources.py --tf-version VERSION`, then ru
 
 ### Named tablets only
 
-Add `--files 'KTU X.tsv' ...` to the appropriate route. Verify that every requested name exists in the selected source directory.
+Add `--files 'KTU X' ...` to the appropriate route. Verify that every requested name exists in the selected source directory.
 
 An incremental named-tablet refresh may use `--include-existing` only when preserving and
 re-refining existing alternatives is the stated goal. Do not confuse this with regeneration

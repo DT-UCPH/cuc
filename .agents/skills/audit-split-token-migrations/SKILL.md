@@ -5,6 +5,12 @@ description: Audit reviewed Ugaritic TSVs after tokenization migration for adjac
 
 # Audit Split-Token Migrations
 
+> These scripts work on the rows of the former reviewed TSV files. Reviewed
+> tablets are now `annotations/KTU *.json`, and there is no tool yet that moves
+> annotation files to a new TF version. Use this skill only for a TSV file from
+> git history or an old branch, and import the result with
+> `python -m agent.annotations import-legacy`.
+
 Distinguish physical splitting of one lexical word from genuine lexical resegmentation. The correct treatment differs, but both must preserve the original editorial comment.
 
 ## Read the Split Model
@@ -16,7 +22,7 @@ Read `references/split-token-model.md` completely before classifying candidates.
 Resolve this skill’s directory from its active `SKILL.md`, then run:
 
 ```bash
-python3 <skill-dir>/scripts/audit_split_token_pairs.py reviewed
+python3 <skill-dir>/scripts/audit_split_token_pairs.py /path/to/migrated.tsv
 ```
 
 To verify comment preservation for one migration preview:
@@ -33,7 +39,7 @@ The script validates structured merge pairs and, with `--before`, reports legacy
 Search all rows marked as migration fallbacks or unresolved new components:
 
 ```bash
-rg -n "Migrated from legacy|DULAT: NOT FOUND|MERGE WITH THE" reviewed -g "*.tsv"
+rg -n "Migrated from legacy|DULAT: NOT FOUND|MERGE WITH THE" /path/to/migrated.tsv
 ```
 
 For each changed tokenization, inspect the old row, all new adjacent rows, target raw sign spans, automatic parses, and DULAT evidence. Classify it as whole-word physical split, lexical resegmentation, or unresolved.

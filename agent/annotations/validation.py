@@ -6,6 +6,7 @@ from datetime import datetime
 from functools import lru_cache
 import json
 from pathlib import Path
+import re
 
 from jsonschema import Draft202012Validator
 
@@ -33,32 +34,44 @@ def format_document(document: dict) -> str:
 
 @lru_cache(maxsize=1)
 def validator():
-    path = Path(__file__).with_name("schema-v1.json")
+    path = Path(__file__).with_name("schema-v2.json")
     schema = strict_json(path.read_text(encoding="utf-8"))
     Draft202012Validator.check_schema(schema)
     return Draft202012Validator(schema)
 
 
-def annotation_metadata(annotation=None, *, overrides=None):
-    """Resolve the classification of a word or range, including older records."""
+def annotation_metadata(alternative=None, *, overrides=None):
+    """The language and writing system of an analysis, or of a word in TF, with `overrides` applied."""
     fields = {"language": "language", "writingSystem": "writing system"}
     if overrides is not None and (not isinstance(overrides, dict) or overrides.keys() - fields.keys()):
         raise ValueError("Invalid language or writing system fields.")
-    properties = validator().schema["$defs"]["annotation"]["properties"]
+    properties = validator().schema["$defs"]["alternative"]["properties"]
     values = {}
     for key, label in fields.items():
         field = properties[key]
-        value = (overrides or {}).get(key, (annotation or {}).get(key, field["default"]))
+        value = (overrides or {}).get(key, (alternative or {}).get(key, field["default"]))
         if value not in field["enum"]:
             raise ValueError(f"Choose a supported {label}.")
         values[key] = value
     return values
 
 
+def has_offset(timestamp: str | None) -> bool:
+    if timestamp is None:
+        return True
+    try:
+        return datetime.fromisoformat(re.sub("Z$", "+00:00", timestamp)).utcoffset() is not None
+    except ValueError:
+        return False
+
+
 def validate_document(document, source: TabletSource | None = None) -> list[dict]:
     if not isinstance(document, dict) or type(document.get("schemaVersion")) is not int:
         return [{"message": "Expected a CUC annotation document with an integer schemaVersion"}]
-    if document["schemaVersion"] != 1:
+    if document["schemaVersion"] == 1:
+        return [{"message": "Annotation schema version 1 is no longer used. "
+                            "Convert the file with: python -m agent.annotations upgrade FILE"}]
+    if document["schemaVersion"] != 2:
         return [{"message": f"Unsupported annotation schema version {document['schemaVersion']}"}]
     errors = [
         {"path": "/" + "/".join(map(str, error.absolute_path)), "message": error.message}
@@ -84,14 +97,10 @@ def validate_document(document, source: TabletSource | None = None) -> list[dict
                 issue(f"Duplicate identifier {identifier}")
             seen.add(identifier)
 
-        updated = annotation.get("attribution", {}).get("updated")
-        if updated is not None:
-            try:
-                parsed = datetime.fromisoformat(updated.removesuffix("Z") + ("+00:00" if updated.endswith("Z") else ""))
-                if parsed.utcoffset() is None:
-                    raise ValueError
-            except ValueError:
-                issue("Attribution timestamp must include a UTC offset")
+        if not has_offset(annotation.get("attribution", {}).get("updated")):
+            issue("Attribution timestamp must include a UTC offset")
+        if not all(has_offset(comment.get("created")) for row in annotation["alternatives"] for comment in row["comments"]):
+            issue("Comment timestamp must include a UTC offset")
 
         if source is None:
             continue

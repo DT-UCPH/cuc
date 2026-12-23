@@ -4,10 +4,14 @@
       "alternatives": [
         {
           "analysis": "tḥm/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT cites tḥm rgm mlk, “oral note of the king.”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT cites tḥm rgm mlk, “oral note of the king.”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -18,12 +22,13 @@
           },
           "gloss": "message, note",
           "id": "8a77fd85-93aa-59aa-93d1-1ecae61ed8a8",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "n. m. sg. cstr. nom."
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "67efeeca-e636-5fb1-ae55-32de77d5e9c5",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -46,17 +51,20 @@
           "surface": "tḥm",
           "tokenId": 214862
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "rgm/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT cites the nominal phrase “message of the word of the king.”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT cites the nominal phrase “message of the word of the king.”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -67,12 +75,13 @@
           },
           "gloss": "word, oral message",
           "id": "a2fd810e-6164-526e-bdec-cf89747f4943",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "n. m. sg. cstr. gen."
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "4556efbc-ec8b-51f1-9bb8-b091b6dbeb5e",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -95,14 +104,13 @@
           "surface": "rgm",
           "tokenId": 214863
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "mlk(I)/",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "mlk (I)"
           },
@@ -111,12 +119,13 @@
           },
           "gloss": "king",
           "id": "f4a6d82d-cd7e-5e05-8f32-fa0d1d4dbf4e",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "n. m. sg. abs. gen."
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "5c65948e-79a6-52eb-ac49-18970b8048b8",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -139,14 +148,13 @@
           "surface": "mlk",
           "tokenId": 214864
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "l(I)",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "l (I)"
           },
@@ -155,12 +163,13 @@
           },
           "gloss": "to",
           "id": "e863f1b0-265d-5194-bfdf-5aeefe0eb246",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "prep."
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "3249b319-9fd8-503e-b64b-7d0469fd91fd",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -183,17 +192,20 @@
           "surface": "l",
           "tokenId": 214865
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "(ḫ&ḥ)yil/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT identifies the personal name Ḫyỉl at KTU 2.26:3."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT identifies the personal name Ḫyỉl at KTU 2.26:3."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -204,12 +216,13 @@
           },
           "gloss": "Ḫyỉl",
           "id": "8614e487-85cd-5e02-8507-d8700c577d52",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "PN sg. abs. gen."
+          "pos": "PN sg. abs. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "21f72de7-ae98-5e30-bef7-5520b90a2d7d",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -232,17 +245,20 @@
           "surface": "ḥyil",
           "tokenId": 214866
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "lm(II)",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Tropper §81.64 cites causal-interrogative lm here."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper §81.64 cites causal-interrogative lm here."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -253,12 +269,13 @@
           },
           "gloss": "why, what for",
           "id": "4b6d874e-80a9-5474-98d5-7afb8e1bd7c7",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "interr. pn."
+          "pos": "interr. pn.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "18b261ca-cad0-5b51-8b92-40043bd1c60a",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -281,17 +298,20 @@
           "surface": "lm",
           "tokenId": 214867
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "!t=!l(ʔ&ik[:d",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Tropper §74.412.22 explicitly parses D prefix conjugation 2ms, “why do/did you repeatedly send.”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper §74.412.22 explicitly parses D prefix conjugation 2ms, “why do/did you repeatedly send.”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -302,12 +322,13 @@
           },
           "gloss": "to send repeatedly",
           "id": "728706eb-f630-5466-945d-eb0fd8c00fbd",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "vb D prefc. 2 m. sg."
+          "pos": "vb D prefc. 2 m. sg.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "c236357e-0468-561b-bf1a-d1deb6f00337",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -330,17 +351,20 @@
           "surface": "tlik",
           "tokenId": 214868
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "ˤm(I)+y",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Tropper §41.221.1c identifies the suffixed preposition in this exact line."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper §41.221.1c identifies the suffixed preposition in this exact line."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -351,12 +375,13 @@
           },
           "gloss": "to me",
           "id": "993ca7a6-d209-5538-a838-740e2efe3f8d",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "prep. + 1 c. sg. suff."
+          "pos": "prep. + 1 c. sg. suff.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "4f725aae-8e61-58b6-812f-41a1faa81514",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -379,17 +404,20 @@
           "surface": "ˤmy",
           "tokenId": 214869
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "iky",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Tropper §88.4 translates “how shall I…?”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper §88.4 translates “how shall I…?”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -400,12 +428,13 @@
           },
           "gloss": "how, why",
           "id": "6889bdd6-8580-5b09-9402-dba070ef898f",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "interr. functor"
+          "pos": "interr. functor",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "017aba0d-f13f-5743-821a-f2d28131072a",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -428,17 +457,20 @@
           "surface": "iky",
           "tokenId": 214870
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "!(ʔ&a!škn[:d",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Tropper §74.412.32 parses D 1cs in the quoted question, “how shall I provide the beams?”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper §74.412.32 parses D 1cs in the quoted question, “how shall I provide the beams?”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -449,12 +481,13 @@
           },
           "gloss": "to assign, provide",
           "id": "662e9af1-8f4f-5982-8887-7c4bd6c1bc7c",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "vb D prefc. 1 c. sg."
+          "pos": "vb D prefc. 1 c. sg.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "2d3f4b49-12f7-57a3-a2ed-5ac9e2f07e6f",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -477,17 +510,20 @@
           "surface": "aškn",
           "tokenId": 214871
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "ˤṣ/m",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT and Tropper translate “provide the beams/timber.”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT and Tropper translate “provide the beams/timber.”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -498,12 +534,13 @@
           },
           "gloss": "beams, timber",
           "id": "4fc90e66-108a-5dcb-8fdd-42e9c8e15f0d",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "n. m. pl. abs. acc."
+          "pos": "n. m. pl. abs. acc.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "67af8133-de84-59ba-9ba8-2d5585160bb5",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -526,14 +563,13 @@
           "surface": "ˤṣm",
           "tokenId": 214872
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "l(I)",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "l (I)"
           },
@@ -542,12 +578,13 @@
           },
           "gloss": "for",
           "id": "751245d6-1723-55e1-b4ae-046264ae5412",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "prep."
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "66c32a1f-8c20-5ee4-a722-71246d8e6b1c",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -570,17 +607,20 @@
           "surface": "l",
           "tokenId": 214873
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "bt(II)/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT cites bt dml “temple of Dml.”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT cites bt dml “temple of Dml.”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -591,12 +631,13 @@
           },
           "gloss": "house, temple",
           "id": "c26eecda-c462-5174-9870-2821889df343",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "n. m. sg. cstr. gen."
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "f9148d92-3984-5072-a355-0491b915468f",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -619,17 +660,20 @@
           "surface": "bt",
           "tokenId": 214874
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "dml/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT explicitly identifies the deity in the temple name; independent lexical evidence justifies DN encoding."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT explicitly identifies the deity in the temple name; independent lexical evidence justifies DN encoding."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -640,12 +684,13 @@
           },
           "gloss": "Dml",
           "id": "3b93ff3d-4fa4-53d8-8b2d-e3fe829f982b",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "DN sg. abs. gen."
+          "pos": "DN sg. abs. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "c03420e4-6c0b-592f-a129-19b46db67a82",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -668,17 +713,20 @@
           "surface": "dml",
           "tokenId": 214875
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "p(I)",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT and Tropper §88.4 read asseverative/contrastive p before the emphatic subject."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT and Tropper §88.4 read asseverative/contrastive p before the emphatic subject."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -689,12 +737,13 @@
           },
           "gloss": "but indeed",
           "id": "64dd556c-bafe-574e-bfb8-4e38691ccc50",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "conj. functor"
+          "pos": "conj. functor",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "48319325-1c87-52f1-aca8-83f111f0c2b6",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -717,14 +766,13 @@
           "surface": "p",
           "tokenId": 214876
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "ank",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "ảnk"
           },
@@ -733,12 +781,13 @@
           },
           "gloss": "I myself",
           "id": "8466b21d-3a21-5208-bc8f-a823f2832194",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "pers. pn. 1 c. sg."
+          "pos": "pers. pn. 1 c. sg.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "2b096f77-16ad-5f67-a9eb-02c3be5e11b4",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -761,17 +810,20 @@
           "surface": "ank",
           "tokenId": 214877
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "!(ʔ&a!(ytn[",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT directly cites the 1cs verb; the following timber is its direct object."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT directly cites the 1cs verb; the following timber is its direct object."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -782,12 +834,13 @@
           },
           "gloss": "to give",
           "id": "66eb8939-5720-5470-8e05-528130241b8d",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg."
+          "pos": "vb G prefc. 1 c. sg.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "eaa4897d-3cd0-5a44-85b0-6283d31a567b",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -810,14 +863,13 @@
           "surface": "atn",
           "tokenId": 214878
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "ˤṣ/m",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "ʕṣ"
           },
@@ -826,12 +878,13 @@
           },
           "gloss": "beams, timber",
           "id": "80f4fcd0-2a71-5abc-ace5-3d948801a75b",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "n. m. pl. abs. acc."
+          "pos": "n. m. pl. abs. acc.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "0cccfa82-0432-5d86-a683-cbe378de708e",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -854,14 +907,13 @@
           "surface": "ˤṣm",
           "tokenId": 214879
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "l(I)+k",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "l (I)"
           },
@@ -870,12 +922,13 @@
           },
           "gloss": "to you",
           "id": "88879b47-4ade-5df3-b557-cba79de92ac8",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "prep. + 2 m. sg. suff."
+          "pos": "prep. + 2 m. sg. suff.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "d37dd42c-2d27-5b5c-a46c-743f29814870",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -898,17 +951,20 @@
           "surface": "lk",
           "tokenId": 214880
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "arbˤ/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Feminine numeral form with masculine counted noun, beginning the allocation list cited by Tropper §82.34."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Feminine numeral form with masculine counted noun, beginning the allocation list cited by Tropper §82.34."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -919,12 +975,13 @@
           },
           "gloss": "four",
           "id": "8216f00d-117b-5189-b012-af9626098b18",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "num. f. abs. acc."
+          "pos": "num. f. abs. acc.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "eeb9a993-d635-59fa-905a-8548279199ac",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -947,14 +1004,13 @@
           "surface": "arbˤ",
           "tokenId": 214881
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "ˤṣ/m",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "ʕṣ"
           },
@@ -963,12 +1019,13 @@
           },
           "gloss": "beams",
           "id": "976934cb-c7c6-514d-8840-c389829708a3",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "n. m. pl. abs. acc."
+          "pos": "n. m. pl. abs. acc.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "13b86629-7c38-57c8-9155-b167fb810f5f",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -991,17 +1048,20 @@
           "surface": "ˤṣm",
           "tokenId": 214882
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "ˤl(I)",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT and Tropper read allocation/accountability ʕl, “charged to/from.”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT and Tropper read allocation/accountability ʕl, “charged to/from.”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1012,12 +1072,13 @@
           },
           "gloss": "charged to",
           "id": "563bd082-0107-5ffa-93bf-64ff25fef8ae",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "prep."
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "941b1c93-e7a8-57c3-bd86-19e74500d0ec",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1040,17 +1101,20 @@
           "surface": "ˤl",
           "tokenId": 214883
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "ar/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT identifies the town in this allocation list."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT identifies the town in this allocation list."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1061,12 +1125,13 @@
           },
           "gloss": "Ar",
           "id": "10f1c0fc-6359-55e7-abf5-0fd2104dac11",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "TN sg. abs. gen."
+          "pos": "TN sg. abs. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "f7dfe2ac-911a-5651-9e0e-df4663b433b9",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1089,14 +1154,13 @@
           "surface": "ar",
           "tokenId": 214884
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "w",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "w"
           },
@@ -1105,12 +1169,13 @@
           },
           "gloss": "and",
           "id": "0653dd04-a4ca-5ef5-b66c-7e95db21ed45",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "conj."
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "e4490c70-279c-59ea-aacd-49b4aad4b10f",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1133,17 +1198,20 @@
           "surface": "w",
           "tokenId": 214885
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "ṯlṯ(I)/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Elliptical “three [beams]” in DULAT's and Tropper's directly cited allocation list."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Elliptical “three [beams]” in DULAT's and Tropper's directly cited allocation list."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1154,12 +1222,13 @@
           },
           "gloss": "three",
           "id": "0ef7fe5a-93c4-5a71-889f-24181375f803",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "num. f. abs. acc."
+          "pos": "num. f. abs. acc.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "3fb0f076-c700-5df0-b699-84135cde8cd6",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1182,14 +1251,13 @@
           "surface": "ṯlṯ",
           "tokenId": 214886
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "ˤl(I)",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "ʕl (I)"
           },
@@ -1198,12 +1266,13 @@
           },
           "gloss": "charged to",
           "id": "3205e133-75cb-540f-9867-527b2fd6a14c",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "prep."
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "07475909-f890-5f37-83f1-d9c3b80c49fb",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1226,17 +1295,20 @@
           "surface": "ˤl",
           "tokenId": 214887
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "ubrˤ&y/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT directly identifies the town; genitive after ʕl. The analysis preserves the attested final y as a variant element."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT directly identifies the town; genitive after ʕl. The analysis preserves the attested final y as a variant element."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1247,12 +1319,13 @@
           },
           "gloss": "Ubrʕy",
           "id": "b795660c-734e-5814-844e-f864a2860074",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "TN sg. abs. gen."
+          "pos": "TN sg. abs. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "fa7f4f4e-bb14-554a-9fab-ca464c914971",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1275,14 +1348,13 @@
           "surface": "ubrˤy",
           "tokenId": 214888
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "w",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "w"
           },
@@ -1291,12 +1363,13 @@
           },
           "gloss": "and",
           "id": "8308650f-57de-5803-947b-ef5803fc67ae",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "conj."
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "6af9c41b-198c-53c2-97a6-7e4b3f9b7f46",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1319,17 +1392,20 @@
           "surface": "w",
           "tokenId": 214889
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "ṯn(I)/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Elliptical “two [beams]” in the directly cited list."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Elliptical “two [beams]” in the directly cited list."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1340,12 +1416,13 @@
           },
           "gloss": "two",
           "id": "d5bea49f-32e7-597e-99cb-7e23043e1d9b",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "num. m. abs. acc."
+          "pos": "num. m. abs. acc.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "f6abb2ba-bac1-5d48-a847-ef0e10c16fad",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1368,14 +1445,13 @@
           "surface": "ṯn",
           "tokenId": 214890
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "ˤl(I)",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "ʕl (I)"
           },
@@ -1384,12 +1460,13 @@
           },
           "gloss": "charged to",
           "id": "a044b79a-4334-578c-8bee-b3333c1fb275",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "prep."
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "1d93948c-1487-5b78-9948-b6ea2e53c748",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1412,17 +1489,20 @@
           "surface": "ˤl",
           "tokenId": 214891
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "mlk(I)/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT cites “two charged to the king.”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT cites “two charged to the king.”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1433,15 +1513,21 @@
           },
           "gloss": "king",
           "id": "5b97b13d-2f0a-5964-b747-7a8fd21aa7c2",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "n. m. sg. abs. gen."
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
         },
         {
           "analysis": "mlk(III)/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT s.v. mlk (III), pp. 548–549, explicitly cites 2.26:14 as the town Mulukku. The source CSV retains this place-name reading in the allocation list; alternative to mlk (I) “king”."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT s.v. mlk (III), pp. 548–549, explicitly cites 2.26:14 as the town Mulukku. The source CSV retains this place-name reading in the allocation list; alternative to mlk (I) “king”."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1452,12 +1538,13 @@
           },
           "gloss": "Mulukku",
           "id": "9b367d4c-795d-5ecd-9b49-13306745a30b",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "TN sg. abs. gen."
+          "pos": "TN sg. abs. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "f21a457d-e87a-5897-832c-beed47b25a6b",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1480,14 +1567,13 @@
           "surface": "mlk",
           "tokenId": 214892
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "w",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "w"
           },
@@ -1496,12 +1582,13 @@
           },
           "gloss": "and",
           "id": "a14c912c-6832-53e6-a326-cea5faacd9cb",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "conj."
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "794f549c-75a7-5e8d-9fcc-3891bed1460f",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1524,17 +1611,20 @@
           "surface": "w",
           "tokenId": 214893
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "aḥd/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Elliptical “one [beam]” in DULAT's and Tropper's exact allocation list."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Elliptical “one [beam]” in DULAT's and Tropper's exact allocation list."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1545,12 +1635,13 @@
           },
           "gloss": "one",
           "id": "09d295c5-76d6-5bfc-8dfa-3cf46aa0079b",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "num. m. sg. abs. acc."
+          "pos": "num. m. sg. abs. acc.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "a35161f9-336b-5958-9330-1e842a4d68b1",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1573,14 +1664,13 @@
           "surface": "aḥd",
           "tokenId": 214894
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "ˤl(I)",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "ʕl (I)"
           },
@@ -1589,12 +1679,13 @@
           },
           "gloss": "charged to",
           "id": "6120ee5e-d2a3-5c46-b395-010abd67421b",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "prep."
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "905af6fa-2856-53bd-999f-d30f601b1360",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1617,17 +1708,20 @@
           "surface": "ˤl",
           "tokenId": 214895
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "atlg/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT directly identifies the town; genitive after ʕl."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT directly identifies the town; genitive after ʕl."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1638,12 +1732,13 @@
           },
           "gloss": "Atallig",
           "id": "19a9fc64-b0e6-5901-924f-e945831ef92f",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "TN sg. abs. gen."
+          "pos": "TN sg. abs. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "b53e6fc5-f0cb-5ce5-be7a-60d934b1fadf",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1666,14 +1761,13 @@
           "surface": "atlg",
           "tokenId": 214896
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "w",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "w"
           },
@@ -1682,12 +1776,13 @@
           },
           "gloss": "and",
           "id": "ebee08aa-bc1a-54a7-8dda-0b04dfe6d76c",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "conj."
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "cd2bf661-87ee-5bc9-ab97-77259db621c7",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1710,17 +1805,20 @@
           "surface": "w",
           "tokenId": 214897
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "l(I)",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT cites w l ʕṣm tspr, “and concerning the beams, write.”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT cites w l ʕṣm tspr, “and concerning the beams, write.”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1731,12 +1829,13 @@
           },
           "gloss": "concerning",
           "id": "d40c1070-3f26-5b09-b93f-65e3507ab2ec",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "prep."
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "eeea05d8-7f77-5990-8a34-5d1fb7231c39",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1759,14 +1858,13 @@
           "surface": "l",
           "tokenId": 214898
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "ˤṣ/m",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "ʕṣ"
           },
@@ -1775,12 +1873,13 @@
           },
           "gloss": "beams, timber",
           "id": "a16ac287-a82c-545f-8253-a4b0d446d638",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "n. m. pl. abs. gen."
+          "pos": "n. m. pl. abs. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "69641d19-ca9d-5827-b7cf-6fda7401c477",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1803,17 +1902,20 @@
           "surface": "ˤṣm",
           "tokenId": 214899
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "!t=!spr[",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT translates “write concerning the beams”; the addressee is masculine singular."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT translates “write concerning the beams”; the addressee is masculine singular."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1824,12 +1926,13 @@
           },
           "gloss": "to write, report",
           "id": "c9929a4f-3ad9-5499-90c1-3c3578e30763",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "vb G prefc. 2 m. sg. juss."
+          "pos": "vb G prefc. 2 m. sg. juss.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "b674a7d7-3a0e-5f0c-9d06-cbfe5c0a0b03",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1852,17 +1955,20 @@
           "surface": "tspr",
           "tokenId": 214900
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "nrn/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Named addressee of the prohibitive; DULAT directly identifies the PN at this line, without lexical gender specification."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Named addressee of the prohibitive; DULAT directly identifies the PN at this line, without lexical gender specification."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1873,12 +1979,13 @@
           },
           "gloss": "Nūrānu",
           "id": "b255c4bf-cc65-5d2e-ae51-1db5668a915d",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "PN sg. abs. voc."
+          "pos": "PN sg. abs. voc.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "7f110389-cf30-5302-8cea-6e0428965ce3",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1901,17 +2008,20 @@
           "surface": "nrn",
           "tokenId": 214901
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "al(I)",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Prohibitive ảl governing the following jussive."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Prohibitive ảl governing the following jussive."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1922,12 +2032,13 @@
           },
           "gloss": "no, not",
           "id": "5af347ab-368c-5029-a80f-0736a92635e6",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "neg. functor"
+          "pos": "neg. functor",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "6f5c057f-5f4f-5c47-8b85-845608fabfb0",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1950,17 +2061,20 @@
           "surface": "al",
           "tokenId": 214902
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "!t=!(ʔ&ud[",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Tropper §75.225 parses 2ms /taʾûd/ in ảl tủd, “do not overcharge/exact”; DULAT directly agrees on root and stem."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper §75.225 parses 2ms /taʾûd/ in ảl tủd, “do not overcharge/exact”; DULAT directly agrees on root and stem."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1971,12 +2085,13 @@
           },
           "gloss": "to overcharge, exact",
           "id": "3c5937af-66c2-59dd-8587-3f23323dd888",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "vb G prefc. 2 m. sg. juss."
+          "pos": "vb G prefc. 2 m. sg. juss.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "688478aa-5075-5f6a-b567-3eea73bc5690",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1999,17 +2114,20 @@
           "surface": "tud",
           "tokenId": 214903
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "!!(ʔ&a)d[/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Tropper §75.524 treats ảd as an infinitive absolute used paronomastically or imperativally with ảl tủd; DULAT cites the verbal root."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper §75.524 treats ảd as an infinitive absolute used paronomastically or imperativally with ảl tủd; DULAT cites the verbal root."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -2020,12 +2138,13 @@
           },
           "gloss": "to overcharge, exact",
           "id": "f903c512-22dc-5db9-96ad-747b67717267",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "vb G inf. abs."
+          "pos": "vb G inf. abs.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "eb281234-033e-597d-8c09-493e59a40b5e",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -2048,17 +2167,20 @@
           "surface": "ad",
           "tokenId": 214904
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "at(I)",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT cites its emphatic use here."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT cites its emphatic use here."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -2069,12 +2191,13 @@
           },
           "gloss": "you yourself",
           "id": "ef0627db-542c-5e0b-a55e-dafe0fca49e0",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "pers. pn. 2 m. sg."
+          "pos": "pers. pn. 2 m. sg.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "62a4c64a-52e7-597f-87c6-e3afe46666b5",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -2097,17 +2220,20 @@
           "surface": "at",
           "tokenId": 214905
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "l(I)+hm",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT directly cites the suffixed preposition. Whether the amount is to be paid for them or exacted from them is a semantic uncertainty, not a morphological one."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT directly cites the suffixed preposition. Whether the amount is to be paid for them or exacted from them is a semantic uncertainty, not a morphological one."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -2118,12 +2244,13 @@
           },
           "gloss": "for them, from them",
           "id": "4fc243a0-776a-5e6e-92be-28caaea56bd4",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "prep. + 3 m. pl. suff."
+          "pos": "prep. + 3 m. pl. suff.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "23482573-5b0f-5e8b-908d-106a3b19971e",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -2146,17 +2273,20 @@
           "surface": "lhm",
           "tokenId": 214906
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "ṯṯm/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT directly cites the elliptical amount “sixty (shekels of) silver.” Tropper notes uncertainty over whether the prohibition scopes over this amount."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT directly cites the elliptical amount “sixty (shekels of) silver.” Tropper notes uncertainty over whether the prohibition scopes over this amount."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -2167,12 +2297,13 @@
           },
           "gloss": "sixty",
           "id": "da70ecb8-0d1c-5406-9261-c6f5a2815f1b",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "num. c. abs. acc."
+          "pos": "num. c. abs. acc.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "07cb3dc1-0cce-5dfe-a499-cee9189957bc",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -2195,14 +2326,13 @@
           "surface": "ṯṯm",
           "tokenId": 214907
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "ksp/",
-          "comment": [],
+          "comments": [],
           "dulat": {
             "label": "ksp"
           },
@@ -2211,12 +2341,13 @@
           },
           "gloss": "silver",
           "id": "8aebf9bc-a27d-5584-9817-13f2933e4487",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "n. m. sg. abs. gen."
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "5d79b66c-d658-55e8-931c-46e60dc7c9d3",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -2239,8 +2370,7 @@
           "surface": "ksp",
           "tokenId": 214908
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     }
   ],
   "corpus": {
@@ -2248,6 +2378,6 @@
     "tfVersion": "0.4.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "tablet": "KTU 2.26"
 }

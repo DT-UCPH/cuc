@@ -1,5 +1,6 @@
 """Check that published morphology points into the released Text-Fabric corpus."""
 
+from collections import Counter
 import json
 from pathlib import Path
 import subprocess
@@ -13,6 +14,12 @@ from agent.annotations.source import SourceExport, normalized_surface
 
 ROOT = Path(__file__).resolve().parents[1]
 VERSION = '0.4.0'
+ANALYSED_WORDS = {'ugaritic': 27265, 'hurrian': 227, 'unassigned': 165, 'akkadian': 74}
+
+
+def automatic_tables():
+    return {path.stem: json.loads(path.read_text(encoding='utf-8'))
+            for path in sorted((ROOT / 'auto_parsing' / VERSION).iterdir())}
 
 
 @pytest.fixture(scope='module')
@@ -27,52 +34,34 @@ def source_export(tmp_path_factory):
 
 
 def test_automatic_tables_cover_the_released_tokens(source_export):
-    paths = sorted((ROOT / 'auto_parsing' / VERSION).glob('KTU *.tsv'))
-    assert {path.name for path in paths} == {
-        path.name for path in source_export.directory.glob('KTU *.tsv')
-    }
-    for path in paths:
-        source = source_export.tablet(path.stem)
-        seen = set()
-        for line in path.read_text(encoding='utf-8').splitlines():
-            fields = line.split('\t')
-            if fields[0].isdigit():
-                token = int(fields[0])
-                assert token in source.words, (path.name, token)
-                assert normalized_surface(fields[1]) == normalized_surface(source.words[token].surface), (
-                    path.name, token
-                )
-                seen.add(token)
-        assert seen == source.words.keys(), path.name
+    tables = automatic_tables()
+    assert tables.keys() == {path.stem for path in source_export.directory.glob('KTU *.tsv')}
+    for tablet, table in tables.items():
+        assert (table['tablet'], table['tfVersion']) == (tablet, VERSION)
+        source = source_export.tablet(tablet)
+        words = [word for line in table['lines'] for word in line['words']]
+        assert [word['tokenId'] for word in words] == list(source.words), tablet
+        for word in words:
+            assert normalized_surface(word['surface']) == normalized_surface(
+                source.words[word['tokenId']].surface), (tablet, word['tokenId'])
 
 
-def test_other_or_unassigned_languages_keep_their_words_without_ugaritic_analysis(source_export):
+def test_tables_record_the_language_of_every_word_and_analyse_all_alike():
+    """A user of the tables decides by the language whether a Ugaritic analysis applies."""
     api = Fabric(locations=str(ROOT / 'tf' / VERSION), silent='deep').load('language type', silent='deep')
-    covered_languages = set()
-    for path in sorted((ROOT / 'auto_parsing' / VERSION).glob('KTU *.tsv')):
-        source = source_export.tablet(path.stem)
-        seen = set()
-        reference = None
-        for line in path.read_text(encoding='utf-8').splitlines():
-            fields = line.split('\t')
-            if line.startswith('# '):
-                reference = fields[0][2:]
-            if not fields[0].isdigit():
-                continue
-            token = int(fields[0])
-            language = api.F.language.v(token)
-            if language == 'Ugaritic' or api.F.type.v(token) == 'numeric':
-                continue
-            assert token not in seen, (path.name, token)
-            seen.add(token)
-            assert source.words[token].line == reference, (path.name, token)
-            assert normalized_surface(fields[1]) == normalized_surface(source.words[token].surface), (
-                path.name, token
-            )
-            assert fields[2:6] == ['?'] * 4, (path.name, token)
-            assert fields[6] == f"No Ugaritic analysis ({language or 'language unassigned'})."
-            covered_languages.add(language)
-    assert covered_languages == {'Hurrian', 'Akkadian', None}
+    analysed = Counter()
+    for tablet, table in automatic_tables().items():
+        for word in (word for line in table['lines'] for word in line['words']):
+            token = word['tokenId']
+            assert word['language'] == (api.F.language.v(token) or 'unassigned').lower(), (tablet, token)
+            assert word['writingSystem'] == 'alphabetic', (tablet, token)
+            alternatives = [json.dumps(item) for item in word['alternatives']]
+            assert alternatives and len(set(alternatives)) == len(alternatives), (tablet, token)
+            assert all(item['analysis'] for item in word['alternatives']), (tablet, token)
+            if api.F.type.v(token) != 'numeric' and any(item['analysis'] != '?' for item in word['alternatives']):
+                analysed[word['language']] += 1
+    # A loss of analyses must be noticed. After a regeneration that changes them, check the diff and update these.
+    assert analysed == ANALYSED_WORDS
 
 
 def test_annotations_point_to_words_in_the_released_text(source_export):

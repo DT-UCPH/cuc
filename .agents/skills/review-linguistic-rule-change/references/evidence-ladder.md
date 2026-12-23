@@ -33,7 +33,7 @@ Count and inspect separately:
 
 | Corpus | Why it matters |
 |---|---|
-| Reviewed TSVs | Human decisions that may need correction or preservation |
+| Reviewed annotations | Human decisions that may need correction or preservation |
 | Current automatic output | Present parser behavior |
 | Historical automatic versions | Whether behavior is parser- or TF-version-dependent |
 | Parser tests/config | Existing intended rule and exception boundaries |

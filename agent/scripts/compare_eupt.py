@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compare our reviewed morphological parsing (reviewed/KTU 1.N.tsv) against the
+"""Compare our reviewed morphological parsing (annotations/KTU 1.N.json) against the
 EUPT (Göttingen) edition, per token, for KTU 1.1-1.6 — on the FULL morphology
 (POS, verb stem, conjugation/form, voice, person, gender, number, case, status,
 pronominal/object suffix, enclitic), not just the POS tag.
@@ -17,8 +17,11 @@ Usage:  EUPT_DIR=/path/to/EUPT  python agent/scripts/compare_eupt.py [1.1 1.2 ..
 """
 import os, re, sys, html, collections, unicodedata
 from difflib import SequenceMatcher
+from pathlib import Path
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.join(REPO, "agent"))
+from tablet_json import table_lines  # noqa: E402
 EUPT_DIR = os.environ.get("EUPT_DIR") or os.path.join(
     os.environ.get("DULAT_APP_DATA", os.path.join(os.path.expanduser("~"),
                    "projects/dulat/app/data")), "EUPT")
@@ -235,8 +238,7 @@ def eupt_tokens(tab):
 
 def reviewed_tokens(tab):
     toks, cur, ref = [], None, ""
-    for l in open(os.path.join(REPO, f"reviewed/KTU {tab}.tsv"), encoding="utf-8"):
-        l = l.rstrip("\n")
+    for l in table_lines(Path(REPO, f"annotations/KTU {tab}.json")):
         if l.startswith("#"):
             mm = re.search(r"KTU \S+ (\S+)", l)
             ref = mm.group(1) if mm else ref

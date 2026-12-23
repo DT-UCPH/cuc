@@ -4,15 +4,15 @@ set -euo pipefail
 repo_root="$(git rev-parse --show-toplevel)"
 cd "$repo_root"
 
-staged_tsvs=()
+staged_tables=()
 while IFS= read -r path; do
-  [[ -n "$path" ]] && staged_tsvs+=("$path")
+  [[ -n "$path" ]] && staged_tables+=("$path")
 done < <(
   git diff --cached --name-only --diff-filter=ACMR -- \
-    | grep -E '^auto_parsing/.+\.tsv$' || true
+    | grep -E '^auto_parsing/.+\.json$' || true
 )
 
-if [[ ${#staged_tsvs[@]} -eq 0 ]]; then
+if [[ ${#staged_tables[@]} -eq 0 ]]; then
   exit 0
 fi
 
@@ -46,6 +46,18 @@ lint_variant() {
   ) >"$output_file" 2>&1
 }
 
+# The path under which HEAD holds this table, or nothing. Until December 2026
+# the tables were TSV files.
+committed_path() {
+  local path
+  for path in "$1" "${1%.json}.tsv"; do
+    if git cat-file -e "HEAD:$path" 2>/dev/null; then
+      printf '%s\n' "$path"
+      return
+    fi
+  done
+}
+
 # The same tablet in the newest committed auto_parsing version older than
 # the one in the given path, or nothing.
 previous_version_path() {
@@ -60,8 +72,9 @@ target = key(sys.argv[1])
 print("\n".join(sorted((v for v in sys.stdin.read().split() if key(v) < target), key=key, reverse=True)))
 ' "$version" \
     | while IFS= read -r candidate; do
-        if git cat-file -e "HEAD:auto_parsing/$candidate/$name" 2>/dev/null; then
-          printf '%s\n' "auto_parsing/$candidate/$name"
+        path="$(committed_path "auto_parsing/$candidate/$name")"
+        if [[ -n "$path" ]]; then
+          printf '%s\n' "$path"
           break
         fi
       done
@@ -71,14 +84,13 @@ failed=0
 stage_root="$tmpdir/stage"
 head_root="$tmpdir/head"
 
-for rel_path in "${staged_tsvs[@]}"; do
+for rel_path in "${staged_tables[@]}"; do
   stage_file="$stage_root/$rel_path"
-  head_file="$head_root/$rel_path"
   stage_lint="$tmpdir/stage-$RANDOM.lint"
   head_lint="$tmpdir/head-$RANDOM.lint"
   new_errors="$tmpdir/new-$RANDOM.lint"
 
-  mkdir -p "$(dirname "$stage_file")" "$(dirname "$head_file")"
+  mkdir -p "$(dirname "$stage_file")"
   git show ":$rel_path" >"$stage_file"
 
   if ! lint_variant "$stage_file" "$stage_lint"; then
@@ -91,21 +103,19 @@ for rel_path in "${staged_tsvs[@]}"; do
   # The baseline is the committed file, or for a new TF version the same
   # tablet in the newest earlier version committed. A tablet with neither
   # is new to the corpus and cannot regress.
-  baseline_path="$rel_path"
+  baseline_path="$(committed_path "$rel_path")"
   compare_options=()
-  if ! git cat-file -e "HEAD:$rel_path" 2>/dev/null; then
+  if [[ -z "$baseline_path" ]]; then
     baseline_path="$(previous_version_path "$rel_path")"
     if [[ -z "$baseline_path" ]]; then
       echo "pre-commit: $rel_path is a new tablet; no earlier version to compare with" >&2
       continue
     fi
+    compare_options=(--previous-version "$head_root/$baseline_path")
   fi
   head_file="$head_root/$baseline_path"
   mkdir -p "$(dirname "$head_file")"
   git show "HEAD:$baseline_path" >"$head_file"
-  if [[ "$baseline_path" != "$rel_path" ]]; then
-    compare_options=(--previous-version "$head_file")
-  fi
   if ! lint_variant "$head_file" "$head_lint"; then
     echo "pre-commit: failed to lint baseline HEAD file $baseline_path" >&2
     sed -n '1,120p' "$head_lint" >&2 || true

@@ -3,10 +3,17 @@ import argparse
 import html
 import json
 import re
+import sys
 import urllib.parse
 import urllib.request
 from pathlib import Path
 from typing import Dict, List, Tuple
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+
+from tablet_json import table_lines  # noqa: E402
 
 
 MATCH_RE = re.compile(r'<li>\s*<a href="/concordance/\?word=[^"]+">([^<]+)</a>', re.S)
@@ -79,7 +86,7 @@ def lookup_entries(host: str, word: str) -> List[Dict]:
 
 def collect_x_rows(tsv_path: Path) -> List[Tuple[str, str]]:
     rows = []
-    for raw in tsv_path.read_text(encoding="utf-8").splitlines():
+    for raw in table_lines(tsv_path):
         if not raw or raw.startswith("#"):
             continue
         parts = raw.split("\t")
@@ -99,7 +106,7 @@ def collect_x_rows(tsv_path: Path) -> List[Tuple[str, str]]:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Build server-backed report for x-containing broken tokens.")
-    parser.add_argument("tsv", help="TSV file to inspect")
+    parser.add_argument("tsv", help="Tablet file to inspect")
     parser.add_argument("--host", default="http://127.0.0.1:8000", help="Server base URL")
     parser.add_argument("--out", default="results/x_broken_server_report.tsv", help="Output TSV path")
     parser.add_argument("--max-matches", type=int, default=10, help="How many matched words to keep in preview")

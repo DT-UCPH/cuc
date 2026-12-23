@@ -12,6 +12,7 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from lint_reports.regression import find_new_issues, read_lint_issues  # noqa: E402
+from tablet_json import labelled_rows  # noqa: E402
 
 
 def parse_args() -> argparse.Namespace:
@@ -21,8 +22,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--previous-version",
         type=Path,
-        metavar="TSV",
-        help="the baseline is this earlier-version TSV of the same tablet: compare across "
+        metavar="FILE",
+        help="the baseline is this earlier-version file of the same tablet: compare across "
         "versions and leave out words that the earlier text does not contain",
     )
     return parser.parse_args()
@@ -32,11 +33,7 @@ def main() -> int:
     args = parse_args()
     known = None
     if args.previous_version:
-        known = {
-            fields[1]
-            for fields in (line.split("\t") for line in args.previous_version.read_text(encoding="utf-8").splitlines())
-            if len(fields) > 1 and fields[0].strip().isdigit()
-        }
+        known = {row["surface form"] for _, row in labelled_rows(args.previous_version)}
     new_issues = find_new_issues(
         read_lint_issues(args.baseline),
         read_lint_issues(args.candidate),

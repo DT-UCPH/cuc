@@ -1,16 +1,18 @@
 """Regression coverage for legacy annotation import and the typed format."""
 
 from copy import deepcopy
+import hashlib
 import json
 import subprocess
 import sys
 
-from agent.annotations.export import comment_text, export_tablet
+from agent.annotations.comments import comment_parts, comment_text
 from agent.annotations.editing import edit_range, edit_word, editor_fields, editor_range
-from agent.annotations.legacy import comment_parts, import_tablet
+from agent.annotations.legacy import import_tablet
 from agent.annotations.linguistics import lint_morphology
 from agent.annotations.review_preview import preview_tablet
 from agent.annotations.source import TabletSource
+from agent.annotations.upgrade import upgrade_document
 from agent.annotations.validation import annotation_metadata, format_document, strict_json, validate_document
 
 import pytest
@@ -40,7 +42,7 @@ def row(token, surface, signs, analysis, comment="", extra=()):
     return "\t".join((str(token), surface, signs, analysis, surface, "n. m. sg.", surface, comment, *extra))
 
 
-def test_links_and_citations_become_typed_fields_and_export_reports_loss():
+def test_links_and_citations_become_typed_fields():
     source = TabletSource(TABLET, "0.3.0", RAW, READINGS)
     suffix = ' ## CUC-LINKS {"v":1,"refs":{"dulat":{"key":"12","label":"b","locator":"p. 12"}}}'
     comment = "See [Tropper p. 602](cuc-source:tropper?book=tropper&page=624) for {b}." + suffix
@@ -50,17 +52,14 @@ def test_links_and_citations_become_typed_fields_and_export_reports_loss():
     assert format_document(document) == format_document(import_tablet(legacy, source)[0])
     annotation = document["annotations"][0]
     alternative = annotation["alternatives"][0]
-    assert alternative["comment"][1] == {
+    assert alternative["comments"][0]["content"][1] == {
         "kind": "citation", "text": "Tropper p. 602", "source": "tropper",
         "locator": {"book": "tropper", "page": "624"},
     }
     assert alternative["dulat"]["locator"] == "p. 12"
     assert alternative["parallels"] == ["KTU 1.2 I:1"]
     assert annotation["words"][0]["signSpan"] == "b  "
-    tsv, losses = export_tablet(document, source)
-    assert "omits entry keys" in losses[0]["message"]
-    assert "CUC-LINKS" not in tsv
-    assert "See [Tropper p. 602]" in tsv
+    assert "CUC-LINKS" not in format_document(document)
 
 
 def test_public_citation_keeps_its_url_and_printed_citations_stay_plain():
@@ -103,12 +102,12 @@ def test_joined_annotation_keeps_exact_range_and_multiple_source_lines():
     joined, pair = document["annotations"]
     assert joined["target"]["exact"] == "in {. } bb"
     editor = editor_range(source, joined)
-    assert editor["annotation_metadata"] == {"language": "ugaritic", "writingSystem": "alphabetic"}
-    editor["annotation_metadata"] = {"language": "hurrian"}
+    assert editor["analysis_metadata"] == [{"language": "ugaritic", "writingSystem": "alphabetic"}]
+    editor["analysis_metadata"] = [{"language": "hurrian"}]
     edited = edit_range(source, editor, joined)
     assert edited["target"] == joined["target"]
-    assert edited["alternatives"] == joined["alternatives"]
-    assert annotation_metadata(edited) == {"language": "hurrian", "writingSystem": "alphabetic"}
+    assert [{**row, "language": "ugaritic"} for row in edited["alternatives"]] == joined["alternatives"]
+    assert annotation_metadata(edited["alternatives"][0]) == {"language": "hurrian", "writingSystem": "alphabetic"}
     assert [word["tokenId"] for word in joined["words"]] == [10, 11]
     assert joined["alternatives"][0]["analysis"] == "inbb/"
     assert "\n" in pair["target"]["exact"]
@@ -117,8 +116,7 @@ def test_joined_annotation_keeps_exact_range_and_multiple_source_lines():
     assert pair["target"]["end"]["occurrence"] == 2
     assert pair["role"] == "primary"
     assert len(pair["alternatives"]) == 1
-    assert pair["alternatives"][0]["comment"] == [{"kind": "text", "text": "ʿ and <m> are marked."}]
-    assert all(loss["message"].startswith("Omitted annotation") for loss in export_tablet(document, source)[1])
+    assert pair["alternatives"][0]["comments"] == [{"content": [{"kind": "text", "text": "ʿ and <m> are marked."}]}]
 
     changed_readings = {**READINGS, "11": [["bb", False], [". ", False]]}
     changed = TabletSource(TABLET, "0.3.0", RAW, changed_readings)
@@ -147,8 +145,6 @@ def test_blank_dulat_is_valid_but_morphology_is_still_checked():
     alternative = document["annotations"][0]["alternatives"][0]
     assert alternative["dulat"] == {"label": ""}
     assert not any(issue["severity"] == "error" for issue in lint_morphology(document))
-    tsv, _ = export_tablet(document, source)
-    assert tsv.splitlines()[-1].split("\t")[4] == ""
 
     # Dictionary-dependent checks can be skipped while encoding and stem checks still run.
     alternative["analysis"] = "b["
@@ -158,6 +154,24 @@ def test_blank_dulat_is_valid_but_morphology_is_still_checked():
     alternative["analysis"] = "d/"
     assert any(issue["severity"] == "error" and issue["field"] == "analysis"
                and "reconstruct" in issue["message"] for issue in lint_morphology(document))
+
+
+def test_ugaritic_rules_apply_only_to_analyses_that_read_a_word_as_ugaritic():
+    source = TabletSource(TABLET, "0.2.8", RAW)
+    document, errors = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "d/") + "\n" + row(12, "b", "b", "d/"), source)
+    assert errors == []
+    first, second = document["annotations"][0]["alternatives"]
+    assert {issue["alternative"] for issue in lint_morphology(document) if issue["severity"] == "error"} == {
+        first["id"], second["id"]}
+    for language in ("hurrian", "akkadian", "unassigned", "non-linguistic"):
+        second["language"] = language
+        # The same word read as Ugaritic by one analysis and in another language by the other.
+        assert {issue["alternative"] for issue in lint_morphology(document) if issue["severity"] == "error"} == {first["id"]}
+    first["language"] = "hurrian"
+    assert lint_morphology(document) == []
+    # Files from before the field existed are Ugaritic.
+    del first["language"], first["writingSystem"]
+    assert any(issue["severity"] == "error" for issue in lint_morphology(document))
 
 
 def test_legacy_merge_keeps_its_reconstruction_and_component_notes():
@@ -172,9 +186,10 @@ def test_legacy_merge_keeps_its_reconstruction_and_component_notes():
     assert errors == validate_document(document, source) == []
     annotation = document["annotations"][0]
     assert annotation["words"][0]["signSpan"] == "kr{k}"
-    assert annotation["alternatives"][0]["reviewNotes"] == [
-        [{"kind": "text", "text": "First."}],
-        [{"kind": "text", "text": "Second."}],
+    assert annotation["alternatives"][0]["comments"] == [
+        {"content": [{"kind": "text", "text": "Kirta."}]},
+        {"internal": True, "content": [{"kind": "text", "text": "First."}]},
+        {"internal": True, "content": [{"kind": "text", "text": "Second."}]},
     ]
     assert not any(issue["severity"] == "error" for issue in lint_morphology(document))
     del annotation["reconstruction"]
@@ -196,8 +211,8 @@ def test_merge_preserves_variant_pos_and_gloss_on_one_range():
     assert [(alt["pos"], alt["gloss"]) for alt in joined["alternatives"]] == [
         ("TN sg. abs.", "Inbb"), ("TN sg. abs. gen.", "Inbub"),
     ]
-    assert joined["alternatives"][1]["comment"] == [
-        {"kind": "text", "text": "A."}, {"kind": "text", "text": "\n"}, {"kind": "text", "text": "B."},
+    assert joined["alternatives"][1]["comments"] == [
+        {"content": [{"kind": "text", "text": "A."}]}, {"content": [{"kind": "text", "text": "B."}]},
     ]
 
 
@@ -234,8 +249,8 @@ def test_validation_rejects_duplicate_ids_overlaps_and_unsupported_versions():
     messages = [issue["message"] for issue in validate_document(document, source)]
     assert "Primary annotations overlap" in messages
     assert any(message.startswith("Duplicate identifier") for message in messages)
-    document["schemaVersion"] = 2
-    assert validate_document(document, source) == [{"message": "Unsupported annotation schema version 2"}]
+    document["schemaVersion"] = 3
+    assert validate_document(document, source) == [{"message": "Unsupported annotation schema version 3"}]
     with pytest.raises(ValueError, match="Duplicate JSON key"):
         strict_json('{"schemaVersion":1,"schemaVersion":2}')
 
@@ -261,6 +276,29 @@ def test_saved_review_preview_retains_the_surviving_alternative_id_and_reviewer(
     assert actions[0]["note"] not in result["download"]
 
 
+def test_comment_text_a_saved_decision_adds_is_credited_to_its_reviewer():
+    source = TabletSource(TABLET, "0.3.0", RAW, READINGS)
+    header = "# KTU 1.1 II:14\n"
+    before = header + "\n".join((row(10, "in", "[   ]in", "in/", "Other word."), row(12, "b", "b", "b/", "Old remark.")))
+    after = header + "\n".join((row(10, "in", "[   ]in", "in/", "Other word. Mine."),
+                                row(12, "b", "b", "b/", "Old remark. Added later. ## Ask Tania."),
+                                row(11, "bb", "bb", "bb/", "Parser note. Seen.")))
+    actions = [{"id": "a", "status": "edited", "tokens": [12], "reviewer": "Tania"},
+               {"id": "b", "status": "accepted", "tokens": [11], "reviewer": "Alex", "offered": ["Parser note. Seen."]}]
+    result = preview_tablet(source, before, after, actions)
+    document = json.loads(result["download"])
+
+    def comments(token):
+        item = next(item for item in document["annotations"] if item["words"][0]["tokenId"] == token)
+        return [(c.get("author"), "".join(part["text"] for part in c["content"]), c.get("internal", False))
+                for c in item["alternatives"][0]["comments"]]
+
+    assert comments(12) == [(None, "Old remark.", False), ("Tania", "Added later.", False), ("Tania", "Ask Tania.", True)]
+    assert comments(11) == [("CUC parser", "Parser note. Seen.", False)]
+    # A word without a decision keeps its comments as the file has them.
+    assert comments(10) == [(None, "Other word. Mine.", False)]
+
+
 def test_saved_review_preview_allows_existing_errors_and_blocks_new_ones():
     source = TabletSource(TABLET, "0.3.0", RAW, READINGS)
     correct = "# KTU 1.1 II:14\n" + row(12, "b", "b", "b/")
@@ -279,12 +317,12 @@ def test_native_edit_keeps_identity_and_structured_fields_for_existing_alternati
     assert not issues
     original = doc["annotations"][0]
     alternative = original["alternatives"][0]
-    alternative["comment"] = [{"kind": "citation", "text": "Tropper [ed.]", "source": "tropper", "locator": {"page": "624"}}]
-    alternative["parallels"] = ["KTU 1.4", "KTU 1.5"]
-    alternative["reviewNotes"] = [
-        [{"kind": "text", "text": "First internal note.\nSecond line."}],
-        [{"kind": "text", "text": "Second internal note."}],
+    alternative["comments"] = [
+        {"content": [{"kind": "citation", "text": "Tropper [ed.]", "source": "tropper", "locator": {"page": "624"}}]},
+        {"author": "Tania", "internal": True, "content": [{"kind": "text", "text": "First internal note.\nSecond line."}]},
+        {"internal": True, "content": [{"kind": "text", "text": "Second internal note."}]},
     ]
+    alternative["parallels"] = ["KTU 1.4", "KTU 1.5"]
     form = editor_fields(alternative)
     form["pos"] = "n. m. sg. abs."
     result = edit_word(source, 12, original, [form, form], [alternative["id"], None], {"reviewer": "Pilot"})
@@ -300,55 +338,77 @@ def test_annotation_metadata_round_trips_with_defaults_for_existing_files():
     doc, errors = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "b/"), source)
     assert not errors
     original = doc["annotations"][0]
-    assert original.pop("language") == "ugaritic"
-    assert original.pop("writingSystem") == "alphabetic"
-    assert validate_document(doc, source) == []
-    assert annotation_metadata(original) == {"language": "ugaritic", "writingSystem": "alphabetic"}
-
     alternative = original["alternatives"][0]
+    assert (alternative["language"], alternative["writingSystem"]) == ("ugaritic", "alphabetic")
+    assert validate_document(doc, source) == []
+    # An analysis without the fields is refused, and the upgrade gives it the historical default.
+    del alternative["language"], alternative["writingSystem"]
+    assert any(issue["path"] == "/annotations/0/alternatives/0" for issue in validate_document(doc, source))
+    assert validate_document(upgrade_document(doc), source) == []
+    assert annotation_metadata(alternative) == {"language": "ugaritic", "writingSystem": "alphabetic"}
+
     edit = (source, 12, original, [editor_fields(alternative)], [alternative["id"]], {"reviewer": "Alex"})
-    edited = edit_word(*edit, metadata={"language": "akkadian", "writingSystem": "logosyllabic"})
-    assert edited["alternatives"] == original["alternatives"]
+    edited = edit_word(*edit, metadata=[{"language": "akkadian", "writingSystem": "logosyllabic"}])
     reopened = strict_json(format_document(edited))
-    assert reopened["language"] == "akkadian"
-    assert reopened["writingSystem"] == "logosyllabic"
-    assert annotation_metadata(reopened, overrides={"language": "hurrian"}) == {
-        "language": "hurrian", "writingSystem": "logosyllabic",
-    }
+    assert "language" not in reopened
+    assert reopened["alternatives"] == [{**alternative, "language": "akkadian", "writingSystem": "logosyllabic"}]
     doc["annotations"] = [reopened]
     assert validate_document(doc, source) == []
-    assert any("omits the annotation's language" in issue["message"] for issue in export_tablet(doc, source)[1])
     with pytest.raises(ValueError, match="Choose a supported writing system"):
-        edit_word(*edit, metadata={"writingSystem": "unknown"})
-    reopened["language"] = "unknown"
-    assert any(issue["path"] == "/annotations/0/language" for issue in validate_document(doc, source))
+        edit_word(*edit, metadata=[{"writingSystem": "unknown"}])
+    reopened["alternatives"][0]["language"] = "unknown"
+    assert any(issue["path"] == "/annotations/0/alternatives/0/language" for issue in validate_document(doc, source))
 
 
-def test_native_edit_records_comment_author_and_keeps_prior_authors_on_append():
-    source = TabletSource(TABLET, "0.3.0", RAW, READINGS)
-    document, issues = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "b/", "Earlier reading."), source)
-    assert not issues
-    original = document["annotations"][0]
-    previous = original["alternatives"][0]
-    form = editor_fields(previous)
-    form["comment"] += " See [Tropper, p. 62](https://example.org/reference)."
-    result = edit_word(source, 12, original, [form], [previous["id"]], {"reviewer": "Alex"})
-    parts = result["alternatives"][0]["comment"]
-    assert comment_text(parts) == form["comment"]
-    assert [part.get("reviewer") for part in parts] == [None, "Alex", "Alex", "Alex"]
-    document["annotations"] = [result]
-    assert validate_document(strict_json(format_document(document)), source) == []
+def test_each_analysis_of_a_word_has_its_own_language():
+    source = TabletSource(TABLET, "0.4.0", RAW, READINGS, languages=LANGUAGES)
+    doc, _ = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "b/"), source)
+    original = doc["annotations"][0]
+    kept = original["alternatives"][0]
+    hurrian = {**editor_fields(kept), "analysis": "b/", "gloss": "Hurrian reading"}
+    edit = (source, 12, original, [editor_fields(kept), hurrian], [kept["id"], None], {"reviewer": "Alex"})
+    edited = edit_word(*edit, metadata=[None, {"language": "hurrian"}])
+    assert [(row["language"], row["writingSystem"]) for row in edited["alternatives"]] == [
+        ("ugaritic", "alphabetic"), ("hurrian", "alphabetic")]
+    doc["annotations"] = [edited]
+    assert validate_document(doc, source) == []
+    # Without a language of its own a new analysis takes the word's TF language; a kept one keeps its own.
+    again = edit_word(source, 12, edited, [editor_fields(row) for row in edited["alternatives"]] + [{**hurrian, "gloss": "third"}],
+                      [row["id"] for row in edited["alternatives"]] + [None], {"reviewer": "Alex"})
+    assert [row["language"] for row in again["alternatives"]] == ["ugaritic", "hurrian", "ugaritic"]
+    # One mapping sets every analysis, as the language view does.
+    assert {row["language"] for row in edit_word(*edit, metadata={"language": "akkadian"})["alternatives"]} == {"akkadian"}
+    with pytest.raises(ValueError, match="analysis list changed"):
+        edit_word(*edit, metadata=[None])
+    # An identifier that is not text is refused as changed, before its analysis is looked up.
+    with pytest.raises(ValueError, match="identifier changed"):
+        edit_word(source, 12, original, [editor_fields(kept)], [[kept["id"]]], {"reviewer": "Alex"})
 
-    form["pos"] = "n. m. sg. abs."
-    reedited = edit_word(source, 12, result, [form], [previous["id"]], {"reviewer": "Tania"})
-    assert reedited["alternatives"][0]["comment"] == parts
 
-    inherited = edit_word(source, 12, None, [form], [None], {"reviewer": "Tania"},
-                          inherited_comments=(form["comment"],))
-    assert [part.get("reviewer") for part in inherited["alternatives"][0]["comment"]] == [None, None, None]
+def test_an_annotation_language_of_an_early_file_moves_to_its_analyses():
+    source = TabletSource(TABLET, "0.4.0", RAW, READINGS)
+    doc, _ = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "b/"), source)
+    item = doc["annotations"][0]
+    rows = [{key: value for key, value in row.items() if key not in ("language", "writingSystem")} for row in item["alternatives"]]
+    doc["annotations"] = [{**item, "language": "hurrian", "writingSystem": "alphabetic-short", "alternatives": rows}]
+    upgraded = upgrade_document(doc)
+    assert "language" not in upgraded["annotations"][0]
+    assert [(row["language"], row["writingSystem"]) for row in upgraded["annotations"][0]["alternatives"]] == [
+        ("hurrian", "alphabetic-short")]
+    assert validate_document(upgraded, source) == []
 
 
 LANGUAGES = {"10": "hurrian", "11": "unassigned"}
+
+
+@pytest.mark.parametrize("values", [
+    {"language": "sumerian"}, {"language": "hittite"}, {"language": "egyptian"},
+    {"writingSystem": "alphabetic-short"}, {"writingSystem": "hieroglyphic"}])
+def test_languages_and_scripts_found_on_ktu_texts_can_be_recorded(values):
+    source = TabletSource(TABLET, "0.4.0", RAW, READINGS)
+    document, _ = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "b/"), source)
+    document["annotations"][0]["alternatives"][0].update(annotation_metadata(overrides=values))
+    assert validate_document(document, source) == []
 
 
 def test_word_language_comes_from_tf_and_does_not_change_the_corpus_hash():
@@ -369,7 +429,7 @@ def test_import_records_the_tf_language_of_each_word():
         (row(10, "in", "[   ]in", "in/"), row(11, "bb", "bb", "bb/"), row(12, "b", "b", "b/")))
     document, issues = import_tablet(legacy, source)
     assert not issues
-    assert [item["language"] for item in document["annotations"]] == ["hurrian", "unassigned", "ugaritic"]
+    assert [item["alternatives"][0]["language"] for item in document["annotations"]] == ["hurrian", "unassigned", "ugaritic"]
     assert validate_document(document, source) == []
 
 
@@ -380,20 +440,20 @@ def test_unassigned_and_non_linguistic_are_valid_for_both_fields(value):
     original = document["annotations"][0]
     alternative = original["alternatives"][0]
     edited = edit_word(source, 12, original, [editor_fields(alternative)], [alternative["id"]],
-                       {"reviewer": "Alex"}, metadata={"language": value, "writingSystem": value})
-    assert (edited["language"], edited["writingSystem"]) == (value, value)
+                       {"reviewer": "Alex"}, metadata=[{"language": value, "writingSystem": value}])
+    assert (edited["alternatives"][0]["language"], edited["alternatives"][0]["writingSystem"]) == (value, value)
     document["annotations"] = [edited]
     assert validate_document(document, source) == []
 
 
 def test_a_new_word_annotation_starts_from_its_tf_language():
     source = TabletSource(TABLET, "0.4.0", RAW, READINGS, languages=LANGUAGES)
-    fields = {"analysis": "in/", "dulat": "", "pos": "", "gloss": "", "comment": "",
+    fields = {"analysis": "in/", "dulat": "", "pos": "", "gloss": "", "comments": [],
               "glos": "", "parallels": "", "links": {}}
     created = edit_word(source, 10, None, [fields], [None], {"reviewer": "Alex"})
-    assert created["language"] == "hurrian"
-    chosen = edit_word(source, 10, None, [fields], [None], {"reviewer": "Alex"}, metadata={"language": "ugaritic"})
-    assert chosen["language"] == "ugaritic"
+    assert created["alternatives"][0]["language"] == "hurrian"
+    chosen = edit_word(source, 10, None, [fields], [None], {"reviewer": "Alex"}, metadata=[{"language": "ugaritic"}])
+    assert chosen["alternatives"][0]["language"] == "ugaritic"
 
 
 def test_source_export_reads_word_languages(tmp_path):
@@ -408,13 +468,81 @@ def test_source_export_reads_the_toolkit_word_language_manifest(tmp_path):
     from agent.annotations.source import SourceExport
     (tmp_path / "KTU 1.1.tsv").write_text(RAW, encoding="utf-8")
     (tmp_path / "word_languages.json").write_text(json.dumps({
-        "KTU 1.1.tsv": {"sha256": "0" * 64, "skipped": {"10": "Hurrian", "11": None}},
+        "KTU 1.1.tsv": {"sha256": hashlib.sha256(RAW.encode("utf-8")).hexdigest(), "skipped": {"10": "Hurrian", "11": None}},
     }), encoding="utf-8")
     source = SourceExport(tmp_path, "0.4.0").tablet("KTU 1.1")
     assert [source.word_metadata(token)["language"] for token in (10, 11, 12)] == ["hurrian", "unassigned", "ugaritic"]
+    # A file exported again without its manifest would get the languages of other words.
+    (tmp_path / "KTU 1.1.tsv").write_text(RAW + "13\tx\tx\tx\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="does not describe KTU 1.1.tsv"):
+        SourceExport(tmp_path, "0.4.0")
 
 
-def test_tsv_export_reports_that_it_drops_a_tf_language():
-    source = TabletSource(TABLET, "0.4.0", RAW, READINGS, languages=LANGUAGES)
-    document, _ = import_tablet("# KTU 1.1 II:14\n" + row(10, "in", "[   ]in", "in/"), source)
-    assert any("omits the annotation's language" in issue["message"] for issue in export_tablet(document, source)[1])
+RICHTER = {"key": "84a-374", "label": "eman=am-", "locator": "p. 84"}
+
+
+def test_a_word_can_be_linked_to_richters_hurrian_glossary():
+    source = TabletSource(TABLET, "0.4.0", RAW, READINGS)
+    suffix = " ## CUC-LINKS " + json.dumps({"v": 1, "refs": {"richter": RICHTER}})
+    document, issues = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "?", "Hurrian." + suffix), source)
+    assert issues == validate_document(document, source) == []
+    original = document["annotations"][0]
+    alternative = original["alternatives"][0]
+    assert alternative["richter"] == RICHTER
+    form = editor_fields(alternative)
+    assert form["links"] == {"richter": RICHTER}
+    edited = edit_word(source, 12, original, [form], [alternative["id"]], {"reviewer": "Alex"})
+    assert edited["alternatives"][0]["richter"] == RICHTER
+    unlinked = edit_word(source, 12, original, [{**form, "links": {}}], [alternative["id"]], {"reviewer": "Alex"})
+    assert "richter" not in unlinked["alternatives"][0]
+
+
+@pytest.mark.parametrize("link", [{"label": "eman"}, {**RICHTER, "label": ""}, {**RICHTER, "extra": "x"}])
+def test_an_incomplete_richter_link_is_rejected(link):
+    source = TabletSource(TABLET, "0.4.0", RAW, READINGS)
+    suffix = " ## CUC-LINKS " + json.dumps({"v": 1, "refs": {"richter": link}})
+    _, issues = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "?", suffix), source)
+    assert "richter link does not match" in issues[0]["message"]
+    document, _ = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "?"), source)
+    document["annotations"][0]["alternatives"][0]["richter"] = link
+    assert validate_document(document, source)
+
+def test_a_first_annotation_spells_ayin_as_the_reviewed_files_do():
+    # TF prints ʿ. Reviewed words have ˤ, and the linter refuses any other ayin in the surface.
+    raw = "#---------------------------- KTU 1.1 1\n10\tʿṣrm\tʿṣrm\tʿṣrm\n11\tyʿrb\tyʿrb\tyʿrb\n"
+    source = TabletSource(TABLET, "0.4.0", raw)
+    form = {"analysis": "?", "dulat": "?", "glos": "", "pos": "?", "gloss": "?", "parallels": "", "comments": [], "links": {}}
+    word = edit_word(source, 10, None, [form], [None], {"reviewer": "Alex", "updated": "2026-01-01T00:00:00+00:00"})
+    assert word["words"] == [{"tokenId": 10, "surface": "ˤṣrm", "signSpan": "ʿṣrm"}]
+    document = {"schemaVersion": 2, "tablet": TABLET, "corpus": source.corpus, "annotations": [word]}
+    assert validate_document(document, source) == []
+    assert [issue for issue in lint_morphology(document) if issue["severity"] == "error"] == []
+
+
+def test_part_of_a_word_spells_ayin_as_the_reviewed_files_do():
+    raw = "#---------------------------- KTU 1.1 1\n10\tiṭʿnk\tiṭʿnk\tiṭʿnk\n"
+    source = TabletSource(TABLET, "0.4.0", raw)
+    form = {"analysis": "?", "dulat": "?", "glos": "", "pos": "?", "gloss": "?", "parallels": "", "comments": [], "links": {}}
+    record = {"id": "00000000-0000-4000-8000-000000000001", "tf_version": "0.4.0", "reference": source.words[10].line,
+              "start": {"token": 10, "offset": 1}, "end": {"token": 10, "offset": 4}, "text": "ṭʿn",
+              "reviewer": "Alex", "updated": "2026-01-01T00:00:00+00:00", "analyses": [form], "alternative_ids": [None]}
+
+    def check(item):
+        assert item["editedSurface"] == "ṭˤn"
+        assert item["target"]["exact"] == "ṭʿn"
+        document = {"schemaVersion": 2, "tablet": TABLET, "corpus": source.corpus, "annotations": [item]}
+        assert validate_document(document, source) == []
+        assert [issue for issue in lint_morphology(document) if issue["severity"] == "error"] == []
+
+    new = edit_range(source, record, None)
+    check(new)
+    for typed in ("ṭʿn", "ṭʕn"):
+        check(edit_range(source, {**record, "edited_surface": typed}, None))
+        check(edit_range(source, {**record, "edited_surface": typed, "alternative_ids": [new["alternatives"][0]["id"]]}, new))
+
+
+def test_the_parsers_language_sentence_is_not_imported_from_an_old_table():
+    source = TabletSource(TABLET, "0.4.0", RAW, READINGS)
+    document, issues = import_tablet("# KTU 1.1 II:14\n" + row(12, "b", "b", "?", "No Ugaritic analysis (Hurrian). See Richter."), source)
+    assert not issues
+    assert [[part["text"] for part in comment["content"]] for comment in document["annotations"][0]["alternatives"][0]["comments"]] == [["See Richter."]]

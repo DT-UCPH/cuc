@@ -4,17 +4,16 @@ from __future__ import annotations
 
 from uuid import UUID, uuid5
 
-from .export import comment_text
-from .legacy import FIELDS, analysis, comment_parts, legacy_id, legacy_range, read_links
-from .linguistics import projected_comment
-from .source import TabletSource
+from .comments import comment_form, edited_comments
+from .legacy import FIELDS, analysis, legacy_id, legacy_range, range_tokens
+from .source import TabletSource, reviewed_surface
 from .validation import annotation_metadata, format_document
 
 
 def editor_fields(alternative: dict) -> dict:
     fields = {key: alternative[key] for key in ("analysis", "pos", "gloss")}
     fields.update(
-        comment=projected_comment(alternative, comment_text),
+        comments=[comment_form(comment) for comment in alternative["comments"]],
         parallels="; ".join(alternative["parallels"]),
         links={},
     )
@@ -23,6 +22,8 @@ def editor_fields(alternative: dict) -> dict:
         fields[key] = reference["label"]
         if "key" in reference:
             fields["links"][key] = reference
+    if "richter" in alternative:
+        fields["links"]["richter"] = alternative["richter"]
     return fields
 
 
@@ -51,7 +52,7 @@ def editor_range(source: TabletSource, item: dict) -> dict:
         "reference": target["start"]["line"], "text": target["exact"],
         "analyses": [editor_fields(row) for row in item["alternatives"]],
         "alternative_ids": [row["id"] for row in item["alternatives"]],
-        "annotation_metadata": annotation_metadata(item),
+        "analysis_metadata": [annotation_metadata(row) for row in item["alternatives"]],
         "reviewer": attribution.get("reviewer", ""), "updated": attribution.get("updated"),
     }
     if not matches:
@@ -73,58 +74,48 @@ def editor_range(source: TabletSource, item: dict) -> dict:
     return value
 
 
-def editor_word_fields(values: list[str]) -> dict:
-    comment, links = read_links(values[7])
-    _, _, _, analysis_value, dulat, pos, gloss, _, glos, parallels = values
-    return dict(analysis=analysis_value, dulat=dulat, pos=pos, gloss=gloss, comment=comment,
-                glos=glos, parallels=parallels, links=links)
-
-
-def edited_comment(parts, previous, reviewer):
-    if not reviewer:
-        return parts
-    text = comment_text(parts)
-    baseline = comment_text(previous)
-    if text == baseline:
-        return previous
-    if baseline and text.startswith(baseline) and text[len(baseline)].isspace():
-        return previous + [{**part, "reviewer": reviewer} for part in comment_parts(text[len(baseline):])]
-    return [{**part, "reviewer": reviewer} for part in parts]
+def analysis_metadata(metadata, count: int) -> list:
+    """One language and writing system per analysis, None where the analysis keeps its own.
+    A single mapping applies to every analysis."""
+    if metadata is None or isinstance(metadata, dict):
+        return [metadata] * count
+    if not isinstance(metadata, list) or len(metadata) != count:
+        raise ValueError("The analysis list changed. Reopen the edit.")
+    return metadata
 
 
 def updated_alternatives(item: dict, original: dict | None, forms: list[dict], identifiers: list,
-                         reviewer: str | None, inherited_comments: tuple[str, ...] = ()) -> list[dict]:
+                         attribution: dict, offered_comments: list[dict] = (), metadata=None,
+                         default: dict | None = None) -> list[dict]:
+    """The edited analyses. Comments on any analysis of the item, and offered ones, can be kept on any other.
+    Each analysis has its own language and writing system: the one given in `metadata`, else its own,
+    else `default`."""
     if len(forms) != len(identifiers):
         raise ValueError("The analysis list changed. Reopen the edit.")
+    metadata = analysis_metadata(metadata, len(forms))
     before = {alt["id"]: alt for alt in original["alternatives"]} if original else {}
+    known = [*(comment for alt in before.values() for comment in alt["comments"]), *offered_comments]
     allocated = set(before)
     used = set()
     rows = []
     namespace = UUID(item["id"])
     previous_fields = {key: editor_fields(row) for key, row in before.items()}
-    for index, (form, identifier) in enumerate(zip(forms, identifiers)):
-        proposed = analysis({key: form[key] for key in FIELDS}, form.get("links", {}))
+    for index, (form, identifier, values) in enumerate(zip(forms, identifiers, metadata)):
+        comments = edited_comments(form["comments"], known, attribution.get("reviewer"), attribution.get("updated"))
+        fields = {key: "" if key == "comment" else form[key] for key in FIELDS}
+        proposed = analysis(fields, form.get("links", {}), comments)
+        if identifier is not None and (not isinstance(identifier, str) or identifier not in before or identifier in used):
+            raise ValueError("An analysis identifier changed. Reopen the edit.")
+        proposed = {**annotation_metadata(before.get(identifier) or default, overrides=values), **proposed}
         if identifier is not None:
-            if not isinstance(identifier, str) or identifier not in before or identifier in used:
-                raise ValueError("An analysis identifier changed. Reopen the edit.")
             used.add(identifier)
-            previous = before[identifier]
-            old = previous_fields[identifier]
-            if form["parallels"] == old["parallels"]:
-                proposed["parallels"] = previous["parallels"]
-            if form["comment"].partition("##")[0] == old["comment"].partition("##")[0]:
-                proposed["comment"] = previous["comment"]
-            else:
-                proposed["comment"] = edited_comment(proposed["comment"], previous["comment"], reviewer)
-            if form["comment"].partition("##")[1:] == old["comment"].partition("##")[1:]:
-                if "reviewNotes" in previous:
-                    proposed["reviewNotes"] = previous["reviewNotes"]
+            if form["parallels"] == previous_fields[identifier]["parallels"]:
+                proposed["parallels"] = before[identifier]["parallels"]
         else:
             matches = [key for key, old in previous_fields.items() if old == form]
             if len(matches) == 1:
                 proposed = {key: value for key, value in before[matches[0]].items() if key != "id"}
-            elif comment_text(proposed["comment"]) not in inherited_comments:
-                proposed["comment"] = edited_comment(proposed["comment"], [], reviewer)
+                proposed.update(annotation_metadata(proposed, overrides=values))
             name = f"edit/{index}/{format_document(proposed)}"
             identifier = str(uuid5(namespace, name))
             while identifier in allocated:
@@ -134,7 +125,7 @@ def updated_alternatives(item: dict, original: dict | None, forms: list[dict], i
     return rows
 
 
-def edit_word(source, token, original, forms, identifiers, attribution, *, inherited_comments=(),
+def edit_word(source, token, original, forms, identifiers, attribution, *, offered_comments=(),
               metadata=None) -> dict:
     word = source.words[token]
     if original is None:
@@ -146,12 +137,12 @@ def edit_word(source, token, original, forms, identifiers, attribution, *, inher
         }
     else:
         original_fields = original
-    # A word annotated for the first time starts from its TF language.
-    resolved = annotation_metadata(original or source.word_metadata(token), overrides=metadata)
+    # A new analysis reads the word in its TF language unless it is given another.
     return {
-        **original_fields, **resolved, "attribution": attribution,
+        **original_fields, "attribution": attribution,
         "alternatives": updated_alternatives(
-            original_fields, original, forms, identifiers, attribution.get("reviewer"), inherited_comments,
+            original_fields, original, forms, identifiers, attribution, offered_comments,
+            metadata, source.word_metadata(token),
         ),
     }
 
@@ -160,7 +151,7 @@ def edit_range(source, record, original) -> dict:
     forms = record["analyses"]
     identifiers = record["alternative_ids"]
     input = {key: record[key] for key in
-             ("id", "tf_version", "start", "end", "reference", "text", "reviewer", "updated", "analyses")}
+             ("id", "tf_version", "start", "end", "reference", "text", "reviewer", "updated")}
     if record.get("replaces"):
         input["replaces"] = record["replaces"]
     elif "edited_surface" in record:
@@ -169,9 +160,10 @@ def edit_range(source, record, original) -> dict:
         # The inline range editor edits analyses on the stored selection.
         candidate = {**original, "attribution": {"reviewer": record["reviewer"], "updated": record["updated"]}}
         if "edited_surface" in input:
-            candidate["editedSurface"] = input["edited_surface"]
+            candidate["editedSurface"] = reviewed_surface(input["edited_surface"])
     else:
-        candidate = legacy_range(source, input)
-    candidate.update(annotation_metadata(original or candidate, overrides=record.get("annotation_metadata")))
-    candidate["alternatives"] = updated_alternatives(candidate, original, forms, identifiers, record["reviewer"])
+        candidate = legacy_range(source, {**input, "analyses": []})
+    candidate["alternatives"] = updated_alternatives(
+        candidate, original, forms, identifiers, candidate["attribution"],
+        metadata=record.get("analysis_metadata"), default=source.words_metadata(range_tokens(source, record)))
     return candidate

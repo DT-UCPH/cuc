@@ -4,10 +4,14 @@
       "alternatives": [
         {
           "analysis": "gnryn/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "The letter heading and the self-reference in line 7 identify gnryn as the sender's personal name; Tania independently tags PN, and DULAT translates the second occurrence as “I, PN” but has no dedicated lexeme entry."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letter heading and the self-reference in line 7 identify gnryn as the sender's personal name; Tania independently tags PN, and DULAT translates the second occurrence as “I, PN” but has no dedicated lexeme entry."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -18,12 +22,13 @@
           },
           "gloss": "gnryn",
           "id": "47ead409-4529-5d92-b958-eb45b1be4398",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "PN m. sg. abs. nom."
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "99c1be9b-5957-5a93-874e-2a97db7222e4",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -46,17 +51,20 @@
           "surface": "gnryn",
           "tokenId": 214449
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "l(I)",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT cites l PN at this line."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT cites l PN at this line."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -67,12 +75,13 @@
           },
           "gloss": "to",
           "id": "7c9a2d94-a8b9-52cc-ae8a-ca6dbb402701",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "prep."
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "01b11780-5a5c-5b00-a279-5ce62c815c08",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -95,17 +104,20 @@
           "surface": "l",
           "tokenId": 214450
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "mlkytn/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT cites the PN in the address l mlkytn; Tania agrees."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT cites the PN in the address l mlkytn; Tania agrees."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -116,12 +128,13 @@
           },
           "gloss": "mlkytn",
           "id": "a510d4b9-d3f6-583a-8131-933326f690d8",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "PN m. sg. abs. gen."
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "a0bc62f7-5d59-5480-83f7-5cc3309a509b",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -144,17 +157,20 @@
           "surface": "mlkytn",
           "tokenId": 214451
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "!!ḥn(n[+n~y",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT translates ḥnny l pn mlk, “be kind to me before the king.” Tropper §§73.162, 89.34 analyses the imperative with 1cs object -n and speech-particle -y."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT translates ḥnny l pn mlk, “be kind to me before the king.” Tropper §§73.162, 89.34 analyses the imperative with 1cs object -n and speech-particle -y."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -165,12 +181,13 @@
           },
           "gloss": "to be / appear kind",
           "id": "1d1367d1-5014-5050-bedd-eaaa916c2ba1",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "vb G impv. m. sg. + 1 c. sg. suff. + encl. -y"
+          "pos": "vb G impv. m. sg. + 1 c. sg. suff. + encl. -y",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "bb4ccc5e-c2fd-56eb-87cc-097c3dbee711",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -193,17 +210,29 @@
           "surface": "ḥnny",
           "tokenId": 214452
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "l(I)",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "First element of lexicalized l pn “before”; DULAT cites the full phrase at this line."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "First element of lexicalized l pn “before”; DULAT cites the full phrase at this line."
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Earlier review of lpn as l(I) pn/: to the face"
+                }
+              ],
+              "internal": true
             }
           ],
           "dulat": {
@@ -214,12 +243,13 @@
           },
           "gloss": "to",
           "id": "703fe461-539b-51fa-b67d-93af4dbd3d89",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "prep."
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "e815a934-0757-5d89-af44-7277ed1a36be",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -242,17 +272,20 @@
           "surface": "l",
           "tokenId": 214453
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "pn(m/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT cites ḥnny l pn mlk and treats pn as plurale-tantum pnm; Tania independently separates l and pn."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT cites ḥnny l pn mlk and treats pn as plurale-tantum pnm; Tania independently separates l and pn."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -263,12 +296,13 @@
           },
           "gloss": "in front",
           "id": "2734b813-268b-54e5-950c-38ff1b2fc328",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "n. m. pl. tant."
+          "pos": "n. m. pl. tant.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "8c4ff983-55e5-54c3-b0af-ea9aa1624623",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -291,17 +325,20 @@
           "surface": "pn",
           "tokenId": 214454
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "mlk(I)/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT and Tropper read l pn mlk, “before the king.”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT and Tropper read l pn mlk, “before the king.”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -312,12 +349,13 @@
           },
           "gloss": "1) king a) human sovereign in gen",
           "id": "31c3e5f5-5499-5638-9b65-8d3815d3514e",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "n. m. sg. abs. gen."
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "178a1e5f-ebdd-54aa-b582-f3b7561a990f",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -340,17 +378,20 @@
           "surface": "mlk",
           "tokenId": 214455
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "šin/+k",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT assigns this uncertain attestation to šỉn sense 2, “rim (?).”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT assigns this uncertain attestation to šỉn sense 2, “rim (?).”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -361,12 +402,13 @@
           },
           "gloss": "2) rim (?)",
           "id": "5e1a92ed-11a7-5ef8-9ffe-6f45e38288c8",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "n. m. sg. cstr. acc. + 2 m. sg. suff."
+          "pos": "n. m. sg. cstr. acc. + 2 m. sg. suff.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "1a271e42-bda4-58f7-9162-10f1596b102f",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -389,17 +431,29 @@
           "surface": "šink",
           "tokenId": 214456
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "!(ʔ&i!(ytn[",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Primary DULAT/Tropper (§§33.215.21b, 75.512) reading: unusually written G prefix conjugation 1 c. sg., “I will give.” Tania independently agrees."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Primary DULAT/Tropper (§§33.215.21b, 75.512) reading: unusually written G prefix conjugation 1 c. sg., “I will give.” Tania independently agrees."
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Earlier review of itn as itn: pronoun"
+                }
+              ],
+              "internal": true
             }
           ],
           "dulat": {
@@ -410,15 +464,21 @@
           },
           "gloss": "to give, hand over, grant, bestow",
           "id": "b2ca1ceb-264c-53eb-95ad-2748bf246819",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg."
+          "pos": "vb G prefc. 1 c. sg.",
+          "writingSystem": "alphabetic"
         },
         {
           "analysis": "!!&i(ytn[",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Tropper §75.512 records a G imperative as an alternative; written initial i is treated as nonlexical in this orthographically unusual text."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper §75.512 records a G imperative as an alternative; written initial i is treated as nonlexical in this orthographically unusual text."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -429,12 +489,13 @@
           },
           "gloss": "to give, hand over, grant, bestow",
           "id": "3f6785b8-fb74-51c5-a7e5-dd44c4695e6f",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "vb G impv. m. sg."
+          "pos": "vb G impv. m. sg.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "800b7031-3975-5561-939d-1c8c3385cdff",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -457,17 +518,20 @@
           "surface": "itn",
           "tokenId": 214457
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "rˤ/+y",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Primary DULAT/Tropper reading: vocative “my friend”; Tania independently agrees."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Primary DULAT/Tropper reading: vocative “my friend”; Tania independently agrees."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -478,15 +542,21 @@
           },
           "gloss": "companion, friend",
           "id": "a4810265-8121-5c31-8f0d-dddd42071d42",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "n. m. sg. cstr. nom. + 1 c. sg. suff."
+          "pos": "n. m. sg. cstr. nom. + 1 c. sg. suff.",
+          "writingSystem": "alphabetic"
         },
         {
           "analysis": "rˤy(I)/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Tropper §33.322.2d preserves “shepherd” as an alternative in which y is the third radical."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper §33.322.2d preserves “shepherd” as an alternative in which y is the third radical."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -497,12 +567,13 @@
           },
           "gloss": "shepherd",
           "id": "1687383b-7ea0-58ad-9b00-b344250017b0",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "n. m. sg. abs. nom."
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "c63e2098-fb9d-5f88-9b96-a1727989fd6b",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -525,17 +596,20 @@
           "surface": "rˤy",
           "tokenId": 214458
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "!!]š](yṣ(ʔ[&a",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Primary Tropper §§73.142, 74.623 reading: expanded Š imperative, “bring out/provide for me”; DULAT cites the Š stem in this exact phrase, and Tania independently agrees."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Primary Tropper §§73.142, 74.623 reading: expanded Š imperative, “bring out/provide for me”; DULAT cites the Š stem in this exact phrase, and Tania independently agrees."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -546,15 +620,21 @@
           },
           "gloss": "to make (someone) leave, take out",
           "id": "4dfc33f1-be08-5f64-93e0-5263ba222293",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "vb Š impv. m. sg."
+          "pos": "vb Š impv. m. sg.",
+          "writingSystem": "alphabetic"
         },
         {
           "analysis": "]š](yṣ(ʔ[&a",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT's translation “so that my friend may provide me with…” and Tania's blank-slate review support a Š suffix-conjugation alternative; Tropper regards the imperative as primary."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT's translation “so that my friend may provide me with…” and Tania's blank-slate review support a Š suffix-conjugation alternative; Tropper regards the imperative as primary."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -565,12 +645,13 @@
           },
           "gloss": "to make (someone) leave, take out",
           "id": "5ce10211-8318-543d-bee7-35c8633c43a6",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "vb Š suffc. 3 m. sg."
+          "pos": "vb Š suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "661fe839-1782-5d4f-a2e6-b99f629fa142",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -593,17 +674,29 @@
           "surface": "šṣa",
           "tokenId": 214459
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "idn/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT cites rʕy šṣả ỉdn ly, “my friend, provide me with an authorisation”; Tania agrees."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT cites rʕy šṣả ỉdn ly, “my friend, provide me with an authorisation”; Tania agrees."
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Earlier review: authorization"
+                }
+              ],
+              "internal": true
             }
           ],
           "dulat": {
@@ -614,12 +707,13 @@
           },
           "gloss": "authorisation",
           "id": "9ac70a5f-e496-5c4e-97d4-9777fe1a3219",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "n. m. sg. abs. acc."
+          "pos": "n. m. sg. abs. acc.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "f17ec439-e5d1-5f1b-b0da-2402ce80303b",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -642,17 +736,20 @@
           "surface": "idn",
           "tokenId": 214460
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "l(I)+y",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Benefactive complement of šṣa; DULAT cites the exact phrase and Tania agrees."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Benefactive complement of šṣa; DULAT cites the exact phrase and Tania agrees."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -663,12 +760,13 @@
           },
           "gloss": "to me",
           "id": "2c5faff3-5a89-5e3e-bee4-9c87633aab81",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "prep. + 1 c. sg. suff."
+          "pos": "prep. + 1 c. sg. suff.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "0cda0cf3-e1be-5932-831c-32b86fd56caf",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -691,17 +789,20 @@
           "surface": "ly",
           "tokenId": 214461
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "l(I)",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT reads topicalizing l šmn, “with regard to the oil.”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT reads topicalizing l šmn, “with regard to the oil.”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -712,12 +813,13 @@
           },
           "gloss": "with regard to",
           "id": "59c79dc0-db06-5021-9055-051de6f4b974",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "prep."
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "be3abb51-84e0-56db-9abb-7c9aa63cf2d1",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -740,17 +842,20 @@
           "surface": "l",
           "tokenId": 214462
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "šmn(I)/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Primary DULAT and Tropper reading."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Primary DULAT and Tropper reading."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -761,15 +866,21 @@
           },
           "gloss": "oil",
           "id": "7a38dd3b-5581-560a-99cb-53ee4d2a177b",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "n. m. sg. abs. gen."
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
         },
         {
           "analysis": "šmn/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Tania independently reads a personal name; DULAT and Tropper instead read šmn “oil.”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tania independently reads a personal name; DULAT and Tropper instead read šmn “oil.”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -780,12 +891,13 @@
           },
           "gloss": "?",
           "id": "bfdd85f5-e574-5b0b-9887-b36af71a314b",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "PN"
+          "pos": "PN",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "fc534d90-a9e2-5182-8288-7a25bb94b238",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -808,17 +920,20 @@
           "surface": "šmin",
           "tokenId": 214463
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "(a&iṯr(III)",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Tropper §§21.342.1b, 83.221 alternative lexical resegmentation: iṯr hw, “wherever he is”; Tania's initial independent review supports this reading."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper §§21.342.1b, 83.221 alternative lexical resegmentation: iṯr hw, “wherever he is”; Tania's initial independent review supports this reading."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -829,12 +944,13 @@
           },
           "gloss": "where",
           "id": "232ad335-c8bd-5b4e-a937-c0c7be23742d",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "interr. adv."
+          "pos": "interr. adv.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "c647aaf0-1c3a-5322-9be4-77f4075980cd",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -857,17 +973,20 @@
           "surface": "iṯr",
           "tokenId": 214464
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "!!(ʔ&iṯr[+h&w",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "iṯr+hw = iṯrhw, DULAT's primary “follow it.”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "iṯr+hw = iṯrhw, DULAT's primary “follow it.”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -878,12 +997,13 @@
           },
           "gloss": "to go, follow",
           "id": "fc8e7fb7-4473-5265-8dcf-8434b0e86826",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "vb G impv. m. sg. + 3 m. sg. suff."
+          "pos": "vb G impv. m. sg. + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "b7a99e85-a795-57db-a758-7e9c7cbc6258",
-      "language": "ugaritic",
       "reconstruction": "legacy-combined-surface",
       "role": "secondary",
       "target": {
@@ -912,17 +1032,29 @@
           "surface": "hw",
           "tokenId": 214465
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "hw",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Second word of Tropper's alternative iṯr hw, “wherever he is”; this is a genuine lexical resegmentation, not part of the merged DULAT reading."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Second word of Tropper's alternative iṯr hw, “wherever he is”; this is a genuine lexical resegmentation, not part of the merged DULAT reading."
+                }
+              ]
+            },
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Earlier review of hw as hw(I): written with vowel letter"
+                }
+              ],
+              "internal": true
             }
           ],
           "dulat": {
@@ -933,12 +1065,13 @@
           },
           "gloss": "he",
           "id": "1de878d5-ffe1-56b8-a9cd-132cc04ef9f1",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "pers. pn."
+          "pos": "pers. pn.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "998359dd-baa1-5275-a7d0-4ee3a357c81e",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -961,17 +1094,20 @@
           "surface": "hw",
           "tokenId": 214465
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "p(I)",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT calls p explanatory; Tropper §§83.122, 83.22 translates “then.”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT calls p explanatory; Tropper §§83.122, 83.22 translates “then.”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -982,12 +1118,13 @@
           },
           "gloss": "and, then",
           "id": "3608ac5c-f44f-5ead-b96c-b4117908aa16",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "conj. functor"
+          "pos": "conj. functor",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "bb5d0eef-b8a3-5832-a17b-41713bfb3ed7",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1010,17 +1147,20 @@
           "surface": "p",
           "tokenId": 214466
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "!(ʔ&i!(ʔḫd[~n",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Primary DULAT reading: “then I, GNRYN, shall requisition it”; Tania's -n encoding is retained as an enclitic rather than an object suffix."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Primary DULAT reading: “then I, GNRYN, shall requisition it”; Tania's -n encoding is retained as an enclitic rather than an object suffix."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1031,15 +1171,21 @@
           },
           "gloss": "to requisition, take",
           "id": "c46e7bd6-4198-574f-8b2d-d65ac94cdeb1",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg. + encl. -n"
+          "pos": "vb G prefc. 1 c. sg. + encl. -n",
+          "writingSystem": "alphabetic"
         },
         {
           "analysis": "!(ʔ&i!ḫd(y[~n",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Tropper §§75.532, 83.22 reads root ḫdy, “then I will rejoice”; DULAT explicitly records this dissenting analysis for this attestation but has no separate ḫdy entry."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper §§75.532, 83.22 reads root ḫdy, “then I will rejoice”; DULAT explicitly records this dissenting analysis for this attestation but has no separate ḫdy entry."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1050,12 +1196,13 @@
           },
           "gloss": "to be glad, rejoice",
           "id": "05982c16-194c-5d3b-b249-76c891b44068",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg. + encl. -n"
+          "pos": "vb G prefc. 1 c. sg. + encl. -n",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "d43a7b9c-49bb-5dae-9238-dad94b691f32",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1078,17 +1225,20 @@
           "surface": "iḫdn",
           "tokenId": 214467
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "gnryn/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT reads “I, GNRYN”; the same sender name opens line 1, and Tania independently tags PN."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT reads “I, GNRYN”; the same sender name opens line 1, and Tania independently tags PN."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1099,12 +1249,13 @@
           },
           "gloss": "gnryn",
           "id": "a7dec886-b37f-5ed9-abb3-3e87b0c62d35",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "PN m. sg. abs. nom."
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "268ba418-a9a5-5004-bfda-ecc583e76de3",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1127,17 +1278,20 @@
           "surface": "gnryn",
           "tokenId": 214468
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "im",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT and Tropper §§83.231, 93.449.2 cite im mlkytn yrgm as a conditional clause; Tania agrees."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT and Tropper §§83.231, 93.449.2 cite im mlkytn yrgm as a conditional clause; Tania agrees."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1148,12 +1302,13 @@
           },
           "gloss": "1) cond. conj. if",
           "id": "20ffb6ef-9647-5d59-a193-d5e92701c09d",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "conj."
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "6d517249-8348-5f0f-8576-482b7638ab36",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1176,17 +1331,20 @@
           "surface": "im",
           "tokenId": 214469
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "mlkytn/",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT and Tropper read “if MLKYTN says”; Tania agrees."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT and Tropper read “if MLKYTN says”; Tania agrees."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1197,12 +1355,13 @@
           },
           "gloss": "mlkytn",
           "id": "ce99facf-f65c-5987-a627-0a0dd5334dc3",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "PN m. sg. abs. nom."
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "b9dceff3-ed11-5998-aad4-fdf97dd8ed96",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1225,17 +1384,20 @@
           "surface": "mlkytn",
           "tokenId": 214470
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "!y!rgm[",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT and Tropper read “if Mlkytn says.”"
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT and Tropper read “if Mlkytn says.”"
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1246,15 +1408,21 @@
           },
           "gloss": "to say, tell, announce, communicate, inform",
           "id": "b3dbafbb-5289-5ada-ac4f-f7a118c23e35",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg."
+          "pos": "vb G prefc. 3 m. sg.",
+          "writingSystem": "alphabetic"
         },
         {
           "analysis": "!y!rgm[:pass",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Tania's blank-slate review independently retains the Gpass alternative; DULAT and Tropper support active G in context."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tania's blank-slate review independently retains the Gpass alternative; DULAT and Tropper support active G in context."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1265,12 +1433,13 @@
           },
           "gloss": "to be said, recited",
           "id": "7aad67e7-4c50-59a2-be60-76efe132a846",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "vb Gpass prefc. 3 m. sg."
+          "pos": "vb Gpass prefc. 3 m. sg.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "a8432efe-a884-5337-af58-73466a503196",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1293,17 +1462,20 @@
           "surface": "yrgm",
           "tokenId": 214471
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "!(ʔ&a!ḫnn[:d+n",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT's primary reading takes the oil as object: “I will denature it”; Tania independently retains the D stem. The source CSV marks final n as an enclitic; DULAT’s transitive interpretation motivates the object-suffix reading retained here."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT's primary reading takes the oil as object: “I will denature it”; Tania independently retains the D stem. The source CSV marks final n as an enclitic; DULAT’s transitive interpretation motivates the object-suffix reading retained here."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1314,15 +1486,21 @@
           },
           "gloss": "to denature, make rancid, unsuitable for use",
           "id": "8139e232-2a02-531a-8ee7-bf812d8aa23e",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "vb D prefc. 1 c. sg. + 3 m. sg. suff."
+          "pos": "vb D prefc. 1 c. sg. + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
         },
         {
           "analysis": "!(ʔ&a!(ḥ&ḫnn[+n",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Tropper §§73.244, 73.6 reads G 1 c. sg. plus 3 m. sg. object, “I will show him favour”; written ḫ replaces DULAT's lexical ḥ. This yields the direct speech begun by yrgm."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper §§73.244, 73.6 reads G 1 c. sg. plus 3 m. sg. object, “I will show him favour”; written ḫ replaces DULAT's lexical ḥ. This yields the direct speech begun by yrgm."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1333,12 +1511,13 @@
           },
           "gloss": "to be / appear kind",
           "id": "52023198-5065-5c16-99a9-40736378d4e0",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg. + 3 m. sg. suff."
+          "pos": "vb G prefc. 1 c. sg. + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "ee9144ff-f4fd-587e-bc34-86f2dde1349a",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1361,17 +1540,20 @@
           "surface": "aḫnnn",
           "tokenId": 214472
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "w",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Links the conditional apodosis or the second promised action, depending on the line 9 alternative."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Links the conditional apodosis or the second promised action, depending on the line 9 alternative."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1382,12 +1564,13 @@
           },
           "gloss": "and",
           "id": "f78ffd45-a430-5b98-817c-a93cef3e865c",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "conj."
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "fa63b4d0-0591-58ba-bd20-195cdd63771e",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1410,17 +1593,20 @@
           "surface": "w",
           "tokenId": 214473
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     },
     {
       "alternatives": [
         {
           "analysis": "!(ʔ&i!(ʔḫd[",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "DULAT alternative sequence: “and I will proceed to requisition it”; the text's unusual initial-i spelling is explicit."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT alternative sequence: “and I will proceed to requisition it”; the text's unusual initial-i spelling is explicit."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1431,15 +1617,21 @@
           },
           "gloss": "to requisition, take",
           "id": "57940a5b-68cf-5cf9-b198-d39760089d6d",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg."
+          "pos": "vb G prefc. 1 c. sg.",
+          "writingSystem": "alphabetic"
         },
         {
           "analysis": "!(ʔ&i!ḫd(y[",
-          "comment": [
+          "comments": [
             {
-              "kind": "text",
-              "text": "Tropper §§75.532, 83.231 reads root ḫdy, “then I will rejoice”; DULAT explicitly records the dissent for lines 7/10 but lacks a separate ḫdy entry."
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper §§75.532, 83.231 reads root ḫdy, “then I will rejoice”; DULAT explicitly records the dissent for lines 7/10 but lacks a separate ḫdy entry."
+                }
+              ]
             }
           ],
           "dulat": {
@@ -1450,12 +1642,13 @@
           },
           "gloss": "to be glad, rejoice",
           "id": "55b3bcc9-f193-58cd-ae1e-298f4c654219",
+          "language": "ugaritic",
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg."
+          "pos": "vb G prefc. 1 c. sg.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "9a5bc48c-9868-570c-b1cc-ebfb5564a5ed",
-      "language": "ugaritic",
       "role": "primary",
       "target": {
         "end": {
@@ -1478,8 +1671,7 @@
           "surface": "iḫd",
           "tokenId": 214474
         }
-      ],
-      "writingSystem": "alphabetic"
+      ]
     }
   ],
   "corpus": {
@@ -1487,6 +1679,6 @@
     "tfVersion": "0.4.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "tablet": "KTU 2.15"
 }

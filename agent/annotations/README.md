@@ -22,7 +22,7 @@ navigation cache with its `readings.json` and `boundaries.json` files.
 
 ```sh
 python -m agent.annotations import-legacy \
-  --source-dir "$TF_EXPORT" --tf-version 0.3.0 'reviewed/KTU 1.1.tsv'
+  --source-dir "$TF_EXPORT" --tf-version 0.3.0 'KTU 1.1.tsv'
 ```
 
 The preview reports issues by input file and row. Add
@@ -46,28 +46,17 @@ checks the schema, unique IDs and formatting.
 Imported `MERGE WITH` pairs record the legacy reconstruction convention,
 which checks the combined TF surface. Newly entered ranges use the
 edited-reading rules. The import puts project-only remarks after the old
-`##` separator into the typed `reviewNotes` field.
+`##` separator into a comment marked `internal`.
 
-Each word or range has one `language` and one `writingSystem` across its
-alternatives. Missing fields in older JSON mean `ugaritic` and `alphabetic`.
-Imports and edits record both fields. Other values are `hurrian` and
-`akkadian` for language, and `logosyllabic` for writing system.
-
-## Compatibility export
-
-```sh
-python -m agent.annotations export-tsv \
-  --source-dir "$TF_EXPORT" --tf-version 0.3.0 "$NEW_DIRECTORY/KTU 1.1.json"
-```
-
-The preview lists ranges and metadata that the old word table cannot carry.
-Use `--allow-loss --out-dir "$PROJECTION_DIRECTORY"` to write the reported
-projection for an older tool. DULAT and GlOS remain readable labels in the
-projection. Review and publish the JSON files.
+Each alternative has its own `language`, `writingSystem` and list of
+`comments`, so one word can have an Ugaritic and a Hurrian analysis. A comment
+can name its author. `internal` marks a comment that is not meant for users of
+the corpus. `schema-v2.json` lists the accepted values.
 
 ## Versions
 
-`schemaVersion` identifies the annotation format. `tfVersion` and the
+`schemaVersion` identifies the annotation format. `python -m agent.annotations
+upgrade FILE` converts a file of an older version. `tfVersion` and the
 transcription fingerprint identify the text. Future schema updates need an
 explicit converter and an import fixture for the previous version. The current
 CLI reports unsupported versions before writing. Changes to corpus anchors

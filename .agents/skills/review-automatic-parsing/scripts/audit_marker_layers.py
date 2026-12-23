@@ -20,7 +20,7 @@ aligning every surface letter the analysis produces against the same letter in
 the sign span, so an editorial claim can be checked against the editorial
 markup instead of guessed at.
 
-    audit_marker_layers.py                 # every reviewed/*.tsv
+    audit_marker_layers.py                 # every annotations/*.json
     audit_marker_layers.py 1.6 1.14        # named tablets
     audit_marker_layers.py --class dup     # list one class in full
 
@@ -29,7 +29,6 @@ Classes: ortho, dup, unsupported, lexical, other. See ../SKILL.md.
 from __future__ import annotations
 
 import argparse
-import csv
 import re
 import sys
 from collections import Counter, defaultdict
@@ -37,6 +36,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sources  # noqa: E402
+
+sys.path.insert(0, str(sources.ROOT / "agent"))
+from tablet_json import table_lines  # noqa: E402
 
 ROOT = sources.ROOT
 
@@ -161,44 +163,41 @@ def classify(letter, provenance, brackets):
 
 def audit(path: Path):
     rows, counts = [], Counter()
-    with path.open(encoding="utf-8") as fh:
-        reader = csv.reader(fh, delimiter="\t")
-        header = next(reader, None)
-        if not (header and "sign span" in header):
-            return rows, counts
-        ref = ""
-        for row in reader:
-            if not row:
+    reader = iter(row.split("\t") for row in table_lines(path) if row)
+    header = next(reader, None)
+    if not (header and "sign span" in header):
+        return rows, counts
+    ref = ""
+    for row in reader:
+        marker = HEADER_RE.match(row[0])
+        if marker:
+            ref = "%s:%s" % (marker.group(2) or "-", marker.group(3))
+            continue
+        if not row[0].strip().isdigit() or len(row) < 4:
+            continue
+        analysis, span = row[3].strip(), row[2]
+        if "&" not in analysis:
+            continue
+        comment_all = row[7] if len(row) > 7 else ""
+        # A MERGE row carries the whole word's analysis on each half, so its
+        # sign span covers only part of it and cannot align by position.
+        merged = "MERGE WITH" in comment_all.upper()
+        marks = analysis_letters(analysis)
+        signs = span_letters(span)
+        aligned = (not merged) and len(marks) == len(signs)
+        for idx, (letter, provenance) in enumerate(marks):
+            if provenance == "plain":
                 continue
-            marker = HEADER_RE.match(row[0])
-            if marker:
-                ref = "%s:%s" % (marker.group(2) or "-", marker.group(3))
-                continue
-            if not row[0].strip().isdigit() or len(row) < 4:
-                continue
-            analysis, span = row[3].strip(), row[2]
-            if "&" not in analysis:
-                continue
-            comment_all = row[7] if len(row) > 7 else ""
-            # A MERGE row carries the whole word's analysis on each half, so its
-            # sign span covers only part of it and cannot align by position.
-            merged = "MERGE WITH" in comment_all.upper()
-            marks = analysis_letters(analysis)
-            signs = span_letters(span)
-            aligned = (not merged) and len(marks) == len(signs)
-            for idx, (letter, provenance) in enumerate(marks):
-                if provenance == "plain":
-                    continue
-                brackets = signs[idx][1] if aligned and signs[idx][0] == letter else frozenset()
-                kind = "merge" if merged else classify(letter, provenance, brackets)
-                counts[kind] += 1
-                rows.append(dict(
-                    file=path.name, ref=ref, tid=row[0], surface=row[1],
-                    analysis=analysis, span=span.strip(), letter=letter,
-                    provenance=provenance, brackets=",".join(sorted(brackets)) or "-",
-                    kind=kind, aligned=aligned,
-                    comment=comment_all.split("##")[0].strip(),
-                ))
+            brackets = signs[idx][1] if aligned and signs[idx][0] == letter else frozenset()
+            kind = "merge" if merged else classify(letter, provenance, brackets)
+            counts[kind] += 1
+            rows.append(dict(
+                file=path.name, ref=ref, tid=row[0], surface=row[1],
+                analysis=analysis, span=span.strip(), letter=letter,
+                provenance=provenance, brackets=",".join(sorted(brackets)) or "-",
+                kind=kind, aligned=aligned,
+                comment=comment_all.split("##")[0].strip(),
+            ))
     return rows, counts
 
 
@@ -213,9 +212,9 @@ def main() -> int:
     ap.add_argument("--limit", type=int, default=25)
     args = ap.parse_args()
 
-    reviewed = ROOT / "reviewed"
-    paths = ([reviewed / ("KTU %s.tsv" % t) for t in args.tablets]
-             if args.tablets else sorted(reviewed.glob("*.tsv")))
+    reviewed = ROOT / "annotations"
+    paths = ([reviewed / ("KTU %s.json" % t) for t in args.tablets]
+             if args.tablets else sorted(reviewed.glob("*.json")))
 
     all_rows, totals, per_file = [], Counter(), defaultdict(Counter)
     for p in paths:
@@ -232,7 +231,7 @@ def main() -> int:
     for name, c in per_file.items():
         if sum(c.values()):
             print("  %-14s %7d %7d %7d %7d %8d %6d"
-                  % (name.replace(".tsv", ""), c["ortho"], c["dup"],
+                  % (name.replace(".json", ""), c["ortho"], c["dup"],
                      c["unsupported"], c["lexical"], c["conflict"], c["merge"]))
     print("  %-14s %7d %7d %7d %7d %8d %6d"
           % ("TOTAL", totals["ortho"], totals["dup"], totals["unsupported"],
@@ -258,7 +257,7 @@ def main() -> int:
         print("\n%s: %d occurrence(s)\n" % (args.klass, len(picked)))
         for r in picked[: args.limit]:
             print("  %-9s %-8s %-10s %-22s span=%-22s %s"
-                  % (r["file"].replace("KTU ", "").replace(".tsv", ""), r["ref"],
+                  % (r["file"].replace("KTU ", "").replace(".json", ""), r["ref"],
                      r["surface"], r["analysis"], r["span"],
                      ("[" + r["brackets"] + "] " if r["brackets"] != "-" else "")
                      + r["comment"][:44]))

@@ -64,14 +64,17 @@ HEADER_RE = re.compile(r"^# KTU (\S+)(?: ([IVX]+):| )(\d+)")
 HOMONYM_RE = re.compile(r"\((?:I|II|III|IV|V)\)")
 SEED_MARK = "SEEDED from auto-parse"
 
-# Reviewed TSV has a "sign span" column that the legacy txt layout lacks.
+# The rows of a reviewed file have a "sign span" column that the legacy txt layout lacks.
+# The last commit on main that holds the former reviewed/ directory with the legacy files.
+REVIEWED_ARCHIVE = "039e5370eb297c06d34e0e9d67d0e954f8a36a69"
+
 REVIEWED_IDX = {"id": 0, "surface": 1, "analysis": 3, "comment": 7}
 LEGACY_IDX = {"id": 0, "surface": 1, "analysis": 2, "comment": 6}
 
 
 def repo_root(start: Path) -> Path:
     for cand in [start, *start.parents]:
-        if (cand / "reviewed").is_dir() and (cand / "agent").is_dir():
+        if (cand / "annotations").is_dir() and (cand / "agent").is_dir():
             return cand
     raise SystemExit("run from inside the cuc-origin repo")
 
@@ -79,6 +82,7 @@ def repo_root(start: Path) -> Path:
 ROOT = repo_root(Path.cwd().resolve())
 sys.path.insert(0, str(ROOT / "agent"))
 from reviewed_normalization import normalize_reviewed_analysis  # noqa: E402
+from tablet_json import table_lines  # noqa: E402
 
 
 def normalize(analysis: str) -> str:
@@ -160,8 +164,8 @@ def load_rows(
     if not blocks:
         raise SystemExit(
             f"{source} has no '# KTU <tablet> <col>:<line>' markers, so it cannot be\n"
-            "aligned by line reference. Files under reviewed/orig/ are bare id dumps\n"
-            "without markers -- use a marked legacy file, or pass --legacy explicitly."
+            "aligned by line reference. The old reviewed/orig/ files are bare id dumps\n"
+            "without markers -- use a marked legacy file."
         )
     return blocks
 
@@ -299,7 +303,7 @@ def main() -> int:
         "--current-as-review",
         action="store_true",
         help=(
-            "compare the current reviewed TSV as an auto-based human review; "
+            "compare the current reviewed file as an auto-based human review; "
             "requires --automatic-basis-ref and established provenance"
         ),
     )
@@ -315,7 +319,7 @@ def main() -> int:
     ap.add_argument(
         "--legacy-reviewed-layout",
         action="store_true",
-        help="legacy source includes the reviewed TSV sign-span column",
+        help="legacy source includes the sign-span column of the former reviewed TSVs",
     )
     ap.add_argument(
         "--automatic-basis-ref",
@@ -335,9 +339,9 @@ def main() -> int:
     ap.add_argument("--seeded-only", action="store_true", help="only rows still marked SEEDED")
     args = ap.parse_args()
 
-    reviewed_path = ROOT / "reviewed" / f"KTU {args.tablet}.tsv"
+    reviewed_path = ROOT / "annotations" / f"KTU {args.tablet}.json"
     if not reviewed_path.exists():
-        raise SystemExit(f"no reviewed TSV: {reviewed_path}")
+        raise SystemExit(f"no reviewed file: {reviewed_path}")
 
     if args.current_as_review and not args.automatic_basis_ref:
         raise SystemExit("--current-as-review requires --automatic-basis-ref")
@@ -349,7 +353,7 @@ def main() -> int:
     if args.current_as_review:
         legacy_path = reviewed_path
         legacy_label = str(reviewed_path.relative_to(ROOT))
-        legacy = load(reviewed_path, REVIEWED_IDX)
+        legacy = load_rows(table_lines(reviewed_path), REVIEWED_IDX, source=str(reviewed_path))
     elif args.legacy_ref:
         if not args.legacy_ref_path:
             raise SystemExit("--legacy-ref requires --legacy-ref-path")
@@ -372,18 +376,9 @@ def main() -> int:
             delimiter=legacy_delimiter,
         )
     else:
-        candidates = [
-            ROOT / "reviewed" / f"KTU {args.tablet}.txt",
-            ROOT / "reviewed" / "orig" / f"KTU {args.tablet}.txt",
-        ]
-        legacy_path = next((c for c in candidates if c.exists()), None)
-        if legacy_path is None:
-            raise SystemExit(
-                f"no legacy review found for {args.tablet}; tried:\n  "
-                + "\n  ".join(str(c) for c in candidates)
-            )
-        legacy_label = str(legacy_path.relative_to(ROOT))
-        legacy = load(legacy_path, LEGACY_IDX)
+        path = f"reviewed/KTU {args.tablet}.txt"
+        legacy_label = f"{REVIEWED_ARCHIVE}:{path}"
+        legacy = load_git_review(REVIEWED_ARCHIVE, path, LEGACY_IDX)
 
     wanted = {c.strip().upper() for c in args.columns.split(",")} if args.columns else None
 
@@ -397,7 +392,7 @@ def main() -> int:
         reviewed_label = f"{args.automatic_basis_ref}:{basis_path}"
         right_name = "automatic"
     else:
-        reviewed = load(reviewed_path, REVIEWED_IDX)
+        reviewed = load_rows(table_lines(reviewed_path), REVIEWED_IDX, source=str(reviewed_path))
         reviewed_label = str(reviewed_path.relative_to(ROOT))
         right_name = "reviewed"
     print(f"{right_name + ':':<10}{reviewed_label}")

@@ -53,7 +53,7 @@ def build_parser() -> argparse.ArgumentParser:
         "--files",
         nargs="*",
         default=None,
-        help="Optional source file basenames (e.g. 'KTU 1.5.tsv')",
+        help="Tablets to parse and score (e.g. 'KTU 1.5')",
     )
     parser.add_argument(
         "--source-glob",
