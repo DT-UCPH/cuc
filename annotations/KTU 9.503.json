@@ -1,0 +1,114 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A small fragment with a few signs: Bordreuil, Pardee and Roche-Hawley 2019, p. 272. Broken: too few signs are left to recognise the word."
+                }
+              ],
+              "created": "2026-12-24T16:20:25+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "cb7ff32d-968a-4e24-9193-94b2fbb5defd",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:25+00:00"
+      },
+      "id": "cee46788-b0cc-5389-b661-24fb0cc5fb9a",
+      "target": {
+        "end": {
+          "line": "KTU 9.503 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "[…]r . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 9.503 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "d[…]\n[…]x . x[…]"
+      },
+      "words": [
+        {
+          "signSpan": "[…]r   ",
+          "surface": "r",
+          "tokenId": 190171
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comments": [],
+          "gloss": "which, who",
+          "id": "e3c9aa4e-b528-406f-9e62-fa078b619292",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. m. sg. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:25+00:00"
+      },
+      "id": "8d7797bc-6933-5cbb-aab2-24337e4ee752",
+      "target": {
+        "end": {
+          "line": "KTU 9.503 1",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "d[…]",
+        "prefix": "[…]r . ",
+        "start": {
+          "line": "KTU 9.503 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\n[…]x . x[…]"
+      },
+      "words": [
+        {
+          "signSpan": "d[…]",
+          "surface": "d",
+          "tokenId": 190172
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "5a9c251103ae0c3f5a28292ecf95ba5cdadbde8963341d119592635d5cf60800",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 9.503"
+}
