@@ -1,0 +1,3805 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken word."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "eb6c78aa-2793-4ec1-9c4f-4b53854e3960",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "88c11016-92b4-5b2f-8bb0-ab24bfb3ed2b",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 1",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "[xx]r .  ",
+        "prefix": "[xxx ] ",
+        "start": {
+          "line": "KTU 1.83 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "x[xx]\n[xxxx ] il .\n[tṣ]u"
+      },
+      "words": [
+        {
+          "signSpan": "[xx]r     ",
+          "surface": "xxr",
+          "tokenId": 207081
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "il(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The context is lost, and “god” is possible too: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "368"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 368"
+                },
+                {
+                  "kind": "text",
+                  "text": ", note 1."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "ʾIlu/El",
+          "id": "798bc985-7253-47a2-a5e5-1252d549e8ea",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-pby3d7"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "il(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "192"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 192"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "god",
+          "id": "308fd369-4f2d-49b8-b114-e8f33bc1721a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01551"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "a659b28b-c851-5738-b5db-a7a788a0d2aa",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 2",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "il .",
+        "prefix": " [xx]r .  x[xx]\n[xxxx ] ",
+        "start": {
+          "line": "KTU 1.83 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\n[tṣ]un . b arṣ\nmḫnm . ṯ"
+      },
+      "words": [
+        {
+          "signSpan": "il .",
+          "surface": "il",
+          "tokenId": 207084
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t!(yṣ(ʔ[&un",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“They come out of the earth”: DULAT; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "459"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 459"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "621"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 621"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "148"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 148"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The beginning is restored. A preterite with the ending -n is another possibility in "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "459"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 459"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "to go out",
+          "id": "e03b02e1-6079-4ad3-be39-3caf0fe03733",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00355"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. pl.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y!(yṣ(ʔ[&u~n",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“It came out of the underworld”, said of the dragon, restored as yṣun: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "368"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 368"
+                },
+                {
+                  "kind": "text",
+                  "text": ", note 2."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "to go out",
+          "id": "9b67fba9-5b40-48f7-98b3-04a4189e423d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00355"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. pret./long 3 m. sg. + energic -n",
+          "reading": "yṣun",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "8cf34a41-26b9-5e01-8153-d1c18ee8f307",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 3",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "[tṣ]un . ",
+        "prefix": "r .  x[xx]\n[xxxx ] il .\n",
+        "start": {
+          "line": "KTU 1.83 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "b arṣ\nmḫnm . ṯrp ym .\nlš"
+      },
+      "words": [
+        {
+          "signSpan": "[tṣ]un   ",
+          "surface": "tṣun",
+          "tokenId": 207085
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comments": [],
+          "gloss": "from, in",
+          "id": "2cb4effd-8a81-47a0-ad24-36eaa1adbeb3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "f67c3247-3406-552e-82fb-4f856841546f",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 3",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "b ",
+        "prefix": "]\n[xxxx ] il .\n[tṣ]un . ",
+        "start": {
+          "line": "KTU 1.83 3",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "arṣ\nmḫnm . ṯrp ym .\nlšnm"
+      },
+      "words": [
+        {
+          "signSpan": "b ",
+          "surface": "b",
+          "tokenId": 207086
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "arṣ/",
+          "comments": [],
+          "gloss": "earth, underworld",
+          "id": "63781ff3-d5bb-4ac6-b945-2398a3e6ff2a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00908"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "823691c1-5d7e-52c6-9be8-b03482a227d7",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 3",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "arṣ",
+        "prefix": "[xxxx ] il .\n[tṣ]un . b ",
+        "start": {
+          "line": "KTU 1.83 3",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "\nmḫnm . ṯrp ym .\nlšnm . "
+      },
+      "words": [
+        {
+          "signSpan": "arṣ",
+          "surface": "arṣ",
+          "tokenId": 207087
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mḫn/~m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“With its talons”, a guess from the parallel “with its tongues”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "368"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 368"
+                },
+                {
+                  "kind": "text",
+                  "text": ", note 3. “With mḫnm”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "254"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 254"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "a part of the body",
+          "id": "b3325391-2d80-4fde-903c-2ba53f71387e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02426"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg./pl. abs. acc. + encl. -m",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "mḫn/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT does not explain the word. In the older view it is the place name Mahanaim: Virolleaud, cited in "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "368"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 368"
+                },
+                {
+                  "kind": "text",
+                  "text": ", note 3."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "unexplained word",
+          "id": "c07f23af-ad4d-4bbc-8e58-ef0e40aa7a0e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02426"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "0820c339-c727-5f38-bb27-13bb91b1589a",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 4",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "mḫnm . ",
+        "prefix": "x ] il .\n[tṣ]un . b arṣ\n",
+        "start": {
+          "line": "KTU 1.83 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ṯrp ym .\nlšnm . tlhk .\nš"
+      },
+      "words": [
+        {
+          "signSpan": "mḫnm . ",
+          "surface": "mḫnm",
+          "tokenId": 207088
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯrp[:d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, a D stem."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "to spur on",
+          "id": "2b03249c-ee42-4e91-aa46-0ccfc8549de8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00586"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!!ṯrp[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The meaning is not known: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "254"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 254"
+                },
+                {
+                  "kind": "text",
+                  "text": ". Translated there as an order against Yammu."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "unknown action",
+          "id": "98bef82f-1d83-46fa-9413-d2bdbca7a625",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00586"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb stem? impv. gender? sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ˤrp[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Read as ʿrp: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "368"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 368"
+                },
+                {
+                  "kind": "text",
+                  "text": ", note 4, with a comparison with Hebrew “to drip”. DULAT mentions a reading ʿrp, “the storm clouds of the sea”."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "to turn to foam",
+          "id": "49ec6041-b67c-46f6-b3df-d8d1e49c6989",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb stem? suffc. 3 m. sg.",
+          "reading": "ˤrp",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "b1a6f801-6a71-54b5-ad67-65a04396b064",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 4",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "ṯrp ",
+        "prefix": ".\n[tṣ]un . b arṣ\nmḫnm . ",
+        "start": {
+          "line": "KTU 1.83 4",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "ym .\nlšnm . tlhk .\nšmm ."
+      },
+      "words": [
+        {
+          "signSpan": "ṯrp ",
+          "surface": "ṯrp",
+          "tokenId": 207089
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ym(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The god of the sea as the enemy: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "254"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 254"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "Yammu",
+          "id": "89424284-6066-40ce-9632-3f1ab2e3fd91",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-kfdzhj"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. acc.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ym(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The sea”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "192"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 192"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "368"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 368"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "sea",
+          "id": "467f7dbc-1f92-4c4e-9f2e-6c80151773f6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03591"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. acc.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "6ae6f694-85cf-52b8-9bf9-3af9e3309dd3",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 4",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "ym .",
+        "prefix": "ṣ]un . b arṣ\nmḫnm . ṯrp ",
+        "start": {
+          "line": "KTU 1.83 4",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "\nlšnm . tlhk .\nšmm . tṯr"
+      },
+      "words": [
+        {
+          "signSpan": "ym .",
+          "surface": "ym",
+          "tokenId": 207090
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "lšn/~m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“With the tongue she licked the heavens”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "333"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 333"
+                },
+                {
+                  "kind": "text",
+                  "text": "; DULAT."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "tongue",
+          "id": "2f0a6fa1-be35-4177-bc81-e7ee04a69c61",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02049"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. acc. + encl. -m",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "lšn/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The two tongues lick the heavens”, a dual and the subject: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "285"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 285"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "333"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 333"
+                },
+                {
+                  "kind": "text",
+                  "text": ", as another possibility; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "119"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 119"
+                },
+                {
+                  "kind": "text",
+                  "text": "; “the forked tongue”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "192"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 192"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "tongue",
+          "id": "6414ff10-b401-4aa0-9c19-1a141b2b528d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02049"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. du. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "lšn/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“With its tongues”, a plural, because the dragon has seven heads: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "369"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 369"
+                },
+                {
+                  "kind": "text",
+                  "text": ", note 5."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "tongue",
+          "id": "ef5bf49c-52f1-4e8f-b8d5-5ccbc397d95f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02049"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. pl. abs. acc.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "5d55f814-aa92-5327-bf32-8cbb3d6bda41",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 5",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "lšnm . ",
+        "prefix": ". b arṣ\nmḫnm . ṯrp ym .\n",
+        "start": {
+          "line": "KTU 1.83 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "tlhk .\nšmm . tṯrp\nym . ḏ"
+      },
+      "words": [
+        {
+          "signSpan": "lšnm . ",
+          "surface": "lšnm",
+          "tokenId": 207091
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t!lḥk[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“She licked”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "333"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 333"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "254"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 254"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The text edition has h, and the grammars read ḥ."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "to lick",
+          "id": "450d466e-90be-411b-8d16-38541e4ecd7f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00153"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. pret./long 3 f. sg.",
+          "reading": "tlḥk",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!lḥk[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "With “the two tongues” as the subject: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "119"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 119"
+                },
+                {
+                  "kind": "text",
+                  "text": ", where a D stem is possible too."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "to lick",
+          "id": "7c90e0f7-73b0-471f-aa09-4901dc861fff",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00153"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. pret. 3 f. du.",
+          "reading": "tlḥk",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "2638b950-8077-5aa1-ba49-f4f9fb37ef18",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 5",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "tlhk .",
+        "prefix": "\nmḫnm . ṯrp ym .\nlšnm . ",
+        "start": {
+          "line": "KTU 1.83 5",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\nšmm . tṯrp\nym . ḏnbtm ."
+      },
+      "words": [
+        {
+          "signSpan": "tlhk .",
+          "surface": "tlhk",
+          "tokenId": 207092
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šm(m(I)/m",
+          "comments": [],
+          "gloss": "heaven, sky",
+          "id": "669ce174-0b92-484d-af06-7e60755510ee",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03930"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. tant. abs. acc.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "d568007e-33a7-57c4-8022-ef5594279223",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 6",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "šmm . ",
+        "prefix": " ṯrp ym .\nlšnm . tlhk .\n",
+        "start": {
+          "line": "KTU 1.83 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "tṯrp\nym . ḏnbtm .\ntan . "
+      },
+      "words": [
+        {
+          "signSpan": "šmm . ",
+          "surface": "šmm",
+          "tokenId": 207093
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t!ṯrp[:d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, a D stem: “she spurred on the sea with the tail”."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "to spur on",
+          "id": "c277457e-8e4c-468a-91da-d0c2fcbf23b5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00586"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D prefc. pret./long 3 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!ṯrp[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“It whipped the sea with the tail”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "165"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 165"
+                },
+                {
+                  "kind": "text",
+                  "text": ", with a question mark; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "192"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 192"
+                },
+                {
+                  "kind": "text",
+                  "text": ", with a question mark. The meaning is not known: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "254"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 254"
+                },
+                {
+                  "kind": "text",
+                  "text": ". "
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "to whip, thrash",
+          "id": "07efa771-24cb-4dcb-be29-2f7dba782f48",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00586"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb stem? prefc. pret./long 3 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!ˤrp[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Read as tʿrp: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "369"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 369"
+                },
+                {
+                  "kind": "text",
+                  "text": ". DULAT also cites “she covered the sea with her tail” for this reading."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "to turn to foam",
+          "id": "8fe03c0a-e3df-4f3d-be3a-a42d290413aa",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb stem? prefc. pret./long 3 f. sg.",
+          "reading": "tˤrp",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "a76194e9-d589-5b06-a013-5c06df91138a",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 6",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "tṯrp",
+        "prefix": "m .\nlšnm . tlhk .\nšmm . ",
+        "start": {
+          "line": "KTU 1.83 6",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\nym . ḏnbtm .\ntan . l šb"
+      },
+      "words": [
+        {
+          "signSpan": "tṯrp",
+          "surface": "tṯrp",
+          "tokenId": 207094
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ym(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The god of the sea as the enemy: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "254"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 254"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "Yammu",
+          "id": "ef3edc35-64f5-4745-a230-939da0650aca",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-kfdzhj"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. acc.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ym(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The sea”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "192"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 192"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "368"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 368"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "sea",
+          "id": "4d00334c-db82-45ae-8a38-c6cc3ce7c5f7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03591"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. acc.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "b30c25fb-5418-565b-9bcb-4d57625e4d82",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 7",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "ym . ",
+        "prefix": "šnm . tlhk .\nšmm . tṯrp\n",
+        "start": {
+          "line": "KTU 1.83 7",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ḏnbtm .\ntan . l šbm\ntšt "
+      },
+      "words": [
+        {
+          "signSpan": "ym . ",
+          "surface": "ym",
+          "tokenId": 207095
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḏnb(t/t~m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“With the tail”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "333"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 333"
+                },
+                {
+                  "kind": "text",
+                  "text": "; DULAT."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "tail",
+          "id": "7b3038d1-329d-42ba-9710-69dcf5e1e892",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04323"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. acc. + encl. -m",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ḏnb(t/tm",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Two tails”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "81"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 81"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "258"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 258"
+                },
+                {
+                  "kind": "text",
+                  "text": "; “twin tails”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "254"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 254"
+                },
+                {
+                  "kind": "text",
+                  "text": "; “the forked tail”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "192"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 192"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "tail",
+          "id": "6372d967-fee3-4bee-9bda-61bb20af76db",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04323"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. du. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "843ecd97-7a3e-5cff-8319-cb31f91ae948",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 7",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "ḏnbtm .",
+        "prefix": " tlhk .\nšmm . tṯrp\nym . ",
+        "start": {
+          "line": "KTU 1.83 7",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "\ntan . l šbm\ntšt . trks\n"
+      },
+      "words": [
+        {
+          "signSpan": "ḏnbtm .",
+          "surface": "ḏnbtm",
+          "tokenId": 207096
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "tnn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Written tan by mistake; the sign a is an n without the last wedge: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "248"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 248"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "263"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 263"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "369"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 369"
+                },
+                {
+                  "kind": "text",
+                  "text": ", note 7."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "Tunnanu, the dragon",
+          "id": "3c342fcd-b857-4c36-9161-3fb06b337a3a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03284"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. acc.",
+          "reading": "tnn",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "fa32968f-16ce-585d-b2d3-ca9323fef3fe",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 8",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "tan . ",
+        "prefix": "šmm . tṯrp\nym . ḏnbtm .\n",
+        "start": {
+          "line": "KTU 1.83 8",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "l šbm\ntšt . trks\nl mrym "
+      },
+      "words": [
+        {
+          "signSpan": "tan . ",
+          "surface": "tan",
+          "tokenId": 207097
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [],
+          "gloss": "to, on",
+          "id": "6a13f024-ba14-4549-8dbc-f5a92759fd1e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "52dce01b-269d-58a4-a166-f8ea18801b05",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 8",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "l ",
+        "prefix": "tṯrp\nym . ḏnbtm .\ntan . ",
+        "start": {
+          "line": "KTU 1.83 8",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "šbm\ntšt . trks\nl mrym . "
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 207098
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šbm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“She sets a muzzle on Tunnan”: DULAT; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "254"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 254"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The discussion of the word is in "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "258"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 258"
+                },
+                {
+                  "kind": "text",
+                  "text": "–259."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "muzzle",
+          "id": "f0652e7d-f464-45c9-9e58-bdda59e18ac2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03857"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "šbm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“She set the dragon up on high”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "369"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 369"
+                },
+                {
+                  "kind": "text",
+                  "text": ", note 8; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "192"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 192"
+                },
+                {
+                  "kind": "text",
+                  "text": ", as a possibility."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "height",
+          "id": "9f19e728-cb0d-42d0-af6c-3dea4245a946",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "šb(y/~m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "40"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 40"
+                },
+                {
+                  "kind": "text",
+                  "text": ", compared with a Hebrew word. Against this: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "258"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 258"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "captivity",
+          "id": "48ce02f5-8c38-47df-bb11-84733d0ca06b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen. + encl. -m",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "907e5a70-1fd4-5984-958f-6b3d5ab94aad",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 8",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "šbm",
+        "prefix": "rp\nym . ḏnbtm .\ntan . l ",
+        "start": {
+          "line": "KTU 1.83 8",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\ntšt . trks\nl mrym . lbn"
+      },
+      "words": [
+        {
+          "signSpan": "šbm",
+          "surface": "šbm",
+          "tokenId": 207099
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t!št[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“She sets”, probably Anat: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "254"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 254"
+                },
+                {
+                  "kind": "text",
+                  "text": ", where the second person and the plural are also possible (p. 253); "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "369"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 369"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "to place, set",
+          "id": "87cd319a-62af-4a16-bb87-f120e86dc268",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00419"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. pret./long 3 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t=!št[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Second person, an appeal to Yammu, “put”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "192"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 192"
+                },
+                {
+                  "kind": "text",
+                  "text": "; “you shall put”: DULAT."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "to place, set",
+          "id": "49b9da8d-de03-48ec-a9e6-ca00cba27334",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00419"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. juss./long 2 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "799aa9a2-ed6f-57fc-84e2-283e135ba39e",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 9",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "tšt . ",
+        "prefix": "m . ḏnbtm .\ntan . l šbm\n",
+        "start": {
+          "line": "KTU 1.83 9",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "trks\nl mrym . lbnt\npl . "
+      },
+      "words": [
+        {
+          "signSpan": "tšt . ",
+          "surface": "tšt",
+          "tokenId": 207100
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t!rks[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“She binds him”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "254"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 254"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "369"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 369"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "to bind",
+          "id": "8e4e954e-0fd3-4ca0-935b-650a93aaa12d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00287"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. pret./long 3 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t=!rks[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Second person, “bind it”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "192"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 192"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "to bind",
+          "id": "d784b5bd-07e7-4a38-a72b-0c36e7dc5d42",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00287"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. juss./long 2 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "c9eaf96c-cd38-59fa-9c9a-beb1f693d27d",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 9",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "trks",
+        "prefix": "btm .\ntan . l šbm\ntšt . ",
+        "start": {
+          "line": "KTU 1.83 9",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\nl mrym . lbnt\npl . tbʿn"
+      },
+      "words": [
+        {
+          "signSpan": "trks",
+          "surface": "trks",
+          "tokenId": 207101
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [],
+          "gloss": "to, on",
+          "id": "bb4b125f-3c18-486b-a2b3-260eb0442ed5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "b0810471-2121-5423-af13-99e5e168f963",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 10",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "l ",
+        "prefix": "\ntan . l šbm\ntšt . trks\n",
+        "start": {
+          "line": "KTU 1.83 10",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "mrym . lbnt\npl . tbʿn . "
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 207102
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mrym/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The heights of Lebanon”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "191"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 191"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "254"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 254"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "height",
+          "id": "1261c4ed-de3b-4e9c-a3d6-181e59104b8c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02281"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. cstr. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "mrym/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Singular: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "192"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 192"
+                },
+                {
+                  "kind": "text",
+                  "text": "; DULAT, “summit”."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "height",
+          "id": "1bfb5619-13f0-4df0-96c1-1e84690e5131",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02281"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "febb6719-8833-5a1e-81a3-0e51e835f76a",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 10",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "mrym . ",
+        "prefix": "an . l šbm\ntšt . trks\nl ",
+        "start": {
+          "line": "KTU 1.83 10",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "lbnt\npl . tbʿn . yymm\nhm"
+      },
+      "words": [
+        {
+          "signSpan": "mrym . ",
+          "surface": "mrym",
+          "tokenId": 207103
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "lbnn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Read as lbnn “Lebanon”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "wyatt",
+                    "page": "369"
+                  },
+                  "source": "wyatt",
+                  "text": "Wyatt, p. 369"
+                },
+                {
+                  "kind": "text",
+                  "text": ", note 9; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "192"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 192"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "253"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 253"
+                },
+                {
+                  "kind": "text",
+                  "text": ". "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "191"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 191"
+                },
+                {
+                  "kind": "text",
+                  "text": " has the form lbnt with the same meaning."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "Lebanon",
+          "id": "8513d009-d785-4f9c-bb05-b393ad60a8bb",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01996"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN gender? sg. abs. gen.",
+          "reading": "lbnn",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "lbnt/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT keeps the text as it is written, lbnt, and takes it as a place name."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "a place",
+          "id": "463b939d-7807-423f-8d0e-8c635de713cd",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01998"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN gender? sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "5c88dd16-4a5c-5592-b280-6f5ca6ccc26b",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 10",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "lbnt",
+        "prefix": "šbm\ntšt . trks\nl mrym . ",
+        "start": {
+          "line": "KTU 1.83 10",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\npl . tbʿn . yymm\nhmlt ḫ"
+      },
+      "words": [
+        {
+          "signSpan": "lbnt",
+          "surface": "lbnt",
+          "tokenId": 207104
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“And you shall indeed …”, divided as p l, with an emphatic l: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "812"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 812"
+                },
+                {
+                  "kind": "text",
+                  "text": ", as uncertain; DULAT."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "id": "c7a7c9f9-5423-45d3-952f-bbebd037d51d",
+          "language": "ugaritic",
+          "parallels": [],
+          "parts": [
+            {
+              "analysis": "p(I)",
+              "gloss": "and, and so",
+              "lexemes": [
+                {
+                  "id": "ULR-02660"
+                }
+              ],
+              "pos": "conj."
+            },
+            {
+              "analysis": "l(III)",
+              "gloss": "certainly",
+              "lexemes": [
+                {
+                  "id": "ULR-01985"
+                }
+              ],
+              "pos": "emph."
+            }
+          ],
+          "reading": "p l",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "One word, “toward the desert” or “dried up”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "254"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 254"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "e3914dc6-f77c-46f0-b031-b8cbb702426d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "ec1279c8-93e4-53ef-952a-3f6917ccea72",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 11",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "pl . ",
+        "prefix": "št . trks\nl mrym . lbnt\n",
+        "start": {
+          "line": "KTU 1.83 11",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "tbʿn . yymm\nhmlt ḫt . yn"
+      },
+      "words": [
+        {
+          "signSpan": "pl . ",
+          "surface": "pl",
+          "tokenId": 207105
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t=!bṯ(II)[~n",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Read as tbṯn: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "644"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 644"
+                },
+                {
+                  "kind": "text",
+                  "text": "; “you shall be scattered, O Yammu”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "254"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 254"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "to scatter",
+          "id": "18f1d667-5585-4504-afc3-3e1e0cffda24",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05020"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. pret./juss./long 2 m. sg. + energic -n",
+          "reading": "tbṯn",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "tbˤ[~n",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The reading of the text edition, tbʿn, from the verb “to leave”: DULAT, in an unclear context. DULAT does not explain the form; this is one possible analysis."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "to go, leave, depart",
+          "id": "732880dd-1d95-47cb-9bc0-e8741c54581d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00318"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. sg. + encl. -n",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "c8bf6cfd-44ef-5dd4-85e0-7b7ab0178d6c",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 11",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "tbʿn . ",
+        "prefix": "trks\nl mrym . lbnt\npl . ",
+        "start": {
+          "line": "KTU 1.83 11",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "yymm\nhmlt ḫt . ynhr\nl tp"
+      },
+      "words": [
+        {
+          "signSpan": "tbʿn . ",
+          "surface": "tbˤn",
+          "tokenId": 207106
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“O Yammu”, with an enclitic -m: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "318"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 318"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "192"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 192"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "254"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 254"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "id": "f7f3ece3-c7ed-4ee2-91f6-c8da7187301d",
+          "language": "ugaritic",
+          "parallels": [],
+          "parts": [
+            {
+              "analysis": "y",
+              "gloss": "oh!",
+              "lexemes": [
+                {
+                  "id": "ULR-03529"
+                }
+              ],
+              "pos": "voc."
+            },
+            {
+              "analysis": "ym(II)/~m",
+              "gloss": "Yammu",
+              "lexemes": [
+                {
+                  "id": "ULR-kfdzhj"
+                }
+              ],
+              "pos": "DN m. sg. abs. case? voc. + encl. -m"
+            }
+          ],
+          "reading": "y ymm",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "20bc0170-c217-55cb-acbf-eca7a0f969ee",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 11",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "yymm",
+        "prefix": "mrym . lbnt\npl . tbʿn . ",
+        "start": {
+          "line": "KTU 1.83 11",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "\nhmlt ḫt . ynhr\nl tph . "
+      },
+      "words": [
+        {
+          "signSpan": "yymm",
+          "surface": "yymm",
+          "tokenId": 207107
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "hml(t/t=",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“To the multitude of ḫt”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "254"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 254"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "multitude",
+          "id": "5f79869a-fcd0-4800-aa64-5f540ccd1ec4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01463"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. pl. tant. cstr. case?",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "hml(t/t=",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The multitudes are terrified”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "192"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 192"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "multitude",
+          "id": "790ce163-49d8-431d-88c0-08ee0ab5ff28",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01463"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. pl. tant. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "d4999574-0324-5627-a19f-a8b191598ba6",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 12",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "hmlt ",
+        "prefix": ". lbnt\npl . tbʿn . yymm\n",
+        "start": {
+          "line": "KTU 1.83 12",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ḫt . ynhr\nl tph . mk\ntḥm"
+      },
+      "words": [
+        {
+          "signSpan": "hmlt ",
+          "surface": "hmlt",
+          "tokenId": 207108
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḫt/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, in a broken context. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "254"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 254"
+                },
+                {
+                  "kind": "text",
+                  "text": " leaves the word unexplained."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "a place",
+          "id": "b1d05db5-bfd2-4369-98e8-599a19159a17",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04604"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN gender? sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!!ḫt[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "675"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 675"
+                },
+                {
+                  "kind": "text",
+                  "text": ", with a question mark."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "to be broken",
+          "id": "62e2bc57-5389-4111-b561-29784cd9ba43",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00541"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G impv. m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ḫt[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The multitudes are terrified”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "192"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 192"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "to be terrified",
+          "id": "b5f0e7d5-9e3c-4906-992a-5acad3ec58ea",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00541"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "9f69d64b-ff75-54fd-be56-a788ae18b678",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 12",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "ḫt . ",
+        "prefix": "t\npl . tbʿn . yymm\nhmlt ",
+        "start": {
+          "line": "KTU 1.83 12",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "ynhr\nl tph . mk\ntḥm rgm\n"
+      },
+      "words": [
+        {
+          "signSpan": "ḫt . ",
+          "surface": "ḫt",
+          "tokenId": 207109
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“O Nahar”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "318"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 318"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "192"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 192"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "254"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 254"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "id": "5b5cd77a-d4a7-4a48-80c1-cafcafa535b9",
+          "language": "ugaritic",
+          "parallels": [],
+          "parts": [
+            {
+              "analysis": "y",
+              "gloss": "oh!",
+              "lexemes": [
+                {
+                  "id": "ULR-03529"
+                }
+              ],
+              "pos": "voc."
+            },
+            {
+              "analysis": "nhr/",
+              "gloss": "Naharu/Nahar",
+              "lexemes": [
+                {
+                  "id": "ULR-71zf10"
+                }
+              ],
+              "pos": "DN m. sg. abs. case? voc."
+            }
+          ],
+          "reading": "y nhr",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "54aada0a-006c-5066-8819-466f984225f4",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 12",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "ynhr",
+        "prefix": ". tbʿn . yymm\nhmlt ḫt . ",
+        "start": {
+          "line": "KTU 1.83 12",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "\nl tph . mk\ntḥm rgm\n[   "
+      },
+      "words": [
+        {
+          "signSpan": "ynhr",
+          "surface": "ynhr",
+          "tokenId": 207110
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(II)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“You shall not see”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "254"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 254"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "not",
+          "id": "763fb0f3-194e-4558-89f3-087cc6ee2eb8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01984"
+            }
+          ],
+          "parallels": [],
+          "pos": "neg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "l(III)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Indeed you shall see”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "254"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 254"
+                },
+                {
+                  "kind": "text",
+                  "text": ", as another possibility."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "indeed",
+          "id": "75b26f6f-51f9-487e-ab62-eea91fde41c4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01985"
+            }
+          ],
+          "parallels": [],
+          "pos": "emph.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "c013665c-1d6a-50a7-8a92-5ff5d7baa8cd",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 13",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "l ",
+        "prefix": "n . yymm\nhmlt ḫt . ynhr\n",
+        "start": {
+          "line": "KTU 1.83 13",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "tph . mk\ntḥm rgm\n[      "
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 207111
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t=!ph(y[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "662"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 662"
+                },
+                {
+                  "kind": "text",
+                  "text": ", with a question mark; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "254"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 254"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "to see",
+          "id": "16f2ff3c-1cfd-4cf1-8988-93b01bdb0910",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00240"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 2 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!ph(y[:w",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“They see”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "192"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 192"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "to see",
+          "id": "91a1311b-08d7-4509-be35-b3e220df56f5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00240"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. pret. 3 m. pl.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "19e91430-18f5-5f07-aab7-74b1d1a5a965",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 13",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "tph . ",
+        "prefix": ". yymm\nhmlt ḫt . ynhr\nl ",
+        "start": {
+          "line": "KTU 1.83 13",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "mk\ntḥm rgm\n[            "
+      },
+      "words": [
+        {
+          "signSpan": "tph . ",
+          "surface": "tph",
+          "tokenId": 207112
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mk(II)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "746"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 746"
+                },
+                {
+                  "kind": "text",
+                  "text": ", “finally”, with a question mark; “lo!”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "254"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 254"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "behold!, then, finally",
+          "id": "74f9f911-9f1a-4ab5-a5a8-3d8dc083c517",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02142"
+            }
+          ],
+          "parallels": [],
+          "pos": "deict.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "mk/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“They see abasement”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "192"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 192"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "abasement",
+          "id": "92a2dc89-1b3a-472a-99a0-71f0eb567b30",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. acc.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "f7ac6241-b9e6-5265-9437-dc9a9c2c1b16",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 13",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "mk",
+        "prefix": "\nhmlt ḫt . ynhr\nl tph . ",
+        "start": {
+          "line": "KTU 1.83 13",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\ntḥm rgm\n[              "
+      },
+      "words": [
+        {
+          "signSpan": "mk",
+          "surface": "mk",
+          "tokenId": 207113
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t=!ḥmr[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Read as tḥmr, “you shall foam up” or “you shall be parched”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "254"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 254"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The same reading in "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "746"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 746"
+                },
+                {
+                  "kind": "text",
+                  "text": " and "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "unp",
+                    "page": "192"
+                  },
+                  "source": "unp",
+                  "text": "UNP, p. 192"
+                },
+                {
+                  "kind": "text",
+                  "text": ", without a translation."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "to foam up",
+          "id": "f7c27ab6-c336-452a-b17f-598a612b423f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb stem? prefc. long 2 m. sg.",
+          "reading": "tḥmr",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "tḥm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The reading of the text edition, tḥm rgm."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "message",
+          "id": "00c18c82-c72e-4503-9119-4a56e7f4dafe",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03372"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "bf3b1b01-b089-5ddc-9fb6-77306d2e2340",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 14",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "tḥm ",
+        "prefix": "lt ḫt . ynhr\nl tph . mk\n",
+        "start": {
+          "line": "KTU 1.83 14",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "rgm\n[               ]mt\n"
+      },
+      "words": [
+        {
+          "signSpan": "tḥm ",
+          "surface": "tḥm",
+          "tokenId": 207114
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "rgm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Only in the reading of the text edition. The other editions have tḥmr and nothing after it."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "word",
+          "id": "8946b3ec-19d7-4b85-88f9-a55a31a75aad",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02978"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "8d1fbef4-89ff-5cf7-8721-ecbad5556559",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 14",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "rgm",
+        "prefix": "t . ynhr\nl tph . mk\ntḥm ",
+        "start": {
+          "line": "KTU 1.83 14",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "\n[               ]mt\n[  "
+      },
+      "words": [
+        {
+          "signSpan": "rgm",
+          "surface": "rgm",
+          "tokenId": 207115
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken word."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "77b74846-bf6c-420b-b569-3f4c9e22910e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "e85bfe2c-0d34-5ce3-a119-a5a08ff4fd8f",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 15",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "[               ]mt",
+        "prefix": "ynhr\nl tph . mk\ntḥm rgm\n",
+        "start": {
+          "line": "KTU 1.83 15",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[               ]\n[    "
+      },
+      "words": [
+        {
+          "signSpan": "[               ]mt",
+          "surface": "mt",
+          "tokenId": 207116
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken word."
+                }
+              ],
+              "created": "2026-12-24T07:02:54+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "4ef87ac6-1896-4a50-8990-b2902c591c15",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:02:54+00:00"
+      },
+      "id": "0a21b0b3-c7c5-5a9f-8545-dbadc512822e",
+      "target": {
+        "end": {
+          "line": "KTU 1.83 17",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "[               ]š",
+        "prefix": "  ]mt\n[               ]\n",
+        "start": {
+          "line": "KTU 1.83 17",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[               ]š",
+          "surface": "š",
+          "tokenId": 207118
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "9dc6e62766d8e8909915ec33f24901e040243bee9495c52179e16277479473d1",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 1.83"
+}
