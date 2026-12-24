@@ -1,0 +1,228 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A list that names places: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 248. The letters cannot all be read."
+                }
+              ],
+              "created": "2026-12-24T15:37:28+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "33dca4b8-940d-4a86-b8cb-9c2180486312",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T15:37:28+00:00"
+      },
+      "id": "35f492e6-e6bb-5be1-86ee-ed203028bba6",
+      "target": {
+        "end": {
+          "line": "KTU 4.6 1",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "xmx ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.6 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[          ]\nḫlb kr[d] ["
+      },
+      "words": [
+        {
+          "signSpan": "xmx ",
+          "surface": "xmx",
+          "tokenId": 220379
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḫlb(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The first word of the place-name “Ḫalbu of Krd”."
+                }
+              ],
+              "created": "2026-12-24T15:37:28+00:00"
+            }
+          ],
+          "gloss": "Ḫalbu",
+          "id": "2e9c5093-2a54-4aea-9d2d-94dd2c19d6c9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04499"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T15:37:28+00:00"
+      },
+      "id": "1cbb2877-8863-5bba-965a-8d24ed33eff3",
+      "target": {
+        "end": {
+          "line": "KTU 4.6 2",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "ḫlb ",
+        "prefix": "xmx [          ]\n",
+        "start": {
+          "line": "KTU 4.6 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "kr[d] [      ]\n[[xxxx]]["
+      },
+      "words": [
+        {
+          "signSpan": "ḫlb ",
+          "surface": "ḫlb",
+          "tokenId": 220381
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "krd(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Partly restored: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 248."
+                }
+              ],
+              "created": "2026-12-24T15:37:28+00:00"
+            }
+          ],
+          "gloss": "Krd",
+          "id": "363e9e0b-d17b-487b-9f0e-6d47a3f699df",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01869"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T15:37:28+00:00"
+      },
+      "id": "73606480-ed72-515b-adc3-11ab7f71fbac",
+      "target": {
+        "end": {
+          "line": "KTU 4.6 2",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "kr[d]",
+        "prefix": "xmx [          ]\nḫlb ",
+        "start": {
+          "line": "KTU 4.6 2",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": " [      ]\n[[xxxx]][   ]\n"
+      },
+      "words": [
+        {
+          "signSpan": "kr[d]",
+          "surface": "krd",
+          "tokenId": 220382
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṣˤq/",
+          "comments": [],
+          "gloss": "Ṣʿq",
+          "id": "184098f2-966d-42b8-be27-ece90e5c0f5d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04725"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T15:37:28+00:00"
+      },
+      "id": "dbba12d3-6e30-54ef-8fdb-f5471e57915d",
+      "target": {
+        "end": {
+          "line": "KTU 4.6 4",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "ṣʿq ",
+        "prefix": " [      ]\n[[xxxx]][   ]\n",
+        "start": {
+          "line": "KTU 4.6 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[          ]\nxxxx[      "
+      },
+      "words": [
+        {
+          "signSpan": "ṣʿq ",
+          "surface": "ṣˤq",
+          "tokenId": 220385
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "7b39f1d26272cb172ff6679c101ca89b1ca81ee6f81379f1b398154231b47789",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.6"
+}
