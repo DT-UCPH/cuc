@@ -1,0 +1,68 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯpty/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT reads ṯpṭy, a personal name, with a question mark."
+                }
+              ],
+              "created": "2026-12-24T15:47:27+00:00"
+            }
+          ],
+          "gloss": "Ṯpty",
+          "id": "1833126d-45a7-4d31-83b3-6bc86780c7c4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04886"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T15:47:27+00:00"
+      },
+      "id": "dd5ce86b-aa52-5f56-bd35-34859566aea8",
+      "target": {
+        "end": {
+          "line": "KTU 4.140 2",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "ṯpty ",
+        "prefix": "xxxx [         ]\n",
+        "start": {
+          "line": "KTU 4.140 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[           ]"
+      },
+      "words": [
+        {
+          "signSpan": "ṯpty ",
+          "surface": "ṯpty",
+          "tokenId": 222026
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "530136f7929534b2acc38ff2f156c66a20c794df3fc20136eeabb80953adcc08",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.140"
+}
