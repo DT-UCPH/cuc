@@ -1,0 +1,69 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "bnil/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Restored: probably the name Biniʾilu: Bordreuil, Pardee and Roche-Hawley 2019, p. 163."
+                }
+              ],
+              "created": "2026-12-24T16:20:25+00:00"
+            }
+          ],
+          "gloss": "Bnil",
+          "id": "8d99c425-ec95-47ad-a9fe-d5d33c20cf7d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01072"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. case?",
+          "reading": "bnil",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:25+00:00"
+      },
+      "id": "846cfdc6-46b6-52d5-9808-9a077f86d06c",
+      "target": {
+        "end": {
+          "line": "KTU 9.467 4",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "[…]nil[…]",
+        "prefix": "[…]\n[…]\n[…]\n",
+        "start": {
+          "line": "KTU 9.467 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[…]nil[…]",
+          "surface": "nil",
+          "tokenId": 189896
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "79a91cf5a58b888f4b09c245ed38d0f029ff13bd20d76155d0d27650c4b0ea26",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 9.467"
+}
