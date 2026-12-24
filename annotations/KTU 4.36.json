@@ -1,0 +1,537 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "khn(I)/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A list of trades with numbers of persons, “priests: two”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "392"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 392"
+                },
+                {
+                  "kind": "text",
+                  "text": "; DULAT."
+                }
+              ],
+              "created": "2026-12-24T15:40:26+00:00"
+            }
+          ],
+          "gloss": "priest",
+          "id": "62e79b97-3e64-440d-987b-ccf4dbbb41d5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01782"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T15:40:26+00:00"
+      },
+      "id": "dfb607b2-6f19-558d-ac4d-1cbdcad781e0",
+      "target": {
+        "end": {
+          "line": "KTU 4.36 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "khnm          ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.36 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "2\nqdšm          2\nm[r]u "
+      },
+      "words": [
+        {
+          "signSpan": "khnm          ",
+          "surface": "khnm",
+          "tokenId": 221225
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "2",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2026-12-24T15:40:26+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "a432ee60-8908-4211-8b54-c0f953dc1e16",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T15:40:26+00:00"
+      },
+      "id": "affb1791-6357-551d-8107-7b8f6b569f63",
+      "target": {
+        "end": {
+          "line": "KTU 4.36 1",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "2",
+        "prefix": "khnm          ",
+        "start": {
+          "line": "KTU 4.36 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "\nqdšm          2\nm[r]u ś"
+      },
+      "words": [
+        {
+          "signSpan": "2",
+          "surface": "2",
+          "tokenId": 221226
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "qdš(I)/m",
+          "comments": [],
+          "gloss": "cult functionary, “holy one”",
+          "id": "6b468e40-36fd-4975-81bb-2a9d3f9af43b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02857"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T15:40:26+00:00"
+      },
+      "id": "5459d248-13d0-5d87-8d02-61eae7a3bca6",
+      "target": {
+        "end": {
+          "line": "KTU 4.36 2",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "qdšm          ",
+        "prefix": "khnm          2\n",
+        "start": {
+          "line": "KTU 4.36 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "2\nm[r]u śkn  2\nmkrm     "
+      },
+      "words": [
+        {
+          "signSpan": "qdšm          ",
+          "surface": "qdšm",
+          "tokenId": 221227
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "2",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2026-12-24T15:40:26+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "14f18cdb-1dbb-4013-8ca1-6b4a83a64afa",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T15:40:26+00:00"
+      },
+      "id": "09ca98d9-643d-57df-b88a-3a34f48ca1f9",
+      "target": {
+        "end": {
+          "line": "KTU 4.36 2",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "2",
+        "prefix": "        2\nqdšm          ",
+        "start": {
+          "line": "KTU 4.36 2",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "\nm[r]u śkn  2\nmkrm      "
+      },
+      "words": [
+        {
+          "signSpan": "2",
+          "surface": "2",
+          "tokenId": 221228
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mru(III)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The mru-men of the prefect”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "308"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 308"
+                },
+                {
+                  "kind": "text",
+                  "text": "; DULAT. Partly restored: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 261."
+                }
+              ],
+              "created": "2026-12-24T15:40:26+00:00"
+            }
+          ],
+          "gloss": "member of a class of officials",
+          "id": "b25d2c42-c1e3-4eb5-b702-f5166a40d567",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02278"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T15:40:26+00:00"
+      },
+      "id": "a729fca8-86e1-5a70-a287-0630aebb2774",
+      "target": {
+        "end": {
+          "line": "KTU 4.36 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "m[r]u ",
+        "prefix": "      2\nqdšm          2\n",
+        "start": {
+          "line": "KTU 4.36 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "śkn  2\nmkrm          2"
+      },
+      "words": [
+        {
+          "signSpan": "m[r]u  ",
+          "surface": "mru",
+          "tokenId": 221229
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "śkn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "180"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 180, 472"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T15:40:26+00:00"
+            }
+          ],
+          "gloss": "prefect, governor",
+          "id": "3afbe0f9-62ac-4ceb-98ac-1fdd824c3705",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03067"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T15:40:26+00:00"
+      },
+      "id": "2b08a953-a03f-5a6e-b56d-a4ab89767026",
+      "target": {
+        "end": {
+          "line": "KTU 4.36 3",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "śkn  ",
+        "prefix": "2\nqdšm          2\nm[r]u ",
+        "start": {
+          "line": "KTU 4.36 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "2\nmkrm          2"
+      },
+      "words": [
+        {
+          "signSpan": "śkn  ",
+          "surface": "śkn",
+          "tokenId": 221230
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "2",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2026-12-24T15:40:26+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "3f4752e2-cd9e-40ff-b1b9-24e0fe58db0a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T15:40:26+00:00"
+      },
+      "id": "fddc144c-912c-52e1-a21d-26492d6287fe",
+      "target": {
+        "end": {
+          "line": "KTU 4.36 3",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "2",
+        "prefix": "m          2\nm[r]u śkn  ",
+        "start": {
+          "line": "KTU 4.36 3",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "\nmkrm          2"
+      },
+      "words": [
+        {
+          "signSpan": "2",
+          "surface": "2",
+          "tokenId": 221231
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mkr/m",
+          "comments": [],
+          "gloss": "merchant",
+          "id": "ad7ee606-aef6-49f8-bc49-01e861ab3c4e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02148"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T15:40:26+00:00"
+      },
+      "id": "2ab0a404-f221-51b0-9a8c-f26610f53e75",
+      "target": {
+        "end": {
+          "line": "KTU 4.36 4",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "mkrm          ",
+        "prefix": "         2\nm[r]u śkn  2\n",
+        "start": {
+          "line": "KTU 4.36 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "2"
+      },
+      "words": [
+        {
+          "signSpan": "mkrm          ",
+          "surface": "mkrm",
+          "tokenId": 221232
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "2",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2026-12-24T15:40:26+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "bc27a592-fe01-4197-9a12-c4bbbad75b37",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T15:40:26+00:00"
+      },
+      "id": "eb78cbf8-d05b-57b2-a74f-c15adef3d668",
+      "target": {
+        "end": {
+          "line": "KTU 4.36 4",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "2",
+        "prefix": "]u śkn  2\nmkrm          ",
+        "start": {
+          "line": "KTU 4.36 4",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "2",
+          "surface": "2",
+          "tokenId": 221233
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "22f80a8161c749a7014285df120d6b92d7345de397d4f4005d151b2c676a1cad",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.36"
+}
