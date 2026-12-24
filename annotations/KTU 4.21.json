@@ -1,0 +1,228 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A list of personal names: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 254."
+                }
+              ],
+              "created": "2026-12-24T15:37:53+00:00"
+            }
+          ],
+          "gloss": "son",
+          "id": "d0971fc0-cd2a-470b-8661-4040e86d6b8c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T15:37:53+00:00"
+      },
+      "id": "9ffeb191-00b8-5a76-9bf8-6e3bf44265f2",
+      "target": {
+        "end": {
+          "line": "KTU 4.21 1",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "bn ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.21 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "sl[               ]\nbn i"
+      },
+      "words": [
+        {
+          "signSpan": "bn ",
+          "surface": "bn",
+          "tokenId": 220753
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Broken: the word may have been longer."
+                }
+              ],
+              "created": "2026-12-24T15:37:53+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "8327d02e-d787-4009-ae40-92db60658fe8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T15:37:53+00:00"
+      },
+      "id": "b230fcab-f2b4-52d0-be6b-ab4f626c7147",
+      "target": {
+        "end": {
+          "line": "KTU 4.21 1",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "exact": "sl[               ]",
+        "prefix": "bn ",
+        "start": {
+          "line": "KTU 4.21 1",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "suffix": "\nbn idṯ[n] [            "
+      },
+      "words": [
+        {
+          "signSpan": "sl[               ]               ",
+          "surface": "sl",
+          "tokenId": 220754
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [],
+          "gloss": "son",
+          "id": "1a9c5924-fc2e-47d4-89c7-bbae6d81eca0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T15:37:53+00:00"
+      },
+      "id": "c5ff11f3-2726-587c-b9da-8a3ff107a94f",
+      "target": {
+        "end": {
+          "line": "KTU 4.21 2",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "bn ",
+        "prefix": "bn sl[               ]\n",
+        "start": {
+          "line": "KTU 4.21 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "idṯ[n] [            ]\nxx"
+      },
+      "words": [
+        {
+          "signSpan": "bn ",
+          "surface": "bn",
+          "tokenId": 220755
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "idṯn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Partly restored: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 254."
+                }
+              ],
+              "created": "2026-12-24T15:37:53+00:00"
+            }
+          ],
+          "gloss": "Idṯn",
+          "id": "5eb6628c-2802-4887-b484-870884f595eb",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01541"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T15:37:53+00:00"
+      },
+      "id": "0089ad67-7118-5f83-bf8b-bd6af6e81f59",
+      "target": {
+        "end": {
+          "line": "KTU 4.21 2",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "idṯ[n]",
+        "prefix": " sl[               ]\nbn ",
+        "start": {
+          "line": "KTU 4.21 2",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "suffix": " [            ]\nxxxx[   "
+      },
+      "words": [
+        {
+          "signSpan": "idṯ[n]",
+          "surface": "idṯn",
+          "tokenId": 220756
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "6132fdd736f7570ed6e5e5f611e1e7d7f8550bd117a329db9caf9b878b090682",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.21"
+}
