@@ -542,6 +542,177 @@
     {
       "alternatives": [
         {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Sacrifice: for the god Talanni a cow”. The names of the gods stand in Hurrian, with the ending -d, “for”, and the animals in Ugaritic: Pardee 2002, pp. 96–98."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "sacrifice, offering",
+          "id": "34aa257a-c518-44e6-b6e9-1ecb4721ce40",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-h0s0h3"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "5aa79817-840a-5464-8ef5-a3d53124fe64",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 4",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "aṯḫl[m . ]",
+        "prefix": "š [.]pd\nry . b bt . mlk\n",
+        "start": {
+          "line": "KTU 1.132 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " in ṯlnd\ngdlt . ḫbtd . š"
+      },
+      "words": [
+        {
+          "signSpan": "aṯḫl[m  ] ",
+          "surface": "aṯḫlm",
+          "tokenId": 211812
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The Hurrian word for “god”: Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "god",
+          "id": "ac3b8f8d-0221-4976-9480-ec14358c1020",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-wnchqv"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "a5a53fe4-bd06-5111-9874-249babc7080e",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 4",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "in ",
+        "prefix": ". b bt . mlk\naṯḫl[m . ] ",
+        "start": {
+          "line": "KTU 1.132 4",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "ṯlnd\ngdlt . ḫbtd . š\nšbr"
+      },
+      "words": [
+        {
+          "signSpan": "in ",
+          "surface": "in",
+          "tokenId": 211813
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Talanni",
+          "id": "08ac60e1-0fd4-4f0f-89a2-c7051d74643f",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "415fb699-59e0-5961-bef5-0374cc1466c3",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 4",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "ṯlnd",
+        "prefix": " bt . mlk\naṯḫl[m . ] in ",
+        "start": {
+          "line": "KTU 1.132 4",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "\ngdlt . ḫbtd . š\nšbrd . "
+      },
+      "words": [
+        {
+          "signSpan": "ṯlnd",
+          "surface": "ṯlnd",
+          "tokenId": 211814
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
           "analysis": "gdl(t(I)/t",
           "comments": [],
           "gloss": "cow for sacrifice",
@@ -589,6 +760,63 @@
           "signSpan": "gdlt . ",
           "surface": "gdlt",
           "tokenId": 211815
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Ḫebat",
+          "id": "3d03d7e7-fdaa-4c0a-ba30-fa92d968b0e1",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-04481"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "60e8c8d5-7191-5e0e-8381-c76c8f9ada84",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 5",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "ḫbtd . ",
+        "prefix": "ḫl[m . ] in ṯlnd\ngdlt . ",
+        "start": {
+          "line": "KTU 1.132 5",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "š\nšbrd . gdlt\ndqt[[d]] ."
+      },
+      "words": [
+        {
+          "signSpan": "ḫbtd . ",
+          "surface": "ḫbtd",
+          "tokenId": 211816
         }
       ]
     },
@@ -648,6 +876,63 @@
     {
       "alternatives": [
         {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 98, with šbr untranslated. The third sign is damaged. If it is read as d, the word is “for the protective spirit”: opinions in Richter 2012, p. 539."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Šbr",
+          "id": "621258f7-63ff-43eb-80f2-d0affb209314",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "221915be-421f-546c-ae3e-79ca7ecd9c01",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 6",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "šbrd . ",
+        "prefix": "in ṯlnd\ngdlt . ḫbtd . š\n",
+        "start": {
+          "line": "KTU 1.132 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "gdlt\ndqt[[d]] . gdlt\nḫdn"
+      },
+      "words": [
+        {
+          "signSpan": "šbrd . ",
+          "surface": "šbrd",
+          "tokenId": 211818
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
           "analysis": "gdl(t(I)/t",
           "comments": [],
           "gloss": "cow for sacrifice",
@@ -695,6 +980,63 @@
           "signSpan": "gdlt",
           "surface": "gdlt",
           "tokenId": 211819
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Daqqitu",
+          "id": "3329ffed-e3ce-4c34-ac95-c9357e2ac83a",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-01277"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "9c6582ef-7442-529e-9237-c3bf5d5d57a1",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 7",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "dqt[[d]] . ",
+        "prefix": " . ḫbtd . š\nšbrd . gdlt\n",
+        "start": {
+          "line": "KTU 1.132 7",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "gdlt\nḫdn ḫdlr dqt[[t]]\nḫ"
+      },
+      "words": [
+        {
+          "signSpan": "dqt[[d]]   ",
+          "surface": "dqtd",
+          "tokenId": 211820
         }
       ]
     },
@@ -754,6 +1096,120 @@
     {
       "alternatives": [
         {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 98. A group of goddesses. The name has no ending here."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "the Ḫudena",
+          "id": "13abeedd-eefa-4685-9341-e384c6c92315",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-gexj8e"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "a4b8935c-22ae-5f8d-8626-899d95fb422d",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 8",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "ḫdn ",
+        "prefix": " . gdlt\ndqt[[d]] . gdlt\n",
+        "start": {
+          "line": "KTU 1.132 8",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ḫdlr dqt[[t]]\nḫnnġd ṯt d"
+      },
+      "words": [
+        {
+          "signSpan": "ḫdn ",
+          "surface": "ḫdn",
+          "tokenId": 211822
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 98. A group of goddesses. The name has no ending here."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "the Ḫudellurra",
+          "id": "3c94057e-53ee-404c-9675-11a1c7e51a74",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-k5bg1n"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "e656deda-d058-509b-b10e-d2256d0a5795",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 8",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "ḫdlr ",
+        "prefix": "dlt\ndqt[[d]] . gdlt\nḫdn ",
+        "start": {
+          "line": "KTU 1.132 8",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "dqt[[t]]\nḫnnġd ṯt dqt\nnb"
+      },
+      "words": [
+        {
+          "signSpan": "ḫdlr ",
+          "surface": "ḫdlr",
+          "tokenId": 211823
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
           "analysis": "dq(t(I)/t",
           "comments": [
             {
@@ -805,6 +1261,63 @@
           "signSpan": "dqt[[t]]",
           "surface": "dqtt",
           "tokenId": 211824
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 98, who leaves the name untranslated. “The merciful one” in the glossary of Richter: Richter 2012, p. 525."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Ḫnnġ",
+          "id": "51ddd3d2-752f-4920-8cf1-28b6f43ffaec",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-wvsg8c"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "d0d44954-b056-5572-b378-9963214edb8c",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 9",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ḫnnġd ",
+        "prefix": " gdlt\nḫdn ḫdlr dqt[[t]]\n",
+        "start": {
+          "line": "KTU 1.132 9",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ṯt dqt\nnbdgd . dqt\ntgnd "
+      },
+      "words": [
+        {
+          "signSpan": "ḫnnġd ",
+          "surface": "ḫnnġd",
+          "tokenId": 211825
         }
       ]
     },
@@ -941,6 +1454,63 @@
     {
       "alternatives": [
         {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Nubadig",
+          "id": "eb161f0e-12ac-4a91-8469-8077682b4876",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-02493"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "322ea261-2ee0-5853-825b-728f55cd0521",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 10",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "nbdgd . ",
+        "prefix": "r dqt[[t]]\nḫnnġd ṯt dqt\n",
+        "start": {
+          "line": "KTU 1.132 10",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "dqt\ntgnd . dqt\nkldnd . d"
+      },
+      "words": [
+        {
+          "signSpan": "nbdgd . ",
+          "surface": "nbdgd",
+          "tokenId": 211828
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
           "analysis": "dq(t(I)/t",
           "comments": [],
           "gloss": "ewe",
@@ -994,6 +1564,63 @@
     {
       "alternatives": [
         {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 98. The name means “beautiful, good”: Richter 2012, p. 540."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Tagi",
+          "id": "877af61a-c143-415b-b019-965409091282",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-jgtfwd"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "3400f4de-8dee-5a38-929f-c561969abfa7",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 11",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "tgnd . ",
+        "prefix": "nnġd ṯt dqt\nnbdgd . dqt\n",
+        "start": {
+          "line": "KTU 1.132 11",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "dqt\nkldnd . dqt\nʿlm . ṯn"
+      },
+      "words": [
+        {
+          "signSpan": "tgnd . ",
+          "surface": "tgnd",
+          "tokenId": 211830
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
           "analysis": "dq(t(I)/t",
           "comments": [],
           "gloss": "ewe",
@@ -1041,6 +1668,63 @@
           "signSpan": "dqt",
           "surface": "dqt",
           "tokenId": 211831
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 98. The name means “well-being”: Richter 2012, p. 529."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Keldi",
+          "id": "a1df156f-9285-47dd-93f0-3af80e59e2f6",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-35zkcy"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "70167b05-0785-5b65-a97f-6cc8da621413",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 12",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "kldnd . ",
+        "prefix": "\nnbdgd . dqt\ntgnd . dqt\n",
+        "start": {
+          "line": "KTU 1.132 12",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "dqt\nʿlm . ṯn šm\nḫbtd . w"
+      },
+      "words": [
+        {
+          "signSpan": "kldnd . ",
+          "surface": "kldnd",
+          "tokenId": 211832
         }
       ]
     },
@@ -1266,6 +1950,63 @@
           "signSpan": "šm",
           "surface": "šm",
           "tokenId": 211836
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Ḫebat",
+          "id": "904beb72-fa28-4201-bce7-e7eba1bfed7a",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-04481"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "af66b599-4176-5f79-8ae5-767ea2cf3f94",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 14",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ḫbtd . ",
+        "prefix": "kldnd . dqt\nʿlm . ṯn šm\n",
+        "start": {
+          "line": "KTU 1.132 14",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "w i\nnš ilm\nkmm . l pn\nll"
+      },
+      "words": [
+        {
+          "signSpan": "ḫbtd . ",
+          "surface": "ḫbtd",
+          "tokenId": 211837
         }
       ]
     },
@@ -1741,6 +2482,120 @@
     {
       "alternatives": [
         {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The Hurrian word for “god”: Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "god",
+          "id": "1b3d18c4-8636-4d2d-b79d-ccaa4897e4d7",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-wnchqv"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "3f528814-7a5d-5ee4-a902-5c76d3c43dff",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 18",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "in ",
+        "prefix": "m\nkmm . l pn\nll . ʿṣrmm\n",
+        "start": {
+          "line": "KTU 1.132 18",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ṯlnd gdlt\nalnd . gdlt\nḫb"
+      },
+      "words": [
+        {
+          "signSpan": "in ",
+          "surface": "in",
+          "tokenId": 211847
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Talanni",
+          "id": "bb61b382-9b88-480f-8144-8bc0110ead56",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "357ed3eb-869a-5826-9102-1297effee1e3",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 18",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ṯlnd ",
+        "prefix": "mm . l pn\nll . ʿṣrmm\nin ",
+        "start": {
+          "line": "KTU 1.132 18",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "suffix": "gdlt\nalnd . gdlt\nḫbtd . "
+      },
+      "words": [
+        {
+          "signSpan": "ṯlnd ",
+          "surface": "ṯlnd",
+          "tokenId": 211848
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
           "analysis": "gdl(t(I)/t",
           "comments": [],
           "gloss": "cow for sacrifice",
@@ -1794,6 +2649,63 @@
     {
       "alternatives": [
         {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for ʾAllani",
+          "id": "7526dc86-2e41-47be-8f27-747c8d2abc16",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-00739"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "1cd7aee0-c6a5-506d-89ba-c46a72ee2aa2",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 19",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "alnd . ",
+        "prefix": "ll . ʿṣrmm\nin ṯlnd gdlt\n",
+        "start": {
+          "line": "KTU 1.132 19",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "gdlt\nḫbtd . g<d>lt\ninš i"
+      },
+      "words": [
+        {
+          "signSpan": "alnd . ",
+          "surface": "alnd",
+          "tokenId": 211850
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
           "analysis": "gdl(t(I)/t",
           "comments": [],
           "gloss": "cow for sacrifice",
@@ -1841,6 +2753,63 @@
           "signSpan": "gdlt",
           "surface": "gdlt",
           "tokenId": 211851
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Ḫebat",
+          "id": "31b67404-2ffd-4252-bf7c-ee37841ecb3c",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-04481"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "372b91be-f64d-5f38-a5c5-460b09a1080e",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 20",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ḫbtd . ",
+        "prefix": "n ṯlnd gdlt\nalnd . gdlt\n",
+        "start": {
+          "line": "KTU 1.132 20",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "g<d>lt\ninš ilm kmm\nb ṯlṯ"
+      },
+      "words": [
+        {
+          "signSpan": "ḫbtd . ",
+          "surface": "ḫbtd",
+          "tokenId": 211852
         }
       ]
     },
@@ -2159,6 +3128,177 @@
           "signSpan": "ṯlṯ ",
           "surface": "ṯlṯ",
           "tokenId": 211858
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The Hurrian word for “god”: Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "god",
+          "id": "b3947242-6254-418e-8424-89fbb7080203",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-wnchqv"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "7c56a38b-c929-5a0d-8b04-fa4e765d5945",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 22",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "in ",
+        "prefix": "<d>lt\ninš ilm kmm\nb ṯlṯ ",
+        "start": {
+          "line": "KTU 1.132 22",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "ṯlnd \nalnd ṯn šm\ninš ilm"
+      },
+      "words": [
+        {
+          "signSpan": "in ",
+          "surface": "in",
+          "tokenId": 211859
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Talanni",
+          "id": "dbb46a1e-6d88-4dbe-8244-8cb468188e66",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "a945eaf7-ae82-51bb-9ee0-47f6cee4d6fb",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 22",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "ṯlnd ",
+        "prefix": "lt\ninš ilm kmm\nb ṯlṯ in ",
+        "start": {
+          "line": "KTU 1.132 22",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\nalnd ṯn šm\ninš ilm . km"
+      },
+      "words": [
+        {
+          "signSpan": "ṯlnd ",
+          "surface": "ṯlnd",
+          "tokenId": 211860
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for ʾAllani",
+          "id": "cdd4689a-6063-4e78-bc49-8847b2d58374",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-00739"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "2686d7ba-689b-5054-9af4-bbf8e573ea23",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 23",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "alnd ",
+        "prefix": " ilm kmm\nb ṯlṯ in ṯlnd \n",
+        "start": {
+          "line": "KTU 1.132 23",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ṯn šm\ninš ilm . kmm\npn l"
+      },
+      "words": [
+        {
+          "signSpan": "alnd ",
+          "surface": "alnd",
+          "tokenId": 211861
         }
       ]
     },
