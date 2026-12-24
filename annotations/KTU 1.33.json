@@ -1,0 +1,125 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A Hurrian fragment: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 73. The words cannot be understood."
+                }
+              ],
+              "created": "2026-12-24T13:37:05+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "c6a956f7-8641-4686-9ffe-67abe7486833",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:37:05+00:00"
+      },
+      "id": "08c2ff81-eda8-5e07-af87-a358ac723ff7",
+      "target": {
+        "end": {
+          "line": "KTU 1.33 1",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "exact": "[    ]ḏr[            ]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 1.33 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[    ]r . [          ]\n"
+      },
+      "words": [
+        {
+          "signSpan": "[    ]ḏr[            ]            ",
+          "surface": "ḏr",
+          "tokenId": 203988
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A Hurrian fragment: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 73. The words cannot be understood."
+                }
+              ],
+              "created": "2026-12-24T13:37:05+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "7fa3957e-f374-465b-b5c9-b576b2be6c50",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:37:05+00:00"
+      },
+      "id": "1963328d-084f-5b15-8370-6e2b9c688544",
+      "target": {
+        "end": {
+          "line": "KTU 1.33 2",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "[    ]r . ",
+        "prefix": "[    ]ḏr[            ]\n",
+        "start": {
+          "line": "KTU 1.33 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[          ]\n[    ]x[   "
+      },
+      "words": [
+        {
+          "signSpan": "[    ]r   ",
+          "surface": "r",
+          "tokenId": 203989
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "b1131f6d223efaaf7b22f1fbf253a2eb84bc8f26cd1b0c21f7069d916d2c36b3",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 1.33"
+}
