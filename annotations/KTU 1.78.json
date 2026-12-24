@@ -1,0 +1,1129 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“On the sixth day of the new moon”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "385"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 385"
+                },
+                {
+                  "kind": "text",
+                  "text": ", a collective number. “During the six days of the new-moon festival”: Pardee 2002, p. 132. “At hour (or watch) six of the new moon”: DULAT. An older reading as one word, a verb bṯṯ, is given up: Pardee 2000, p. 421."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "id": "cafe5b6c-c4c8-418c-b20a-d9c1175de2b0",
+          "language": "ugaritic",
+          "parallels": [],
+          "parts": [
+            {
+              "analysis": "b",
+              "gloss": "in, during",
+              "lexemes": [
+                {
+                  "id": "ULR-01009"
+                }
+              ],
+              "pos": "prep."
+            },
+            {
+              "analysis": "ṯṯ/",
+              "gloss": "six",
+              "lexemes": [
+                {
+                  "id": "ULR-04965"
+                }
+              ],
+              "pos": "num. coll. m. sg. cstr. gen."
+            }
+          ],
+          "reading": "b ṯṯ",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:07:03+00:00"
+      },
+      "id": "e811398f-5901-550e-b022-2b4026ebe3cf",
+      "target": {
+        "end": {
+          "line": "KTU 1.78 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "bṯṯ . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 1.78 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ym . ḥdṯ\nḫyr . ʿrbt\nšpš "
+      },
+      "words": [
+        {
+          "signSpan": "bṯṯ . ",
+          "surface": "bṯṯ",
+          "tokenId": 206684
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ym(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Day of the new moon”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "385"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 385"
+                },
+                {
+                  "kind": "text",
+                  "text": ". DULAT."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "day",
+          "id": "37ede593-9e41-4b14-866f-9efe82c57aee",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03590"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ym(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The six days of”: Pardee 2002, p. 132."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "day",
+          "id": "b792ef9e-195a-4399-ae77-445576d45d47",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03590"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:07:03+00:00"
+      },
+      "id": "97d4d0bf-884b-52f9-846b-5d1b9836e924",
+      "target": {
+        "end": {
+          "line": "KTU 1.78 1",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "ym . ",
+        "prefix": "bṯṯ . ",
+        "start": {
+          "line": "KTU 1.78 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "ḥdṯ\nḫyr . ʿrbt\nšpš ṯġrh\n"
+      },
+      "words": [
+        {
+          "signSpan": "ym . ",
+          "surface": "ym",
+          "tokenId": 206685
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḥdṯ(II)/",
+          "comments": [],
+          "gloss": "new moon",
+          "id": "34f238e3-6389-45a0-b4d9-5a5beae8e16a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04349"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:07:03+00:00"
+      },
+      "id": "f6ceb0bd-04b9-5dc8-9981-31a187cddd3b",
+      "target": {
+        "end": {
+          "line": "KTU 1.78 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "ḥdṯ",
+        "prefix": "bṯṯ . ym . ",
+        "start": {
+          "line": "KTU 1.78 1",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "\nḫyr . ʿrbt\nšpš ṯġrh\nršp"
+      },
+      "words": [
+        {
+          "signSpan": "ḥdṯ",
+          "surface": "ḥdṯ",
+          "tokenId": 206686
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḫyr/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A winter month: Pardee 2000, p. 421."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "Ḫiyyāru (a month)",
+          "id": "d8b3189c-6c1d-40b9-9f13-997a97082716",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04619"
+            }
+          ],
+          "parallels": [],
+          "pos": "MN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:07:03+00:00"
+      },
+      "id": "a2c278a0-e696-5d27-8701-453eaf7f2515",
+      "target": {
+        "end": {
+          "line": "KTU 1.78 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ḫyr . ",
+        "prefix": "bṯṯ . ym . ḥdṯ\n",
+        "start": {
+          "line": "KTU 1.78 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ʿrbt\nšpš ṯġrh\nršp\nkbdm ."
+      },
+      "words": [
+        {
+          "signSpan": "ḫyr . ",
+          "surface": "ḫyr",
+          "tokenId": 206687
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤrb(I)[t===",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The sun set”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "703"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 703"
+                },
+                {
+                  "kind": "text",
+                  "text": "; Pardee 2002, p. 132; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "114"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 114"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The verb is used for the sunset and not for an eclipse: Pardee 2000, p. 421, against earlier views."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "to enter, set",
+          "id": "75c10e17-4c3a-43bf-99ed-ee473d4334b3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00479"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 f. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:07:03+00:00"
+      },
+      "id": "7b546875-3417-5e03-922a-7a5dfaed9d50",
+      "target": {
+        "end": {
+          "line": "KTU 1.78 2",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "ʿrbt",
+        "prefix": "bṯṯ . ym . ḥdṯ\nḫyr . ",
+        "start": {
+          "line": "KTU 1.78 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\nšpš ṯġrh\nršp\nkbdm . tbq"
+      },
+      "words": [
+        {
+          "signSpan": "ʿrbt",
+          "surface": "ˤrbt",
+          "tokenId": 206688
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "špš/",
+          "comments": [],
+          "gloss": "Šapšu/Shapsh",
+          "id": "802e82a1-cd26-474c-8f21-b521b82e01bb",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-4hf1eh"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:07:03+00:00"
+      },
+      "id": "9be36386-cfbc-5a7f-b063-ab0f6f02188f",
+      "target": {
+        "end": {
+          "line": "KTU 1.78 3",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "špš ",
+        "prefix": "ṯ . ym . ḥdṯ\nḫyr . ʿrbt\n",
+        "start": {
+          "line": "KTU 1.78 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ṯġrh\nršp\nkbdm . tbqrn\nsk"
+      },
+      "words": [
+        {
+          "signSpan": "špš ",
+          "surface": "špš",
+          "tokenId": 206689
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯġr(II)/+h=",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Her gatekeeper being Rašap”: Pardee 2002, p. 132; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "853"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 853"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "907"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 907"
+                },
+                {
+                  "kind": "text",
+                  "text": "; DULAT."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "gatekeeper",
+          "id": "6dc62dbd-272b-44bd-b903-d0a4b7a0ea1b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04947"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom. + 3 f. sg. suff.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ṯġr(I)/~h",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The sun entered the gate of Rašap”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "322"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 322"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "325"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 325"
+                },
+                {
+                  "kind": "text",
+                  "text": ", as another possibility in "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "853"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 853"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "gate",
+          "id": "3a918e49-e686-4b72-af1e-30fc34821f53",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04946"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. acc. + dir. -h",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:07:03+00:00"
+      },
+      "id": "1ce732d3-20ba-5483-88a5-384ef0c07ed8",
+      "target": {
+        "end": {
+          "line": "KTU 1.78 3",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ṯġrh",
+        "prefix": "ym . ḥdṯ\nḫyr . ʿrbt\nšpš ",
+        "start": {
+          "line": "KTU 1.78 3",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "\nršp\nkbdm . tbqrn\nskn"
+      },
+      "words": [
+        {
+          "signSpan": "ṯġrh",
+          "surface": "ṯġrh",
+          "tokenId": 206690
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ršp/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "He stands for the planet Mars: Pardee 2002, p. 131; Pardee 2000, p. 425. “Rašap was her gatekeeper”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "853"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 853"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "Rašap/Resheph",
+          "id": "0c6e20e0-a887-48be-b387-1353dc7ad9f3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03029"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ršp/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The gate of Rašap”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "322"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 322"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "Rašap/Resheph",
+          "id": "b209af70-11ca-4d9b-91a1-3d137340ccc4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03029"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:07:03+00:00"
+      },
+      "id": "31ca1d7a-1255-55db-a172-9e0393f41dee",
+      "target": {
+        "end": {
+          "line": "KTU 1.78 4",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "ršp",
+        "prefix": "ḥdṯ\nḫyr . ʿrbt\nšpš ṯġrh\n",
+        "start": {
+          "line": "KTU 1.78 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nkbdm . tbqrn\nskn"
+      },
+      "words": [
+        {
+          "signSpan": "ršp",
+          "surface": "ršp",
+          "tokenId": 206691
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "kbd(I)/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Two livers are to be examined”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "442"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 442"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "568"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 568"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "liver",
+          "id": "f89b569a-e096-4201-a663-e2efd8686f0a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01743"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. du. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "kbd(I)/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Let them examine the livers”: DULAT; Dietrich and Loretz, cited in Pardee 2000, p. 425."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "liver",
+          "id": "2388266d-dda5-4b84-b16e-3ff0618188b1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01743"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. pl. abs. acc.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“And the men”: Pardee 2002, p. 132; Pardee 2000, p. 426. The first two signs are damaged. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "442"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 442"
+                },
+                {
+                  "kind": "text",
+                  "text": " calls this reading unlikely."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "id": "e7762052-4dbc-4785-a679-660f2d49eb71",
+          "language": "ugaritic",
+          "parallels": [],
+          "parts": [
+            {
+              "analysis": "w",
+              "gloss": "and",
+              "lexemes": [
+                {
+                  "id": "ULR-03519"
+                }
+              ],
+              "pos": "conj."
+            },
+            {
+              "analysis": "adm(I)/",
+              "gloss": "man, people",
+              "lexemes": [
+                {
+                  "id": "ULR-00663"
+                }
+              ],
+              "pos": "n. m. sg. abs. nom."
+            }
+          ],
+          "reading": "w adm",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, another opinion under the verb: “and it (the sun) turned red”."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "id": "ae4fdd29-b65b-4f07-9e39-8a82c0766596",
+          "language": "ugaritic",
+          "parallels": [],
+          "parts": [
+            {
+              "analysis": "w",
+              "gloss": "and",
+              "lexemes": [
+                {
+                  "id": "ULR-03519"
+                }
+              ],
+              "pos": "conj."
+            },
+            {
+              "analysis": "(ʔ&adm[",
+              "gloss": "to be red",
+              "lexemes": [
+                {
+                  "id": "ULR-00428"
+                }
+              ],
+              "pos": "vb G suffc. 3 m. sg."
+            }
+          ],
+          "reading": "w adm",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:07:03+00:00"
+      },
+      "id": "c9cbb742-2b23-58fd-9e36-672cf4dfce18",
+      "target": {
+        "end": {
+          "line": "KTU 1.78 5",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "kbdm . ",
+        "prefix": "ḫyr . ʿrbt\nšpš ṯġrh\nršp\n",
+        "start": {
+          "line": "KTU 1.78 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "tbqrn\nskn"
+      },
+      "words": [
+        {
+          "signSpan": "kbdm . ",
+          "surface": "kbdm",
+          "tokenId": 206692
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t!bqr[n:d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The men shall seek out the governor”: Pardee 2002, p. 132; Pardee 2000, p. 426. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "135"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 135"
+                },
+                {
+                  "kind": "text",
+                  "text": " has a G or D stem, “they attend to”. “Let them examine”: DULAT."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "to examine, seek out",
+          "id": "8f4a0f4a-d441-4b90-aeff-2f5c766646d2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00056"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D prefc. long 3 m. pl.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!bqr[n",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT and "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "135"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 135"
+                },
+                {
+                  "kind": "text",
+                  "text": " leave the G stem open."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "to examine",
+          "id": "d17df2d2-ecca-45ed-a834-66d6cb061c89",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00056"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. pl.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!bqr[n:d:pass",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Two livers are to be examined”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "442"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 442"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "568"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 568"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "to be examined",
+          "id": "c747761e-3427-4440-8df4-fe3f17570d4e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00056"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Dpass prefc. long 3 f. du.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:07:03+00:00"
+      },
+      "id": "c84dd556-e6f9-5f7f-b9e1-b4c051cfff48",
+      "target": {
+        "end": {
+          "line": "KTU 1.78 5",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "tbqrn",
+        "prefix": "rbt\nšpš ṯġrh\nršp\nkbdm . ",
+        "start": {
+          "line": "KTU 1.78 5",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\nskn"
+      },
+      "words": [
+        {
+          "signSpan": "tbqrn",
+          "surface": "tbqrn",
+          "tokenId": 206693
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "skn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 132; Pardee 2000, p. 426."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "governor",
+          "id": "8963cc6c-5558-4e6f-a20c-e82bb295e28a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03067"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. acc.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "skn(III)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“(There is) danger”: DULAT; Dietrich and Loretz, cited in Pardee 2000, p. 425. Pardee 2000, p. 426 finds this sense uncertain."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "danger",
+          "id": "7e533035-edf8-4146-a13e-c1f4125e9a70",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03094"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:07:03+00:00"
+      },
+      "id": "cc80eb50-383e-5d40-85c9-d1288e00c211",
+      "target": {
+        "end": {
+          "line": "KTU 1.78 6",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "skn",
+        "prefix": "š ṯġrh\nršp\nkbdm . tbqrn\n",
+        "start": {
+          "line": "KTU 1.78 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "skn",
+          "surface": "skn",
+          "tokenId": 206694
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "f4e96ce2e789b0c10852738811ed54fbb9cb6d41afaac7d3144d12dc0c318a93",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 1.78"
+}
