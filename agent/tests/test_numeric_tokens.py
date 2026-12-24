@@ -35,6 +35,9 @@ class NumericRowTest(unittest.TestCase):
     def test_canonical_row_passes(self):
         self.assertIsNone(numeric_row_error("16", "16", "", NUMERIC_POS, ""))
 
+    def test_row_of_an_annotation_says_that_there_is_no_lexeme(self):
+        self.assertIsNone(numeric_row_error("16", "16", "?", NUMERIC_POS, ""))
+
     def test_figures_with_a_lexical_or_unresolved_analysis_fail(self):
         for cells in (
             ("?", "?", "?", "?"),
