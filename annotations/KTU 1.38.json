@@ -1,0 +1,182 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The context is broken."
+                }
+              ],
+              "created": "2026-12-24T13:37:08+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "f4d2ac00-940c-466c-906d-88891c2c9a8c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:37:08+00:00"
+      },
+      "id": "4db6d821-6071-507f-9cdc-c0f8fb51f54d",
+      "target": {
+        "end": {
+          "line": "KTU 1.38 1",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "[     ]w[         ]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 1.38 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[    ]l špš[  ]"
+      },
+      "words": [
+        {
+          "signSpan": "[     ]w[         ]         ",
+          "surface": "w",
+          "tokenId": 204009
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The context is broken."
+                }
+              ],
+              "created": "2026-12-24T13:37:08+00:00"
+            }
+          ],
+          "gloss": "for, to",
+          "id": "55be32ef-3e2f-4d8a-8b8a-a58d00e70d03",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:37:08+00:00"
+      },
+      "id": "cfc0c3b2-a7d7-576f-97ed-dade6f3059ec",
+      "target": {
+        "end": {
+          "line": "KTU 1.38 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "[    ]l ",
+        "prefix": "[     ]w[         ]\n",
+        "start": {
+          "line": "KTU 1.38 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "špš[  ]"
+      },
+      "words": [
+        {
+          "signSpan": "[    ]l  ",
+          "surface": "l",
+          "tokenId": 204010
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "špš/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "It is not clear whether this is a letter to the king, “the Sun”, or a list of sacrifices for the goddess: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 75."
+                }
+              ],
+              "created": "2026-12-24T13:37:08+00:00"
+            }
+          ],
+          "gloss": "Sun (royal title)",
+          "id": "2459a701-699d-4e31-bf1a-0529088b2c3a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03972"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:37:08+00:00"
+      },
+      "id": "fc99a59f-70d5-5b35-821c-b38c22e7fec7",
+      "target": {
+        "end": {
+          "line": "KTU 1.38 2",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "špš[  ]",
+        "prefix": "  ]w[         ]\n[    ]l ",
+        "start": {
+          "line": "KTU 1.38 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "špš[  ]  ",
+          "surface": "špš",
+          "tokenId": 204011
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "11ab5c18098285aed5c7ba551ed01a980b043462212b0b37c30381950d6d66b3",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 1.38"
+}
