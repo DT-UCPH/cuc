@@ -1,0 +1,331 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A fragment of a poetic text: Bordreuil, Pardee and Roche-Hawley 2019, pp. 252–253. Broken: too few signs are left to recognise the word."
+                }
+              ],
+              "created": "2026-12-24T16:20:42+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "551c5866-0edc-4430-b686-b552aab26eb4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:42+00:00"
+      },
+      "id": "9e600cac-8314-5277-aa42-f0b98e755bab",
+      "target": {
+        "end": {
+          "line": "KTU 9.452 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "rtm[…]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 9.452 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nb bht[…]\nhkly[…]\nw hd[…"
+      },
+      "words": [
+        {
+          "signSpan": "rtm[…]",
+          "surface": "rtm",
+          "tokenId": 190039
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comments": [],
+          "gloss": "in",
+          "id": "04cd1ae9-a788-4972-a20a-0d16156ce3a8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:42+00:00"
+      },
+      "id": "8a6a4422-0574-5129-a139-0156bcf17d59",
+      "target": {
+        "end": {
+          "line": "KTU 9.452 2",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "b ",
+        "prefix": "rtm[…]\n",
+        "start": {
+          "line": "KTU 9.452 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "bht[…]\nhkly[…]\nw hd[…]"
+      },
+      "words": [
+        {
+          "signSpan": "b ",
+          "surface": "b",
+          "tokenId": 190040
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b&ht(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“In the houses”; in poetry the plural stands for a palace, in parallel with hkl: Bordreuil, Pardee and Roche-Hawley 2019, p. 253."
+                }
+              ],
+              "created": "2026-12-24T16:20:42+00:00"
+            }
+          ],
+          "gloss": "house",
+          "id": "2992f02f-e99c-4220-921f-1733978fa498",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01139"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. state? gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:42+00:00"
+      },
+      "id": "e2b6667d-6298-536c-a49f-9bdd3949924a",
+      "target": {
+        "end": {
+          "line": "KTU 9.452 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "bht[…]",
+        "prefix": "rtm[…]\nb ",
+        "start": {
+          "line": "KTU 9.452 2",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "\nhkly[…]\nw hd[…]"
+      },
+      "words": [
+        {
+          "signSpan": "bht[…]",
+          "surface": "bht",
+          "tokenId": 190041
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "hkl/+y",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“My palace”: Bordreuil, Pardee and Roche-Hawley 2019, p. 253."
+                }
+              ],
+              "created": "2026-12-24T16:20:42+00:00"
+            }
+          ],
+          "gloss": "my palace",
+          "id": "d33885ab-8094-4ad7-838c-165c966948f6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01449"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg./pl. cstr. case? + 1 c. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:42+00:00"
+      },
+      "id": "97f81214-d609-53ce-a55f-1cf611bd40ab",
+      "target": {
+        "end": {
+          "line": "KTU 9.452 3",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "hkly[…]",
+        "prefix": "rtm[…]\nb bht[…]\n",
+        "start": {
+          "line": "KTU 9.452 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nw hd[…]"
+      },
+      "words": [
+        {
+          "signSpan": "hkly[…]",
+          "surface": "hkly",
+          "tokenId": 190042
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "e440fcc2-4b1f-46d3-9889-917c28913194",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:42+00:00"
+      },
+      "id": "6e638766-6947-5915-a962-0202e7058bb2",
+      "target": {
+        "end": {
+          "line": "KTU 9.452 4",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "w ",
+        "prefix": "rtm[…]\nb bht[…]\nhkly[…]\n",
+        "start": {
+          "line": "KTU 9.452 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "hd[…]"
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 190043
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name of the god Haddu, or the unexplained word that begins KTU 9.453: Bordreuil, Pardee and Roche-Hawley 2019, p. 253."
+                }
+              ],
+              "created": "2026-12-24T16:20:42+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "bc1e4173-0aa6-4e60-b797-5983107f6584",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:42+00:00"
+      },
+      "id": "ac41d372-6cfe-59c3-a750-b0757947449b",
+      "target": {
+        "end": {
+          "line": "KTU 9.452 4",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "hd[…]",
+        "prefix": "m[…]\nb bht[…]\nhkly[…]\nw ",
+        "start": {
+          "line": "KTU 9.452 4",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "hd[…]",
+          "surface": "hd",
+          "tokenId": 190044
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "d38b6b259e813692f6fbf9c241de736063bf88b626e0846611823ad9556c5cdc",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 9.452"
+}
