@@ -1,0 +1,523 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "ršp/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2000, p. 842"
+                }
+              ],
+              "created": "2026-12-24T07:31:41+00:00"
+            }
+          ],
+          "gloss": "Rašap/Resheph",
+          "id": "bd04245a-1cac-4c44-ba98-65f874443f65",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03029"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:31:41+00:00"
+      },
+      "id": "191daab3-6b84-54d2-823c-86c1a0645bb6",
+      "target": {
+        "end": {
+          "line": "KTU 1.165 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "ršp . ",
+        "prefix": "  ]x[            ]\n[x]x ",
+        "start": {
+          "line": "KTU 1.165 2",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "w l ll[     ]\nw ršp . gn"
+      },
+      "words": [
+        {
+          "signSpan": "ršp . ",
+          "surface": "ršp",
+          "tokenId": 213066
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "fa74d432-9299-4b78-acc7-78050b93a799",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:31:41+00:00"
+      },
+      "id": "7af4a87c-0980-5bcb-a658-7c09c2abb77e",
+      "target": {
+        "end": {
+          "line": "KTU 1.165 2",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "w ",
+        "prefix": "           ]\n[x]x ršp . ",
+        "start": {
+          "line": "KTU 1.165 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "l ll[     ]\nw ršp . gn ."
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 213067
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“And at night”, or “and the night”: Pardee 2000, p. 842. The part of the rite that takes place at night begins here."
+                }
+              ],
+              "created": "2026-12-24T07:31:41+00:00"
+            }
+          ],
+          "gloss": "to, at",
+          "id": "16e51ff5-af29-4db8-925b-48303aabf8ed",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:31:41+00:00"
+      },
+      "id": "570fd9cc-2128-589b-ad3e-14abeed149c1",
+      "target": {
+        "end": {
+          "line": "KTU 1.165 2",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "l ",
+        "prefix": "         ]\n[x]x ršp . w ",
+        "start": {
+          "line": "KTU 1.165 2",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "ll[     ]\nw ršp . gn . y"
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 213068
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ll(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The night”: Pardee 2000, p. 842. The end of the word is broken."
+                }
+              ],
+              "created": "2026-12-24T07:31:41+00:00"
+            }
+          ],
+          "gloss": "night",
+          "id": "667b0ce1-f02e-46cd-8d7d-46f90eb17b18",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02015"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. state? gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:31:41+00:00"
+      },
+      "id": "2d695827-0c34-5d7c-a358-4b0a26e7bb69",
+      "target": {
+        "end": {
+          "line": "KTU 1.165 2",
+          "occurrence": 1,
+          "offset": 24
+        },
+        "exact": "ll[     ]",
+        "prefix": "       ]\n[x]x ršp . w l ",
+        "start": {
+          "line": "KTU 1.165 2",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "suffix": "\nw ršp . gn . yṣan[   ]"
+      },
+      "words": [
+        {
+          "signSpan": "ll[     ]     ",
+          "surface": "ll",
+          "tokenId": 213069
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "2aff8713-9440-48b5-b450-04193b195b6d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:31:41+00:00"
+      },
+      "id": "89a3ee54-b9f3-5a4c-9ffe-7b3778d496ce",
+      "target": {
+        "end": {
+          "line": "KTU 1.165 3",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "w ",
+        "prefix": "x]x ršp . w l ll[     ]\n",
+        "start": {
+          "line": "KTU 1.165 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ršp . gn . yṣan[   ]"
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 213070
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ršp/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Rašap Guni, probably a local form of the god and the subject of the verb: Pardee 2000, p. 843."
+                }
+              ],
+              "created": "2026-12-24T07:31:41+00:00"
+            }
+          ],
+          "gloss": "Rašap/Resheph",
+          "id": "32012828-f364-4a3f-9fb4-f8d68621fe3e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03029"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:31:41+00:00"
+      },
+      "id": "713585c8-be87-56b3-a65d-592aed48e3e0",
+      "target": {
+        "end": {
+          "line": "KTU 1.165 3",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ršp . ",
+        "prefix": "x ršp . w l ll[     ]\nw ",
+        "start": {
+          "line": "KTU 1.165 3",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "gn . yṣan[   ]"
+      },
+      "words": [
+        {
+          "signSpan": "ršp . ",
+          "surface": "ršp",
+          "tokenId": 213071
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "gn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Garden”, as a part of the title of the god: DULAT."
+                }
+              ],
+              "created": "2026-12-24T07:31:41+00:00"
+            }
+          ],
+          "gloss": "garden",
+          "id": "8cff14a6-9dae-4284-ab6e-f9cdfd4fca91",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01377"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "gn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Left as a name, “Rašap Guni”, that is Rašap of a place Gn: Pardee 2000, p. 842."
+                }
+              ],
+              "created": "2026-12-24T07:31:41+00:00"
+            }
+          ],
+          "gloss": "Gn",
+          "id": "10b08087-97cc-41c7-9c95-4e544c70b703",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN gender? sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:31:41+00:00"
+      },
+      "id": "36750336-a2ee-5802-b0b7-2ba066573809",
+      "target": {
+        "end": {
+          "line": "KTU 1.165 3",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "gn . ",
+        "prefix": ". w l ll[     ]\nw ršp . ",
+        "start": {
+          "line": "KTU 1.165 3",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "yṣan[   ]"
+      },
+      "words": [
+        {
+          "signSpan": "gn . ",
+          "surface": "gn",
+          "tokenId": 213072
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!(yṣ(ʔ[&a~n",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Rašap Guni will go out”: Pardee 2000, p. 842; p. 843 explains the last letter as the energic ending. The god probably leaves the palace at night. Tropper also has an energic form here: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "500"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 500"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:31:41+00:00"
+            }
+          ],
+          "gloss": "to go out",
+          "id": "1a808354-27f2-458c-b804-304a86ee290a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00355"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. prefix? 3 m. sg. + energic -n",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y=!(yṣ(ʔ[&an",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The two go out”, a dual: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "621"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 621"
+                },
+                {
+                  "kind": "text",
+                  "text": ", with a question mark; other scholars, cited in Pardee 2000, p. 843."
+                }
+              ],
+              "created": "2026-12-24T07:31:41+00:00"
+            }
+          ],
+          "gloss": "to go out",
+          "id": "c5fe9493-24e9-44f9-a394-5af66a0c2545",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00355"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. du.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:31:41+00:00"
+      },
+      "id": "73729330-ed8d-5da2-ae2d-6ce72619d416",
+      "target": {
+        "end": {
+          "line": "KTU 1.165 3",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "exact": "yṣan[   ]",
+        "prefix": " ll[     ]\nw ršp . gn . ",
+        "start": {
+          "line": "KTU 1.165 3",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "yṣan[   ]   ",
+          "surface": "yṣan",
+          "tokenId": 213073
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "cea54b8eb0218cd15e9cfdc11a5f6351d8747ef4c2c59d67a6adcf3112a93b51",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 1.165"
+}
