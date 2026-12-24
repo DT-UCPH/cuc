@@ -12,6 +12,29 @@
                   "text": "Smith-Pitard: three infinitives."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Verbal noun used as a command, “hurry!”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "492"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 492"
+                },
+                {
+                  "kind": "text",
+                  "text": ", who also allows an imperative with a suffix."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
             }
           ],
           "gloss": "to hurry, make haste",
@@ -23,7 +46,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. cstr. + 2 f. sg. suff.",
+          "pos": "vb G inf. cstr. case? + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
@@ -98,7 +121,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. cstr. + 2 f. sg. suff.",
+          "pos": "vb G inf. cstr. case? + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
@@ -174,7 +197,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. cstr. + 2 f. sg. suff.",
+          "pos": "vb G inf. cstr. case? + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
@@ -236,7 +259,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -323,6 +347,45 @@
     {
       "alternatives": [
         {
+          "analysis": "!t!lsm[~n",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Jussive with energic -n, “let your feet run to me”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "732"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 732"
+                },
+                {
+                  "kind": "text",
+                  "text": "; EUPT."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
+          "gloss": "to run",
+          "id": "7b435b0c-e8d2-4af4-963d-b2403cf08ff4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00146"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. juss. 3 f. du. + energic -n",
+          "writingSystem": "alphabetic"
+        },
+        {
           "analysis": "!t!lsm[n",
           "comments": [
             {
@@ -381,7 +444,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -417,7 +481,31 @@
       "alternatives": [
         {
           "analysis": "!t!w]t]ḥ(y[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Wish: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "732"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 732"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
           "gloss": "to hasten",
           "id": "26aeeef5-2bb2-5487-a54f-5048c12a2514",
           "language": "ugaritic",
@@ -427,7 +515,46 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Gt prefc. 3 m. du.",
+          "pos": "vb Gt prefc. juss. 3 m. du.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!(y&wtḥ[:d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "D stem of a root w-t-ḥ: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "548"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 548"
+                },
+                {
+                  "kind": "text",
+                  "text": "; EUPT."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
+          "gloss": "to hasten",
+          "id": "ede468c6-13fe-406f-9ddd-bd273827df94",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05339"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D prefc. juss. 3 m. du.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -699,7 +826,47 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. cstr. nom. + 2 f. sg. suff.",
+          "pos": "n. m. sg. cstr. nom. + 2 f. sg. suff.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "lḥm/+k=",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Your food and drink”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "196"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 196"
+                },
+                {
+                  "kind": "text",
+                  "text": "; so also the EUPT translation."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
+          "gloss": "bread, food",
+          "id": "190d85d5-107a-42a2-993f-7a55ec56747f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02052"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. case? + 2 f. sg. suff.",
+          "reading": "[l]ḥmk",
           "writingSystem": "alphabetic"
         }
       ],
@@ -792,7 +959,46 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G impv.",
+          "pos": "vb G impv. gender? sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!!št(y[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Drink!”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "200"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 200"
+                },
+                {
+                  "kind": "text",
+                  "text": "; so also the EUPT translation."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
+          "gloss": "to drink",
+          "id": "48fd500d-cd77-4f47-83a3-994ecdf3311b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00418"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G impv. gender? sg.",
           "writingSystem": "alphabetic"
         },
         {
@@ -891,7 +1097,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. abs. gen.",
+          "pos": "n. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1035,7 +1241,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. abs.",
+          "pos": "n. m. pl. abs. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1109,7 +1315,18 @@
       "alternatives": [
         {
           "analysis": "!y!(nš(ʔ[&u",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The written -u shows the long form."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
           "gloss": "to raise",
           "id": "56dfcd0e-bc4d-52cf-961d-04b1201d1ce4",
           "language": "ugaritic",
@@ -1120,7 +1337,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1375,7 +1592,7 @@
             }
           ],
           "parallels": [],
-          "pos": "adj. m. sg. abs.",
+          "pos": "adj. m. sg. abs. case?",
           "writingSystem": "alphabetic"
         },
         {
@@ -1454,28 +1671,6 @@
                   "text": "DULAT cites ]tm ymtm here s.v. ym (I) (pl. ymt): 'days'."
                 }
               ]
-            },
-            {
-              "author": "Claude",
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "To check: The analysis has a feminine singular ending, but the part of speech says plural. How should the plural ymt “days” be written?"
-                }
-              ],
-              "created": "2026-12-22T13:00:00+00:00",
-              "internal": true
-            },
-            {
-              "author": "Codex",
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Checked. The plural ending of ymt is /t=, followed by enclitic -m. The noun retains its masculine gender (DULAT, ym I, pp. 950–951)."
-                }
-              ],
-              "created": "2026-12-22T12:34:29+00:00",
-              "internal": true
             }
           ],
           "gloss": "day",
@@ -1487,7 +1682,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. abs. + encl. -m",
+          "pos": "n. m. pl. abs. case? + encl. -m",
           "writingSystem": "alphabetic"
         },
         {
@@ -1500,6 +1695,16 @@
                   "text": "TCS: 'to die' (ymtm), cf. dying-formulae (1.18 IV:25)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Broken context. EUPT takes it as the long form."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
             }
           ],
           "gloss": "to die",
@@ -1512,7 +1717,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg. + encl. -m",
+          "pos": "vb G prefc. prefix? 3 m. sg. + encl. -m",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1897,7 +2102,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G act. ptcpl. m.",
+          "pos": "vb G act. ptcpl. m. sg. state? case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2147,7 +2352,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G act. ptcpl. m.",
+          "pos": "vb G act. ptcpl. m. sg. state? case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2229,6 +2434,16 @@
                   "text": "DULAT cites tʕtqn here s.v. /ʕ-t-q/ 'to pass'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“They passed”, perhaps of days: EUPT."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
             }
           ],
           "gloss": "to pass",
@@ -2240,7 +2455,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. long",
+          "pos": "vb G prefc. long 3 m. du./pl.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2293,7 +2508,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs.",
+          "pos": "n. m. sg. abs. case?",
           "writingSystem": "alphabetic"
         },
         {
@@ -2308,7 +2523,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs.",
+          "pos": "n. m. sg. abs. case?",
           "reading": "[n]šb",
           "writingSystem": "alphabetic"
         }
@@ -2344,6 +2559,58 @@
     {
       "alternatives": [
         {
+          "analysis": "i(d&lk",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The scribe wrote l for d: idk “then”, the beginning of the formula “then they set their faces towards”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "744"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 744"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "194"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 194"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
+          "gloss": "then",
+          "id": "950941bb-10d0-4f4d-b6dd-b949846c3224",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01532"
+            }
+          ],
+          "parallels": [],
+          "pos": "narr.",
+          "writingSystem": "alphabetic"
+        },
+        {
           "analysis": "il(I)/+k",
           "comments": [
             {
@@ -2364,7 +2631,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr. + 2 m. sg. suff.",
+          "pos": "n. m. sg. cstr. case? + 2 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2482,7 +2749,7 @@
             }
           ],
           "parallels": [],
-          "pos": "TN sg. abs. gen.",
+          "pos": "TN gender? sg. abs. gen.",
           "reading": "inbb",
           "writingSystem": "alphabetic"
         }
@@ -2572,7 +2839,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num.",
+          "pos": "num. card. m. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2612,6 +2879,29 @@
                   "text": "DULAT: b ảlp ḥẓr 'through a thousand quarters/mansions'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Over a thousand dwellings”, the noun counted after alp: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "406"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 406"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
             }
           ],
           "gloss": "quarter (measure of length)",
@@ -2623,7 +2913,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
+          "pos": "n. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2745,11 +3035,12 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-02813"
+              "id": "ULR-02813",
+              "sense": "ULR-02813-1"
             }
           ],
           "parallels": [],
-          "pos": "n. f. cstr. gen.",
+          "pos": "n. f. du. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2822,6 +3113,45 @@
     {
       "alternatives": [
         {
+          "analysis": "!y=!hbr[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Dual, of the two messengers: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "553"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 553"
+                },
+                {
+                  "kind": "text",
+                  "text": "; EUPT. The dual without -n is the short form."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
+          "gloss": "to bow",
+          "id": "125b7435-a95f-46b7-8306-95a1080ab1fc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00111"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. pret. 3 m. du.",
+          "writingSystem": "alphabetic"
+        },
+        {
           "analysis": "!y!hbr[",
           "comments": [],
           "gloss": "to bow",
@@ -2833,7 +3163,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2906,6 +3236,46 @@
     {
       "alternatives": [
         {
+          "analysis": "!y=!ql[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Dual, of the two messengers: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "553"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 553"
+                },
+                {
+                  "kind": "text",
+                  "text": "; EUPT. The dual without -n is the short form."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
+          "gloss": "to fall (down)",
+          "id": "dd8a4a6b-612b-4877-ac1d-5ae99b7ec7a9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00266",
+              "sense": "ULR-00266-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. pret. 3 m. du.",
+          "writingSystem": "alphabetic"
+        },
+        {
           "analysis": "!y!ql[",
           "comments": [],
           "gloss": "to fall (down)",
@@ -2913,11 +3283,12 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00266"
+              "id": "ULR-00266",
+              "sense": "ULR-00266-1"
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2948,6 +3319,58 @@
     {
       "alternatives": [
         {
+          "analysis": "!y=!]š]]t]ḥwy(II)[n",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Dual with the ending -n of the long form, of the two messengers: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "670"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 670"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "197"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 197"
+                },
+                {
+                  "kind": "text",
+                  "text": "; EUPT."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
+          "gloss": "to prostrate oneself",
+          "id": "7589d553-b585-475b-9e4b-3704ef4d5093",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00519"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Št prefc. long 3 m. du.",
+          "writingSystem": "alphabetic"
+        },
+        {
           "analysis": "!y!]š]]t]ḥwy(II)[~n",
           "comments": [
             {
@@ -2955,11 +3378,23 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "To check: EUPT takes the restored form as 3 m. du., “the two of them bow down”, with -n of the dual or the energic -n. Is it singular or dual?"
+                  "text": "Singular with energic -n: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "498"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 498"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
                 }
               ],
-              "created": "2026-12-22T15:00:00+00:00",
-              "internal": true
+              "created": "2026-12-23T01:05:05+00:00"
             }
           ],
           "gloss": "to prostrate oneself",
@@ -2971,7 +3406,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Št prefc. 3 m. sg. + energic -n",
+          "pos": "vb Št prefc. long 3 m. sg. + energic -n",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3044,6 +3479,46 @@
     {
       "alternatives": [
         {
+          "analysis": "!y=!kbd[n+h=:d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Dual, long form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "553"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 553"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
+          "gloss": "to honour",
+          "id": "a05f95fe-1911-45c8-8b3c-7c82981713bb",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00122"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D prefc. long 3 m. du. + 3 f. sg. suff.",
+          "reading": "y[kbdnh]",
+          "writingSystem": "alphabetic"
+        },
+        {
           "analysis": "!y!kbd[:d~n+h=",
           "comments": [
             {
@@ -3064,7 +3539,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 3 m. sg. + energic -n + 3 f. sg. suff.",
+          "pos": "vb D prefc. pret./long 3 m. sg. + energic -n + 3 f. sg. suff.",
           "reading": "y[kbdnh]",
           "writingSystem": "alphabetic"
         }
@@ -3101,8 +3576,73 @@
     {
       "alternatives": [
         {
+          "analysis": "!t!(nš(ʔ[&a",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Restored after KTU 1.5 II:16, “the two of them raised their voices”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "440"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 440"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
+          "gloss": "to raise",
+          "id": "154d9479-6b5d-4367-bd5d-ac5ac865053c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00225",
+              "sense": "ULR-00225-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. pret. 3 m. du.",
+          "reading": "[tša]",
+          "writingSystem": "alphabetic"
+        },
+        {
           "analysis": "!y!(nš(ʔ[&u",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The written -u shows the long form in the speech formula: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "695"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 695"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
           "gloss": "to raise",
           "id": "8c99edf2-fd94-575d-8bbd-7a44866afe86",
           "language": "ugaritic",
@@ -3113,7 +3653,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3143,6 +3683,46 @@
     },
     {
       "alternatives": [
+        {
+          "analysis": "g/+hm=",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Dual, the voice of the two messengers: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "440"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 440"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
+          "gloss": "(loud) voice",
+          "id": "97fdfc20-08c9-4c0e-903c-53fcdaab7f70",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01305"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. acc. + 3 c. du. suff.",
+          "reading": "[ghm]",
+          "writingSystem": "alphabetic"
+        },
         {
           "analysis": "g/+h",
           "comments": [],
@@ -3228,6 +3808,47 @@
     {
       "alternatives": [
         {
+          "analysis": "!t!ṣḥ[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Restored after KTU 1.5 II:17: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "440"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 440"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The dual without -n is the short form."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
+          "gloss": "to exclaim",
+          "id": "ddc72354-a54c-4389-82d6-32bb791dda23",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00560",
+              "sense": "ULR-00560-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. pret. 3 m. du.",
+          "reading": "[t]ṣḥ",
+          "writingSystem": "alphabetic"
+        },
+        {
           "analysis": "!y!ṣḥ[",
           "comments": [],
           "gloss": "to exclaim",
@@ -3240,7 +3861,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3405,7 +4026,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00618"
+              "id": "ULR-00618",
+              "sense": "ULR-00618-1"
             }
           ],
           "parallels": [],
@@ -3591,7 +4213,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00273"
+              "id": "ULR-00273",
+              "sense": "ULR-00273-1"
             }
           ],
           "parallels": [],
@@ -4088,7 +4711,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-01743"
+              "id": "ULR-01743",
+              "sense": "ULR-01743-2"
             }
           ],
           "parallels": [],
@@ -4257,7 +4881,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-01743"
+              "id": "ULR-01743",
+              "sense": "ULR-01743-2"
             }
           ],
           "parallels": [],
@@ -4343,6 +4968,29 @@
                   "text": "Smith-Pitard: three infinitives."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Verbal noun used as a command, “hurry!”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "492"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 492"
+                },
+                {
+                  "kind": "text",
+                  "text": ", who also allows an imperative with a suffix."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
             }
           ],
           "gloss": "to hurry, make haste",
@@ -4354,7 +5002,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. cstr. + 2 f. sg. suff.",
+          "pos": "vb G inf. cstr. case? + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
@@ -4429,7 +5077,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. cstr. + 2 f. sg. suff.",
+          "pos": "vb G inf. cstr. case? + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
@@ -4505,7 +5153,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. cstr. + 2 f. sg. suff.",
+          "pos": "vb G inf. cstr. case? + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
@@ -4567,7 +5215,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -4645,6 +5294,45 @@
     {
       "alternatives": [
         {
+          "analysis": "!t!lsm[~n",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Jussive with energic -n, “let your feet run to me”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "732"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 732"
+                },
+                {
+                  "kind": "text",
+                  "text": "; EUPT."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
+          "gloss": "to run",
+          "id": "b8de7e1e-42dd-44b1-adee-96abba62834f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00146"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. juss. 3 f. du. + energic -n",
+          "writingSystem": "alphabetic"
+        },
+        {
           "analysis": "!t!lsm[n",
           "comments": [],
           "gloss": "to run",
@@ -4694,7 +5382,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -4730,7 +5419,31 @@
       "alternatives": [
         {
           "analysis": "!t!w]t]ḥ(y[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Wish: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "732"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 732"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
           "gloss": "to hasten",
           "id": "91b562fa-2a1d-5f8d-80a1-eb80e69718ca",
           "language": "ugaritic",
@@ -4740,7 +5453,46 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Gt prefc. 3 m. du.",
+          "pos": "vb Gt prefc. juss. 3 m. du.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!(y&wtḥ[:d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "D stem of a root w-t-ḥ: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "548"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 548"
+                },
+                {
+                  "kind": "text",
+                  "text": "; EUPT."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
+          "gloss": "to hasten",
+          "id": "7cd29c1a-5a76-40bd-a01c-c3b02af79a2d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05339"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D prefc. juss. 3 m. du.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -5008,7 +5760,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G",
+          "pos": "vb G form?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -5092,7 +5844,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr. + 2 m. sg. suff.",
+          "pos": "n. m. sg. cstr. case? + 2 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -5267,7 +6019,7 @@
             }
           ],
           "parallels": [],
-          "pos": "TN sg. abs. nom.",
+          "pos": "TN gender? sg. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -5458,7 +6210,7 @@
             }
           ],
           "parallels": [],
-          "pos": "TN sg. abs. nom.",
+          "pos": "TN gender? sg. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -5635,7 +6387,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num. cstr. gen.",
+          "pos": "num. card. m. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -5743,7 +6495,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num. sg. cstr. gen.",
+          "pos": "num. card. f. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -6122,6 +6874,16 @@
                 }
               ],
               "created": "2026-12-21T20:00:08.410429+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative of the delivery: Piquer Otero 2003, p. 121."
+                }
+              ],
+              "created": "2026-12-24T01:11:11+00:00"
             }
           ],
           "gloss": "to bow",
@@ -6275,7 +7037,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00266"
+              "id": "ULR-00266",
+              "sense": "ULR-00266-1"
             }
           ],
           "parallels": [],
@@ -6358,6 +7121,16 @@
                 }
               ],
               "created": "2026-12-21T20:00:11.420827+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative of the delivery: Piquer Otero 2003, p. 121."
+                }
+              ],
+              "created": "2026-12-24T01:11:11+00:00"
             }
           ],
           "gloss": "to fall (down)",
@@ -6365,7 +7138,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00266"
+              "id": "ULR-00266",
+              "sense": "ULR-00266-1"
             }
           ],
           "parallels": [],
@@ -6375,7 +7149,7 @@
       ],
       "attribution": {
         "reviewer": "Claude",
-        "updated": "2026-12-21T20:00:11.420827+00:00"
+        "updated": "2026-12-24T16:57:35+00:00"
       },
       "id": "069e86a6-b426-5570-a2d0-80e9297d6fd0",
       "target": {
@@ -6452,7 +7226,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Št prefc. 2 m. du.",
+          "pos": "vb Št prefc. juss. 2 m. du.",
           "writingSystem": "alphabetic"
         },
         {
@@ -6531,6 +7305,16 @@
                 }
               ],
               "created": "2026-12-21T20:00:13.980805+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The dual without -n is the short form, here for the past."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
             }
           ],
           "gloss": "to prostrate oneself",
@@ -6542,7 +7326,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Št prefc. 3 m. du.",
+          "pos": "vb Št prefc. pret. 3 m. du.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -6746,6 +7530,16 @@
                 }
               ],
               "created": "2026-12-21T20:00:16.612378+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative of the delivery: Piquer Otero 2003, p. 121."
+                }
+              ],
+              "created": "2026-12-24T01:11:11+00:00"
             }
           ],
           "gloss": "to honour",
@@ -7030,6 +7824,16 @@
                 }
               ],
               "created": "2026-12-21T20:00:19.276293+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative of the delivery: Piquer Otero 2003, p. 121."
+                }
+              ],
+              "created": "2026-12-24T01:11:11+00:00"
             }
           ],
           "gloss": "to say",
@@ -7296,6 +8100,16 @@
                   "text": "EUPT: G-SK 3 m. du."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Narrative of the delivery: Piquer Otero 2003, p. 121."
+                }
+              ],
+              "created": "2026-12-24T01:11:11+00:00"
             }
           ],
           "gloss": "to repeat",
@@ -7442,7 +8256,7 @@
             }
           ],
           "parallels": [],
-          "pos": "rel. pn.",
+          "pos": "rel. pn. m. sg. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -7769,7 +8583,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00618"
+              "id": "ULR-00618",
+              "sense": "ULR-00618-1"
             }
           ],
           "parallels": [],
@@ -7779,7 +8594,7 @@
       ],
       "attribution": {
         "reviewer": "Claude",
-        "updated": "2026-12-21T20:00:30.267312+00:00"
+        "updated": "2026-12-24T16:57:35+00:00"
       },
       "id": "d2d3b95c-7abe-51e1-a5cf-30112374f591",
       "target": {
@@ -8332,7 +9147,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr.",
+          "pos": "n. m. sg. cstr. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -8466,6 +9281,32 @@
           ],
           "parallels": [],
           "pos": "vb G suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "št[/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“(You) who sets costly stones in the construction”, an address to Kotharu: de Moor 1987, p. 22."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "to put, set",
+          "id": "339578c6-09ab-46e0-b91b-6bb822f72a24",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00419"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G act. ptcpl. m. sg. abs. case? voc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -8658,6 +9499,16 @@
                 }
               ],
               "created": "2026-12-21T20:00:48.863818+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An infinitive after l- that gives the purpose: Piquer Otero 2003, p. 124."
+                }
+              ],
+              "created": "2026-12-24T01:11:11+00:00"
             }
           ],
           "gloss": "to pour, cast (metal)",
@@ -8670,7 +9521,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf.",
+          "pos": "vb G inf. state? gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -8822,7 +9673,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00458"
+              "id": "ULR-00458",
+              "sense": "ULR-00458-2"
             }
           ],
           "parallels": [],
@@ -8848,17 +9700,45 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00458"
+              "id": "ULR-00458",
+              "sense": "ULR-00458-2"
             }
           ],
           "parallels": [],
           "pos": "vb G suffc. 3 m. sg.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ˤdb[/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Who founds dwellings on the rock”: de Moor 1987, p. 22."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "to put, lay",
+          "id": "be65f89e-b46c-49bc-8785-468200781d8f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00458",
+              "sense": "ULR-00458-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G act. ptcpl. m. sg. abs. case? voc.",
+          "writingSystem": "alphabetic"
         }
       ],
       "attribution": {
         "reviewer": "Claude",
-        "updated": "2026-12-21T20:00:51.874675+00:00"
+        "updated": "2026-12-24T16:57:35+00:00"
       },
       "id": "67bf54de-1b7c-51e1-a9ff-1ac76c2e675f",
       "target": {
@@ -9221,6 +10101,29 @@
                 }
               ],
               "created": "2026-12-21T20:01:02.009171+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Verbal noun used as a command, “hurry!”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "492"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 492"
+                },
+                {
+                  "kind": "text",
+                  "text": ", who also allows an imperative with a suffix."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
             }
           ],
           "gloss": "to hurry, make haste",
@@ -9232,7 +10135,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. cstr. + 2 m. sg. suff.",
+          "pos": "vb G inf. cstr. case? + 2 m. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
@@ -9393,7 +10296,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. cstr. + 2 m. sg. suff.",
+          "pos": "vb G inf. cstr. case? + 2 m. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
@@ -9501,7 +10404,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. cstr. + 2 m. sg. suff.",
+          "pos": "vb G inf. cstr. case? + 2 m. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
@@ -9567,7 +10470,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -9645,6 +10549,45 @@
     {
       "alternatives": [
         {
+          "analysis": "!t!lsm[~n",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Jussive with energic -n, “let your feet run to me”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "732"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 732"
+                },
+                {
+                  "kind": "text",
+                  "text": "; EUPT."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
+          "gloss": "to run",
+          "id": "a3a68f5d-847e-410c-a9c6-4dbc43ad56b2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00146"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. juss. 3 f. du. + energic -n",
+          "writingSystem": "alphabetic"
+        },
+        {
           "analysis": "!t!lsm[n",
           "comments": [],
           "gloss": "to run",
@@ -9694,7 +10637,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -9754,6 +10698,29 @@
                 }
               ],
               "created": "2026-12-21T20:01:10.535065+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Wish: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "732"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 732"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
             }
           ],
           "gloss": "to hasten",
@@ -9765,7 +10732,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Gt prefc. 3 m. du.",
+          "pos": "vb Gt prefc. juss. 3 m. du.",
           "writingSystem": "alphabetic"
         },
         {
@@ -9830,7 +10797,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 3 m. du.",
+          "pos": "vb D prefc. juss. 3 m. du.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -10174,7 +11141,33 @@
             }
           ],
           "parallels": [],
-          "pos": "TN sg. abs. gen.",
+          "pos": "TN gender? sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ks(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The Mountain of the Cup”, perhaps the cup of destiny that Ilu takes when he blesses: de Moor 1987, pp. 20 and 22."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "cup",
+          "id": "3bad2ab3-f977-4883-ab3b-e983e272b271",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01898"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -10469,7 +11462,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg. + 2 m. sg. suff.",
+          "pos": "vb G prefc. long/vol. 1 c. sg. + 2 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -10624,6 +11617,29 @@
                 }
               ],
               "created": "2026-12-21T20:01:24.721621+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letter y is written, so this is not the short form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "663"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 663"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
             }
           ],
           "gloss": "to repeat",
@@ -10635,7 +11651,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg. + 2 m. sg. suff.",
+          "pos": "vb G prefc. long/vol. 1 c. sg. + 2 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -11062,7 +12078,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -11270,7 +12287,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -11280,7 +12298,7 @@
       ],
       "attribution": {
         "reviewer": "Claude",
-        "updated": "2026-12-21T20:01:36.429689+00:00"
+        "updated": "2026-12-24T20:06:05+00:00"
       },
       "id": "88422a0f-8801-5f49-9fc2-fea512e60caf",
       "target": {
@@ -11459,7 +12477,31 @@
       "alternatives": [
         {
           "analysis": "!t!(ydˤ(I)[:w",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Plural without -n, the short form, although it is translated as a present: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "701"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 701"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
           "gloss": "to know",
           "id": "c0b92dbd-5fdb-5b35-a9bc-962dcfb8b7bf",
           "language": "ugaritic",
@@ -11469,7 +12511,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. pl.",
+          "pos": "vb G prefc. pret. 3 m. pl.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -11639,6 +12681,46 @@
     {
       "alternatives": [
         {
+          "analysis": "!t!bn[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "3 f. sg., with hmlt arṣ as subject: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "445"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 445"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
+          "gloss": "to understand",
+          "id": "00b6d048-492d-4b6b-b50a-f51ffd37455d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00055",
+              "sense": "ULR-00055-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. pret./long 3 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
           "analysis": "!t!bn[:w",
           "comments": [
             {
@@ -11648,6 +12730,29 @@
                   "text": "w l tbn 'and (which the multitudes) do not understand' (// 1.3 III:27); /b-n/, not /b-n-y/ 'build'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Plural without -n, the short form, although it is translated as a present: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "701"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 701"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
             }
           ],
           "gloss": "to understand",
@@ -11660,7 +12765,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. pl.",
+          "pos": "vb G prefc. pret. 3 m. pl.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -11935,7 +13040,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00917"
+              "id": "ULR-00917",
+              "sense": "ULR-00917-1"
             }
           ],
           "parallels": [],
@@ -11945,7 +13051,7 @@
       ],
       "attribution": {
         "reviewer": "Claude",
-        "updated": "2026-12-21T20:01:45.223353+00:00"
+        "updated": "2026-12-24T16:57:35+00:00"
       },
       "id": "ffb7b00a-8e23-50d1-a848-aa521a282c22",
       "target": {
@@ -12068,7 +13174,31 @@
       "alternatives": [
         {
           "analysis": "!(ʔ&i!bġy[+h",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Both are possible, “I will” or “let me reveal it”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "725"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 725"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
           "gloss": "to reveal",
           "id": "bcb4f54d-f9f9-5520-825c-65a466f76567",
           "language": "ugaritic",
@@ -12078,7 +13208,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg. + 3 m. sg. suff.",
+          "pos": "vb G prefc. long/vol. 1 c. sg. + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -12198,7 +13328,31 @@
       "alternatives": [
         {
           "analysis": "!y!ˤn(y(I)[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Preterite: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "661"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 661"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
           "gloss": "to answer",
           "id": "4788cc57-0f74-5477-b7f1-8b55ba709788",
           "language": "ugaritic",
@@ -12208,7 +13362,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret. 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -12403,7 +13557,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00115"
+              "id": "ULR-00115",
+              "sense": "ULR-00115-1"
             }
           ],
           "parallels": [],
@@ -12413,7 +13568,7 @@
       ],
       "attribution": {
         "reviewer": "Claude",
-        "updated": "2026-12-21T20:01:51.575241+00:00"
+        "updated": "2026-12-24T20:06:05+00:00"
       },
       "id": "15ccfa53-1ce4-5992-85dc-5d5971cdc5d2",
       "target": {
@@ -12449,7 +13604,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00115"
+              "id": "ULR-00115",
+              "sense": "ULR-00115-1"
             }
           ],
           "parallels": [],
@@ -12459,7 +13615,7 @@
       ],
       "attribution": {
         "reviewer": "Claude",
-        "updated": "2026-12-21T20:01:54.673526+00:00"
+        "updated": "2026-12-24T20:06:05+00:00"
       },
       "id": "cc200ee5-9426-52d9-83dc-8c1166661ae1",
       "target": {
@@ -12749,6 +13905,16 @@
                 }
               ],
               "created": "2026-12-21T20:03:36.318678+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“You should depart”: de Moor 1987, p. 23."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
             }
           ],
           "gloss": "to go slowly, delay",
@@ -12888,6 +14054,16 @@
                   "text": "w an šnt 'but I am off/depart' (// 1.3 IV:33); not šnt 'year'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“And I too will leave Kaphtor”: de Moor 1987, p. 23."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
             }
           ],
           "gloss": "to leave, depart",
@@ -12988,7 +14164,7 @@
             }
           ],
           "parallels": [],
-          "pos": "TN sg. abs. gen.",
+          "pos": "TN gender? sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -13410,7 +14586,7 @@
             }
           ],
           "parallels": [],
-          "pos": "TN sg. abs. acc.",
+          "pos": "TN gender? sg. abs. acc.",
           "writingSystem": "alphabetic"
         },
         {
@@ -13462,7 +14638,7 @@
             }
           ],
           "parallels": [],
-          "pos": "TN sg. abs. nom.",
+          "pos": "TN gender? sg. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -13824,7 +15000,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num. cstr. acc.",
+          "pos": "num. card. m. du. cstr. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -13908,7 +15084,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-03373"
+              "id": "ULR-03373",
+              "sense": "ULR-03373-1"
             }
           ],
           "parallels": [],
@@ -14071,7 +15248,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num. cstr. acc.",
+          "pos": "num. card. m. sg. cstr. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -14328,6 +15505,29 @@
                   "text": "Kothar sets out (// III:23 ygly/ybu 3 m. sg.)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Preterite in the formula of departure: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "712"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 712"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
             }
           ],
           "gloss": "to give",
@@ -14335,11 +15535,12 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00349"
+              "id": "ULR-00349",
+              "sense": "ULR-00349-1"
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret. 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -14420,7 +15621,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -14550,7 +15752,7 @@
             }
           ],
           "parallels": [],
-          "pos": "rel. pn.",
+          "pos": "rel. pn. m. sg. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -14807,7 +16009,7 @@
             }
           ],
           "parallels": [],
-          "pos": "TN sg. abs. gen.",
+          "pos": "TN gender? sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -14895,7 +16097,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -15137,7 +16339,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -15287,7 +16489,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00618"
+              "id": "ULR-00618",
+              "sense": "ULR-00618-1"
             }
           ],
           "parallels": [],
@@ -15333,7 +16536,7 @@
             }
           ],
           "parallels": [],
-          "pos": "DN sg. abs. gen.",
+          "pos": "DN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         },
         {
@@ -15571,7 +16774,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -15651,11 +16854,12 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00266"
+              "id": "ULR-00266",
+              "sense": "ULR-00266-1"
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -15687,7 +16891,31 @@
       "alternatives": [
         {
           "analysis": "!y!]š]]t]ḥwy(II)[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Long form, as the letter y shows: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "670"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 670"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
+            }
+          ],
           "gloss": "to prostrate oneself",
           "id": "9db77a37-e28a-5c54-8e56-40044dfd71bf",
           "language": "ugaritic",
@@ -15697,7 +16925,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Št prefc. 3 m. sg.",
+          "pos": "vb Št prefc. long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -15781,7 +17009,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 3 m. sg. + energic -n + 3 m. sg. suff.",
+          "pos": "vb D prefc. pret./long 3 m. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -16041,7 +17269,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00618"
+              "id": "ULR-00618",
+              "sense": "ULR-00618-1"
             }
           ],
           "parallels": [],
@@ -16056,7 +17285,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00618"
+              "id": "ULR-00618",
+              "sense": "ULR-00618-1"
             }
           ],
           "parallels": [],
@@ -16066,7 +17296,7 @@
       ],
       "attribution": {
         "reviewer": "Claude",
-        "updated": "2026-12-21T20:04:31.390264+00:00"
+        "updated": "2026-12-24T16:57:35+00:00"
       },
       "id": "5bebb445-93d3-50bd-be97-74f62a8f84de",
       "target": {
@@ -16157,7 +17387,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. abs.",
+          "pos": "vb G inf. abs. case?",
           "writingSystem": "alphabetic"
         },
         {
@@ -16316,6 +17546,29 @@
                 }
               ],
               "created": "2026-12-21T20:04:37.359181+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Without -y this is the short form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "659"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 659"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
             }
           ],
           "gloss": "to build",
@@ -16328,7 +17581,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 m. sg. + energic -n",
+          "pos": "vb G prefc. juss. 2 m. sg. + energic -n",
           "writingSystem": "alphabetic"
         }
       ],
@@ -16374,7 +17627,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. abs.",
+          "pos": "vb G inf. abs. case?",
           "writingSystem": "alphabetic"
         },
         {
@@ -16433,7 +17686,7 @@
     {
       "alternatives": [
         {
-          "analysis": "!t=!rmm[:l~n",
+          "analysis": "!t=!rmm[~n:l",
           "comments": [
             {
               "content": [
@@ -16442,6 +17695,42 @@
                   "text": "trmmn with energic -n."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Jussive: EUPT; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "498"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 498"
+                },
+                {
+                  "kind": "text",
+                  "text": ". Long form: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "540"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 540"
+                },
+                {
+                  "kind": "text",
+                  "text": ", on the same words in KTU 1.4 V:54."
+                }
+              ],
+              "created": "2026-12-23T01:05:05+00:00"
             }
           ],
           "gloss": "to erect",
@@ -16453,7 +17742,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb L prefc. 2 m. sg. + energic -n",
+          "pos": "vb L prefc. juss./long 2 m. sg. + energic -n",
           "writingSystem": "alphabetic"
         }
       ],
@@ -16779,7 +18068,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr.",
+          "pos": "n. m. sg. cstr. case?",
           "writingSystem": "alphabetic"
         },
         {
@@ -17009,7 +18298,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04693"
+              "id": "ULR-04693",
+              "sense": "ULR-04693-1"
             }
           ],
           "parallels": [],
@@ -17064,7 +18354,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. + encl. -m",
+          "pos": "n. m. sg. abs. acc. + encl. -m",
           "writingSystem": "alphabetic"
         }
       ],
@@ -17121,7 +18411,18 @@
         },
         {
           "analysis": "!!ṣḥ[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Cry aloud to those nearby”: de Moor 1987, p. 24."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
           "gloss": "to exclaim",
           "id": "72125715-1bc2-5d87-8b99-5a889c65a38c",
           "language": "ugaritic",
@@ -17133,6 +18434,33 @@
           ],
           "parallels": [],
           "pos": "vb G impv. m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ṣḥ[:w",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“They cried”; the spelling does not show the number, and Piquer Otero 2003, p. 97, prefers the plural."
+                }
+              ],
+              "created": "2026-12-24T01:11:11+00:00"
+            }
+          ],
+          "gloss": "to exclaim",
+          "id": "06dda6b7-b2be-4cbf-97ab-95461aeeefa2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00560",
+              "sense": "ULR-00560-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. pl.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -17417,7 +18745,18 @@
         },
         {
           "analysis": "!!ṣḥ[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“To … cry aloud!”: de Moor 1987, p. 24."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
           "gloss": "to exclaim, shout",
           "id": "694115fd-f863-5103-8e94-d9943fb1c7ce",
           "language": "ugaritic",
@@ -17429,6 +18768,33 @@
           ],
           "parallels": [],
           "pos": "vb G impv. m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ṣḥ[:w",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“They cried”, as in IV:2: Piquer Otero 2003, p. 97."
+                }
+              ],
+              "created": "2026-12-24T01:11:11+00:00"
+            }
+          ],
+          "gloss": "to exclaim, shout",
+          "id": "3dfcdad1-6740-462e-9246-9ac3525f4f0b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00560",
+              "sense": "ULR-00560-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. pl.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -17627,7 +18993,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-02286"
+              "id": "ULR-02286",
+              "sense": "ULR-02286-1"
             }
           ],
           "parallels": [],
@@ -17713,6 +19080,16 @@
                   "text": "bṯt ʕllmn 'the shame of the Eternal' (DULAT cites bṯt (I) + ʕllmy/n here); sentence role unclear."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The shameful conduct”: de Moor 1987, p. 24."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
             }
           ],
           "gloss": "shame",
@@ -17724,7 +19101,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. sg. cstr.",
+          "pos": "n. f. sg. cstr. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -17763,6 +19140,32 @@
           "lexemes": [
             {
               "id": "ULR-kew0ky"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ˤllmn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The usurper”, literally “child of whom?”, a mocking name for Baʿlu: de Moor 1987, p. 24."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "usurper",
+          "id": "bbb50286-bac8-4a0d-b95f-376bf9885296",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
             }
           ],
           "parallels": [],
@@ -17967,7 +19370,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr.",
+          "pos": "n. m. sg. cstr. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -18093,7 +19496,7 @@
             }
           ],
           "parallels": [],
-          "pos": "rel. pn.",
+          "pos": "rel. pn. m. sg./pl. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -18166,6 +19569,79 @@
     {
       "alternatives": [
         {
+          "analysis": "!y!(hlk[~n",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Singular with energic -n: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "500"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 500"
+                },
+                {
+                  "kind": "text",
+                  "text": "; EUPT, as the long form. “Who surely travels quickly”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "132"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 132"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Energic -n, because the verb has no object to which a suffix could refer: Piquer Otero 2003, p. 102."
+                }
+              ],
+              "created": "2026-12-24T01:11:11+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“So that he cannot walk around in a hurry”: de Moor 1987, p. 25."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "to go, go away",
+          "id": "097d890c-a243-491e-92a3-9030f6abcf42",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00115",
+              "sense": "ULR-00115-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. pret./long 3 m. sg. + energic -n",
+          "writingSystem": "alphabetic"
+        },
+        {
           "analysis": "!y!(hlk[n",
           "comments": [
             {
@@ -18182,7 +19658,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00115"
+              "id": "ULR-00115",
+              "sense": "ULR-00115-1"
             }
           ],
           "parallels": [],
@@ -18237,7 +19714,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf.",
+          "pos": "vb G inf. abs. case?",
           "writingSystem": "alphabetic"
         },
         {
@@ -18563,6 +20040,16 @@
                   "text": "ḫbl ṭtm 'muddy ruins' (DULAT: ḫbl (I) + ṭt + -m (II))."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“A mess of mud”, made by the winter rains: de Moor 1987, pp. 24–25."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
             }
           ],
           "gloss": "mud",
@@ -18656,6 +20143,16 @@
                   "text": "DULAT: 'they give him dirt to drink in torrents' (/š-q-y/ + rṯn + tnmy)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Gives masses of sludge to drink”: de Moor 1987, p. 25."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
             }
           ],
           "gloss": "to offer (something to) drink",
@@ -18663,7 +20160,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00406"
+              "id": "ULR-00406",
+              "sense": "ULR-00406-1"
             }
           ],
           "parallels": [],
@@ -18807,11 +20305,62 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00349"
+              "id": "ULR-00349",
+              "sense": "ULR-00349-1"
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ytn[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Suffix conjugation: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "637"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 637"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Suffix conjugation: Piquer Otero 2003, Annex I, 1.42."
+                }
+              ],
+              "created": "2026-12-24T01:11:11+00:00"
+            }
+          ],
+          "gloss": "to give, hand over, grant, bestow",
+          "id": "2659b899-16c2-47c1-b3a5-f7c1dd7880ef",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00349",
+              "sense": "ULR-00349-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -19250,7 +20799,18 @@
       "alternatives": [
         {
           "analysis": "mll/",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Like crumbs”: de Moor 1987, p. 25."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
           "gloss": "waste",
           "id": "0e76e5aa-8d00-5011-8785-1014ff49837f",
           "language": "ugaritic",
@@ -19384,6 +20944,29 @@
                   "text": "DULAT: 'like gravel it is collected'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "3 f. sg., though the subject is lost: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "612"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 612"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
             }
           ],
           "gloss": "to be gathered, collected",
@@ -19391,11 +20974,12 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00442"
+              "id": "ULR-00442",
+              "sense": "ULR-00442-5"
             }
           ],
           "parallels": [],
-          "pos": "vb Gpass prefc. 3 f. sg.",
+          "pos": "vb Gpass prefc. pret./long 3 f. sg.",
           "writingSystem": "alphabetic"
         },
         {
@@ -19415,11 +20999,12 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00442"
+              "id": "ULR-00442",
+              "sense": "ULR-00442-5"
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. pret./long 3 f. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -19459,6 +21044,16 @@
                   "text": "tgr ỉl bnh 'El has opposed his son' (DULAT /g-r(-y)/)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Also a tD suffix form in Piquer Otero 2003, p. 104, but translated “El has chosen his son” (Piquer Otero 2003, Annex I, 1.45)."
+                }
+              ],
+              "created": "2026-12-24T01:11:11+00:00"
             }
           ],
           "gloss": "to oppose",
@@ -19475,7 +21070,18 @@
         },
         {
           "analysis": "!t!gr(y[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Without -y this is the short form."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            }
+          ],
           "gloss": "to oppose",
           "id": "4895f1a3-c9ac-572a-bd56-8812b9e436eb",
           "language": "ugaritic",
@@ -19485,7 +21091,33 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. pret. 3 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "tgr[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Ilu should appoint his son as his deputy”: de Moor 1987, p. 25."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "to appoint as deputy",
+          "id": "1062cac2-afea-4fb1-a2a3-2185182e9d30",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb stem? suffc. 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -19712,7 +21344,31 @@
       "alternatives": [
         {
           "analysis": "!y!ˤn(y(I)[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Preterite: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "661"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 661"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            }
+          ],
           "gloss": "to answer",
           "id": "e2fbba54-30f3-5bab-ae8b-a101562a7572",
           "language": "ugaritic",
@@ -19722,7 +21378,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret. 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -19857,7 +21513,7 @@
             }
           ],
           "parallels": [],
-          "pos": "rel. pn.",
+          "pos": "rel. pn. m. sg. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -20077,7 +21733,18 @@
       "alternatives": [
         {
           "analysis": "yw/",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“My son shall not be called by the name of Yawwu, o goddess”: de Moor 1987, p. 25, with a restored verb. The name has hardly anything to do with the God of Israel, although this is possible in terms of language."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
           "gloss": "alternative (ancient?) name of the god ym",
           "id": "99873606-e21a-590c-8c6e-a57b1b50f72d",
           "language": "ugaritic",
@@ -20087,7 +21754,7 @@
             }
           ],
           "parallels": [],
-          "pos": "DN sg. abs. nom.",
+          "pos": "DN m. sg. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -20212,7 +21879,18 @@
       "alternatives": [
         {
           "analysis": "pˤr[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“So he proclaimed the name of Yammu”: de Moor 1987, p. 25."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
           "gloss": "to open one’s mouth > to shout, proclaim > to open the mouth > to gape, yawn, open wide > to open the mouth",
           "id": "560b658e-3dcd-5138-b558-ad95806457a4",
           "language": "ugaritic",
@@ -20356,6 +22034,16 @@
                   "text": "'They answered.'"
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“They answered”. The written -y excludes the short form, and the -n may be the plural ending or the energic one: Piquer Otero 2003, p. 108."
+                }
+              ],
+              "created": "2026-12-24T01:11:11+00:00"
             }
           ],
           "gloss": "to answer",
@@ -20372,7 +22060,31 @@
         },
         {
           "analysis": "!t!ˤny(I)[~n+(h",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letter y is written, so this is not the short form. The person is uncertain: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "661"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 661"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            }
+          ],
           "gloss": "to answer",
           "id": "246793f4-dd64-5260-b301-70feb48454a0",
           "language": "ugaritic",
@@ -20382,7 +22094,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg. + energic -n + 3 m. sg. suff.",
+          "pos": "vb G prefc. long 3 f. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -20464,6 +22176,16 @@
                   "text": "l zntn 'for our sustenance (?)' (DULAT cites znt + l (I) here)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“For our maintenance”: de Moor 1987, p. 25."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
             }
           ],
           "gloss": "sustenance",
@@ -20513,11 +22235,12 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00917"
+              "id": "ULR-00917",
+              "sense": "ULR-00917-1"
             }
           ],
           "parallels": [],
-          "pos": "pers. pn. 2 sg. nom.",
+          "pos": "pers. pn. 2 m. sg. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -20599,6 +22322,16 @@
                   "text": "DULAT: 'you have been proclaimed 'lord'' (ảt ảdn tpʕr)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“You are the one who has been proclaimed ‘master’”: de Moor 1987, p. 25."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
             }
           ],
           "gloss": "to open one’s mouth > to shout, proclaim",
@@ -20610,7 +22343,46 @@
             }
           ],
           "parallels": [],
-          "pos": "vb Gpass prefc. 2 m. sg.",
+          "pos": "vb Gpass prefc. pret./long 2 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t=!pˤr[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Active, “may you proclaim”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "132"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 132"
+                },
+                {
+                  "kind": "text",
+                  "text": "; so also EUPT."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            }
+          ],
+          "gloss": "to proclaim",
+          "id": "785375e2-101b-44f4-868d-ac5f4db803c6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00258"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. juss./long 2 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -20787,7 +22559,7 @@
             }
           ],
           "parallels": [],
-          "pos": "rel. pn.",
+          "pos": "rel. pn. m. sg. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -21006,6 +22778,16 @@
                   "text": "DULAT: 'I have proclaimed (?)' (pʕrt[)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“I have proclaimed your name”: de Moor 1987, p. 26."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
             }
           ],
           "gloss": "to open one’s mouth > to shout, proclaim > to open the mouth > to gape, yawn, open wide > to open the mouth",
@@ -21330,7 +23112,7 @@
             }
           ],
           "parallels": [],
-          "pos": "rel. pn. + encl. -t",
+          "pos": "rel. pn. m. sg. nom./gen. + encl. -t",
           "writingSystem": "alphabetic"
         }
       ],
@@ -21598,6 +23380,39 @@
                   "text": "DULAT: 'for he despised me / us' (+ -n)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“He despises” or “despised me/us”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "448"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 448"
+                },
+                {
+                  "kind": "text",
+                  "text": ". EUPT has the long form."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Because he has reviled us”: de Moor 1987, p. 26."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
             }
           ],
           "gloss": "to despise, insult",
@@ -21609,7 +23424,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg. + 1 c. sg./pl. suff.",
+          "pos": "vb G prefc. pret./long 3 m. sg. + 1 c. sg./pl. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -22062,6 +23877,16 @@
                   "text": "šṣṣ = Š of /n-ṣ-ṣ/ 'make flee, drive out' (DULAT cites drkth šṣ[ṣ here)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Make (him) fly up like a bird”, with the rest restored: de Moor 1987, p. 26."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
             }
           ],
           "gloss": "to take flight, fly",
@@ -22196,7 +24021,7 @@
           "lexemes": [
             {
               "id": "ULR-01462",
-              "sense": "ULR-01462-2"
+              "sense": "ULR-01462-3"
             }
           ],
           "parallels": [],
@@ -22334,6 +24159,39 @@
                   "text": "DULAT: '(I/he) shall crush you like [a lamb (?)]'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A warning about the future, “he will beat you”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "133"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 133"
+                },
+                {
+                  "kind": "text",
+                  "text": "; EUPT."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“He will beat you”: de Moor 1987, p. 26."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
             }
           ],
           "gloss": "to wound, beat, crush, kill",
@@ -22345,7 +24203,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg. + 2 m. sg. suff.",
+          "pos": "vb G prefc. long 3 m. sg. + 2 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -22496,7 +24354,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs.",
+          "pos": "n. m. sg. abs. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -22539,6 +24397,32 @@
           ],
           "parallels": [],
           "pos": "vb G suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!!pˤr[/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“A banquet for the naming of his son”: de Moor 1987, p. 26."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "to name, proclaim",
+          "id": "086237c8-25ee-4fe2-b4b6-76c3c9029911",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00258"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G inf. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -23119,6 +25003,16 @@
                   "text": "Alternative: 'fat rams'. DULAT reads ỉlm as pl. of ảl (III) in the identical formula šql ṯrm w mrỉ ỉlm at 1.22 I:13."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The fattest of rams”: de Moor 1987, p. 26."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
             }
           ],
           "gloss": "ram (of superior quality)",
@@ -23223,7 +25117,7 @@
             }
           ],
           "parallels": [],
-          "pos": "rel. pn. + encl. -t",
+          "pos": "rel. pn. m. pl. acc. + encl. -t",
           "writingSystem": "alphabetic"
         }
       ],
@@ -23356,6 +25250,16 @@
                   "text": "imr qmṣ llim 'lamb, kid-lambs by the heap (?)' (// 1.4 VI:43)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“A multitude of lambkins”: de Moor 1987, p. 26."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
             }
           ],
           "gloss": "heap",
@@ -23761,6 +25665,29 @@
                   "text": "yˤtqn 'they (the days) pass' + ymġy 'he/it arrives'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The written -y shows the long form; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "660"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 660"
+                },
+                {
+                  "kind": "text",
+                  "text": " also allows a preterite written with -y."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
             }
           ],
           "gloss": "to come, arrive",
@@ -23773,7 +25700,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -23940,30 +25867,6 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!ngṯ[~n+h",
-          "comments": [
-            {
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "tngṯnh 'she/you seek(s) him' (?)."
-                }
-              ]
-            }
-          ],
-          "gloss": "to make one’s way to",
-          "id": "d6e7fbf9-35bd-56c7-ae23-eb831148646d",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00200"
-            }
-          ],
-          "parallels": [],
-          "pos": "vb G prefc. + energic -n + 3 m. sg. suff.",
-          "writingSystem": "alphabetic"
-        },
-        {
           "analysis": "!t!ngṯ[~n+h:d",
           "comments": [
             {
@@ -23973,6 +25876,29 @@
                   "text": "EUPT: D-stem (unwritten gemination; both viable)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "D stem, “to seek”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "549"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 549"
+                },
+                {
+                  "kind": "text",
+                  "text": ", who also allows a plural, “they sought him”."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
             }
           ],
           "gloss": "to make one’s way to",
@@ -23984,7 +25910,80 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. + energic -n + 3 m. sg. suff.",
+          "pos": "vb D prefc. pret./long 3 f. sg. + energic -n + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!ngṯ[~n+h",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "tngṯnh 'she/you seek(s) him' (?)."
+                }
+              ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The soul of Baʿlu scrutinized him”, that is, Ilu: de Moor 1987, p. 27."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "to make one’s way to",
+          "id": "d6e7fbf9-35bd-56c7-ae23-eb831148646d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00200"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. pret./long 3 f. sg. + energic -n + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t=!ngṯ[~n+h:d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“You will meet him”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "117"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 117"
+                },
+                {
+                  "kind": "text",
+                  "text": ". EUPT also allows the second person."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            }
+          ],
+          "gloss": "to meet",
+          "id": "2a507f80-9557-4352-8c82-11c53b87a6fc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00200"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D prefc. long 2 m. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -24106,7 +26105,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04693"
+              "id": "ULR-04693",
+              "sense": "ULR-04693-1"
             }
           ],
           "parallels": [],
@@ -24192,6 +26192,16 @@
                   "text": "DULAT cites nšb b ʕn here (entry: 'slice, portion'; no line translation)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Haunch”, of a young deer: de Moor 1987, p. 27."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
             }
           ],
           "gloss": "slice",
@@ -24285,6 +26295,16 @@
                   "text": "b ʕn 'in the eye/spring'."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“In the spring”, parallel to “fountains”: de Moor 1987, p. 27."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
             }
           ],
           "gloss": "eye",
@@ -24414,7 +26434,18 @@
       "alternatives": [
         {
           "analysis": "!y!ˤn(y(I)[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Without -y this is the short form."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            }
+          ],
           "gloss": "to answer",
           "id": "940cf775-08bc-52c8-8f19-f26ac16bfdce",
           "language": "ugaritic",
@@ -24424,7 +26455,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret. 3 m. sg.",
           "writingSystem": "alphabetic"
         },
         {
@@ -24439,7 +26470,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret./long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -24525,6 +26556,32 @@
           "parallels": [],
           "pos": "vb G suffc. 3 m. sg.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!!ydˤ(I)[/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“I know for sure”, an infinitive before the finite verb: de Moor 1987, p. 27."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "to know",
+          "id": "d9008640-fd28-44cc-89a0-63fc52a894cf",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00334"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G inf. abs. case?",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "73ded53e-0a97-50e1-b0ae-f407f47fec92",
@@ -24576,6 +26633,32 @@
           "parallels": [],
           "pos": "neg.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "l(III)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“I know for sure”: de Moor 1987, p. 27."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "surely",
+          "id": "46c09a20-6c70-472b-8594-4a1d73c242ca",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01985"
+            }
+          ],
+          "parallels": [],
+          "pos": "emph.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "132b8805-1266-5a4a-902f-7a62a6ca22a5",
@@ -24604,6 +26687,68 @@
     },
     {
       "alternatives": [
+        {
+          "analysis": "ydˤ(I)[t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Truly I know”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "117"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 117"
+                },
+                {
+                  "kind": "text",
+                  "text": "; EUPT. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "715"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 715"
+                },
+                {
+                  "kind": "text",
+                  "text": " allows “I” or “you”."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“I know for sure”, said by Baʿlu: de Moor 1987, p. 27."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "to know",
+          "id": "86f452ae-b357-461c-9b7b-f23534403716",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00334"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 1 c. sg.",
+          "writingSystem": "alphabetic"
+        },
         {
           "analysis": "ydˤ(I)[t===",
           "comments": [
@@ -24722,6 +26867,45 @@
     {
       "alternatives": [
         {
+          "analysis": "!t=!(ʔ&asr[~n:d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "D stem, jussive with energic -n, “you shall take prisoner”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "546"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 546"
+                },
+                {
+                  "kind": "text",
+                  "text": ". EUPT has the long form."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            }
+          ],
+          "gloss": "to capture",
+          "id": "6a371e8f-d966-49cd-8b8c-e710a690c7ab",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00443"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D prefc. juss./long 2 m. sg. + energic -n",
+          "writingSystem": "alphabetic"
+        },
+        {
           "analysis": "!t=!(ʔ&asr[~n",
           "comments": [
             {
@@ -24742,7 +26926,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 m. sg. + energic -n",
+          "pos": "vb G prefc. juss./long 2 m. sg. + energic -n",
           "writingSystem": "alphabetic"
         },
         {
@@ -24757,7 +26941,33 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 m. sg. + energic -n + 3 m. sg. suff.",
+          "pos": "vb G prefc. juss./long 2 m. sg. + energic -n + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t=!(ʔ&asr[+n=",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“That you would imprison me, Bull Ilu”: de Moor 1987, p. 27."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "to imprison",
+          "id": "46d7b87c-aff0-4f60-ac0b-8309527885c6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00443"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 2 m. sg. + 1 c. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -24809,6 +27019,32 @@
           ],
           "parallels": [],
           "pos": "n. m. sg. cstr. acc.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ṯr(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An address, “you would imprison me, Bull Ilu”: de Moor 1987, p. 27."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "bull",
+          "id": "d6bf0fdc-d088-4831-a290-b2a657f5df9f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04897"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. case? voc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -24961,7 +27197,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 m. sg.",
+          "pos": "vb G prefc. juss./long 2 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -25238,6 +27474,16 @@
                   "text": "DULAT cites ġr (I) + mtn (II) at this line."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The mountain I have been given”: de Moor 1987, p. 28."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
             }
           ],
           "gloss": "mountain",
@@ -25249,7 +27495,46 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs.",
+          "pos": "n. m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ġr(II)[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“To attack”, literally uncertain: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "127"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 127"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            }
+          ],
+          "gloss": "to attack",
+          "id": "7599a514-ed56-4726-a3c1-5b1a900b469a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00372"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G form?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -25289,6 +27574,16 @@
                   "text": "mtny 'my gift (?)' (DULAT cites mtn (II) here)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The mountain I have been given”: de Moor 1987, p. 28."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
             }
           ],
           "gloss": "gift",
@@ -25300,7 +27595,46 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr. + 1 c. sg. suff.",
+          "pos": "n. m. sg. cstr. case? + 1 c. sg. suff.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "mtn(I)/+y",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“My loins”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "127"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 127"
+                },
+                {
+                  "kind": "text",
+                  "text": "; EUPT."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            }
+          ],
+          "gloss": "loins",
+          "id": "42c140de-1b24-4c82-9e6e-0be3a209c3ef",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02318"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. du. cstr. case? + 1 c. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -25338,11 +27672,12 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00917"
+              "id": "ULR-00917",
+              "sense": "ULR-00917-1"
             }
           ],
           "parallels": [],
-          "pos": "pers. pn. 2 sg. nom.",
+          "pos": "pers. pn. 2 m. sg. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -25382,6 +27717,16 @@
                   "text": "at zd (// V:25) + rq[; DULAT cites ]rq gb s.v. gb (I)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“You covet”: de Moor 1987, p. 28."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
             }
           ],
           "gloss": "to boil, become inflamed, yearn for",
@@ -25393,7 +27738,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G",
+          "pos": "vb G form?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -25446,6 +27791,33 @@
           "parallels": [],
           "pos": "",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "prq/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“You want to take over the cella on the crest”: de Moor 1987, p. 28, if this reading is correct."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "cella",
+          "id": "efc3f177-7f69-40bc-9216-82df0bcc8e5d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. acc.",
+          "reading": "prq",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "34ca4955-c9de-5968-9ef7-4f3f9acd02d1",
@@ -25495,7 +27867,56 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs.",
+          "pos": "n. m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "gb(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Back”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "128"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 128"
+                },
+                {
+                  "kind": "text",
+                  "text": "; so also the EUPT translation."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The crest” of the mountain: de Moor 1987, p. 28."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "back; body",
+          "id": "c0b57d00-3472-45df-a163-2f3021dc3e58",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01308"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. state? case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -25589,7 +28010,74 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc.",
+          "pos": "vb G prefc. prefix? person? gender? number?",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t=!ġr(II)[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“You shall attack his loins”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "127"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 127"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            }
+          ],
+          "gloss": "to attack",
+          "id": "931026e7-db6d-4024-8064-c8c26137665a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00372"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 2 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "nġr[/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Can anybody protecting what has been given to him comply with your request?”: de Moor 1987, p. 28, with another reading."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "to protect",
+          "id": "9f38e208-00d1-499c-bc2e-3fe97507b11d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00221",
+              "sense": "ULR-00221-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G act. ptcpl. m. sg. abs. nom.",
+          "reading": "nġr",
           "writingSystem": "alphabetic"
         }
       ],
@@ -25629,6 +28117,16 @@
                   "text": "Object of tġr; mtn (II) as V:12."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“What has been given to him”: de Moor 1987, p. 28."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
             }
           ],
           "gloss": "gift",
@@ -25644,7 +28142,7 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "mtn(II)/+h",
+          "analysis": "mtn(I)/+h",
           "comments": [
             {
               "content": [
@@ -25653,14 +28151,37 @@
                   "text": "EUPT: du. (natural pair)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“His loins”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "127"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 127"
+                },
+                {
+                  "kind": "text",
+                  "text": "; EUPT."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
             }
           ],
-          "gloss": "gift",
+          "gloss": "loins",
           "id": "a887346a-7cc9-56cf-ae29-eb5b1ebef693",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-02319"
+              "id": "ULR-02318"
             }
           ],
           "parallels": [],
@@ -25985,7 +28506,31 @@
       "alternatives": [
         {
           "analysis": "!y!mġy[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The written -y shows the long form; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "660"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 660"
+                },
+                {
+                  "kind": "text",
+                  "text": " also allows a preterite written with -y."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            }
+          ],
           "gloss": "to come, arrive",
           "id": "387b91dd-d499-528a-a56a-f750c5cc1127",
           "language": "ugaritic",
@@ -25996,7 +28541,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -26181,6 +28726,53 @@
     {
       "alternatives": [
         {
+          "analysis": "!t!ngṯ[~n+h:d",
+          "comments": [
+            {
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "EUPT: D-stem (unwritten gemination; both viable)."
+                }
+              ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "D stem, “to seek”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "549"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 549"
+                },
+                {
+                  "kind": "text",
+                  "text": ", who also allows a plural, “they sought him”."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            }
+          ],
+          "gloss": "to make one’s way to",
+          "id": "404cf654-a59f-557b-9be7-e9886a49807e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00200"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D prefc. pret./long 3 f. sg. + energic -n + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        },
+        {
           "analysis": "!t!ngṯ[~n+h",
           "comments": [
             {
@@ -26201,23 +28793,38 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. + energic -n + 3 m. sg. suff.",
+          "pos": "vb G prefc. pret./long 3 f. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!t!ngṯ[~n+h:d",
+          "analysis": "!t=!ngṯ[~n+h:d",
           "comments": [
             {
+              "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "EUPT: D-stem (unwritten gemination; both viable)."
+                  "text": "“You will meet him”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "117"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 117"
+                },
+                {
+                  "kind": "text",
+                  "text": ". EUPT also allows the second person."
                 }
-              ]
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
             }
           ],
-          "gloss": "to make one’s way to",
-          "id": "404cf654-a59f-557b-9be7-e9886a49807e",
+          "gloss": "to meet",
+          "id": "4fdb8dab-c3d7-4963-ba05-506b9253aa67",
           "language": "ugaritic",
           "lexemes": [
             {
@@ -26225,7 +28832,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. + energic -n + 3 m. sg. suff.",
+          "pos": "vb D prefc. long 2 m. sg. + energic -n + 3 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -26276,7 +28883,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. cstr. nom. + 2 m. sg. suff.",
+          "pos": "n. m. sg. cstr. nom. + 2 m. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -26356,7 +28963,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04693"
+              "id": "ULR-04693",
+              "sense": "ULR-04693-1"
             }
           ],
           "parallels": [],
@@ -26453,7 +29061,33 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg.",
+          "pos": "vb G prefc. prefix? 1 c. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "išqb/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The leg of a doe”: de Moor 1987, p. 28."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "leg",
+          "id": "f99e48a0-f837-4e05-83e8-73bbe23bac22",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -26597,7 +29231,74 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. abs.",
+          "pos": "n. m. pl. abs. case?",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Then he speaks”, with bkm as an adverb: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "126"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 126"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The letter before m may be g: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "119"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 119"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            }
+          ],
+          "id": "b4d1dc79-9bc6-466b-a94c-fbd9efa3dff7",
+          "language": "ugaritic",
+          "parallels": [],
+          "parts": [
+            {
+              "analysis": "g/~m",
+              "gloss": "(loud) voice",
+              "lexemes": [
+                {
+                  "id": "ULR-01305"
+                }
+              ],
+              "pos": "n. m. sg. abs. acc. + encl. -m"
+            },
+            {
+              "analysis": "bkm",
+              "gloss": "then",
+              "lexemes": [
+                {
+                  "id": "ULR-01043"
+                }
+              ],
+              "pos": "adv."
+            }
+          ],
+          "reading": "[g]m bkm",
           "writingSystem": "alphabetic"
         }
       ],
@@ -26629,7 +29330,18 @@
       "alternatives": [
         {
           "analysis": "!y!ˤn(y(I)[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Without -y this is the short form."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            }
+          ],
           "gloss": "to answer",
           "id": "c105f381-50b4-573b-b4d5-1896f5e6e4f3",
           "language": "ugaritic",
@@ -26639,7 +29351,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. pret. 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -26736,6 +29448,16 @@
                   "text": "EUPT: G inf. abs."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“I know for sure”: de Moor 1987, p. 28."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
             }
           ],
           "gloss": "to know",
@@ -26747,7 +29469,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. abs.",
+          "pos": "vb G inf. abs. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -26791,6 +29513,32 @@
           "parallels": [],
           "pos": "neg.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "l(III)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“I know for sure”: de Moor 1987, p. 28."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "surely",
+          "id": "3b32e290-775d-4501-90e7-7328e94358f5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01985"
+            }
+          ],
+          "parallels": [],
+          "pos": "emph.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "a2439174-4206-5993-b369-e2f267b6f6c2",
@@ -26819,6 +29567,68 @@
     },
     {
       "alternatives": [
+        {
+          "analysis": "ydˤ(I)[t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Truly I know”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "117"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 117"
+                },
+                {
+                  "kind": "text",
+                  "text": "; EUPT. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "715"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 715"
+                },
+                {
+                  "kind": "text",
+                  "text": " allows “I” or “you”."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“I know for sure”, said by Baʿlu: de Moor 1987, p. 28."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "to know",
+          "id": "3f27077d-525c-4615-809c-91c59129111c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00334"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 1 c. sg.",
+          "writingSystem": "alphabetic"
+        },
         {
           "analysis": "ydˤ(I)[t===",
           "comments": [
@@ -26886,6 +29696,45 @@
     {
       "alternatives": [
         {
+          "analysis": "!t=!(ʔ&asr[~n:d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "D stem, jussive with energic -n, “you shall take prisoner”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "546"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 546"
+                },
+                {
+                  "kind": "text",
+                  "text": ". EUPT has the long form."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            }
+          ],
+          "gloss": "to capture",
+          "id": "7cc8ebb6-5875-43f6-9d2b-9b820ef551e9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00443"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D prefc. juss./long 2 m. sg. + energic -n",
+          "writingSystem": "alphabetic"
+        },
+        {
           "analysis": "!t=!(ʔ&asr[~n",
           "comments": [
             {
@@ -26906,7 +29755,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 m. sg. + energic -n",
+          "pos": "vb G prefc. juss./long 2 m. sg. + energic -n",
           "writingSystem": "alphabetic"
         },
         {
@@ -26921,7 +29770,33 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 m. sg. + energic -n + 3 m. sg. suff.",
+          "pos": "vb G prefc. juss./long 2 m. sg. + energic -n + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t=!(ʔ&asr[+n=",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“That you would imprison me, Bull Ilu”: de Moor 1987, p. 28."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "to imprison",
+          "id": "acf8e82d-67d6-4de2-b685-262cbae52369",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00443"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 2 m. sg. + 1 c. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -26973,6 +29848,32 @@
           ],
           "parallels": [],
           "pos": "n. m. sg. cstr. acc.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ṯr(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An address, “you would imprison me, Bull Ilu”: de Moor 1987, p. 28."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "bull",
+          "id": "f9c64c0e-5301-4c56-a31c-ce3c9370b86b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04897"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. case? voc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -27065,7 +29966,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 m. sg.",
+          "pos": "vb G prefc. juss./long 2 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -27253,6 +30154,60 @@
           "parallels": [],
           "pos": "vb G suffc. 3 m. sg.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ˤrb(I)[/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A participle after uqpt that agrees with its implied subject: Piquer Otero 2003, p. 91."
+                }
+              ],
+              "created": "2026-12-24T01:11:11+00:00"
+            }
+          ],
+          "gloss": "to enter",
+          "id": "21f32f42-8c8e-423b-b6c6-800cdb67fed4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00479",
+              "sense": "ULR-00479-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G act. ptcpl. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!!ˤrb(I)[/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“You request the right to enter my house”: de Moor 1987, p. 28."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "to enter",
+          "id": "5d71a9fc-21f4-48d3-a7c4-75ee113f139d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00479",
+              "sense": "ULR-00479-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G inf. abs. acc.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "498afd21-f3f5-5a9f-a4eb-2f7ba64c1cfd",
@@ -27386,7 +30341,46 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs.",
+          "pos": "n. m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ġr(II)[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“To attack”, literally uncertain: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "127"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 127"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            }
+          ],
+          "gloss": "to attack",
+          "id": "3bcb7927-eab9-484d-aa6e-c38ef8bd196c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00372"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G form?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -27437,11 +30431,11 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. cstr. + 1 c. sg. suff.",
+          "pos": "n. m. sg. cstr. case? + 1 c. sg. suff.",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "mtn(II)/+y",
+          "analysis": "mtn(I)/+y",
           "comments": [
             {
               "content": [
@@ -27450,18 +30444,41 @@
                   "text": "EUPT: du. (natural pair)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“My loins”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "127"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 127"
+                },
+                {
+                  "kind": "text",
+                  "text": "; EUPT."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
             }
           ],
-          "gloss": "gift",
+          "gloss": "loins",
           "id": "aa199086-f73e-5a78-8890-37b432d6d792",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-02319"
+              "id": "ULR-02318"
             }
           ],
           "parallels": [],
-          "pos": "n. m. du. cstr. + 1 c. sg. suff.",
+          "pos": "n. m. du. cstr. case? + 1 c. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -27499,11 +30516,12 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00917"
+              "id": "ULR-00917",
+              "sense": "ULR-00917-1"
             }
           ],
           "parallels": [],
-          "pos": "pers. pn. 2 sg. nom.",
+          "pos": "pers. pn. 2 m. sg. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -27554,7 +30572,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G",
+          "pos": "vb G form?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -27647,7 +30665,47 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb G prefc. pret./long 3 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t=!ˤrb(I)[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“You will enter”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-i",
+                    "page": "118"
+                  },
+                  "source": "smith",
+                  "text": "Smith I, p. 118"
+                },
+                {
+                  "kind": "text",
+                  "text": "; EUPT."
+                }
+              ],
+              "created": "2026-12-23T01:06:10+00:00"
+            }
+          ],
+          "gloss": "to enter",
+          "id": "e60435c9-c8cc-41ca-9816-6f75c5f3e4a5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00479",
+              "sense": "ULR-00479-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 2 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -27741,7 +30799,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G inf.",
+          "pos": "vb G inf. state? gen.",
           "reading": "šit",
           "writingSystem": "alphabetic"
         }
@@ -27800,6 +30858,32 @@
           "parallels": [],
           "pos": "neg.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "l(III)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“How you covet it!”: de Moor 1987, p. 28."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "surely, how",
+          "id": "d16dc92b-05ad-40f6-8d1d-0ed272d81e4e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01985"
+            }
+          ],
+          "parallels": [],
+          "pos": "emph.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "c115ade6-b2c0-554c-a8db-fa174ffbf413",
@@ -27830,7 +30914,18 @@
       "alternatives": [
         {
           "analysis": "!t=!zd[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“How you covet it!”: de Moor 1987, p. 28."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
           "gloss": "to boil, become inflamed, yearn for",
           "id": "f8a3421a-d5bf-5e96-a886-bd29b1fbdaaa",
           "language": "ugaritic",
@@ -27840,7 +30935,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 m. sg.",
+          "pos": "vb G prefc. long 2 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -27884,6 +30979,32 @@
           "parallels": [],
           "pos": "neg.",
           "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "l(III)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“How you want to take it over!”: de Moor 1987, p. 28."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
+            }
+          ],
+          "gloss": "surely, how",
+          "id": "4e976f18-30b5-4df3-835b-938b60622bd5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01985"
+            }
+          ],
+          "parallels": [],
+          "pos": "emph.",
+          "writingSystem": "alphabetic"
         }
       ],
       "id": "b83d191a-fd95-588f-8751-cd62ad11a771",
@@ -27922,6 +31043,16 @@
                   "text": "DULAT: 'you shall procure for yourself (?)' (/p-q/ Gt)."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“How you want to take it over!”: de Moor 1987, p. 28."
+                }
+              ],
+              "created": "2026-12-24T12:18:54+00:00"
             }
           ],
           "gloss": "to obtain, acquire",
@@ -27929,11 +31060,12 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00249"
+              "id": "ULR-00249",
+              "sense": "ULR-00249-2"
             }
           ],
           "parallels": [],
-          "pos": "vb Gt prefc. 2 m. sg.",
+          "pos": "vb Gt prefc. long 2 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],

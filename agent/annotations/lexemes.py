@@ -172,7 +172,7 @@ class Lexicon:
         if len(found) != 1:
             if label:
                 kept.setdefault("dulat", {"label": label})
-            return {"unresolved": "ambiguous" if found else "not-found", "references": kept}
+            return {"unresolved": "ambiguous" if found else "not-found", **({"references": kept} if kept else {})}
         item = {"id": found[0]}
         if self.says([item], "dulat", kept.get("dulat", {})):
             del kept["dulat"]

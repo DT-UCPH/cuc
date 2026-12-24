@@ -47,9 +47,54 @@
       "label": "mqb",
       "page": "239",
       "source": "halayqa"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 2.00",
+      "key": "mqb",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "153:5",
+      "label": "nqb",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "153",
+      "source": "huehnergard-syllabic"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2800",
+      "label": "mqp",
+      "page": "561",
+      "source": "dulat"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "mqp",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "key": "76:17",
+      "label": "mqb",
+      "page": "76",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "key": "76:6",
+      "label": "mqp",
+      "page": "76",
+      "source": "kwu"
     }
-  ],
-  "variants": [
-    "ULR-05126"
   ]
 }

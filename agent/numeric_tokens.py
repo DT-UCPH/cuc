@@ -52,7 +52,8 @@ def numeric_row_error(
     """
     if is_numeric_surface(surface):
         expected = numeric_fields(surface)[:4]
-        actual = tuple(value.strip() for value in (analysis, dulat, pos, gloss))
+        # An annotation has to say that a number has no lexeme. The linter reads that as "?".
+        actual = tuple(value.strip() for value in (analysis, "" if dulat.strip() == "?" else dulat, pos, gloss))
         if actual != expected:
             return (
                 "Token written in figures takes no Ugaritic analysis: expected "

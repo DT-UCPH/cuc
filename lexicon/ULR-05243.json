@@ -1,7 +1,7 @@
 {
   "id": "ULR-05243",
   "language": "ugaritic",
-  "lemma": "qṯqṯ",
+  "lemma": "/q-ṯ-q-ṯ/",
   "pos": "verb",
   "senses": [
     {
@@ -26,6 +26,14 @@
       "evidence": "only candidate for this lemma",
       "key": "qṯqṯ",
       "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "key": "103:11",
+      "label": "√qṯqṯ",
+      "page": "103",
+      "source": "kwu"
     }
   ]
 }

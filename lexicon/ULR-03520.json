@@ -1,42 +1,5 @@
 {
   "id": "ULR-03520",
-  "language": "ugaritic",
-  "lemma": "wld",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "DULAT refers to /y-l-d/: ULR-00337; gloss: DULAT, LUPT",
-      "gloss": {
-        "de": "gebären",
-        "en": "to give birth",
-        "he": "ללדת",
-        "ru": "рождать",
-        "uk": "народжувати"
-      },
-      "id": "ULR-03520-1",
-      "pos": "root"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "anchor source",
-      "key": "4681",
-      "label": "wld",
-      "page": "929",
-      "source": "dulat"
-    },
-    {
-      "by": "link-books",
-      "decided": "review",
-      "evidence": "same spelling only",
-      "key": "136:11",
-      "label": "wld",
-      "page": "136",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00337",
+  "note": "DULAT only refers from this form to the root"
 }

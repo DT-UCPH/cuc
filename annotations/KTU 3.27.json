@@ -1,0 +1,524 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The context is broken."
+                }
+              ],
+              "created": "2026-12-24T13:33:11+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "cc873b7c-9878-4c1c-80ab-f1794598eb6b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:11+00:00"
+      },
+      "id": "8f8b6190-44df-5223-a29c-2739085e9dd1",
+      "target": {
+        "end": {
+          "line": "KTU 3.27 1",
+          "occurrence": 1,
+          "offset": 32
+        },
+        "exact": "[       ]xn[                   ]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 3.27 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[       ]bd[           "
+      },
+      "words": [
+        {
+          "signSpan": "[       ]xn[                   ]                   ",
+          "surface": "xn",
+          "tokenId": 219915
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bd(IV)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The context is broken."
+                }
+              ],
+              "created": "2026-12-24T13:33:11+00:00"
+            }
+          ],
+          "gloss": "in the hands of",
+          "id": "b24f783f-e4bc-4b24-a824-2dbfca575239",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01019"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:11+00:00"
+      },
+      "id": "57ebd934-9753-59df-898a-d582e3fb3dfe",
+      "target": {
+        "end": {
+          "line": "KTU 3.27 2",
+          "occurrence": 1,
+          "offset": 32
+        },
+        "exact": "[       ]bd[                   ]",
+        "prefix": "xn[                   ]\n",
+        "start": {
+          "line": "KTU 3.27 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[      ] [b]d . br(?)[ "
+      },
+      "words": [
+        {
+          "signSpan": "[       ]bd[                   ]                   ",
+          "surface": "bd",
+          "tokenId": 219916
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bd(IV)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The first letter is restored: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 241."
+                }
+              ],
+              "created": "2026-12-24T13:33:11+00:00"
+            }
+          ],
+          "gloss": "in the hands of",
+          "id": "1e0356f1-9a0d-4de7-b58a-917f04193b99",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01019"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:11+00:00"
+      },
+      "id": "b4638f97-a848-5884-84d4-4796728ba6ef",
+      "target": {
+        "end": {
+          "line": "KTU 3.27 3",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "[b]d . ",
+        "prefix": "             ]\n[      ] ",
+        "start": {
+          "line": "KTU 3.27 3",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "br(?)[         ]\n[      "
+      },
+      "words": [
+        {
+          "signSpan": "[b]d   ",
+          "surface": "bd",
+          "tokenId": 219918
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The context is broken."
+                }
+              ],
+              "created": "2026-12-24T13:33:11+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "5d203e0d-78de-4e00-a682-82a828c26ff9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:11+00:00"
+      },
+      "id": "6b98f190-c80c-5574-ac52-6bbb04f0fc80",
+      "target": {
+        "end": {
+          "line": "KTU 3.27 3",
+          "occurrence": 1,
+          "offset": 32
+        },
+        "exact": "br(?)[         ]",
+        "prefix": "      ]\n[      ] [b]d . ",
+        "start": {
+          "line": "KTU 3.27 3",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "suffix": "\n[       ]ky . b[d] [   "
+      },
+      "words": [
+        {
+          "signSpan": "br(?)[         ]         ",
+          "surface": "br",
+          "tokenId": 219919
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The context is broken."
+                }
+              ],
+              "created": "2026-12-24T13:33:11+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "c20238d0-e3ec-494a-b317-e37d61f4bd69",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:11+00:00"
+      },
+      "id": "6c1193f4-a09e-5b79-806d-fcf8171d41bc",
+      "target": {
+        "end": {
+          "line": "KTU 3.27 4",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "[       ]ky . ",
+        "prefix": "[b]d . br(?)[         ]\n",
+        "start": {
+          "line": "KTU 3.27 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "b[d] [            ]\n[   "
+      },
+      "words": [
+        {
+          "signSpan": "[       ]ky   ",
+          "surface": "ky",
+          "tokenId": 219920
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bd(IV)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The last letter is restored: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 241."
+                }
+              ],
+              "created": "2026-12-24T13:33:11+00:00"
+            }
+          ],
+          "gloss": "in the hands of",
+          "id": "ced218f5-ccbc-47c9-90b5-7ea4b4c47731",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01019"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:11+00:00"
+      },
+      "id": "350c8f8d-efff-539b-a25a-24cda94b9aa0",
+      "target": {
+        "end": {
+          "line": "KTU 3.27 4",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "b[d]",
+        "prefix": "        ]\n[       ]ky . ",
+        "start": {
+          "line": "KTU 3.27 4",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": " [            ]\n[       "
+      },
+      "words": [
+        {
+          "signSpan": "b[d]",
+          "surface": "bd",
+          "tokenId": 219921
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The context is broken."
+                }
+              ],
+              "created": "2026-12-24T13:33:11+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "27b3624c-c194-4c30-baac-7e9fe8990e98",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:11+00:00"
+      },
+      "id": "0ef9000f-9b0d-5661-96e1-af351671a780",
+      "target": {
+        "end": {
+          "line": "KTU 3.27 5",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "[       ]bn    ",
+        "prefix": "y . b[d] [            ]\n",
+        "start": {
+          "line": "KTU 3.27 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[               ]\n[     "
+      },
+      "words": [
+        {
+          "signSpan": "[       ]bn        ",
+          "surface": "bn",
+          "tokenId": 219923
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ubdy/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The last letter is restored; the document is about such holdings: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 241, 242."
+                }
+              ],
+              "created": "2026-12-24T13:33:11+00:00"
+            }
+          ],
+          "gloss": "land holding",
+          "id": "24633f70-692f-41b0-948a-c6d21b9d6c53",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03387"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. state? case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:11+00:00"
+      },
+      "id": "5a6a7773-4700-5797-a79a-dbd9894d3968",
+      "target": {
+        "end": {
+          "line": "KTU 3.27 6",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "ubd[y]",
+        "prefix": "          ]\n[       ] . ",
+        "start": {
+          "line": "KTU 3.27 6",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": " [            ]\n[       "
+      },
+      "words": [
+        {
+          "signSpan": "ubd[y]",
+          "surface": "ubdy",
+          "tokenId": 219926
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The context is broken."
+                }
+              ],
+              "created": "2026-12-24T13:33:11+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "4de05223-9d50-4f2b-9026-c6725d805981",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:11+00:00"
+      },
+      "id": "6c11a6aa-090c-535d-97b5-3db636e19152",
+      "target": {
+        "end": {
+          "line": "KTU 3.27 7",
+          "occurrence": 1,
+          "offset": 30
+        },
+        "exact": "mxx[              ]",
+        "prefix": "           ]\n[       ]. ",
+        "start": {
+          "line": "KTU 3.27 7",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "mxx[              ]              ",
+          "surface": "mxx",
+          "tokenId": 219929
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "ceb26d4465ae9267667eb154e653508f664d89e70e65f70dea155978c45e8378",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 3.27"
+}

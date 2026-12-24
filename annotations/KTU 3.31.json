@@ -1,0 +1,1455 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "mi(t/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Restored after KTU 3.10:2: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "280"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 280"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T13:33:16+00:00"
+            }
+          ],
+          "gloss": "a hundred",
+          "id": "fa43f600-1a4b-46f7-adba-e7dfaff3929a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02137"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. f. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:16+00:00"
+      },
+      "id": "1d8b5f0b-54c7-5b56-83d8-49b8786a38cd",
+      "target": {
+        "end": {
+          "line": "KTU 3.31 1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "[mit . ]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 3.31 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " ksp [.] ʿm .\n[bn . ] [r"
+      },
+      "words": [
+        {
+          "signSpan": "[mit  ] ",
+          "surface": "mit",
+          "tokenId": 220110
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ksp/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The nominative, in apposition, in the vocalisation of "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "280"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 280"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T13:33:16+00:00"
+            }
+          ],
+          "gloss": "silver",
+          "id": "ebbce772-32a7-4685-81b7-4e9eb24c0160",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01912"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:16+00:00"
+      },
+      "id": "58a4121b-44c5-51b0-b581-652ce89a8963",
+      "target": {
+        "end": {
+          "line": "KTU 3.31 1",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "ksp [.] ",
+        "prefix": "[mit . ] ",
+        "start": {
+          "line": "KTU 3.31 1",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "ʿm .\n[bn . ] [r]qdn .\n[ʿ"
+      },
+      "words": [
+        {
+          "signSpan": "ksp   ",
+          "surface": "ksp",
+          "tokenId": 220111
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤm(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Credited to”: the list records debts that have been paid back, while ʿl marks a debt: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "279"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 279, 280, 282"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T13:33:16+00:00"
+            }
+          ],
+          "gloss": "with, credited to",
+          "id": "0f3e97c5-2765-4724-bc34-a0eb76dd9423",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04150",
+              "sense": "ULR-04150-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T20:06:05+00:00"
+      },
+      "id": "dd769729-d843-57d6-b728-11964393c619",
+      "target": {
+        "end": {
+          "line": "KTU 3.31 1",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "exact": "ʿm .",
+        "prefix": "[mit . ] ksp [.] ",
+        "start": {
+          "line": "KTU 3.31 1",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "suffix": "\n[bn . ] [r]qdn .\n[ʿšrt]"
+      },
+      "words": [
+        {
+          "signSpan": "ʿm .",
+          "surface": "ˤm",
+          "tokenId": 220112
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Restored after KTU 3.10:2: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "280"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 280"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T13:33:16+00:00"
+            }
+          ],
+          "gloss": "son",
+          "id": "eb52ed09-68ac-43ae-a22a-c03849f9b242",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:16+00:00"
+      },
+      "id": "1078401d-9802-522d-9115-2d056bfeafc3",
+      "target": {
+        "end": {
+          "line": "KTU 3.31 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "[bn . ]",
+        "prefix": "[mit . ] ksp [.] ʿm .\n",
+        "start": {
+          "line": "KTU 3.31 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " [r]qdn .\n[ʿšrt] [ ]. ks"
+      },
+      "words": [
+        {
+          "signSpan": "[bn  ] ",
+          "surface": "bn",
+          "tokenId": 220113
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "rqdn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The first letter is restored: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "280"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 280"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T13:33:16+00:00"
+            }
+          ],
+          "gloss": "Raqdanu",
+          "id": "388cd1cc-b41e-47b2-84d7-bf1bfe24dcc5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03016"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:16+00:00"
+      },
+      "id": "37db8a15-bd7f-5fb7-a38a-7b144f0db4e8",
+      "target": {
+        "end": {
+          "line": "KTU 3.31 2",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "[r]qdn .",
+        "prefix": " ] ksp [.] ʿm .\n[bn . ] ",
+        "start": {
+          "line": "KTU 3.31 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\n[ʿšrt] [ ]. ksp . ʿm\n[ś"
+      },
+      "words": [
+        {
+          "signSpan": "[r]qdn ",
+          "surface": "rqdn",
+          "tokenId": 220114
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤšr(I)/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Restored after KTU 3.10:3: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "280"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 280"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T13:33:16+00:00"
+            }
+          ],
+          "gloss": "ten",
+          "id": "ac39a4c5-fda3-49ec-a312-0379fba7b9fc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04265"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:16+00:00"
+      },
+      "id": "a6a54ae6-9a18-57ad-a915-b6a1b8d67b30",
+      "target": {
+        "end": {
+          "line": "KTU 3.31 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "[ʿšrt]",
+        "prefix": "] ʿm .\n[bn . ] [r]qdn .\n",
+        "start": {
+          "line": "KTU 3.31 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " [ ]. ksp . ʿm\n[śzn . ] "
+      },
+      "words": [
+        {
+          "signSpan": "[ʿšrt]",
+          "surface": "ˤšrt",
+          "tokenId": 220115
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ksp/",
+          "comments": [],
+          "gloss": "silver",
+          "id": "754d545c-4508-42c0-ba32-d3ff9546c10c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01912"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:16+00:00"
+      },
+      "id": "de937978-6b37-5494-bcd1-7e43f9439308",
+      "target": {
+        "end": {
+          "line": "KTU 3.31 3",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "ksp . ",
+        "prefix": " ] [r]qdn .\n[ʿšrt] [ ]. ",
+        "start": {
+          "line": "KTU 3.31 3",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "ʿm\n[śzn . ] ḫbty\n[ʿšr]m "
+      },
+      "words": [
+        {
+          "signSpan": "ksp . ",
+          "surface": "ksp",
+          "tokenId": 220117
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤm(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "280"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 280"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T13:33:16+00:00"
+            }
+          ],
+          "gloss": "with, credited to",
+          "id": "e31c64d1-7ced-45cf-8664-95579905e892",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04150",
+              "sense": "ULR-04150-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T20:06:05+00:00"
+      },
+      "id": "1b4554f2-047a-59a8-82b8-76d029710790",
+      "target": {
+        "end": {
+          "line": "KTU 3.31 3",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "ʿm",
+        "prefix": "qdn .\n[ʿšrt] [ ]. ksp . ",
+        "start": {
+          "line": "KTU 3.31 3",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "suffix": "\n[śzn . ] ḫbty\n[ʿšr]m . "
+      },
+      "words": [
+        {
+          "signSpan": "ʿm",
+          "surface": "ˤm",
+          "tokenId": 220118
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "śzn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Restored after KTU 3.10:3: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "280"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 280"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The Manual reads pzn."
+                }
+              ],
+              "created": "2026-12-24T13:33:16+00:00"
+            }
+          ],
+          "gloss": "Puzinu",
+          "id": "f05fc6bf-700f-450e-bce5-7a6fa0845dfd",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03071"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:16+00:00"
+      },
+      "id": "96f6c5d3-bf28-5cd6-a553-5638375d9fd9",
+      "target": {
+        "end": {
+          "line": "KTU 3.31 4",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "[śzn . ]",
+        "prefix": " .\n[ʿšrt] [ ]. ksp . ʿm\n",
+        "start": {
+          "line": "KTU 3.31 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " ḫbty\n[ʿšr]m . ksp . ʿm\n"
+      },
+      "words": [
+        {
+          "signSpan": "[śzn  ] ",
+          "surface": "śzn",
+          "tokenId": 220119
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḫbty/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "280"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 280"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T13:33:16+00:00"
+            }
+          ],
+          "gloss": "man of Ḫubatayu",
+          "id": "4043935c-e480-474a-9053-f2ec629c8c76",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04482"
+            }
+          ],
+          "parallels": [],
+          "pos": "GN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:16+00:00"
+      },
+      "id": "b4bca86a-11e3-5d68-aa2c-85fc56183861",
+      "target": {
+        "end": {
+          "line": "KTU 3.31 4",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "ḫbty",
+        "prefix": " [ ]. ksp . ʿm\n[śzn . ] ",
+        "start": {
+          "line": "KTU 3.31 4",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\n[ʿšr]m . ksp . ʿm\n[špš]"
+      },
+      "words": [
+        {
+          "signSpan": "ḫbty",
+          "surface": "ḫbty",
+          "tokenId": 220120
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤšrm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The missing letters are restored after KTU 3.10:4: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "280"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 280"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T13:33:16+00:00"
+            }
+          ],
+          "gloss": "twenty",
+          "id": "753509c2-e6e6-456c-9721-473011eea3f3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04269"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:16+00:00"
+      },
+      "id": "178cc9d0-02eb-5f53-ad9e-d853ba084127",
+      "target": {
+        "end": {
+          "line": "KTU 3.31 5",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "[ʿšr]m . ",
+        "prefix": " ksp . ʿm\n[śzn . ] ḫbty\n",
+        "start": {
+          "line": "KTU 3.31 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ksp . ʿm\n[špš]n . uškny\n"
+      },
+      "words": [
+        {
+          "signSpan": "[ʿšr]m   ",
+          "surface": "ˤšrm",
+          "tokenId": 220121
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ksp/",
+          "comments": [],
+          "gloss": "silver",
+          "id": "45b58ef9-0c15-4a82-bd9d-6d4612b3501e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01912"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:16+00:00"
+      },
+      "id": "cf26ea72-16db-54bf-87fc-e7580cffac68",
+      "target": {
+        "end": {
+          "line": "KTU 3.31 5",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "ksp . ",
+        "prefix": "\n[śzn . ] ḫbty\n[ʿšr]m . ",
+        "start": {
+          "line": "KTU 3.31 5",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "ʿm\n[špš]n . uškny\n[ʿšrt]"
+      },
+      "words": [
+        {
+          "signSpan": "ksp . ",
+          "surface": "ksp",
+          "tokenId": 220122
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤm(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "280"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 280"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T13:33:16+00:00"
+            }
+          ],
+          "gloss": "with, credited to",
+          "id": "ee8fb11b-c698-416e-81cb-497c63efe838",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04150",
+              "sense": "ULR-04150-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T20:06:05+00:00"
+      },
+      "id": "13d6b66a-588b-5b99-9efd-99ed09bc7485",
+      "target": {
+        "end": {
+          "line": "KTU 3.31 5",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "ʿm",
+        "prefix": ". ] ḫbty\n[ʿšr]m . ksp . ",
+        "start": {
+          "line": "KTU 3.31 5",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "suffix": "\n[špš]n . uškny\n[ʿšrt] ["
+      },
+      "words": [
+        {
+          "signSpan": "ʿm",
+          "surface": "ˤm",
+          "tokenId": 220123
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "špšn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The missing letters are restored after KTU 3.10:4: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "280"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 280"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T13:33:16+00:00"
+            }
+          ],
+          "gloss": "Šapšanu",
+          "id": "e4cf82f3-59bb-4296-866a-080c1883bf70",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03975"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:16+00:00"
+      },
+      "id": "53fe1f88-85aa-5c2a-97d3-27ba8cacbdbd",
+      "target": {
+        "end": {
+          "line": "KTU 3.31 6",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "[špš]n . ",
+        "prefix": " ḫbty\n[ʿšr]m . ksp . ʿm\n",
+        "start": {
+          "line": "KTU 3.31 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "uškny\n[ʿšrt] [ ]. ksp . "
+      },
+      "words": [
+        {
+          "signSpan": "[špš]n   ",
+          "surface": "špšn",
+          "tokenId": 220124
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "uškny(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "280"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 280"
+                },
+                {
+                  "kind": "text",
+                  "text": "; DULAT."
+                }
+              ],
+              "created": "2026-12-24T13:33:16+00:00"
+            }
+          ],
+          "gloss": "man of Uškanu",
+          "id": "585b54f0-8ebb-4305-9bc8-ea839f0cc0ce",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03491"
+            }
+          ],
+          "parallels": [],
+          "pos": "GN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:16+00:00"
+      },
+      "id": "fd99df83-ba2c-5e42-a40a-e5c2a7dfb7a8",
+      "target": {
+        "end": {
+          "line": "KTU 3.31 6",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "uškny",
+        "prefix": "r]m . ksp . ʿm\n[špš]n . ",
+        "start": {
+          "line": "KTU 3.31 6",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\n[ʿšrt] [ ]. ksp . ʿm\n[x"
+      },
+      "words": [
+        {
+          "signSpan": "uškny",
+          "surface": "uškny",
+          "tokenId": 220125
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤšr(I)/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Restored after KTU 3.10:6: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "280"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 280"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T13:33:16+00:00"
+            }
+          ],
+          "gloss": "ten",
+          "id": "bd5223aa-b6ef-4066-8031-9d7de7b05bfa",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04265"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:16+00:00"
+      },
+      "id": "682926d6-a563-5bc6-a89e-6092f1ed88cc",
+      "target": {
+        "end": {
+          "line": "KTU 3.31 7",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "[ʿšrt]",
+        "prefix": "ksp . ʿm\n[špš]n . uškny\n",
+        "start": {
+          "line": "KTU 3.31 7",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " [ ]. ksp . ʿm\n[xxx]n . "
+      },
+      "words": [
+        {
+          "signSpan": "[ʿšrt]",
+          "surface": "ˤšrt",
+          "tokenId": 220126
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ksp/",
+          "comments": [],
+          "gloss": "silver",
+          "id": "814a31fe-9cfc-4bce-83c2-5c2b37542d7b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01912"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:16+00:00"
+      },
+      "id": "0dfe47f0-f1de-5ad9-b3ab-707debafb4b8",
+      "target": {
+        "end": {
+          "line": "KTU 3.31 7",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "ksp . ",
+        "prefix": "š]n . uškny\n[ʿšrt] [ ]. ",
+        "start": {
+          "line": "KTU 3.31 7",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "ʿm\n[xxx]n . bn . drt\n[uš"
+      },
+      "words": [
+        {
+          "signSpan": "ksp . ",
+          "surface": "ksp",
+          "tokenId": 220128
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤm(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "280"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 280"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T13:33:16+00:00"
+            }
+          ],
+          "gloss": "with, credited to",
+          "id": "a3a3d7aa-580d-4788-a858-2675e06a7ee0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04150",
+              "sense": "ULR-04150-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T20:06:05+00:00"
+      },
+      "id": "438654bc-eb60-5bfc-9bab-7dee5ac5c34f",
+      "target": {
+        "end": {
+          "line": "KTU 3.31 7",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "ʿm",
+        "prefix": "uškny\n[ʿšrt] [ ]. ksp . ",
+        "start": {
+          "line": "KTU 3.31 7",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "suffix": "\n[xxx]n . bn . drt\n[uš]k"
+      },
+      "words": [
+        {
+          "signSpan": "ʿm",
+          "surface": "ˤm",
+          "tokenId": 220129
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a name; the parallel in KTU 3.10:6 names only the father: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "280"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 280, 282"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T13:33:16+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "13215001-9f83-4ce4-8155-067ddcd12da8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:16+00:00"
+      },
+      "id": "9d9fbeca-d59c-5465-85fd-3f2649a07fed",
+      "target": {
+        "end": {
+          "line": "KTU 3.31 8",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "[xxx]n . ",
+        "prefix": "ny\n[ʿšrt] [ ]. ksp . ʿm\n",
+        "start": {
+          "line": "KTU 3.31 8",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "bn . drt\n[uš]kny"
+      },
+      "words": [
+        {
+          "signSpan": "[xxx]n   ",
+          "surface": "xxxn",
+          "tokenId": 220130
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "280"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 280"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T13:33:16+00:00"
+            }
+          ],
+          "gloss": "son",
+          "id": "8e715b82-4e4e-4845-841b-31e7a95fb619",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:16+00:00"
+      },
+      "id": "3cc866a9-55ee-5981-8e9b-33a64472116d",
+      "target": {
+        "end": {
+          "line": "KTU 3.31 8",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "bn . ",
+        "prefix": " [ ]. ksp . ʿm\n[xxx]n . ",
+        "start": {
+          "line": "KTU 3.31 8",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "drt\n[uš]kny"
+      },
+      "words": [
+        {
+          "signSpan": "bn . ",
+          "surface": "bn",
+          "tokenId": 220131
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "drt(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "280"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 280"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T13:33:16+00:00"
+            }
+          ],
+          "gloss": "Drt",
+          "id": "50840768-5c82-448e-ac93-22e3c1c0c76d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01285"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:16+00:00"
+      },
+      "id": "3060266e-344b-5d4a-899c-0b2c77ef71be",
+      "target": {
+        "end": {
+          "line": "KTU 3.31 8",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "drt",
+        "prefix": " ksp . ʿm\n[xxx]n . bn . ",
+        "start": {
+          "line": "KTU 3.31 8",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "\n[uš]kny"
+      },
+      "words": [
+        {
+          "signSpan": "drt",
+          "surface": "drt",
+          "tokenId": 220132
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "uškny(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The first letters are restored: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "280"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 280"
+                },
+                {
+                  "kind": "text",
+                  "text": "; DULAT."
+                }
+              ],
+              "created": "2026-12-24T13:33:16+00:00"
+            }
+          ],
+          "gloss": "man of Uškanu",
+          "id": "23fb7052-ac63-49bf-958d-47a5ccb08100",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03491"
+            }
+          ],
+          "parallels": [],
+          "pos": "GN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:33:16+00:00"
+      },
+      "id": "dc2f3d65-614f-5a9a-9904-8410b651a7ed",
+      "target": {
+        "end": {
+          "line": "KTU 3.31 9",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "[uš]kny",
+        "prefix": " . ʿm\n[xxx]n . bn . drt\n",
+        "start": {
+          "line": "KTU 3.31 9",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[uš]kny",
+          "surface": "uškny",
+          "tokenId": 220133
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "6e4d4d3dee5f78a8abbb92f867d261330f9fec554554cb17b9d0677a50584762",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 3.31"
+}

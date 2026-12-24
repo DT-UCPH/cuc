@@ -1,49 +1,5 @@
 {
   "id": "ULR-02351",
-  "language": "ugaritic",
-  "lemma": "mšdpt",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "DULAT refers to /n-d-p/: ULR-00194; gloss: DULAT, LUPT",
-      "gloss": {
-        "de": "in die Flucht schlagen",
-        "en": "to cause to flee",
-        "he": "להניס",
-        "ru": "обращать в бегство",
-        "uk": "обертати на втечу"
-      },
-      "id": "ULR-02351-1",
-      "pos": "root"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "anchor source",
-      "key": "2905",
-      "label": "mšdpt",
-      "page": "582",
-      "source": "dulat"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "mšdpt",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "review",
-      "evidence": "same spelling only",
-      "key": "80:15",
-      "label": "mšdpt",
-      "page": "80",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00194",
+  "note": "DULAT only refers from this form to the root"
 }

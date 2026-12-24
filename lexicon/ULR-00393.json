@@ -18,6 +18,20 @@
       },
       "id": "ULR-00393-1",
       "pos": "verb"
+    },
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "evidence": "DULAT 805; KWU 119",
+      "gloss": {
+        "de": "aushändigen, gewähren",
+        "en": "to grant, hand over",
+        "he": "להעניק, למסור",
+        "ru": "даровать, вручать",
+        "uk": "дарувати, вручати"
+      },
+      "id": "ULR-00393-2",
+      "pos": "verb"
     }
   ],
   "sources": [
@@ -59,6 +73,15 @@
       "key": "šlḥ-I",
       "note": "the article is about the verb",
       "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "4037",
+      "label": "s̄lẖt",
+      "page": "806",
+      "source": "dulat"
     }
   ]
 }

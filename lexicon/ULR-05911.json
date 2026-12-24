@@ -1,34 +1,5 @@
 {
   "id": "ULR-05911",
-  "language": "ugaritic",
-  "lemma": "ḥurḥur(r)at",
-  "pos": "noun",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "GlOS",
-      "gender": [
-        "f"
-      ],
-      "gloss": {
-        "de": "Färberkrapp",
-        "en": "dyer's madder",
-        "he": "פואה",
-        "ru": "марена красильная",
-        "uk": "марена красильна"
-      },
-      "id": "ULR-05911-1",
-      "pos": "noun"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "1:|ħ-r-r| (1)#6",
-      "source": "glos"
-    }
-  ]
+  "mergedInto": "ULR-04416",
+  "note": "GlOS gives the word in its vocalised form"
 }

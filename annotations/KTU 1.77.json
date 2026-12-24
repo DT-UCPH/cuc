@@ -1,0 +1,775 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "amry/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A personal name: DULAT. The beginning of the word may be lost. The text is written in the short alphabet, which has fewer letters. Its language is Ugaritic or Phoenician: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "79"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 79"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:43:01+00:00"
+            }
+          ],
+          "gloss": "Amry",
+          "id": "7094fdb7-23c2-48b6-a667-2756b90c4a07",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00778"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:43:01+00:00"
+      },
+      "id": "2306ea40-f68f-5844-aba7-25e99a6c1824",
+      "target": {
+        "end": {
+          "line": "KTU 1.77 1",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "[    ]amry ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 1.77 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "db/d[             ]\n[   "
+      },
+      "words": [
+        {
+          "signSpan": "[    ]amry  ",
+          "surface": "amry",
+          "tokenId": 206671
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU leaves open whether the second letter is b or d. Dietrich and Loretz read dbḥ, “he sacrificed”, cited in "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "79"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 79"
+                },
+                {
+                  "kind": "text",
+                  "text": ", where this is judged very uncertain."
+                }
+              ],
+              "created": "2026-12-24T07:43:01+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "3e77cd27-2642-4195-beb2-ec8811bbb6d9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:43:01+00:00"
+      },
+      "id": "670d5bc6-74d3-5455-9f60-95c439606ea6",
+      "target": {
+        "end": {
+          "line": "KTU 1.77 1",
+          "occurrence": 1,
+          "offset": 30
+        },
+        "exact": "db/d[             ]",
+        "prefix": "[    ]amry ",
+        "start": {
+          "line": "KTU 1.77 1",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "\n[    ]ybrkn b[ʿl] [    "
+      },
+      "words": [
+        {
+          "signSpan": "db[             ]             ",
+          "surface": "db",
+          "tokenId": 206672
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!brk(II)[:d~n",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“May Baal bless”: the ending can be energic: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "78"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 78"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:43:01+00:00"
+            }
+          ],
+          "gloss": "to bless",
+          "id": "cd80799f-7fbb-4528-a5df-503bcdbe82b0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00062"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D prefc. long/vol. 3 m. sg. + energic -n",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y!brk(II)[:d~n+(h",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“May he bless him”, with question marks: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "506"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 506"
+                },
+                {
+                  "kind": "text",
+                  "text": ". DULAT also lists the ending -n here as a pronoun, “him, her, it”."
+                }
+              ],
+              "created": "2026-12-24T07:43:01+00:00"
+            }
+          ],
+          "gloss": "to bless",
+          "id": "f5b2da8a-371d-4d03-9482-a2e842711744",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00062"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D prefc. long/vol. 3 m. sg. + energic -n + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:43:01+00:00"
+      },
+      "id": "a5d1e28e-2891-57ea-bac0-9f3ed2453719",
+      "target": {
+        "end": {
+          "line": "KTU 1.77 2",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "[    ]ybrkn ",
+        "prefix": "mry db/d[             ]\n",
+        "start": {
+          "line": "KTU 1.77 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "b[ʿl] [              ]\n["
+      },
+      "words": [
+        {
+          "signSpan": "[    ]ybrkn  ",
+          "surface": "ybrkn",
+          "tokenId": 206673
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bˤl(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The last two letters are restored."
+                }
+              ],
+              "created": "2026-12-24T07:43:01+00:00"
+            }
+          ],
+          "gloss": "Baʿlu/Baal",
+          "id": "103954cc-6655-403b-9e36-9458187532be",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-br780e"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:43:01+00:00"
+      },
+      "id": "a2d4ba73-3ccb-5425-aeee-db21fadf1b8e",
+      "target": {
+        "end": {
+          "line": "KTU 1.77 2",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "b[ʿl]",
+        "prefix": "          ]\n[    ]ybrkn ",
+        "start": {
+          "line": "KTU 1.77 2",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": " [              ]\n[    ]"
+      },
+      "words": [
+        {
+          "signSpan": "b[ʿl]",
+          "surface": "bˤl",
+          "tokenId": 206674
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!brk(II)[:d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“May Baal bless”. DULAT compares KTU 1.15 II:18–19."
+                }
+              ],
+              "created": "2026-12-24T07:43:01+00:00"
+            }
+          ],
+          "gloss": "to bless",
+          "id": "fadd06d5-ed8e-4f32-9d45-343570bf160a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00062"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D prefc. juss./long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:43:01+00:00"
+      },
+      "id": "d8a9b424-387c-5d3d-9aa9-26a12a1ab8f0",
+      "target": {
+        "end": {
+          "line": "KTU 1.77 3",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "[    ]ybrk ",
+        "prefix": " b[ʿl] [              ]\n",
+        "start": {
+          "line": "KTU 1.77 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "bʿl p[            ]\n[   "
+      },
+      "words": [
+        {
+          "signSpan": "[    ]ybrk  ",
+          "surface": "ybrk",
+          "tokenId": 206676
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bˤl(II)/",
+          "comments": [],
+          "gloss": "Baʿlu/Baal",
+          "id": "2c1b2d67-62ff-4f30-b61c-91de2539ffb7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-br780e"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:43:01+00:00"
+      },
+      "id": "689ad80f-1654-5057-8e79-6318625e8840",
+      "target": {
+        "end": {
+          "line": "KTU 1.77 3",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "bʿl ",
+        "prefix": "           ]\n[    ]ybrk ",
+        "start": {
+          "line": "KTU 1.77 3",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "p[            ]\n[    ]bm"
+      },
+      "words": [
+        {
+          "signSpan": "bʿl ",
+          "surface": "bˤl",
+          "tokenId": 206677
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken word."
+                }
+              ],
+              "created": "2026-12-24T07:43:01+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "64cfed80-69ac-459d-a84b-134271727e84",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:43:01+00:00"
+      },
+      "id": "a3955dfb-5fe4-5df7-a722-dee07d704354",
+      "target": {
+        "end": {
+          "line": "KTU 1.77 3",
+          "occurrence": 1,
+          "offset": 30
+        },
+        "exact": "p[            ]",
+        "prefix": "       ]\n[    ]ybrk bʿl ",
+        "start": {
+          "line": "KTU 1.77 3",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "suffix": "\n[    ]bmṯ₂kḫ₂tm . l[   "
+      },
+      "words": [
+        {
+          "signSpan": "p[            ]            ",
+          "surface": "p",
+          "tokenId": 206678
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Not explained. The first letter may be the preposition b."
+                }
+              ],
+              "created": "2026-12-24T07:43:01+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "1410fc67-83e4-4a0b-b892-61f8677d8f89",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:43:01+00:00"
+      },
+      "id": "4a966569-c704-56eb-bb7d-39ce7b6e4052",
+      "target": {
+        "end": {
+          "line": "KTU 1.77 4",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "[    ]bmṯ₂kḫ₂tm . ",
+        "prefix": "brk bʿl p[            ]\n",
+        "start": {
+          "line": "KTU 1.77 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "l[         ]\n[   ]b/dym "
+      },
+      "words": [
+        {
+          "signSpan": "[    ]bmṯkḫtm   ",
+          "surface": "bmṯkḫtm",
+          "tokenId": 206679
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken word."
+                }
+              ],
+              "created": "2026-12-24T07:43:01+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "2a43e114-fe1e-4834-9686-830d771cd4f8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:43:01+00:00"
+      },
+      "id": "25ad0116-a32b-50c2-93c6-2f8e5e19d439",
+      "target": {
+        "end": {
+          "line": "KTU 1.77 4",
+          "occurrence": 1,
+          "offset": 30
+        },
+        "exact": "l[         ]",
+        "prefix": "    ]\n[    ]bmṯ₂kḫ₂tm . ",
+        "start": {
+          "line": "KTU 1.77 4",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "suffix": "\n[   ]b/dym kt mẓ₂k[    "
+      },
+      "words": [
+        {
+          "signSpan": "l[         ]         ",
+          "surface": "l",
+          "tokenId": 206680
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "It can be b ym, “on the day” or “in the sea”. KTU leaves open whether the first letter is b or d."
+                }
+              ],
+              "created": "2026-12-24T07:43:01+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "1998fe61-f338-4bf7-b0b4-fb57ce948141",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:43:01+00:00"
+      },
+      "id": "26a5400e-dab8-595f-bdb9-d138f729e3c0",
+      "target": {
+        "end": {
+          "line": "KTU 1.77 5",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "[   ]b/dym ",
+        "prefix": "mṯ₂kḫ₂tm . l[         ]\n",
+        "start": {
+          "line": "KTU 1.77 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "kt mẓ₂k[            ]"
+      },
+      "words": [
+        {
+          "signSpan": "[   ]bym  ",
+          "surface": "bym",
+          "tokenId": 206681
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "kt(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“A pitcher of mixed drink”: DULAT, after Dietrich and Loretz. For the word: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "79"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 79"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:43:01+00:00"
+            }
+          ],
+          "gloss": "pitcher, jar",
+          "id": "78f3584c-b7fa-4b36-b1c5-986c172834c1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01916"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. gender? sg. cstr. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:43:01+00:00"
+      },
+      "id": "53e0d3a7-f7b2-5462-9dbd-6bc6523774d6",
+      "target": {
+        "end": {
+          "line": "KTU 1.77 5",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "kt ",
+        "prefix": "l[         ]\n[   ]b/dym ",
+        "start": {
+          "line": "KTU 1.77 5",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "mẓ₂k[            ]"
+      },
+      "words": [
+        {
+          "signSpan": "kt ",
+          "surface": "kt",
+          "tokenId": 206682
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "m(s&ẓk/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, after Dietrich and Loretz. The usual spelling is msk."
+                }
+              ],
+              "created": "2026-12-24T07:43:01+00:00"
+            }
+          ],
+          "gloss": "mixed drink",
+          "id": "8e8bea10-c420-454d-9b61-9510015a47e4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02304"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. state? gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:43:01+00:00"
+      },
+      "id": "d0ccd245-3e48-51ac-bfa2-2686a94e5ca1",
+      "target": {
+        "end": {
+          "line": "KTU 1.77 5",
+          "occurrence": 1,
+          "offset": 32
+        },
+        "exact": "mẓ₂k[            ]",
+        "prefix": "        ]\n[   ]b/dym kt ",
+        "start": {
+          "line": "KTU 1.77 5",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "mẓk[            ]            ",
+          "surface": "mẓk",
+          "tokenId": 206683
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "c438dc575720f1ed75eddc63e004e8741c6287e238c09f5cecf9a2b002e33a23",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 1.77"
+}

@@ -1,7 +1,7 @@
 {
   "id": "ULR-05046",
   "language": "ugaritic",
-  "lemma": "gbb",
+  "lemma": "/g-b-b/",
   "pos": "verb",
   "senses": [
     {
@@ -26,6 +26,14 @@
       "evidence": "only candidate for this lemma",
       "key": "gbb",
       "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "key": "34:20",
+      "label": "√gbb",
+      "page": "34",
+      "source": "kwu"
     }
   ]
 }

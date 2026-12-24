@@ -1,0 +1,669 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Restored: Hawley 2003, p. 357."
+                }
+              ],
+              "created": "2026-12-24T13:06:18+00:00"
+            }
+          ],
+          "gloss": "to",
+          "id": "cca33040-6a29-4026-a285-f916ca2b4df3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:06:18+00:00"
+      },
+      "id": "d6e97375-3bac-5f9d-a4c1-4fdaf5f5fb83",
+      "target": {
+        "end": {
+          "line": "KTU 2.51 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "[l . ]",
+        "prefix": "[    ]x[    ]\n",
+        "start": {
+          "line": "KTU 2.51 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " pʿn . b[ʿly . ] [šbʿd]\n"
+      },
+      "words": [
+        {
+          "signSpan": "[l  ] ",
+          "surface": "l",
+          "tokenId": 216428
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "pˤn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“At the feet of my lord seven times and seven times from afar I fall”; largely restored: Hawley 2003, p. 357."
+                }
+              ],
+              "created": "2026-12-24T13:06:18+00:00"
+            }
+          ],
+          "gloss": "at the feet of",
+          "id": "ab3e2902-628f-4724-86fd-239a7502f655",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02813",
+              "sense": "ULR-02813-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. du. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "67f362c9-924b-532b-b444-899d24761796",
+      "target": {
+        "end": {
+          "line": "KTU 2.51 2",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "pʿn . ",
+        "prefix": "[    ]x[    ]\n[l . ] ",
+        "start": {
+          "line": "KTU 2.51 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "b[ʿly . ] [šbʿd]\nw . šbʿ"
+      },
+      "words": [
+        {
+          "signSpan": "pʿn . ",
+          "surface": "pˤn",
+          "tokenId": 216429
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bˤl(II)/+y",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end is restored: Hawley 2003, p. 357."
+                }
+              ],
+              "created": "2026-12-24T13:06:18+00:00"
+            }
+          ],
+          "gloss": "my lord",
+          "id": "816fcf36-5057-449a-8c19-4d8877e86d28",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01163"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen. + 1 c. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:06:18+00:00"
+      },
+      "id": "e5031460-3fac-57d2-be4d-ae1eaa2d0586",
+      "target": {
+        "end": {
+          "line": "KTU 2.51 2",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "exact": "b[ʿly . ]",
+        "prefix": "  ]x[    ]\n[l . ] pʿn . ",
+        "start": {
+          "line": "KTU 2.51 2",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": " [šbʿd]\nw . šbʿd [. ] [m"
+      },
+      "words": [
+        {
+          "signSpan": "b[ʿly  ] ",
+          "surface": "bˤly",
+          "tokenId": 216430
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šbˤd",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Restored: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "379"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 379"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T13:06:18+00:00"
+            }
+          ],
+          "gloss": "seven times",
+          "id": "52b2d552-54ca-4806-acca-504288fe703a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03869"
+            }
+          ],
+          "parallels": [],
+          "pos": "adv.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:06:18+00:00"
+      },
+      "id": "ccab066c-b596-5b63-85c7-a5d1392364ac",
+      "target": {
+        "end": {
+          "line": "KTU 2.51 2",
+          "occurrence": 1,
+          "offset": 29
+        },
+        "exact": "[šbʿd]",
+        "prefix": "\n[l . ] pʿn . b[ʿly . ] ",
+        "start": {
+          "line": "KTU 2.51 2",
+          "occurrence": 1,
+          "offset": 23
+        },
+        "suffix": "\nw . šbʿd [. ] [mrḥqtm ."
+      },
+      "words": [
+        {
+          "signSpan": "[šbʿd]",
+          "surface": "šbˤd",
+          "tokenId": 216431
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "f10f2147-5abb-49ef-83f2-68cae5627b0e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:06:18+00:00"
+      },
+      "id": "98ace54e-c8eb-52e5-a347-c03b3928a468",
+      "target": {
+        "end": {
+          "line": "KTU 2.51 3",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "w . ",
+        "prefix": " pʿn . b[ʿly . ] [šbʿd]\n",
+        "start": {
+          "line": "KTU 2.51 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "šbʿd [. ] [mrḥqtm . ] [q"
+      },
+      "words": [
+        {
+          "signSpan": "w . ",
+          "surface": "w",
+          "tokenId": 216432
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šbˤd",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Hawley 2003, p. 357; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "379"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 379"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T13:06:18+00:00"
+            }
+          ],
+          "gloss": "seven times",
+          "id": "3b9ea46d-21d3-4324-b2da-49749e3b78c1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03869"
+            }
+          ],
+          "parallels": [],
+          "pos": "adv.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:06:18+00:00"
+      },
+      "id": "cac9f97f-9618-5a78-a687-055ee7b56409",
+      "target": {
+        "end": {
+          "line": "KTU 2.51 3",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "šbʿd [. ]",
+        "prefix": " . b[ʿly . ] [šbʿd]\nw . ",
+        "start": {
+          "line": "KTU 2.51 3",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": " [mrḥqtm . ] [qlt]\nʿmk ["
+      },
+      "words": [
+        {
+          "signSpan": "šbʿd [ ] ",
+          "surface": "šbˤd",
+          "tokenId": 216433
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mrḥq(t/t~m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Restored: Hawley 2003, p. 357."
+                }
+              ],
+              "created": "2026-12-24T13:06:18+00:00"
+            }
+          ],
+          "gloss": "distance, from afar",
+          "id": "22cc72ee-5401-446e-aa87-9f7bb6b2534f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02294"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. acc. + encl. -m",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:06:18+00:00"
+      },
+      "id": "0aad577d-0c56-5efa-9888-0a4d8a657950",
+      "target": {
+        "end": {
+          "line": "KTU 2.51 3",
+          "occurrence": 1,
+          "offset": 25
+        },
+        "exact": "[mrḥqtm . ]",
+        "prefix": " ] [šbʿd]\nw . šbʿd [. ] ",
+        "start": {
+          "line": "KTU 2.51 3",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": " [qlt]\nʿmk [ . ]  šl[m] "
+      },
+      "words": [
+        {
+          "signSpan": "[mrḥqtm  ] ",
+          "surface": "mrḥqtm",
+          "tokenId": 216434
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ql[t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Restored: Hawley 2003, p. 357; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "648"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 648"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T13:06:18+00:00"
+            }
+          ],
+          "gloss": "to fall down",
+          "id": "794d7bbd-5a98-45db-936b-f8b1fb13b1bc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00266",
+              "sense": "ULR-00266-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 1 c. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "24ddeee8-34ed-5b45-a158-55d93fc10cf2",
+      "target": {
+        "end": {
+          "line": "KTU 2.51 3",
+          "occurrence": 1,
+          "offset": 31
+        },
+        "exact": "[qlt]",
+        "prefix": ". šbʿd [. ] [mrḥqtm . ] ",
+        "start": {
+          "line": "KTU 2.51 3",
+          "occurrence": 1,
+          "offset": 26
+        },
+        "suffix": "\nʿmk [ . ]  šl[m] [    ]"
+      },
+      "words": [
+        {
+          "signSpan": "[qlt]",
+          "surface": "qlt",
+          "tokenId": 216435
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤm(I)+k",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“With you … well-being”: the usual question about the health of the addressee; Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 196."
+                }
+              ],
+              "created": "2026-12-24T13:06:18+00:00"
+            }
+          ],
+          "gloss": "with you",
+          "id": "2e90d558-a54b-4a79-87bf-82c02d41290b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep. + 2 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T20:06:05+00:00"
+      },
+      "id": "403c2a63-51a8-5004-9c3f-4c46018e026e",
+      "target": {
+        "end": {
+          "line": "KTU 2.51 4",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "ʿmk ",
+        "prefix": " [. ] [mrḥqtm . ] [qlt]\n",
+        "start": {
+          "line": "KTU 2.51 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ . ]  šl[m] [    ]\n[   "
+      },
+      "words": [
+        {
+          "signSpan": "ʿmk ",
+          "surface": "ˤmk",
+          "tokenId": 216436
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šlm(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The last letter is restored: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 196."
+                }
+              ],
+              "created": "2026-12-24T13:06:18+00:00"
+            }
+          ],
+          "gloss": "peace, well-being",
+          "id": "e2bd92a6-7b97-4568-9ded-1ff3672e8f82",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03904"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:06:18+00:00"
+      },
+      "id": "9c136df8-6803-5b3c-95a7-ca5c115d35ab",
+      "target": {
+        "end": {
+          "line": "KTU 2.51 4",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "šl[m]",
+        "prefix": "tm . ] [qlt]\nʿmk [ . ]  ",
+        "start": {
+          "line": "KTU 2.51 4",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": " [    ]\n[    ]n[    ]x[ "
+      },
+      "words": [
+        {
+          "signSpan": "šl[m]",
+          "surface": "šlm",
+          "tokenId": 216439
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Broken."
+                }
+              ],
+              "created": "2026-12-24T13:06:18+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "c0b7bf02-27da-4f89-af0d-dec4374b1b1e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:06:18+00:00"
+      },
+      "id": "68ebe0a6-d89a-5255-aa77-760eacf7641c",
+      "target": {
+        "end": {
+          "line": "KTU 2.51 5",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "[    ]n[    ]x[    ]",
+        "prefix": "ʿmk [ . ]  šl[m] [    ]\n",
+        "start": {
+          "line": "KTU 2.51 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[    ]n[    ]x[    ]    ",
+          "surface": "nx",
+          "tokenId": 216441
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "bacbceea654ea8ee785c29071d6f6049a8d475a0163d6508f33eccced9d44f38",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 2.51"
+}

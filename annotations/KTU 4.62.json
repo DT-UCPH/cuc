@@ -1,0 +1,399 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "yn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A record of wine, sheep and birds; it belongs to the same text as KTU 4.60 and 4.61: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 270. The context is broken."
+                }
+              ],
+              "created": "2026-12-24T16:14:13+00:00"
+            }
+          ],
+          "gloss": "wine",
+          "id": "bbc0c382-52fb-4d1c-af94-dc06a8aff647",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03607"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:14:13+00:00"
+      },
+      "id": "40ab67be-b63e-5496-9feb-6543ba7f4cfa",
+      "target": {
+        "end": {
+          "line": "KTU 4.62 1",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "[           ]yn . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.62 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "š . aḥd\n[          ]š . "
+      },
+      "words": [
+        {
+          "signSpan": "[           ]yn   ",
+          "surface": "yn",
+          "tokenId": 222016
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "š/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“One sheep”."
+                }
+              ],
+              "created": "2026-12-24T16:14:13+00:00"
+            }
+          ],
+          "gloss": "sheep, ram",
+          "id": "ad55eae0-1387-4c44-9880-a980bff0b69d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03850"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:14:13+00:00"
+      },
+      "id": "9004774c-4527-5837-a247-a9e36a63a20c",
+      "target": {
+        "end": {
+          "line": "KTU 4.62 1",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "exact": "š . ",
+        "prefix": "[           ]yn . ",
+        "start": {
+          "line": "KTU 4.62 1",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "suffix": "aḥd\n[          ]š . nṣ ["
+      },
+      "words": [
+        {
+          "signSpan": "š . ",
+          "surface": "š",
+          "tokenId": 222017
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "aḥd/",
+          "comments": [],
+          "gloss": "one",
+          "id": "fe2fe578-f17d-476e-847f-849a746b75ae",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00975"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:14:13+00:00"
+      },
+      "id": "6ab7bdd6-db51-5f5b-b206-bd2082dcaf4e",
+      "target": {
+        "end": {
+          "line": "KTU 4.62 1",
+          "occurrence": 1,
+          "offset": 25
+        },
+        "exact": "aḥd",
+        "prefix": "[           ]yn . š . ",
+        "start": {
+          "line": "KTU 4.62 1",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "suffix": "\n[          ]š . nṣ [[x]"
+      },
+      "words": [
+        {
+          "signSpan": "aḥd",
+          "surface": "aḥd",
+          "tokenId": 222018
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Broken: the word may have been longer."
+                }
+              ],
+              "created": "2026-12-24T16:14:13+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "7728251e-f053-4492-95f4-d603efab3ba3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:14:13+00:00"
+      },
+      "id": "fdef3926-f29b-5cbd-98e5-13c6119e941c",
+      "target": {
+        "end": {
+          "line": "KTU 4.62 2",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "[          ]š . ",
+        "prefix": "          ]yn . š . aḥd\n",
+        "start": {
+          "line": "KTU 4.62 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "nṣ [[x]]al\n[            "
+      },
+      "words": [
+        {
+          "signSpan": "[          ]š   ",
+          "surface": "š",
+          "tokenId": 222019
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nṣ(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT."
+                }
+              ],
+              "created": "2026-12-24T16:14:13+00:00"
+            }
+          ],
+          "gloss": "bird",
+          "id": "7881bfa3-8850-4c41-993f-036489131a59",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02645"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. state? case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:14:13+00:00"
+      },
+      "id": "c5e3abf1-b4ae-518d-8e4f-e98757269a14",
+      "target": {
+        "end": {
+          "line": "KTU 4.62 2",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "nṣ ",
+        "prefix": "š . aḥd\n[          ]š . ",
+        "start": {
+          "line": "KTU 4.62 2",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "suffix": "[[x]]al\n[               "
+      },
+      "words": [
+        {
+          "signSpan": "nṣ ",
+          "surface": "nṣ",
+          "tokenId": 222020
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT considers al “not”. The context is broken."
+                }
+              ],
+              "created": "2026-12-24T16:14:13+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "218e4949-392f-4dbd-9fb1-2d9d0daa7cd6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:14:13+00:00"
+      },
+      "id": "91d074b9-5737-587f-a3f1-d2f019ce3cf7",
+      "target": {
+        "end": {
+          "line": "KTU 4.62 2",
+          "occurrence": 1,
+          "offset": 26
+        },
+        "exact": "[[x]]al",
+        "prefix": " aḥd\n[          ]š . nṣ ",
+        "start": {
+          "line": "KTU 4.62 2",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "suffix": "\n[               ]m xxx["
+      },
+      "words": [
+        {
+          "signSpan": "[[x]]al",
+          "surface": "xal",
+          "tokenId": 222021
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Broken: the word may have been longer."
+                }
+              ],
+              "created": "2026-12-24T16:14:13+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "a5658721-f6b5-44ae-8010-226152dd629e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:14:13+00:00"
+      },
+      "id": "2ece0778-59f2-57ef-9935-7260444e3ab0",
+      "target": {
+        "end": {
+          "line": "KTU 4.62 3",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "[               ]m ",
+        "prefix": "        ]š . nṣ [[x]]al\n",
+        "start": {
+          "line": "KTU 4.62 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "xxx[       ]"
+      },
+      "words": [
+        {
+          "signSpan": "[               ]m  ",
+          "surface": "m",
+          "tokenId": 222022
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "ecca47d72d38498fc4147319f987e5f08c32691739dd1611e1d39d209a7a0222",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.62"
+}

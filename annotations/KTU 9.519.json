@@ -1,0 +1,182 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A small fragment with a few signs: Bordreuil, Pardee and Roche-Hawley 2019, p. 276. Broken: too few signs are left to recognise the word."
+                }
+              ],
+              "created": "2026-12-24T16:20:42+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "fe4bb383-883b-4ac4-ab93-e8722746f8ac",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:42+00:00"
+      },
+      "id": "beec98d8-3b08-5d89-a37d-8450c0d5775b",
+      "target": {
+        "end": {
+          "line": "KTU 9.519 1",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "ʿ[…]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 9.519 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nmx[…]\nʿ[…]"
+      },
+      "words": [
+        {
+          "signSpan": "ʿ[…]",
+          "surface": "ˤ",
+          "tokenId": 190197
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2026-12-24T16:20:42+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "82047219-c26c-40c8-8c29-0a0ba31a0ff5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:42+00:00"
+      },
+      "id": "9d97dde5-8542-5479-973c-0a5e4077788d",
+      "target": {
+        "end": {
+          "line": "KTU 9.519 2",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "mx[…]",
+        "prefix": "ʿ[…]\n",
+        "start": {
+          "line": "KTU 9.519 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nʿ[…]"
+      },
+      "words": [
+        {
+          "signSpan": "mx[…]",
+          "surface": "mx",
+          "tokenId": 190198
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Broken: too few signs are left to recognise the word."
+                }
+              ],
+              "created": "2026-12-24T16:20:42+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "6ad37988-0ced-4aa2-8a1a-ae951278d39d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:42+00:00"
+      },
+      "id": "3265f269-ca0d-5db0-802a-eb2ea6b552fe",
+      "target": {
+        "end": {
+          "line": "KTU 9.519 3",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "ʿ[…]",
+        "prefix": "ʿ[…]\nmx[…]\n",
+        "start": {
+          "line": "KTU 9.519 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ʿ[…]",
+          "surface": "ˤ",
+          "tokenId": 190199
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "e5a9d8fce678cb842d3566793e1adb6cc17d7add3ca2b976402d43bb4f7e42ed",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 9.519"
+}

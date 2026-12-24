@@ -1,7 +1,7 @@
 {
   "id": "ULR-05308",
   "language": "ugaritic",
-  "lemma": "tġy",
+  "lemma": "/t-ġ-y/",
   "pos": "verb",
   "senses": [
     {
@@ -33,6 +33,21 @@
       "evidence": "same gloss",
       "key": "126:17",
       "label": "√tġy",
+      "page": "126",
+      "source": "kwu"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "tġt",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "key": "126:19",
+      "label": "tġt[ ]",
       "page": "126",
       "source": "kwu"
     }

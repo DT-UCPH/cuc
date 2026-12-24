@@ -1,0 +1,639 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken word."
+                }
+              ],
+              "created": "2026-12-24T07:30:59+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "354f2b84-a156-4ea6-ae9d-31c2937a273c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:30:59+00:00"
+      },
+      "id": "b5ad5644-eb9d-5680-bd78-72dd1eed4665",
+      "target": {
+        "end": {
+          "line": "KTU 1.153 1",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "[          ]q",
+        "prefix": "",
+        "start": {
+          "line": "KTU 1.153 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[         ]x\n[      ] ["
+      },
+      "words": [
+        {
+          "signSpan": "[          ]q",
+          "surface": "q",
+          "tokenId": 212645
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "dbḥ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The first letter is restored. The text can belong with the ritual KTU 1.40, where the word is frequent: Pardee 2000, p. 808."
+                }
+              ],
+              "created": "2026-12-24T07:30:59+00:00"
+            }
+          ],
+          "gloss": "sacrifice",
+          "id": "2c3c523e-0c77-41c4-8c4e-d6bf15119b38",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01212",
+              "sense": "ULR-01212-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. state? case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "6737f924-2dfd-5095-a3ed-6eb6292f9d5e",
+      "target": {
+        "end": {
+          "line": "KTU 1.153 3",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "[d]bḥ",
+        "prefix": "q\n[         ]x\n[      ] ",
+        "start": {
+          "line": "KTU 1.153 3",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\n[       ]kt\n[       ]ba"
+      },
+      "words": [
+        {
+          "signSpan": "[d]bḥ",
+          "surface": "dbḥ",
+          "tokenId": 212648
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken word."
+                }
+              ],
+              "created": "2026-12-24T07:30:59+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "0e674bc7-5fd3-44e9-8d00-bf2159325586",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:30:59+00:00"
+      },
+      "id": "cdc93270-1c5a-54a6-9fe7-b72d40f8e324",
+      "target": {
+        "end": {
+          "line": "KTU 1.153 4",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "[       ]kt",
+        "prefix": "      ]x\n[      ] [d]bḥ\n",
+        "start": {
+          "line": "KTU 1.153 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[       ]ba\n[       ]n "
+      },
+      "words": [
+        {
+          "signSpan": "[       ]kt",
+          "surface": "kt",
+          "tokenId": 212649
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken word."
+                }
+              ],
+              "created": "2026-12-24T07:30:59+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "6c5563df-8f7b-4157-a0a0-bcce642cc33d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:30:59+00:00"
+      },
+      "id": "b0ca1c67-320c-58da-be79-9db918ba9684",
+      "target": {
+        "end": {
+          "line": "KTU 1.153 5",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "[       ]ba",
+        "prefix": "    ] [d]bḥ\n[       ]kt\n",
+        "start": {
+          "line": "KTU 1.153 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[       ]n il\n[       ]"
+      },
+      "words": [
+        {
+          "signSpan": "[       ]ba",
+          "surface": "ba",
+          "tokenId": 212650
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken word."
+                }
+              ],
+              "created": "2026-12-24T07:30:59+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "84c984c7-c52f-40c0-aff7-ca5d32a700a0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:30:59+00:00"
+      },
+      "id": "c834c260-abdf-527c-91ad-905f245c5aa7",
+      "target": {
+        "end": {
+          "line": "KTU 1.153 6",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "[       ]n ",
+        "prefix": "[       ]kt\n[       ]ba\n",
+        "start": {
+          "line": "KTU 1.153 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "il\n[       ] [a]lp\n[    "
+      },
+      "words": [
+        {
+          "signSpan": "[       ]n  ",
+          "surface": "n",
+          "tokenId": 212651
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "il(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Probably “the sons of ʾIlu”, [b]n il: Pardee 2000, p. 808."
+                }
+              ],
+              "created": "2026-12-24T07:30:59+00:00"
+            }
+          ],
+          "gloss": "ʾIlu/Ilu/El",
+          "id": "9710b115-208c-4f42-b578-75569a162205",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-pby3d7"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:30:59+00:00"
+      },
+      "id": "30ee083f-fd8e-5d7e-a042-1a7aa0c9b9e1",
+      "target": {
+        "end": {
+          "line": "KTU 1.153 6",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "il",
+        "prefix": "\n[       ]ba\n[       ]n ",
+        "start": {
+          "line": "KTU 1.153 6",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "\n[       ] [a]lp\n[      "
+      },
+      "words": [
+        {
+          "signSpan": "il",
+          "surface": "il",
+          "tokenId": 212652
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "alp(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The restoration of the text edition. Pardee 2000, p. 808 restores ulp, “according to”, as in KTU 1.40."
+                }
+              ],
+              "created": "2026-12-24T07:30:59+00:00"
+            }
+          ],
+          "gloss": "ox, head of cattle",
+          "id": "79d728d2-c05f-4f40-bfa7-518286ef77c1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00743"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. state? case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:30:59+00:00"
+      },
+      "id": "fbdfde15-cf9f-58b0-816a-b555da4e8ad5",
+      "target": {
+        "end": {
+          "line": "KTU 1.153 7",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "[a]lp",
+        "prefix": "[       ]n il\n[       ] ",
+        "start": {
+          "line": "KTU 1.153 7",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "\n[        ]y\n[        ]z"
+      },
+      "words": [
+        {
+          "signSpan": "[a]lp",
+          "surface": "alp",
+          "tokenId": 212654
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken word."
+                }
+              ],
+              "created": "2026-12-24T07:30:59+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "c8496147-2d45-4862-936f-116b721d0659",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:30:59+00:00"
+      },
+      "id": "b41b4c37-040a-58e8-a23e-e7d2776d79fe",
+      "target": {
+        "end": {
+          "line": "KTU 1.153 8",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "[        ]y",
+        "prefix": "  ]n il\n[       ] [a]lp\n",
+        "start": {
+          "line": "KTU 1.153 8",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[        ]z\n[        ]r"
+      },
+      "words": [
+        {
+          "signSpan": "[        ]y",
+          "surface": "y",
+          "tokenId": 212655
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken word."
+                }
+              ],
+              "created": "2026-12-24T07:30:59+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "1b26057f-c943-4cb0-9d38-2cb06367d3f4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:30:59+00:00"
+      },
+      "id": "75bce6f6-e4d5-54aa-9201-94ef31de8a97",
+      "target": {
+        "end": {
+          "line": "KTU 1.153 9",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "[        ]z",
+        "prefix": "    ] [a]lp\n[        ]y\n",
+        "start": {
+          "line": "KTU 1.153 9",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[        ]r\n[        ]d"
+      },
+      "words": [
+        {
+          "signSpan": "[        ]z",
+          "surface": "z",
+          "tokenId": 212656
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken word."
+                }
+              ],
+              "created": "2026-12-24T07:30:59+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "36532113-c779-4895-9e04-1bb75dd6e722",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:30:59+00:00"
+      },
+      "id": "f9c7d4ea-cb75-5bd3-862c-4838e694ced1",
+      "target": {
+        "end": {
+          "line": "KTU 1.153 10",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "[        ]r",
+        "prefix": "[        ]y\n[        ]z\n",
+        "start": {
+          "line": "KTU 1.153 10",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[        ]d"
+      },
+      "words": [
+        {
+          "signSpan": "[        ]r",
+          "surface": "r",
+          "tokenId": 212657
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken word."
+                }
+              ],
+              "created": "2026-12-24T07:30:59+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "c79dd466-84bf-4810-b1e7-825a345b8a7e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:30:59+00:00"
+      },
+      "id": "f6a7687f-d623-50ce-8e60-433e973865e6",
+      "target": {
+        "end": {
+          "line": "KTU 1.153 11",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "[        ]d",
+        "prefix": "[        ]z\n[        ]r\n",
+        "start": {
+          "line": "KTU 1.153 11",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[        ]d",
+          "surface": "d",
+          "tokenId": 212658
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "231cf201a60e6fd0ebf71b9e081e24690cef388a0623bfeb3a3bf03e6f3cb4c8",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 1.153"
+}

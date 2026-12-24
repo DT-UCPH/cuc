@@ -50,15 +50,6 @@
       "by": "link-books",
       "decided": "review",
       "evidence": "same spelling only",
-      "key": "55:1",
-      "label": "ḫzr₂",
-      "page": "55",
-      "source": "kwu"
-    },
-    {
-      "by": "link-books",
-      "decided": "review",
-      "evidence": "same spelling only",
       "key": "179:1",
       "label": "ḫ/ḥzr",
       "page": "179",
@@ -71,6 +62,22 @@
       "label": "ḫzr",
       "page": "528",
       "source": "richter"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "1:|ʕ-ð-r|#8",
+      "label": "ḫāzir",
+      "source": "glos"
+    },
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "key": "55:15",
+      "label": "ḫzr₁",
+      "page": "55",
+      "source": "kwu"
     }
   ]
 }

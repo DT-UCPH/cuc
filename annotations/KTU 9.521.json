@@ -1,0 +1,68 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A small fragment with a few signs: Bordreuil, Pardee and Roche-Hawley 2019, p. 277. The letters cannot all be read."
+                }
+              ],
+              "created": "2026-12-24T16:20:57+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "4ebdb0c9-8f04-4703-9e6c-da0b4a0efe90",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:57+00:00"
+      },
+      "id": "4cbade48-1696-5f27-8cf3-ec27605212a9",
+      "target": {
+        "end": {
+          "line": "KTU 9.521 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "[…]mx[…]",
+        "prefix": "[…]xx[…]\n",
+        "start": {
+          "line": "KTU 9.521 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[…]mx[…]",
+          "surface": "mx",
+          "tokenId": 190204
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "d0927453e31ab4fdce2dde337df15e76aba5dd9f64bc4ff5998846e909103e5a",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 9.521"
+}

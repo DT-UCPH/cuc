@@ -51,10 +51,37 @@
       "label": "hnhmt",
       "page": "42",
       "source": "kwu"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "hnhmt",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1775",
+      "label": "hnmt",
+      "page": "340",
+      "source": "dulat"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "hnmt",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "key": "42:5",
+      "label": "hnmt",
+      "page": "42",
+      "source": "kwu"
     }
-  ],
-  "variants": [
-    "ULR-01477",
-    "ULR-05065"
   ]
 }

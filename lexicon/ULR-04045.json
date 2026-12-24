@@ -1,33 +1,5 @@
 {
   "id": "ULR-04045",
-  "language": "ugaritic",
-  "lemma": "ʔs̱p",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT ˀsp): verb 4; gloss: DULAT, LUPT",
-      "gloss": {
-        "de": "sammeln",
-        "en": "to gather",
-        "he": "לאסוף",
-        "ru": "собирать",
-        "uk": "збирати"
-      },
-      "id": "ULR-04045-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "anchor source",
-      "key": "652",
-      "label": "ʔs̱p",
-      "page": "111",
-      "source": "dulat"
-    }
-  ]
+  "mergedInto": "ULR-00442",
+  "note": "DULAT only refers from this form to the root"
 }

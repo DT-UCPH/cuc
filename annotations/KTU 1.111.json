@@ -5,50 +5,6 @@
         {
           "analysis": "il(I)/",
           "comments": [],
-          "gloss": "ʾIlu/Ilu/El",
-          "id": "5ee0eada-a1f7-5793-a136-584a2d2800f3",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-pby3d7",
-              "references": {
-                "glos": {
-                  "key": "1:|ʔ-l| (2)#2",
-                  "label": "|ʔ-l| (2) → ỉl",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "DN m. sg. cstr. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "il(I)/",
-          "comments": [],
-          "gloss": "ʾIlu/Ilu/El",
-          "id": "82488af7-1cb8-5269-b13d-7b62b1872f2b",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-pby3d7",
-              "references": {
-                "glos": {
-                  "key": "1:|ʔ-l| (2)#2",
-                  "label": "|ʔ-l| (2) → ỉl",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "DN m. sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "il(I)/",
-          "comments": [],
           "gloss": "god",
           "id": "21d7df37-4216-5e58-8541-c36d80d931a0",
           "language": "ugaritic",
@@ -70,24 +26,28 @@
         },
         {
           "analysis": "il(I)/",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The god PRZ”, with prz as a name: Pardee 2002, p. 92."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
           "gloss": "god",
-          "id": "b11e7346-c351-5889-97bf-01abea117022",
+          "id": "beb13204-ac14-4ad0-afef-840e68436e82",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-01551",
-              "references": {
-                "glos": {
-                  "key": "1:|ʔ-l| (2)#2",
-                  "label": "|ʔ-l| (2) → ỉl",
-                  "locator": "vol. 1"
-                }
-              }
+              "id": "ULR-01551"
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
+          "pos": "n. m. sg. abs. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -140,7 +100,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
+          "pos": "n. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -175,52 +135,60 @@
     {
       "alternatives": [
         {
-          "analysis": "lmd/",
-          "comments": [],
-          "gloss": "trained",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“For the space of three days”: Pardee 2002, p. 92; DULAT, md (III)."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
           "id": "533a9970-ccb3-5a92-bb73-b45d56a6e362",
           "language": "ugaritic",
-          "lexemes": [
+          "parallels": [],
+          "parts": [
             {
-              "id": "ULR-02023",
-              "references": {
-                "glos": {
-                  "key": "2:|l-m-d|#2",
-                  "label": "|l-m-d| → lmd",
-                  "locator": "vol. 2"
+              "analysis": "l(I)",
+              "gloss": "to, for",
+              "lexemes": [
+                {
+                  "id": "ULR-01983"
                 }
-              }
+              ],
+              "pos": "prep."
+            },
+            {
+              "analysis": "md(III)/",
+              "gloss": "duration",
+              "lexemes": [
+                {
+                  "id": "ULR-02081"
+                }
+              ],
+              "pos": "n. m. sg. cstr. gen."
             }
           ],
-          "parallels": [],
-          "pos": "adj. m. sg. cstr. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "lmd/",
-          "comments": [],
-          "gloss": "trained",
-          "id": "b7a79254-e424-549c-a5dc-25563da868e2",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-02023",
-              "references": {
-                "glos": {
-                  "key": "2:|l-m-d|#2",
-                  "label": "|l-m-d| → lmd",
-                  "locator": "vol. 2"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "adj. m. sg. abs. nom.",
+          "reading": "l md",
           "writingSystem": "alphabetic"
         },
         {
           "analysis": "lmd[:d",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The god has given the (following) instruction”, a different division of the text that DULAT mentions: DULAT, md (III)."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
           "gloss": "to teach",
           "id": "f7a61d24-c7c7-5474-83cf-abf64abb497f",
           "language": "ugaritic",
@@ -232,22 +200,6 @@
           ],
           "parallels": [],
           "pos": "vb D suffc. 3 m. sg.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "lmd[:d:w",
-          "comments": [],
-          "gloss": "to teach",
-          "id": "7e9c0f1d-f9ed-5d08-8a44-463d5b3e3d69",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00142",
-              "sense": "ULR-00142-2"
-            }
-          ],
-          "parallels": [],
-          "pos": "vb D suffc. 3 m. pl.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -300,7 +252,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num.",
+          "pos": "num. card. m. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -353,29 +305,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "ym(II)/~m",
-          "comments": [],
-          "gloss": "sea",
-          "id": "56814d82-ea2c-5b2f-b553-6af7794024a4",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-03591",
-              "references": {
-                "glos": {
-                  "key": "2:|y-m-m|#3",
-                  "label": "|y-m-m| → ym (A)",
-                  "locator": "vol. 2"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "n. m. sg. abs. nom. + encl. -m",
+          "pos": "n. m. pl. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -457,7 +387,31 @@
       "alternatives": [
         {
           "analysis": "!y!ˤrb(I)[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A rule for the ritual, “the king enters”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "311"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 311"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
           "gloss": "4) to enter",
           "id": "bd27b8cd-3e77-5c38-9c42-50a25970106b",
           "language": "ugaritic",
@@ -470,11 +424,12 @@
                   "label": "|ɣ-r-b| (1) → |ʕ-r-b| (A)",
                   "locator": "vol. 1"
                 }
-              }
+              },
+              "sense": "ULR-00479-1"
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. sg.",
+          "pos": "vb G prefc. long 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -555,8 +510,602 @@
     {
       "alternatives": [
         {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Written with a second ḫ by mistake. “Sacrifice (for)”; here a list of offerings in Hurrian begins: Pardee 2002, pp. 91–92."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "sacrifice, offering",
+          "id": "63981b88-c3d0-43b3-801a-6abea0f89d37",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-h0s0h3"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "4ffa076c-2d5d-597a-8b15-60a10ac50615",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 3",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "aṯ{ḫ}ḫlm ",
+        "prefix": "m . ll[[x]]m yʿrb\nmlk . ",
+        "start": {
+          "line": "KTU 1.111 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "in . atnd .\nild . tṯbd ."
+      },
+      "words": [
+        {
+          "signSpan": "aṯ{ḫ}ḫlm  ",
+          "surface": "aṯḫḫlm",
+          "tokenId": 210526
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“For ʾEne ʾAttanni”, “the god, the father”: Pardee 2002, p. 92."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "god",
+          "id": "3d772724-4340-424e-8d82-50dcb71b7409",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-wnchqv"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "7464b94a-e499-5ad1-9741-bc03a2b1bba7",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 3",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "in . ",
+        "prefix": "]]m yʿrb\nmlk . aṯ{ḫ}ḫlm ",
+        "start": {
+          "line": "KTU 1.111 3",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "suffix": "atnd .\nild . tṯbd . kmrb"
+      },
+      "words": [
+        {
+          "signSpan": "in . ",
+          "surface": "in",
+          "tokenId": 210527
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“For ʾEne ʾAttanni”, “the god, the father”: Pardee 2002, p. 92."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "for the father",
+          "id": "91aff7bd-5dff-4d96-8e60-0ab97571ca00",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-dy8yh4"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "6434e852-74dc-5658-a01b-2d0ef8f94232",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 3",
+          "occurrence": 1,
+          "offset": 26
+        },
+        "exact": "atnd .",
+        "prefix": "ʿrb\nmlk . aṯ{ḫ}ḫlm in . ",
+        "start": {
+          "line": "KTU 1.111 3",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "suffix": "\nild . tṯbd . kmrbnd .\nk"
+      },
+      "words": [
+        {
+          "signSpan": "atnd .",
+          "surface": "atnd",
+          "tokenId": 210528
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 92."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "for ʾIlu",
+          "id": "3b92b5d1-5d1b-459c-aea7-c0ab43d7ff8b",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-pby3d7"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "54308220-87fc-5d87-954e-95d1fa4ffd1e",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 4",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ild . ",
+        "prefix": " . aṯ{ḫ}ḫlm in . atnd .\n",
+        "start": {
+          "line": "KTU 1.111 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "tṯbd . kmrbnd .\nkḏġd in "
+      },
+      "words": [
+        {
+          "signSpan": "ild . ",
+          "surface": "ild",
+          "tokenId": 210529
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 92. The Hurrian god of the weather: Pardee 2002, p. 284."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "for Teššub",
+          "id": "55fcc3da-f917-4551-a909-3a0a6cb80eb1",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-03378"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "af92737e-243f-51b1-a12f-52c91bb787a6",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 4",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "tṯbd . ",
+        "prefix": "ḫ}ḫlm in . atnd .\nild . ",
+        "start": {
+          "line": "KTU 1.111 4",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "kmrbnd .\nkḏġd in prznd \n"
+      },
+      "words": [
+        {
+          "signSpan": "tṯbd . ",
+          "surface": "tṯbd",
+          "tokenId": 210530
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 92."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "for Kumarbi",
+          "id": "ec432f6f-6352-4abe-8eca-0c948b5c2585",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "ac12eb40-95ce-5fa0-b7f6-e4f707cc19c6",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 4",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "exact": "kmrbnd .",
+        "prefix": "n . atnd .\nild . tṯbd . ",
+        "start": {
+          "line": "KTU 1.111 4",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "\nkḏġd in prznd \nnkld . š"
+      },
+      "words": [
+        {
+          "signSpan": "kmrbnd .",
+          "surface": "kmrbnd",
+          "tokenId": 210531
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 92. The Hurrian moon-god: Pardee 2002, p. 280."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "for Kuḏuġ",
+          "id": "af8b8abc-9549-4d1c-811b-ee64363cf096",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "27ee3597-026a-5238-a6f6-c86be350d223",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 5",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "kḏġd ",
+        "prefix": ".\nild . tṯbd . kmrbnd .\n",
+        "start": {
+          "line": "KTU 1.111 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "in prznd \nnkld . šrpm . "
+      },
+      "words": [
+        {
+          "signSpan": "kḏġd ",
+          "surface": "kḏġd",
+          "tokenId": 210532
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“For the god of Prz(n)” or “for the gods of Prz”: Pardee 2002, pp. 92, 115."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "god",
+          "id": "7b32ca19-42bc-4e13-896b-34792b0bea7b",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-wnchqv"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "6600c87c-f21c-523a-9d04-804016788d55",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 5",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "in ",
+        "prefix": " . tṯbd . kmrbnd .\nkḏġd ",
+        "start": {
+          "line": "KTU 1.111 5",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "prznd \nnkld . šrpm . ʿṣr"
+      },
+      "words": [
+        {
+          "signSpan": "in ",
+          "surface": "in",
+          "tokenId": 210533
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“For the god of Prz(n)”: Pardee 2002, p. 92. The same name stands in line 1."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "for (the god of) Prz",
+          "id": "37dbc8b1-b1bb-42ed-a9b5-ae53bb8948a5",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "b094da6d-9deb-5629-bd92-02e78fc77bab",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 5",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "prznd ",
+        "prefix": "tṯbd . kmrbnd .\nkḏġd in ",
+        "start": {
+          "line": "KTU 1.111 5",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\nnkld . šrpm . ʿṣrm .\ngd"
+      },
+      "words": [
+        {
+          "signSpan": "prznd ",
+          "surface": "prznd",
+          "tokenId": 210534
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 92."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "for Nikkal",
+          "id": "e1a93cb2-e046-46aa-a063-d5cb153f7707",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-02527"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "273771d5-d9d2-543e-9e39-4d9b1013bb38",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 6",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "nkld . ",
+        "prefix": "kmrbnd .\nkḏġd in prznd \n",
+        "start": {
+          "line": "KTU 1.111 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "šrpm . ʿṣrm .\ngdm . klhn"
+      },
+      "words": [
+        {
+          "signSpan": "nkld . ",
+          "surface": "nkld",
+          "tokenId": 210535
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
           "analysis": "šrp/~m",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“As a burnt offering”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "334"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 334"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
           "gloss": "1) burnt sacrifice",
           "id": "6e0d9504-bb21-5f99-b73e-08c2fe2a2d78",
           "language": "ugaritic",
@@ -573,7 +1122,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. nom. + encl. -m",
+          "pos": "n. m. sg. abs. acc. + encl. -m",
           "writingSystem": "alphabetic"
         }
       ],
@@ -608,8 +1157,32 @@
     {
       "alternatives": [
         {
-          "analysis": "ˤṣr(I)/~m",
-          "comments": [],
+          "analysis": "ˤṣr(I)/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Two birds”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "334"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 334"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
           "gloss": "2) espec. domestic fowl",
           "id": "d6772198-8f2b-5951-9516-d0fa91edc9f6",
           "language": "ugaritic",
@@ -626,7 +1199,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. f. abs. nom. + encl. -m",
+          "pos": "n. f. du. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -661,21 +1234,25 @@
     {
       "alternatives": [
         {
-          "analysis": "gd(I)/m",
-          "comments": [],
-          "gloss": "coriander",
+          "analysis": "gd(y/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, kl."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
+          "gloss": "kid",
           "id": "3e798393-916d-5bb6-86df-23f44ebb32f4",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-01322",
-              "references": {
-                "glos": {
-                  "key": "1:|g-d(-d)| (1)#1",
-                  "label": "|g-d(-d)| (1) → gd (A)",
-                  "locator": "vol. 1"
-                }
-              }
+              "id": "ULR-0t7c8a"
             }
           ],
           "parallels": [],
@@ -683,23 +1260,43 @@
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "gd(II)/m",
-          "comments": [],
-          "gloss": "sinew",
-          "id": "96f1fd9a-67bc-5504-9db8-07b06f19f0a9",
+          "analysis": "gd(t/t=",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper and Pardee read gdt, “(birds,) all of them cut into pieces”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "245"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 245"
+                },
+                {
+                  "kind": "text",
+                  "text": "; Pardee 2002, p. 92."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
+          "gloss": "cut pieces",
+          "id": "a1a8ef78-31ed-48b5-b84f-b537d04035ae",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-01323",
-              "references": {
-                "glos": {
-                  "label": "|g-d(-d)| (2) → gd (B); |g-y-d| (1) → gd (C)"
-                }
-              }
+              "id": "ULR-05048"
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. abs. nom.",
+          "pos": "n. f. pl. abs. nom.",
+          "reading": "gdt",
           "writingSystem": "alphabetic"
         }
       ],
@@ -752,7 +1349,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. cstr. nom. + 3 f. pl. suff.",
+          "pos": "n. m. sg. cstr. nom. + 3 f. pl. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -909,27 +1506,7 @@
             }
           ],
           "parallels": [],
-          "pos": "DN m. sg. cstr. gen.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "yrḫ/",
-          "comments": [],
-          "gloss": "2) DN",
-          "id": "824597a7-e2d8-50a8-bd53-0a30f042ceaf",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-03662",
-              "references": {
-                "glos": {
-                  "label": "|n-ḳ-l| → nḳl; |w-r-x| → yrx"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "n. m. sg. cstr. gen.",
+          "pos": "DN m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -963,6 +1540,32 @@
     },
     {
       "alternatives": [
+        {
+          "analysis": "š(lm(II)/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee corrects the text to š<l>mm, “as a peace-offering”: Pardee 2002, p. 92."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
+          "gloss": "peace-offering, communion sacrifice",
+          "id": "9abd6cee-7d57-463f-a093-8d84fc4bc8d5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03905"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. case?",
+          "writingSystem": "alphabetic"
+        },
         {
           "analysis": "šm(m(I)/m",
           "comments": [],
@@ -1004,6 +1607,405 @@
           "signSpan": "šmm . ",
           "surface": "šmm",
           "tokenId": 210543
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Sacrifice (for)”, before the names of the gods: Pardee 2002, p. 92; Richter 2012, p. 520."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "sacrifice, offering",
+          "id": "d98138e2-9ff1-494a-b0bc-9ea440a30ad0",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-h0s0h3"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "098c7e5e-d873-51dc-8425-45461dbc3dab",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 8",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "aṯḫlm . ",
+        "prefix": " . klhn . š l yrḫ\nšmm . ",
+        "start": {
+          "line": "KTU 1.111 8",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "in ṯ[l]nd\nild . tṯbd . k"
+      },
+      "words": [
+        {
+          "signSpan": "aṯḫlm . ",
+          "surface": "aṯḫlm",
+          "tokenId": 210544
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The god Talanni”, as in KTU 1.132:4; Pardee reads atnd here, “the god, the father”: Pardee 2002, p. 92."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "god",
+          "id": "e97d5b82-6923-41b6-bf6f-e29ceb633e1b",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-wnchqv"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "0ce97112-4f16-5d0f-9a10-e3d951099db3",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 8",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "in ",
+        "prefix": ". š l yrḫ\nšmm . aṯḫlm . ",
+        "start": {
+          "line": "KTU 1.111 8",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "ṯ[l]nd\nild . tṯbd . km[r"
+      },
+      "words": [
+        {
+          "signSpan": "in ",
+          "surface": "in",
+          "tokenId": 210545
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“For Talanni”, as in KTU 1.132:4. Pardee reads atnd here, “for the father”, and marks the signs as damaged: Pardee 2002, pp. 91–92."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "for Talanni",
+          "id": "2a224f4d-5620-4b2c-8b11-fd5915fd0811",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "7f82d838-c3b5-5d9c-969e-113b05927ba6",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 8",
+          "occurrence": 1,
+          "offset": 23
+        },
+        "exact": "ṯ[l]nd",
+        "prefix": " l yrḫ\nšmm . aṯḫlm . in ",
+        "start": {
+          "line": "KTU 1.111 8",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "suffix": "\nild . tṯbd . km[rbnd]\nk"
+      },
+      "words": [
+        {
+          "signSpan": "ṯ[l]nd",
+          "surface": "ṯlnd",
+          "tokenId": 210546
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 92."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "for ʾIlu",
+          "id": "773b56de-26e0-491d-9c38-c80a93757b2f",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-pby3d7"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "0fa6e2aa-3308-551a-b169-813e08c5f13d",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 9",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ild . ",
+        "prefix": "šmm . aṯḫlm . in ṯ[l]nd\n",
+        "start": {
+          "line": "KTU 1.111 9",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "tṯbd . km[rbnd]\nkḏġd . š"
+      },
+      "words": [
+        {
+          "signSpan": "ild . ",
+          "surface": "ild",
+          "tokenId": 210547
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 92. The Hurrian god of the weather: Pardee 2002, p. 284."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "for Teššub",
+          "id": "1ec0ed34-2453-4055-ac0d-451f338b158c",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-03378"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "f0a19e58-101f-5531-831c-09bdaef3ee42",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 9",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "tṯbd . ",
+        "prefix": "aṯḫlm . in ṯ[l]nd\nild . ",
+        "start": {
+          "line": "KTU 1.111 9",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "km[rbnd]\nkḏġd . š . iyd["
+      },
+      "words": [
+        {
+          "signSpan": "tṯbd . ",
+          "surface": "tṯbd",
+          "tokenId": 210548
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 92."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "for Kumarbi",
+          "id": "676a295c-db63-4019-b559-c369d2155ce4",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "5ed5623d-7f91-5ce2-997b-f943cdd0a7ff",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 9",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "exact": "km[rbnd]",
+        "prefix": " in ṯ[l]nd\nild . tṯbd . ",
+        "start": {
+          "line": "KTU 1.111 9",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "\nkḏġd . š . iyd[ ] [aṯtb"
+      },
+      "words": [
+        {
+          "signSpan": "km[rbnd]",
+          "surface": "kmrbnd",
+          "tokenId": 210549
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 92. The Hurrian moon-god: Pardee 2002, p. 280."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "for Kuḏuġ",
+          "id": "92fd2699-bc4a-49b2-bb1c-cc8010171f84",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "31be4dcf-a5db-5667-938d-0f9a995940af",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 10",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "kḏġd . ",
+        "prefix": "d\nild . tṯbd . km[rbnd]\n",
+        "start": {
+          "line": "KTU 1.111 10",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "š . iyd[ ] [aṯtbd]\nin ar"
+      },
+      "words": [
+        {
+          "signSpan": "kḏġd . ",
+          "surface": "kḏġd",
+          "tokenId": 210550
         }
       ]
     },
@@ -1057,6 +2059,2247 @@
           "signSpan": "š . ",
           "surface": "š",
           "tokenId": 210551
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 92. The Hurrian form of the Mesopotamian god Ea: Pardee 2002, p. 278."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "for ʾEya",
+          "id": "0891f701-17d7-479d-a768-02c9232d1562",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "8d27b9c6-ff2d-5555-a7a4-21698a88ce6c",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 10",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "iyd[ ]",
+        "prefix": "d . km[rbnd]\nkḏġd . š . ",
+        "start": {
+          "line": "KTU 1.111 10",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": " [aṯtbd]\nin ardnd [     "
+      },
+      "words": [
+        {
+          "signSpan": "iyd[ ] ",
+          "surface": "iyd",
+          "tokenId": 210552
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 92. A god of war: Pardee 2002, p. 274."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "for ʾAṯtabi",
+          "id": "13eab3c4-4dee-416f-87b8-59818af98f69",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "1d0e9f82-9d4c-5b3e-ab7a-43cbbee3b147",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 10",
+          "occurrence": 1,
+          "offset": 25
+        },
+        "exact": "[aṯtbd]",
+        "prefix": "rbnd]\nkḏġd . š . iyd[ ] ",
+        "start": {
+          "line": "KTU 1.111 10",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "suffix": "\nin ardnd [        ]\nṯmg"
+      },
+      "words": [
+        {
+          "signSpan": "[aṯtbd]",
+          "surface": "aṯtbd",
+          "tokenId": 210553
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The Hurrian word for “god”: Pardee 2002, p. 92."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "god",
+          "id": "67a324d8-397e-48be-bdce-4e459fa623f6",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-wnchqv"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "a1ac68c3-45f6-5bdc-80c4-e828758bc1b9",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 11",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "in ",
+        "prefix": "ġd . š . iyd[ ] [aṯtbd]\n",
+        "start": {
+          "line": "KTU 1.111 11",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ardnd [        ]\nṯmgnd ."
+      },
+      "words": [
+        {
+          "signSpan": "in ",
+          "surface": "in",
+          "tokenId": 210554
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 92. “For the god ʾArde”; others see the word for “city”: Dietrich and Mayer, cited in Richter 2012, p. 516."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "for ʾArde",
+          "id": "a66a3aef-9314-40fa-b055-ca7bfd42e028",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "e9558bd3-f7f0-5e96-9a78-b7499b43e8fb",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 11",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "ardnd ",
+        "prefix": ". š . iyd[ ] [aṯtbd]\nin ",
+        "start": {
+          "line": "KTU 1.111 11",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "suffix": "[        ]\nṯmgnd . x[   "
+      },
+      "words": [
+        {
+          "signSpan": "ardnd ",
+          "surface": "ardnd",
+          "tokenId": 210555
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 92. The Hurrian sun-god: Pardee 2002, p. 284."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "for Šimegi",
+          "id": "9fecc6bb-9bc2-4fa8-9753-f7188ac44724",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-04833"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "4bdea6b2-dd35-5dc1-921f-95e549cf6cd3",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 12",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ṯmgnd . ",
+        "prefix": "bd]\nin ardnd [        ]\n",
+        "start": {
+          "line": "KTU 1.111 12",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "x[        ]\n[[xxxx]] \nʿl"
+      },
+      "words": [
+        {
+          "signSpan": "ṯmgnd . ",
+          "surface": "ṯmgnd",
+          "tokenId": 210557
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤlm(II)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“On the next day”; the rite of the second day begins: Pardee 2002, p. 92; DULAT."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "on the next day",
+          "id": "2f37cc58-1694-4b16-88ac-0622e185b880",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04138"
+            }
+          ],
+          "parallels": [],
+          "pos": "adv.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "694f90f0-e9af-56a6-90ed-97a127fac4ac",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 14",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ʿlm . ",
+        "prefix": ". x[        ]\n[[xxxx]] \n",
+        "start": {
+          "line": "KTU 1.111 14",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "x[       ]\n[[w]]b ṯn . a"
+      },
+      "words": [
+        {
+          "signSpan": "ʿlm . ",
+          "surface": "ˤlm",
+          "tokenId": 210560
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The scribe wiped out a w before the b. The edition used by Pardee has only traces here: Pardee 2002, p. 92."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "in",
+          "id": "c0a86365-02c1-419a-883c-44c8bcd6ecb1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "reading": "[[w]]b",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "0eddecdf-4641-54d6-9061-73cef63d7a02",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 15",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "[[w]]b ",
+        "prefix": "xxx]] \nʿlm . x[       ]\n",
+        "start": {
+          "line": "KTU 1.111 15",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ṯn . alpm\nb ṯlṯ . dqr ḥ["
+      },
+      "words": [
+        {
+          "signSpan": "[[w]]b  ",
+          "surface": "wb",
+          "tokenId": 210562
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Two bulls”: Pardee 2002, p. 92; DULAT s.v. alp."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "two",
+          "id": "f9b57254-80fb-43c8-aa7a-7e2446558b74",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04855"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. du. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "6d0420c6-1126-5cf4-8dae-a66311ada66b",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 15",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "ṯn . ",
+        "prefix": "ʿlm . x[       ]\n[[w]]b ",
+        "start": {
+          "line": "KTU 1.111 15",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "alpm\nb ṯlṯ . dqr ḥ[mr]\nš"
+      },
+      "words": [
+        {
+          "signSpan": "ṯn . ",
+          "surface": "ṯn",
+          "tokenId": 210563
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "alp(I)/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Two bulls”: Pardee 2002, p. 92; DULAT."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "ox, head of cattle",
+          "id": "a60b7085-182a-4019-8a2a-ccef1c6507a8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00743"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. du. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "0e7f451b-fb31-5c1c-859c-f0e44b8d13ea",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 15",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "alpm",
+        "prefix": " x[       ]\n[[w]]b ṯn . ",
+        "start": {
+          "line": "KTU 1.111 15",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "\nb ṯlṯ . dqr ḥ[mr]\nšbʿ ."
+      },
+      "words": [
+        {
+          "signSpan": "alpm",
+          "surface": "alpm",
+          "tokenId": 210564
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“On the third day”: Pardee 2002, p. 93; DULAT s.v. dqr."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "in",
+          "id": "5f776e53-4cf8-4730-9ac6-8e5818c50e90",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "9f7cf08c-0c4f-58b4-8586-bbdcebf423b3",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 16",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "b ",
+        "prefix": "     ]\n[[w]]b ṯn . alpm\n",
+        "start": {
+          "line": "KTU 1.111 16",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ṯlṯ . dqr ḥ[mr]\nšbʿ . al"
+      },
+      "words": [
+        {
+          "signSpan": "b ",
+          "surface": "b",
+          "tokenId": 210565
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯlṯ(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“On the third day”: Pardee 2002, p. 93. The rite of this day is written wholly in Ugaritic: Pardee 2002, p. 90."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "third",
+          "id": "571d39bf-10ce-4062-9799-35608b88936b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04825"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. ord. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "6d42230f-4de9-5159-808b-61cd8662e2c2",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 16",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ṯlṯ . ",
+        "prefix": "   ]\n[[w]]b ṯn . alpm\nb ",
+        "start": {
+          "line": "KTU 1.111 16",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "dqr ḥ[mr]\nšbʿ . alpm . l"
+      },
+      "words": [
+        {
+          "signSpan": "ṯlṯ . ",
+          "surface": "ṯlṯ",
+          "tokenId": 210566
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "dqr/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT: “a pot of …”. Pardee leaves the word untranslated: Pardee 2002, p. 93."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "pot, pan",
+          "id": "46309111-d615-4bd2-b372-d881337237cb",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01275"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "58d4dfb5-d199-525d-be3a-60d28a766ec7",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 16",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "dqr ",
+        "prefix": "[w]]b ṯn . alpm\nb ṯlṯ . ",
+        "start": {
+          "line": "KTU 1.111 16",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "ḥ[mr]\nšbʿ . alpm . l .\ni"
+      },
+      "words": [
+        {
+          "signSpan": "dqr ",
+          "surface": "dqr",
+          "tokenId": 210567
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Only the first letter is certain: Pardee 2002, pp. 92–93; DULAT."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "ec0d2e10-07f0-46a5-be03-b6d8f06d5543",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "989390a1-6128-5a3f-8fb8-f1499127c2e8",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 16",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "ḥ[mr]",
+        "prefix": "b ṯn . alpm\nb ṯlṯ . dqr ",
+        "start": {
+          "line": "KTU 1.111 16",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "\nšbʿ . alpm . l .\nil mlk"
+      },
+      "words": [
+        {
+          "signSpan": "ḥ[mr]",
+          "surface": "ḥmr",
+          "tokenId": 210568
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šbˤ(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Seven bulls”: Pardee 2002, p. 93; DULAT."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "seven",
+          "id": "99e0880b-d673-49be-ab4e-29bd29b22722",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03867"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "ee3323f7-7f64-57d5-868b-a36d0ea60587",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 17",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "šbʿ . ",
+        "prefix": " alpm\nb ṯlṯ . dqr ḥ[mr]\n",
+        "start": {
+          "line": "KTU 1.111 17",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "alpm . l .\nil mlk . š[[š"
+      },
+      "words": [
+        {
+          "signSpan": "šbʿ . ",
+          "surface": "šbˤ",
+          "tokenId": 210569
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "alp(I)/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Seven bulls”: Pardee 2002, p. 93; DULAT."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "ox, head of cattle",
+          "id": "a3cae8e6-a073-4faa-8ef9-19671cbec697",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00743"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "1ba4a59a-b7ab-509e-9e30-ce44d96d3648",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 17",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "alpm . ",
+        "prefix": "b ṯlṯ . dqr ḥ[mr]\nšbʿ . ",
+        "start": {
+          "line": "KTU 1.111 17",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "l .\nil mlk . š[[š]]bʿ . "
+      },
+      "words": [
+        {
+          "signSpan": "alpm . ",
+          "surface": "alpm",
+          "tokenId": 210570
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT s.v. alp: “seven head of cattle for the god Mlk”. Pardee reads ʿl, “to the debit account of”: Pardee 2002, pp. 92–93."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "to, for",
+          "id": "79a291b4-60e0-43dc-af50-8f2e49d7ceef",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "5fd57c61-49f5-5a32-8264-1e4474c5ec23",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 17",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "l .",
+        "prefix": " dqr ḥ[mr]\nšbʿ . alpm . ",
+        "start": {
+          "line": "KTU 1.111 17",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "\nil mlk . š[[š]]bʿ . ṯat"
+      },
+      "words": [
+        {
+          "signSpan": "l .",
+          "surface": "l",
+          "tokenId": 210571
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "il(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The god Milku”: Pardee 2002, p. 93; DULAT."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "god",
+          "id": "2558d2bf-65a5-4537-97f8-53cbd6815a84",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01551"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "4eb2f7bc-1944-51c8-afb5-21cf1d3ed987",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 18",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "il ",
+        "prefix": " ḥ[mr]\nšbʿ . alpm . l .\n",
+        "start": {
+          "line": "KTU 1.111 18",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "mlk . š[[š]]bʿ . ṯat l\nk"
+      },
+      "words": [
+        {
+          "signSpan": "il ",
+          "surface": "il",
+          "tokenId": 210572
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mlk(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A god, “king of the underworld”: Pardee 2002, p. 90; DULAT."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "Milku",
+          "id": "98bc2077-120a-4e74-be11-d1df3a8aa248",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-7yprfb"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "a09c21f8-5e7b-5b10-954b-11e67f5240af",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 18",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "mlk . ",
+        "prefix": "mr]\nšbʿ . alpm . l .\nil ",
+        "start": {
+          "line": "KTU 1.111 18",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "suffix": "š[[š]]bʿ . ṯat l\nkmlt . "
+      },
+      "words": [
+        {
+          "signSpan": "mlk . ",
+          "surface": "mlk",
+          "tokenId": 210573
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šbˤ(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The scribe wiped out a second š. “Seven ewes”: Pardee 2002, p. 93; DULAT."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "seven",
+          "id": "0ec801b0-f6fb-4fcf-bfb0-f3ede5d5eeb6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03867"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. cstr. nom.",
+          "reading": "š[[š]]bˤ",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "35bc52fb-667f-54ad-8475-0fee1710a310",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 18",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "š[[š]]bʿ . ",
+        "prefix": "ʿ . alpm . l .\nil mlk . ",
+        "start": {
+          "line": "KTU 1.111 18",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "ṯat l\nkmlt . d ʿṯtr š\nb "
+      },
+      "words": [
+        {
+          "signSpan": "š[[š]]bʿ   ",
+          "surface": "ššbˤ",
+          "tokenId": 210574
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯa(t/t=",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Seven ewes, perfect ones”: Pardee 2002, p. 93; DULAT s.v. kmlt."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "ewe",
+          "id": "ab00c1a2-23a9-4028-b927-438590952e88",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04755"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. pl. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "2bc213e6-1334-5ac5-8b7f-3d528ed35967",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 18",
+          "occurrence": 1,
+          "offset": 24
+        },
+        "exact": "ṯat ",
+        "prefix": "l .\nil mlk . š[[š]]bʿ . ",
+        "start": {
+          "line": "KTU 1.111 18",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "suffix": "l\nkmlt . d ʿṯtr š\nb . tr"
+      },
+      "words": [
+        {
+          "signSpan": "ṯat ",
+          "surface": "ṯat",
+          "tokenId": 210575
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Not in the readings of Pardee and DULAT. Dietrich and Mayer read l kmlt, “for the anger”, cited in DULAT s.v. kmlt."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "3165c309-3a72-4183-a766-0f27fdf50326",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "95bda900-f35d-5014-9edc-13052d225574",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 18",
+          "occurrence": 1,
+          "offset": 25
+        },
+        "exact": "l",
+        "prefix": "il mlk . š[[š]]bʿ . ṯat ",
+        "start": {
+          "line": "KTU 1.111 18",
+          "occurrence": 1,
+          "offset": 24
+        },
+        "suffix": "\nkmlt . d ʿṯtr š\nb . trḫ"
+      },
+      "words": [
+        {
+          "signSpan": "l",
+          "surface": "l",
+          "tokenId": 210576
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "kml(t/t=",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Perfect ones”, said of the ewes: Pardee 2002, p. 93; DULAT. “Anger”: de Moor, and Dietrich and Mayer, cited in DULAT."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "whole, perfect",
+          "id": "9aab66a8-4f45-4449-9098-12e038587adf",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01821"
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. f. pl. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "5341bd31-4a97-5983-b177-8e829139b5c2",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 19",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "kmlt . ",
+        "prefix": " mlk . š[[š]]bʿ . ṯat l\n",
+        "start": {
+          "line": "KTU 1.111 19",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "d ʿṯtr š\nb . trḫtt ar .\n"
+      },
+      "words": [
+        {
+          "signSpan": "kmlt . ",
+          "surface": "kmlt",
+          "tokenId": 210577
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Of ʿAṯtaru-Šadî”: Pardee 2002, p. 93."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "of",
+          "id": "b644a146-1217-47a5-a4d9-71233fb543a8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. m. sg. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "08fbae2e-cea7-5959-8be3-0797deee0131",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 19",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "d ",
+        "prefix": "š[[š]]bʿ . ṯat l\nkmlt . ",
+        "start": {
+          "line": "KTU 1.111 19",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "ʿṯtr š\nb . trḫtt ar .\nš "
+      },
+      "words": [
+        {
+          "signSpan": "d ",
+          "surface": "d",
+          "tokenId": 210578
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤṯtr/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“ʿAṯtaru-Šadî”, probably an astral god: Pardee 2002, pp. 90, 93."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "ʿAṯtaru",
+          "id": "2676ab05-037c-49dc-a8fc-e62acba20961",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04291"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "be4ba35f-89ec-5a63-846d-00d2a300c181",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 19",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "ʿṯtr ",
+        "prefix": "[š]]bʿ . ṯat l\nkmlt . d ",
+        "start": {
+          "line": "KTU 1.111 19",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "š\nb . trḫtt ar .\nš . lnh"
+      },
+      "words": [
+        {
+          "signSpan": "ʿṯtr ",
+          "surface": "ˤṯtr",
+          "tokenId": 210579
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "š(d(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The word is shortened: the full form is ʿṯtr šd: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "60"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 60"
+                },
+                {
+                  "kind": "text",
+                  "text": "; compare DULAT s.v. š."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "field, steppe",
+          "id": "ea748233-9cea-48c6-b7e5-1ef9842c93e2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03874"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "a182a797-5fb4-5b99-8e35-d4c9cd6fa2c4",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 19",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "š",
+        "prefix": "ʿ . ṯat l\nkmlt . d ʿṯtr ",
+        "start": {
+          "line": "KTU 1.111 19",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "\nb . trḫtt ar .\nš . lnh "
+      },
+      "words": [
+        {
+          "signSpan": "š",
+          "surface": "š",
+          "tokenId": 210580
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee reads d here, “this is the bride-price that you will request”: Pardee 2002, pp. 92–93. DULAT does not translate the word."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "513ab25f-7795-4b83-a9e3-325c4c1b1911",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "2907fda9-61f4-5c49-b3e0-b175056d081e",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 20",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "b . ",
+        "prefix": ". ṯat l\nkmlt . d ʿṯtr š\n",
+        "start": {
+          "line": "KTU 1.111 20",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "trḫtt ar .\nš . lnh . w l"
+      },
+      "words": [
+        {
+          "signSpan": "b . ",
+          "surface": "b",
+          "tokenId": 210581
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The bride-price that you will request”: Pardee 2002, p. 93. “The dowry that will be requested”, with a passive verb: DULAT s.v. arš. In the corpus the two words are divided in the wrong place, and the last letter stands in the next line."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "id": "6a9d9591-cfa7-4400-ab0f-04eda4b0e25e",
+          "language": "ugaritic",
+          "parallels": [],
+          "parts": [
+            {
+              "analysis": "trḫ(t/t",
+              "gloss": "bride price",
+              "lexemes": [
+                {
+                  "id": "ULR-03331"
+                }
+              ],
+              "pos": "n. f. sg. abs. nom."
+            },
+            {
+              "analysis": "!t=!(ʔ&arš[",
+              "gloss": "to request",
+              "lexemes": [
+                {
+                  "id": "ULR-00440",
+                  "sense": "ULR-00440-1"
+                }
+              ],
+              "pos": "vb G prefc. long 2 m. sg."
+            }
+          ],
+          "reading": "trḫt tarš",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The passive translation of DULAT s.v. arš."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "id": "d5e66bcf-6f28-46fb-a9ac-0a6a98bd270c",
+          "language": "ugaritic",
+          "parallels": [],
+          "parts": [
+            {
+              "analysis": "trḫ(t/t",
+              "gloss": "bride price",
+              "lexemes": [
+                {
+                  "id": "ULR-03331"
+                }
+              ],
+              "pos": "n. f. sg. abs. nom."
+            },
+            {
+              "analysis": "!t!(ʔ&arš[:pass",
+              "gloss": "to be requested",
+              "lexemes": [
+                {
+                  "id": "ULR-00440",
+                  "sense": "ULR-00440-3"
+                }
+              ],
+              "pos": "vb Gpass prefc. long 3 f. sg."
+            }
+          ],
+          "reading": "trḫt tarš",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "4eb515ad-c78e-5a78-b459-18bcb0ea98ee",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 21",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "trḫtt ar .\nš . ",
+        "prefix": "t l\nkmlt . d ʿṯtr š\nb . ",
+        "start": {
+          "line": "KTU 1.111 20",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "lnh . w l ib \ntk[[m]]ml "
+      },
+      "words": [
+        {
+          "signSpan": "trḫtt ",
+          "surface": "trḫtt",
+          "tokenId": 210582
+        },
+        {
+          "signSpan": "ar .",
+          "surface": "ar",
+          "tokenId": 210583
+        },
+        {
+          "signSpan": "š . ",
+          "surface": "š",
+          "tokenId": 210584
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)~n+h",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Of him”: Pardee 2002, p. 93; “from or for him”: DULAT."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "from, for",
+          "id": "17254fa9-8712-4a22-973b-1c29e86359bc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep. + 3 m. sg. suff. + encl. -n",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "e1a1a8cc-4b7a-5f68-9373-c2e91a188d5a",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 21",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "lnh . ",
+        "prefix": "tr š\nb . trḫtt ar .\nš . ",
+        "start": {
+          "line": "KTU 1.111 21",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "w l ib \ntk[[m]]ml . hy b"
+      },
+      "words": [
+        {
+          "signSpan": "lnh . ",
+          "surface": "lnh",
+          "tokenId": 210585
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "16435def-d4fc-4c43-9d11-ba6c379a5d1d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "e53aa39a-1311-5b0d-83a2-0057fad25058",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 21",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "w ",
+        "prefix": " . trḫtt ar .\nš . lnh . ",
+        "start": {
+          "line": "KTU 1.111 21",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "l ib \ntk[[m]]ml . hy bh\n"
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 210586
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“And to ʾIbbu”: Pardee 2002, p. 93."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "to, for",
+          "id": "b6a9df4f-9590-48cc-b138-914bb46776dc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "9f595b1e-0a34-55df-981b-0730ba68e1b3",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 21",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "l ",
+        "prefix": " trḫtt ar .\nš . lnh . w ",
+        "start": {
+          "line": "KTU 1.111 21",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "ib \ntk[[m]]ml . hy bh\nmt"
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 210587
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ib(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A lunar goddess: Pardee 2002, p. 90; DULAT."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "ʾIbbu",
+          "id": "96d40ab7-2501-4a4b-93ff-541f7a079acc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01511"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "5f6c681d-0956-5c73-9d57-f05124ab9962",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 21",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "ib ",
+        "prefix": "rḫtt ar .\nš . lnh . w l ",
+        "start": {
+          "line": "KTU 1.111 21",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "\ntk[[m]]ml . hy bh\nmth ."
+      },
+      "words": [
+        {
+          "signSpan": "ib ",
+          "surface": "ib",
+          "tokenId": 210588
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t=!kml[:d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The scribe wiped out an m. “You will transmit it in full”: Pardee 2002, p. 93. DULAT gives no meaning and points to the opinions collected by del Olmo Lete."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "to transmit in full",
+          "id": "acddda5b-7118-4f90-bce7-91bcd2de88ed",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00127"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D prefc. long 2 m. sg.",
+          "reading": "tk[[m]]ml",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "da435550-6261-5d1d-87b5-e4e3c699d6f0",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 22",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "tk[[m]]ml . ",
+        "prefix": " ar .\nš . lnh . w l ib \n",
+        "start": {
+          "line": "KTU 1.111 22",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "hy bh\nmth . l tšlm .\nʿln"
+      },
+      "words": [
+        {
+          "signSpan": "tk[[m]]ml   ",
+          "surface": "tkmml",
+          "tokenId": 210589
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "hy",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“As for her”: Pardee 2002, p. 93."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "she",
+          "id": "c0004b2c-efd5-44c8-9855-bcc837007483",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01495"
+            }
+          ],
+          "parallels": [],
+          "pos": "pers. pn. 3 f. sg. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "21772d67-b933-53fa-a2e0-0d5c8aa870d8",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 22",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "hy ",
+        "prefix": "h . w l ib \ntk[[m]]ml . ",
+        "start": {
+          "line": "KTU 1.111 22",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "bh\nmth . l tšlm .\nʿln  ."
+      },
+      "words": [
+        {
+          "signSpan": "hy ",
+          "surface": "hy",
+          "tokenId": 210590
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bhm(t/t+h=",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Her own cattle”; the word is divided between two lines: Pardee 2002, p. 93; DULAT."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "cattle",
+          "id": "842034c6-11ff-497e-9f73-3790657f472c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01032"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. cstr. acc. + 3 f. sg. suff.",
+          "reading": "bhmth",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "9b28070c-4b38-5143-bda0-d356a2a2f2cc",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 23",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "bh\nmth . ",
+        "prefix": " w l ib \ntk[[m]]ml . hy ",
+        "start": {
+          "line": "KTU 1.111 22",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "suffix": "l tšlm .\nʿln  ."
+      },
+      "words": [
+        {
+          "signSpan": "bh",
+          "surface": "bh",
+          "tokenId": 210591
+        },
+        {
+          "signSpan": "mth . ",
+          "surface": "mth",
+          "tokenId": 210592
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(II)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“She is not required to repay”: Pardee 2002, p. 93."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "not",
+          "id": "2c51598b-ad29-4431-b548-da2be8605e2b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01984"
+            }
+          ],
+          "parallels": [],
+          "pos": "neg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "l(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT s.v. tšlm: “as payment on his account”."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "to, for",
+          "id": "337549c4-6c53-439f-b11a-b7e178d631a3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "c75411e9-986c-5843-b4a1-387918ec528c",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 23",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "l ",
+        "prefix": "tk[[m]]ml . hy bh\nmth . ",
+        "start": {
+          "line": "KTU 1.111 23",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "tšlm .\nʿln  ."
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 210593
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t!šlm[:d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“She is not required to repay anything”: Pardee 2002, p. 93."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "to repay, make restitution",
+          "id": "dfad3eec-87fc-48a9-889b-280ad64d6f25",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00391",
+              "sense": "ULR-00391-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D prefc. long 3 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "tšlm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“As payment”: DULAT."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "payment",
+          "id": "dfb7cf92-fbe0-4426-bef8-24f307418695",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03361"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "be810f4d-4e63-52ce-a754-22783700b876",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 23",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "tšlm .",
+        "prefix": "[[m]]ml . hy bh\nmth . l ",
+        "start": {
+          "line": "KTU 1.111 23",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\nʿln  ."
+      },
+      "words": [
+        {
+          "signSpan": "tšlm .",
+          "surface": "tšlm",
+          "tokenId": 210594
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤl(I)~n",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“On this account”: Pardee 2002, p. 93; “on his account”: DULAT."
+                }
+              ],
+              "created": "2026-12-24T16:33:07+00:00"
+            }
+          ],
+          "gloss": "on, on account of",
+          "id": "181cf3ce-9af5-4189-8653-08375bd6ed09",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04129"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep. + encl. -n",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:33:07+00:00"
+      },
+      "id": "c585192f-ba16-5bc6-962f-8b1f0788415d",
+      "target": {
+        "end": {
+          "line": "KTU 1.111 24",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ʿln  .",
+        "prefix": " . hy bh\nmth . l tšlm .\n",
+        "start": {
+          "line": "KTU 1.111 24",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ʿln  .",
+          "surface": "ˤln",
+          "tokenId": 210595
         }
       ]
     }

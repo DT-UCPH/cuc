@@ -91,7 +91,7 @@ def test_a_list_with_a_mistake_is_refused(move):
 def test_the_command_rewrites_only_the_lexemes_that_change(tmp_path):
     folder = tmp_path / "lexicon"
     folder.mkdir()
-    for document in (lexeme(1, "a", "noun", ("dulat", "1"), ("lupt", "a")), lexeme(2, "/a/", "root", ("dulat", "2")),
+    for document in (lexeme(1, "bk", "noun", ("dulat", "1"), ("lupt", "a")), lexeme(2, "/b-k/", "root", ("dulat", "2")),
                      lexeme(3, "b", "noun", ("dulat", "3"))):
         (folder / f"{document['id']}.json").write_text(format_lexeme(document), encoding="utf-8")
     moves = tmp_path / "moves.json"

@@ -1,0 +1,199 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "yrḫ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A fragment of uncertain kind: Bordreuil, Pardee and Roche-Hawley 2019, p. 265. The word before it is lost: “moon”, the moon-god, or the end of a personal name: Bordreuil, Pardee and Roche-Hawley 2019, p. 265."
+                }
+              ],
+              "created": "2026-12-24T16:20:42+00:00"
+            }
+          ],
+          "gloss": "moon",
+          "id": "400619e5-f4dc-4377-b7d2-2e8dc849e4f6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03662",
+              "sense": "ULR-03662-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. state? case?",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "yrḫ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Bordreuil, Pardee and Roche-Hawley 2019, p. 265."
+                }
+              ],
+              "created": "2026-12-24T16:20:42+00:00"
+            }
+          ],
+          "gloss": "Yariḫu/Yarikh",
+          "id": "6c1a65bb-342f-41db-a323-0be35aecbb6c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-p3c61z"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "a41bdac7-77bd-51a5-acdb-94d65717cd41",
+      "target": {
+        "end": {
+          "line": "KTU 9.451 1",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "[…]yrḫ . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 9.451 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ʿl[…]\n[… ] xdlx[…]\n[…   "
+      },
+      "words": [
+        {
+          "signSpan": "[…]yrḫ   ",
+          "surface": "yrḫ",
+          "tokenId": 190122
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤl(I)",
+          "comments": [],
+          "gloss": "owed by",
+          "id": "a216b068-3d90-4f85-9a4c-4c94f1640e60",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04129",
+              "sense": "ULR-04129-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T20:06:05+00:00"
+      },
+      "id": "a49330a7-4596-57c3-9596-6bee4da1d93c",
+      "target": {
+        "end": {
+          "line": "KTU 9.451 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "ʿl[…]",
+        "prefix": "[…]yrḫ . ",
+        "start": {
+          "line": "KTU 9.451 1",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\n[… ] xdlx[…]\n[…       ]"
+      },
+      "words": [
+        {
+          "signSpan": "ʿl[…]",
+          "surface": "ˤl",
+          "tokenId": 190123
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2026-12-24T16:20:42+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "9b1b3d51-55b4-4f83-9f83-c945b36ad64b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:42+00:00"
+      },
+      "id": "ab951f78-a51a-50f8-9ca8-574e9b41f564",
+      "target": {
+        "end": {
+          "line": "KTU 9.451 2",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "xdlx[…]",
+        "prefix": "[…]yrḫ . ʿl[…]\n[… ] ",
+        "start": {
+          "line": "KTU 9.451 2",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "\n[…       ] x[…]"
+      },
+      "words": [
+        {
+          "signSpan": "xdlx[…]",
+          "surface": "xdlx",
+          "tokenId": 190125
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "6fde67db5a8765961d3a4d55c02baaf685b930285d9042ebaeeb6b932bba6a88",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 9.451"
+}

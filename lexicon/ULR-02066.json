@@ -2,7 +2,7 @@
   "homonym": "II",
   "id": "ULR-02066",
   "language": "ugaritic",
-  "lemma": "m-r(-r)/",
+  "lemma": "/m-r(-r)/",
   "pos": "verb",
   "senses": [
     {
@@ -18,6 +18,21 @@
       },
       "id": "ULR-02066-1",
       "pos": "verb"
+    },
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "evidence": "DULAT 569–570; KWU 78",
+      "gloss": {
+        "de": "segnen",
+        "en": "to bless",
+        "he": "לברך",
+        "ru": "благословлять",
+        "uk": "благословляти"
+      },
+      "id": "ULR-02066-2",
+      "pos": "verb",
+      "stem": "G"
     }
   ],
   "sources": [
@@ -54,6 +69,38 @@
       "label": "mrr",
       "page": "221",
       "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "mrr-II",
+      "note": "The meaning is the one of this lexeme",
+      "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "2838",
+      "label": "mrmr",
+      "page": "569",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "mrmr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "78:1",
+      "label": "√mrmr",
+      "page": "78",
+      "source": "kwu"
     }
   ]
 }

@@ -1,0 +1,1424 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A new word at the head of the text. Perhaps from Akkadian išparu “weaver” or šapru “pledge”: Bordreuil, Pardee and Roche-Hawley 2019, p. 155. The text lists debts in silver and in nʿr: Bordreuil, Pardee and Roche-Hawley 2019, pp. 153–154."
+                }
+              ],
+              "created": "2026-12-24T16:22:26+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "dea20e1d-503f-4ac3-9ac4-18bfa6c4bfe8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "7d8cd0f7-1e33-56a1-a5c7-13aa0dc591b7",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 1",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "iṯpr",
+        "prefix": "",
+        "start": {
+          "line": "KTU 9.488 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nṯlṯt . ksp . ʿl\nagdṯb b"
+      },
+      "words": [
+        {
+          "signSpan": "iṯpr",
+          "surface": "iṯpr",
+          "tokenId": 189854
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯlṯ(I)/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Three (shekels of) silver”: Bordreuil, Pardee and Roche-Hawley 2019, p. 154."
+                }
+              ],
+              "created": "2026-12-24T16:22:26+00:00"
+            }
+          ],
+          "gloss": "three",
+          "id": "60261e75-7ad2-4578-865a-5add76f56ad2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04824"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "2ca279bd-cfa5-5e89-bfac-0093d3914a42",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ṯlṯt . ",
+        "prefix": "iṯpr\n",
+        "start": {
+          "line": "KTU 9.488 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ksp . ʿl\nagdṯb bn . yrm\n"
+      },
+      "words": [
+        {
+          "signSpan": "ṯlṯt . ",
+          "surface": "ṯlṯt",
+          "tokenId": 189855
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ksp/",
+          "comments": [],
+          "gloss": "silver",
+          "id": "a162e81f-5c3c-4b44-a22a-48b4ddc730dd",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01912"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "a7e8a5ed-697c-5c17-b56f-33fbbc668844",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 2",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "ksp . ",
+        "prefix": "iṯpr\nṯlṯt . ",
+        "start": {
+          "line": "KTU 9.488 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "ʿl\nagdṯb bn . yrm\nṯqlm ."
+      },
+      "words": [
+        {
+          "signSpan": "ksp . ",
+          "surface": "ksp",
+          "tokenId": 189856
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤl(I)",
+          "comments": [],
+          "gloss": "owed by",
+          "id": "240041cb-d8e5-445e-bed9-65d0b348d75d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04129",
+              "sense": "ULR-04129-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T20:06:05+00:00"
+      },
+      "id": "92008076-cc11-53c7-8ca8-00776a26e04c",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 2",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "ʿl",
+        "prefix": "iṯpr\nṯlṯt . ksp . ",
+        "start": {
+          "line": "KTU 9.488 2",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "\nagdṯb bn . yrm\nṯqlm . k"
+      },
+      "words": [
+        {
+          "signSpan": "ʿl",
+          "surface": "ˤl",
+          "tokenId": 189857
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "agdṯb/",
+          "comments": [],
+          "gloss": "Agdṯb",
+          "id": "7890b718-c00f-498c-8d53-951b55873440",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00684"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "49ef8407-bd89-58cf-8de5-91555a81caf1",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "agdṯb ",
+        "prefix": "iṯpr\nṯlṯt . ksp . ʿl\n",
+        "start": {
+          "line": "KTU 9.488 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "bn . yrm\nṯqlm . ksp . ʿl"
+      },
+      "words": [
+        {
+          "signSpan": "agdṯb ",
+          "surface": "agdṯb",
+          "tokenId": 189858
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [],
+          "gloss": "son",
+          "id": "d5d03789-b7ab-4e6f-ba17-56e02cc61f94",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "d0bd2dd9-6b86-507e-9ac8-8b93dfa0bd1a",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 3",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "bn . ",
+        "prefix": "r\nṯlṯt . ksp . ʿl\nagdṯb ",
+        "start": {
+          "line": "KTU 9.488 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "yrm\nṯqlm . ksp . ʿl\nilyn"
+      },
+      "words": [
+        {
+          "signSpan": "bn . ",
+          "surface": "bn",
+          "tokenId": 189859
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yrm/",
+          "comments": [],
+          "gloss": "Yrm",
+          "id": "c8b264d7-de54-486c-817a-2fbc043f30aa",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03647"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "dfa8a2ea-7b58-5ce1-b199-673e2479f8cb",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 3",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "yrm",
+        "prefix": "t . ksp . ʿl\nagdṯb bn . ",
+        "start": {
+          "line": "KTU 9.488 3",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "\nṯqlm . ksp . ʿl\nilyn . "
+      },
+      "words": [
+        {
+          "signSpan": "yrm",
+          "surface": "yrm",
+          "tokenId": 189860
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯql/m",
+          "comments": [],
+          "gloss": "shekel",
+          "id": "80ec2c33-e3a8-4c6e-8294-e7575a1fbc0c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04894"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. du. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "9dead449-942b-5403-bb82-fa60c14d73c6",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 4",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ṯqlm . ",
+        "prefix": "ksp . ʿl\nagdṯb bn . yrm\n",
+        "start": {
+          "line": "KTU 9.488 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ksp . ʿl\nilyn . qrty\nṯql"
+      },
+      "words": [
+        {
+          "signSpan": "ṯqlm . ",
+          "surface": "ṯqlm",
+          "tokenId": 189861
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ksp/",
+          "comments": [],
+          "gloss": "silver",
+          "id": "f69e3b18-df51-4bfe-8959-67688e698fc8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01912"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "005d70c6-b0be-5580-b9de-77d7974521dd",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 4",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "ksp . ",
+        "prefix": "l\nagdṯb bn . yrm\nṯqlm . ",
+        "start": {
+          "line": "KTU 9.488 4",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "ʿl\nilyn . qrty\nṯql ksp ."
+      },
+      "words": [
+        {
+          "signSpan": "ksp . ",
+          "surface": "ksp",
+          "tokenId": 189862
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤl(I)",
+          "comments": [],
+          "gloss": "owed by",
+          "id": "7eba1868-1dc1-4e8a-be19-4437391c2066",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04129",
+              "sense": "ULR-04129-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T20:06:05+00:00"
+      },
+      "id": "78879207-4dd6-581f-ad85-d80e8454b254",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 4",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "ʿl",
+        "prefix": "b bn . yrm\nṯqlm . ksp . ",
+        "start": {
+          "line": "KTU 9.488 4",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "\nilyn . qrty\nṯql ksp . p"
+      },
+      "words": [
+        {
+          "signSpan": "ʿl",
+          "surface": "ˤl",
+          "tokenId": 189863
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ilyn/",
+          "comments": [],
+          "gloss": "Iliyanu",
+          "id": "d4b3d571-a844-49ea-9cf9-4a950c0a5633",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01599"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "7f9cb364-49de-522c-89c4-4186f931686c",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 5",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ilyn . ",
+        "prefix": "n . yrm\nṯqlm . ksp . ʿl\n",
+        "start": {
+          "line": "KTU 9.488 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "qrty\nṯql ksp . pdyn\nhzpy"
+      },
+      "words": [
+        {
+          "signSpan": "ilyn . ",
+          "surface": "ilyn",
+          "tokenId": 189864
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "qrty/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Bordreuil, Pardee and Roche-Hawley 2019, p. 154."
+                }
+              ],
+              "created": "2026-12-24T16:22:26+00:00"
+            }
+          ],
+          "gloss": "man of Qrt",
+          "id": "a8d13228-f81f-4525-ab36-4efe9217a664",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02917"
+            }
+          ],
+          "parallels": [],
+          "pos": "GN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "aa8ae956-a8ba-5384-b42a-4134c6f71ac0",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 5",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "qrty",
+        "prefix": "\nṯqlm . ksp . ʿl\nilyn . ",
+        "start": {
+          "line": "KTU 9.488 5",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\nṯql ksp . pdyn\nhzpy\nmṯl"
+      },
+      "words": [
+        {
+          "signSpan": "qrty",
+          "surface": "qrty",
+          "tokenId": 189865
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯql/",
+          "comments": [],
+          "gloss": "shekel",
+          "id": "64ace36a-cc5d-4f59-b752-daad2cd30a9c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04894"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "68a55a0d-4a93-516f-aff8-d500922a3eca",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 6",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "ṯql ",
+        "prefix": " . ksp . ʿl\nilyn . qrty\n",
+        "start": {
+          "line": "KTU 9.488 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ksp . pdyn\nhzpy\nmṯlṯm . "
+      },
+      "words": [
+        {
+          "signSpan": "ṯql ",
+          "surface": "ṯql",
+          "tokenId": 189866
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ksp/",
+          "comments": [],
+          "gloss": "silver",
+          "id": "26993189-e8d4-496d-82a6-fc79b5ef4878",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01912"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "cad8831f-070d-55ea-ac4d-e71d67c7b650",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 6",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "ksp . ",
+        "prefix": "sp . ʿl\nilyn . qrty\nṯql ",
+        "start": {
+          "line": "KTU 9.488 6",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "pdyn\nhzpy\nmṯlṯm . nʿr\nʿl"
+      },
+      "words": [
+        {
+          "signSpan": "ksp . ",
+          "surface": "ksp",
+          "tokenId": 189867
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "pdyn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The preposition ʿl “owed by” is missing before the name: Bordreuil, Pardee and Roche-Hawley 2019, p. 154."
+                }
+              ],
+              "created": "2026-12-24T16:22:26+00:00"
+            }
+          ],
+          "gloss": "Pdyn",
+          "id": "55e90a3d-bb53-4078-847e-c970fba3b12c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02682"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "bb715114-5eed-5879-91be-77fe372468ba",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 6",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "pdyn",
+        "prefix": "l\nilyn . qrty\nṯql ksp . ",
+        "start": {
+          "line": "KTU 9.488 6",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "\nhzpy\nmṯlṯm . nʿr\nʿl . b"
+      },
+      "words": [
+        {
+          "signSpan": "pdyn",
+          "surface": "pdyn",
+          "tokenId": 189868
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "hzpy(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Bordreuil, Pardee and Roche-Hawley 2019, p. 154."
+                }
+              ],
+              "created": "2026-12-24T16:22:26+00:00"
+            }
+          ],
+          "gloss": "man of Hzp",
+          "id": "6ad6b003-8fcd-4b10-8b16-528f92a4f729",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01502"
+            }
+          ],
+          "parallels": [],
+          "pos": "GN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "6d8b7097-47ac-59ec-8228-ce8173d1cb1f",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 7",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "hzpy",
+        "prefix": "n . qrty\nṯql ksp . pdyn\n",
+        "start": {
+          "line": "KTU 9.488 7",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nmṯlṯm . nʿr\nʿl . bn ybn"
+      },
+      "words": [
+        {
+          "signSpan": "hzpy",
+          "surface": "hzpy",
+          "tokenId": 189869
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mṯlṯ/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Two thirds (of a dd-measure)”: Bordreuil, Pardee and Roche-Hawley 2019, pp. 154–155; DULAT."
+                }
+              ],
+              "created": "2026-12-24T16:22:26+00:00"
+            }
+          ],
+          "gloss": "a third",
+          "id": "22313568-e0c2-40e5-ad0d-aea51998d168",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02473"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. du. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "1c5d80f5-a433-5317-bc33-e2648ddd121e",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 8",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "mṯlṯm . ",
+        "prefix": "rty\nṯql ksp . pdyn\nhzpy\n",
+        "start": {
+          "line": "KTU 9.488 8",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "nʿr\nʿl . bn ybn\nṯlṯ . mṯ"
+      },
+      "words": [
+        {
+          "signSpan": "mṯlṯm . ",
+          "surface": "mṯlṯm",
+          "tokenId": 189870
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nˤr(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "In apposition to the measure. A kind of flour or a cereal: Bordreuil, Pardee and Roche-Hawley 2019, p. 155."
+                }
+              ],
+              "created": "2026-12-24T16:22:26+00:00"
+            }
+          ],
+          "gloss": "a kind of flour",
+          "id": "a480b69e-5e29-4a04-8cc5-16423345a6ff",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02627"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "769d36a2-250b-5a19-b078-cfff5921cef1",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 8",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "nʿr",
+        "prefix": "ksp . pdyn\nhzpy\nmṯlṯm . ",
+        "start": {
+          "line": "KTU 9.488 8",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\nʿl . bn ybn\nṯlṯ . mṯlṯ "
+      },
+      "words": [
+        {
+          "signSpan": "nʿr",
+          "surface": "nˤr",
+          "tokenId": 189871
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤl(I)",
+          "comments": [],
+          "gloss": "owed by",
+          "id": "070060fd-cefe-4c41-bdfe-7c6b716a16ea",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04129",
+              "sense": "ULR-04129-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T20:06:05+00:00"
+      },
+      "id": "201dabf9-34d8-5464-967e-bae38dbd7310",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 9",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "ʿl . ",
+        "prefix": ". pdyn\nhzpy\nmṯlṯm . nʿr\n",
+        "start": {
+          "line": "KTU 9.488 9",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "bn ybn\nṯlṯ . mṯlṯ . nʿr\n"
+      },
+      "words": [
+        {
+          "signSpan": "ʿl . ",
+          "surface": "ˤl",
+          "tokenId": 189872
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [],
+          "gloss": "son",
+          "id": "51d429c1-15e4-48fe-b532-5bed36abd000",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "43750c47-5207-5033-ba7b-19aff84b17f0",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 9",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "bn ",
+        "prefix": "n\nhzpy\nmṯlṯm . nʿr\nʿl . ",
+        "start": {
+          "line": "KTU 9.488 9",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "ybn\nṯlṯ . mṯlṯ . nʿr\nʿl "
+      },
+      "words": [
+        {
+          "signSpan": "bn ",
+          "surface": "bn",
+          "tokenId": 189873
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ybn/",
+          "comments": [],
+          "gloss": "Ybn",
+          "id": "cb6f1472-927b-4ee4-8615-eaa749212f94",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03539"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "7395ed0b-7138-59aa-8d1c-5c120182fe2a",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 9",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "ybn",
+        "prefix": "zpy\nmṯlṯm . nʿr\nʿl . bn ",
+        "start": {
+          "line": "KTU 9.488 9",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\nṯlṯ . mṯlṯ . nʿr\nʿl . q"
+      },
+      "words": [
+        {
+          "signSpan": "ybn",
+          "surface": "ybn",
+          "tokenId": 189874
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯlṯ(I)/",
+          "comments": [],
+          "gloss": "three",
+          "id": "866171be-f156-42a2-8ebf-3031397db5c8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04824"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "b78cd4e5-368f-554d-95fb-27ccd8d1cdbb",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 10",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ṯlṯ . ",
+        "prefix": "mṯlṯm . nʿr\nʿl . bn ybn\n",
+        "start": {
+          "line": "KTU 9.488 10",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "mṯlṯ . nʿr\nʿl . qrt .\nil"
+      },
+      "words": [
+        {
+          "signSpan": "ṯlṯ . ",
+          "surface": "ṯlṯ",
+          "tokenId": 189875
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mṯlṯ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Three thirds”; a plural in the construct state: Bordreuil, Pardee and Roche-Hawley 2019, p. 155."
+                }
+              ],
+              "created": "2026-12-24T16:22:26+00:00"
+            }
+          ],
+          "gloss": "a third",
+          "id": "83ed2c20-3c1a-4265-b674-97cd8f731382",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02473"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "38d5fc0a-823a-509a-90cf-0b62108d7943",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 10",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "mṯlṯ . ",
+        "prefix": ". nʿr\nʿl . bn ybn\nṯlṯ . ",
+        "start": {
+          "line": "KTU 9.488 10",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "nʿr\nʿl . qrt .\nilyn . ʿr"
+      },
+      "words": [
+        {
+          "signSpan": "mṯlṯ . ",
+          "surface": "mṯlṯ",
+          "tokenId": 189876
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nˤr(II)/",
+          "comments": [],
+          "gloss": "a kind of flour",
+          "id": "c3719356-b85d-4630-9d74-7beadcc3a439",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02627"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "abfd61bf-5a2e-5516-9231-8a2201789495",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 10",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "nʿr",
+        "prefix": "l . bn ybn\nṯlṯ . mṯlṯ . ",
+        "start": {
+          "line": "KTU 9.488 10",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "\nʿl . qrt .\nilyn . ʿrbn"
+      },
+      "words": [
+        {
+          "signSpan": "nʿr",
+          "surface": "nˤr",
+          "tokenId": 189877
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤl(I)",
+          "comments": [],
+          "gloss": "owed by",
+          "id": "22769901-7e32-4bda-8451-c418dbd6f3a2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04129",
+              "sense": "ULR-04129-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T20:06:05+00:00"
+      },
+      "id": "642e621e-e163-5342-87ea-bcb3bfdb49ee",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 11",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "ʿl . ",
+        "prefix": "bn ybn\nṯlṯ . mṯlṯ . nʿr\n",
+        "start": {
+          "line": "KTU 9.488 11",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "qrt .\nilyn . ʿrbn"
+      },
+      "words": [
+        {
+          "signSpan": "ʿl . ",
+          "surface": "ˤl",
+          "tokenId": 189878
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "qrt(III)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The town of Qrt; a personal name of the same form is not excluded: Bordreuil, Pardee and Roche-Hawley 2019, p. 155."
+                }
+              ],
+              "created": "2026-12-24T16:22:26+00:00"
+            }
+          ],
+          "gloss": "Qrt",
+          "id": "da051b21-85c9-4175-af43-cacfb7e63916",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02915"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "1c2bc44f-55c2-523a-8f43-74710742fce2",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 11",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "qrt .",
+        "prefix": "n\nṯlṯ . mṯlṯ . nʿr\nʿl . ",
+        "start": {
+          "line": "KTU 9.488 11",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "\nilyn . ʿrbn"
+      },
+      "words": [
+        {
+          "signSpan": "qrt .",
+          "surface": "qrt",
+          "tokenId": 189879
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ilyn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Perhaps the same man as the debtor in line 5: Bordreuil, Pardee and Roche-Hawley 2019, p. 155."
+                }
+              ],
+              "created": "2026-12-24T16:22:26+00:00"
+            }
+          ],
+          "gloss": "Iliyanu",
+          "id": "9a523e28-fbb3-4ae3-94a3-9d9eb8c3a463",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01599"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "17c2ba20-7c32-5071-98e8-44ff5e779421",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 12",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ilyn . ",
+        "prefix": ". mṯlṯ . nʿr\nʿl . qrt .\n",
+        "start": {
+          "line": "KTU 9.488 12",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ʿrbn"
+      },
+      "words": [
+        {
+          "signSpan": "ilyn . ",
+          "surface": "ilyn",
+          "tokenId": 189880
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤrbn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Ilyn is the guarantor”: Bordreuil, Pardee and Roche-Hawley 2019, pp. 154–155; DULAT."
+                }
+              ],
+              "created": "2026-12-24T16:22:26+00:00"
+            }
+          ],
+          "gloss": "guarantor",
+          "id": "3b6aa456-59b1-4523-b165-7af9540c6213",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04221"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:22:26+00:00"
+      },
+      "id": "68983622-33e8-5abd-9391-518ac55f76d0",
+      "target": {
+        "end": {
+          "line": "KTU 9.488 12",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "ʿrbn",
+        "prefix": ". nʿr\nʿl . qrt .\nilyn . ",
+        "start": {
+          "line": "KTU 9.488 12",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ʿrbn",
+          "surface": "ˤrbn",
+          "tokenId": 189881
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "36abf7200d2f1f8d692d6fa3885254e664b59d1c990d1c12b4974a4d6085234e",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 9.488"
+}

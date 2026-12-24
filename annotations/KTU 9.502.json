@@ -1,0 +1,68 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A small fragment with a few signs: Bordreuil, Pardee and Roche-Hawley 2019, p. 271. Broken: the word may have been longer."
+                }
+              ],
+              "created": "2026-12-24T16:20:01+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "83021ace-0e9f-4f79-97e0-bdeeecfcf01e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:01+00:00"
+      },
+      "id": "1fd09352-a219-558b-99a6-900cd5fb7a03",
+      "target": {
+        "end": {
+          "line": "KTU 9.502 1",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "[…]šm[    ]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 9.502 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[…]šm[    ]    ",
+          "surface": "šm",
+          "tokenId": 190170
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "5d7df3e29bccd26198c453c4315665f194731808e3d827ee10819189c3818f7d",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 9.502"
+}

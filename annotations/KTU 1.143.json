@@ -1,0 +1,741 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "kbd(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“This is the liver model of”: Pardee 2002, p. 128; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "848"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 848"
+                },
+                {
+                  "kind": "text",
+                  "text": "; DULAT."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "liver",
+          "id": "49ecbc6f-3e65-4010-891c-04a30ee487d7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01743",
+              "sense": "ULR-01743-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T20:06:05+00:00"
+      },
+      "id": "fe9fe963-6521-541b-bdb3-3d9cdb3c4700",
+      "target": {
+        "end": {
+          "line": "KTU 1.143 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "kbd . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 1.143 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "dt ypt\nbn yknʿ\nk yptḥ . "
+      },
+      "words": [
+        {
+          "signSpan": "kbd . ",
+          "surface": "kbd",
+          "tokenId": 212183
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "dt",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The feminine form shows that “liver” is feminine: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "56"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 56"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "285"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 285"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "of",
+          "id": "91d1051f-a9a2-4cad-92fc-26bd676808fe",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01288",
+              "sense": "ULR-01288-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. f. sg. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "e852eebd-9eff-5381-a8e6-792b5f76a1d5",
+      "target": {
+        "end": {
+          "line": "KTU 1.143 1",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "dt ",
+        "prefix": "kbd . ",
+        "start": {
+          "line": "KTU 1.143 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "ypt\nbn yknʿ\nk yptḥ . yrk"
+      },
+      "words": [
+        {
+          "signSpan": "dt ",
+          "surface": "dt",
+          "tokenId": 212184
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ypt(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 128; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "848"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 848"
+                },
+                {
+                  "kind": "text",
+                  "text": "; DULAT."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "Ypt",
+          "id": "2fb49758-59be-4774-aed8-0a2bd0c76f08",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03624"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:07:03+00:00"
+      },
+      "id": "503c81bd-3e23-5de2-be85-513a9dabcc4c",
+      "target": {
+        "end": {
+          "line": "KTU 1.143 1",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "ypt",
+        "prefix": "kbd . dt ",
+        "start": {
+          "line": "KTU 1.143 1",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\nbn yknʿ\nk yptḥ . yrk\nhn"
+      },
+      "words": [
+        {
+          "signSpan": "ypt",
+          "surface": "ypt",
+          "tokenId": 212185
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [],
+          "gloss": "son",
+          "id": "1185e6c0-623d-4498-9ef1-51e32ed266a6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:07:03+00:00"
+      },
+      "id": "128d6c8f-e481-5e7d-add7-bd1824dae7e7",
+      "target": {
+        "end": {
+          "line": "KTU 1.143 2",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "bn ",
+        "prefix": "kbd . dt ypt\n",
+        "start": {
+          "line": "KTU 1.143 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "yknʿ\nk yptḥ . yrk\nhnd"
+      },
+      "words": [
+        {
+          "signSpan": "bn ",
+          "surface": "bn",
+          "tokenId": 212186
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yknˤ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 128; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "848"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 848"
+                },
+                {
+                  "kind": "text",
+                  "text": "; DULAT."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "Yknʿ",
+          "id": "63490f82-8df2-44b4-919a-fbd1b8f30cfd",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03581"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:07:03+00:00"
+      },
+      "id": "3570e3e8-c50a-5eb0-9774-5e8629705498",
+      "target": {
+        "end": {
+          "line": "KTU 1.143 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "yknʿ",
+        "prefix": "kbd . dt ypt\nbn ",
+        "start": {
+          "line": "KTU 1.143 2",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "suffix": "\nk yptḥ . yrk\nhnd"
+      },
+      "words": [
+        {
+          "signSpan": "yknʿ",
+          "surface": "yknˤ",
+          "tokenId": 212187
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "k(III)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 128; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "694"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 694"
+                },
+                {
+                  "kind": "text",
+                  "text": "; DULAT."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "when",
+          "id": "7057f88f-4247-4dce-980f-ee620448d2e0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01734"
+            }
+          ],
+          "parallels": [],
+          "pos": "compl.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:07:03+00:00"
+      },
+      "id": "c651c8a2-6867-5c30-aedc-f00abcd2cd42",
+      "target": {
+        "end": {
+          "line": "KTU 1.143 3",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "k ",
+        "prefix": "kbd . dt ypt\nbn yknʿ\n",
+        "start": {
+          "line": "KTU 1.143 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "yptḥ . yrk\nhnd"
+      },
+      "words": [
+        {
+          "signSpan": "k ",
+          "surface": "k",
+          "tokenId": 212188
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!(]n]ptḥ[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“When this month was about to begin”: Pardee 2002, p. 128, vocalized as an N stem in Pardee 2000, p. 774."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "to be opened, begin",
+          "id": "c740383c-3adf-4120-acdf-8bfc89642ce8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00255",
+              "sense": "ULR-00255-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb N prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y!ptḥ[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“When he was about to open”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "694"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 694"
+                },
+                {
+                  "kind": "text",
+                  "text": ", with an uncertain object."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "to open",
+          "id": "1083f83f-e3c9-41b0-b2c1-8a60c3075a16",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00255",
+              "sense": "ULR-00255-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y!ptḥ[:pass",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“When this side (of the liver) was opened”: DULAT, where the N stem is possible too."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "to be opened",
+          "id": "37456481-18dd-4d51-b0bb-27397792811f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00255",
+              "sense": "ULR-00255-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Gpass prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "5bdffed6-5bec-5a1c-b6a8-9ec2cd7ee30e",
+      "target": {
+        "end": {
+          "line": "KTU 1.143 3",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "yptḥ . ",
+        "prefix": "kbd . dt ypt\nbn yknʿ\nk ",
+        "start": {
+          "line": "KTU 1.143 3",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "yrk\nhnd"
+      },
+      "words": [
+        {
+          "signSpan": "yptḥ . ",
+          "surface": "yptḥ",
+          "tokenId": 212189
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yrḫ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Read as yrḫ: Pardee 2002, p. 128; Pardee 2000, p. 774. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "694"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 694"
+                },
+                {
+                  "kind": "text",
+                  "text": " has the same letters or yry, with a question mark."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "month",
+          "id": "bb35cebc-5af1-40ef-be6f-1a2b615aa2c4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03662",
+              "sense": "ULR-03662-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "reading": "yrḫ",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "yrk/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The reading of the text edition, a side of the liver: DULAT. Against this: Pardee 2000, p. 774."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "side",
+          "id": "4396c7e6-09e2-4e46-9183-a8e62ff5a473",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03645"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "6972c5f9-56ee-5fd7-99ba-3b9649b6807d",
+      "target": {
+        "end": {
+          "line": "KTU 1.143 3",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "yrk",
+        "prefix": "dt ypt\nbn yknʿ\nk yptḥ . ",
+        "start": {
+          "line": "KTU 1.143 3",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\nhnd"
+      },
+      "words": [
+        {
+          "signSpan": "yrk",
+          "surface": "yrk",
+          "tokenId": 212190
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "hnd",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 128; Pardee 2000, p. 774; DULAT."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "this",
+          "id": "150aa04c-633f-47a9-bd98-eaf84d7af121",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-89y06f"
+            }
+          ],
+          "parallels": [],
+          "pos": "dem. pn. m. sg. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "hnd",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "As the object: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "694"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 694"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:07:03+00:00"
+            }
+          ],
+          "gloss": "this",
+          "id": "69340d1b-06a5-4018-a018-78de675d1042",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-89y06f"
+            }
+          ],
+          "parallels": [],
+          "pos": "dem. pn. gender? sg. acc.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:07:03+00:00"
+      },
+      "id": "70c4ca43-d2d3-52dd-a30d-e1a480478c3c",
+      "target": {
+        "end": {
+          "line": "KTU 1.143 4",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "hnd",
+        "prefix": "pt\nbn yknʿ\nk yptḥ . yrk\n",
+        "start": {
+          "line": "KTU 1.143 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "hnd",
+          "surface": "hnd",
+          "tokenId": 212191
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "d34468c10757e0a08dbfac9640275888519135d2c1758fe2973f91de9036cd31",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 1.143"
+}

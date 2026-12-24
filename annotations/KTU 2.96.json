@@ -1,0 +1,125 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Only two letters are preserved."
+                }
+              ],
+              "created": "2026-12-24T13:10:45+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "9f927b57-094c-4ad1-bb14-de710c537a69",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:10:45+00:00"
+      },
+      "id": "a059933e-e7da-5f78-acf8-0c03a361d8f0",
+      "target": {
+        "end": {
+          "line": "KTU 2.96 1",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "[    ]mi[     ]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 2.96 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[    ]ml[     ]"
+      },
+      "words": [
+        {
+          "signSpan": "[    ]mi[     ]     ",
+          "surface": "mi",
+          "tokenId": 218066
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Broken."
+                }
+              ],
+              "created": "2026-12-24T13:10:45+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "f5d6f69a-b6f2-4f59-af73-638052d15935",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:10:45+00:00"
+      },
+      "id": "52e83565-409e-5ee6-bf87-55a9470f8a0e",
+      "target": {
+        "end": {
+          "line": "KTU 2.96 2",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "[    ]ml[     ]",
+        "prefix": "[    ]mi[     ]\n",
+        "start": {
+          "line": "KTU 2.96 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[    ]ml[     ]     ",
+          "surface": "ml",
+          "tokenId": 218067
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "06df2b1306058ff22cdc94e7bf879fcb995984196a9daba5be5ceafac88c3002",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 2.96"
+}

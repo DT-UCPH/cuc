@@ -17,6 +17,21 @@
       },
       "id": "ULR-00422-1",
       "pos": "verb"
+    },
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "evidence": "DULAT 786; KWU 116",
+      "gloss": {
+        "de": "(noch) ausstehen",
+        "en": "to be outstanding, remain to be paid",
+        "he": "להישאר לתשלום",
+        "ru": "оставаться неуплаченным",
+        "uk": "залишатися несплаченим"
+      },
+      "id": "ULR-00422-2",
+      "pos": "verb",
+      "stem": "Gt"
     }
   ],
   "sources": [
@@ -69,6 +84,15 @@
       "label": "š’r",
       "page": "317",
       "source": "halayqa"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "680",
+      "label": "ỉštỉr",
+      "page": "116",
+      "source": "dulat"
     }
   ]
 }

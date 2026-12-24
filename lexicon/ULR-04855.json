@@ -78,15 +78,6 @@
     },
     {
       "by": "link-books",
-      "decided": "review",
-      "evidence": "a headword of LUPT or Huehnergard only",
-      "key": "136:3",
-      "label": "ṯt",
-      "page": "136",
-      "source": "kwu"
-    },
-    {
-      "by": "link-books",
       "decided": "auto",
       "evidence": "cites DUL 918, the page of the DULAT article; 26 KTU lines in common with DULAT; same gloss",
       "key": "350:3",
@@ -102,6 +93,14 @@
       "label": "ṯt / št(y)m",
       "page": "350",
       "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "key": "134:8",
+      "label": "ṯn₁",
+      "page": "134",
+      "source": "kwu"
     }
   ]
 }

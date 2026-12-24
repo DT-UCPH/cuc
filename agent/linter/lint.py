@@ -1149,7 +1149,14 @@ def row_has_baal_labourer_outside_ktu4(
 
 
 def row_has_baal_verbal_missing_slash(analysis_field: str, dulat_field: str) -> bool:
-    """Detect /b-ʕ-l/ verbal variants missing the canonical `[/` closure."""
+    """Detect /b-ʕ-l/ verbal variants missing the canonical `[/` closure.
+
+    `/` marks a verbal noun, so a form with a written prefix (`!y!bˤl[`) is finite and has none.
+    """
+
+    def missing_slash(token: str) -> bool:
+        return token.endswith("[") and "/" not in token and not token.startswith("!")
+
     analysis_variants = split_semicolon_field(analysis_field)
     dulat_variants = split_semicolon_field(dulat_field)
 
@@ -1160,13 +1167,13 @@ def row_has_baal_verbal_missing_slash(analysis_field: str, dulat_field: str) -> 
         if (dulat_field or "").strip() != "/b-ʕ-l/":
             return False
         token = (analysis_field or "").strip()
-        return token.endswith("[") and "/" not in token
+        return missing_slash(token)
 
     for analysis_variant, dulat_variant in zip(analysis_variants, dulat_variants):
         if (dulat_variant or "").strip() != "/b-ʕ-l/":
             continue
         token = (analysis_variant or "").strip()
-        if token.endswith("[") and "/" not in token:
+        if missing_slash(token):
             return True
     return False
 
