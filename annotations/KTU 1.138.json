@@ -1,0 +1,684 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“In the month of …”, the beginning of a monthly ritual: Pardee 2000, p. 759."
+                }
+              ],
+              "created": "2026-12-24T07:31:03+00:00"
+            }
+          ],
+          "gloss": "in",
+          "id": "50335f6f-0fac-437d-816e-f1234510397a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:31:03+00:00"
+      },
+      "id": "c861ede3-a27d-578c-80b5-56f5db126a4c",
+      "target": {
+        "end": {
+          "line": "KTU 1.138 1",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "b ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 1.138 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "yrḫ . n[ql] [        ]\ni"
+      },
+      "words": [
+        {
+          "signSpan": "b ",
+          "surface": "b",
+          "tokenId": 212053
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yrḫ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2000, p. 758; DULAT."
+                }
+              ],
+              "created": "2026-12-24T07:31:03+00:00"
+            }
+          ],
+          "gloss": "month",
+          "id": "eb2172d7-1ede-4cfc-970f-b2a66f84a565",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03662"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:31:03+00:00"
+      },
+      "id": "28d28454-24e0-5284-8dd6-ff615632cdcd",
+      "target": {
+        "end": {
+          "line": "KTU 1.138 1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "yrḫ . ",
+        "prefix": "b ",
+        "start": {
+          "line": "KTU 1.138 1",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "n[ql] [        ]\nilib . "
+      },
+      "words": [
+        {
+          "signSpan": "yrḫ . ",
+          "surface": "yrḫ",
+          "tokenId": 212054
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nql/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT. Only the first letter is left, and it could also be a, but no month begins with a: Pardee 2000, p. 759. It is the second month of the year that begins in autumn, or the first one: Pardee 2000, p. 759."
+                }
+              ],
+              "created": "2026-12-24T07:31:03+00:00"
+            }
+          ],
+          "gloss": "Niqalu, a month name",
+          "id": "4f24ee83-222b-4899-903d-58e70f67d37a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02570"
+            }
+          ],
+          "parallels": [],
+          "pos": "MN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:31:03+00:00"
+      },
+      "id": "b9391afd-90c3-5ef2-902c-f650eace0b20",
+      "target": {
+        "end": {
+          "line": "KTU 1.138 1",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "n[ql]",
+        "prefix": "b yrḫ . ",
+        "start": {
+          "line": "KTU 1.138 1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": " [        ]\nilib . gd[lt"
+      },
+      "words": [
+        {
+          "signSpan": "n[ql]",
+          "surface": "nql",
+          "tokenId": 212055
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ilib(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2000, p. 758"
+                }
+              ],
+              "created": "2026-12-24T07:31:03+00:00"
+            }
+          ],
+          "gloss": "Ilʾibu",
+          "id": "9b6faa9c-7347-441b-ba4c-46a17cb19b49",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01567"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:31:03+00:00"
+      },
+      "id": "47d0ae9b-1b64-5700-888c-1d7d328694b0",
+      "target": {
+        "end": {
+          "line": "KTU 1.138 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ilib . ",
+        "prefix": " yrḫ . n[ql] [        ]\n",
+        "start": {
+          "line": "KTU 1.138 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "gd[lt] [          ]\npy ."
+      },
+      "words": [
+        {
+          "signSpan": "ilib . ",
+          "surface": "ilib",
+          "tokenId": 212057
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "gdl(t(I)/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“A cow”: Pardee 2000, p. 758."
+                }
+              ],
+              "created": "2026-12-24T07:31:03+00:00"
+            }
+          ],
+          "gloss": "cow for sacrifice",
+          "id": "4cca34e9-6d52-4265-a388-d2779619dde2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01328"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:31:03+00:00"
+      },
+      "id": "7c069a55-9d4f-5ccb-a04a-12c3a90ab0d2",
+      "target": {
+        "end": {
+          "line": "KTU 1.138 2",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "gd[lt]",
+        "prefix": "n[ql] [        ]\nilib . ",
+        "start": {
+          "line": "KTU 1.138 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": " [          ]\npy . ṯn . "
+      },
+      "words": [
+        {
+          "signSpan": "gd[lt]",
+          "surface": "gdlt",
+          "tokenId": 212058
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The word is not explained; it is perhaps the end of a word that began in the line before: Pardee 2000, p. 759."
+                }
+              ],
+              "created": "2026-12-24T07:31:03+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "589c478f-6a33-40b7-a879-cd7364aecd22",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:31:03+00:00"
+      },
+      "id": "79aaa112-0254-5f25-9836-3eb096e92f4f",
+      "target": {
+        "end": {
+          "line": "KTU 1.138 3",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "py . ",
+        "prefix": "b . gd[lt] [          ]\n",
+        "start": {
+          "line": "KTU 1.138 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ṯn . [            ]\nšrp "
+      },
+      "words": [
+        {
+          "signSpan": "py . ",
+          "surface": "py",
+          "tokenId": 212060
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Two”: Pardee 2000, p. 758. The noun is lost."
+                }
+              ],
+              "created": "2026-12-24T07:31:03+00:00"
+            }
+          ],
+          "gloss": "two",
+          "id": "bc929638-a7fc-410d-9bbf-6d5c0dfa1eb7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04855"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. du. state? nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:31:03+00:00"
+      },
+      "id": "7985abfc-d4c7-524d-a98a-636d34144387",
+      "target": {
+        "end": {
+          "line": "KTU 1.138 3",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "ṯn . ",
+        "prefix": "d[lt] [          ]\npy . ",
+        "start": {
+          "line": "KTU 1.138 3",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "[            ]\nšrp . w[ "
+      },
+      "words": [
+        {
+          "signSpan": "ṯn . ",
+          "surface": "ṯn",
+          "tokenId": 212061
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šrp/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“As a burnt offering”: Pardee 2000, p. 758."
+                }
+              ],
+              "created": "2026-12-24T07:31:03+00:00"
+            }
+          ],
+          "gloss": "burnt offering",
+          "id": "b541422d-e352-467f-97a3-7d2a3b873288",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03993"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. acc.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:31:03+00:00"
+      },
+      "id": "1465b1ce-dfa3-5bd2-9e62-6329599f5bfb",
+      "target": {
+        "end": {
+          "line": "KTU 1.138 4",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "šrp . ",
+        "prefix": "y . ṯn . [            ]\n",
+        "start": {
+          "line": "KTU 1.138 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "w[ ] [šlmm] [    ]\ngdl[t"
+      },
+      "words": [
+        {
+          "signSpan": "šrp . ",
+          "surface": "šrp",
+          "tokenId": 212063
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "e895eaf8-a441-48fe-b933-f757c0ac1a3b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:31:03+00:00"
+      },
+      "id": "3a833ed1-7ee5-531c-ad9f-ed329011f8dc",
+      "target": {
+        "end": {
+          "line": "KTU 1.138 4",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "w[ ]",
+        "prefix": " . [            ]\nšrp . ",
+        "start": {
+          "line": "KTU 1.138 4",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": " [šlmm] [    ]\ngdl[t] [ "
+      },
+      "words": [
+        {
+          "signSpan": "w[ ] ",
+          "surface": "w",
+          "tokenId": 212064
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šlm(II)/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Restored: “and as a communion sacrifice”: Pardee 2000, p. 758."
+                }
+              ],
+              "created": "2026-12-24T07:31:03+00:00"
+            }
+          ],
+          "gloss": "communion sacrifice",
+          "id": "4fbeb100-06fb-48cb-9a3d-87213fe59f18",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03905"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. acc.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:31:03+00:00"
+      },
+      "id": "bece717b-9d3b-53f0-9847-08ffac908319",
+      "target": {
+        "end": {
+          "line": "KTU 1.138 4",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "[šlmm]",
+        "prefix": "           ]\nšrp . w[ ] ",
+        "start": {
+          "line": "KTU 1.138 4",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": " [    ]\ngdl[t] [        "
+      },
+      "words": [
+        {
+          "signSpan": "[šlmm]",
+          "surface": "šlmm",
+          "tokenId": 212065
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "gdl(t(I)/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2000, p. 758"
+                }
+              ],
+              "created": "2026-12-24T07:31:03+00:00"
+            }
+          ],
+          "gloss": "cow for sacrifice",
+          "id": "69548814-e966-4e52-a267-ce0bb9bc5082",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01328"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:31:03+00:00"
+      },
+      "id": "9cf6ab5b-ef9f-554f-b5c9-860ac299e914",
+      "target": {
+        "end": {
+          "line": "KTU 1.138 5",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "gdl[t]",
+        "prefix": "rp . w[ ] [šlmm] [    ]\n",
+        "start": {
+          "line": "KTU 1.138 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " [                   ]\nš"
+      },
+      "words": [
+        {
+          "signSpan": "gdl[t]",
+          "surface": "gdlt",
+          "tokenId": 212067
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šlm(II)/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The restoration of the text edition. Pardee 2000, p. 758 says that the first sign cannot be š."
+                }
+              ],
+              "created": "2026-12-24T07:31:03+00:00"
+            }
+          ],
+          "gloss": "communion sacrifice",
+          "id": "d0e6e1d0-6415-4fed-8c8b-af9f4cc70f17",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03905"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. acc.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:31:03+00:00"
+      },
+      "id": "10dbc32c-6a38-5dd6-b0ad-ef9076ada178",
+      "target": {
+        "end": {
+          "line": "KTU 1.138 6",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "šl[mm]",
+        "prefix": "] [                   ]\n",
+        "start": {
+          "line": "KTU 1.138 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " [                ]"
+      },
+      "words": [
+        {
+          "signSpan": "šl[mm]",
+          "surface": "šlmm",
+          "tokenId": 212069
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "372b1026128e531c750594f1dc331ffc01c94f866f82b45dcec0bfffecd457d0",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 1.138"
+}
