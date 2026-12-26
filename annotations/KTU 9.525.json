@@ -36,14 +36,14 @@
       "id": "6bc3790d-00e6-5866-ad2f-cb4d7f2bcb85",
       "target": {
         "end": {
-          "line": "KTU 9.525 1",
+          "line": "KTU 9.525 1′",
           "occurrence": 1,
           "offset": 9
         },
         "exact": "[…]xdx[…]",
         "prefix": "",
         "start": {
-          "line": "KTU 9.525 1",
+          "line": "KTU 9.525 1′",
           "occurrence": 1,
           "offset": 0
         },
@@ -53,7 +53,7 @@
         {
           "signSpan": "[…]xdx[…]",
           "surface": "xdx",
-          "tokenId": 190210
+          "tokenId": 322759
         }
       ]
     },
@@ -93,14 +93,14 @@
       "id": "488044e9-d371-53d2-aa0c-581f37fb51ef",
       "target": {
         "end": {
-          "line": "KTU 9.525 2",
+          "line": "KTU 9.525 2′",
           "occurrence": 1,
           "offset": 7
         },
         "exact": "[…]t . ",
         "prefix": "[…]xdx[…]\n",
         "start": {
-          "line": "KTU 9.525 2",
+          "line": "KTU 9.525 2′",
           "occurrence": 1,
           "offset": 0
         },
@@ -110,7 +110,7 @@
         {
           "signSpan": "[…]t   ",
           "surface": "t",
-          "tokenId": 190211
+          "tokenId": 322760
         }
       ]
     },
@@ -150,14 +150,14 @@
       "id": "f4eff980-cf6f-5a2d-8e87-44428db6e5bd",
       "target": {
         "end": {
-          "line": "KTU 9.525 2",
+          "line": "KTU 9.525 2′",
           "occurrence": 1,
           "offset": 12
         },
         "exact": "ax[…]",
         "prefix": "[…]xdx[…]\n[…]t . ",
         "start": {
-          "line": "KTU 9.525 2",
+          "line": "KTU 9.525 2′",
           "occurrence": 1,
           "offset": 7
         },
@@ -167,7 +167,7 @@
         {
           "signSpan": "ax[…]",
           "surface": "ax",
-          "tokenId": 190212
+          "tokenId": 322761
         }
       ]
     },
@@ -207,14 +207,14 @@
       "id": "1d674f7a-81e1-5354-bcd0-a1712e3d6e22",
       "target": {
         "end": {
-          "line": "KTU 9.525 3",
+          "line": "KTU 9.525 3′",
           "occurrence": 1,
           "offset": 8
         },
         "exact": "[…]xt[…]",
         "prefix": "[…]xdx[…]\n[…]t . ax[…]\n",
         "start": {
-          "line": "KTU 9.525 3",
+          "line": "KTU 9.525 3′",
           "occurrence": 1,
           "offset": 0
         },
@@ -224,14 +224,14 @@
         {
           "signSpan": "[…]xt[…]",
           "surface": "xt",
-          "tokenId": 190213
+          "tokenId": 322762
         }
       ]
     }
   ],
   "corpus": {
-    "sha256": "65a12216d20b5ff399da19b5d4b5d7a191ab01ba95f1f618511ac28ea5ee5c8a",
-    "tfVersion": "0.4.0",
+    "sha256": "a592e0581e1b2f9f29007b2df11060e4801262154caec6347311ab0de03389a7",
+    "tfVersion": "0.5.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
   "schemaVersion": 4,
