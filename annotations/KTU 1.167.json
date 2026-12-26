@@ -53,7 +53,7 @@
         {
           "signSpan": "[            ]br[             ]             ",
           "surface": "br",
-          "tokenId": 345703
+          "tokenId": 349589
         }
       ]
     },
@@ -110,7 +110,7 @@
         {
           "signSpan": "[     ]bk   ",
           "surface": "bk",
-          "tokenId": 345704
+          "tokenId": 349590
         }
       ]
     },
@@ -167,7 +167,7 @@
         {
           "signSpan": "mr[         ]         ",
           "surface": "mr",
-          "tokenId": 345705
+          "tokenId": 349591
         }
       ]
     },
@@ -225,7 +225,7 @@
         {
           "signSpan": "[        ]ġsb   ",
           "surface": "ġsb",
-          "tokenId": 345706
+          "tokenId": 349592
         }
       ]
     },
@@ -283,7 +283,7 @@
         {
           "signSpan": "ġsb[      ]      ",
           "surface": "ġsb",
-          "tokenId": 345707
+          "tokenId": 349593
         }
       ]
     },
@@ -340,7 +340,7 @@
         {
           "signSpan": "[       ]ttwrb[          ]          ",
           "surface": "ttwrb",
-          "tokenId": 345708
+          "tokenId": 349594
         }
       ]
     },
@@ -386,7 +386,7 @@
         {
           "signSpan": "qṣṣ . ",
           "surface": "qṣṣ",
-          "tokenId": 345710
+          "tokenId": 349596
         }
       ]
     },
@@ -443,7 +443,7 @@
         {
           "signSpan": "bb[  ]  ",
           "surface": "bb",
-          "tokenId": 345711
+          "tokenId": 349597
         }
       ]
     },
@@ -501,7 +501,7 @@
         {
           "signSpan": "[         ]ʿl   ",
           "surface": "ˤl",
-          "tokenId": 345712
+          "tokenId": 349598
         }
       ]
     },
@@ -552,86 +552,128 @@
           "occurrence": 1,
           "offset": 16
         },
-        "suffix": "\n[          ]m .ʿnh[    "
+        "suffix": "\n[          ]m . ʿnh[   "
       },
       "words": [
         {
           "signSpan": "ʿpr[         ]         ",
           "surface": "ˤpr",
-          "tokenId": 345713
+          "tokenId": 349599
         }
       ]
     },
     {
       "alternatives": [
         {
+          "analysis": "m",
           "comments": [
             {
               "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "The end of a broken word, then perhaps “his eyes”, if the next line, with a verb “to lift”, belongs to the same picture: Bordreuil, Pardee and Roche-Hawley 2019, p. 245."
+                  "text": "The end of a broken word."
                 }
               ],
               "created": "2026-12-24T06:01:16+00:00"
             }
           ],
-          "id": "46a73f16-91a2-4d18-8a8c-6631bd5425c2",
+          "gloss": "",
+          "id": "0daf91fc-4ca5-57c1-b20e-e65d880517d6",
           "language": "ugaritic",
-          "parallels": [],
-          "parts": [
+          "lexemes": [
             {
-              "analysis": "m",
-              "gloss": "",
-              "lexemes": [
-                {
-                  "unresolved": "unidentified"
-                }
-              ],
-              "pos": ""
-            },
-            {
-              "analysis": "ˤn(I)/+h",
-              "gloss": "eye",
-              "lexemes": [
-                {
-                  "id": "ULR-04179",
-                  "sense": "ULR-04179-1"
-                }
-              ],
-              "pos": "n. f. du. cstr. case? + 3 m. sg. suff."
+              "unresolved": "unidentified"
             }
           ],
-          "reading": "m ˤnh",
+          "parallels": [],
+          "pos": "",
           "writingSystem": "alphabetic"
         }
       ],
       "attribution": {
         "reviewer": "Claude",
-        "updated": "2026-12-24T16:57:35+00:00"
+        "updated": "2026-12-27T12:00:00+00:00"
       },
-      "id": "f20051bd-0972-5c57-808a-bec5560ed5f7",
+      "id": "9286ecfe-78df-59ab-a7c4-1b74ec36cf4c",
       "target": {
         "end": {
           "line": "KTU 1.167 7",
           "occurrence": 1,
-          "offset": 28
+          "offset": 15
         },
-        "exact": "[          ]m .ʿnh[        ]",
+        "exact": "[          ]m .",
         "prefix": "   ]ʿl . ʿpr[         ]\n",
         "start": {
           "line": "KTU 1.167 7",
           "occurrence": 1,
           "offset": 0
         },
+        "suffix": " ʿnh[        ]\n[       ]"
+      },
+      "words": [
+        {
+          "signSpan": "[          ]m ",
+          "surface": "m",
+          "tokenId": 349600
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤn(I)/+h",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Perhaps “his eyes”, if the next line, with a verb “to lift”, belongs to the same picture: Bordreuil, Pardee and Roche-Hawley 2019, p. 245."
+                }
+              ],
+              "created": "2026-12-24T06:01:16+00:00"
+            }
+          ],
+          "gloss": "eye",
+          "id": "d4a741be-2361-5848-a332-bd3ef125245f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04179",
+              "sense": "ULR-04179-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. du. cstr. case? + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T12:00:00+00:00"
+      },
+      "id": "62ae1791-9d27-50a7-aa47-e7daa7e877e2",
+      "target": {
+        "end": {
+          "line": "KTU 1.167 7",
+          "occurrence": 1,
+          "offset": 29
+        },
+        "exact": "ʿnh[        ]",
+        "prefix": "      ]\n[          ]m . ",
+        "start": {
+          "line": "KTU 1.167 7",
+          "occurrence": 1,
+          "offset": 16
+        },
         "suffix": "\n[       ]yšu . ʿp[     "
       },
       "words": [
         {
-          "signSpan": "[          ]m .ʿnh[        ]        ",
-          "surface": "mˤnh",
-          "tokenId": 345714
+          "signSpan": "ʿnh[        ]        ",
+          "surface": "ˤnh",
+          "tokenId": 349601
         }
       ]
     },
@@ -686,7 +728,7 @@
           "offset": 15
         },
         "exact": "[       ]yšu . ",
-        "prefix": "      ]m .ʿnh[        ]\n",
+        "prefix": "     ]m . ʿnh[        ]\n",
         "start": {
           "line": "KTU 1.167 8",
           "occurrence": 1,
@@ -698,7 +740,7 @@
         {
           "signSpan": "[       ]yšu   ",
           "surface": "yšu",
-          "tokenId": 345715
+          "tokenId": 349602
         }
       ]
     },
@@ -755,7 +797,7 @@
         {
           "signSpan": "ʿp[          ]          ",
           "surface": "ˤp",
-          "tokenId": 345716
+          "tokenId": 349603
         }
       ]
     },
@@ -812,7 +854,7 @@
         {
           "signSpan": "[       ]hm   ",
           "surface": "hm",
-          "tokenId": 345717
+          "tokenId": 349604
         }
       ]
     },
@@ -869,7 +911,7 @@
         {
           "signSpan": "ih[           ]           ",
           "surface": "ih",
-          "tokenId": 345718
+          "tokenId": 349605
         }
       ]
     },
@@ -926,7 +968,7 @@
         {
           "signSpan": "[       ]ʿẓrn   ",
           "surface": "ˤẓrn",
-          "tokenId": 345719
+          "tokenId": 349606
         }
       ]
     },
@@ -983,7 +1025,7 @@
         {
           "signSpan": "[q]ṭr   ",
           "surface": "qṭr",
-          "tokenId": 345722
+          "tokenId": 349609
         }
       ]
     },
@@ -1040,7 +1082,7 @@
         {
           "signSpan": "lb[n]",
           "surface": "lbn",
-          "tokenId": 345723
+          "tokenId": 349610
         }
       ]
     },
@@ -1097,7 +1139,7 @@
         {
           "signSpan": "[      ]r[                      ]                      ",
           "surface": "r",
-          "tokenId": 345725
+          "tokenId": 349612
         }
       ]
     },
@@ -1154,7 +1196,7 @@
         {
           "signSpan": "[      ]nʿ[                    ]                    ",
           "surface": "nˤ",
-          "tokenId": 345726
+          "tokenId": 349613
         }
       ]
     },
@@ -1211,13 +1253,13 @@
         {
           "signSpan": "[      ]i[                   ]                   ",
           "surface": "i",
-          "tokenId": 345727
+          "tokenId": 349614
         }
       ]
     }
   ],
   "corpus": {
-    "sha256": "ad7d1b0ec1ea7268e94e56d3422489f82817139062137053b4474afe749ca47b",
+    "sha256": "e99e11df0a08ed30382de93345218422b0b9812d158bc8e430467abb7c50d445",
     "tfVersion": "0.5.0",
     "transcription": "cuc-reviewer-reading-v1"
   },

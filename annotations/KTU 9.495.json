@@ -47,13 +47,13 @@
           "occurrence": 1,
           "offset": 0
         },
-        "suffix": "n ʿm[…]\n[…]xdyn\n[…   ] x"
+        "suffix": "nʿm[…]\n[…]xdyn\n[…       "
       },
       "words": [
         {
           "signSpan": "[…]nšm   ",
           "surface": "nšm",
-          "tokenId": 321564
+          "tokenId": 324827
         }
       ]
     },
@@ -67,64 +67,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "Broken: too few signs are left to recognise the word."
-                }
-              ],
-              "created": "2026-12-24T16:20:25+00:00"
-            }
-          ],
-          "gloss": "",
-          "id": "52161c5b-a86a-4e26-a5ac-07458d432abf",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "unresolved": "unidentified"
-            }
-          ],
-          "parallels": [],
-          "pos": "",
-          "writingSystem": "alphabetic"
-        }
-      ],
-      "attribution": {
-        "reviewer": "Claude",
-        "updated": "2026-12-24T16:20:25+00:00"
-      },
-      "id": "758fe991-2b9f-5210-82af-7d1e6d8187ec",
-      "target": {
-        "end": {
-          "line": "KTU 9.495 1",
-          "occurrence": 1,
-          "offset": 11
-        },
-        "exact": "n ",
-        "prefix": "[…]nšm . ",
-        "start": {
-          "line": "KTU 9.495 1",
-          "occurrence": 1,
-          "offset": 9
-        },
-        "suffix": "ʿm[…]\n[…]xdyn\n[…   ] xḫz"
-      },
-      "words": [
-        {
-          "signSpan": "n ",
-          "surface": "n",
-          "tokenId": 321565
-        }
-      ]
-    },
-    {
-      "alternatives": [
-        {
-          "analysis": "",
-          "comments": [
-            {
-              "author": "Claude",
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "Perhaps nʿmm, “able men”, together with the letter before it: Bordreuil, Pardee and Roche-Hawley 2019, pp. 45–46."
+                  "text": "Perhaps nʿmm, “able men”: Bordreuil, Pardee and Roche-Hawley 2019, pp. 45–46."
                 }
               ],
               "created": "2026-12-24T16:20:25+00:00"
@@ -145,29 +88,29 @@
       ],
       "attribution": {
         "reviewer": "Claude",
-        "updated": "2026-12-24T16:20:25+00:00"
+        "updated": "2026-12-27T12:00:00+00:00"
       },
       "id": "0ab26cbf-ac6c-5b42-a6a5-922045608fcd",
       "target": {
         "end": {
           "line": "KTU 9.495 1",
           "occurrence": 1,
-          "offset": 16
+          "offset": 15
         },
-        "exact": "ʿm[…]",
-        "prefix": "[…]nšm . n ",
+        "exact": "nʿm[…]",
+        "prefix": "[…]nšm . ",
         "start": {
           "line": "KTU 9.495 1",
           "occurrence": 1,
-          "offset": 11
+          "offset": 9
         },
-        "suffix": "\n[…]xdyn\n[…   ] xḫz"
+        "suffix": "\n[…]xdyn\n[…       ] xḫz"
       },
       "words": [
         {
-          "signSpan": "ʿm[…]",
-          "surface": "ˤm",
-          "tokenId": 321566
+          "signSpan": "nʿm[…]",
+          "surface": "nˤm",
+          "tokenId": 324828
         }
       ]
     },
@@ -212,19 +155,19 @@
           "offset": 7
         },
         "exact": "[…]xdyn",
-        "prefix": "[…]nšm . n ʿm[…]\n",
+        "prefix": "[…]nšm . nʿm[…]\n",
         "start": {
           "line": "KTU 9.495 2",
           "occurrence": 1,
           "offset": 0
         },
-        "suffix": "\n[…   ] xḫz"
+        "suffix": "\n[…       ] xḫz"
       },
       "words": [
         {
           "signSpan": "[…]xdyn",
           "surface": "xdyn",
-          "tokenId": 321567
+          "tokenId": 324829
         }
       ]
     },
@@ -266,14 +209,14 @@
         "end": {
           "line": "KTU 9.495 3",
           "occurrence": 1,
-          "offset": 10
+          "offset": 14
         },
         "exact": "xḫz",
-        "prefix": " n ʿm[…]\n[…]xdyn\n[…   ] ",
+        "prefix": "m[…]\n[…]xdyn\n[…       ] ",
         "start": {
           "line": "KTU 9.495 3",
           "occurrence": 1,
-          "offset": 7
+          "offset": 11
         },
         "suffix": ""
       },
@@ -281,13 +224,13 @@
         {
           "signSpan": "xḫz",
           "surface": "xḫz",
-          "tokenId": 321569
+          "tokenId": 324831
         }
       ]
     }
   ],
   "corpus": {
-    "sha256": "c21f8c93560fa4e6b5fa8daa98a5e219a3e13e197e62f3ee389f12e0ea481eeb",
+    "sha256": "ba5ea9537f9632d9eb39213b5da9cd5378c508f98fcc9cd8db877730ccb06ce7",
     "tfVersion": "0.5.0",
     "transcription": "cuc-reviewer-reading-v1"
   },

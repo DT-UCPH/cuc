@@ -53,7 +53,7 @@
         {
           "signSpan": "[         ]ṯt[                       ]                       ",
           "surface": "ṯt",
-          "tokenId": 338425
+          "tokenId": 342267
         }
       ]
     },
@@ -110,7 +110,7 @@
         {
           "signSpan": "[         ]xtm   ",
           "surface": "xtm",
-          "tokenId": 338426
+          "tokenId": 342268
         }
       ]
     },
@@ -221,22 +221,27 @@
         "end": {
           "line": "KTU 1.55 3",
           "occurrence": 1,
-          "offset": 30
+          "offset": 31
         },
-        "exact": "[     ]i<r>tḥṣ[.]nn[         ]",
+        "exact": "[     ]i<r>tḥṣ[.] nn[         ]",
         "prefix": "m . [                 ]\n",
         "start": {
           "line": "KTU 1.55 3",
           "occurrence": 1,
           "offset": 0
         },
-        "suffix": "\n[           ]idm[.]nn ["
+        "suffix": "\n[           ]idm[.] nn "
       },
       "words": [
         {
-          "signSpan": "[     ]i<r>tḥṣ[.]nn[         ]         ",
-          "surface": "irtḥṣnn",
-          "tokenId": 338428
+          "signSpan": "[     ]i<r>tḥṣ",
+          "surface": "irtḥṣ",
+          "tokenId": 342270
+        },
+        {
+          "signSpan": "nn[         ]         ",
+          "surface": "nn",
+          "tokenId": 342271
         }
       ]
     },
@@ -318,10 +323,10 @@
         "end": {
           "line": "KTU 1.55 4",
           "occurrence": 1,
-          "offset": 22
+          "offset": 23
         },
-        "exact": "[           ]idm[.]nn ",
-        "prefix": "i<r>tḥṣ[.]nn[         ]\n",
+        "exact": "[           ]idm[.] nn ",
+        "prefix": "<r>tḥṣ[.] nn[         ]\n",
         "start": {
           "line": "KTU 1.55 4",
           "occurrence": 1,
@@ -331,9 +336,14 @@
       },
       "words": [
         {
-          "signSpan": "[           ]idm[.]nn  ",
-          "surface": "idmnn",
-          "tokenId": 338429
+          "signSpan": "[           ]idm",
+          "surface": "idm",
+          "tokenId": 342272
+        },
+        {
+          "signSpan": "nn ",
+          "surface": "nn",
+          "tokenId": 342273
         }
       ]
     },
@@ -378,7 +388,7 @@
           "offset": 21
         },
         "exact": "[           ]b/dṯn . ",
-        "prefix": "  ]idm[.]nn [         ]\n",
+        "prefix": " ]idm[.] nn [         ]\n",
         "start": {
           "line": "KTU 1.55 5",
           "occurrence": 1,
@@ -390,7 +400,7 @@
         {
           "signSpan": "[           ]bṯn   ",
           "surface": "bṯn",
-          "tokenId": 338431
+          "tokenId": 342275
         }
       ]
     },
@@ -447,7 +457,7 @@
         {
           "signSpan": "alt[        ]        ",
           "surface": "alt",
-          "tokenId": 338432
+          "tokenId": 342276
         }
       ]
     },
@@ -504,7 +514,7 @@
         {
           "signSpan": "[           ]b  ",
           "surface": "b",
-          "tokenId": 338433
+          "tokenId": 342277
         }
       ]
     },
@@ -561,7 +571,7 @@
         {
           "signSpan": "ṯl ",
           "surface": "ṯl",
-          "tokenId": 338434
+          "tokenId": 342278
         }
       ]
     },
@@ -618,7 +628,7 @@
         {
           "signSpan": "ṯ. ",
           "surface": "ṯ",
-          "tokenId": 338435
+          "tokenId": 342279
         }
       ]
     },
@@ -664,7 +674,7 @@
         {
           "signSpan": "b ",
           "surface": "b",
-          "tokenId": 338436
+          "tokenId": 342280
         }
       ]
     },
@@ -715,13 +725,13 @@
           "occurrence": 1,
           "offset": 23
         },
-        "suffix": "\n[           ]m[.]nn  . "
+        "suffix": "\n[           ]m[.] nn  ."
       },
       "words": [
         {
           "signSpan": "ṯlṯ[        ]        ",
           "surface": "ṯlṯ",
-          "tokenId": 338437
+          "tokenId": 342281
         }
       ]
     },
@@ -751,6 +761,7 @@
           ],
           "parallels": [],
           "pos": "",
+          "reading": "mnn",
           "writingSystem": "alphabetic"
         }
       ],
@@ -763,9 +774,9 @@
         "end": {
           "line": "KTU 1.55 7",
           "occurrence": 1,
-          "offset": 23
+          "offset": 24
         },
-        "exact": "[           ]m[.]nn  . ",
+        "exact": "[           ]m[.] nn  . ",
         "prefix": "b ṯl ṯ. b ṯlṯ[        ]\n",
         "start": {
           "line": "KTU 1.55 7",
@@ -776,9 +787,14 @@
       },
       "words": [
         {
-          "signSpan": "[           ]m[.]nn    ",
-          "surface": "mnn",
-          "tokenId": 338438
+          "signSpan": "[           ]m",
+          "surface": "m",
+          "tokenId": 342282
+        },
+        {
+          "signSpan": "nn  . ",
+          "surface": "nn",
+          "tokenId": 342283
         }
       ]
     },
@@ -820,14 +836,14 @@
         "end": {
           "line": "KTU 1.55 7",
           "occurrence": 1,
-          "offset": 32
+          "offset": 33
         },
         "exact": "br[     ]",
-        "prefix": "\n[           ]m[.]nn  . ",
+        "prefix": "[           ]m[.] nn  . ",
         "start": {
           "line": "KTU 1.55 7",
           "occurrence": 1,
-          "offset": 23
+          "offset": 24
         },
         "suffix": "\n[                ]thax["
       },
@@ -835,7 +851,7 @@
         {
           "signSpan": "br[     ]     ",
           "surface": "br",
-          "tokenId": 338439
+          "tokenId": 342284
         }
       ]
     },
@@ -880,7 +896,7 @@
           "offset": 38
         },
         "exact": "[                ]thax[              ]",
-        "prefix": "   ]m[.]nn  . br[     ]\n",
+        "prefix": "  ]m[.] nn  . br[     ]\n",
         "start": {
           "line": "KTU 1.55 8",
           "occurrence": 1,
@@ -892,13 +908,13 @@
         {
           "signSpan": "[                ]thax[              ]              ",
           "surface": "thax",
-          "tokenId": 338440
+          "tokenId": 342285
         }
       ]
     }
   ],
   "corpus": {
-    "sha256": "922182954da4018cfcb16c7c650d432813f4025ce7b95fad624386b585af910d",
+    "sha256": "0f56c95a296f489d3147b43354079ba63958221d0d80ca6fbcd55f45d89ae621",
     "tfVersion": "0.5.0",
     "transcription": "cuc-reviewer-reading-v1"
   },

@@ -66,7 +66,7 @@
         {
           "signSpan": "spr . ",
           "surface": "spr",
-          "tokenId": 354017
+          "tokenId": 357913
         }
       ]
     },
@@ -123,7 +123,7 @@
         {
           "signSpan": "mḏrġ[lm]",
           "surface": "mḏrġlm",
-          "tokenId": 354018
+          "tokenId": 357914
         }
       ]
     },
@@ -194,7 +194,7 @@
         {
           "signSpan": "lt . ",
           "surface": "lt",
-          "tokenId": 354019
+          "tokenId": 357915
         }
       ]
     },
@@ -278,7 +278,7 @@
         {
           "signSpan": "hlk . ",
           "surface": "hlk",
-          "tokenId": 354020
+          "tokenId": 357916
         }
       ]
     },
@@ -335,7 +335,7 @@
         {
           "signSpan": "b[     ]     ",
           "surface": "b",
-          "tokenId": 354021
+          "tokenId": 357917
         }
       ]
     },
@@ -381,7 +381,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354022
+          "tokenId": 357918
         }
       ]
     },
@@ -427,7 +427,7 @@
         {
           "signSpan": "bʿyn . ",
           "surface": "bˤyn",
-          "tokenId": 354023
+          "tokenId": 357919
         }
       ]
     },
@@ -484,7 +484,7 @@
         {
           "signSpan": "šx ",
           "surface": "šx",
-          "tokenId": 354024
+          "tokenId": 357920
         }
       ]
     },
@@ -524,13 +524,13 @@
           "occurrence": 1,
           "offset": 0
         },
-        "suffix": "mid[ḫy] [       ]\nb . n "
+        "suffix": "mid[ḫy] [       ]\nbn . l"
       },
       "words": [
         {
           "signSpan": "aġltn . ",
           "surface": "aġltn",
-          "tokenId": 354026
+          "tokenId": 357922
         }
       ]
     },
@@ -581,13 +581,13 @@
           "occurrence": 1,
           "offset": 8
         },
-        "suffix": " [       ]\nb . n . lṣn ."
+        "suffix": " [       ]\nbn . lṣn . ʿr"
       },
       "words": [
         {
           "signSpan": "mid[ḫy]",
           "surface": "midḫy",
-          "tokenId": 354027
+          "tokenId": 357923
         }
       ]
     },
@@ -601,7 +601,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "The scribe put a word divider inside the word: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 258."
+                  "text": "“Son of Lṣn”: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 258."
                 }
               ],
               "created": "2026-12-24T15:46:54+00:00"
@@ -617,22 +617,21 @@
           ],
           "parallels": [],
           "pos": "n. m. sg. cstr. nom.",
-          "reading": "bn",
           "writingSystem": "alphabetic"
         }
       ],
       "attribution": {
         "reviewer": "Claude",
-        "updated": "2026-12-24T15:46:54+00:00"
+        "updated": "2026-12-27T12:00:00+00:00"
       },
       "id": "ed249d3e-c8af-5f86-a36b-5bdb6118f108",
       "target": {
         "end": {
           "line": "KTU 4.33 5",
           "occurrence": 1,
-          "offset": 8
+          "offset": 5
         },
-        "exact": "b . n . ",
+        "exact": "bn . ",
         "prefix": "ltn . mid[ḫy] [       ]\n",
         "start": {
           "line": "KTU 4.33 5",
@@ -643,14 +642,9 @@
       },
       "words": [
         {
-          "signSpan": "b . ",
-          "surface": "b",
-          "tokenId": 354029
-        },
-        {
-          "signSpan": "n . ",
-          "surface": "n",
-          "tokenId": 354030
+          "signSpan": "bn . ",
+          "surface": "bn",
+          "tokenId": 357925
         }
       ]
     },
@@ -681,14 +675,14 @@
         "end": {
           "line": "KTU 4.33 5",
           "occurrence": 1,
-          "offset": 14
+          "offset": 11
         },
         "exact": "lṣn . ",
-        "prefix": "d[ḫy] [       ]\nb . n . ",
+        "prefix": " mid[ḫy] [       ]\nbn . ",
         "start": {
           "line": "KTU 4.33 5",
           "occurrence": 1,
-          "offset": 8
+          "offset": 5
         },
         "suffix": "ʿrm[y]\narśw . bṣry\narpṯr"
       },
@@ -696,7 +690,7 @@
         {
           "signSpan": "lṣn . ",
           "surface": "lṣn",
-          "tokenId": 354031
+          "tokenId": 357926
         }
       ]
     },
@@ -738,14 +732,14 @@
         "end": {
           "line": "KTU 4.33 5",
           "occurrence": 1,
-          "offset": 20
+          "offset": 17
         },
         "exact": "ʿrm[y]",
-        "prefix": "[       ]\nb . n . lṣn . ",
+        "prefix": "y] [       ]\nbn . lṣn . ",
         "start": {
           "line": "KTU 4.33 5",
           "occurrence": 1,
-          "offset": 14
+          "offset": 11
         },
         "suffix": "\narśw . bṣry\narpṯr . yʿr"
       },
@@ -753,7 +747,7 @@
         {
           "signSpan": "ʿrm[y]",
           "surface": "ˤrmy",
-          "tokenId": 354032
+          "tokenId": 357927
         }
       ]
     },
@@ -787,7 +781,7 @@
           "offset": 7
         },
         "exact": "arśw . ",
-        "prefix": " ]\nb . n . lṣn . ʿrm[y]\n",
+        "prefix": "    ]\nbn . lṣn . ʿrm[y]\n",
         "start": {
           "line": "KTU 4.33 6",
           "occurrence": 1,
@@ -799,7 +793,7 @@
         {
           "signSpan": "arśw . ",
           "surface": "arśw",
-          "tokenId": 354033
+          "tokenId": 357928
         }
       ]
     },
@@ -845,7 +839,7 @@
         {
           "signSpan": "bṣry",
           "surface": "bṣry",
-          "tokenId": 354034
+          "tokenId": 357929
         }
       ]
     },
@@ -891,7 +885,7 @@
         {
           "signSpan": "arpṯr . ",
           "surface": "arpṯr",
-          "tokenId": 354035
+          "tokenId": 357930
         }
       ]
     },
@@ -937,7 +931,7 @@
         {
           "signSpan": "yʿrty",
           "surface": "yˤrty",
-          "tokenId": 354036
+          "tokenId": 357931
         }
       ]
     },
@@ -983,7 +977,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354037
+          "tokenId": 357932
         }
       ]
     },
@@ -1029,7 +1023,7 @@
         {
           "signSpan": "ḫdyn . ",
           "surface": "ḫdyn",
-          "tokenId": 354038
+          "tokenId": 357933
         }
       ]
     },
@@ -1075,7 +1069,7 @@
         {
           "signSpan": "ugrty",
           "surface": "ugrty",
-          "tokenId": 354039
+          "tokenId": 357934
         }
       ]
     },
@@ -1121,7 +1115,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354040
+          "tokenId": 357935
         }
       ]
     },
@@ -1167,7 +1161,7 @@
         {
           "signSpan": "tgḏn . ",
           "surface": "tgḏn",
-          "tokenId": 354041
+          "tokenId": 357936
         }
       ]
     },
@@ -1213,7 +1207,7 @@
         {
           "signSpan": "ugrty",
           "surface": "ugrty",
-          "tokenId": 354042
+          "tokenId": 357937
         }
       ]
     },
@@ -1259,7 +1253,7 @@
         {
           "signSpan": "tgyn . ",
           "surface": "tgyn",
-          "tokenId": 354043
+          "tokenId": 357938
         }
       ]
     },
@@ -1305,7 +1299,7 @@
         {
           "signSpan": "arty",
           "surface": "arty",
-          "tokenId": 354044
+          "tokenId": 357939
         }
       ]
     },
@@ -1351,7 +1345,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354045
+          "tokenId": 357940
         }
       ]
     },
@@ -1397,7 +1391,7 @@
         {
           "signSpan": "nryn . ",
           "surface": "nryn",
-          "tokenId": 354046
+          "tokenId": 357941
         }
       ]
     },
@@ -1443,7 +1437,7 @@
         {
           "signSpan": "arty",
           "surface": "arty",
-          "tokenId": 354047
+          "tokenId": 357942
         }
       ]
     },
@@ -1489,7 +1483,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354048
+          "tokenId": 357943
         }
       ]
     },
@@ -1546,7 +1540,7 @@
         {
           "signSpan": "ršp . ",
           "surface": "ršp",
-          "tokenId": 354049
+          "tokenId": 357944
         }
       ]
     },
@@ -1592,7 +1586,7 @@
         {
           "signSpan": "ary",
           "surface": "ary",
-          "tokenId": 354050
+          "tokenId": 357945
         }
       ]
     },
@@ -1638,7 +1632,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354051
+          "tokenId": 357946
         }
       ]
     },
@@ -1684,7 +1678,7 @@
         {
           "signSpan": "ġlmn . ",
           "surface": "ġlmn",
-          "tokenId": 354052
+          "tokenId": 357947
         }
       ]
     },
@@ -1730,7 +1724,7 @@
         {
           "signSpan": "ary",
           "surface": "ary",
-          "tokenId": 354053
+          "tokenId": 357948
         }
       ]
     },
@@ -1776,7 +1770,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354054
+          "tokenId": 357949
         }
       ]
     },
@@ -1822,7 +1816,7 @@
         {
           "signSpan": "ḥgbn . ",
           "surface": "ḥgbn",
-          "tokenId": 354055
+          "tokenId": 357950
         }
       ]
     },
@@ -1868,7 +1862,7 @@
         {
           "signSpan": "ary",
           "surface": "ary",
-          "tokenId": 354056
+          "tokenId": 357951
         }
       ]
     },
@@ -1914,7 +1908,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354057
+          "tokenId": 357952
         }
       ]
     },
@@ -1971,7 +1965,7 @@
         {
           "signSpan": "śdy . ",
           "surface": "śdy",
-          "tokenId": 354058
+          "tokenId": 357953
         }
       ]
     },
@@ -2017,7 +2011,7 @@
         {
           "signSpan": "ary",
           "surface": "ary",
-          "tokenId": 354059
+          "tokenId": 357954
         }
       ]
     },
@@ -2063,7 +2057,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354060
+          "tokenId": 357955
         }
       ]
     },
@@ -2109,7 +2103,7 @@
         {
           "signSpan": "ktkt . ",
           "surface": "ktkt",
-          "tokenId": 354061
+          "tokenId": 357956
         }
       ]
     },
@@ -2166,7 +2160,7 @@
         {
           "signSpan": "mʿqby",
           "surface": "mˤqby",
-          "tokenId": 354062
+          "tokenId": 357957
         }
       ]
     },
@@ -2212,7 +2206,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354063
+          "tokenId": 357958
         }
       ]
     },
@@ -2269,7 +2263,7 @@
         {
           "signSpan": "x[xx]xy   ",
           "surface": "xxxxy",
-          "tokenId": 354064
+          "tokenId": 357959
         }
       ]
     },
@@ -2315,7 +2309,7 @@
         {
           "signSpan": "ṯlḥny",
           "surface": "ṯlḥny",
-          "tokenId": 354065
+          "tokenId": 357960
         }
       ]
     },
@@ -2372,7 +2366,7 @@
         {
           "signSpan": "b[n     ] ",
           "surface": "bn",
-          "tokenId": 354066
+          "tokenId": 357961
         }
       ]
     },
@@ -2429,7 +2423,7 @@
         {
           "signSpan": "[u]brʿy",
           "surface": "ubrˤy",
-          "tokenId": 354067
+          "tokenId": 357962
         }
       ]
     },
@@ -2486,7 +2480,7 @@
         {
           "signSpan": "[bn     ] ",
           "surface": "bn",
-          "tokenId": 354068
+          "tokenId": 357963
         }
       ]
     },
@@ -2543,7 +2537,7 @@
         {
           "signSpan": "[ub]rʿy",
           "surface": "ubrˤy",
-          "tokenId": 354069
+          "tokenId": 357964
         }
       ]
     },
@@ -2600,7 +2594,7 @@
         {
           "signSpan": "b[n  ] ",
           "surface": "bn",
-          "tokenId": 354070
+          "tokenId": 357965
         }
       ]
     },
@@ -2657,7 +2651,7 @@
         {
           "signSpan": "bn[     ] ",
           "surface": "bn",
-          "tokenId": 354072
+          "tokenId": 357967
         }
       ]
     },
@@ -2714,7 +2708,7 @@
         {
           "signSpan": "[u]škny",
           "surface": "uškny",
-          "tokenId": 354073
+          "tokenId": 357968
         }
       ]
     },
@@ -2760,7 +2754,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354074
+          "tokenId": 357969
         }
       ]
     },
@@ -2806,7 +2800,7 @@
         {
           "signSpan": "kdrn . ",
           "surface": "kdrn",
-          "tokenId": 354075
+          "tokenId": 357970
         }
       ]
     },
@@ -2852,7 +2846,7 @@
         {
           "signSpan": "uškny",
           "surface": "uškny",
-          "tokenId": 354076
+          "tokenId": 357971
         }
       ]
     },
@@ -2898,7 +2892,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354077
+          "tokenId": 357972
         }
       ]
     },
@@ -2944,7 +2938,7 @@
         {
           "signSpan": "lgn . ",
           "surface": "lgn",
-          "tokenId": 354078
+          "tokenId": 357973
         }
       ]
     },
@@ -2990,7 +2984,7 @@
         {
           "signSpan": "uškny",
           "surface": "uškny",
-          "tokenId": 354079
+          "tokenId": 357974
         }
       ]
     },
@@ -3036,7 +3030,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354080
+          "tokenId": 357975
         }
       ]
     },
@@ -3082,7 +3076,7 @@
         {
           "signSpan": "abn . ",
           "surface": "abn",
-          "tokenId": 354081
+          "tokenId": 357976
         }
       ]
     },
@@ -3128,7 +3122,7 @@
         {
           "signSpan": "uškny",
           "surface": "uškny",
-          "tokenId": 354082
+          "tokenId": 357977
         }
       ]
     },
@@ -3174,7 +3168,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354083
+          "tokenId": 357978
         }
       ]
     },
@@ -3220,7 +3214,7 @@
         {
           "signSpan": "arz . ",
           "surface": "arz",
-          "tokenId": 354084
+          "tokenId": 357979
         }
       ]
     },
@@ -3266,7 +3260,7 @@
         {
           "signSpan": "šʿrty",
           "surface": "šˤrty",
-          "tokenId": 354085
+          "tokenId": 357980
         }
       ]
     },
@@ -3312,7 +3306,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354086
+          "tokenId": 357981
         }
       ]
     },
@@ -3358,7 +3352,7 @@
         {
           "signSpan": "ibrd . ",
           "surface": "ibrd",
-          "tokenId": 354087
+          "tokenId": 357982
         }
       ]
     },
@@ -3404,7 +3398,7 @@
         {
           "signSpan": "mʿrby",
           "surface": "mˤrby",
-          "tokenId": 354088
+          "tokenId": 357983
         }
       ]
     },
@@ -3450,7 +3444,7 @@
         {
           "signSpan": "ṣdqn . ",
           "surface": "ṣdqn",
-          "tokenId": 354089
+          "tokenId": 357984
         }
       ]
     },
@@ -3496,7 +3490,7 @@
         {
           "signSpan": "gbʿly",
           "surface": "gbˤly",
-          "tokenId": 354090
+          "tokenId": 357985
         }
       ]
     },
@@ -3542,7 +3536,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354091
+          "tokenId": 357986
         }
       ]
     },
@@ -3588,7 +3582,7 @@
         {
           "signSpan": "ypy . ",
           "surface": "ypy",
-          "tokenId": 354092
+          "tokenId": 357987
         }
       ]
     },
@@ -3634,7 +3628,7 @@
         {
           "signSpan": "gbʿly",
           "surface": "gbˤly",
-          "tokenId": 354093
+          "tokenId": 357988
         }
       ]
     },
@@ -3680,7 +3674,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354094
+          "tokenId": 357989
         }
       ]
     },
@@ -3738,7 +3732,7 @@
         {
           "signSpan": "ḏrgs . ",
           "surface": "ḏrgs",
-          "tokenId": 354095
+          "tokenId": 357990
         }
       ]
     },
@@ -3784,7 +3778,7 @@
         {
           "signSpan": "ilštmʿy",
           "surface": "ilštmˤy",
-          "tokenId": 354096
+          "tokenId": 357991
         }
       ]
     },
@@ -3830,7 +3824,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354097
+          "tokenId": 357992
         }
       ]
     },
@@ -3876,7 +3870,7 @@
         {
           "signSpan": "ḫran . ",
           "surface": "ḫran",
-          "tokenId": 354098
+          "tokenId": 357993
         }
       ]
     },
@@ -3922,7 +3916,7 @@
         {
           "signSpan": "ilštmʿy",
           "surface": "ilštmˤy",
-          "tokenId": 354099
+          "tokenId": 357994
         }
       ]
     },
@@ -3968,7 +3962,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354100
+          "tokenId": 357995
         }
       ]
     },
@@ -4014,7 +4008,7 @@
         {
           "signSpan": "abdʿn . ",
           "surface": "abdˤn",
-          "tokenId": 354101
+          "tokenId": 357996
         }
       ]
     },
@@ -4060,7 +4054,7 @@
         {
           "signSpan": "ilštmʿy",
           "surface": "ilštmˤy",
-          "tokenId": 354102
+          "tokenId": 357997
         }
       ]
     },
@@ -4106,7 +4100,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354103
+          "tokenId": 357998
         }
       ]
     },
@@ -4152,7 +4146,7 @@
         {
           "signSpan": "ʿn . ",
           "surface": "ˤn",
-          "tokenId": 354104
+          "tokenId": 357999
         }
       ]
     },
@@ -4198,7 +4192,7 @@
         {
           "signSpan": "rqdy",
           "surface": "rqdy",
-          "tokenId": 354105
+          "tokenId": 358000
         }
       ]
     },
@@ -4244,7 +4238,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354106
+          "tokenId": 358001
         }
       ]
     },
@@ -4290,7 +4284,7 @@
         {
           "signSpan": "gʿyn",
           "surface": "gˤyn",
-          "tokenId": 354107
+          "tokenId": 358002
         }
       ]
     },
@@ -4336,7 +4330,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354108
+          "tokenId": 358003
         }
       ]
     },
@@ -4382,7 +4376,7 @@
         {
           "signSpan": "ġrn",
           "surface": "ġrn",
-          "tokenId": 354109
+          "tokenId": 358004
         }
       ]
     },
@@ -4428,7 +4422,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354110
+          "tokenId": 358005
         }
       ]
     },
@@ -4474,7 +4468,7 @@
         {
           "signSpan": "agynt",
           "surface": "agynt",
-          "tokenId": 354111
+          "tokenId": 358006
         }
       ]
     },
@@ -4520,7 +4514,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354112
+          "tokenId": 358007
         }
       ]
     },
@@ -4566,7 +4560,7 @@
         {
           "signSpan": "abdḥr . ",
           "surface": "abdḥr",
-          "tokenId": 354113
+          "tokenId": 358008
         }
       ]
     },
@@ -4612,7 +4606,7 @@
         {
           "signSpan": "snry",
           "surface": "snry",
-          "tokenId": 354114
+          "tokenId": 358009
         }
       ]
     },
@@ -4658,7 +4652,7 @@
         {
           "signSpan": "dqn . ",
           "surface": "dqn",
-          "tokenId": 354115
+          "tokenId": 358010
         }
       ]
     },
@@ -4715,7 +4709,7 @@
         {
           "signSpan": "šlmn ",
           "surface": "šlmn",
-          "tokenId": 354116
+          "tokenId": 358011
         }
       ]
     },
@@ -4761,7 +4755,7 @@
         {
           "signSpan": "pndn . ",
           "surface": "pndn",
-          "tokenId": 354117
+          "tokenId": 358012
         }
       ]
     },
@@ -4818,7 +4812,7 @@
         {
           "signSpan": "ndb[y]",
           "surface": "ndby",
-          "tokenId": 354118
+          "tokenId": 358013
         }
       ]
     },
@@ -4864,7 +4858,7 @@
         {
           "signSpan": "ḫrn . ",
           "surface": "ḫrn",
-          "tokenId": 354119
+          "tokenId": 358014
         }
       ]
     },
@@ -4910,7 +4904,7 @@
         {
           "signSpan": "ḫbty",
           "surface": "ḫbty",
-          "tokenId": 354120
+          "tokenId": 358015
         }
       ]
     },
@@ -4956,7 +4950,7 @@
         {
           "signSpan": "abmn . ",
           "surface": "abmn",
-          "tokenId": 354121
+          "tokenId": 358016
         }
       ]
     },
@@ -5002,7 +4996,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354122
+          "tokenId": 358017
         }
       ]
     },
@@ -5048,7 +5042,7 @@
         {
           "signSpan": "qdmn",
           "surface": "qdmn",
-          "tokenId": 354123
+          "tokenId": 358018
         }
       ]
     },
@@ -5094,7 +5088,7 @@
         {
           "signSpan": "nʿmn . ",
           "surface": "nˤmn",
-          "tokenId": 354124
+          "tokenId": 358019
         }
       ]
     },
@@ -5140,7 +5134,7 @@
         {
           "signSpan": "bn . ",
           "surface": "bn",
-          "tokenId": 354125
+          "tokenId": 358020
         }
       ]
     },
@@ -5186,13 +5180,13 @@
         {
           "signSpan": "ʿbdilm",
           "surface": "ˤbdilm",
-          "tokenId": 354126
+          "tokenId": 358021
         }
       ]
     }
   ],
   "corpus": {
-    "sha256": "eac1ace4db7d18ac565dd76129e4016a0c6b5e30d95e0593ac9b85a7b5400c79",
+    "sha256": "aa951d3a34c9809580fae2512e43ff9ad8abd80279f91d43aad5bddf40abf071",
     "tfVersion": "0.5.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
