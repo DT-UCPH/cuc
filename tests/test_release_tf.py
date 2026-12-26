@@ -420,18 +420,20 @@ def test_no_feature_value_carries_a_footnote_marker(api):
 
 # --- 0.5.0 ---------------------------------------------------------------
 
-def test_050_keeps_every_040_tablet_and_adds_816_texts(api040, api050):
+def test_050_keeps_every_040_tablet_and_adds_828_texts(api040, api050):
     old, new = _tablets(api040), _tablets(api050)
     assert set(old) <= set(new)
     F = api050.F
     added = Counter(F.source_edition.v(new[name]) for name in set(new) - set(old))
-    assert added == {"ORACC aemw/ugarit": 804, "RIH II": 2, None: 10}
+    assert added == {"ORACC aemw/ugarit": 803, "RIH II": 15, None: 10}
     for name in old:
-        assert F.source_edition.v(new[name]) == api040.F.source_edition.v(old[name])
+        # KTU 1.7 names its edition since 0.5.0
+        expected = "Pardee 2020" if name == "KTU 1.7" else api040.F.source_edition.v(old[name])
+        assert F.source_edition.v(new[name]) == expected
     counts = {kind: len(F.otype.s(kind)) for kind in F.otype.all}
-    assert counts == {"sign": 294912, "word": 61297, "line": 20001, "column": 1439,
-                      "tablet": 1272, "boundary": 3895, "alias": 36, "stroke": 8}
-    assert len(F.synthetic.s("True")) == 3896
+    assert counts == {"sign": 297816, "word": 61862, "line": 20252, "column": 1451,
+                      "tablet": 1284, "boundary": 3977, "alias": 38, "stroke": 8}
+    assert len(F.synthetic.s("True")) == 3978
 
 
 def test_mixed_hurrian_and_ugaritic_texts_have_word_languages_since_050(api040, api050):
@@ -441,7 +443,7 @@ def test_mixed_hurrian_and_ugaritic_texts_have_word_languages_since_050(api040, 
     assert languages(api040, "KTU 1.116") == {None: 79}
     assert languages(api050, "KTU 1.116") == {"Hurrian": 60, "Ugaritic": 13, None: 6}
     assert languages(api040, "KTU 1.132") == {None: 73}
-    assert languages(api050, "KTU 1.132") == {"Hurrian": 20, "Ugaritic": 53}
+    assert languages(api050, "KTU 1.132") == {"Hurrian": 20, "Ugaritic": 54}
     assert languages(api050, "KTU 1.111") == {"Hurrian": 22, "Ugaritic": 53, None: 3}
 
 

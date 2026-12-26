@@ -7,9 +7,11 @@
 @valueType=str
 @version=0.5.0
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-26T13:14:15+00:00Z
+@dateWritten=2026-12-26T23:27:10+00:00Z
 
-294913	1.8 [= now KTU³ 1.3 VI 1-17]
+297817	RIH II p. 125; KTU³ p. 733: 9.466 is RIH 83/11 B
+RIH II p. 268 n. 544; KTU³ p. 733: 9.469 is RIH 83/15 B
+1.8 [= now KTU³ 1.3 VI 1-17]
 1.34 [= now KTU³ 1.26 fragment b]
 1.99 [= now KTU² 1.98]
 1.145 now 1.103 + 1.145
