@@ -20,7 +20,7 @@ def load(version):
     return _LOADED[version]
 
 
-@pytest.fixture(scope="module", params=["0.3.0", "0.4.0"])
+@pytest.fixture(scope="module", params=["0.3.0", "0.4.0", "0.5.0"])
 def api(request):
     """Checks every release since 0.3.0 must pass."""
     return load(request.param)
@@ -34,6 +34,11 @@ def api030():
 @pytest.fixture(scope="module")
 def api040():
     return load("0.4.0")
+
+
+@pytest.fixture(scope="module")
+def api050():
+    return load("0.5.0")
 
 
 def test_every_non_slot_node_is_reachable_and_anchors_have_no_visible_text(api):
@@ -53,7 +58,8 @@ def test_aliases_have_exact_existing_target_spans(api):
     F, E, L = api.F, api.E, api.L
     tablets = {F.tablet.v(n): n for n in F.otype.s("tablet")}
     aliases = {F.catalogue_alias.v(n): n for n in F.otype.s("alias")}
-    assert set(aliases) == {"KTU 1.8", "KTU 1.99", "KTU 2.19"}
+    assert {"KTU 1.8", "KTU 1.99", "KTU 2.19"} <= set(aliases)
+    assert not set(aliases) & set(tablets)
     for alias, target in (("KTU 1.99", "KTU 1.98"), ("KTU 2.19", "KTU 3.12")):
         assert E.oslots.s(aliases[alias]) == E.oslots.s(tablets[target])
         assert alias not in tablets
@@ -147,9 +153,7 @@ def test_language_follows_ktu3_tablet_and_line_range_statements(api):
     assert languages("KTU 1.148", 1, 12) == languages("KTU 1.148", 18, 45) == {"Ugaritic"}
     assert languages("KTU 1.73", 1, 7) == {"Akkadian"}
     assert languages("KTU 1.73", 8, 18) == {"Ugaritic"}
-    assert languages("KTU 1.111", 1, 13) == {None}
     assert languages("KTU 1.111", 14, 99) == {"Ugaritic"}
-    assert languages("KTU 1.116") == languages("KTU 1.132") == {None}
     assert languages("KTU 5.24") == {None}
 
 
@@ -412,3 +416,45 @@ def test_no_feature_value_carries_a_footnote_marker(api):
             offenders[name] = len(hits)
     assert offenders == {}
 
+
+
+# --- 0.5.0 ---------------------------------------------------------------
+
+def test_050_keeps_every_040_tablet_and_adds_816_texts(api040, api050):
+    old, new = _tablets(api040), _tablets(api050)
+    assert set(old) <= set(new)
+    F = api050.F
+    added = Counter(F.source_edition.v(new[name]) for name in set(new) - set(old))
+    assert added == {"ORACC aemw/ugarit": 804, "RIH II": 2, None: 10}
+    for name in old:
+        assert F.source_edition.v(new[name]) == api040.F.source_edition.v(old[name])
+    counts = {kind: len(F.otype.s(kind)) for kind in F.otype.all}
+    assert counts == {"sign": 294912, "word": 61297, "line": 20001, "column": 1439,
+                      "tablet": 1272, "boundary": 3895, "alias": 36, "stroke": 8}
+    assert len(F.synthetic.s("True")) == 3896
+
+
+def test_mixed_hurrian_and_ugaritic_texts_have_word_languages_since_050(api040, api050):
+    def languages(api, name):
+        return Counter(api.F.language.v(w) for w in api.L.d(_tablets(api)[name], "word"))
+
+    assert languages(api040, "KTU 1.116") == {None: 79}
+    assert languages(api050, "KTU 1.116") == {"Hurrian": 60, "Ugaritic": 13, None: 6}
+    assert languages(api040, "KTU 1.132") == {None: 73}
+    assert languages(api050, "KTU 1.132") == {"Hurrian": 20, "Ugaritic": 53}
+    assert languages(api050, "KTU 1.111") == {"Hurrian": 22, "Ugaritic": 53, None: 3}
+
+
+@pytest.mark.parametrize("alias, target", [
+    ("KTU 1.145", "KTU 1.103"), ("KTU 4.26", "KTU 2.7"), ("KTU 4.659", "KTU 3.35")])
+def test_050_aliases_of_whole_tablets_cover_their_target(api050, alias, target):
+    F, E = api050.F, api050.E
+    node = next(n for n in F.otype.s("alias") if F.catalogue_alias.v(n) == alias)
+    assert E.oslots.s(node) == E.oslots.s(_tablets(api050)[target])
+
+
+def test_050_prints_a_line_in_the_notations_of_the_editions(api050):
+    line = api050.T.nodeFromSection(("KTU 1.1", "III", "19"))
+    assert "text-trans-ktu" in api050.T.formats
+    assert api050.T.text(line, fmt="text-trans-ktu").strip() == "l rḥq . ilm . ḥkp[t . l rḥq . ilnym]"
+    assert api050.T.text(line, fmt="text-trans-dulat").strip() == "l rḥq ỉlm ḥkp[t l rḥq ỉlnym]"
