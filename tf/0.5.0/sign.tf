@@ -7,7 +7,7 @@
 @valueType=str
 @version=0.5.0
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-27T11:52:24+00:00Z
+@dateWritten=2026-12-27T21:16:12+00:00Z
 
 …
 n
@@ -56996,9 +56996,11 @@ l
 m
 t
  
+ 
 r
 p
 i
+ 
  
 a
 p
@@ -57023,6 +57025,7 @@ l
 u
 z
 r
+ 
  
 i
 l
@@ -57052,6 +57055,7 @@ n
 q
 d
 š
+ 
  
 y
 d
@@ -57156,6 +57160,7 @@ d
 l
 ṯ
  
+ 
 r
 b
 ʿ
@@ -57177,6 +57182,7 @@ n
 i
 l
  
+ 
 u
 z
 r
@@ -57194,6 +57200,7 @@ m
 u
 z
 r
+ 
  
 y
 š
@@ -57242,6 +57249,7 @@ n
 i
 l
  
+ 
 u
 z
 r
@@ -57280,6 +57288,7 @@ d
 y
 d
  
+ 
 ṣ
 t
 h
@@ -57301,6 +57310,7 @@ h
 y
 ʿ
 l
+ 
  
 w
  
@@ -57337,6 +57347,7 @@ b
 b
 ʿ
  
+ 
 y
 m
 m
@@ -57352,6 +57363,7 @@ b
 b
 ʿ
 l
+ 
  
 b
  
@@ -57372,18 +57384,20 @@ n
 ġ
 z
 r
- 
 d
 n
 i
 l
  
+ 
 m
 t
+ 
  
 r
 p
 i
+ 
  
 a
 n
@@ -57396,6 +57410,7 @@ r
 m
 t
  
+ 
 h
 r
 n
@@ -57431,6 +57446,7 @@ w
 r
 š
  
+ 
 k
 m
  
@@ -57442,8 +57458,10 @@ h
 b
 l
  
+ 
 i
 ṯ
+ 
  
 b
 n
@@ -57455,7 +57473,6 @@ h
  
 w
 m
- 
  
 a
 ḫ
@@ -57526,6 +57543,7 @@ l
 ṯ
 r
  
+ 
 i
 l
  
@@ -57566,6 +57584,7 @@ b
  
 b
 t
+ 
  
 š
 r
@@ -57609,6 +57628,7 @@ z
 t
 r
  
+ 
 ʿ
 m
 h
@@ -57637,9 +57657,11 @@ l
 p
 r
  
-d
+ 
+ḏ
 m
 r
+ 
  
 a
 ṯ
@@ -57668,6 +57690,7 @@ r
  
 d
  
+ 
 ʿ
 š
 y
@@ -57679,6 +57702,7 @@ h
 a
 ḫ
 d
+ 
  
 y
 d
@@ -57703,6 +57727,7 @@ k
 š
 b
 ʿ
+ 
  
 y
 n
@@ -57722,6 +57747,7 @@ h
 b
 t
  
+ 
 b
 ʿ
 l
@@ -57736,8 +57762,10 @@ h
 b
 t
  
+ 
 i
 l
+ 
  
 ṭ
 ḫ
@@ -57755,6 +57783,7 @@ m
 ṯ
 i
 ṭ
+ 
  
 r
 ḥ
@@ -57805,22 +57834,27 @@ n
 i
 l
  
+ 
 m
 t
+ 
  
 r
 p
 i
  
+ 
 y
 m
 r
+ 
  
 ġ
 z
 r
 m
 t
+ 
  
 h
 r
@@ -57850,10 +57884,12 @@ r
 p
 i
  
+ 
 b
 r
 l
 t
+ 
  
 ġ
 z
@@ -57873,6 +57909,7 @@ x
 x
 x
 ḥ
+ 
  
 h
 w
@@ -57947,6 +57984,7 @@ y
 l
 t
  
+ 
 ḥ
 m
 ḥ
@@ -57957,9 +57995,11 @@ l
 m
 t
  
+ 
 r
 p
 i
+ 
  
 w
  
@@ -57971,11 +58011,11 @@ n
 b
 n
 h
- 
 b
  
 b
 t
+ 
  
 š
 r
@@ -58053,6 +58093,7 @@ r
 m
 r
  
+ 
 a
 ṯ
 r
@@ -58077,12 +58118,14 @@ g
 r
 š
  
+ 
 d
+ 
  
 ʿ
 š
 y
-58455	z
+58498	z
 t
 r
  
@@ -58109,12 +58152,13 @@ q
 ṭ
 r
 k
- 
 l
+ 
  
 ʿ
 p
 r
+ 
  
 ḏ
 m
@@ -58134,10 +58178,12 @@ l
 ḥ
 t
  
+ 
 n
 i
 ṣ
 k
+ 
  
 g
 r
@@ -58168,6 +58214,7 @@ k
 b
 t
  
+ 
 b
 ʿ
 l
@@ -58185,9 +58232,11 @@ t
 i
 l
  
+ 
 a
 ḫ
 d
+ 
  
 y
 d
@@ -58215,6 +58264,7 @@ b
 ʿ
 t
  
+ 
 y
 n
  
@@ -58263,7 +58313,6 @@ u
 n
 i
 l
- 
 p
 n
 m
@@ -58306,12 +58355,6 @@ y
 ṣ
 ḥ
 q
- 
- 
- 
- 
- 
- 
 p
 ʿ
 n
@@ -58338,6 +58381,7 @@ h
  
  
 w
+ 
 y
 ṣ
 ḥ
@@ -58440,6 +58484,7 @@ d
 z
 t
 r
+ 
  
 ʿ
 m
@@ -58458,6 +58503,7 @@ r
 m
 r
  
+ 
 a
 ṯ
 r
@@ -58470,6 +58516,7 @@ q
 l
 ḥ
 t
+ 
  
 n
 i
@@ -58494,6 +58541,7 @@ n
 a
 ḫ
 d
+ 
  
 y
 d
@@ -58538,9 +58586,11 @@ y
 b
 t
  
+ 
 b
 ʿ
 l
+ 
  
 w
  
@@ -58553,8 +58603,10 @@ y
 b
 t
  
+ 
 i
 l
+ 
  
 ṭ
 ḫ
@@ -58581,7 +58633,7 @@ r
  
 n
 p
-s
+ṣ
 y
  
  
@@ -58600,6 +58652,7 @@ n
 i
 l
  
+ 
 b
 t
 h
@@ -58616,10 +58669,12 @@ t
 q
 l
  
+ 
 d
 n
 i
 l
+ 
  
 l
  
@@ -58644,6 +58699,7 @@ k
 r
 t
  
+ 
 b
 n
 t
@@ -58651,10 +58707,12 @@ h
 l
 l
  
+ 
 s
 n
 n
 t
+ 
  
 a
 p
@@ -58669,9 +58727,11 @@ l
 m
 t
  
+ 
 r
 p
 i
+ 
  
 a
 p
@@ -58684,6 +58744,7 @@ n
 ġ
 z
 r
+ 
  
 m
 t
@@ -58712,6 +58773,7 @@ k
 r
 t
  
+ 
 y
 š
 l
@@ -58723,6 +58785,7 @@ k
 ṯ
 r
 t
+ 
  
 w
  
@@ -58736,9 +58799,11 @@ b
 n
 t
  
+ 
 h
 l
 l
+ 
  
 s
 n
@@ -58768,6 +58833,7 @@ k
 r
 t
  
+ 
 w
  
  
@@ -58781,6 +58847,7 @@ b
 n
 t
  
+ 
 h
 l
 l
@@ -58788,6 +58855,7 @@ s
 n
 n
 t
+ 
  
 ṯ
 l
@@ -58797,6 +58865,7 @@ l
 r
 b
 ʿ
+ 
 y
 m
  
@@ -58812,6 +58881,7 @@ k
 r
 t
  
+ 
 w
  
 y
@@ -58822,14 +58892,17 @@ b
 n
 t
  
+ 
 h
 l
 l
+ 
  
 s
 n
 n
 t
+ 
  
 ḫ
 m
@@ -58838,6 +58911,7 @@ m
 d
 ṯ
  
+ 
 y
 m
  
@@ -58865,9 +58939,11 @@ b
 n
 t
  
+ 
 h
 l
 l
+ 
  
 s
 n
@@ -58883,6 +58959,7 @@ b
 b
 ʿ
  
+ 
 y
 m
 m
@@ -58891,6 +58968,7 @@ m
 t
 b
 ʿ
+ 
  
 b
  
@@ -58902,13 +58980,16 @@ k
 r
 t
  
+ 
 b
 n
 t
  
+ 
 h
 l
 l
+ 
  
 s
 n
@@ -58918,6 +58999,7 @@ m
 d
 d
 t
+ 
  
 n
 ʿ
@@ -58939,6 +59021,7 @@ m
 s
 m
 t
+ 
  
 ʿ
 r
@@ -58991,6 +59074,7 @@ i
 ṯ
 l
 ṯ
+ 
  
 r
 b
@@ -59021,7 +59105,7 @@ x
 x
 x
 r
-h
+ḥ
 m
  
  
@@ -59032,7 +59116,7 @@ x
 x
 x
 x
-59411	x
+59495	x
 x
 x
 x
@@ -59041,6 +59125,7 @@ x
 x
 š
 t
+ 
  
 x
 x
@@ -59057,6 +59142,7 @@ x
 a
 b
 l
+ 
  
 q
 š
@@ -59079,10 +59165,12 @@ r
 b
 ʿ
  
+ 
 q
 ṣ
 ʿ
 t
+ 
  
 w
  
@@ -59111,11 +59199,13 @@ n
 i
 l
  
+ 
 m
 t
 r
 p
 i
+ 
  
 a
 p
@@ -59127,8 +59217,10 @@ n
 z
 r
  
+ 
 m
 t
+ 
  
 h
 r
@@ -59209,6 +59301,7 @@ n
 š
 i
  
+ 
 ʿ
 n
 h
@@ -59230,9 +59323,11 @@ p
 š
 d
  
+ 
 r
 b
 t
+ 
  
 k
 m
@@ -59279,6 +59374,7 @@ q
 š
 t
  
+ 
 y
 b
 l
@@ -59288,16 +59384,19 @@ n
 h
 l
  
+ 
 y
 š
 r
 b
 ʿ
  
+ 
 q
 ṣ
 ʿ
 t
+ 
  
 a
 p
@@ -59312,9 +59411,11 @@ l
 m
 t
  
+ 
 r
 p
 i
+ 
  
 a
 p
@@ -59325,6 +59426,7 @@ n
 ġ
 z
 r
+ 
  
 m
 t
@@ -59356,9 +59458,11 @@ y
 m
 ʿ
  
+ 
 m
 ṯ
 t
+ 
  
 d
 n
@@ -59373,11 +59477,13 @@ i
 m
 r
  
+ 
 b
  
 p
 ḫ
 d
+ 
  
 l
  
@@ -59403,6 +59509,7 @@ r
 l
 t
  
+ 
 h
 y
 n
@@ -59415,6 +59522,7 @@ r
  
 y
 d
+ 
  
 š
 l
@@ -59435,13 +59543,16 @@ s
 a
 d
  
+ 
 k
 b
 d
  
+ 
 h
 m
 t
+ 
  
 b
 ʿ
@@ -59451,8 +59562,10 @@ k
 p
 t
  
+ 
 i
 l
+ 
  
 k
 l
@@ -59466,6 +59579,7 @@ m
 m
 ṯ
 t
+ 
  
 d
 n
@@ -59488,15 +59602,18 @@ p
 ḫ
 d
  
+ 
 l
  
 n
 p
 š
  
+ 
 k
 ṯ
 r
+ 
  
 w
  
@@ -59509,6 +59626,7 @@ b
 r
 l
 t
+ 
  
 h
 y
@@ -59528,6 +59646,7 @@ m
 a
 ḫ
 r
+ 
  
 y
 m
@@ -59540,7 +59659,7 @@ k
 r
 w
  
-h
+ḫ
 s
 s
  
@@ -59548,10 +59667,12 @@ s
 b
 d
  
+ 
 d
 n
 i
 l
+ 
  
 y
 t
@@ -59560,6 +59681,7 @@ n
 q
 š
 t
+ 
  
 l
  
@@ -59578,6 +59700,7 @@ q
 ʿ
 t
  
+ 
 a
 p
 n
@@ -59587,6 +59710,7 @@ k
 m
 ṯ
 t
+ 
  
 d
 n
@@ -59613,14 +59737,17 @@ s
 a
 d
  
+ 
 t
 k
 b
 d
  
+ 
 h
 m
 t
+ 
  
 b
 ʿ
@@ -59634,6 +59761,7 @@ t
  
 i
 l
+ 
  
 k
 l
@@ -59664,6 +59792,7 @@ n
 t
 b
 ʿ
+ 
  
 l
  
@@ -59704,6 +59833,7 @@ n
 z
 r
  
+ 
 m
 t
 h
@@ -59717,6 +59847,7 @@ q
 š
 t
  
+ 
 y
 q
 b
@@ -59728,19 +59859,21 @@ d
 r
 k
  
+ 
 ʿ
 l
+ 
  
 a
 q
 h
 t
  
+ 
 k
  
 y
 q
- 
 b
 h
 p
@@ -59784,6 +59917,7 @@ m
 ṣ
 d
  
+ 
 b
  
 h
@@ -59796,7 +59930,7 @@ x
 x
 x
 x
-60177	x
+60311	x
 x
 x
 x
@@ -59896,6 +60030,7 @@ s
 k
 s
 p
+ 
  
 y
 n
@@ -59935,6 +60070,7 @@ n
 ʿ
 l
  
+ 
 k
 r
 p
@@ -59958,6 +60094,7 @@ w
 t
 ʿ
 l
+ 
  
 ṯ
 t
@@ -60016,6 +60153,7 @@ q
 š
 t
  
+ 
 b
 n
 t
@@ -60024,6 +60162,7 @@ t
 k
 ṯ
 r
+ 
  
 b
  
@@ -60055,6 +60194,7 @@ x
 x
 ḥ
 l
+ 
  
 k
 s
@@ -60084,10 +60224,12 @@ y
 ġ
 ḏ
  
+ 
 t
 h
 m
 t
+ 
  
 b
 r
@@ -60114,6 +60256,7 @@ b
 q
 š
 t
+ 
  
 b
 n
@@ -60207,6 +60350,7 @@ t
 m
 ʿ
  
+ 
 m
 ʿ
 l
@@ -60216,6 +60360,7 @@ q
 h
 t
  
+ 
 ġ
 z
 r
@@ -60224,6 +60369,7 @@ r
 i
 r
 š
+ 
  
 k
 s
@@ -60261,17 +60407,20 @@ q
 t
 k
  
+ 
 ʿ
 m
 b
 t
 l
 t
+ 
 .
  
 ʿ
 n
 t
+ 
 .
  
 q
@@ -60286,6 +60435,7 @@ b
 m
 t
  
+ 
 l
 i
 m
@@ -60302,13 +60452,16 @@ q
 h
 t
  
+ 
 ġ
 z
 r
  
+ 
 a
 d
 r
+ 
  
 ṯ
 q
@@ -60326,6 +60479,7 @@ a
 d
 r
  
+ 
 g
 d
 m
@@ -60341,10 +60495,12 @@ a
 d
 r
  
+ 
 q
 r
 n
 t
+ 
  
 b
  
@@ -60367,6 +60523,7 @@ q
 b
 t
  
+ 
 ṯ
 r
  
@@ -60375,6 +60532,7 @@ a
 d
 r
  
+ 
 b
  
 ġ
@@ -60382,6 +60540,7 @@ l
  
 i
 l
+ 
  
 q
 n
@@ -60409,9 +60568,11 @@ b
 ʿ
 l
  
+ 
 q
 š
 t
+ 
  
 l
  
@@ -60423,6 +60584,7 @@ q
 ʿ
 t
  
+ 
 l
  
 y
@@ -60430,6 +60592,7 @@ d
 b
 m
 t
+ 
  
 l
 i
@@ -60452,6 +60615,7 @@ t
 n
 t
  
+ 
 y
 i
 r
@@ -60469,6 +60633,7 @@ a
 q
 h
 t
+ 
  
 ġ
 z
@@ -60504,6 +60669,7 @@ l
 ḥ
 k
  
+ 
 a
 š
 s
@@ -60523,6 +60689,7 @@ l
 n
 t
  
+ 
 ʿ
 m
  
@@ -60533,10 +60700,12 @@ n
 i
 l
  
+ 
 t
 s
 p
 r
+ 
  
 y
 r
@@ -60548,6 +60717,7 @@ b
 ʿ
 l
  
+ 
 k
  
 y
@@ -60572,6 +60742,7 @@ y
 š
 r
  
+ 
 w
  
 y
@@ -60586,11 +60757,13 @@ y
 b
 d
  
+ 
 w
  
 y
 š
 r
+ 
  
 ʿ
 l
@@ -60645,11 +60818,13 @@ q
 h
 t
  
+ 
 ġ
 z
 r
 a
 l
+ 
  
 t
 š
@@ -60689,6 +60864,7 @@ m
  
 m
 t
+ 
  
 u
 ḫ
@@ -60696,6 +60872,7 @@ r
 y
 t
  
+ 
 m
 h
  
@@ -60714,12 +60891,14 @@ q
  
 m
 t
+ 
  
 a
 ṯ
 r
 y
 t
+ 
  
 s
 p
@@ -60759,12 +60938,15 @@ p
 m
 t
  
+ 
 k
 l
+ 
  
 a
 m
 t
+ 
  
 w
  
@@ -60819,6 +61001,7 @@ m
 h
 t
  
+ 
 t
 ṣ
 d
@@ -60850,6 +61033,7 @@ q
 n
 t
  
+ 
 w
  
 b
@@ -60867,7 +61051,6 @@ x
 x
  
  
- 
 ṯ
 b
  
@@ -60882,11 +61065,13 @@ a
 q
 h
 t
+ 
  
 ġ
 z
 r
  
+ 
 ṯ
 b
  
@@ -60953,6 +61138,7 @@ l
 x
 k
  
+ 
 t
 ḥ
 t
@@ -60998,6 +61184,7 @@ w
 t
 r
  
+ 
 a
 r
 ṣ
@@ -61024,6 +61211,7 @@ m
  
 i
 l
+ 
  
 m
 b
@@ -61101,11 +61289,13 @@ h
 b
 r
  
+ 
 w
  
 t
 q
 l
+ 
  
 t
 š
@@ -61136,6 +61326,7 @@ q
 h
 t
  
+ 
 ġ
 z
 r
@@ -61155,12 +61346,15 @@ n
 i
 l
  
+ 
 m
 t
+ 
  
 r
 p
 i
+ 
  
 w
  
@@ -61172,9 +61366,11 @@ t
 l
 t
  
+ 
 ʿ
 n
 t
+ 
  
 t
 š
@@ -61213,6 +61409,7 @@ q
 h
 t
  
+ 
 y
 š
 m
@@ -61239,7 +61436,7 @@ x
 x
 x
 x
-61621	s
+61818	s
 p
 r
  
@@ -62091,7 +62288,7 @@ x
 x
 x
 x
-62479	x
+62676	x
 x
 x
 x
@@ -62471,5556 +62668,5556 @@ i
 t
 i
 r
- 
- 
-b
- 
-ḏ
-d
-m
- 
- 
-w
- 
-n
-ʿ
-r
-s
- 
- 
-x
-x
-x
-x
-w
- 
-t
-ʿ
-n
- 
- 
-b
-t
-l
-t
- 
-ʿ
-n
-t
- 
-ṯ
-b
- 
- 
-y
-ṭ
-p
- 
- 
-w
- 
-x
-x
-x
-l
-k
- 
-a
-š
-t
-k
- 
- 
-k
-m
- 
- 
-n
-š
-r
- 
-b
- 
-ḥ
-b
-š
-y
- 
-k
-m
- 
- 
-d
-i
-y
- 
- 
-b
- 
-t
-ʿ
-r
-t
-y
- 
- 
-a
-q
-h
-t
- 
-k
-m
- 
- 
-y
-ṯ
-b
-l
- 
-l
-ḥ
-m
- 
- 
-b
-w
- 
-b
-n
- 
- 
-d
-n
-i
-l
- 
-l
- 
-ṯ
-r
-m
- 
-ʿ
-l
-h
-n
-š
-r
-m
- 
- 
-t
-r
-ḫ
-p
-n
- 
- 
-y
-b
-ṣ
-r
- 
-ḥ
-b
-l
- 
- 
-d
-i
-y
-m
- 
- 
-b
-n
- 
- 
-n
-š
-r
-m
- 
- 
-a
-r
-ḫ
-p
- 
- 
-a
-n
-k
- 
- 
-ʿ
-l
-a
-q
-h
-t
- 
-ʿ
-d
-b
-k
- 
- 
-h
-l
-m
-n
- 
- 
-ṯ
-n
-m
- 
- 
-q
-d
-q
-d
-ṯ
-l
-ṯ
-i
-d
- 
-ʿ
-l
- 
-u
-d
-n
- 
- 
-š
-p
-k
- 
- 
-k
-m
- 
- 
-š
-i
-y
-d
-m
- 
-k
-m
- 
-š
-ḫ
-ṭ
- 
- 
-l
- 
-b
-r
-k
-h
- 
- 
-t
-ṣ
-i
- 
-k
-m
-r
-ḥ
- 
- 
-n
-p
-š
-h
- 
- 
-k
-m
- 
- 
-i
-ṯ
-l
- 
-b
-r
-l
-t
-h
- 
- 
-k
-m
-q
-ṭ
-r
- 
-b
- 
-a
-p
-h
- 
- 
-u
- 
-a
-p
- 
- 
-m
-p
-r
-h
- 
- 
-a
-n
-k
-l
- 
-a
-ḥ
-w
-y
- 
- 
-t
-q
-ḥ
- 
- 
-y
-ṭ
-p
-n
- 
- 
-m
-h
-r
- 
-š
-t
-t
-š
-t
-n
- 
- 
-k
- 
-n
-š
-r
- 
-b
- 
-ḥ
-b
-š
-h
- 
- 
-k
-m
- 
- 
-d
-i
-y
-b
- 
-t
-ʿ
-r
-t
-h
- 
- 
-a
-q
-h
-t
- 
-k
-m
- 
- 
-y
-ṯ
-b
- 
- 
-l
- 
-l
-ḥ
-m
- 
-b
-n
- 
- 
-d
-n
-i
-l
- 
-l
- 
-ṯ
-r
-m
- 
- 
-ʿ
-l
-h
- 
- 
-n
-š
-r
-m
-t
-r
-ḫ
-p
-n
- 
- 
-y
-b
-ṣ
-r
- 
-ḥ
-b
-l
- 
-d
-i
-y
-m
- 
- 
-b
-n
-n
-š
-r
-m
- 
- 
-t
-r
-ḫ
-p
- 
- 
-x
-ʿ
-n
-t
- 
-ʿ
-l
- 
- 
-a
-q
-h
-t
-t
-ʿ
-d
-b
-n
-h
- 
- 
-h
-l
-m
-n
- 
- 
-ṯ
-n
-m
- 
-q
-d
-q
-d
-ṯ
-l
-ṯ
-i
-d
- 
-ʿ
-l
- 
-u
-d
-n
- 
-š
-p
-k
- 
- 
-k
-m
-š
-i
-y
- 
- 
-d
-m
-h
- 
- 
-k
-m
- 
- 
-š
-ḫ
-ṭ
- 
- 
-l
- 
-b
-r
-k
-h
-y
-ṣ
-a
-t
- 
-k
-m
- 
- 
-r
-ḥ
- 
- 
-n
-p
-š
-h
- 
- 
-k
-m
- 
- 
-i
-ṯ
-l
-b
-r
-l
-t
-h
- 
- 
-k
-m
- 
- 
-q
-ṭ
-r
- 
-b
- 
-a
-p
-h
- 
-x
-x
-x
-x
-x
-x
-ʿ
-n
-t
- 
-b
- 
-ṣ
-m
-t
- 
-m
-h
-r
-h
- 
- 
-x
-x
-x
-x
-x
-a
-q
-h
-t
- 
-w
- 
-t
-b
-k
- 
- 
-y
-l
-d
- 
- 
-d
-n
-i
-l
- 
-x
-x
-x
-a
-b
-n
- 
- 
-a
-n
-k
- 
-w
- 
-ʿ
-l
- 
-q
-š
-t
-k
- 
- 
-m
-ḫ
-ṣ
-t
-k
- 
- 
-ʿ
-l
- 
-q
-ṣ
-ʿ
-t
-k
- 
-a
-t
- 
-l
- 
-ḥ
-y
-t
-k
- 
- 
-x
-x
-x
-x
-x
-x
-w
- 
-ḫ
-l
-q
- 
- 
-ʿ
-p
-t
- 
-m
-ḫ
-ṣ
-k
- 
- 
-x
-x
-x
-x
-x
-l
- 
-a
-q
-h
-t
-t
-k
-r
-b
- 
- 
-x
-x
-x
-x
-x
-x
-x
- 
- 
-l
- 
-q
-r
-b
- 
- 
-q
-m
-d
-y
-m
- 
-t
-q
-l
- 
- 
-ʿ
-n
-t
- 
-x
-x
-x
-x
-x
-x
-x
-l
-b
- 
- 
-t
-ṯ
-b
-r
-q
-š
-t
- 
- 
-w
- 
-x
-x
-x
-x
-n
-r
- 
- 
-y
-ṯ
-b
-r
-ṯ
-m
-n
- 
- 
-x
-x
-x
-x
- 
- 
-b
-t
-l
-t
- 
- 
-ʿ
-n
-t
-t
-ṯ
-b
- 
- 
-x
-x
-x
-x
-x
-x
- 
-š
-a
-t
-l
-m
- 
- 
-k
- 
-m
-r
- 
-x
-x
-h
- 
- 
-y
-d
-h
- 
- 
-k
- 
-š
-r
-k
-n
-r
- 
- 
-u
-ṣ
-b
-ʿ
-h
-t
-h
- 
- 
-ḥ
-r
-ṣ
- 
- 
-a
-b
-n
-p
-h
- 
- 
-t
-i
-ḫ
-d
- 
- 
-š
-n
-t
-h
- 
- 
-w
- 
-a
-k
-l
- 
- 
-b
- 
-q
-m
-m
- 
-t
-š
-t
- 
- 
-ḥ
-r
-ṣ
- 
- 
-k
-l
-b
- 
- 
-i
-l
-n
-m
-w
- 
-ṯ
-n
- 
- 
-g
-p
-r
-r
-m
- 
- 
-m
-n
- 
- 
-g
-r
-p
-h
- 
- 
-š
-r
-a
-q
-h
-t
- 
- 
-y
-ʿ
-n
- 
- 
-k
- 
-m
-r
- 
- 
-k
- 
-m
-r
-m
-k
- 
-a
-p
-ʿ
- 
- 
-i
-l
- 
- 
-b
- 
-g
-d
-r
-t
- 
- 
-k
- 
-k
-l
-b
- 
-l
-ḫ
-ṭ
-h
- 
- 
-i
-m
-ḫ
-ṣ
-h
- 
- 
-k
-d
- 
- 
-ʿ
-l
- 
- 
-q
-š
-t
-h
- 
-i
-m
-ḫ
-ṣ
-h
- 
- 
-ʿ
-l
- 
- 
-q
-ṣ
-ʿ
-t
-h
- 
- 
-h
-w
-t
-l
- 
- 
-a
-ḥ
-w
- 
- 
-a
-p
- 
- 
-q
-š
-t
-h
- 
- 
-l
- 
-t
-t
-n
-l
-y
- 
- 
-w
- 
-b
- 
-m
-t
-h
- 
- 
-ḥ
-m
-ṣ
- 
-ṣ
-r
-r
-p
-r
-ʿ
- 
- 
-q
-ẓ
- 
- 
-y
-ḥ
- 
- 
-š
-b
-l
-t
-b
- 
-ġ
-l
-p
-h
- 
- 
-a
-p
-n
-k
- 
- 
-d
-n
-i
-l
-m
-t
- 
- 
-r
-p
-i
- 
- 
-a
-p
-h
-n
- 
- 
-ġ
-z
-r
-m
-t
- 
- 
-h
-r
-n
-m
-y
- 
- 
-y
-t
-š
-u
-y
-ṯ
-b
- 
- 
-b
- 
-a
-p
- 
- 
-ṯ
-ġ
-r
- 
- 
-t
-ḥ
-t
-a
-d
-r
-m
- 
- 
-d
- 
-b
- 
-g
-r
-n
- 
- 
-y
-d
-n
-d
-n
- 
- 
-a
-l
-m
-n
-t
- 
- 
-y
-ṯ
-p
-ṭ
-ṯ
-p
-ṭ
- 
- 
-y
-t
-m
- 
- 
-x
-x
-x
-x
-h
-b
- 
-a
-l
-p
- 
- 
-š
-d
- 
- 
-r
-b
-t
- 
- 
-k
-m
-n
-t
-d
-r
-q
- 
- 
-p
-ġ
-t
- 
- 
-k
- 
-y
-ʿ
-n
-h
-l
-k
- 
- 
-p
-ġ
-t
- 
- 
-y
-ʿ
-n
- 
- 
-b
- 
-n
-š
-i
-ʿ
-n
-h
- 
- 
-w
- 
-t
-p
-h
-n
- 
- 
-š
-ʿ
-r
-m
-b
- 
-g
-r
-n
- 
- 
-y
-ḫ
-r
-b
- 
-.
- 
-x
-x
-x
-x
-y
-ġ
-l
-y
- 
- 
-y
-ḫ
-s
-p
- 
- 
-i
-b
- 
- 
-k
-r
-m
-m
-ʿ
-l
- 
- 
-b
-t
- 
- 
-a
-b
-h
- 
- 
-n
-š
-r
-m
- 
- 
-t
-r
-ḫ
-p
-n
- 
-y
-b
-ṣ
-r
- 
- 
-ḥ
-b
-l
- 
- 
-d
-i
-y
-m
-t
-b
-k
-y
- 
- 
-p
-ġ
-t
- 
- 
-b
-m
- 
- 
-l
-b
-t
-d
-m
-ʿ
- 
- 
-b
-m
- 
- 
-k
-b
-d
-t
-m
-z
-ʿ
- 
- 
-k
-s
-t
- 
- 
-d
-n
-i
-l
- 
- 
-m
-t
-r
-p
-i
- 
- 
-a
-l
-l
- 
- 
-ġ
-z
-r
- 
- 
-m
-t
- 
-h
-r
-n
-m
-y
- 
-a
-p
-n
-k
- 
- 
-d
-n
-i
-l
- 
- 
-m
-t
-r
-p
-i
- 
- 
-y
-ṣ
-l
-y
- 
- 
-x
-ʿ
-r
-p
-t
- 
- 
-b
-ḥ
-m
- 
- 
-u
-n
- 
- 
-y
-r
- 
- 
-ʿ
-r
-p
-t
-t
-m
-ṭ
-r
- 
- 
-b
- 
-q
-ẓ
- 
- 
-ṭ
-l
- 
- 
-y
-ṭ
-l
-l
- 
-l
- 
-ġ
-n
-b
-m
- 
- 
-š
-b
-ʿ
- 
- 
-š
-n
-t
-y
-ṣ
-r
-k
- 
- 
-b
-ʿ
-l
- 
- 
-ṯ
-m
-n
- 
- 
-r
-k
-b
-ʿ
-r
-p
-t
- 
- 
-b
-l
- 
- 
-ṭ
-l
- 
- 
-b
-l
- 
-r
-b
-b
-b
-l
- 
- 
-š
-r
-ʿ
- 
- 
-t
-h
-m
-t
-m
- 
- 
-b
-l
-ṭ
-b
-n
-t
- 
- 
-q
-l
- 
- 
-b
-ʿ
-l
- 
- 
-k
- 
-t
-m
-z
-ʿ
-k
-s
-t
- 
- 
-d
-n
-i
-l
- 
- 
-m
-t
- 
- 
-r
-p
-i
-a
-l
-l
- 
- 
-ġ
-z
-r
- 
- 
-m
-t
- 
- 
-h
-r
-n
-m
-y
-g
-m
- 
- 
-l
- 
-b
-t
-h
- 
- 
-d
-n
-i
-l
- 
- 
-k
- 
-y
-ṣ
-ḥ
-š
-m
-ʿ
- 
- 
-p
-ġ
-t
- 
- 
-ṯ
-k
-m
-t
- 
-.
- 
-m
-y
-ḥ
-s
-p
-t
- 
- 
-l
- 
-š
-ʿ
-r
- 
- 
-ṭ
-l
- 
- 
-y
-d
-ʿ
-t
-h
-l
-k
- 
- 
-k
-b
-k
-b
-m
- 
- 
-m
-d
-l
- 
- 
-ʿ
-r
-ṣ
-m
-d
- 
- 
-p
-ḥ
-l
- 
- 
-š
-t
- 
- 
-g
-p
-n
-y
- 
- 
-d
-t
- 
-k
-s
-p
-d
-t
- 
- 
-y
-r
-q
- 
- 
-n
-q
-b
-n
-y
- 
- 
-t
-š
-m
-ʿ
-p
-ġ
-t
- 
- 
-ṯ
-k
-m
-t
- 
- 
-m
-y
- 
- 
-ḥ
-s
-p
-t
- 
- 
-l
- 
-š
-ʿ
-r
- 
- 
-ṭ
-l
-y
-d
-ʿ
-t
- 
- 
-h
-l
-k
- 
- 
-k
-b
-k
-b
-m
-b
-k
-m
- 
- 
-t
-m
-d
-l
-n
- 
- 
-ʿ
-r
-b
-k
-m
- 
- 
-t
-ṣ
-m
-d
- 
- 
-p
-ḥ
-l
- 
- 
-b
-k
-m
-t
-š
-u
- 
- 
-a
-b
-h
- 
- 
-t
-š
-t
-n
-n
- 
- 
-l
- 
-b
-m
-t
- 
-ʿ
-r
-l
- 
-y
-s
-m
-s
-m
- 
- 
-b
-m
-t
- 
- 
-p
-ḥ
-l
-y
- 
-d
-n
-i
-l
- 
- 
-y
-s
-b
- 
- 
-p
-a
-l
-t
-h
-b
-ṣ
-q
-l
- 
- 
-y
-p
-h
- 
- 
-b
- 
-p
-a
-l
-t
- 
- 
-b
-ṣ
-q
-l
-y
-p
-h
- 
- 
-b
- 
-y
-ġ
-l
-m
- 
- 
-b
-ṣ
-q
-l
- 
- 
-y
-ḥ
-b
-q
-w
- 
-y
-n
-š
-q
- 
- 
-a
-ḥ
-l
- 
- 
-a
-n
- 
- 
-b
-ṣ
-q
-l
-y
-n
-p
-ʿ
- 
- 
-b
- 
-p
-a
-l
-t
- 
- 
-b
-ṣ
-q
-l
- 
- 
-y
-p
-ʿ
- 
- 
-b
- 
-y
-ġ
-l
-m
-u
-r
- 
- 
-t
-i
-s
-p
-k
- 
- 
-y
-d
- 
- 
-a
-q
-h
-t
-ġ
-z
-r
- 
- 
-t
-š
-t
-k
- 
- 
-b
- 
-q
-r
-b
-m
- 
- 
-a
-s
-m
-y
-d
-n
-i
-l
- 
- 
-y
-s
-b
- 
- 
-a
-k
-l
-t
-h
- 
- 
-y
-p
-h
-š
-b
-l
-t
- 
- 
-b
- 
-a
-k
-l
-t
- 
- 
-š
-b
-l
-t
- 
- 
-y
-p
-ʿ
-b
- 
-ḥ
-m
-d
-r
-t
- 
- 
-š
-b
-l
-t
- 
- 
-y
-ḥ
-b
-q
-w
- 
-y
-n
-š
-q
- 
- 
-a
-ḥ
-l
- 
- 
-a
-n
- 
- 
-š
-b
-l
-t
-t
-p
-ʿ
- 
- 
-b
- 
-a
-k
-l
-t
- 
- 
-š
-b
-l
-t
- 
- 
-t
-p
-ʿ
- 
- 
-b
- 
-ḥ
-m
-d
-r
-t
-u
-r
- 
- 
-t
-i
-s
-p
-k
- 
- 
-y
-d
- 
- 
-a
-q
-h
-t
- 
- 
-ġ
-z
-r
-t
-š
-t
-k
- 
- 
-b
-m
- 
- 
-q
-r
-b
-m
- 
- 
-a
-s
-m
-b
- 
-p
-h
- 
- 
-r
-g
-m
- 
- 
-l
- 
-y
-ṣ
-a
- 
- 
-b
- 
-š
-p
-t
-h
- 
- 
-h
-w
-t
-h
-b
- 
-n
-š
-i
- 
-ʿ
-n
-m
- 
- 
-w
- 
-t
-p
-h
-n
- 
- 
-i
-n
- 
- 
-š
-l
-m
-b
- 
-h
-l
-k
- 
- 
-ġ
-l
-m
-m
- 
- 
-b
-d
-d
-y
- 
- 
-y
-ṣ
-a
-y
-ṣ
-a
- 
- 
-w
- 
-l
- 
- 
-y
-ṣ
-a
- 
- 
-h
-l
-m
- 
- 
-ṯ
-n
-m
-q
-d
-q
-d
- 
- 
-ṯ
-l
-ṯ
-i
-d
- 
- 
-ʿ
-l
- 
- 
-u
-d
-n
-l
- 
-a
-s
-r
- 
- 
-p
-d
-m
- 
- 
-r
-i
-š
-h
- 
- 
-ʿ
-l
- 
- 
-p
-d
- 
- 
-a
-s
-r
- 
- 
-ḥ
-ġ
-x
-x
- 
-l
- 
-g
-l
-ḥ
-t
-m
-ḫ
-l
-p
-t
- 
- 
-w
- 
-l
- 
- 
-y
-t
-k
- 
- 
-d
-m
-ʿ
-t
- 
-.
- 
-k
- 
-m
-r
-b
-ʿ
-t
- 
- 
-l
-ṯ
-q
-l
-m
- 
- 
-t
-g
-r
-r
-n
- 
- 
-b
-m
-y
-d
- 
- 
-ṣ
-p
-n
- 
-h
-m
- 
- 
-n
-l
-i
-y
-m
- 
- 
-b
- 
-y
-d
- 
- 
-ṣ
-p
-n
- 
-h
-m
-n
-ṣ
-ḥ
-y
- 
- 
-š
-r
-r
- 
- 
-m
-ʿ
-x
-x
-x
- 
-x
-x
-a
-y
-a
-b
-š
-r
-k
-m
- 
- 
-d
-n
-i
-l
- 
- 
-d
-x
-h
-x
-x
-r
-i
-š
- 
- 
-r
-q
-t
-h
- 
- 
-t
-ḥ
-t
- 
-ʿ
-n
-t
- 
-y
-q
-l
- 
- 
-l
- 
- 
-t
-š
-ʿ
-l
-y
- 
-h
-w
-t
- 
- 
-š
-ṣ
-a
-t
- 
-k
- 
-r
-ḥ
- 
- 
-n
-p
-š
-h
-m
-k
- 
-i
-ṯ
-l
- 
- 
-b
-r
-l
-t
-h
-m
- 
- 
-k
- 
-q
-ṭ
-r
- 
- 
-b
- 
-a
-p
- 
-m
-p
-r
-h
-m
-t
-m
-ġ
-y
-n
- 
- 
-t
-š
-a
- 
- 
-g
-h
-m
- 
- 
-w
- 
-t
-ṣ
-ḥ
-š
-m
-ʿ
- 
- 
-l
- 
-d
-n
-i
-l
- 
- 
-m
-t
- 
- 
-r
-p
-i
-m
-t
- 
- 
-a
-q
-t
-.
-h
-t
- 
- 
-ġ
-z
-r
- 
- 
-š
-ṣ
-a
-t
-b
-t
-l
-t
- 
- 
-ʿ
-n
-t
- 
- 
-k
- 
-r
-ḥ
- 
- 
-n
-p
-š
-h
-i
-k
- 
-i
-ṯ
-l
- 
- 
-b
-r
-l
-t
-h
- 
- 
-k
- 
-q
-ṭ
-r
- 
- 
-b
- 
-a
-p
-h
- 
- 
-b
-h
- 
- 
-p
-ʿ
-n
-m
-t
-ṭ
-ṭ
- 
- 
-ʿ
-l
-n
- 
- 
-p
-n
-h
- 
- 
-t
-d
-ʿ
- 
- 
-b
-ʿ
-d
-n
-k
-s
-l
- 
- 
-y
-ṯ
-b
-r
- 
- 
-y
-ġ
-ṣ
- 
- 
-p
-n
-t
- 
- 
-k
-s
-l
-h
-a
-n
-š
- 
- 
-d
-t
- 
- 
-ẓ
-r
-h
- 
- 
-y
-š
-u
- 
- 
-g
-h
-w
- 
-y
-ṣ
-ḥ
- 
- 
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-m
-ḫ
-ṣ
- 
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-š
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-b
- 
-n
-š
-i
- 
- 
-ʿ
-n
-h
- 
- 
-w
- 
-y
-p
-h
-n
- 
- 
-y
-ḥ
-d
-b
- 
-ʿ
-r
-p
-t
- 
- 
-n
-š
-r
-m
- 
- 
-y
-š
-u
-g
-h
- 
- 
-w
- 
-y
-ṣ
-ḥ
- 
-.
- 
-k
-n
-p
- 
- 
-n
-š
-r
-m
-b
-ʿ
-l
- 
- 
-y
-ṯ
-b
-r
- 
- 
-b
-ʿ
-l
- 
- 
-y
-ṯ
-b
-r
- 
- 
-d
-i
-y
- 
- 
-h
-m
-t
-t
-q
-l
-n
- 
- 
-t
-ḥ
-t
- 
-p
-ʿ
-n
-y
- 
- 
-i
-b
-q
-ʿ
- 
- 
-k
-b
-d
-t
-h
-m
- 
- 
-w
-a
-ḥ
-d
- 
- 
-h
-m
- 
- 
-i
-ṯ
- 
- 
-š
-m
-t
- 
- 
-h
-m
- 
- 
-i
-ṯ
-ʿ
-ẓ
-m
- 
- 
-a
-b
-p
-k
-y
- 
- 
-w
- 
- 
-a
-q
-b
-r
-n
-h
-a
-š
-t
- 
- 
-b
- 
-ḫ
-r
-t
- 
- 
-i
-l
-m
- 
- 
-a
-r
-t
-b
- 
-p
-h
- 
- 
-r
-g
-m
- 
- 
-l
- 
-y
-.
-ṣ
-a
- 
- 
-b
- 
-š
-p
-t
-h
- 
- 
-h
-w
-t
-h
-k
-n
-p
- 
- 
-n
-š
-r
-m
- 
- 
-b
-ʿ
-l
- 
- 
-y
-ṯ
-b
-r
-b
-ʿ
-l
- 
- 
-ṯ
-b
-r
- 
- 
-d
-i
-y
- 
-h
-m
-t
- 
- 
-t
-ġ
-l
-n
-t
-ḥ
-t
- 
- 
-p
-ʿ
-n
-h
- 
- 
-y
-b
-q
-ʿ
- 
- 
-k
-b
-d
-t
-h
-m
- 
- 
-w
- 
-y
-ḥ
-d
-i
-n
- 
- 
-š
-m
-t
- 
- 
-i
-n
- 
- 
-ʿ
-ẓ
-m
- 
- 
-y
-š
-u
- 
- 
-g
-h
-w
- 
-y
-ṣ
-ḥ
- 
- 
-k
-n
-p
- 
- 
-n
-š
-r
-m
- 
- 
-b
-ʿ
-l
- 
-y
-b
-n
-b
-ʿ
-l
- 
- 
-y
-b
-n
- 
- 
-d
-i
-y
- 
- 
-h
-m
-t
- 
- 
-n
-š
-r
-m
-t
-p
-r
- 
- 
-w
- 
-d
-u
- 
- 
-b
- 
-n
-š
-i
- 
- 
-ʿ
-n
-h
- 
- 
-w
- 
-y
-p
-h
-n
-y
-ḥ
-d
- 
- 
-h
-r
-g
-b
- 
- 
-a
-b
- 
- 
-n
-š
-r
-m
-y
-š
-u
- 
- 
-g
-h
- 
- 
-w
- 
-y
-ṣ
-ḥ
- 
- 
-k
-n
-p
- 
- 
-h
-r
-g
-b
-b
-ʿ
-l
- 
- 
-y
-ṯ
-b
-r
- 
- 
-b
-ʿ
-l
- 
- 
-y
-ṯ
-b
-r
- 
- 
-d
-i
-y
- 
-.
- 
-h
-w
-t
-w
- 
-y
-q
-l
- 
- 
-t
-ḥ
-t
- 
- 
-p
-ʿ
-n
-y
- 
- 
-i
-b
-q
-ʿ
- 
- 
-k
-b
-d
-h
-w
- 
-a
-ḥ
-d
- 
- 
-h
-m
- 
- 
-i
-ṯ
- 
- 
-š
-m
-t
- 
- 
-h
-m
- 
- 
-i
-ṯ
- 
- 
-ʿ
-ẓ
-m
-a
-b
-k
-y
- 
- 
-w
- 
-a
-q
-b
-r
-n
- 
- 
-a
-š
-t
- 
- 
-b
- 
-ḫ
-r
-t
-i
-l
-m
- 
- 
-a
-r
-ṣ
- 
-.
- 
-b
- 
-p
-h
- 
- 
-r
-g
-m
- 
- 
-l
- 
-y
-ṣ
-a
- 
- 
-b
- 
-š
-p
-t
-h
- 
- 
-h
-w
-t
-h
- 
- 
-k
-n
-p
- 
- 
-h
-r
-g
-b
- 
- 
-b
-ʿ
-l
- 
- 
-ṯ
-b
-r
-b
-ʿ
-l
- 
- 
-ṯ
-b
-r
- 
- 
-d
-i
-y
- 
- 
-h
-w
-t
- 
- 
-w
- 
-y
-q
-l
-t
-ḥ
-t
- 
- 
-p
-ʿ
-n
-h
- 
- 
-y
-b
-q
-ʿ
- 
- 
-k
-b
-d
-h
- 
- 
-w
- 
-y
-ḥ
-d
-i
-n
- 
- 
-š
-m
-t
- 
- 
-i
-n
- 
- 
-ʿ
-ẓ
-m
- 
- 
-y
-š
-u
- 
- 
-g
-h
-w
- 
-y
-ṣ
-ḥ
- 
- 
-k
-n
-p
- 
- 
-h
-r
-g
-b
- 
- 
-b
-ʿ
-l
- 
- 
-y
-b
-n
-b
-ʿ
-l
- 
- 
-y
-b
-n
- 
- 
-d
-i
-y
- 
- 
-h
-w
-t
- 
- 
-h
-r
-g
-b
-t
-p
-r
- 
- 
-w
- 
-d
-u
- 
- 
-b
- 
-n
-š
-i
- 
- 
-ʿ
-n
-h
- 
-w
- 
-y
-p
-h
-n
- 
- 
-y
-ḥ
-d
- 
- 
-ṣ
-m
-l
- 
- 
-u
-m
- 
- 
-n
-š
-r
-m
-y
-š
-u
- 
- 
-g
-h
- 
- 
-w
- 
-y
-ṣ
-ḥ
- 
- 
-k
-n
-p
- 
- 
-ṣ
-m
-l
- 
-b
-ʿ
-l
- 
- 
-y
-ṯ
-b
-r
- 
- 
-b
-ʿ
-l
- 
- 
-y
-ṯ
-b
-r
- 
- 
-d
-i
-y
-h
-y
-t
- 
- 
-t
-q
-l
- 
- 
-t
-ḥ
-t
- 
- 
-p
-ʿ
-n
-y
- 
- 
-i
-b
-q
-ʿ
-k
-b
-d
-h
- 
- 
-w
- 
-a
-ḥ
-d
- 
- 
-h
-m
- 
- 
-i
-ṯ
- 
- 
-š
-m
-t
- 
- 
-h
-m
- 
-i
-ṯ
-ʿ
-ẓ
-m
- 
- 
-a
-b
-k
-y
- 
- 
-w
- 
-a
-q
-b
-r
-n
-h
- 
- 
-a
-š
-t
-n
-b
- 
-ḫ
-r
-t
- 
- 
-i
-l
-m
- 
- 
-a
-r
-ṣ
- 
- 
-b
- 
-p
-h
- 
- 
-r
-g
-m
- 
- 
-l
- 
-y
-ṣ
-a
-b
- 
-š
-p
-t
-h
- 
- 
-h
-w
-t
-h
- 
- 
-k
-n
-p
- 
- 
-ṣ
-m
-l
- 
- 
-b
-ʿ
-l
- 
-ṯ
-b
-r
-b
-ʿ
-l
- 
- 
-ṯ
-b
-r
- 
- 
-d
-i
-y
- 
- 
-h
-y
-t
- 
- 
-t
-q
-l
- 
- 
-t
-ḥ
-t
-p
-ʿ
-n
-h
- 
- 
-y
-b
-q
-ʿ
- 
- 
-k
-b
-d
-h
- 
- 
-w
- 
-y
-ḥ
-d
- 
-i
-ṯ
- 
- 
-š
-m
-t
- 
- 
-i
-ṯ
- 
- 
-ʿ
-ẓ
-m
- 
- 
-w
- 
-y
-q
-ḥ
- 
- 
-b
-h
-m
-a
-q
-h
-t
- 
- 
-y
-b
-k
-y
- 
- 
-l
- 
-l
-q
-ẓ
- 
- 
-y
-b
-k
-y
- 
- 
-w
- 
-y
-q
-b
-r
-y
-q
-b
-r
-.
-n
-n
- 
- 
-b
- 
-m
-d
-g
-t
- 
- 
-b
- 
-k
-n
-r
-t
-w
- 
-y
-š
-u
- 
- 
-g
-h
- 
- 
-w
- 
-y
-ṣ
-ḥ
- 
- 
-k
-n
-p
- 
- 
-n
-š
-r
-m
-b
-ʿ
-l
- 
- 
-y
-ṯ
-b
-r
- 
- 
-b
-ʿ
-l
- 
- 
-y
-ṯ
-b
-r
- 
- 
-d
-i
-y
-h
-m
-t
- 
- 
-h
-m
- 
- 
-t
-ʿ
-p
-n
- 
- 
-ʿ
-l
- 
- 
-q
-b
-r
- 
- 
-b
-n
-y
-t
-š
-ḫ
-ṭ
-a
-.
-n
-n
- 
- 
-b
- 
-š
-n
-t
-h
- 
- 
-q
-r
- 
- 
-m
-y
-m
-m
-l
-k
- 
- 
-y
-ṣ
-m
- 
- 
-y
- 
-l
-k
-m
- 
- 
-q
-r
- 
- 
-m
-y
-m
- 
- 
-d
- 
-ʿ
-l
-k
-m
-ḫ
-ṣ
- 
- 
-a
-q
-h
-t
- 
- 
-ġ
-z
-r
- 
- 
-a
-m
-d
- 
- 
-g
-r
- 
-b
-t
- 
-i
-l
-ʿ
-n
-t
- 
- 
-b
-r
-ḥ
- 
- 
-p
- 
-ʿ
-l
-m
-.
-h
- 
- 
-ʿ
-n
-t
- 
- 
-p
- 
-d
-r
- 
- 
-d
-r
-ʿ
-d
-b
- 
- 
-u
-ḫ
-r
-y
- 
-m
-ṭ
- 
- 
-y
-d
-h
-y
-m
-ġ
- 
- 
-l
- 
-m
-r
-r
-t
- 
- 
-t
-ġ
-l
-l
- 
- 
-b
- 
-n
-r
-y
-š
-u
- 
- 
-g
-h
- 
- 
-w
- 
-y
-ṣ
-ḥ
- 
- 
-y
- 
-l
-k
- 
- 
-m
-r
-r
-t
-t
-ġ
-l
-l
- 
- 
-b
- 
-n
-r
- 
- 
-d
- 
-ʿ
-l
-k
- 
- 
-m
-ḫ
-ṣ
- 
- 
-a
-q
-h
-t
-ġ
-z
-r
- 
- 
-š
-r
-š
-k
- 
- 
-b
- 
-a
-r
-ṣ
- 
- 
-a
-l
-y
-p
-ʿ
- 
- 
-r
-i
-š
- 
- 
-ġ
-l
-y
- 
- 
-b
-d
- 
- 
-n
-s
-ʿ
-k
-ʿ
-n
-t
- 
- 
-b
-r
-ḥ
- 
- 
-p
- 
-ʿ
-l
-m
-h
- 
-ʿ
-n
-t
- 
- 
-p
- 
-d
-r
- 
- 
-d
-r
- 
- 
-ʿ
-d
-b
- 
- 
-u
-ḫ
-r
-y
- 
- 
-m
-ṭ
- 
-y
-d
-h
-y
-m
-ġ
- 
- 
-l
- 
-q
-r
-t
- 
- 
-a
-b
-l
-m
- 
- 
-a
-b
-l
-m
-q
-r
-t
- 
- 
-s
-z
-b
-l
- 
- 
-y
-r
-ḫ
- 
- 
-y
-š
-u
- 
- 
-g
-h
-w
- 
-y
-ṣ
-ḥ
- 
- 
-y
- 
-l
-k
- 
- 
-q
-r
-t
- 
- 
-a
-b
-l
-m
-d
- 
-ʿ
-l
-k
- 
- 
-m
-ḫ
-ṣ
- 
- 
-a
-q
-h
-t
- 
- 
-ġ
-z
-r
-ʿ
-w
-r
-t
- 
- 
-y
-š
-t
-k
- 
- 
-b
-ʿ
-l
- 
- 
-l
- 
-h
-t
-w
- 
-x
-ʿ
-l
-m
-h
- 
- 
-l
- 
-ʿ
-n
-t
- 
- 
-p
- 
-d
-r
- 
- 
-d
-r
-ʿ
-d
-b
- 
- 
-u
-ḫ
-r
-y
- 
- 
-m
-ṭ
- 
- 
-y
-d
-h
-d
-n
-i
-l
- 
- 
-b
-t
-h
- 
- 
-y
-m
- 
- 
-ġ
-y
-n
- 
- 
-y
-š
-t
-q
-l
- 
- 
-d
-n
-i
-l
- 
- 
-l
- 
-h
-k
-l
-h
- 
- 
-ʿ
-r
-b
- 
- 
-b
-b
-k
-y
-t
- 
-b
- 
-h
-k
-l
-h
- 
- 
-m
-š
-s
-p
-d
-t
- 
- 
-b
- 
-ḥ
-ẓ
-r
-h
- 
- 
-p
-ẓ
-p
-ẓ
-ġ
-m
- 
- 
-ġ
-r
- 
- 
-y
-b
-k
- 
- 
-l
- 
-a
-q
-h
-t
-ġ
-z
-r
- 
- 
-y
-d
-m
-ʿ
- 
- 
-l
- 
-k
-d
-d
- 
- 
-d
-n
-i
-l
- 
- 
-m
-t
-m
-t
- 
- 
-r
-p
-i
- 
- 
-l
- 
-y
-m
-m
- 
- 
-l
- 
-y
-r
-ḫ
-m
-l
- 
-y
-r
-ḫ
-m
- 
- 
-l
- 
-š
-n
-t
- 
- 
-ʿ
-d
- 
-š
-š
-b
-ʿ
-t
- 
- 
-š
-n
-t
- 
- 
-y
-b
-k
- 
- 
-l
- 
-a
-q
-h
-t
- 
- 
-ġ
-z
-r
- 
- 
-y
-d
-m
-ʿ
- 
- 
-l
- 
-k
-d
-d
-d
-n
-i
-l
- 
- 
-m
-t
- 
- 
-r
-p
-i
- 
- 
-m
-k
- 
- 
-b
- 
-š
-b
-ʿ
-š
-n
-t
- 
- 
-w
- 
-y
-ʿ
-n
- 
- 
-d
-n
-i
-l
- 
- 
-m
-t
- 
-.
- 
-r
-p
-i
-y
-ṯ
-b
- 
- 
-ġ
-z
-r
- 
- 
-m
-t
- 
- 
-h
-r
-n
-m
-y
- 
- 
-y
-š
-u
-g
-h
- 
- 
-w
- 
-y
-ṣ
-ḥ
- 
- 
-t
-b
-ʿ
- 
- 
-b
- 
-b
-t
-y
-b
-k
-y
-t
- 
- 
-b
- 
-h
-k
-l
-y
- 
- 
-m
-š
-s
-p
-d
-t
-b
- 
-ḥ
-ẓ
-r
-y
- 
- 
-p
-ẓ
-ġ
-m
- 
- 
-ġ
-r
- 
- 
-w
- 
-y
-q
-r
-y
-d
-b
-ḥ
- 
- 
-i
-l
-m
- 
- 
-y
-š
-ʿ
-l
-y
- 
- 
-d
-ġ
-ṯ
-h
-m
-b
- 
-š
-m
-y
-m
- 
- 
-d
-ġ
-ṯ
- 
-h
-r
-n
-m
-y
- 
-.
- 
-b
- 
-k
-b
-k
-b
-m
- 
- 
-ʿ
-l
-h
- 
- 
-y
-d
- 
- 
-d
-n
-i
-l
- 
- 
-x
-x
-x
-x
-ʿ
-l
-h
- 
- 
-y
-d
- 
- 
-ʿ
-d
- 
- 
-l
- 
-h
-k
-l
-h
- 
-x
-x
-x
- 
-m
-ṣ
-l
-t
-m
- 
- 
-m
-r
-q
-d
-m
- 
- 
-d
-š
-n
- 
- 
-l
- 
-b
-t
-h
-w
- 
-t
-ʿ
-n
- 
- 
-p
-ġ
-t
- 
- 
-ṯ
-k
-m
-t
- 
- 
-m
-y
-m
-q
-r
-y
-m
- 
- 
-a
-b
- 
- 
-d
-b
-ḥ
- 
- 
-l
- 
-i
-l
-m
-š
-ʿ
-l
-y
- 
- 
-d
-ġ
-ṯ
-h
- 
- 
-b
- 
-š
-m
-y
-m
-d
-ġ
-ṯ
- 
- 
-h
-r
-n
-m
-y
- 
- 
-b
- 
-k
-b
-k
-b
-m
-l
- 
-t
-b
-r
-k
-n
- 
- 
-a
-l
-k
- 
- 
-b
-r
-k
-t
-m
-t
-m
-r
-n
- 
- 
-a
-l
-k
- 
- 
-n
-m
-r
-r
-t
-i
-m
-ḫ
-ṣ
- 
- 
-m
-ḫ
-ṣ
- 
- 
-a
-ḫ
-y
- 
- 
-a
-k
-l
- 
-.
- 
-m
-k
-l
-y
- 
- 
-ʿ
-l
- 
- 
-u
-m
-t
-y
- 
- 
-w
- 
-y
-ʿ
-n
- 
- 
-d
-n
-i
-l
- 
- 
-m
-t
- 
- 
-r
-p
-i
- 
- 
-n
-p
-š
- 
- 
-t
-ḥ
- 
-.
- 
-p
-ġ
-t
-ṯ
-k
-m
-t
- 
- 
-m
-y
-m
- 
- 
-ḥ
-s
-p
-t
- 
- 
-l
- 
-š
-ʿ
-r
-ṭ
-l
- 
- 
-y
-d
-ʿ
-t
- 
-.
- 
-h
-l
-k
- 
- 
-k
-b
-k
-b
-m
- 
-x
-x
-n
-p
-š
- 
- 
-h
-y
- 
- 
-m
-ḫ
- 
- 
-t
-m
-ḫ
-ṣ
- 
- 
-m
-ḫ
-ṣ
- 
- 
-a
-ḫ
-h
-t
-k
-l
- 
- 
-m
-k
-l
-y
- 
- 
-ʿ
-l
- 
- 
-u
-m
-t
- 
-.
- 
-x
-x
-x
-d
- 
- 
-t
-x
-x
-l
- 
- 
-b
- 
-y
-m
- 
- 
-t
-r
-t
-ḥ
-ṣ
-w
- 
- 
-t
-a
-d
-m
- 
- 
-t
-i
-d
-m
- 
- 
-b
- 
-ġ
-l
-p
- 
-y
-m
-d
- 
-a
-l
-p
- 
- 
-š
-d
- 
- 
-ẓ
-u
-h
- 
- 
-b
- 
-y
-m
- 
- 
-t
-ḥ
-t
-t
-l
-b
-š
- 
- 
-n
-p
-ṣ
- 
- 
-ġ
-z
-r
- 
- 
-t
-š
-t
- 
- 
-ḫ
-l
-p
-n
- 
-b
-n
-š
-g
-h
- 
- 
-ḥ
-r
-b
- 
- 
-t
-š
-t
- 
- 
-b
- 
-t
-ʿ
-r
-t
-h
-w
- 
-ʿ
-l
- 
- 
-t
-l
-b
-š
- 
- 
-n
-p
-ṣ
- 
- 
-a
-ṯ
-t
- 
- 
-l
-m
-ṣ
-b
-i
- 
- 
-n
-r
-t
- 
- 
-i
-l
-m
- 
- 
-š
-p
-š
- 
- 
-ʿ
-r
-b
-t
-p
-ġ
-t
- 
- 
-m
-i
-n
-š
- 
- 
-š
-d
-m
- 
- 
-l
- 
-m
-ʿ
-r
-b
-n
-r
-t
- 
- 
-i
-l
-m
- 
- 
-š
-p
-š
- 
- 
-m
-ġ
-y
-t
-p
-ġ
-t
- 
- 
-l
- 
-a
-h
-l
-m
- 
- 
-r
-g
-m
- 
- 
-l
- 
-y
-ṭ
-p
-n
- 
- 
-y
-b
-l
- 
- 
-a
-g
-r
-t
-n
- 
- 
-b
-a
-t
  
  
 b
  
 ḏ
 d
+m
+ 
+ 
+w
+ 
+n
+ʿ
+r
+s
+ 
+ 
+x
+x
+x
+x
+w
+ 
+t
+ʿ
+n
+ 
+ 
+b
+t
+l
+t
+ 
+ʿ
+n
+t
+ 
+ṯ
+b
+ 
+ 
+y
+ṭ
+p
+ 
+ 
+w
+ 
+x
+x
+x
+l
+k
+ 
+a
+š
+t
+k
+ 
+ 
+k
+m
+ 
+ 
+n
+š
+r
+ 
+b
+ 
+ḥ
+b
+š
+y
+ 
+k
+m
+ 
+ 
+d
+i
+y
+ 
+ 
+b
+ 
+t
+ʿ
+r
+t
+y
+ 
+ 
+a
+q
+h
+t
+ 
+k
+m
+ 
+ 
+y
+ṯ
+b
+l
+ 
+l
+ḥ
+m
+ 
+ 
+b
+w
+ 
+b
+n
+ 
+ 
+d
+n
+i
+l
+ 
+l
+ 
+ṯ
+r
+m
+ 
+ʿ
+l
+h
+n
+š
+r
+m
+ 
+ 
+t
+r
+ḫ
+p
+n
+ 
+ 
+y
+b
+ṣ
+r
+ 
+ḥ
+b
+l
+ 
+ 
+d
+i
+y
+m
+ 
+ 
+b
+n
+ 
+ 
+n
+š
+r
+m
+ 
+ 
+a
+r
+ḫ
+p
+ 
+ 
+a
+n
+k
+ 
+ 
+ʿ
+l
+a
+q
+h
+t
+ 
+ʿ
+d
+b
+k
+ 
+ 
+h
+l
+m
+n
+ 
+ 
+ṯ
+n
+m
+ 
+ 
+q
+d
+q
+d
+ṯ
+l
+ṯ
+i
+d
+ 
+ʿ
+l
+ 
+u
+d
+n
+ 
+ 
+š
+p
+k
+ 
+ 
+k
+m
+ 
+ 
+š
+i
+y
+d
+m
+ 
+k
+m
+ 
+š
+ḫ
+ṭ
+ 
+ 
+l
+ 
+b
+r
+k
+h
+ 
+ 
+t
+ṣ
+i
+ 
+k
+m
+r
+ḥ
+ 
+ 
+n
+p
+š
+h
+ 
+ 
+k
+m
+ 
+ 
+i
+ṯ
+l
+ 
+b
+r
+l
+t
+h
+ 
+ 
+k
+m
+q
+ṭ
+r
+ 
+b
+ 
+a
+p
+h
+ 
+ 
+u
+ 
+a
+p
+ 
+ 
+m
+p
+r
+h
+ 
+ 
+a
+n
+k
+l
+ 
+a
+ḥ
+w
+y
+ 
+ 
+t
+q
+ḥ
+ 
+ 
+y
+ṭ
+p
+n
+ 
+ 
+m
+h
+r
+ 
+š
+t
+t
+š
+t
+n
+ 
+ 
+k
+ 
+n
+š
+r
+ 
+b
+ 
+ḥ
+b
+š
+h
+ 
+ 
+k
+m
+ 
+ 
+d
+i
+y
+b
+ 
+t
+ʿ
+r
+t
+h
+ 
+ 
+a
+q
+h
+t
+ 
+k
+m
+ 
+ 
+y
+ṯ
+b
+ 
+ 
+l
+ 
+l
+ḥ
+m
+ 
+b
+n
+ 
+ 
+d
+n
+i
+l
+ 
+l
+ 
+ṯ
+r
+m
+ 
+ 
+ʿ
+l
+h
+ 
+ 
+n
+š
+r
+m
+t
+r
+ḫ
+p
+n
+ 
+ 
+y
+b
+ṣ
+r
+ 
+ḥ
+b
+l
+ 
+d
+i
+y
+m
+ 
+ 
+b
+n
+n
+š
+r
+m
+ 
+ 
+t
+r
+ḫ
+p
+ 
+ 
+x
+ʿ
+n
+t
+ 
+ʿ
+l
+ 
+ 
+a
+q
+h
+t
+t
+ʿ
+d
+b
+n
+h
+ 
+ 
+h
+l
+m
+n
+ 
+ 
+ṯ
+n
+m
+ 
+q
+d
+q
+d
+ṯ
+l
+ṯ
+i
+d
+ 
+ʿ
+l
+ 
+u
+d
+n
+ 
+š
+p
+k
+ 
+ 
+k
+m
+š
+i
+y
+ 
+ 
+d
+m
+h
+ 
+ 
+k
+m
+ 
+ 
+š
+ḫ
+ṭ
+ 
+ 
+l
+ 
+b
+r
+k
+h
+y
+ṣ
+a
+t
+ 
+k
+m
+ 
+ 
+r
+ḥ
+ 
+ 
+n
+p
+š
+h
+ 
+ 
+k
+m
+ 
+ 
+i
+ṯ
+l
+b
+r
+l
+t
+h
+ 
+ 
+k
+m
+ 
+ 
+q
+ṭ
+r
+ 
+b
+ 
+a
+p
+h
+ 
+x
+x
+x
+x
+x
+x
+ʿ
+n
+t
+ 
+b
+ 
+ṣ
+m
+t
+ 
+m
+h
+r
+h
+ 
+ 
+x
+x
+x
+x
+x
+a
+q
+h
+t
+ 
+w
+ 
+t
+b
+k
+ 
+ 
+y
+l
+d
+ 
+ 
+d
+n
+i
+l
+ 
+x
+x
+x
+a
+b
+n
+ 
+ 
+a
+n
+k
+ 
+w
+ 
+ʿ
+l
+ 
+q
+š
+t
+k
+ 
+ 
+m
+ḫ
+ṣ
+t
+k
+ 
+ 
+ʿ
+l
+ 
+q
+ṣ
+ʿ
+t
+k
+ 
+a
+t
+ 
+l
+ 
+ḥ
+y
+t
+k
+ 
+ 
+x
+x
+x
+x
+x
+x
+w
+ 
+ḫ
+l
+q
+ 
+ 
+ʿ
+p
+t
+ 
+m
+ḫ
+ṣ
+k
+ 
+ 
+x
+x
+x
+x
+x
+l
+ 
+a
+q
+h
+t
+t
+k
+r
+b
+ 
+ 
+x
+x
+x
+x
+x
+x
+x
+ 
+ 
+l
+ 
+q
+r
+b
+ 
+ 
+q
+m
+d
+y
+m
+ 
+t
+q
+l
+ 
+ 
+ʿ
+n
+t
+ 
+x
+x
+x
+x
+x
+x
+x
+l
+b
+ 
+ 
+t
+ṯ
+b
+r
+q
+š
+t
+ 
+ 
+w
+ 
+x
+x
+x
+x
+n
+r
+ 
+ 
+y
+ṯ
+b
+r
+ṯ
+m
+n
+ 
+ 
+x
+x
+x
+x
+ 
+ 
+b
+t
+l
+t
+ 
+ 
+ʿ
+n
+t
+t
+ṯ
+b
+ 
+ 
+x
+x
+x
+x
+x
+x
+ 
+š
+a
+t
+l
+m
+ 
+ 
+k
+ 
+m
+r
+ 
+x
+x
+h
+ 
+ 
+y
+d
+h
+ 
+ 
+k
+ 
+š
+r
+k
+n
+r
+ 
+ 
+u
+ṣ
+b
+ʿ
+h
+t
+h
+ 
+ 
+ḥ
+r
+ṣ
+ 
+ 
+a
+b
+n
+p
+h
+ 
+ 
+t
+i
+ḫ
+d
+ 
+ 
+š
+n
+t
+h
+ 
+ 
+w
+ 
+a
+k
+l
+ 
+ 
+b
+ 
+q
+m
+m
+ 
+t
+š
+t
+ 
+ 
+ḥ
+r
+ṣ
+ 
+ 
+k
+l
+b
+ 
+ 
+i
+l
+n
+m
+w
+ 
+ṯ
+n
+ 
+ 
+g
+p
+r
+r
+m
+ 
+ 
+m
+n
+ 
+ 
+g
+r
+p
+h
+ 
+ 
+š
+r
+a
+q
+h
+t
+ 
+ 
+y
+ʿ
+n
+ 
+ 
+k
+ 
+m
+r
+ 
+ 
+k
+ 
+m
+r
+m
+k
+ 
+a
+p
+ʿ
+ 
+ 
+i
+l
+ 
+ 
+b
+ 
+g
+d
+r
+t
+ 
+ 
+k
+ 
+k
+l
+b
+ 
+l
+ḫ
+ṭ
+h
+ 
+ 
+i
+m
+ḫ
+ṣ
+h
+ 
+ 
+k
+d
+ 
+ 
+ʿ
+l
+ 
+ 
+q
+š
+t
+h
+ 
+i
+m
+ḫ
+ṣ
+h
+ 
+ 
+ʿ
+l
+ 
+ 
+q
+ṣ
+ʿ
+t
+h
+ 
+ 
+h
+w
+t
+l
+ 
+ 
+a
+ḥ
+w
+ 
+ 
+a
+p
+ 
+ 
+q
+š
+t
+h
+ 
+ 
+l
+ 
+t
+t
+n
+l
+y
+ 
+ 
+w
+ 
+b
+ 
+m
+t
+h
+ 
+ 
+ḥ
+m
+ṣ
+ 
+ṣ
+r
+r
+p
+r
+ʿ
+ 
+ 
+q
+ẓ
+ 
+ 
+y
+ḥ
+ 
+ 
+š
+b
+l
+t
+b
+ 
+ġ
+l
+p
+h
+ 
+ 
+a
+p
+n
+k
+ 
+ 
+d
+n
+i
+l
+m
+t
+ 
+ 
+r
+p
+i
+ 
+ 
+a
+p
+h
+n
+ 
+ 
+ġ
+z
+r
+m
+t
+ 
+ 
+h
+r
+n
+m
+y
+ 
+ 
+y
+t
+š
+u
+y
+ṯ
+b
+ 
+ 
+b
+ 
+a
+p
+ 
+ 
+ṯ
+ġ
+r
+ 
+ 
+t
+ḥ
+t
+a
+d
+r
+m
+ 
+ 
+d
+ 
+b
+ 
+g
+r
+n
+ 
+ 
+y
+d
+n
+d
+n
+ 
+ 
+a
+l
+m
+n
+t
+ 
+ 
+y
+ṯ
+p
+ṭ
+ṯ
+p
+ṭ
+ 
+ 
+y
+t
+m
+ 
+ 
+x
+x
+x
+x
+h
+b
+ 
+a
+l
+p
+ 
+ 
+š
+d
+ 
+ 
+r
+b
+t
+ 
+ 
+k
+m
+n
+t
+d
+r
+q
+ 
+ 
+p
+ġ
+t
+ 
+ 
+k
+ 
+y
+ʿ
+n
+h
+l
+k
+ 
+ 
+p
+ġ
+t
+ 
+ 
+y
+ʿ
+n
+ 
+ 
+b
+ 
+n
+š
+i
+ʿ
+n
+h
+ 
+ 
+w
+ 
+t
+p
+h
+n
+ 
+ 
+š
+ʿ
+r
+m
+b
+ 
+g
+r
+n
+ 
+ 
+y
+ḫ
+r
+b
+ 
+.
+ 
+x
+x
+x
+x
+y
+ġ
+l
+y
+ 
+ 
+y
+ḫ
+s
+p
+ 
+ 
+i
+b
+ 
+ 
+k
+r
+m
+m
+ʿ
+l
+ 
+ 
+b
+t
+ 
+ 
+a
+b
+h
+ 
+ 
+n
+š
+r
+m
+ 
+ 
+t
+r
+ḫ
+p
+n
+ 
+y
+b
+ṣ
+r
+ 
+ 
+ḥ
+b
+l
+ 
+ 
+d
+i
+y
+m
+t
+b
+k
+y
+ 
+ 
+p
+ġ
+t
+ 
+ 
+b
+m
+ 
+ 
+l
+b
+t
+d
+m
+ʿ
+ 
+ 
+b
+m
+ 
+ 
+k
+b
+d
+t
+m
+z
+ʿ
+ 
+ 
+k
+s
+t
+ 
+ 
+d
+n
+i
+l
+ 
+ 
+m
+t
+r
+p
+i
+ 
+ 
+a
+l
+l
+ 
+ 
+ġ
+z
+r
+ 
+ 
+m
+t
+ 
+h
+r
+n
+m
+y
+ 
+a
+p
+n
+k
+ 
+ 
+d
+n
+i
+l
+ 
+ 
+m
+t
+r
+p
+i
+ 
+ 
+y
+ṣ
+l
+y
+ 
+ 
+x
+ʿ
+r
+p
+t
+ 
+ 
+b
+ḥ
+m
+ 
+ 
+u
+n
+ 
+ 
+y
+r
+ 
+ 
+ʿ
+r
+p
+t
+t
+m
+ṭ
+r
+ 
+ 
+b
+ 
+q
+ẓ
+ 
+ 
+ṭ
+l
+ 
+ 
+y
+ṭ
+l
+l
+ 
+l
+ 
+ġ
+n
+b
+m
+ 
+ 
+š
+b
+ʿ
+ 
+ 
+š
+n
+t
+y
+ṣ
+r
+k
+ 
+ 
+b
+ʿ
+l
+ 
+ 
+ṯ
+m
+n
+ 
+ 
+r
+k
+b
+ʿ
+r
+p
+t
+ 
+ 
+b
+l
+ 
+ 
+ṭ
+l
+ 
+ 
+b
+l
+ 
+r
+b
+b
+b
+l
+ 
+ 
+š
+r
+ʿ
+ 
+ 
+t
+h
+m
+t
+m
+ 
+ 
+b
+l
+ṭ
+b
+n
+t
+ 
+ 
+q
+l
+ 
+ 
+b
+ʿ
+l
+ 
+ 
+k
+ 
+t
+m
+z
+ʿ
+k
+s
+t
+ 
+ 
+d
+n
+i
+l
+ 
+ 
+m
+t
+ 
+ 
+r
+p
+i
+a
+l
+l
+ 
+ 
+ġ
+z
+r
+ 
+ 
+m
+t
+ 
+ 
+h
+r
+n
+m
+y
+g
+m
+ 
+ 
+l
+ 
+b
+t
+h
+ 
+ 
+d
+n
+i
+l
+ 
+ 
+k
+ 
+y
+ṣ
+ḥ
+š
+m
+ʿ
+ 
+ 
+p
+ġ
+t
+ 
+ 
+ṯ
+k
+m
+t
+ 
+.
+ 
+m
+y
+ḥ
+s
+p
+t
+ 
+ 
+l
+ 
+š
+ʿ
+r
+ 
+ 
+ṭ
+l
+ 
+ 
+y
+d
+ʿ
+t
+h
+l
+k
+ 
+ 
+k
+b
+k
+b
+m
+ 
+ 
+m
+d
+l
+ 
+ 
+ʿ
+r
+ṣ
+m
+d
+ 
+ 
+p
+ḥ
+l
+ 
+ 
+š
+t
+ 
+ 
+g
+p
+n
+y
+ 
+ 
+d
+t
+ 
+k
+s
+p
+d
+t
+ 
+ 
+y
+r
+q
+ 
+ 
+n
+q
+b
+n
+y
+ 
+ 
+t
+š
+m
+ʿ
+p
+ġ
+t
+ 
+ 
+ṯ
+k
+m
+t
+ 
+ 
+m
+y
+ 
+ 
+ḥ
+s
+p
+t
+ 
+ 
+l
+ 
+š
+ʿ
+r
+ 
+ 
+ṭ
+l
+y
+d
+ʿ
+t
+ 
+ 
+h
+l
+k
+ 
+ 
+k
+b
+k
+b
+m
+b
+k
+m
+ 
+ 
+t
+m
+d
+l
+n
+ 
+ 
+ʿ
+r
+b
+k
+m
+ 
+ 
+t
+ṣ
+m
+d
+ 
+ 
+p
+ḥ
+l
+ 
+ 
+b
+k
+m
+t
+š
+u
+ 
+ 
+a
+b
+h
+ 
+ 
+t
+š
+t
+n
+n
+ 
+ 
+l
+ 
+b
+m
+t
+ 
+ʿ
+r
+l
+ 
+y
+s
+m
+s
+m
+ 
+ 
+b
+m
+t
+ 
+ 
+p
+ḥ
+l
+y
+ 
+d
+n
+i
+l
+ 
+ 
+y
+s
+b
+ 
+ 
+p
+a
+l
+t
+h
+b
+ṣ
+q
+l
+ 
+ 
+y
+p
+h
+ 
+ 
+b
+ 
+p
+a
+l
+t
+ 
+ 
+b
+ṣ
+q
+l
+y
+p
+h
+ 
+ 
+b
+ 
+y
+ġ
+l
+m
+ 
+ 
+b
+ṣ
+q
+l
+ 
+ 
+y
+ḥ
+b
+q
+w
+ 
+y
+n
+š
+q
+ 
+ 
+a
+ḥ
+l
+ 
+ 
+a
+n
+ 
+ 
+b
+ṣ
+q
+l
+y
+n
+p
+ʿ
+ 
+ 
+b
+ 
+p
+a
+l
+t
+ 
+ 
+b
+ṣ
+q
+l
+ 
+ 
+y
+p
+ʿ
+ 
+ 
+b
+ 
+y
+ġ
+l
+m
+u
+r
+ 
+ 
+t
+i
+s
+p
+k
+ 
+ 
+y
+d
+ 
+ 
+a
+q
+h
+t
+ġ
+z
+r
+ 
+ 
+t
+š
+t
+k
+ 
+ 
+b
+ 
+q
+r
+b
+m
+ 
+ 
+a
+s
+m
+y
+d
+n
+i
+l
+ 
+ 
+y
+s
+b
+ 
+ 
+a
+k
+l
+t
+h
+ 
+ 
+y
+p
+h
+š
+b
+l
+t
+ 
+ 
+b
+ 
+a
+k
+l
+t
+ 
+ 
+š
+b
+l
+t
+ 
+ 
+y
+p
+ʿ
+b
+ 
+ḥ
+m
+d
+r
+t
+ 
+ 
+š
+b
+l
+t
+ 
+ 
+y
+ḥ
+b
+q
+w
+ 
+y
+n
+š
+q
+ 
+ 
+a
+ḥ
+l
+ 
+ 
+a
+n
+ 
+ 
+š
+b
+l
+t
+t
+p
+ʿ
+ 
+ 
+b
+ 
+a
+k
+l
+t
+ 
+ 
+š
+b
+l
+t
+ 
+ 
+t
+p
+ʿ
+ 
+ 
+b
+ 
+ḥ
+m
+d
+r
+t
+u
+r
+ 
+ 
+t
+i
+s
+p
+k
+ 
+ 
+y
+d
+ 
+ 
+a
+q
+h
+t
+ 
+ 
+ġ
+z
+r
+t
+š
+t
+k
+ 
+ 
+b
+m
+ 
+ 
+q
+r
+b
+m
+ 
+ 
+a
+s
+m
+b
+ 
+p
+h
+ 
+ 
+r
+g
+m
+ 
+ 
+l
+ 
+y
+ṣ
+a
+ 
+ 
+b
+ 
+š
+p
+t
+h
+ 
+ 
+h
+w
+t
+h
+b
+ 
+n
+š
+i
+ 
+ʿ
+n
+m
+ 
+ 
+w
+ 
+t
+p
+h
+n
+ 
+ 
+i
+n
+ 
+ 
+š
+l
+m
+b
+ 
+h
+l
+k
+ 
+ 
+ġ
+l
+m
+m
+ 
+ 
+b
+d
+d
+y
+ 
+ 
+y
+ṣ
+a
+y
+ṣ
+a
+ 
+ 
+w
+ 
+l
+ 
+ 
+y
+ṣ
+a
+ 
+ 
+h
+l
+m
+ 
+ 
+ṯ
+n
+m
+q
+d
+q
+d
+ 
+ 
+ṯ
+l
+ṯ
+i
+d
+ 
+ 
+ʿ
+l
+ 
+ 
+u
+d
+n
+l
+ 
+a
+s
+r
+ 
+ 
+p
+d
+m
+ 
+ 
+r
+i
+š
+h
+ 
+ 
+ʿ
+l
+ 
+ 
+p
+d
+ 
+ 
+a
+s
+r
+ 
+ 
+ḥ
+ġ
+x
+x
+ 
+l
+ 
+g
+l
+ḥ
+t
+m
+ḫ
+l
+p
+t
+ 
+ 
+w
+ 
+l
+ 
+ 
+y
+t
+k
+ 
+ 
+d
+m
+ʿ
+t
+ 
+.
+ 
+k
+ 
+m
+r
+b
+ʿ
+t
+ 
+ 
+l
+ṯ
+q
+l
+m
+ 
+ 
+t
+g
+r
+r
+n
+ 
+ 
+b
+m
+y
+d
+ 
+ 
+ṣ
+p
+n
+ 
+h
+m
+ 
+ 
+n
+l
+i
+y
+m
+ 
+ 
+b
+ 
+y
+d
+ 
+ 
+ṣ
+p
+n
+ 
+h
+m
+n
+ṣ
+ḥ
+y
+ 
+ 
+š
+r
+r
+ 
+ 
+m
+ʿ
+x
+x
+x
+ 
+x
+x
+a
+y
+a
+b
+š
+r
+k
+m
+ 
+ 
+d
+n
+i
+l
+ 
+ 
+d
+x
+h
+x
+x
+r
+i
+š
+ 
+ 
+r
+q
+t
+h
+ 
+ 
+t
+ḥ
+t
+ 
+ʿ
+n
+t
+ 
+y
+q
+l
+ 
+ 
+l
+ 
+ 
+t
+š
+ʿ
+l
+y
+ 
+h
+w
+t
+ 
+ 
+š
+ṣ
+a
+t
+ 
+k
+ 
+r
+ḥ
+ 
+ 
+n
+p
+š
+h
+m
+k
+ 
+i
+ṯ
+l
+ 
+ 
+b
+r
+l
+t
+h
+m
+ 
+ 
+k
+ 
+q
+ṭ
+r
+ 
+ 
+b
+ 
+a
+p
+ 
+m
+p
+r
+h
+m
+t
+m
+ġ
+y
+n
+ 
+ 
+t
+š
+a
+ 
+ 
+g
+h
+m
+ 
+ 
+w
+ 
+t
+ṣ
+ḥ
+š
+m
+ʿ
+ 
+ 
+l
+ 
+d
+n
+i
+l
+ 
+ 
+m
+t
+ 
+ 
+r
+p
+i
+m
+t
+ 
+ 
+a
+q
+t
+.
+h
+t
+ 
+ 
+ġ
+z
+r
+ 
+ 
+š
+ṣ
+a
+t
+b
+t
+l
+t
+ 
+ 
+ʿ
+n
+t
+ 
+ 
+k
+ 
+r
+ḥ
+ 
+ 
+n
+p
+š
+h
+i
+k
+ 
+i
+ṯ
+l
+ 
+ 
+b
+r
+l
+t
+h
+ 
+ 
+k
+ 
+q
+ṭ
+r
+ 
+ 
+b
+ 
+a
+p
+h
+ 
+ 
+b
+h
+ 
+ 
+p
+ʿ
+n
+m
+t
+ṭ
+ṭ
+ 
+ 
+ʿ
+l
+n
+ 
+ 
+p
+n
+h
+ 
+ 
+t
+d
+ʿ
+ 
+ 
+b
+ʿ
+d
+n
+k
+s
+l
+ 
+ 
+y
+ṯ
+b
+r
+ 
+ 
+y
+ġ
+ṣ
+ 
+ 
+p
+n
+t
+ 
+ 
+k
+s
+l
+h
+a
+n
+š
+ 
+ 
+d
+t
+ 
+ 
+ẓ
+r
+h
+ 
+ 
+y
+š
+u
+ 
+ 
+g
+h
+w
+ 
+y
+ṣ
+ḥ
+ 
+ 
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+m
+ḫ
+ṣ
+ 
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+š
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+b
+ 
+n
+š
+i
+ 
+ 
+ʿ
+n
+h
+ 
+ 
+w
+ 
+y
+p
+h
+n
+ 
+ 
+y
+ḥ
+d
+b
+ 
+ʿ
+r
+p
+t
+ 
+ 
+n
+š
+r
+m
+ 
+ 
+y
+š
+u
+g
+h
+ 
+ 
+w
+ 
+y
+ṣ
+ḥ
+ 
+.
+ 
+k
+n
+p
+ 
+ 
+n
+š
+r
+m
+b
+ʿ
+l
+ 
+ 
+y
+ṯ
+b
+r
+ 
+ 
+b
+ʿ
+l
+ 
+ 
+y
+ṯ
+b
+r
+ 
+ 
+d
+i
+y
+ 
+ 
+h
+m
+t
+t
+q
+l
+n
+ 
+ 
+t
+ḥ
+t
+ 
+p
+ʿ
+n
+y
+ 
+ 
+i
+b
+q
+ʿ
+ 
+ 
+k
+b
+d
+t
+h
+m
+ 
+ 
+w
+a
+ḥ
+d
+ 
+ 
+h
+m
+ 
+ 
+i
+ṯ
+ 
+ 
+š
+m
+t
+ 
+ 
+h
+m
+ 
+ 
+i
+ṯ
+ʿ
+ẓ
+m
+ 
+ 
+a
+b
+p
+k
+y
+ 
+ 
+w
+ 
+ 
+a
+q
+b
+r
+n
+h
+a
+š
+t
+ 
+ 
+b
+ 
+ḫ
+r
+t
+ 
+ 
+i
+l
+m
+ 
+ 
+a
+r
+t
+b
+ 
+p
+h
+ 
+ 
+r
+g
+m
+ 
+ 
+l
+ 
+y
+.
+ṣ
+a
+ 
+ 
+b
+ 
+š
+p
+t
+h
+ 
+ 
+h
+w
+t
+h
+k
+n
+p
+ 
+ 
+n
+š
+r
+m
+ 
+ 
+b
+ʿ
+l
+ 
+ 
+y
+ṯ
+b
+r
+b
+ʿ
+l
+ 
+ 
+ṯ
+b
+r
+ 
+ 
+d
+i
+y
+ 
+h
+m
+t
+ 
+ 
+t
+ġ
+l
+n
+t
+ḥ
+t
+ 
+ 
+p
+ʿ
+n
+h
+ 
+ 
+y
+b
+q
+ʿ
+ 
+ 
+k
+b
+d
+t
+h
+m
+ 
+ 
+w
+ 
+y
+ḥ
+d
+i
+n
+ 
+ 
+š
+m
+t
+ 
+ 
+i
+n
+ 
+ 
+ʿ
+ẓ
+m
+ 
+ 
+y
+š
+u
+ 
+ 
+g
+h
+w
+ 
+y
+ṣ
+ḥ
+ 
+ 
+k
+n
+p
+ 
+ 
+n
+š
+r
+m
+ 
+ 
+b
+ʿ
+l
+ 
+y
+b
+n
+b
+ʿ
+l
+ 
+ 
+y
+b
+n
+ 
+ 
+d
+i
+y
+ 
+ 
+h
+m
+t
+ 
+ 
+n
+š
+r
+m
+t
+p
+r
+ 
+ 
+w
+ 
+d
+u
+ 
+ 
+b
+ 
+n
+š
+i
+ 
+ 
+ʿ
+n
+h
+ 
+ 
+w
+ 
+y
+p
+h
+n
+y
+ḥ
+d
+ 
+ 
+h
+r
+g
+b
+ 
+ 
+a
+b
+ 
+ 
+n
+š
+r
+m
+y
+š
+u
+ 
+ 
+g
+h
+ 
+ 
+w
+ 
+y
+ṣ
+ḥ
+ 
+ 
+k
+n
+p
+ 
+ 
+h
+r
+g
+b
+b
+ʿ
+l
+ 
+ 
+y
+ṯ
+b
+r
+ 
+ 
+b
+ʿ
+l
+ 
+ 
+y
+ṯ
+b
+r
+ 
+ 
+d
+i
+y
+ 
+.
+ 
+h
+w
+t
+w
+ 
+y
+q
+l
+ 
+ 
+t
+ḥ
+t
+ 
+ 
+p
+ʿ
+n
+y
+ 
+ 
+i
+b
+q
+ʿ
+ 
+ 
+k
+b
+d
+h
+w
+ 
+a
+ḥ
+d
+ 
+ 
+h
+m
+ 
+ 
+i
+ṯ
+ 
+ 
+š
+m
+t
+ 
+ 
+h
+m
+ 
+ 
+i
+ṯ
+ 
+ 
+ʿ
+ẓ
+m
+a
+b
+k
+y
+ 
+ 
+w
+ 
+a
+q
+b
+r
+n
+ 
+ 
+a
+š
+t
+ 
+ 
+b
+ 
+ḫ
+r
+t
+i
+l
+m
+ 
+ 
+a
+r
+ṣ
+ 
+.
+ 
+b
+ 
+p
+h
+ 
+ 
+r
+g
+m
+ 
+ 
+l
+ 
+y
+ṣ
+a
+ 
+ 
+b
+ 
+š
+p
+t
+h
+ 
+ 
+h
+w
+t
+h
+ 
+ 
+k
+n
+p
+ 
+ 
+h
+r
+g
+b
+ 
+ 
+b
+ʿ
+l
+ 
+ 
+ṯ
+b
+r
+b
+ʿ
+l
+ 
+ 
+ṯ
+b
+r
+ 
+ 
+d
+i
+y
+ 
+ 
+h
+w
+t
+ 
+ 
+w
+ 
+y
+q
+l
+t
+ḥ
+t
+ 
+ 
+p
+ʿ
+n
+h
+ 
+ 
+y
+b
+q
+ʿ
+ 
+ 
+k
+b
+d
+h
+ 
+ 
+w
+ 
+y
+ḥ
+d
+i
+n
+ 
+ 
+š
+m
+t
+ 
+ 
+i
+n
+ 
+ 
+ʿ
+ẓ
+m
+ 
+ 
+y
+š
+u
+ 
+ 
+g
+h
+w
+ 
+y
+ṣ
+ḥ
+ 
+ 
+k
+n
+p
+ 
+ 
+h
+r
+g
+b
+ 
+ 
+b
+ʿ
+l
+ 
+ 
+y
+b
+n
+b
+ʿ
+l
+ 
+ 
+y
+b
+n
+ 
+ 
+d
+i
+y
+ 
+ 
+h
+w
+t
+ 
+ 
+h
+r
+g
+b
+t
+p
+r
+ 
+ 
+w
+ 
+d
+u
+ 
+ 
+b
+ 
+n
+š
+i
+ 
+ 
+ʿ
+n
+h
+ 
+w
+ 
+y
+p
+h
+n
+ 
+ 
+y
+ḥ
+d
+ 
+ 
+ṣ
+m
+l
+ 
+ 
+u
+m
+ 
+ 
+n
+š
+r
+m
+y
+š
+u
+ 
+ 
+g
+h
+ 
+ 
+w
+ 
+y
+ṣ
+ḥ
+ 
+ 
+k
+n
+p
+ 
+ 
+ṣ
+m
+l
+ 
+b
+ʿ
+l
+ 
+ 
+y
+ṯ
+b
+r
+ 
+ 
+b
+ʿ
+l
+ 
+ 
+y
+ṯ
+b
+r
+ 
+ 
+d
+i
+y
+h
+y
+t
+ 
+ 
+t
+q
+l
+ 
+ 
+t
+ḥ
+t
+ 
+ 
+p
+ʿ
+n
+y
+ 
+ 
+i
+b
+q
+ʿ
+k
+b
+d
+h
+ 
+ 
+w
+ 
+a
+ḥ
+d
+ 
+ 
+h
+m
+ 
+ 
+i
+ṯ
+ 
+ 
+š
+m
+t
+ 
+ 
+h
+m
+ 
+i
+ṯ
+ʿ
+ẓ
+m
+ 
+ 
+a
+b
+k
+y
+ 
+ 
+w
+ 
+a
+q
+b
+r
+n
+h
+ 
+ 
+a
+š
+t
+n
+b
+ 
+ḫ
+r
+t
+ 
+ 
+i
+l
+m
+ 
+ 
+a
+r
+ṣ
+ 
+ 
+b
+ 
+p
+h
+ 
+ 
+r
+g
+m
+ 
+ 
+l
+ 
+y
+ṣ
+a
+b
+ 
+š
+p
+t
+h
+ 
+ 
+h
+w
+t
+h
+ 
+ 
+k
+n
+p
+ 
+ 
+ṣ
+m
+l
+ 
+ 
+b
+ʿ
+l
+ 
+ṯ
+b
+r
+b
+ʿ
+l
+ 
+ 
+ṯ
+b
+r
+ 
+ 
+d
+i
+y
+ 
+ 
+h
+y
+t
+ 
+ 
+t
+q
+l
+ 
+ 
+t
+ḥ
+t
+p
+ʿ
+n
+h
+ 
+ 
+y
+b
+q
+ʿ
+ 
+ 
+k
+b
+d
+h
+ 
+ 
+w
+ 
+y
+ḥ
+d
+ 
+i
+ṯ
+ 
+ 
+š
+m
+t
+ 
+ 
+i
+ṯ
+ 
+ 
+ʿ
+ẓ
+m
+ 
+ 
+w
+ 
+y
+q
+ḥ
+ 
+ 
+b
+h
+m
+a
+q
+h
+t
+ 
+ 
+y
+b
+k
+y
+ 
+ 
+l
+ 
+l
+q
+ẓ
+ 
+ 
+y
+b
+k
+y
+ 
+ 
+w
+ 
+y
+q
+b
+r
+y
+q
+b
+r
+.
+n
+n
+ 
+ 
+b
+ 
+m
+d
+g
+t
+ 
+ 
+b
+ 
+k
+n
+r
+t
+w
+ 
+y
+š
+u
+ 
+ 
+g
+h
+ 
+ 
+w
+ 
+y
+ṣ
+ḥ
+ 
+ 
+k
+n
+p
+ 
+ 
+n
+š
+r
+m
+b
+ʿ
+l
+ 
+ 
+y
+ṯ
+b
+r
+ 
+ 
+b
+ʿ
+l
+ 
+ 
+y
+ṯ
+b
+r
+ 
+ 
+d
+i
+y
+h
+m
+t
+ 
+ 
+h
+m
+ 
+ 
+t
+ʿ
+p
+n
+ 
+ 
+ʿ
+l
+ 
+ 
+q
+b
+r
+ 
+ 
+b
+n
+y
+t
+š
+ḫ
+ṭ
+a
+.
+n
+n
+ 
+ 
+b
+ 
+š
+n
+t
+h
+ 
+ 
+q
+r
+ 
+ 
+m
+y
+m
+m
+l
+k
+ 
+ 
+y
+ṣ
+m
+ 
+ 
+y
+ 
+l
+k
+m
+ 
+ 
+q
+r
+ 
+ 
+m
+y
+m
+ 
+ 
+d
+ 
+ʿ
+l
+k
+m
+ḫ
+ṣ
+ 
+ 
+a
+q
+h
+t
+ 
+ 
+ġ
+z
+r
+ 
+ 
+a
+m
+d
+ 
+ 
+g
+r
+ 
+b
+t
+ 
+i
+l
+ʿ
+n
+t
+ 
+ 
+b
+r
+ḥ
+ 
+ 
+p
+ 
+ʿ
+l
+m
+.
+h
+ 
+ 
+ʿ
+n
+t
+ 
+ 
+p
+ 
+d
+r
+ 
+ 
+d
+r
+ʿ
+d
+b
+ 
+ 
+u
+ḫ
+r
+y
+ 
+m
+ṭ
+ 
+ 
+y
+d
+h
+y
+m
+ġ
+ 
+ 
+l
+ 
+m
+r
+r
+t
+ 
+ 
+t
+ġ
+l
+l
+ 
+ 
+b
+ 
+n
+r
+y
+š
+u
+ 
+ 
+g
+h
+ 
+ 
+w
+ 
+y
+ṣ
+ḥ
+ 
+ 
+y
+ 
+l
+k
+ 
+ 
+m
+r
+r
+t
+t
+ġ
+l
+l
+ 
+ 
+b
+ 
+n
+r
+ 
+ 
+d
+ 
+ʿ
+l
+k
+ 
+ 
+m
+ḫ
+ṣ
+ 
+ 
+a
+q
+h
+t
+ġ
+z
+r
+ 
+ 
+š
+r
+š
+k
+ 
+ 
+b
+ 
+a
+r
+ṣ
+ 
+ 
+a
+l
+y
+p
+ʿ
+ 
+ 
+r
+i
+š
+ 
+ 
+ġ
+l
+y
+ 
+ 
+b
+d
+ 
+ 
+n
+s
+ʿ
+k
+ʿ
+n
+t
+ 
+ 
+b
+r
+ḥ
+ 
+ 
+p
+ 
+ʿ
+l
+m
+h
+ 
+ʿ
+n
+t
+ 
+ 
+p
+ 
+d
+r
+ 
+ 
+d
+r
+ 
+ 
+ʿ
+d
+b
+ 
+ 
+u
+ḫ
+r
+y
+ 
+ 
+m
+ṭ
+ 
+y
+d
+h
+y
+m
+ġ
+ 
+ 
+l
+ 
+q
+r
+t
+ 
+ 
+a
+b
+l
+m
+ 
+ 
+a
+b
+l
+m
+q
+r
+t
+ 
+ 
+s
+z
+b
+l
+ 
+ 
+y
+r
+ḫ
+ 
+ 
+y
+š
+u
+ 
+ 
+g
+h
+w
+ 
+y
+ṣ
+ḥ
+ 
+ 
+y
+ 
+l
+k
+ 
+ 
+q
+r
+t
+ 
+ 
+a
+b
+l
+m
+d
+ 
+ʿ
+l
+k
+ 
+ 
+m
+ḫ
+ṣ
+ 
+ 
+a
+q
+h
+t
+ 
+ 
+ġ
+z
+r
+ʿ
+w
+r
+t
+ 
+ 
+y
+š
+t
+k
+ 
+ 
+b
+ʿ
+l
+ 
+ 
+l
+ 
+h
+t
+w
+ 
+x
+ʿ
+l
+m
+h
+ 
+ 
+l
+ 
+ʿ
+n
+t
+ 
+ 
+p
+ 
+d
+r
+ 
+ 
+d
+r
+ʿ
+d
+b
+ 
+ 
+u
+ḫ
+r
+y
+ 
+ 
+m
+ṭ
+ 
+ 
+y
+d
+h
+d
+n
+i
+l
+ 
+ 
+b
+t
+h
+ 
+ 
+y
+m
+ 
+ 
+ġ
+y
+n
+ 
+ 
+y
+š
+t
+q
+l
+ 
+ 
+d
+n
+i
+l
+ 
+ 
+l
+ 
+h
+k
+l
+h
+ 
+ 
+ʿ
+r
+b
+ 
+ 
+b
+b
+k
+y
+t
+ 
+b
+ 
+h
+k
+l
+h
+ 
+ 
+m
+š
+s
+p
+d
+t
+ 
+ 
+b
+ 
+ḥ
+ẓ
+r
+h
+ 
+ 
+p
+ẓ
+p
+ẓ
+ġ
+m
+ 
+ 
+ġ
+r
+ 
+ 
+y
+b
+k
+ 
+ 
+l
+ 
+a
+q
+h
+t
+ġ
+z
+r
+ 
+ 
+y
+d
+m
+ʿ
+ 
+ 
+l
+ 
+k
+d
+d
+ 
+ 
+d
+n
+i
+l
+ 
+ 
+m
+t
+m
+t
+ 
+ 
+r
+p
+i
+ 
+ 
+l
+ 
+y
+m
+m
+ 
+ 
+l
+ 
+y
+r
+ḫ
+m
+l
+ 
+y
+r
+ḫ
+m
+ 
+ 
+l
+ 
+š
+n
+t
+ 
+ 
+ʿ
+d
+ 
+š
+š
+b
+ʿ
+t
+ 
+ 
+š
+n
+t
+ 
+ 
+y
+b
+k
+ 
+ 
+l
+ 
+a
+q
+h
+t
+ 
+ 
+ġ
+z
+r
+ 
+ 
+y
+d
+m
+ʿ
+ 
+ 
+l
+ 
+k
+d
+d
+d
+n
+i
+l
+ 
+ 
+m
+t
+ 
+ 
+r
+p
+i
+ 
+ 
+m
+k
+ 
+ 
+b
+ 
+š
+b
+ʿ
+š
+n
+t
+ 
+ 
+w
+ 
+y
+ʿ
+n
+ 
+ 
+d
+n
+i
+l
+ 
+ 
+m
+t
+ 
+.
+ 
+r
+p
+i
+y
+ṯ
+b
+ 
+ 
+ġ
+z
+r
+ 
+ 
+m
+t
+ 
+ 
+h
+r
+n
+m
+y
+ 
+ 
+y
+š
+u
+g
+h
+ 
+ 
+w
+ 
+y
+ṣ
+ḥ
+ 
+ 
+t
+b
+ʿ
+ 
+ 
+b
+ 
+b
+t
+y
+b
+k
+y
+t
+ 
+ 
+b
+ 
+h
+k
+l
+y
+ 
+ 
+m
+š
+s
+p
+d
+t
+b
+ 
+ḥ
+ẓ
+r
+y
+ 
+ 
+p
+ẓ
+ġ
+m
+ 
+ 
+ġ
+r
+ 
+ 
+w
+ 
+y
+q
+r
+y
+d
+b
+ḥ
+ 
+ 
+i
+l
+m
+ 
+ 
+y
+š
+ʿ
+l
+y
+ 
+ 
+d
+ġ
+ṯ
+h
+m
+b
+ 
+š
+m
+y
+m
+ 
+ 
+d
+ġ
+ṯ
+ 
+h
+r
+n
+m
+y
+ 
+.
+ 
+b
+ 
+k
+b
+k
+b
+m
+ 
+ 
+ʿ
+l
+h
+ 
+ 
+y
+d
+ 
+ 
+d
+n
+i
+l
+ 
+ 
+x
+x
+x
+x
+ʿ
+l
+h
+ 
+ 
+y
+d
+ 
+ 
+ʿ
+d
+ 
+ 
+l
+ 
+h
+k
+l
+h
+ 
+x
+x
+x
+ 
+m
+ṣ
+l
+t
+m
+ 
+ 
+m
+r
+q
+d
+m
+ 
+ 
+d
+š
+n
+ 
+ 
+l
+ 
+b
+t
+h
+w
+ 
+t
+ʿ
+n
+ 
+ 
+p
+ġ
+t
+ 
+ 
+ṯ
+k
+m
+t
+ 
+ 
+m
+y
+m
+q
+r
+y
+m
+ 
+ 
+a
+b
+ 
+ 
+d
+b
+ḥ
+ 
+ 
+l
+ 
+i
+l
+m
+š
+ʿ
+l
+y
+ 
+ 
+d
+ġ
+ṯ
+h
+ 
+ 
+b
+ 
+š
+m
+y
+m
+d
+ġ
+ṯ
+ 
+ 
+h
+r
+n
+m
+y
+ 
+ 
+b
+ 
+k
+b
+k
+b
+m
+l
+ 
+t
+b
+r
+k
+n
+ 
+ 
+a
+l
+k
+ 
+ 
+b
+r
+k
+t
+m
+t
+m
+r
+n
+ 
+ 
+a
+l
+k
+ 
+ 
+n
+m
+r
+r
+t
+i
+m
+ḫ
+ṣ
+ 
+ 
+m
+ḫ
+ṣ
+ 
+ 
+a
+ḫ
+y
+ 
+ 
+a
+k
+l
+ 
+.
+ 
+m
+k
+l
+y
+ 
+ 
+ʿ
+l
+ 
+ 
+u
+m
+t
+y
+ 
+ 
+w
+ 
+y
+ʿ
+n
+ 
+ 
+d
+n
+i
+l
+ 
+ 
+m
+t
+ 
+ 
+r
+p
+i
+ 
+ 
+n
+p
+š
+ 
+ 
+t
+ḥ
+ 
+.
+ 
+p
+ġ
+t
+ṯ
+k
+m
+t
+ 
+ 
+m
+y
+m
+ 
+ 
+ḥ
+s
+p
+t
+ 
+ 
+l
+ 
+š
+ʿ
+r
+ṭ
+l
+ 
+ 
+y
+d
+ʿ
+t
+ 
+.
+ 
+h
+l
+k
+ 
+ 
+k
+b
+k
+b
+m
+ 
+x
+x
+n
+p
+š
+ 
+ 
+h
+y
+ 
+ 
+m
+ḫ
+ 
+ 
+t
+m
+ḫ
+ṣ
+ 
+ 
+m
+ḫ
+ṣ
+ 
+ 
+a
+ḫ
+h
+t
+k
+l
+ 
+ 
+m
+k
+l
+y
+ 
+ 
+ʿ
+l
+ 
+ 
+u
+m
+t
+ 
+.
+ 
+x
+x
+x
+d
+ 
+ 
+t
+x
+x
+l
+ 
+ 
+b
+ 
+y
+m
+ 
+ 
+t
+r
+t
+ḥ
+ṣ
+w
+ 
+ 
+t
+a
+d
+m
+ 
+ 
+t
+i
+d
+m
+ 
+ 
+b
+ 
+ġ
+l
+p
+ 
+y
+m
+d
+ 
+a
+l
+p
+ 
+ 
+š
+d
+ 
+ 
+ẓ
+u
+h
+ 
+ 
+b
+ 
+y
+m
+ 
+ 
+t
+ḥ
+t
+t
+l
+b
+š
+ 
+ 
+n
+p
+ṣ
+ 
+ 
+ġ
+z
+r
+ 
+ 
+t
+š
+t
+ 
+ 
+ḫ
+l
+p
+n
+ 
+b
+n
+š
+g
+h
+ 
+ 
+ḥ
+r
+b
+ 
+ 
+t
+š
+t
+ 
+ 
+b
+ 
+t
+ʿ
+r
+t
+h
+w
+ 
+ʿ
+l
+ 
+ 
+t
+l
+b
+š
+ 
+ 
+n
+p
+ṣ
+ 
+ 
+a
+ṯ
+t
+ 
+ 
+l
+m
+ṣ
+b
+i
+ 
+ 
+n
+r
+t
+ 
+ 
+i
+l
+m
+ 
+ 
+š
+p
+š
+ 
+ 
+ʿ
+r
+b
+t
+p
+ġ
+t
+ 
+ 
+m
+i
+n
+š
+ 
+ 
+š
+d
+m
+ 
+ 
+l
+ 
+m
+ʿ
+r
+b
+n
+r
+t
+ 
+ 
+i
+l
+m
+ 
+ 
+š
+p
+š
+ 
+ 
+m
+ġ
+y
+t
+p
+ġ
+t
+ 
+ 
+l
+ 
+a
+h
+l
+m
+ 
+ 
+r
+g
+m
+ 
+ 
+l
+ 
+y
+ṭ
+p
+n
+ 
+ 
+y
+b
+l
+ 
+ 
+a
+g
+r
+t
+n
+ 
+ 
+b
+a
+t
+ 
+ 
+b
+ 
+ḏ
+d
 k
  
  
@@ -68558,7 +68755,7 @@ y
 x
 x
 x
-68947	ṯ
+69144	ṯ
 m
 n
  
@@ -68898,7 +69095,7 @@ x
  
  
  
-69290	 
+69487	 
  
  
  
@@ -69236,7 +69433,7 @@ n
  
  
  
-69634	 
+69831	 
  
  
  
@@ -69262,7 +69459,7 @@ r
  
  
  
-69663	š
+69860	š
 m
 r
 n
@@ -69941,7 +70138,7 @@ x
 x
 x
 x
-70343	q
+70540	q
 r
  
  
@@ -70600,7 +70797,7 @@ t
  
  
  
-71006	l
+71203	l
  
  
  
@@ -70677,7 +70874,7 @@ x
  
  
  
-71084	i
+71281	i
 q
 r
 a
@@ -70848,7 +71045,7 @@ w
 n
 n
 m
-71256	m
+71453	m
 t
  
  
@@ -70943,7 +71140,7 @@ m
 g
 p
 n
-71352	š
+71549	š
 b
 ʿ
 d
@@ -70976,7 +71173,7 @@ t
 n
 y
 n
-71386	w
+71583	w
  
  
 š
@@ -71087,7 +71284,7 @@ d
 ġ
 ṯ
 t
-71498	t
+71695	t
 l
 k
 m
@@ -71155,7 +71352,7 @@ r
  
  
  
-71567	m
+71764	m
 ṯ
 b
 t
@@ -71197,7 +71394,7 @@ b
  
  
  
-71610	i
+71807	i
 q
 n
 u
@@ -71232,7 +71429,7 @@ m
  
  
  
-71646	i
+71843	i
 q
 r
 a
@@ -71352,7 +71549,7 @@ n
 ʿ
 m
 t
-71767	š
+71964	š
 d
  
  
@@ -71385,7 +71582,7 @@ m
 y
 ṯ
 b
-71801	 
+71998	 
 x
 x
 k
@@ -73825,7 +74022,7 @@ y
 a
 r
 k
-74242	a
+74439	a
 š
 r
  
@@ -74191,7 +74388,7 @@ x
  
  
 x
-74610	 
+74807	 
  
  
  
@@ -74387,7 +74584,7 @@ d
  
  
  
-74808	 
+75005	 
  
  
  
@@ -74476,7 +74673,7 @@ n
  
  
  
-74899	 
+75096	 
  
  
  
@@ -74493,7 +74690,7 @@ x
  
  
  
-74917	 
+75114	 
  
  
  
@@ -74545,7 +74742,7 @@ h
  
  
  
-74972	 
+75169	 
  
  
  
@@ -74569,7 +74766,7 @@ r
  
 n
 t
-74997	 
+75194	 
  
  
  
@@ -74582,7 +74779,7 @@ t
 ṯ
 x
  
-75012	u
+75209	u
 g
 r
 t
@@ -74876,7 +75073,7 @@ l
  
  
  
-75308	 
+75505	 
  
  
  
@@ -74939,7 +75136,7 @@ l
  
  
  
-75373	 
+75570	 
  
  
  
@@ -75004,7 +75201,7 @@ x
  
  
  
-75440	 
+75637	 
  
  
  
@@ -75053,7 +75250,7 @@ w
  
  
  
-75490	 
+75687	 
  
  
  
@@ -75104,7 +75301,7 @@ x
  
  
  
-75542	 
+75739	 
  
  
  
@@ -75127,7 +75324,7 @@ g
  
  
  
-75567	b
+75764	b
  
 y
  
@@ -75172,7 +75369,7 @@ l
  
  
  
-75614	 
+75811	 
  
  
  
@@ -75229,7 +75426,7 @@ x
  
  
  
-75672	 
+75869	 
  
  
  
@@ -75282,7 +75479,7 @@ n
  
  
  
-75726	 
+75923	 
  
  
  
@@ -75310,7 +75507,7 @@ t
  
  
  
-75757	 
+75954	 
  
  
  
@@ -75363,7 +75560,7 @@ x
  
  
  
-75812	 
+76009	 
  
  
  
@@ -75478,7 +75675,7 @@ t
  
  
  
-75929	 
+76126	 
  
  
  
@@ -75565,7 +75762,7 @@ x
  
  
  
-76018	 
+76215	 
  
  
  
@@ -75591,7 +75788,7 @@ p
 š
  
  
-76046	d
+76243	d
 q
 t
  
@@ -76188,7 +76385,7 @@ n
 i
 l
 m
-76645	 
+76842	 
  
  
  
@@ -76331,7 +76528,7 @@ n
  
  
  
-76789	 
+76986	 
  
  
  
@@ -76448,7 +76645,7 @@ h
 n
  
 š
-76907	w
+77104	w
  
 š
 q
@@ -76826,7 +77023,7 @@ h
 n
  
 š
-77286	 
+77483	 
  
  
  
@@ -77186,7 +77383,7 @@ h
 n
  
 š
-77647	w
+77844	w
  
  
 š
@@ -77609,7 +77806,7 @@ n
  
 ʿ
 r
-78071	w
+78268	w
  
  
 ṯ
@@ -77989,7 +78186,7 @@ n
  
 ʿ
 r
-78452	b
+78649	b
  
 y
 r
@@ -78035,7 +78232,7 @@ l
 l
 m
 m
-78499	b
+78696	b
  
 ṯ
 l
@@ -79309,7 +79506,7 @@ l
 t
 r
 t
-79774	i
+79971	i
 d
  
  
@@ -79599,7 +79796,7 @@ r
 n
 n
 k
-80065	i
+80262	i
 ḏ
 r
  
@@ -79684,7 +79881,7 @@ r
 n
 n
 k
-80151	i
+80348	i
 ḏ
 r
  
@@ -79801,7 +79998,7 @@ d
 n
 n
 k
-80269	i
+80466	i
 ḏ
 r
  
@@ -79856,7 +80053,7 @@ r
 n
 n
 k
-80325	i
+80522	i
 ḏ
 r
  
@@ -79967,7 +80164,7 @@ d
 n
 n
 k
-80437	i
+80634	i
 ḏ
 r
  
@@ -80048,7 +80245,7 @@ x
 n
 n
 k
-80519	i
+80716	i
 ḏ
 r
  
@@ -80130,7 +80327,7 @@ r
 n
 n
 k
-80602	i
+80799	i
 ḏ
 r
  
@@ -80206,7 +80403,7 @@ r
 n
 n
 k
-80679	i
+80876	i
 ḏ
 r
  
@@ -80265,7 +80462,7 @@ r
 n
 n
 k
-80739	i
+80936	i
 ḏ
 r
  
@@ -80342,7 +80539,7 @@ d
 n
 n
 k
-80817	i
+81014	i
 ḏ
 r
  
@@ -80404,7 +80601,7 @@ r
 n
 n
 k
-80880	i
+81077	i
 ḏ
 r
  
@@ -80474,7 +80671,7 @@ p
 d
 d
 m
-80951	i
+81148	i
 ḏ
 r
  
@@ -80534,7 +80731,7 @@ n
 n
 k
  
-81012	i
+81209	i
 ḏ
 r
  
@@ -80602,7 +80799,7 @@ t
 n
 n
 k
-81081	i
+81278	i
 ḏ
 r
  
@@ -80673,7 +80870,7 @@ r
 n
 n
 k
-81153	i
+81350	i
 ḏ
 r
  
@@ -80816,7 +81013,7 @@ d
 n
 n
 k
-81297	i
+81494	i
 ḏ
 r
  
@@ -81101,7 +81298,7 @@ k
 ṯ
 r
  
-81583	ʿ
+81780	ʿ
 l
 m
  
@@ -81156,71 +81353,6 @@ g
 ṯ
 r
  
-ṯ
-q
-l
- 
- 
-k
-s
-p
- 
- 
-ṭ
-b
- 
- 
-a
-p
- 
-.
- 
-w
- 
-n
-p
-š
-l
- 
-ʿ
-n
-t
-h
- 
- 
-ṯ
-q
-l
- 
- 
-ḫ
-r
-ṣ
- 
-l
- 
-š
-p
-š
- 
- 
-w
- 
- 
-y
-r
-ḫ
- 
- 
-l
- 
-g
-ṯ
-r
- 
- 
-ṯ
-n
 ṯ
 q
 l
@@ -81238,6 +81370,71 @@ b
 a
 p
  
+.
+ 
+w
+ 
+n
+p
+š
+l
+ 
+ʿ
+n
+t
+h
+ 
+ 
+ṯ
+q
+l
+ 
+ 
+ḫ
+r
+ṣ
+ 
+l
+ 
+š
+p
+š
+ 
+ 
+w
+ 
+ 
+y
+r
+ḫ
+ 
+ 
+l
+ 
+g
+ṯ
+r
+ 
+ 
+ṯ
+n
+ṯ
+q
+l
+ 
+ 
+k
+s
+p
+ 
+ 
+ṭ
+b
+ 
+ 
+a
+p
+ 
  
 w
  
@@ -81264,7 +81461,7 @@ p
 w
  
 š
-81747	w
+81944	w
  
 l
  
@@ -81281,7 +81478,7 @@ g
 r
 m
  
-81765	a
+81962	a
 p
  
  
@@ -81299,7 +81496,7 @@ n
 t
 m
  
-81784	š
+81981	š
  
  
 a
@@ -81320,7 +81517,7 @@ k
 r
 m
  
-81806	a
+82003	a
 p
  
  
@@ -81338,7 +81535,7 @@ n
 t
 m
  
-81825	x
+82022	x
  
 x
  
@@ -81352,7 +81549,7 @@ s
 l
 m
  
-81840	m
+82037	m
 l
 k
  
@@ -81370,7 +81567,7 @@ l
 b
 š
  
-81859	m
+82056	m
 l
 k
  
@@ -81389,7 +81586,7 @@ i
 l
 m
  
-81879	a
+82076	a
 ṯ
 r
  
@@ -81687,7 +81884,7 @@ x
 x
 x
 n
-82178	 
+82375	 
  
  
  
@@ -82293,7 +82490,7 @@ t
 ṣ
 p
 n
-82785	 
+82982	 
  
  
  
@@ -82702,7 +82899,7 @@ s
 l
 ḫ
 u
-83195	 
+83392	 
  
  
  
@@ -82981,7 +83178,7 @@ p
  
  
 x
-83475	 
+83672	 
  
  
  
@@ -83237,7 +83434,7 @@ u
  
  
  
-83733	m
+83930	m
 l
 k
  
@@ -83280,7 +83477,7 @@ y
  
  
  
-83778	 
+83975	 
  
  
  
@@ -83587,7 +83784,7 @@ x
  
  
  
-84086	a
+84283	a
 ḏ
 x
  
@@ -83605,7 +83802,7 @@ p
  
  
  
-84105	a
+84302	a
 r
  
  
@@ -83615,7 +83812,7 @@ r
  
  
  
-84116	a
+84313	a
 ṯ
 m
  
@@ -83651,7 +83848,7 @@ d
  
  
  
-84153	a
+84350	a
 r
  
  
@@ -83660,7 +83857,7 @@ r
  
  
  
-84163	a
+84360	a
 ṯ
 m
  
@@ -83668,7 +83865,7 @@ m
  
  
  
-84173	i
+84370	i
  
  
  
@@ -83681,7 +83878,7 @@ m
  
  
  
-84187	a
+84384	a
 ṯ
 m
  
@@ -83697,7 +83894,7 @@ m
  
  
  
-84204	a
+84401	a
 ṯ
 m
  
@@ -83713,7 +83910,7 @@ x
 x
  
  
-84221	a
+84418	a
 ṯ
 m
  
@@ -83726,7 +83923,7 @@ x
  
  
  
-84235	a
+84432	a
 ṯ
 m
  
@@ -83738,7 +83935,7 @@ r
 n
 m
  
-84248	a
+84445	a
 ṯ
 m
  
@@ -83760,7 +83957,7 @@ x
  
  
  
-84272	 
+84469	 
  
  
  
@@ -84053,7 +84250,7 @@ x
  
  
  
-84566	a
+84763	a
 ġ
 r
  
@@ -84161,7 +84358,7 @@ r
 a
 ṯ
 ṯ
-84675	ṯ
+84872	ṯ
 w
 ṯ
 k
@@ -84179,7 +84376,7 @@ r
 š
 t
 x
-84694	 
+84891	 
  
  
  
@@ -84410,7 +84607,7 @@ x
  
  
  
-84926	 
+85123	 
  
  
  
@@ -84480,7 +84677,7 @@ b
  
  
  
-84998	t
+85195	t
 ʿ
 r
 b
@@ -84534,7 +84731,7 @@ x
  
  
  
-85054	 
+85251	 
  
  
  
@@ -84773,7 +84970,7 @@ x
  
  
  
-85295	 
+85492	 
  
  
  
@@ -84850,7 +85047,7 @@ m
  
  
  
-85373	 
+85570	 
  
  
  
@@ -84897,7 +85094,7 @@ r
 p
  
  
-85421	 
+85618	 
  
  
  
@@ -84926,7 +85123,7 @@ p
  
  
  
-85452	 
+85649	 
  
  
  
@@ -85227,7 +85424,7 @@ y
 š
 p
 š
-85754	 
+85951	 
  
  
  
@@ -85474,7 +85671,7 @@ h
  
  
 h
-86002	 
+86199	 
  
  
  
@@ -85640,7 +85837,7 @@ y
  
 n
 t
-86169	i
+86366	i
 l
  
 b
@@ -85796,7 +85993,7 @@ d
  
 i
 l
-86326	ṯ
+86523	ṯ
 r
 t
 ṯ
@@ -86374,7 +86571,7 @@ r
 p
 r
 Ṯ
-86905	l
+87102	l
 k
  
  
@@ -86400,7 +86597,7 @@ k
  
  
  
-86932	ṯ
+87129	ṯ
 l
 m
 ḥ
@@ -86448,7 +86645,7 @@ x
  
  
  
-86981	a
+87178	a
 n
  
 m
@@ -86767,7 +86964,7 @@ m
  
  
  
-87301	l
+87498	l
 t
 l
 k
@@ -86879,7 +87076,7 @@ x
  
  
  
-87414	 
+87611	 
  
  
  
@@ -87725,7 +87922,7 @@ x
  
  
  
-88262	 
+88459	 
  
  
  
@@ -87809,7 +88006,7 @@ m
 ś
 w
 m
-88347	x
+88544	x
 x
 x
 x
@@ -87862,7 +88059,7 @@ b
 a
 p
 h
-88401	k
+88598	k
  
 ḫ
 r
@@ -87907,7 +88104,7 @@ b
 a
 p
 h
-88447	k
+88644	k
  
 ḫ
 r
@@ -88068,7 +88265,7 @@ b
 a
 p
 h
-88609	x
+88806	x
 x
 x
 x
@@ -88269,7 +88466,7 @@ b
 a
 p
 h
-88811	k
+89008	k
  
 y
 r
@@ -88331,7 +88528,7 @@ b
 a
 p
 h
-88874	s
+89071	s
 p
 r
  
@@ -88343,7 +88540,7 @@ m
 ś
 w
 m
-88887	k
+89084	k
  
  
  
@@ -88440,7 +88637,7 @@ w
  
  
  
-88985	k
+89182	k
  
  
 ḫ
@@ -88493,7 +88690,7 @@ b
 a
 p
 h
-89039	k
+89236	k
  
  
 ḫ
@@ -88545,7 +88742,7 @@ b
 a
 p
 h
-89092	k
+89289	k
  
  
 l
@@ -88619,7 +88816,7 @@ b
 a
 p
 h
-89167	k
+89364	k
  
  
 y
@@ -88809,7 +89006,7 @@ b
 a
 p
 h
-89358	k
+89555	k
  
 y
 g
@@ -88969,7 +89166,7 @@ b
 a
 p
 h
-89519	k
+89716	k
  
 y
 r
@@ -89053,7 +89250,7 @@ b
 a
 p
 h
-89604	p
+89801	p
 b
 l
 n
@@ -89228,7 +89425,7 @@ d
  
  
  
-89780	t
+89977	t
 s
 k
 n
@@ -89439,7 +89636,7 @@ h
  
  
  
-89992	i
+90189	i
 l
 i
 b
@@ -89448,7 +89645,7 @@ b
 i
 l
  
-90002	 
+90199	 
  
  
  
@@ -89510,7 +89707,7 @@ b
  
  
  
-90066	 
+90263	 
  
  
  
@@ -89537,7 +89734,7 @@ b
  
  
  
-90094	 
+90291	 
  
  
  
@@ -89553,7 +89750,7 @@ m
  
 y
 m
-90111	 
+90308	 
  
  
  
@@ -89643,7 +89840,7 @@ x
  
  
  
-90203	 
+90400	 
  
  
  
@@ -89704,7 +89901,7 @@ y
  
  
  
-90265	 
+90462	 
  
  
  
@@ -89752,7 +89949,7 @@ d
 s
 s
 m
-90314	 
+90511	 
  
  
  
@@ -89988,7 +90185,7 @@ x
  
  
  
-90551	 
+90748	 
  
  
  
@@ -90302,7 +90499,7 @@ l
 r
 š
 p
-90866	d
+91063	d
 b
  
 g
@@ -90378,7 +90575,7 @@ z
  
 š
 h
-90943	l
+91140	l
  
  
 x
@@ -90598,7 +90795,7 @@ n
  
  
  
-91164	l
+91361	l
  
  
 r
@@ -90648,7 +90845,7 @@ n
  
  
  
-91215	l
+91412	l
  
  
 i
@@ -90670,7 +90867,7 @@ l
  
  
  
-91238	l
+91435	l
  
  
 a
@@ -90692,7 +90889,7 @@ y
  
  
  
-91261	l
+91458	l
  
  
  
@@ -90713,7 +90910,7 @@ x
  
  
  
-91283	x
+91480	x
 x
 x
 x
@@ -90728,7 +90925,7 @@ m
 g
 m
 r
-91299	x
+91496	x
 x
 x
 x
@@ -90736,7 +90933,7 @@ q
 d
 š
 t
-91308	l
+91505	l
  
  
 ʿ
@@ -90750,7 +90947,7 @@ n
 d
 r
 g
-91323	l
+91520	l
  
  
 ʿ
@@ -90764,13 +90961,13 @@ a
 b
 ḏ
 r
-91338	l
+91535	l
  
  
 d
 m
 l
-91345	l
+91542	l
  
  
 i
@@ -90782,7 +90979,7 @@ t
 x
 p
 n
-91358	l
+91555	l
  
  
 u
@@ -90790,7 +90987,7 @@ u
 ḫ
 r
 y
-91367	l
+91564	l
  
  
 x
@@ -90805,7 +91002,7 @@ d
 m
 r
 n
-91383	x
+91580	x
 x
 x
  
@@ -90816,7 +91013,7 @@ x
 x
 x
 x
-91395	x
+91592	x
 x
 x
  
@@ -90830,7 +91027,7 @@ x
 s
 l
 x
-91410	x
+91607	x
 x
 x
  
@@ -91141,7 +91338,7 @@ m
 m
 ṯ
  
-91722	w
+91919	w
  
 y
 d
@@ -91383,7 +91580,7 @@ d
  
  
  
-91965	x
+92162	x
 x
  
  
@@ -91561,7 +91758,7 @@ l
  
  
  
-92144	x
+92341	x
 x
 x
  
@@ -91988,7 +92185,7 @@ r
  
  
  
-92574	x
+92771	x
 x
 x
 x
@@ -92157,7 +92354,7 @@ n
  
  
  
-92744	x
+92941	x
 x
 x
 x
@@ -92272,7 +92469,7 @@ l
 t
  
  
-92860	x
+93057	x
 x
 x
 x
@@ -92488,7 +92685,7 @@ i
 g
 g
 n
-93078	x
+93275	x
 x
 x
  
@@ -92637,7 +92834,7 @@ m
 r
 g
 m
-93229	 
+93426	 
  
  
  
@@ -92685,7 +92882,7 @@ t
  
  
 š
-93278	 
+93475	 
  
  
  
@@ -92725,7 +92922,7 @@ n
 x
 x
 x
-93319	w
+93516	w
  
 n
 p
@@ -92955,1463 +93152,6 @@ l
 i
 l
  
- 
-t
-ʿ
-ḏ
-r
- 
-b
-ʿ
-l
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-x
-l
- 
-š
-n
-t
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-x
- 
-y
-p
- 
-t
-ḥ
-t
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-93653	 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-w
- 
-n
-p
-y
- 
- 
-g
-r
-ḥ
-m
-y
-t
- 
- 
-u
-g
-r
-t
- 
- 
-w
- 
-n
-p
-y
- 
- 
-y
-m
-a
-n
- 
- 
-w
- 
-n
-p
-y
- 
- 
-ʿ
-r
-m
-t
- 
- 
-w
- 
-n
-p
-y
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-u
- 
-š
-n
- 
-y
-p
-k
-m
- 
- 
-u
- 
-l
- 
-p
- 
- 
-q
-t
-y
-u
- 
-l
- 
-p
- 
- 
-d
-d
-m
-y
- 
- 
-u
- 
-l
- 
-p
- 
- 
-ḫ
-r
-y
- 
- 
-u
- 
-l
- 
-p
- 
- 
-ḫ
-t
-y
- 
- 
-u
- 
-l
- 
-p
- 
- 
-a
-l
-t
-y
-u
- 
-l
- 
-p
- 
- 
-ġ
-b
-r
- 
- 
-u
- 
-l
- 
-p
- 
- 
-ḫ
-b
-t
-k
-m
- 
- 
-u
- 
-l
- 
-p
- 
- 
-m
-d
-l
-l
-k
-m
- 
- 
-u
- 
-l
- 
-p
-93865	 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-x
-r
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-w
- 
-n
-p
-y
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-u
- 
-š
-n
- 
-y
-p
-k
-m
- 
- 
-u
- 
-l
- 
-p
- 
- 
-q
-t
-y
-u
- 
-l
- 
-p
- 
- 
-d
-d
-m
-y
- 
- 
-u
- 
-l
- 
-p
- 
-ḫ
-r
-y
- 
- 
-u
- 
-l
- 
-p
- 
- 
-ḫ
-t
-y
- 
- 
-u
- 
-l
- 
-p
- 
- 
-a
-l
-ṯ
-y
-u
- 
-l
- 
-p
- 
- 
-ġ
-b
-r
- 
- 
-u
- 
-l
- 
-p
- 
- 
-ḫ
-b
-t
-k
-m
- 
- 
-u
- 
-l
- 
-p
- 
- 
-m
-d
-l
-l
-k
-m
- 
- 
-u
- 
-l
- 
-p
- 
- 
-q
-r
-z
-b
-l
-u
- 
-š
-n
- 
-y
-p
-k
-m
- 
- 
-b
- 
-a
-p
-k
-m
- 
- 
-u
- 
-b
- 
-q
-ṣ
-r
-t
- 
- 
-n
-p
-š
-k
-m
- 
- 
-u
- 
-b
- 
-q
-ṭ
-t
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-x
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-ṣ
-y
-m
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-k
-l
- 
- 
-k
-b
-k
-b
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-94235	 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-94335	 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-p
-š
-m
-t
-k
-m
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-p
- 
-y
-t
- 
-x
-x
-x
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-d
-k
-m
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-94485	 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-u
-g
-r
-t
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-x
- 
- 
-l
- 
- 
-l
-i
-m
-94566	 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-x
-m
-d
-x
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-94637	 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-m
-š
-r
- 
-m
-š
-r
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-y
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-n
-p
-y
- 
- 
-n
-q
-m
-d
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-x
- 
- 
-p
-ḫ
-r
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-i
-l
  
 t
 ʿ
@@ -94447,6 +93187,652 @@ l
  
  
  
+x
+l
+ 
+š
+n
+t
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+x
+ 
+y
+p
+ 
+t
+ḥ
+t
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+93850	 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+w
+ 
+n
+p
+y
+ 
+ 
+g
+r
+ḥ
+m
+y
+t
+ 
+ 
+u
+g
+r
+t
+ 
+ 
+w
+ 
+n
+p
+y
+ 
+ 
+y
+m
+a
+n
+ 
+ 
+w
+ 
+n
+p
+y
+ 
+ 
+ʿ
+r
+m
+t
+ 
+ 
+w
+ 
+n
+p
+y
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+u
+ 
+š
+n
+ 
+y
+p
+k
+m
+ 
+ 
+u
+ 
+l
+ 
+p
+ 
+ 
+q
+t
+y
+u
+ 
+l
+ 
+p
+ 
+ 
+d
+d
+m
+y
+ 
+ 
+u
+ 
+l
+ 
+p
+ 
+ 
+ḫ
+r
+y
+ 
+ 
+u
+ 
+l
+ 
+p
+ 
+ 
+ḫ
+t
+y
+ 
+ 
+u
+ 
+l
+ 
+p
+ 
+ 
+a
+l
+t
+y
+u
+ 
+l
+ 
+p
+ 
+ 
+ġ
+b
+r
+ 
+ 
+u
+ 
+l
+ 
+p
+ 
+ 
+ḫ
+b
+t
+k
+m
+ 
+ 
+u
+ 
+l
+ 
+p
+ 
+ 
+m
+d
+l
+l
+k
+m
+ 
+ 
+u
+ 
+l
+ 
+p
+94062	 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+x
+r
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+w
+ 
+n
+p
+y
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+u
+ 
+š
+n
+ 
+y
+p
+k
+m
+ 
+ 
+u
+ 
+l
+ 
+p
+ 
+ 
+q
+t
+y
+u
+ 
+l
+ 
+p
+ 
+ 
+d
+d
+m
+y
+ 
+ 
+u
+ 
+l
+ 
+p
+ 
+ḫ
+r
+y
+ 
+ 
+u
+ 
+l
+ 
+p
+ 
+ 
+ḫ
+t
+y
+ 
+ 
+u
+ 
+l
+ 
+p
+ 
+ 
+a
+l
+ṯ
+y
+u
+ 
+l
+ 
+p
+ 
+ 
+ġ
+b
+r
+ 
+ 
+u
+ 
+l
+ 
+p
+ 
+ 
+ḫ
+b
+t
+k
+m
+ 
+ 
+u
+ 
+l
+ 
+p
+ 
+ 
+m
+d
+l
+l
+k
+m
+ 
+ 
+u
+ 
+l
+ 
+p
+ 
+ 
+q
+r
+z
+b
+l
+u
+ 
+š
+n
+ 
+y
+p
+k
+m
+ 
+ 
+b
+ 
+a
+p
+k
+m
+ 
+ 
+u
+ 
+b
+ 
+q
+ṣ
+r
+t
+ 
+ 
+n
+p
+š
+k
+m
+ 
+ 
+u
+ 
+b
+ 
+q
+ṭ
+t
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+x
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ṣ
+y
+m
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+k
+l
+ 
+ 
+k
+b
+k
+b
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+94432	 
  
  
  
@@ -94505,7 +93891,818 @@ l
  
  
  
-95111	s
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+94532	 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+p
+š
+m
+t
+k
+m
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+p
+ 
+y
+t
+ 
+x
+x
+x
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+d
+k
+m
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+94682	 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+u
+g
+r
+t
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+x
+ 
+ 
+l
+ 
+ 
+l
+i
+m
+94763	 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+x
+m
+d
+x
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+94834	 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+m
+š
+r
+ 
+m
+š
+r
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+y
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+n
+p
+y
+ 
+ 
+n
+q
+m
+d
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+x
+ 
+ 
+p
+ḫ
+r
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+i
+l
+ 
+t
+ʿ
+ḏ
+r
+ 
+b
+ʿ
+l
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+95308	s
 p
 r
  
@@ -94519,7 +94716,7 @@ m
 ś
 w
 m
-95126	k
+95323	k
  
  
 y
@@ -94600,7 +94797,7 @@ b
 a
 p
 h
-95208	k
+95405	k
  
  
 ḫ
@@ -94656,7 +94853,7 @@ b
 a
 p
 h
-95265	w
+95462	w
  
  
 k
@@ -94713,7 +94910,7 @@ b
 a
 p
 h
-95323	w
+95520	w
  
  
 k
@@ -94794,7 +94991,7 @@ b
 a
 p
 h
-95405	w
+95602	w
  
  
 k
@@ -94873,7 +95070,7 @@ b
 a
 p
 h
-95485	w
+95682	w
  
  
 k
@@ -94954,7 +95151,7 @@ b
 a
 p
 h
-95567	w
+95764	w
  
  
 k
@@ -95001,7 +95198,7 @@ b
 a
 p
 h
-95615	w
+95812	w
  
  
 k
@@ -95074,7 +95271,7 @@ b
 a
 p
 h
-95689	w
+95886	w
  
  
 k
@@ -95244,7 +95441,7 @@ b
 a
 p
 h
-95860	k
+96057	k
  
  
 y
@@ -95317,7 +95514,7 @@ b
 a
 p
 h
-95934	s
+96131	s
 p
 r
  
@@ -95366,7 +95563,7 @@ w
 x
  
  
-95984	a
+96181	a
 l
 p
  
@@ -95422,7 +95619,7 @@ x
 š
 n
 t
-96041	ś
+96238	ś
 ś
 w
  
@@ -95507,7 +95704,7 @@ x
  
  
  
-96127	w
+96324	w
  
 ḥ
 m
@@ -95630,7 +95827,7 @@ x
  
  
  
-96251	w
+96448	w
  
 ṣ
 i
@@ -95761,7 +95958,7 @@ l
  
  
  
-96384	x
+96581	x
 x
 n
  
@@ -95918,7 +96115,7 @@ x
  
  
  
-96542	m
+96739	m
 ʿ
 b
 d
@@ -95950,7 +96147,7 @@ t
  
  
  
-96575	w
+96772	w
  
 k
 ś
@@ -96048,7 +96245,7 @@ n
  
  
  
-96674	š
+96871	š
 i
 n
 m
@@ -96077,7 +96274,7 @@ x
  
  
  
-96704	b
+96901	b
  
 ḥ
 l
@@ -96128,7 +96325,7 @@ x
  
  
  
-96756	b
+96953	b
 n
 š
 m
@@ -96184,7 +96381,7 @@ r
  
  
  
-96813	w
+97010	w
  
 b
 x
@@ -96286,7 +96483,7 @@ x
  
  
  
-96916	b
+97113	b
  
 y
 r
@@ -97618,7 +97815,7 @@ x
 x
 t
 x
-98249	b
+98446	b
  
 y
 r
@@ -97697,7 +97894,7 @@ l
 m
 l
 k
-98329	b
+98526	b
 n
  
 a
@@ -97810,7 +98007,7 @@ t
  
  
  
-98443	ʿ
+98640	ʿ
 l
 m
  
@@ -97850,7 +98047,7 @@ l
 t
 š
 t
-98484	 
+98681	 
  
  
  
@@ -97998,7 +98195,7 @@ w
  
  
  
-98633	 
+98830	 
  
  
  
@@ -98058,7 +98255,7 @@ n
  
  
  
-98694	i
+98891	i
 d
  
  
@@ -98232,7 +98429,7 @@ l
  
  
  
-98870	w
+99067	w
  
  
  
@@ -98418,7 +98615,7 @@ l
 ʿ
 y
  
-99057	y
+99254	y
 n
  
  
@@ -98473,7 +98670,7 @@ k
  
  
  
-99113	d
+99310	d
 b
 ḥ
  
@@ -98686,7 +98883,7 @@ b
 ʿ
 l
 t
-99327	l
+99524	l
 b
 n
 m
@@ -99024,7 +99221,7 @@ b
  
  
  
-99666	t
+99863	t
 g
 m
 r
@@ -99618,7 +99815,7 @@ r
  
  
  
-100261	 
+100458	 
  
  
  
@@ -100255,7 +100452,7 @@ i
  
  
  
-100899	 
+101096	 
  
 r
  
@@ -100925,7 +101122,7 @@ b
  
  
  
-101570	m
+101767	m
 d
 x
  
@@ -101009,7 +101206,7 @@ k
  
  
  
-101655	ʿ
+101852	ʿ
 n
 n
  
@@ -101263,7 +101460,7 @@ x
  
  
  
-101910	w
+102107	w
  
  
 y
@@ -101278,7 +101475,7 @@ b
 a
 p
 h
-101926	k
+102123	k
  
 y
 i
@@ -101356,7 +101553,7 @@ b
 a
 p
 h
-102005	k
+102202	k
  
  
 y
@@ -101392,7 +101589,7 @@ b
 a
 p
 h
-102042	x
+102239	x
 x
 x
 k
@@ -101421,7 +101618,7 @@ x
 x
 x
 x
-102073	 
+102270	 
  
  
  
@@ -101446,7 +101643,7 @@ x
  
  
  
-102099	k
+102296	k
  
 y
 g
@@ -101609,7 +101806,7 @@ x
  
  
  
-102264	l
+102461	l
 t
  
  
@@ -101739,7 +101936,7 @@ p
  
  
  
-102396	b
+102593	b
 ʿ
 l
  
@@ -101824,7 +102021,7 @@ r
  
  
  
-102483	u
+102680	u
 m
  
  
@@ -102037,7 +102234,7 @@ w
 y
 ṯ
 b
-102697	t
+102894	t
 q
 r
 u
@@ -102194,7 +102391,7 @@ w
 y
 ṯ
 b
-102855	t
+103052	t
 q
 r
 u
@@ -102348,7 +102545,7 @@ w
 y
 ṯ
 b
-103010	t
+103207	t
 q
 r
 u
@@ -102508,7 +102705,7 @@ w
 y
 ṯ
 b
-103171	t
+103368	t
 q
 r
 u
@@ -102660,7 +102857,7 @@ w
 y
 ṯ
 b
-103324	t
+103521	t
 q
 r
 u
@@ -102815,7 +103012,7 @@ w
 y
 ṯ
 b
-103480	t
+103677	t
 q
 r
 u
@@ -102976,7 +103173,7 @@ w
 y
 ṯ
 b
-103642	t
+103839	t
 q
 r
 u
@@ -103128,7 +103325,7 @@ w
 y
 ṯ
 b
-103795	t
+103992	t
 q
 r
 u
@@ -103287,7 +103484,7 @@ w
 y
 ṯ
 b
-103955	t
+104152	t
 q
 r
 u
@@ -103440,7 +103637,7 @@ w
 y
 ṯ
 b
-104109	t
+104306	t
 q
 r
 u
@@ -103546,7 +103743,7 @@ y
 m
 t
  
-104216	b
+104413	b
  
 ḥ
 r
@@ -103787,7 +103984,7 @@ m
 p
 l
 g
-104458	b
+104655	b
 ʿ
 d
 h
@@ -104014,7 +104211,7 @@ d
  
  
 k
-104686	k
+104883	k
  
 m
 d
@@ -104043,7 +104240,7 @@ n
 b
  
 ġ
-104716	ġ
+104913	ġ
 r
  
  
@@ -104068,7 +104265,7 @@ m
 .
  
 ṯ
-104742	ṯ
+104939	ṯ
 m
 n
 t
@@ -104094,7 +104291,7 @@ q
 y
 r
 y
-104769	r
+104966	r
 i
 š
 h
@@ -104118,7 +104315,7 @@ n
 ʿ
 n
 h
-104794	u
+104991	u
 z
 ʿ
 r
@@ -104141,7 +104338,7 @@ q
 r
 n
 m
-104818	d
+105015	d
 t
  
  
@@ -104168,7 +104365,7 @@ b
 š
 m
 m
-104846	y
+105043	y
 š
 i
 l
@@ -104198,7 +104395,7 @@ t
  
 x
 x
-104877	x
+105074	x
 x
 x
  
@@ -104222,7 +104419,7 @@ x
 x
 x
 x
-104902	x
+105099	x
 x
 x
 x
@@ -104243,7 +104440,7 @@ x
 x
 x
 x
-104926	x
+105123	x
 x
 x
 x
@@ -104259,7 +104456,7 @@ x
 x
 x
 x
-104943	x
+105140	x
 x
 x
 x
@@ -104278,7 +104475,7 @@ x
 x
 x
 x
-104963	x
+105160	x
 x
 x
 x
@@ -104297,7 +104494,7 @@ x
 x
 x
 x
-104983	x
+105180	x
 x
  
 y
@@ -104319,7 +104516,7 @@ x
 x
 x
 x
-105006	x
+105203	x
 x
  
 .
@@ -104348,7 +104545,7 @@ t
 r
 ḥ
 ṣ
-105036	y
+105233	y
 d
 h
  
@@ -104376,7 +104573,7 @@ y
 b
 m
 t
-105065	l
+105262	l
 i
 m
 m
@@ -104404,7 +104601,7 @@ h
 t
 š
 t
-105094	r
+105291	r
 m
 i
 m
@@ -104431,7 +104628,7 @@ l
 i
 y
 n
-105122	b
+105319	b
 ʿ
 l
  
@@ -104596,7 +104793,7 @@ d
 b
 h
 d
-105288	ṯ
+105485	ṯ
 k
 n
 t
@@ -104637,7 +104834,7 @@ b
 ḥ
 w
 t
-105330	ʿ
+105527	ʿ
 l
 h
  
@@ -104667,7 +104864,7 @@ t
 ṭ
 p
 n
-105361	g
+105558	g
 m
  
 š
@@ -104690,7 +104887,7 @@ b
 ḥ
 w
 t
-105385	w
+105582	w
  
 i
 n
@@ -104712,7 +104909,7 @@ t
 ḫ
 l
 q
-105408	w
+105605	w
  
 q
 r
@@ -104740,7 +104937,7 @@ b
 ḥ
 w
 t
-105437	w
+105634	w
  
 i
 n
@@ -104781,7 +104978,7 @@ n
 r
 g
 m
-105479	w
+105676	w
  
 i
 n
@@ -104826,7 +105023,7 @@ d
 l
 l
 n
-105525	ʿ
+105722	ʿ
 n
 h
  
@@ -104857,7 +105054,7 @@ t
 ḫ
 l
 q
-105557	w
+105754	w
  
 i
 n
@@ -104887,7 +105084,7 @@ y
  
  
  
-105588	w
+105785	w
  
 i
 n
@@ -104920,7 +105117,7 @@ t
 i
 b
 h
-105622	w
+105819	w
  
 q
 r
@@ -104961,7 +105158,7 @@ t
 i
 b
 h
-105664	ṭ
+105861	ṭ
 ḥ
 l
  
@@ -105014,7 +105211,7 @@ q
 š
 p
 ḥ
-105718	w
+105915	w
  
 i
 n
@@ -105045,7 +105242,7 @@ y
 ḥ
 s
 l
-105750	w
+105947	w
  
 i
 n
@@ -105084,7 +105281,7 @@ t
 i
 b
 h
-105790	w
+105987	w
  
 i
 n
@@ -105114,7 +105311,7 @@ t
 ḥ
 w
 t
-105821	 
+106018	 
  
  
  
@@ -105151,7 +105348,7 @@ b
 m
 l
 k
-105859	 
+106056	 
  
  
  
@@ -105184,7 +105381,7 @@ n
 r
 g
 m
-105893	 
+106090	 
  
  
  
@@ -105221,7 +105418,7 @@ m
 ṣ
 q
 t
-105931	 
+106128	 
  
  
  
@@ -105242,7 +105439,7 @@ t
 z
 z
 n
-105953	 
+106150	 
  
  
  
@@ -105261,7 +105458,7 @@ x
 x
 r
 n
-105973	 
+106170	 
  
  
  
@@ -105278,7 +105475,7 @@ n
 i
 b
 h
-105991	 
+106188	 
  
  
  
@@ -105320,7 +105517,7 @@ t
  
  
  
-106035	x
+106232	x
 x
 x
 x
@@ -105357,7 +105554,7 @@ l
  
  
  
-106073	w
+106270	w
  
 q
 r
@@ -105393,7 +105590,7 @@ r
  
  
  
-106110	w
+106307	w
  
 i
 n
@@ -105429,7 +105626,7 @@ h
  
  
  
-106147	w
+106344	w
  
 i
 n
@@ -105466,7 +105663,7 @@ h
  
  
  
-106185	w
+106382	w
  
 i
 n
@@ -105503,7 +105700,7 @@ q
 š
 p
 ḥ
-106223	w
+106420	w
  
 i
 n
@@ -105540,7 +105737,7 @@ l
  
  
  
-106261	w
+106458	w
  
 i
 n
@@ -105577,7 +105774,7 @@ n
  
  
  
-106299	š
+106496	š
 p
 h
 t
@@ -105606,7 +105803,7 @@ x
  
  
  
-106329	p
+106526	p
 n
 h
  
@@ -105660,7 +105857,7 @@ t
 ḫ
 l
 q
-106384	w
+106581	w
  
 i
 n
@@ -105703,7 +105900,7 @@ s
 l
 n
 n
-106428	w
+106625	w
  
 i
 n
@@ -105749,7 +105946,7 @@ s
 l
 n
 n
-106475	w
+106672	w
  
 q
 ṣ
@@ -105794,7 +105991,7 @@ y
 r
 š
 p
-106521	w
+106718	w
  
 a
 p
@@ -105851,7 +106048,7 @@ w
 y
 d
 u
-106579	w
+106776	w
  
 x
 x
@@ -105891,7 +106088,7 @@ x
 x
 x
 ḥ
-106620	w
+106817	w
  
 l
 b
@@ -105929,7 +106126,7 @@ t
 h
 y
 t
-106659	w
+106856	w
  
 x
 x
@@ -105958,7 +106155,7 @@ d
 d
 l
 l
-106689	w
+106886	w
  
 g
 d
@@ -105997,7 +106194,7 @@ b
 y
 d
 h
-106729	w
+106926	w
  
 b
 h
@@ -106039,7 +106236,7 @@ s
 ḥ
 w
 t
-106772	w
+106969	w
  
 l
 b
@@ -106070,7 +106267,7 @@ u
 ḥ
 w
 t
-106804	w
+107001	w
  
 i
 n
@@ -106103,7 +106300,7 @@ l
 m
 l
 k
-106838	w
+107035	w
  
 i
 n
@@ -106124,7 +106321,7 @@ t
 p
 r
 š
-106860	b
+107057	b
  
 ḥ
 x
@@ -106159,7 +106356,7 @@ l
 i
 b
 h
-106896	w
+107093	w
  
 i
 n
@@ -106193,7 +106390,7 @@ y
 ḥ
 s
 l
-106931	w
+107128	w
  
 ʿ
 q
@@ -106219,7 +106416,7 @@ t
 h
 y
 t
-106958	w
+107155	w
  
 ʿ
 n
@@ -106250,7 +106447,7 @@ l
 p
 ṯ
 h
-106990	w
+107187	w
  
 ḥ
 r
@@ -106279,7 +106476,7 @@ r
 i
 b
 h
-107020	w
+107217	w
  
 i
 n
@@ -106362,7 +106559,7 @@ d
  
  
  
-107104	d
+107301	d
  
 y
 k
@@ -106443,7 +106640,7 @@ r
  
  
  
-107186	w
+107383	w
  
 a
 p
@@ -106517,7 +106714,7 @@ b
  
  
  
-107261	w
+107458	w
  
 ṯ
 t
@@ -106569,7 +106766,7 @@ l
  
  
  
-107314	w
+107511	w
  
 b
  
@@ -106641,7 +106838,7 @@ t
  
 š
 r
-107387	w
+107584	w
  
 b
  
@@ -106668,7 +106865,7 @@ m
 m
 n
 h
-107415	w
+107612	w
  
 t
 ṯ
@@ -106708,7 +106905,7 @@ n
 ṯ
 n
 m
-107456	w
+107653	w
 m
  
  
@@ -106780,7 +106977,7 @@ p
  
  
  
-107529	w
+107726	w
  
  
  
@@ -106843,7 +107040,7 @@ x
  
  
  
-107593	ḫ
+107790	ḫ
 x
  
  
@@ -106887,7 +107084,7 @@ l
  
  
  
-107640	b
+107837	b
  
 ġ
 b
@@ -106903,7 +107100,7 @@ b
 n
  
 š
-107657	š
+107854	š
 r
 p
  
@@ -106917,7 +107114,7 @@ p
 r
 š
 ḫ
-107672	ʿ
+107869	ʿ
 l
 m
  
@@ -106930,7 +107127,7 @@ b
 ḫ
 y
 r
-107686	ṯ
+107883	ṯ
 m
 n
  
@@ -106952,7 +107149,7 @@ a
 l
 p
 m
-107709	b
+107906	b
 t
  
  
@@ -106989,7 +107186,7 @@ l
 k
  
 x
-107747	a
+107944	a
 l
 p
  
@@ -107018,7 +107215,7 @@ i
 t
 q
 b
-107777	w
+107974	w
  
 š
  
@@ -107097,7 +107294,7 @@ m
 ḥ
 d
 ṯ
-107857	a
+108054	a
 l
 p
  
@@ -107118,7 +107315,7 @@ b
 h
 t
 m
-107879	b
+108076	b
  
 a
 r
@@ -107139,7 +107336,7 @@ l
 r
 k
 m
-107901	b
+108098	b
  
 ṯ
 m
@@ -107167,7 +107364,7 @@ k
 b
 r
 r
-107930	ʿ
+108127	ʿ
 l
 m
  
@@ -107186,7 +107383,7 @@ b
 ṣ
 p
 n
-107950	n
+108147	n
 s
 k
 t
@@ -107218,7 +107415,7 @@ b
 t
 b
 t
-107983	a
+108180	a
 l
 p
  
@@ -107257,7 +107454,7 @@ l
 ṣ
 p
 n
-108023	n
+108220	n
 p
 š
  
@@ -107275,7 +107472,7 @@ p
 b
 b
 t
-108042	ʿ
+108239	ʿ
 ṣ
 r
 m
@@ -107289,7 +107486,7 @@ n
 i
 l
 m
-108057	x
+108254	x
 x
 x
 x
@@ -107305,7 +107502,7 @@ d
 q
 t
 h
-108074	l
+108271	l
  
 r
 š
@@ -108265,7 +108462,7 @@ x
 x
 x
 x
-109035	š
+109232	š
 p
 š
  
@@ -108609,7 +108806,7 @@ x
 x
 x
 x
-109381	x
+109578	x
 x
 x
 x
@@ -108656,7 +108853,7 @@ x
 x
 x
 n
-109429	x
+109626	x
 x
 x
 x
@@ -109501,7 +109698,7 @@ l
 x
 x
 x
-110275	h
+110472	h
 l
 n
  
@@ -109531,7 +109728,7 @@ w
 y
 š
 t
-110306	i
+110503	i
 l
  
 g
@@ -109561,7 +109758,7 @@ b
 t
 r
 t
-110337	i
+110534	i
 l
  
 ṯ
@@ -109591,7 +109788,7 @@ y
 ḏ
 m
 r
-110368	b
+110565	b
  
 k
 n
@@ -109621,7 +109818,7 @@ m
  
 b
 m
-110399	r
+110596	r
 q
 d
 m
@@ -109648,7 +109845,7 @@ r
 ẓ
 b
 m
-110427	w
+110624	w
  
 t
 š
@@ -109678,7 +109875,7 @@ k
  
 b
 ʿ
-110458	l
+110655	l
 t
  
  
@@ -109702,7 +109899,7 @@ m
 r
 m
 m
-110483	b
+110680	b
 ʿ
 l
 t
@@ -109733,7 +109930,7 @@ r
 ḫ
 p
 t
-110515	b
+110712	b
  
 š
 m
@@ -109761,7 +109958,7 @@ l
 m
 š
 t
-110544	i
+110741	i
 l
 t
  
@@ -109785,7 +109982,7 @@ t
  
 i
 l
-110569	x
+110766	x
 x
 x
 x
@@ -109809,7 +110006,7 @@ l
  
 i
 l
-110594	x
+110791	x
 x
 x
 x
@@ -109835,7 +110032,7 @@ d
 m
 l
 k
-110621	x
+110818	x
 x
 x
 x
@@ -109855,7 +110052,7 @@ t
 i
 l
 h
-110642	x
+110839	x
 x
 x
 x
@@ -109873,7 +110070,7 @@ i
 ṯ
 m
 h
-110661	x
+110858	x
 x
 x
 x
@@ -109890,7 +110087,7 @@ x
 r
 š
 p
-110680	x
+110877	x
 x
 x
 x
@@ -109906,7 +110103,7 @@ x
 m
 ġ
 y
-110697	x
+110894	x
 x
 x
 x
@@ -109920,7 +110117,7 @@ x
 d
 r
 h
-110712	x
+110909	x
 x
 x
 x
@@ -109939,7 +110136,7 @@ l
 b
 ʿ
 l
-110732	x
+110929	x
 x
 x
 x
@@ -109959,7 +110156,7 @@ u
 m
 l
 k
-110753	ʿ
+110950	ʿ
 l
 m
  
@@ -109984,7 +110181,7 @@ i
 r
 š
 t
-110779	k
+110976	k
  
 b
  
@@ -110009,7 +110206,7 @@ b
  
 ʿ
 z
-110805	r
+111002	r
 p
 i
  
@@ -110036,7 +110233,7 @@ h
 b
  
 l
-110833	a
+111030	a
 n
 h
  
@@ -110061,7 +110258,7 @@ h
 l
  
 r
-110859	p
+111056	p
 i
  
  
@@ -110083,7 +110280,7 @@ k
  
 l
 a
-110882	n
+111079	n
 k
  
  
@@ -110104,7 +110301,7 @@ b
  
 t
 k
-110904	u
+111101	u
 g
 r
 t
@@ -110129,7 +110326,7 @@ w
 y
 r
 ḫ
-110930	w
+111127	w
  
 n
 ʿ
@@ -110545,7 +110742,7 @@ l
 m
 m
  
-111347	w
+111544	w
  
  
 š
@@ -110786,14 +110983,14 @@ n
 l
 n
 d
-111589	i
+111786	i
 n
  
 a
 t
 n
 d
-111597	i
+111794	i
 l
 d
  
@@ -110802,7 +110999,7 @@ t
 ṯ
 b
 d
-111607	k
+111804	k
 ḏ
 ġ
 d
@@ -110817,13 +111014,13 @@ r
 z
 n
 d
-111623	k
+111820	k
 m
 r
 w
 n
 d
-111630	i
+111827	i
 y
 d
  
@@ -110903,7 +111100,7 @@ y
 ʿ
 r
 b
-111711	m
+111908	m
 l
 k
  
@@ -110924,7 +111121,7 @@ t
 n
 d
  
-111733	i
+111930	i
 l
 d
  
@@ -110942,7 +111139,7 @@ b
 n
 d
  
-111752	k
+111949	k
 ḏ
 ġ
 d
@@ -110973,7 +111170,7 @@ m
 r
 m
  
-111784	g
+111981	g
 d
 m
  
@@ -110991,7 +111188,7 @@ l
 y
 r
 ḫ
-111803	š
+112000	š
 m
 m
  
@@ -111010,7 +111207,7 @@ n
 l
 n
 d
-111823	i
+112020	i
 l
 d
  
@@ -111027,7 +111224,7 @@ r
 b
 n
 d
-111841	k
+112038	k
 ḏ
 ġ
 d
@@ -111045,7 +111242,7 @@ a
 t
 b
 d
-111860	i
+112057	i
 n
  
 a
@@ -111062,7 +111259,7 @@ d
  
  
  
-111878	ṯ
+112075	ṯ
 m
 g
 n
@@ -111078,12 +111275,12 @@ x
  
  
  
-111895	x
+112092	x
 x
 x
 x
  
-111901	ʿ
+112098	ʿ
 l
 m
  
@@ -111096,7 +111293,7 @@ x
  
  
  
-111915	w
+112112	w
 b
  
 ṯ
@@ -111107,7 +111304,7 @@ a
 l
 p
 m
-111927	b
+112124	b
  
 ṯ
 l
@@ -111121,7 +111318,7 @@ r
 ḥ
 m
 r
-111942	š
+112139	š
 b
 ʿ
  
@@ -111206,7 +111403,7 @@ y
  
 b
 h
-112028	m
+112225	m
 t
 h
  
@@ -111239,7 +111436,7 @@ b
  
 y
 m
-112062	ḥ
+112259	ḥ
 d
 ṯ
  
@@ -111255,7 +111452,7 @@ x
 x
 x
 x
-112079	ṯ
+112276	ṯ
 n
  
 š
@@ -111777,7 +111974,7 @@ t
  
  
  
-112602	i
+112799	i
 l
 n
  
@@ -111875,7 +112072,7 @@ l
 n
 ʿ
 m
-112701	 
+112898	 
  
  
  
@@ -111910,7 +112107,7 @@ l
 n
 ʿ
 m
-112737	 
+112934	 
  
  
  
@@ -111958,7 +112155,7 @@ y
 m
 ġ
 y
-112786	 
+112983	 
  
  
  
@@ -111991,7 +112188,7 @@ l
 n
 ʿ
 m
-112820	 
+113017	 
  
  
  
@@ -112006,7 +112203,7 @@ m
 n
 ʿ
 m
-112836	 
+113033	 
  
  
  
@@ -112021,7 +112218,7 @@ x
  
  
  
-112853	 
+113050	 
  
  
  
@@ -112484,7 +112681,7 @@ l
 y
 q
 r
-113317	i
+113514	i
 l
  
 d
@@ -113059,7 +113256,7 @@ l
  
  
  
-113894	x
+114091	x
 x
 x
 x
@@ -113131,7 +113328,7 @@ n
 n
 ʿ
 r
-113967	d
+114164	d
  
 y
 š
@@ -113280,7 +113477,7 @@ m
 a
 ṯ
 t
-114117	š
+114314	š
  
 l
  
@@ -113306,7 +113503,7 @@ m
  
 b
 h
-114144	w
+114341	w
  
 l
  
@@ -113347,7 +113544,7 @@ m
 a
 ḥ
 d
-114186	d
+114383	d
 b
 ḥ
  
@@ -113471,7 +113668,7 @@ r
 p
 n
 m
-114311	w
+114508	w
  
 b
  
@@ -113697,7 +113894,7 @@ x
 d
 n
 d
-114538	x
+114735	x
 x
 x
 x
@@ -113764,7 +113961,7 @@ d
 x
 x
 x
-114607	 
+114804	 
  
  
  
@@ -113787,7 +113984,7 @@ x
  
  
 x
-114631	 
+114828	 
  
  
  
@@ -113813,7 +114010,7 @@ l
  
 k
 l
-114658	n
+114855	n
 y
 n
  
@@ -113844,7 +114041,7 @@ l
 m
 š
 r
-114690	l
+114887	l
 k
  
  
@@ -113873,7 +114070,7 @@ h
 i
 l
 t
-114720	 
+114917	 
  
  
  
@@ -113906,7 +114103,7 @@ k
 i
 l
 m
-114754	 
+114951	 
  
  
  
@@ -113937,7 +114134,7 @@ l
 b
 n
 h
-114786	 
+114983	 
  
  
  
@@ -113967,7 +114164,7 @@ t
 a
 r
  
-114817	 
+115014	 
  
  
  
@@ -113999,7 +114196,7 @@ m
 k
 n
 t
-114850	 
+115047	 
  
  
  
@@ -114030,7 +114227,7 @@ r
 l
 m
  
-114882	 
+115079	 
  
  
  
@@ -114062,7 +114259,7 @@ k
  
 n
 ṣ
-114915	 
+115112	 
  
  
  
@@ -114093,7 +114290,7 @@ p
 d
 r
 y
-114947	b
+115144	b
 t
  
  
@@ -114115,7 +114312,7 @@ x
 b
 t
 k
-114970	 
+115167	 
  
  
  
@@ -114138,7 +114335,7 @@ k
  
  
 l
-114994	i
+115191	i
 l
 i
 d
@@ -114180,7 +114377,7 @@ b
 ʿ
 l
 m
-115037	a
+115234	a
 r
 ṣ
  
@@ -114190,7 +114387,7 @@ w
 š
 m
 m
-115048	k
+115245	k
 ṯ
 r
 t
@@ -114310,7 +114507,7 @@ m
 š
 b
 ʿ
-115169	š
+115366	š
  
  
 l
@@ -114337,7 +114534,7 @@ x
  
 x
 x
-115197	w
+115394	w
  
 b
 t
@@ -114365,7 +114562,7 @@ y
  
  
  
-115226	ʿ
+115423	ʿ
 r
 b
  
@@ -114391,7 +114588,7 @@ b
 b
 ʿ
 t
-115253	ʿ
+115450	ʿ
 š
 r
 t
@@ -114410,7 +114607,7 @@ k
 b
 r
 r
-115273	g
+115470	g
 d
 l
 t
@@ -114436,7 +114633,7 @@ b
 ʿ
 l
 m
-115300	g
+115497	g
 d
 l
 t
@@ -114461,7 +114658,7 @@ g
 d
 l
 t
-115326	l
+115523	l
  
 ġ
 l
@@ -114482,7 +114679,7 @@ y
 d
 b
 ḥ
-115348	w
+115545	w
  
 t
 n
@@ -114502,7 +114699,7 @@ t
 b
 ʿ
 l
-115369	l
+115566	l
 g
 r
 t
@@ -114523,7 +114720,7 @@ t
 q
 r
 t
-115391	l
+115588	l
  
 ṯ
 ʿ
@@ -114549,7 +114746,7 @@ b
 ʿ
 l
 t
-115418	a
+115615	a
 l
 p
  
@@ -114570,7 +114767,7 @@ u
 g
 r
 t
-115440	u
+115637	u
  
 u
 r
@@ -114591,7 +114788,7 @@ y
 d
 b
 ḥ
-115462	m
+115659	m
 l
 k
  
@@ -114615,7 +114812,7 @@ i
 ḫ
 r
 y
-115487	n
+115684	n
 p
 š
  
@@ -114644,7 +114841,7 @@ x
  
  
  
-115517	w
+115714	w
  
 ʿ
 r
@@ -114675,7 +114872,7 @@ x
  
  
  
-115549	l
+115746	l
  
 x
 x
@@ -114708,7 +114905,7 @@ x
  
  
  
-115584	x
+115781	x
 l
  
  
@@ -114728,7 +114925,7 @@ x
 x
 x
 x
-115605	i
+115802	i
 t
 m
 l
@@ -114746,7 +114943,7 @@ x
 x
 x
 x
-115624	b
+115821	b
  
 r
 b
@@ -114771,7 +114968,7 @@ m
 ʿ
 ṣ
 r
-115650	m
+115847	m
 m
  
  
@@ -114796,7 +114993,7 @@ l
 b
 ʿ
 l
-115676	u
+115873	u
 g
 r
 t
@@ -114818,7 +115015,7 @@ b
 t
 d
 n
-115699	m
+115896	m
 ḥ
 l
 l
@@ -114836,7 +115033,7 @@ p
  
  
 x
-115718	w
+115915	w
  
 ḥ
 l
@@ -114858,7 +115055,7 @@ n
 š
 l
 m
-115741	b
+115938	b
 ʿ
 l
  
@@ -114879,7 +115076,7 @@ i
 š
 y
 t
-115763	k
+115960	k
  
 g
 r
@@ -115151,7 +115348,7 @@ m
  
  
  
-116036	u
+116233	u
  
 b
  
@@ -115218,7 +115415,7 @@ t
 n
 k
 t
-116105	w
+116302	w
  
 n
 p
@@ -115338,7 +115535,7 @@ p
  
  
  
-116227	 
+116424	 
  
  
  
@@ -115430,7 +115627,7 @@ w
 š
 n
 m
-116321	 
+116518	 
  
  
  
@@ -115485,7 +115682,7 @@ m
  
  
 p
-116377	k
+116574	k
  
 y
 m
@@ -115667,7 +115864,7 @@ m
 ṯ
 p
 ẓ
-116560	w
+116757	w
  
 y
 ʿ
@@ -115872,7 +116069,7 @@ l
 d
 n
 d
-116766	u
+116963	u
 d
 n
 d
@@ -115881,7 +116078,7 @@ t
 g
 n
 d
-116776	x
+116973	x
 x
 x
 x
@@ -116145,7 +116342,7 @@ k
  
  
  
-117041	b
+117238	b
  
  
  
@@ -116172,7 +116369,7 @@ k
  
  
  
-117070	x
+117267	x
 l
 x
  
@@ -116237,7 +116434,7 @@ m
  
  
  
-117136	b
+117333	b
  
 ḫ
 m
@@ -116416,7 +116613,7 @@ b
  
  
  
-117316	x
+117513	x
 t
 š
 t
@@ -116451,7 +116648,7 @@ r
 d
 b
 ḥ
-117352	d
+117549	d
 t
  
 n
@@ -116493,7 +116690,7 @@ s
 p
 r
 t
-117395	d
+117592	d
 t
  
 n
@@ -116512,7 +116709,7 @@ k
 d
 b
 ḥ
-117415	d
+117612	d
 b
 ḥ
 n
@@ -116527,7 +116724,7 @@ n
 b
 n
 š
-117431	š
+117628	š
  
 š
 r
@@ -116545,7 +116742,7 @@ t
 n
 a
 t
-117450	y
+117647	y
 p
 ḫ
  
@@ -116597,7 +116794,7 @@ x
  
  
  
-117503	ṯ
+117700	ṯ
 r
  
 d
@@ -116662,7 +116859,7 @@ b
  
  
  
-117569	 
+117766	 
  
  
  
@@ -116684,7 +116881,7 @@ z
  
  
 ḏ
-117592	 
+117789	 
  
  
  
@@ -116697,7 +116894,7 @@ z
  
  
 x
-117606	h
+117803	h
 m
  
 q
@@ -116723,7 +116920,7 @@ l
 b
 n
 š
-117633	b
+117830	b
 t
  
 b
@@ -116751,7 +116948,7 @@ r
 ḥ
 q
 m
-117663	 
+117860	 
  
  
  
@@ -116884,7 +117081,7 @@ r
  
  
  
-117797	 
+117994	 
  
  
  
@@ -117000,7 +117197,7 @@ y
  
  
  
-117914	w
+118111	w
  
 š
 l
@@ -117177,7 +117374,7 @@ m
  
  
  
-118092	l
+118289	l
  
 b
 ʿ
@@ -117244,7 +117441,7 @@ p
 n
  
  
-118160	b
+118357	b
 t
  
 .
@@ -117294,7 +117491,7 @@ t
  
  
  
-118211	w
+118408	w
  
 l
  
@@ -117341,7 +117538,7 @@ t
 m
 l
 k
-118259	a
+118456	a
 ṯ
 ḫ
 l
@@ -117442,7 +117639,7 @@ d
 d
 q
 t
-118361	ʿ
+118558	ʿ
 l
 m
  
@@ -117485,7 +117682,7 @@ l
 r
 m
 m
-118405	i
+118602	i
 n
  
 ṯ
@@ -117528,7 +117725,7 @@ m
 k
 m
 m
-118449	b
+118646	b
  
 ṯ
 l
@@ -117579,7 +117776,7 @@ r
 r
 š
  
-118501	ʿ
+118698	ʿ
 r
 b
  
@@ -117721,7 +117918,7 @@ b
  
 ṣ
 ʿ
-118644	x
+118841	x
  
 š
 b
@@ -117935,7 +118132,7 @@ l
  
  
  
-118860	 
+119057	 
  
  
  
@@ -118101,7 +118298,7 @@ p
  
  
  
-119027	 
+119224	 
  
  
  
@@ -118112,7 +118309,7 @@ d
 x
 x
 x
-119039	t
+119236	t
 ṯ
 b
 d
@@ -118123,7 +118320,7 @@ u
 ṯ
 k
 d
-119051	k
+119248	k
 m
 r
 b
@@ -118136,11 +118333,11 @@ x
  
  
  
-119065	k
+119262	k
 ḏ
 ġ
 d
-119070	i
+119267	i
 y
 d
  
@@ -118150,7 +118347,7 @@ a
 t
 b
 d
-119081	i
+119278	i
 n
  
 a
@@ -118158,14 +118355,14 @@ r
 d
 n
 d
-119090	i
+119287	i
 n
  
 ḫ
 m
 n
 d
-119098	ʿ
+119295	ʿ
 n
 t
 d
@@ -118190,7 +118387,7 @@ p
 ḫ
 n
 d
-119124	ḫ
+119321	ḫ
 b
 t
 d
@@ -118207,7 +118404,7 @@ a
 l
 n
 d
-119142	ḫ
+119339	ḫ
 d
 n
  
@@ -118226,7 +118423,7 @@ t
 k
 l
 t
-119162	d
+119359	d
 q
 t
 d
@@ -118236,7 +118433,7 @@ n
 k
 l
 d
-119173	 
+119370	 
  
  
  
@@ -118249,7 +118446,7 @@ w
 r
 ṯ
 t
-119187	 
+119384	 
  
  
  
@@ -118263,7 +118460,7 @@ n
  
  
  
-119202	 
+119399	 
  
  
  
@@ -118278,7 +118475,7 @@ x
  
  
  
-119218	 
+119415	 
 x
 n
  
@@ -118393,7 +118590,7 @@ q
  
  
  
-119335	 
+119532	 
  
  
  
@@ -118527,7 +118724,7 @@ m
  
  
  
-119471	 
+119668	 
  
  
  
@@ -118724,7 +118921,7 @@ m
  
  
  
-119669	b
+119866	b
  
 y
 r
@@ -118840,7 +119037,7 @@ m
  
  
  
-119787	 
+119984	 
  
  
  
@@ -119062,7 +119259,7 @@ k
 y
 š
 t
-120010	 
+120207	 
  
  
  
@@ -119160,7 +119357,7 @@ x
  
  
  
-120110	k
+120307	k
  
 t
 l
@@ -119202,7 +119399,7 @@ t
  
  
  
-120153	k
+120350	k
  
 t
 l
@@ -119244,7 +119441,7 @@ l
  
  
  
-120196	k
+120393	k
  
 t
 l
@@ -119324,7 +119521,7 @@ n
  
  
  
-120277	k
+120474	k
  
 t
 l
@@ -119383,7 +119580,7 @@ p
  
  
  
-120337	b
+120534	b
 h
  
 y
@@ -119425,7 +119622,7 @@ t
  
  
  
-120380	k
+120577	k
  
 t
 l
@@ -119445,7 +119642,7 @@ t
  
  
  
-120401	l
+120598	l
  
 a
 g
@@ -119674,7 +119871,7 @@ b
 š
 p
 š
-120631	 
+120828	 
  
  
  
@@ -119686,7 +119883,7 @@ p
  
 x
 m
-120644	 
+120841	 
  
  
  
@@ -119920,7 +120117,7 @@ p
  
  
 m
-120880	 
+121077	 
  
  
  
@@ -120158,7 +120355,7 @@ x
  
  
  
-121119	d
+121316	d
 b
 ḥ
  
@@ -120513,7 +120710,7 @@ g
 d
 l
 t
-121475	w
+121672	w
  
 š
 l
@@ -120621,7 +120818,7 @@ m
 k
 m
 m
-121584	i
+121781	i
 y
  
  
@@ -120846,7 +121043,7 @@ n
  
  
  
-121810	k
+122007	k
  
 t
 ʿ
@@ -121648,7 +121845,7 @@ w
  
 š
  
-122613	u
+122810	u
 n
 p
  
@@ -121679,7 +121876,7 @@ r
  
  
  
-122645	i
+122842	i
 n
 ḏ
  
@@ -121712,7 +121909,7 @@ t
  
  
  
-122679	i
+122876	i
 ṯ
 p
  
@@ -121738,7 +121935,7 @@ p
  
  
  
-122706	p
+122903	p
 r
 l
  
@@ -121765,7 +121962,7 @@ l
  
  
  
-122734	ḫ
+122931	ḫ
 u
 r
 l
@@ -121792,7 +121989,7 @@ r
  
  
  
-122762	t
+122959	t
 r
 n
 ḏ
@@ -121822,7 +122019,7 @@ x
  
  
  
-122793	p
+122990	p
 r
 š
 m
@@ -121852,7 +122049,7 @@ i
  
  
  
-122824	p
+123021	p
 r
 š
 t
@@ -121883,7 +122080,7 @@ n
  
  
  
-122856	p
+123053	p
 r
 š
 w
@@ -121912,7 +122109,7 @@ x
  
  
  
-122886	ṯ
+123083	ṯ
 u
 ṯ
 k
@@ -121967,7 +122164,7 @@ n
  
  
  
-122943	 
+123140	 
  
  
  
@@ -122270,7 +122467,7 @@ x
  
  
  
-123248	 
+123445	 
  
  
  
@@ -122293,7 +122490,7 @@ r
  
  
  
-123272	 
+123469	 
  
  
  
@@ -122312,7 +122509,7 @@ x
  
  
  
-123292	 
+123489	 
  
  
  
@@ -122338,7 +122535,7 @@ x
  
  
  
-123319	 
+123516	 
  
  
  
@@ -122360,7 +122557,7 @@ l
  
  
  
-123342	 
+123539	 
  
  
  
@@ -122381,7 +122578,7 @@ l
  
  
  
-123364	 
+123561	 
  
  
  
@@ -122403,7 +122600,7 @@ l
  
  
  
-123387	 
+123584	 
  
  
  
@@ -122427,7 +122624,7 @@ x
  
  
  
-123413	 
+123610	 
  
  
 k
@@ -122437,7 +122634,7 @@ n
  
  
  
-123424	 
+123621	 
  
 š
 m
@@ -122450,7 +122647,7 @@ r
  
  
  
-123438	 
+123635	 
  
 ḫ
 b
@@ -122462,7 +122659,7 @@ r
  
  
  
-123451	 
+123648	 
  
 x
  
@@ -122474,7 +122671,7 @@ x
  
  
  
-123465	 
+123662	 
  
  
  
@@ -122533,7 +122730,7 @@ n
  
 i
 l
-123526	 
+123723	 
  
  
  
@@ -122579,7 +122776,7 @@ r
  
  
 d
-123574	u
+123771	u
 l
 p
  
@@ -122684,7 +122881,7 @@ p
  
  
  
-123680	k
+123877	k
 b
 d
  
@@ -122719,7 +122916,7 @@ m
 l
  
  
-123716	 
+123913	 
 n
 k
  
@@ -122751,7 +122948,7 @@ l
 b
 ʿ
 l
-123750	 
+123947	 
  
  
  
@@ -122764,7 +122961,7 @@ b
  
  
  
-123764	 
+123961	 
  
  
  
@@ -122774,7 +122971,7 @@ m
 x
  
  
-123775	 
+123972	 
  
  
  
@@ -122786,7 +122983,7 @@ p
  
  
  
-123788	 
+123985	 
  
  
  
@@ -122798,7 +122995,7 @@ m
  
  
  
-123802	 
+123999	 
  
  
  
@@ -122927,7 +123124,7 @@ t
  
  
  
-123933	 
+124130	 
  
  
  
@@ -123002,7 +123199,7 @@ x
  
  
  
-124009	s
+124206	s
 p
 r
  
@@ -123613,7 +123810,7 @@ m
 ġ
 r
 h
-124621	d
+124818	d
 b
 ḥ
  
@@ -123624,7 +123821,7 @@ b
 l
 d
 n
-124633	n
+124830	n
 s
 k
 t
@@ -123656,7 +123853,7 @@ w
 l
 m
 m
-124666	ṯ
+124863	ṯ
 n
  
 a
@@ -123805,7 +124002,7 @@ m
 t
 r
 n
-124816	h
+125013	h
 m
  
  
@@ -123842,7 +124039,7 @@ t
 ḫ
 l
 q
-124854	h
+125051	h
 m
  
  
@@ -123886,7 +124083,7 @@ h
 b
 ẓ
 n
-124899	h
+125096	h
 m
  
  
@@ -123927,7 +124124,7 @@ b
 ṣ
 r
 n
-124941	h
+125138	h
 m
  
 ṯ
@@ -123977,7 +124174,7 @@ n
 y
 l
 k
-124992	h
+125189	h
 m
  
  
@@ -124019,7 +124216,7 @@ i
 d
 b
 h
-125035	h
+125232	h
 m
  
  
@@ -124065,7 +124262,7 @@ x
 x
 x
 m
-125082	h
+125279	h
 m
  
  
@@ -124115,7 +124312,7 @@ x
  
  
  
-125133	h
+125330	h
 m
  
  
@@ -124151,7 +124348,7 @@ r
  
 l
 h
-125170	h
+125367	h
 m
  
  
@@ -124188,7 +124385,7 @@ t
 ḫ
 l
 q
-125208	h
+125405	h
 m
  
  
@@ -124247,7 +124444,7 @@ x
  
  
  
-125269	i
+125466	i
 d
  
  
@@ -124286,7 +124483,7 @@ l
 y
 š
 t
-125309	i
+125506	i
 d
  
  
@@ -124407,7 +124604,7 @@ l
 š
 m
 n
-125431	w
+125628	w
  
 ʿ
 l
@@ -124468,7 +124665,7 @@ w
  
  
  
-125493	x
+125690	x
 x
  
  
@@ -124531,7 +124728,7 @@ m
 ḫ
 r
 ṣ
-125557	r
+125754	r
 i
 š
  
@@ -124576,7 +124773,7 @@ w
 l
 t
  
-125603	 
+125800	 
  
  
  
@@ -124638,7 +124835,7 @@ n
  
  
  
-125667	q
+125864	q
  
  
  
@@ -124981,7 +125178,7 @@ n
  
  
  
-126012	b
+126209	b
 d
 r
 š
@@ -125154,7 +125351,7 @@ l
  
  
  
-126186	 
+126383	 
  
  
  
@@ -125493,7 +125690,7 @@ i
  
  
  
-126526	i
+126723	i
 d
  
  
@@ -125624,7 +125821,7 @@ x
  
  
  
-126658	i
+126855	i
 d
  
  
@@ -126372,205 +126569,205 @@ x
 r
 x
 x
-127407	 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-d
-b
-ḥ
- 
- 
-m
-l
-k
-t
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-d
-d
-n
- 
- 
-š
- 
- 
-š
-r
-p
- 
- 
- 
- 
- 
- 
- 
- 
- 
-a
-l
-p
- 
- 
-w
- 
-š
- 
- 
-w
- 
-n
-p
-š
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-d
-m
-l
-t
- 
- 
-š
-l
-m
-m
-127497	 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-x
-x
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-x
-127521	 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-ṣ
-m
-d
-m
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-š
-t
- 
- 
-b
- 
-ṣ
-ʿ
- 
- 
- 
- 
- 
-a
-l
-p
- 
-.
- 
-w
- 
-š
- 
- 
-l
- 
-b
-ʿ
-l
- 
- 
-š
-l
-m
-m
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-x
-ʿ
-t
- 
- 
-l
- 
-ṣ
-p
-n
 127604	 
  
  
  
  
+ 
+ 
+ 
+ 
+ 
+ 
+d
+b
+ḥ
+ 
+ 
+m
+l
+k
+t
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+d
+d
+n
+ 
+ 
+š
+ 
+ 
+š
+r
+p
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+a
+l
+p
+ 
+ 
+w
+ 
+š
+ 
+ 
+w
+ 
+n
+p
+š
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+d
+m
+l
+t
+ 
+ 
+š
+l
+m
+m
+127694	 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+x
+x
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+x
+127718	 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ṣ
+m
+d
+m
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+š
+t
+ 
+ 
+b
+ 
+ṣ
+ʿ
+ 
+ 
+ 
+ 
+ 
+a
+l
+p
+ 
+.
+ 
+w
+ 
+š
+ 
+ 
+l
+ 
+b
+ʿ
+l
+ 
+ 
+š
+l
+m
+m
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+x
+ʿ
+t
+ 
+ 
+l
+ 
+ṣ
+p
+n
+127801	 
+ 
+ 
+ 
+ 
 b
 n
  
@@ -126794,7 +126991,7 @@ p
  
  
  
-127834	 
+128031	 
  
  
  
@@ -126950,7 +127147,7 @@ m
  
 q
 d
-127992	 
+128189	 
  
  
  
@@ -127142,7 +127339,7 @@ x
  
 ḥ
 x
-128185	 
+128382	 
  
  
  
@@ -127342,7 +127539,7 @@ n
  
  
  
-128387	 
+128584	 
  
  
  
@@ -127481,7 +127678,7 @@ w
  
 ḥ
 l
-128527	i
+128724	i
 l
  
  
@@ -127568,7 +127765,7 @@ r
  
  
  
-128616	 
+128813	 
  
  
  
@@ -127636,7 +127833,7 @@ r
  
  
  
-128685	 
+128882	 
  
  
  
@@ -127709,7 +127906,7 @@ n
 a
 ṯ
 t
-128759	 
+128956	 
  
  
  
@@ -127744,7 +127941,7 @@ t
 l
 š
 n
-128795	 
+128992	 
  
  
  
@@ -127780,7 +127977,7 @@ y
 ḥ
 m
 m
-128832	 
+129029	 
  
  
  
@@ -127814,7 +128011,7 @@ k
 y
 š
 t
-128867	 
+129064	 
  
  
  
@@ -127841,7 +128038,7 @@ y
  
  
  
-128895	 
+129092	 
  
  
  
@@ -127853,7 +128050,7 @@ y
  
 r
 t
-128908	 
+129105	 
  
  
  
@@ -127980,7 +128177,7 @@ r
  
  
 ṣ
-129036	 
+129233	 
  
  
  
@@ -128341,7 +128538,7 @@ g
  
  
  
-129399	i
+129596	i
 l
  
 w
@@ -128700,7 +128897,7 @@ r
  
  
  
-129759	d
+129956	d
 b
 ḥ
  
@@ -128713,7 +128910,7 @@ d
  
  
  
-129773	š
+129970	š
 b
 ʿ
  
@@ -128756,7 +128953,7 @@ a
  
  
  
-129817	š
+130014	š
 b
 ʿ
  
@@ -128804,7 +129001,7 @@ x
  
  
  
-129867	 
+130064	 
  
  
  
@@ -128852,7 +129049,7 @@ n
  
  
  
-129916	 
+130113	 
  
  
  
@@ -129555,7 +129752,7 @@ t
 b
 ʿ
 l
-130620	 
+130817	 
  
  
  
@@ -129585,7 +129782,7 @@ t
 q
 ṭ
 y
-130651	 
+130848	 
  
  
  
@@ -129651,7 +129848,7 @@ x
 x
 ḏ
 m
-130719	 
+130916	 
  
  
  
@@ -130400,7 +130597,7 @@ m
 n
 t
 n
-131469	s
+131666	s
 p
 r
  
@@ -130545,7 +130742,7 @@ b
 s
 p
 r
-131615	š
+131812	š
 m
  
 ʿ
@@ -130630,7 +130827,7 @@ t
 r
 q
 ṣ
-131701	y
+131898	y
 š
 l
 m
@@ -130659,7 +130856,7 @@ k
  
  
  
-131731	h
+131928	h
 l
 n
 y
@@ -130743,7 +130940,7 @@ y
  
  
  
-131816	x
+132013	x
  
 r
 i
@@ -131090,7 +131287,7 @@ y
  
  
  
-132165	x
+132362	x
 x
 x
 x
@@ -131243,201 +131440,201 @@ t
  
  
  
-132319	w
- 
-a
-n
-k
- 
- 
-u
-š
-b
-t
- 
-.
- 
- 
- 
- 
- 
- 
- 
- 
-a
-n
-k
- 
- 
-n
-ʿ
-k
-n
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-k
-s
-t
- 
- 
-l
-x
-k
- 
- 
-x
- 
- 
- 
- 
- 
- 
- 
- 
- 
-w
- 
- 
-h
-w
- 
- 
-u
-y
- 
- 
-ʿ
-n
- 
- 
- 
- 
- 
-l
- 
-y
-t
-n
- 
- 
-w
- 
-r
-g
-m
- 
- 
- 
- 
- 
- 
- 
- 
- 
-w
- 
-y
-r
-d
-n
-n
- 
- 
-a
-n
- 
- 
- 
- 
- 
- 
- 
- 
-132441	w
- 
-.
-h
-t
- 
- 
-a
-n
-k
- 
- 
-l
-k
-m
- 
-l
-y
- 
- 
-a
-n
-k
- 
- 
-a
-š
-ṣ
-u
-k
-w
- 
- 
-h
-m
- 
- 
-a
-t
- 
- 
-t
-r
-g
-m
-p
- 
-a
-d
-r
-m
- 
- 
-ḏ
-r
-m
-w
- 
- 
-a
-p
- 
- 
-h
-t
- 
- 
-k
- 
-š
-k
-n
 132516	w
  
+a
+n
+k
+ 
+ 
+u
+š
+b
+t
+ 
+.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+a
+n
+k
+ 
+ 
+n
+ʿ
+k
+n
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+k
+s
+t
+ 
+ 
+l
+x
+k
+ 
+ 
+x
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+w
+ 
+ 
+h
+w
+ 
+ 
+u
+y
+ 
+ 
+ʿ
+n
+ 
+ 
+ 
+ 
+ 
+l
+ 
+y
+t
+n
+ 
+ 
+w
+ 
+r
+g
+m
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+w
+ 
+y
+r
+d
+n
+n
+ 
+ 
+a
+n
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+132638	w
+ 
+.
+h
+t
+ 
+ 
+a
+n
+k
+ 
+ 
+l
+k
+m
+ 
+l
+y
+ 
+ 
+a
+n
+k
+ 
+ 
+a
+š
+ṣ
+u
+k
+w
+ 
+ 
+h
+m
+ 
+ 
+a
+t
+ 
+ 
+t
+r
+g
+m
+p
+ 
+a
+d
+r
+m
+ 
+ 
+ḏ
+r
+m
+w
+ 
+ 
+a
+p
+ 
+ 
+h
+t
+ 
+ 
+k
+ 
+š
+k
+n
+132713	w
+ 
 m
 ṯ
 n
@@ -131534,7 +131731,7 @@ x
 x
 x
 r
-132615	l
+132812	l
  
  
 r
@@ -131549,7 +131746,7 @@ r
 g
 m
  
-132631	t
+132828	t
 ḥ
 m
  
@@ -131612,7 +131809,7 @@ y
 l
 m
 k
-132695	x
+132892	x
 x
 x
 x
@@ -131710,7 +131907,7 @@ d
 g
 ṯ
 r
-132794	h
+132991	h
 t
  
  
@@ -131783,7 +131980,7 @@ d
 b
 ʿ
 l
-132868	l
+133065	l
  
 r
 i
@@ -131966,7 +132163,7 @@ l
  
  
  
-133052	t
+133249	t
 ḥ
 m
  
@@ -132136,7 +132333,7 @@ b
  
  
  
-133223	x
+133420	x
 x
 x
 x
@@ -132273,7 +132470,7 @@ n
 n
 n
 n
-133361	x
+133558	x
 x
 x
 x
@@ -132424,7 +132621,7 @@ x
  
  
  
-133514	 
+133711	 
  
  
  
@@ -132529,7 +132726,7 @@ x
  
  
  
-133620	t
+133817	t
 ḥ
 m
  
@@ -133880,7 +134077,7 @@ x
  
  
  
-134972	 
+135169	 
  
  
  
@@ -133997,7 +134194,7 @@ p
  
  
  
-135090	t
+135287	t
 ḥ
 m
  
@@ -134043,7 +134240,7 @@ m
  
 l
 k
-135137	x
+135334	x
 x
 x
 x
@@ -134102,7 +134299,7 @@ m
  
  
  
-135197	x
+135394	x
  
 x
  
@@ -134653,7 +134850,7 @@ t
  
  
 d
-135749	w
+135946	w
  
  
 k
@@ -135776,7 +135973,7 @@ b
  
 l
 y
-136874	x
+137071	x
 x
 x
 k
@@ -135950,7 +136147,7 @@ b
 ġ
 y
 t
-137049	t
+137246	t
 ḥ
 m
  
@@ -136191,7 +136388,7 @@ x
  
  
  
-137292	 
+137489	 
 …
  
 m
@@ -136212,7 +136409,7 @@ p
  
 …
  
-137316	 
+137513	 
 …
  
 a
@@ -139713,7 +139910,7 @@ y
  
 l
 h
-140818	 
+141015	 
  
  
  
@@ -139891,7 +140088,7 @@ r
 ṯ
 l
 ṯ
-140997	l
+141194	l
  
  
 m
@@ -139926,7 +140123,7 @@ m
 b
 d
 k
-141033	l
+141230	l
  
  
 p
@@ -139964,7 +140161,7 @@ y
 š
 l
 m
-141072	x
+141269	x
 x
 x
  
@@ -140241,7 +140438,7 @@ d
 h
 n
 d
-141350	w
+141547	w
  
  
 m
@@ -141744,7 +141941,7 @@ x
  
  
  
-142855	 
+143052	 
  
  
  
@@ -141959,7 +142156,7 @@ k
  
  
  
-143071	l
+143268	l
  
  
 m
@@ -142853,7 +143050,7 @@ y
 y
 d
 ʿ
-143966	y
+144163	y
 š
 l
 m
@@ -143547,7 +143744,7 @@ m
  
  
  
-144661	 
+144858	 
  
  
  
@@ -143617,7 +143814,7 @@ x
  
  
  
-144732	l
+144929	l
  
  
 m
@@ -143656,7 +143853,7 @@ l
 i
 ḫ
 k
-144772	y
+144969	y
 š
 l
 m
@@ -143680,7 +143877,7 @@ t
 l
 m
 k
-144797	k
+144994	k
 x
 x
  
@@ -143838,7 +144035,7 @@ x
 x
 x
 y
-144957	x
+145154	x
  
 …
  
@@ -143888,7 +144085,7 @@ t
  
 …
  
-145008	x
+145205	x
 x
 k
 x
@@ -143915,7 +144112,7 @@ x
  
 …
  
-145036	l
+145233	l
  
  
 p
@@ -143939,7 +144136,7 @@ m
 q
 l
 t
-145061	x
+145258	x
 x
 š
 t
@@ -144281,7 +144478,7 @@ n
  
 …
  
-145404	t
+145601	t
 ḥ
 m
  
@@ -144744,7 +144941,7 @@ x
  
  
  
-145868	w
+146065	w
  
 m
 l
@@ -144893,7 +145090,7 @@ y
 a
 l
  
-146018	 
+146215	 
  
  
  
@@ -145017,7 +145214,7 @@ x
  
  
  
-146143	t
+146340	t
 ḥ
 m
  
@@ -145185,7 +145382,7 @@ x
  
  
  
-146313	t
+146510	t
 ġ
 r
 k
@@ -145498,7 +145695,7 @@ x
  
 x
 y
-146628	 
+146825	 
  
  
  
@@ -145573,7 +145770,7 @@ x
  
  
  
-146705	 
+146902	 
  
  
  
@@ -145626,7 +145823,7 @@ x
  
  
  
-146760	 
+146957	 
  
  
  
@@ -145673,7 +145870,7 @@ x
  
  
  
-146809	 
+147006	 
  
  
  
@@ -145812,7 +146009,7 @@ t
  
  
 x
-146950	l
+147147	l
  
  
 a
@@ -145888,7 +146085,7 @@ m
 š
 l
 m
-147028	 
+147225	 
  
  
  
@@ -146318,7 +146515,7 @@ x
  
  
  
-147460	 
+147657	 
  
  
  
@@ -146468,7 +146665,7 @@ x
  
  
  
-147612	 
+147809	 
  
  
  
@@ -146558,7 +146755,7 @@ x
  
  
  
-147704	m
+147901	m
 ṯ
 n
  
@@ -146723,7 +146920,7 @@ p
  
  
  
-147870	l
+148067	l
  
  
 ġ
@@ -146835,7 +147032,7 @@ d
  
 d
 ʿ
-147983	x
+148180	x
  
  
  
@@ -147126,7 +147323,7 @@ x
  
  
  
-148275	l
+148472	l
  
  
 m
@@ -147287,7 +147484,7 @@ x
  
  
  
-148437	l
+148634	l
  
  
 y
@@ -147492,7 +147689,7 @@ l
 b
 d
 k
-148644	x
+148841	x
 x
 x
 y
@@ -147537,7 +147734,7 @@ b
  
 l
 y
-148691	 
+148888	 
  
  
  
@@ -147634,7 +147831,7 @@ x
  
  
  
-148789	t
+148986	t
 ḥ
 m
  
@@ -147731,7 +147928,7 @@ x
  
  
  
-148887	l
+149084	l
  
  
 m
@@ -149288,7 +149485,7 @@ n
 i
 t
 k
-150445	x
+150642	x
 x
 x
 x
@@ -150510,7 +150707,7 @@ m
  
  
  
-151669	 
+151866	 
  
  
  
@@ -150592,7 +150789,7 @@ x
  
 x
 x
-151752	l
+151949	l
  
 m
 l
@@ -150774,7 +150971,7 @@ i
 b
 d
 k
-151935	h
+152132	h
 l
 n
 y
@@ -150915,7 +151112,7 @@ y
 n
 ʿ
 m
-152077	l
+152274	l
  
  
 š
@@ -150999,7 +151196,7 @@ i
 b
 d
 k
-152162	w
+152359	w
  
 l
 i
@@ -151038,7 +151235,7 @@ k
  
 …
  
-152203	 
+152400	 
 …
  
  
@@ -151537,7 +151734,7 @@ x
  
  
  
-152703	t
+152900	t
 ḥ
 m
  
@@ -151699,7 +151896,7 @@ b
  
  
  
-152866	 
+153063	 
  
  
  
@@ -152030,7 +152227,7 @@ n
 m
 m
  
-153198	p
+153395	p
 n
  
  
@@ -152197,7 +152394,7 @@ x
  
  
  
-153366	l
+153563	l
  
  
 š
@@ -152441,7 +152638,7 @@ q
  
 …
  
-153612	 
+153809	 
 …
  
  
@@ -152466,7 +152663,7 @@ x
  
 …
  
-153638	 
+153835	 
 …
  
 x
@@ -152674,7 +152871,7 @@ r
  
 l
 y
-153847	 
+154044	 
 …
  
 x
@@ -152880,7 +153077,7 @@ k
 ṣ
 d
 q
-154054	l
+154251	l
  
 m
 l
@@ -153069,7 +153266,7 @@ n
 a
 n
 k
-154244	 
+154441	 
  
  
  
@@ -153283,7 +153480,7 @@ x
  
  
  
-154459	t
+154656	t
 ḥ
 m
  
@@ -155802,7 +155999,7 @@ y
 t
 n
 n
-156979	k
+157176	k
 l
 h
 m
@@ -155925,7 +156122,7 @@ x
  
  
  
-157103	 
+157300	 
  
  
  
@@ -155970,7 +156167,7 @@ w
  
  
  
-157150	 
+157347	 
  
  
  
@@ -156085,7 +156282,7 @@ r
  
  
  
-157267	 
+157464	 
  
  
  
@@ -156193,7 +156390,7 @@ x
  
  
  
-157377	 
+157574	 
  
  
  
@@ -156286,7 +156483,7 @@ x
  
  
  
-157472	 
+157669	 
  
  
  
@@ -156308,7 +156505,7 @@ l
  
  
  
-157495	l
+157692	l
  
  
 m
@@ -158636,7 +158833,7 @@ d
  
  
  
-159824	t
+160021	t
 ḥ
 m
  
@@ -159530,7 +159727,7 @@ y
 r
 g
 m
-160719	y
+160916	y
 š
 l
 m
@@ -159558,7 +159755,7 @@ k
  
  
  
-160748	l
+160945	l
  
  
 p
@@ -159626,7 +159823,7 @@ t
 l
 m
 k
-160817	 
+161014	 
  
  
 x
@@ -159873,7 +160070,7 @@ x
  
 x
  
-161066	 
+161263	 
  
  
 m
@@ -159904,7 +160101,7 @@ b
  
  
  
-161098	 
+161295	 
  
  
  
@@ -160742,7 +160939,7 @@ x
  
  
  
-161937	x
+162134	x
 ḥ
 x
  
@@ -161156,7 +161353,7 @@ x
  
  
  
-162352	 
+162549	 
  
  
  
@@ -161328,7 +161525,7 @@ x
  
 x
 y
-162525	 
+162722	 
  
  
  
@@ -161353,7 +161550,7 @@ l
  
  
  
-162551	w
+162748	w
  
 m
 l
@@ -161395,7 +161592,7 @@ q
 m
 d
  
-162594	w
+162791	w
  
 n
 q
@@ -161489,7 +161686,7 @@ t
 p
 h
 y
-162689	w
+162886	w
  
 ṯ
 p
@@ -161637,7 +161834,7 @@ n
  
 r
 b
-162838	ḫ
+163035	ḫ
 m
 š
  
@@ -161710,7 +161907,7 @@ b
 ʿ
 l
 h
-162912	k
+163109	k
 s
  
  
@@ -161749,7 +161946,7 @@ m
 l
 k
 t
-162952	k
+163149	k
 s
  
  
@@ -161789,7 +161986,7 @@ u
 r
 y
 n
-162993	k
+163190	k
 s
  
  
@@ -161827,7 +162024,7 @@ t
 p
 n
 r
-163032	k
+163229	k
 s
  
  
@@ -161911,7 +162108,7 @@ r
  
 ṯ
 n
-163117	k
+163314	k
 s
  
  
@@ -161957,7 +162154,7 @@ t
 m
 l
 k
-163164	 
+163361	 
  
  
  
@@ -161975,7 +162172,7 @@ l
 š
 k
 l
-163183	 
+163380	 
  
  
  
@@ -161991,7 +162188,7 @@ h
 n
  
  
-163200	l
+163397	l
  
 y
 m
@@ -162185,7 +162382,7 @@ m
  
 b
 h
-163395	m
+163592	m
 i
 š
 m
@@ -162333,7 +162530,7 @@ t
 k
 n
 n
-163544	m
+163741	m
 t
 n
  
@@ -162382,7 +162579,7 @@ n
 ʿ
 y
 m
-163594	l
+163791	l
  
  
 y
@@ -162798,7 +162995,7 @@ n
  
 b
 h
-164011	m
+164208	m
 i
 š
 m
@@ -162828,7 +163025,7 @@ u
 g
 r
 t
-164042	 
+164239	 
  
  
  
@@ -162877,7 +163074,7 @@ m
 q
 p
 m
-164092	 
+164289	 
  
  
  
@@ -162887,7 +163084,7 @@ x
 ḥ
 y
 m
-164103	 
+164300	 
  
  
  
@@ -162911,7 +163108,7 @@ n
  
  
 x
-164128	m
+164325	m
 ṣ
 r
 y
@@ -163089,7 +163286,7 @@ d
  
  
  
-164308	b
+164505	b
 n
  
  
@@ -163237,7 +163434,7 @@ b
 u
 l
 m
-164457	t
+164654	t
 l
 d
 n
@@ -163341,7 +163538,7 @@ m
 k
 r
 n
-164562	y
+164759	y
 p
 ḥ
  
@@ -163401,11 +163598,11 @@ n
 s
 p
 r
-164623	m
+164820	m
 r
 z
 ḥ
-164628	d
+164825	d
  
 q
 n
@@ -163421,7 +163618,7 @@ b
 t
  
 w
-164645	w
+164842	w
  
 š
 t
@@ -163590,7 +163787,7 @@ m
 n
 n
 y
-164815	m
+165012	m
 i
 t
  
@@ -163612,7 +163809,7 @@ r
 q
 d
 n
-164838	ʿ
+165035	ʿ
 š
 r
 t
@@ -163636,7 +163833,7 @@ n
 b
 t
 y
-164863	ʿ
+165060	ʿ
 š
 r
 m
@@ -163661,7 +163858,7 @@ k
 n
 y
  
-164889	ʿ
+165086	ʿ
 š
 r
 t
@@ -163689,7 +163886,7 @@ u
 k
 n
 y
-164918	ḫ
+165115	ḫ
 m
 š
 t
@@ -163718,7 +163915,7 @@ i
 r
 y
  
-164948	ḫ
+165145	ḫ
 m
 š
 t
@@ -163741,7 +163938,7 @@ b
 i
 r
 y
-164972	ṯ
+165169	ṯ
 ṯ
 m
  
@@ -163765,7 +163962,7 @@ n
 ḥ
 ṭ
 b
-164997	š
+165194	š
 b
 ʿ
 m
@@ -163802,7 +163999,7 @@ n
 y
 r
 m
-165035	a
+165232	a
 r
 b
 ʿ
@@ -163830,7 +164027,7 @@ u
 r
 m
 y
-165064	a
+165261	a
 r
 b
 ʿ
@@ -163858,7 +164055,7 @@ k
 r
 w
 n
-165093	x
+165290	x
 x
 ṯ
 ṯ
@@ -163886,7 +164083,7 @@ n
 d
 n
 y
-165122	a
+165319	a
 r
 b
 ʿ
@@ -163914,7 +164111,7 @@ n
 i
 l
 y
-165151	l
+165348	l
  
  
 p
@@ -163944,7 +164141,7 @@ u
 g
 r
 t
-165182	b
+165379	b
 ʿ
 l
 ṣ
@@ -163997,7 +164194,7 @@ b
 m
 ḫ
 t
-165236	 
+165433	 
  
  
  
@@ -164220,7 +164417,7 @@ r
  
  
  
-165460	l
+165657	l
  
  
 y
@@ -164365,7 +164562,7 @@ l
 y
 q
 ḥ
-165606	s
+165803	s
 p
 r
  
@@ -164396,7 +164593,7 @@ d
 ʿ
 l
 m
-165638	x
+165835	x
 x
 x
  
@@ -164777,7 +164974,7 @@ r
 g
 š
  
-166020	w
+166217	w
  
  
 n
@@ -164924,7 +165121,7 @@ d
 i
 ḫ
 h
-166169	x
+166366	x
 ḏ
 x
  
@@ -164948,7 +165145,7 @@ x
  
  
  
-166194	t
+166391	t
 l
 b
 y
@@ -165191,7 +165388,7 @@ t
  
  
  
-166439	n
+166636	n
 p
 ṣ
  
@@ -165290,7 +165487,7 @@ r
  
  
  
-166539	ʿ
+166736	ʿ
 r
 š
  
@@ -165319,7 +165516,7 @@ r
  
  
  
-166569	ṯ
+166766	ṯ
 l
 ḥ
 n
@@ -165347,7 +165544,7 @@ n
  
  
  
-166598	a
+166795	a
 p
  
  
@@ -165375,7 +165572,7 @@ p
  
  
  
-166627	ṯ
+166824	ṯ
 n
  
  
@@ -165404,7 +165601,7 @@ n
  
  
  
-166657	p
+166854	p
 t
 r
  
@@ -165433,7 +165630,7 @@ r
  
  
  
-166687	y
+166884	y
 p
 ḥ
  
@@ -165686,7 +165883,7 @@ x
  
  
  
-166941	 
+167138	 
  
  
  
@@ -165789,7 +165986,7 @@ a
  
  
  
-167045	ḫ
+167242	ḫ
 m
 š
 m
@@ -165947,7 +166144,7 @@ k
  
  
  
-167204	 
+167401	 
  
  
  
@@ -166126,7 +166323,7 @@ l
  
  
  
-167385	 
+167582	 
  
  
  
@@ -166270,7 +166467,7 @@ x
  
  
  
-167531	m
+167728	m
 i
 t
  
@@ -166300,7 +166497,7 @@ t
 ġ
 l
 m
-167562	a
+167759	a
 r
 b
 ʿ
@@ -166331,7 +166528,7 @@ r
 i
 š
 y
-167594	ṯ
+167791	ṯ
 l
 ṯ
 m
@@ -166353,7 +166550,7 @@ a
 r
 y
 m
-167617	a
+167814	a
 l
 p
  
@@ -166373,7 +166570,7 @@ k
 a
 r
 t
-167638	ḫ
+167835	ḫ
 m
 š
  
@@ -166400,7 +166597,7 @@ r
 i
 š
 y
-167666	m
+167863	m
 a
 š
 m
@@ -166479,7 +166676,7 @@ x
 n
 ṣ
 k
-167746	b
+167943	b
 n
  
  
@@ -166679,7 +166876,7 @@ n
 š
 h
 m
-167947	ḏ
+168144	ḏ
 m
 r
 y
@@ -166703,7 +166900,7 @@ b
 y
 r
 m
-167972	i
+168169	i
 l
 y
  
@@ -166727,7 +166924,7 @@ b
 b
 ʿ
 m
-167997	y
+168194	y
 d
 n
  
@@ -166761,7 +166958,7 @@ b
 ʿ
 d
 n
-168032	ḏ
+168229	ḏ
 m
 r
 y
@@ -166786,7 +166983,7 @@ a
 d
 ʿ
 y
-168058	ṯ
+168255	ṯ
 l
 ṯ
 m
@@ -166837,7 +167034,7 @@ u
 k
 n
 y
-168110	ʿ
+168307	ʿ
 š
 r
 m
@@ -166895,7 +167092,7 @@ x
 x
 d
 n
-168169	a
+168366	a
 r
 b
 ʿ
@@ -166960,7 +167157,7 @@ p
 x
 x
 x
-168235	a
+168432	a
 r
 b
 ʿ
@@ -167000,7 +167197,7 @@ n
 m
 q
 n
-168276	ḫ
+168473	ḫ
 m
 š
 t
@@ -167032,7 +167229,7 @@ n
 š
 t
 n
-168310	m
+168507	m
 i
 t
 m
@@ -167128,7 +167325,7 @@ d
  
  
  
-168407	ḫ
+168604	ḫ
 m
 š
 t
@@ -167172,7 +167369,7 @@ m
 ṯ
 t
  
-168452	ʿ
+168649	ʿ
 š
 r
 t
@@ -167212,7 +167409,7 @@ r
 m
 ṯ
 t
-168493	ʿ
+168690	ʿ
 š
 r
 t
@@ -167249,7 +167446,7 @@ r
 m
 ṯ
 t
-168531	ʿ
+168728	ʿ
 š
 r
 t
@@ -167293,7 +167490,7 @@ r
 m
 ṯ
 t
-168576	ṯ
+168773	ṯ
 l
 ṯ
 m
@@ -167346,7 +167543,7 @@ n
 l
 b
 n
-168631	 
+168828	 
  
  
  
@@ -167434,7 +167631,7 @@ d
 ʿ
 l
 m
-168720	 
+168917	 
  
  
  
@@ -167526,7 +167723,7 @@ x
  
  
  
-168814	b
+169011	b
 n
  
  
@@ -167600,7 +167797,7 @@ y
  
  
  
-168889	b
+169086	b
 n
  
  
@@ -167654,7 +167851,7 @@ t
  
  
  
-168944	w
+169141	w
  
  
 b
@@ -167706,7 +167903,7 @@ x
  
  
  
-168997	 
+169194	 
  
  
  
@@ -167749,7 +167946,7 @@ x
  
  
  
-169041	 
+169238	 
  
  
  
@@ -168032,7 +168229,7 @@ x
  
  
  
-169326	 
+169523	 
  
  
  
@@ -168213,7 +168410,7 @@ x
  
  
  
-169508	a
+169705	a
 r
 b
 ʿ
@@ -168255,7 +168452,7 @@ m
 ṣ
 r
 y
-169551	k
+169748	k
 d
  
  
@@ -168289,7 +168486,7 @@ n
 ṯ
 t
 r
-169586	k
+169783	k
 d
  
  
@@ -168325,7 +168522,7 @@ n
 ś
 w
 n
-169623	a
+169820	a
 r
 b
 ʿ
@@ -168364,7 +168561,7 @@ p
 m
 t
 n
-169663	ʿ
+169860	ʿ
 š
 r
 t
@@ -168402,7 +168599,7 @@ n
 k
 t
 š
-169702	ṯ
+169899	ṯ
 m
 n
 y
@@ -168453,7 +168650,7 @@ p
 m
 t
 n
-169754	a
+169951	a
 r
 b
 ʿ
@@ -168498,7 +168695,7 @@ m
 ṣ
 r
 y
-169800	k
+169997	k
 d
  
  
@@ -168529,7 +168726,7 @@ n
 t
 r
 y
-169832	k
+170029	k
 d
  
  
@@ -168561,7 +168758,7 @@ n
 ś
 w
 n
-169865	a
+170062	a
 r
 b
 ʿ
@@ -168594,7 +168791,7 @@ p
 m
 t
 n
-169899	ʿ
+170096	ʿ
 š
 r
 m
@@ -168630,7 +168827,7 @@ n
 k
 t
 š
-169936	ṯ
+170133	ṯ
 m
 n
 y
@@ -168675,7 +168872,7 @@ p
 m
 t
 n
-169982	ḫ
+170179	ḫ
 m
 š
 m
@@ -168701,7 +168898,7 @@ a
 u
 p
 š
-170009	s
+170206	s
 p
 r
  
@@ -168713,7 +168910,7 @@ m
 n
 n
 y
-170022	ṯ
+170219	ṯ
 ṯ
 m
  
@@ -168729,7 +168926,7 @@ y
 r
 m
 n
-170039	š
+170236	š
 b
 ʿ
 m
@@ -168763,7 +168960,7 @@ n
 y
 r
 m
-170074	a
+170271	a
 r
 b
 ʿ
@@ -168791,7 +168988,7 @@ u
 r
 m
 y
-170103	a
+170300	a
 r
 b
 ʿ
@@ -168817,7 +169014,7 @@ k
 r
 w
 n
-170130	ṯ
+170327	ṯ
 ṯ
 m
  
@@ -168843,7 +169040,7 @@ n
 d
 n
 y
-170157	a
+170354	a
 r
 b
 ʿ
@@ -168872,7 +169069,7 @@ i
 l
 y
 y
-170187	ṯ
+170384	ṯ
 ṯ
 t
  
@@ -168914,7 +169111,7 @@ m
 l
 m
 y
-170230	ʿ
+170427	ʿ
 š
 r
 m
@@ -168939,7 +169136,7 @@ k
 l
 m
 y
-170256	a
+170453	a
 r
 b
 ʿ
@@ -168976,7 +169173,7 @@ n
 l
 m
 y
-170294	m
+170491	m
 i
 t
  
@@ -168999,7 +169196,7 @@ q
 d
 n
  
-170318	ʿ
+170515	ʿ
 š
 r
 t
@@ -169021,7 +169218,7 @@ n
 b
 t
 y
-170341	ʿ
+170538	ʿ
 š
 r
 m
@@ -169045,7 +169242,7 @@ u
 k
 n
 y
-170366	ʿ
+170563	ʿ
 š
 r
 t
@@ -169076,7 +169273,7 @@ u
 k
 n
 y
-170398	l
+170595	l
  
  
 y
@@ -169117,7 +169314,7 @@ u
 g
 r
 t
-170440	b
+170637	b
 h
 t
 m
@@ -169203,7 +169400,7 @@ m
 h
 t
 h
-170527	d
+170724	d
  
  
 i
@@ -169260,7 +169457,7 @@ m
 r
 ʿ
 h
-170585	w
+170782	w
  
  
 ʿ
@@ -169332,7 +169529,7 @@ l
  
 h
 m
-170658	h
+170855	h
 m
  
  
@@ -169556,7 +169753,7 @@ d
 ʿ
 l
 m
-170883	w
+171080	w
  
  
 g
@@ -169590,7 +169787,7 @@ l
 k
 l
 h
-170918	w
+171115	w
  
  
 y
@@ -169637,7 +169834,7 @@ h
 y
 b
 l
-170966	 
+171163	 
  
  
  
@@ -169749,7 +169946,7 @@ x
  
  
  
-171079	x
+171276	x
 x
 x
  
@@ -169855,7 +170052,7 @@ l
 m
 l
 k
-171186	a
+171383	a
 r
  
  
@@ -169932,7 +170129,7 @@ d
  
  
  
-171265	b
+171462	b
 n
  
  
@@ -170027,7 +170224,7 @@ a
  
  
  
-171362	 
+171559	 
  
  
  
@@ -170166,7 +170363,7 @@ n
  
  
  
-171502	ṯ
+171699	ṯ
 n
  
 p
@@ -170338,7 +170535,7 @@ k
  
  
  
-171675	 
+171872	 
  
  
  
@@ -170350,7 +170547,7 @@ n
 a
 ḥ
 d
-171688	 
+171885	 
  
  
  
@@ -170362,7 +170559,7 @@ n
 a
 ḥ
 d
-171701	 
+171898	 
  
  
  
@@ -170374,7 +170571,7 @@ k
 a
 ḥ
 d
-171715	x
+171912	x
 m
 x
  
@@ -170435,7 +170632,7 @@ x
  
  
  
-171777	u
+171974	u
 b
 d
 y
@@ -170885,7 +171082,7 @@ t
 ṯ
 m
 d
-172229	x
+172426	x
 x
  
  
@@ -170968,7 +171165,7 @@ x
  
  
  
-172314	x
+172511	x
 x
  
  
@@ -171030,7 +171227,7 @@ r
  
  
  
-172378	 
+172575	 
  
  
  
@@ -171118,7 +171315,7 @@ x
  
  
 š
-172468	x
+172665	x
  
  
  
@@ -171213,7 +171410,7 @@ r
  
  
  
-172565	 
+172762	 
  
  
  
@@ -171308,7 +171505,7 @@ p
 a
 ḥ
 d
-172661	 
+172858	 
  
  
  
@@ -171402,7 +171599,7 @@ x
  
  
 x
-172757	 
+172954	 
  
  
  
@@ -171444,7 +171641,7 @@ r
  
  
 ṣ
-172800	 
+172997	 
  
  
  
@@ -171494,12 +171691,12 @@ l
 r
 y
 m
-172851	x
+173048	x
 x
 x
 y
  
-172857	x
+173054	x
 x
 l
  
@@ -171511,7 +171708,7 @@ n
 ḥ
 l
 h
-172870	b
+173067	b
 n
  
 k
@@ -171524,7 +171721,7 @@ n
 l
 t
 ḫ
-172884	b
+173081	b
 n
  
 y
@@ -171547,7 +171744,7 @@ n
 ḥ
 l
 h
-172908	b
+173105	b
 n
  
 s
@@ -171562,7 +171759,7 @@ a
 g
 m
 n
-172924	b
+173121	b
 n
  
 g
@@ -171577,7 +171774,7 @@ n
 b
 i
 l
-172940	b
+173137	b
 n
  
 i
@@ -171594,14 +171791,14 @@ b
  
 d
 n
-172958	b
+173155	b
 n
  
 u
 r
 y
 y
-172966	b
+173163	b
 n
  
 a
@@ -171609,20 +171806,20 @@ b
 d
 ʿ
 n
-172975	b
+173172	b
 n
  
 p
 r
 k
 l
-172983	b
+173180	b
 n
  
 š
 t
 n
-172990	b
+173187	b
 n
  
 a
@@ -171630,13 +171827,13 @@ n
 n
 y
 n
-172999	b
+173196	b
 n
  
 s
 l
 g
-173006	u
+173203	u
 b
 d
 i
@@ -172432,7 +172629,7 @@ r
 š
 k
 m
-173803	 
+174000	 
 …
  
 x
@@ -172583,7 +172780,7 @@ r
 š
 k
 m
-173955	 
+174152	 
 …
  
 ṯ
@@ -172728,7 +172925,7 @@ r
 š
 k
 m
-174101	b
+174298	b
 t
  
  
@@ -172946,7 +173143,7 @@ x
 x
 t
 t
-174320	y
+174517	y
 d
 n
 m
@@ -173084,7 +173281,7 @@ t
  
 n
 m
-174459	a
+174656	a
  
  
  
@@ -173689,7 +173886,7 @@ t
  
  
  
-175066	 
+175263	 
  
  
  
@@ -173702,7 +173899,7 @@ n
 a
 ḥ
 d
-175080	p
+175277	p
 d
 r
  
@@ -173716,7 +173913,7 @@ n
 a
 ḥ
 d
-175095	p
+175292	p
 d
 r
  
@@ -173775,7 +173972,7 @@ b
  
  
  
-175155	ḫ
+175352	ḫ
 m
 š
  
@@ -173801,7 +173998,7 @@ r
  
  
  
-175182	b
+175379	b
 n
  
 s
@@ -173859,7 +174056,7 @@ x
  
  
  
-175242	 
+175439	 
  
  
  
@@ -173912,7 +174109,7 @@ x
 x
 h
 t
-175296	a
+175493	a
 l
 p
  
@@ -173962,7 +174159,7 @@ r
  
  
  
-175347	ṯ
+175544	ṯ
 l
 ṯ
  
@@ -174092,7 +174289,7 @@ r
  
  
  
-175478	w
+175675	w
  
 ṯ
 ṯ
@@ -174140,7 +174337,7 @@ x
  
  
  
-175528	 
+175725	 
  
  
  
@@ -174331,7 +174528,7 @@ x
  
  
  
-175721	x
+175918	x
 x
 x
 x
@@ -174353,7 +174550,7 @@ r
 t
 y
 m
-175744	b
+175941	b
 n
  
  
@@ -174380,7 +174577,7 @@ m
  
  
  
-175772	u
+175969	u
 ḫ
 n
 p
@@ -174393,7 +174590,7 @@ p
  
  
  
-175786	u
+175983	u
 š
 k
 n
@@ -174407,7 +174604,7 @@ n
  
  
  
-175801	u
+175998	u
 b
 r
 ʿ
@@ -174435,7 +174632,7 @@ r
  
  
  
-175830	m
+176027	m
 l
 k
  
@@ -174450,7 +174647,7 @@ k
  
  
  
-175846	ġ
+176043	ġ
 b
 l
  
@@ -174465,7 +174662,7 @@ l
  
  
  
-175862	a
+176059	a
 t
 l
 g
@@ -174480,7 +174677,7 @@ g
  
  
  
-175878	u
+176075	u
 l
 m
  
@@ -174494,7 +174691,7 @@ m
  
  
  
-175893	m
+176090	m
 ʿ
 r
 b
@@ -174509,7 +174706,7 @@ y
  
  
  
-175909	ṭ
+176106	ṭ
 b
 q
  
@@ -174524,7 +174721,7 @@ q
  
  
  
-175925	ġ
+176122	ġ
 r
  
  
@@ -174541,7 +174738,7 @@ r
 ḫ
 m
 š
-175943	u
+176140	u
 š
 k
 n
@@ -174551,7 +174748,7 @@ a
 r
 b
 ʿ
-175954	u
+176151	u
 b
 r
 ʿ
@@ -174561,7 +174758,7 @@ y
 ṯ
 l
 ṯ
-175965	a
+176162	a
 r
  
  
@@ -174573,7 +174770,7 @@ n
 š
 r
 h
-175978	m
+176175	m
 l
 k
  
@@ -174582,7 +174779,7 @@ a
 r
 b
 ʿ
-175988	ġ
+176185	ġ
 b
 l
  
@@ -174590,7 +174787,7 @@ l
 ḫ
 m
 š
-175997	a
+176194	a
 t
 l
 g
@@ -174604,14 +174801,14 @@ m
 š
 r
 h
-176012	u
+176209	u
 l
 m
  
  
 ṯ
 ṯ
-176020	m
+176217	m
 ʿ
 r
 b
@@ -174621,7 +174818,7 @@ y
 ḫ
 m
 š
-176031	ṭ
+176228	ṭ
 b
 q
  
@@ -174630,7 +174827,7 @@ a
 r
 b
 ʿ
-176041	 
+176238	 
  
  
  
@@ -174789,7 +174986,7 @@ w
 ḥ
 m
 r
-176201	q
+176398	q
 d
 š
 m
@@ -174810,7 +175007,7 @@ w
 ḥ
 m
 r
-176223	 
+176420	 
  
  
  
@@ -174833,7 +175030,7 @@ m
  
  
  
-176247	 
+176444	 
  
  
  
@@ -174870,7 +175067,7 @@ l
 š
 r
 m
-176285	 
+176482	 
  
  
  
@@ -174909,7 +175106,7 @@ y
  
  
  
-176325	 
+176522	 
  
  
  
@@ -174981,7 +175178,7 @@ m
  
  
  
-176398	 
+176595	 
  
  
  
@@ -175042,7 +175239,7 @@ x
  
  
  
-176460	ʿ
+176657	ʿ
 b
 d
 r
@@ -175059,7 +175256,7 @@ q
  
  
  
-176478	b
+176675	b
  
 ṯ
 ṯ
@@ -175076,7 +175273,7 @@ n
 r
 q
 ḫ
-176496	ṭ
+176693	ṭ
 b
 n
  
@@ -175093,7 +175290,7 @@ q
  
  
  
-176514	b
+176711	b
  
 ḫ
 m
@@ -175109,7 +175306,7 @@ x
  
  
  
-176531	b
+176728	b
  
 ḫ
 m
@@ -175126,7 +175323,7 @@ r
  
  
  
-176549	b
+176746	b
  
 ḫ
 m
@@ -175139,7 +175336,7 @@ r
  
  
  
-176563	x
+176760	x
 x
 x
 x
@@ -175150,7 +175347,7 @@ y
 b
  
  
-176575	w
+176772	w
  
 b
 n
@@ -175167,7 +175364,7 @@ b
  
  
  
-176593	y
+176790	y
 p
 ḫ
  
@@ -175201,7 +175398,7 @@ q
  
  
  
-176628	b
+176825	b
  
 ḫ
 m
@@ -175220,7 +175417,7 @@ n
  
  
  
-176649	 
+176846	 
  
  
  
@@ -175270,7 +175467,7 @@ q
 d
  
  
-176700	 
+176897	 
  
  
  
@@ -175301,7 +175498,7 @@ n
  
  
  
-176732	s
+176929	s
 p
 r
  
@@ -175327,7 +175524,7 @@ b
  
  
  
-176759	b
+176956	b
 n
  
  
@@ -175348,7 +175545,7 @@ x
  
  
  
-176781	a
+176978	a
 ġ
 l
 t
@@ -175848,7 +176045,7 @@ d
 i
 l
 m
-177282	l
+177479	l
  
 b
  
@@ -175893,7 +176090,7 @@ m
 l
 ḥ
 m
-177328	l
+177525	l
  
 x
 r
@@ -176063,7 +176260,7 @@ r
 l
 ḥ
 m
-177499	x
+177696	x
 x
 x
 n
@@ -176181,10 +176378,10 @@ n
 m
 l
 d
-177618	š
+177815	š
 r
 m
-177622	b
+177819	b
 n
  
  
@@ -176225,7 +176422,7 @@ n
 n
 q
 q
-177664	ḥ
+177861	ḥ
 r
 š
  
@@ -176234,7 +176431,7 @@ b
 h
 t
 m
-177674	b
+177871	b
 n
  
  
@@ -176317,7 +176514,7 @@ n
 ḥ
 l
 h
-177759	x
+177956	x
 x
 x
  
@@ -176335,11 +176532,11 @@ n
 a
 g
 m
-177778	ʿ
+177975	ʿ
 b
 d
 m
-177783	b
+177980	b
 n
  
  
@@ -176375,7 +176572,7 @@ a
 p
 x
 n
-177820	n
+178017	n
 s
 k
  
@@ -176383,7 +176580,7 @@ k
 ṯ
 l
 ṯ
-177829	b
+178026	b
 n
  
 .
@@ -176405,7 +176602,7 @@ m
 n
 n
 m
-177852	a
+178049	a
 r
 s
 w
@@ -176550,7 +176747,7 @@ x
 x
 q
 n
-177998	k
+178195	k
 h
 n
 m
@@ -176677,7 +176874,7 @@ y
  
  
  
-178126	b
+178323	b
 n
  
 y
@@ -176725,7 +176922,7 @@ m
  
  
  
-178175	k
+178372	k
 h
 n
 m
@@ -177208,7 +177405,7 @@ y
  
  
  
-178659	š
+178856	š
 d
  
  
@@ -177242,7 +177439,7 @@ n
  
  
  
-178694	š
+178891	š
 d
  
  
@@ -177274,7 +177471,7 @@ n
  
  
  
-178727	š
+178924	š
 d
  
  
@@ -177305,7 +177502,7 @@ n
  
  
  
-178759	ṣ
+178956	ṣ
 b
 u
  
@@ -177377,7 +177574,7 @@ r
  
  
  
-178832	ṣ
+179029	ṣ
 b
 u
  
@@ -177411,7 +177608,7 @@ r
 b
 n
 š
-178867	ṣ
+179064	ṣ
 b
 u
  
@@ -177684,11 +177881,11 @@ r
  
 k
 d
-179141	ġ
+179338	ġ
 d
 r
 g
-179146	q
+179343	q
 p
 t
 m
@@ -177710,7 +177907,7 @@ x
 x
 x
 r
-179169	b
+179366	b
 t
  
 m
@@ -177734,7 +177931,7 @@ q
  
  
  
-179194	x
+179391	x
 x
  
  
@@ -177754,7 +177951,7 @@ x
  
  
  
-179215	ṯ
+179412	ṯ
 l
 ṯ
  
@@ -177785,7 +177982,7 @@ n
 s
 k
 m
-179247	ṯ
+179444	ṯ
 m
 n
  
@@ -178107,7 +178304,7 @@ x
  
  
  
-179570	 
+179767	 
  
  
  
@@ -178409,7 +178606,7 @@ a
 ḫ
 y
 n
-179873	m
+180070	m
 ʿ
 r
 b
@@ -178424,7 +178621,7 @@ b
 r
 š
 n
-179889	a
+180086	a
 t
 l
 g
@@ -178433,7 +178630,7 @@ y
 r
 š
 n
-179899	 
+180096	 
  
  
  
@@ -178473,7 +178670,7 @@ n
 l
 m
 t
-179940	p
+180137	p
 r
 t
 .
@@ -178592,7 +178789,7 @@ q
 ʿ
 r
 t
-180061	q
+180258	q
 d
 š
 m
@@ -179095,7 +179292,7 @@ m
 ṯ
 q
 l
-180566	b
+180763	b
 n
  
  
@@ -179116,7 +179313,7 @@ n
  
  
  
-180588	u
+180785	u
 b
 r
 ʿ
@@ -179217,7 +179414,7 @@ r
  
  
  
-180690	b
+180887	b
 n
  
  
@@ -179233,7 +179430,7 @@ b
  
  
  
-180707	h
+180904	h
 z
 p
 y
@@ -179324,7 +179521,7 @@ n
 r
 x
  
-180799	l
+180996	l
 b
 n
 y
@@ -179367,7 +179564,7 @@ n
  
  
  
-180843	b
+181040	b
 n
  
  
@@ -179384,7 +179581,7 @@ n
  
  
  
-180861	i
+181058	i
 y
 ṯ
 r
@@ -179408,7 +179605,7 @@ r
  
  
  
-180886	b
+181083	b
 n
  
  
@@ -179443,7 +179640,7 @@ n
 b
 t
 y
-180922	b
+181119	b
 n
  
  
@@ -179465,7 +179662,7 @@ n
 y
 n
  
-180945	ḏ
+181142	ḏ
 m
 n
  
@@ -179475,7 +179672,7 @@ n
 r
 t
 y
-180956	b
+181153	b
 n
  
  
@@ -179510,7 +179707,7 @@ n
 r
 a
 n
-180994	b
+181191	b
 n
  
  
@@ -179531,7 +179728,7 @@ n
 y
 k
 n
-181016	b
+181213	b
 n
  
  
@@ -179544,7 +179741,7 @@ n
 r
 m
 y
-181030	b
+181227	b
 n
  
  
@@ -179558,7 +179755,7 @@ n
 l
 m
 y
-181045	b
+181242	b
 n
  
  
@@ -179567,7 +179764,7 @@ n
 ḥ
 n
  
-181055	b
+181252	b
 n
  
  
@@ -179583,7 +179780,7 @@ h
 z
 p
 y
-181073	b
+181270	b
 n
  
  
@@ -179688,7 +179885,7 @@ l
 m
 s
 g
-181179	a
+181376	a
 r
 b
 ʿ
@@ -179717,7 +179914,7 @@ y
 m
 s
 g
-181210	 
+181407	 
  
  
  
@@ -179804,7 +180001,7 @@ g
 m
 s
 g
-181298	m
+181495	m
 ḏ
 r
 ġ
@@ -179826,7 +180023,7 @@ m
 l
 h
 m
-181321	p
+181518	p
 ʿ
 ṣ
  
@@ -179835,7 +180032,7 @@ m
 b
 t
 y
-181331	a
+181528	a
 r
 t
 y
@@ -179864,7 +180061,7 @@ k
 w
 y
 n
-181361	b
+181558	b
 n
  
  
@@ -179907,7 +180104,7 @@ m
 ṣ
 r
 y
-181405	ṯ
+181602	ṯ
 m
 n
  
@@ -179915,7 +180112,7 @@ n
 q
 š
 t
-181414	w
+181611	w
  
 ʿ
 š
@@ -179962,7 +180159,7 @@ t
 m
 l
 k
-181462	a
+181659	a
 r
 s
 w
@@ -179978,7 +180175,7 @@ k
 l
 b
 m
-181479	ḫ
+181676	ḫ
 m
 n
 b
@@ -180010,7 +180207,7 @@ w
 l
 d
 n
-181512	a
+181709	a
 r
 s
 w
@@ -180032,7 +180229,7 @@ r
 g
 n
 y
-181535	ṯ
+181732	ṯ
 n
  
  
@@ -180056,7 +180253,7 @@ n
  
 d
 d
-181560	x
+181757	x
 x
 x
  
@@ -180405,7 +180602,7 @@ n
 y
 n
 y
-181910	b
+182107	b
 n
  
  
@@ -180432,7 +180629,7 @@ d
 x
 x
 y
-181938	x
+182135	x
 x
 x
  
@@ -180663,7 +180860,7 @@ p
  
  
  
-182170	 
+182367	 
  
  
  
@@ -180776,7 +180973,7 @@ x
  
  
  
-182285	 
+182482	 
  
  
  
@@ -180909,7 +181106,7 @@ h
  
  
 1
-182419	 
+182616	 
  
  
  
@@ -181016,7 +181213,7 @@ y
  
  
  
-182528	 
+182725	 
  
  
  
@@ -181098,7 +181295,7 @@ h
  
  
  
-182612	 
+182809	 
  
  
  
@@ -181153,7 +181350,7 @@ x
  
  
  
-182668	 
+182865	 
  
  
  
@@ -181375,7 +181572,7 @@ n
  
  
  
-182891	ṯ
+183088	ṯ
 l
 ṯ
  
@@ -181456,7 +181653,7 @@ r
  
  
  
-182973	l
+183170	l
 b
 n
  
@@ -181515,7 +181712,7 @@ x
  
  
  
-183035	 
+183232	 
  
  
  
@@ -181555,7 +181752,7 @@ n
 x
 a
 l
-183076	 
+183273	 
  
  
  
@@ -181582,7 +181779,7 @@ x
  
  
  
-183104	u
+183301	u
 l
 m
 m
@@ -181740,7 +181937,7 @@ t
 q
 š
 t
-183263	ġ
+183460	ġ
 m
 r
 m
@@ -181885,7 +182082,7 @@ p
 q
 š
 t
-183409	6
+183606	6
  
 K
 U
@@ -181914,7 +182111,7 @@ N
 M
 E
 Š
-183439	m
+183636	m
 ʿ
 r
 b
@@ -182050,7 +182247,7 @@ d
 q
 š
 t
-183576	ġ
+183773	ġ
 m
 r
 m
@@ -182197,7 +182394,7 @@ y
 q
 š
 t
-183724	Š
+183921	Š
 U
 .
 N
@@ -182370,7 +182567,7 @@ n
 q
 š
 t
-183898	Š
+184095	Š
 U
 .
 N
@@ -182407,7 +182604,7 @@ N
 M
 E
 Š
-183936	m
+184133	m
 ʿ
 r
  
@@ -182516,7 +182713,7 @@ w
 q
 l
 ʿ
-184046	Š
+184243	Š
 U
 .
 N
@@ -182553,7 +182750,7 @@ N
 M
 E
 Š
-184084	b
+184281	b
 q
 ʿ
 t
@@ -182717,7 +182914,7 @@ N
 M
 E
 Š
-184249	ḫ
+184446	ḫ
 l
 b
  
@@ -182750,7 +182947,7 @@ y
 q
 š
 t
-184283	Š
+184480	Š
 U
 .
 N
@@ -182768,7 +182965,7 @@ N
 M
 E
 Š
-184302	r
+184499	r
 k
 b
 y
@@ -182810,7 +183007,7 @@ w
 q
 l
 ʿ
-184345	Š
+184542	Š
 U
 .
 N
@@ -182847,7 +183044,7 @@ N
 M
 E
 Š
-184383	š
+184580	š
 ʿ
 r
 t
@@ -183008,7 +183205,7 @@ m
 q
 l
 ʿ
-184545	1
+184742	1
 0
  
 K
@@ -183038,7 +183235,7 @@ N
 M
 E
 Š
-184576	u
+184773	u
 b
 r
 ʿ
@@ -183694,7 +183891,7 @@ s
 q
 š
 t
-185233	ġ
+185430	ġ
 m
 r
 m
@@ -184227,7 +184424,7 @@ w
 q
 l
 ʿ
-185767	Š
+185964	Š
 U
 .
 N
@@ -184269,7 +184466,7 @@ N
 M
 E
 Š
-185810	b
+186007	b
 n
  
  
@@ -184391,7 +184588,7 @@ n
  
 …
  
-185933	b
+186130	b
 n
  
  
@@ -184422,7 +184619,7 @@ n
  
 …
  
-185966	b
+186163	b
 n
  
 .
@@ -184578,7 +184775,7 @@ n
  
 …
  
-186124	b
+186321	b
 n
  
 .
@@ -184742,14 +184939,14 @@ x
  
 …
  
-186290	ḥ
+186487	ḥ
 r
 ṯ
 m
  
 …
  
-186298	b
+186495	b
 n
  
  
@@ -185047,7 +185244,7 @@ i
  
 …
  
-186598	b
+186795	b
 n
  
 .
@@ -185110,7 +185307,7 @@ n
  
 …
  
-186664	 
+186861	 
 …
  
 x
@@ -185951,7 +186148,7 @@ n
  
 …
  
-187506	4
+187703	4
  
 m
 e
@@ -186250,7 +186447,7 @@ x
  
 1
 x
-187806	b
+188003	b
 n
  
  
@@ -186298,7 +186495,7 @@ y
 n
  
 6
-187855	b
+188052	b
 d
 l
  
@@ -186337,7 +186534,7 @@ n
 y
 p
 r
-187895	m
+188092	m
 r
 u
 m
@@ -186434,7 +186631,7 @@ k
  
 …
  
-187993	Š
+188190	Š
 U
 .
 N
@@ -186468,7 +186665,7 @@ t
 3
 0
 x
-188028	 
+188225	 
 …
  
 y
@@ -186584,7 +186781,7 @@ x
 n
  
 2
-188145	w
+188342	w
  
  
 n
@@ -186686,13 +186883,13 @@ y
 x
  
 4
-188248	 
+188445	 
 …
  
  
 …
  
-188255	b
+188452	b
 n
  
  
@@ -186753,7 +186950,7 @@ E
 3
 0
 x
-188317	m
+188514	m
 r
 u
  
@@ -186884,7 +187081,7 @@ E
 Š
  
 x
-188449	m
+188646	m
 r
 u
  
@@ -186991,7 +187188,7 @@ E
  
 3
 2
-188557	 
+188754	 
 …
  
 b
@@ -187051,7 +187248,7 @@ E
 Š
  
 9
-188618	m
+188815	m
 ḏ
 r
 ġ
@@ -187161,7 +187358,7 @@ m
 ʿ
  
 6
-188729	b
+188926	b
 d
 l
  
@@ -187226,7 +187423,7 @@ E
  
 …
  
-188795	k
+188992	k
 h
 n
 m
@@ -187459,7 +187656,7 @@ a
 g
 y
 n
-189029	u
+189226	u
 l
 l
 y
@@ -187519,7 +187716,7 @@ n
 m
 r
 y
-189092	 
+189289	 
 …
  
  
@@ -187588,7 +187785,7 @@ E
  
 3
 1
-189162	 
+189359	 
 …
  
 x
@@ -187597,7 +187794,7 @@ n
  
 …
  
-189173	w
+189370	w
  
  
 n
@@ -187646,7 +187843,7 @@ E
  
 4
 1
-189223	k
+189420	k
 b
 ś
 m
@@ -187705,7 +187902,7 @@ E
  
 1
 2
-189283	ʿ
+189480	ʿ
 b
 d
 m
@@ -187743,21 +187940,21 @@ r
  
 …
  
-189323	 
+189520	 
 …
  
 l
  
 …
  
-189331	 
+189528	 
 …
  
 y
 m
  
 6
-189339	 
+189536	 
 …
  
 r
@@ -187794,7 +187991,7 @@ m
  
 …
  
-189379	 
+189576	 
 …
  
 ṯ
@@ -187802,7 +187999,7 @@ y
  
 …
  
-189388	 
+189585	 
 …
  
 r
@@ -187994,7 +188191,7 @@ b
 ʿ
 š
 r
-189581	s
+189778	s
 p
 r
  
@@ -188029,7 +188226,7 @@ x
  
 …
  
-189617	ḥ
+189814	ḥ
 r
 m
  
@@ -188131,7 +188328,7 @@ b
  
 …
  
-189720	ʿ
+189917	ʿ
 b
 d
 ʿ
@@ -188165,7 +188362,7 @@ n
  
 …
  
-189755	ḏ
+189952	ḏ
 m
 r
 b
@@ -188236,14 +188433,14 @@ k
  
 …
  
-189827	 
+190024	 
 …
  
 x
  
 …
  
-189836	 
+190033	 
 …
  
  
@@ -188285,7 +188482,7 @@ n
 k
 d
 n
-189879	g
+190076	g
 z
 l
  
@@ -188417,7 +188614,7 @@ m
 r
 n
 n
-190012	a
+190209	a
 x
 x
 x
@@ -188555,7 +188752,7 @@ i
 l
 r
 š
-190151	i
+190348	i
 ḫ
 y
 n
@@ -188615,7 +188812,7 @@ y
 …
  
 r
-190212	 
+190409	 
 …
  
  
@@ -188673,7 +188870,7 @@ n
 x
 x
 n
-190271	x
+190468	x
 x
 b
 b
@@ -188751,7 +188948,7 @@ n
  
 …
  
-190350	k
+190547	k
 l
 b
 y
@@ -188824,7 +189021,7 @@ p
  
 …
  
-190424	 
+190621	 
 …
  
  
@@ -188928,7 +189125,7 @@ n
 s
 r
 t
-190529	ʿ
+190726	ʿ
 z
 n
  
@@ -189013,7 +189210,7 @@ r
  
 x
 m
-190615	b
+190812	b
 n
  
  
@@ -189227,7 +189424,7 @@ x
  
 …
  
-190831	b
+191028	b
 n
  
  
@@ -189330,7 +189527,7 @@ b
 1
 0
 x
-190936	 
+191133	 
 …
  
  
@@ -189381,7 +189578,7 @@ m
  
 …
  
-190988	y
+191185	y
 d
 d
 t
@@ -189431,7 +189628,7 @@ n
  
 …
  
-191039	x
+191236	x
  
 ṯ
 l
@@ -189443,7 +189640,7 @@ x
  
 …
  
-191052	ḥ
+191249	ḥ
 d
 d
  
@@ -189453,7 +189650,7 @@ r
  
 …
  
-191063	b
+191260	b
 ʿ
 l
 s
@@ -189476,7 +189673,7 @@ h
  
 …
  
-191087	ṯ
+191284	ṯ
 ṯ
 y
  
@@ -189491,7 +189688,7 @@ d
  
 …
  
-191103	n
+191300	n
 r
 n
  
@@ -189525,7 +189722,7 @@ b
 b
 t
 n
-191138	s
+191335	s
 w
 n
  
@@ -189566,7 +189763,7 @@ y
  
 …
  
-191180	p
+191377	p
 l
 z
 n
@@ -189623,7 +189820,7 @@ x
  
 …
  
-191238	a
+191435	a
 r
 y
  
@@ -189652,7 +189849,7 @@ b
  
 …
  
-191268	ṯ
+191465	ṯ
 l
 ḥ
 n
@@ -189701,7 +189898,7 @@ n
  
 …
  
-191318	a
+191515	a
 g
 y
 n
@@ -189721,7 +189918,7 @@ n
  
 …
  
-191340	a
+191537	a
 n
 y
 t
@@ -189731,7 +189928,7 @@ m
 i
 ḫ
 d
-191351	b
+191548	b
 r
  
  
@@ -189792,7 +189989,7 @@ t
  
 …
  
-191414	b
+191611	b
 r
  
 …
@@ -189842,7 +190039,7 @@ r
  
 …
  
-191465	 
+191662	 
 …
  
 x
@@ -189903,7 +190100,7 @@ x
 t
 h
 n
-191527	a
+191724	a
 ḏ
 m
 l
@@ -189925,7 +190122,7 @@ g
  
 …
  
-191550	i
+191747	i
 l
 w
 n
@@ -189996,7 +190193,7 @@ d
  
 …
  
-191622	l
+191819	l
 s
 n
  
@@ -190012,7 +190209,7 @@ d
  
 …
  
-191640	r
+191837	r
 d
 x
  
@@ -190085,7 +190282,7 @@ l
  
 …
  
-191714	q
+191911	q
 r
 t
 y
@@ -190137,7 +190334,7 @@ m
 n
 z
 y
-191767	b
+191964	b
 d
 l
  
@@ -190200,7 +190397,7 @@ z
 l
 y
 y
-191832	x
+192029	x
  
 …
  
@@ -190455,7 +190652,7 @@ r
  
 …
  
-192089	x
+192286	x
 x
  
 …
@@ -190466,7 +190663,7 @@ r
  
 …
  
-192101	b
+192298	b
 d
 l
 m
@@ -190593,7 +190790,7 @@ y
  
 …
  
-192229	b
+192426	b
 d
 l
 m
@@ -190665,7 +190862,7 @@ n
  
 …
  
-192303	 
+192500	 
 …
  
 r
@@ -190701,7 +190898,7 @@ x
  
 …
  
-192340	ṣ
+192537	ṣ
 m
 d
 m
@@ -190722,7 +190919,7 @@ r
  
 …
  
-192362	a
+192559	a
 p
 n
 m
@@ -190814,7 +191011,7 @@ x
  
 …
  
-192455	ṯ
+192652	ṯ
 l
 ṯ
  
@@ -190835,7 +191032,7 @@ n
  
 …
  
-192477	ṯ
+192674	ṯ
 l
 ṯ
  
@@ -190851,7 +191048,7 @@ n
 ḫ
 r
 y
-192494	ṣ
+192691	ṣ
 m
 d
 m
@@ -190866,7 +191063,7 @@ n
  
 …
  
-192510	a
+192707	a
 ḥ
 d
 m
@@ -190883,7 +191080,7 @@ x
  
 …
  
-192528	b
+192725	b
 n
  
  
@@ -190982,7 +191179,7 @@ r
  
  
 3
-192628	3
+192825	3
 0
  
 G
@@ -191117,7 +191314,7 @@ r
 b
 r
 r
-192764	ʿ
+192961	ʿ
 š
 r
 m
@@ -191139,7 +191336,7 @@ t
  
 m
 m
-192787	a
+192984	a
 r
 b
 ʿ
@@ -191177,7 +191374,7 @@ m
 k
 b
 d
-192826	s
+193023	s
 p
 r
  
@@ -191186,7 +191383,7 @@ y
 t
 n
 m
-192836	b
+193033	b
 n
  
  
@@ -191477,7 +191674,7 @@ n
  
 …
  
-193128	b
+193325	b
 n
  
  
@@ -191697,7 +191894,7 @@ x
  
 …
  
-193350	b
+193547	b
 n
  
  
@@ -191857,7 +192054,7 @@ n
  
  
 2
-193511	b
+193708	b
 n
  
 .
@@ -192222,7 +192419,7 @@ n
  
 …
  
-193877	4
+194074	4
  
 m
 e
@@ -192256,7 +192453,7 @@ I
 G
 Í
 N
-193912	 
+194109	 
 …
  
 x
@@ -192335,7 +192532,7 @@ m
  
 1
 x
-193993	 
+194190	 
 …
  
 m
@@ -192387,7 +192584,7 @@ p
 n
  
 1
-194046	q
+194243	q
 r
 h
 t
@@ -192407,7 +192604,7 @@ l
 r
 b
 h
-194067	a
+194264	a
 r
 t
  
@@ -192650,7 +192847,7 @@ n
 u
 m
 y
-194311	k
+194508	k
 n
 ʿ
 m
@@ -192687,7 +192884,7 @@ n
 ṯ
 l
 ṭ
-194349	i
+194546	i
 l
 ḏ
  
@@ -192704,7 +192901,7 @@ p
 s
 ḥ
 n
-194368	x
+194565	x
 x
 ġ
 y
@@ -192729,7 +192926,7 @@ n
  
 …
  
-194394	t
+194591	t
 g
 y
 n
@@ -192754,7 +192951,7 @@ n
  
 …
  
-194420	ṯ
+194617	ṯ
 y
 n
 ḏ
@@ -192773,7 +192970,7 @@ n
  
 …
  
-194440	p
+194637	p
 w
 n
  
@@ -192790,7 +192987,7 @@ x
  
 …
  
-194459	b
+194656	b
 n
  
  
@@ -193149,7 +193346,7 @@ x
  
 …
  
-194820	 
+195017	 
 …
  
  
@@ -193179,7 +193376,7 @@ r
 k
 k
 r
-194852	ʿ
+195049	ʿ
 b
 d
 m
@@ -193336,7 +193533,7 @@ x
  
 …
  
-195010	u
+195207	u
 b
 r
 ʿ
@@ -193394,7 +193591,7 @@ m
 r
  
 3
-195069	Š
+195266	Š
 U
 .
 N
@@ -193462,7 +193659,7 @@ r
 b
 ʿ
 t
-195138	 
+195335	 
 …
  
 l
@@ -193576,7 +193773,7 @@ k
  
 …
  
-195253	a
+195450	a
 ṯ
 t
  
@@ -193600,7 +193797,7 @@ k
 r
 z
 n
-195278	a
+195475	a
 ṯ
 t
  
@@ -193623,7 +193820,7 @@ t
  
 g
 g
-195302	ġ
+195499	ġ
 z
 r
  
@@ -193644,7 +193841,7 @@ n
 w
 r
 ḏ
-195324	a
+195521	a
 ṯ
 t
  
@@ -193667,7 +193864,7 @@ r
 t
 ṯ
 b
-195348	a
+195545	a
 ṯ
 t
  
@@ -193697,7 +193894,7 @@ r
 p
 z
 n
-195379	a
+195576	a
 ṯ
 t
  
@@ -193722,7 +193919,7 @@ y
 d
 r
 m
-195405	ṯ
+195602	ṯ
 t
  
  
@@ -193762,7 +193959,7 @@ t
  
 …
  
-195446	a
+195643	a
 ṯ
 t
  
@@ -193792,7 +193989,7 @@ i
 l
 s
 k
-195477	a
+195674	a
 ṯ
 t
  
@@ -193815,7 +194012,7 @@ r
 m
 w
 l
-195501	a
+195698	a
 ṯ
 t
  
@@ -193838,7 +194035,7 @@ r
 p
 z
 n
-195525	ṯ
+195722	ṯ
 t
  
  
@@ -193873,7 +194070,7 @@ r
  
 …
  
-195561	a
+195758	a
 ṯ
 t
  
@@ -193889,7 +194086,7 @@ a
 u
 p
 š
-195578	a
+195775	a
 ṯ
 t
  
@@ -193907,7 +194104,7 @@ p
 b
 ʿ
 l
-195597	ṯ
+195794	ṯ
 t
  
  
@@ -193928,7 +194125,7 @@ r
 ġ
 l
 m
-195619	x
+195816	x
 x
 x
  
@@ -193947,7 +194144,7 @@ t
 d
 d
 l
-195639	ṯ
+195836	ṯ
 l
 ṯ
  
@@ -193975,7 +194172,7 @@ l
 z
 r
 m
-195668	w
+195865	w
  
  
 ḫ
@@ -193999,7 +194196,7 @@ t
 s
 k
 n
-195693	ṯ
+195890	ṯ
 t
  
  
@@ -194047,7 +194244,7 @@ t
  
 …
  
-195742	a
+195939	a
 ṯ
 t
  
@@ -194088,7 +194285,7 @@ t
  
 …
  
-195784	ṯ
+195981	ṯ
 t
  
  
@@ -194129,7 +194326,7 @@ t
  
 …
  
-195826	a
+196023	a
 ṯ
 t
  
@@ -194166,7 +194363,7 @@ m
  
 …
  
-195864	a
+196061	a
 ṯ
 t
  
@@ -194195,7 +194392,7 @@ t
 m
 r
 d
-195894	a
+196091	a
 ṯ
 t
  
@@ -194226,7 +194423,7 @@ q
 š
 l
 m
-195926	a
+196123	a
 ṯ
 t
  
@@ -194247,7 +194444,7 @@ r
 p
 i
 x
-195948	a
+196145	a
 ṯ
 t
  
@@ -194272,7 +194469,7 @@ a
 l
 ḫ
 n
-195974	a
+196171	a
 ṯ
 t
  
@@ -194304,7 +194501,7 @@ t
  
 t
 t
-196007	a
+196204	a
 ṯ
 t
  
@@ -194330,7 +194527,7 @@ r
 ġ
 d
 s
-196034	x
+196231	x
 x
 x
  
@@ -194370,7 +194567,7 @@ t
  
 …
  
-196075	x
+196272	x
 x
 x
  
@@ -194397,7 +194594,7 @@ q
  
 …
  
-196103	a
+196300	a
 ṯ
 t
  
@@ -194798,7 +194995,7 @@ t
  
 1
 3
-196505	u
+196702	u
 b
 d
 y
@@ -195022,7 +195219,7 @@ p
  
 1
 0
-196730	u
+196927	u
 b
 d
 y
@@ -195075,7 +195272,7 @@ x
 x
 x
 x
-196785	 
+196982	 
 …
  
 ḥ
@@ -195145,7 +195342,7 @@ l
  
  
 6
-196856	u
+197053	u
 b
 d
 y
@@ -195188,7 +195385,7 @@ n
  
  
 1
-196900	u
+197097	u
 b
 d
 y
@@ -195229,7 +195426,7 @@ n
  
  
 1
-196942	u
+197139	u
 b
 d
 y
@@ -195298,7 +195495,7 @@ n
  
  
 2
-197012	u
+197209	u
 b
 d
 y
@@ -195375,7 +195572,7 @@ m
  
  
 5
-197090	u
+197287	u
 b
 d
 y
@@ -195499,7 +195696,7 @@ n
  
  
 5
-197215	u
+197412	u
 b
 d
 y
@@ -195560,7 +195757,7 @@ l
  
  
 2
-197277	u
+197474	u
 b
 d
 y
@@ -195599,7 +195796,7 @@ r
 š
  
 1
-197317	u
+197514	u
 b
 d
 y
@@ -195697,7 +195894,7 @@ r
  
  
 5
-197416	 
+197613	 
 …
  
 x
@@ -195746,7 +195943,7 @@ x
  
 …
  
-197467	 
+197664	 
 …
  
 x
@@ -195791,7 +195988,7 @@ r
  
  
 1
-197514	 
+197711	 
 …
  
 x
@@ -195873,7 +196070,7 @@ x
  
 …
  
-197597	x
+197794	x
 x
 x
 x
@@ -196067,7 +196264,7 @@ r
 n
  
 1
-197792	 
+197989	 
 …
  
 y
@@ -196174,7 +196371,7 @@ h
  
 1
 0
-197900	ḫ
+198097	ḫ
 l
 b
  
@@ -196197,7 +196394,7 @@ d
 q
 r
 y
-197925	 
+198122	 
  
  
  
@@ -196291,7 +196488,7 @@ d
 s
 k
 n
-198020	š
+198217	š
 d
  
  
@@ -196522,7 +196719,7 @@ t
 p
 r
 n
-198252	š
+198449	š
 d
  
  
@@ -196630,7 +196827,7 @@ m
 z
 l
 n
-198361	 
+198558	 
 …
  
  
@@ -196746,7 +196943,7 @@ b
 x
  
 2
-198480	 
+198677	 
 …
  
 x
@@ -196764,7 +196961,7 @@ k
  
 …
  
-198500	b
+198697	b
 n
  
  
@@ -196814,7 +197011,7 @@ n
 …
  
 n
-198551	b
+198748	b
 n
  
  
@@ -196837,7 +197034,7 @@ n
 p
 d
 n
-198575	d
+198772	d
 m
 t
  
@@ -196906,7 +197103,7 @@ n
 b
 ʿ
 t
-198645	b
+198842	b
 n
 š
  
@@ -196946,7 +197143,7 @@ r
  
 …
  
-198687	k
+198884	k
 t
  
 …
@@ -196989,14 +197186,14 @@ d
  
 …
  
-198731	y
+198928	y
 q
 š
  
  
 …
  
-198739	a
+198936	a
 ġ
 l
 t
@@ -197050,7 +197247,7 @@ n
 b
 ʿ
 l
-198794	b
+198991	b
 n
  
  
@@ -197066,7 +197263,7 @@ p
 r
 g
 n
-198811	x
+199008	x
 x
 x
 y
@@ -197239,7 +197436,7 @@ k
  
 …
  
-198985	 
+199182	 
 …
  
 x
@@ -197309,7 +197506,7 @@ n
 ʿ
 m
 y
-199056	x
+199253	x
  
 …
  
@@ -197319,7 +197516,7 @@ y
  
 …
  
-199068	x
+199265	x
  
 …
  
@@ -197330,14 +197527,14 @@ w
  
 …
  
-199080	i
+199277	i
 a
 y
 n
  
 …
  
-199088	t
+199285	t
 l
 b
 y
@@ -197350,7 +197547,7 @@ x
  
 …
  
-199102	p
+199299	p
 n
 d
 y
@@ -197381,7 +197578,7 @@ n
  
 …
  
-199134	y
+199331	y
 ḫ
 l
 m
@@ -197399,13 +197596,13 @@ t
  
 …
  
-199153	x
+199350	x
 k
 t
  
 …
  
-199161	i
+199358	i
 l
 š
 t
@@ -197462,7 +197659,7 @@ d
  
 …
  
-199219	s
+199416	s
 p
 r
  
@@ -197476,7 +197673,7 @@ r
 …
  
 x
-199234	ʿ
+199431	ʿ
 š
 r
 m
@@ -197503,7 +197700,7 @@ r
  
 b
 d
-199263	ṯ
+199460	ṯ
 l
 ṯ
  
@@ -197651,7 +197848,7 @@ m
  
 …
  
-199413	 
+199610	 
 …
  
 ẓ
@@ -197735,7 +197932,7 @@ a
 l
 t
 n
-199498	 
+199695	 
 …
  
  
@@ -197784,7 +197981,7 @@ m
 x
 x
 x
-199548	b
+199745	b
 n
  
  
@@ -197801,7 +197998,7 @@ b
 š
 b
 n
-199566	i
+199763	i
 l
 š
 t
@@ -197848,14 +198045,14 @@ n
 l
 m
 y
-199614	 
+199811	 
 …
  
  
 x
 x
 x
-199622	 
+199819	 
 …
  
 d
@@ -197875,7 +198072,7 @@ b
 g
 w
 l
-199643	x
+199840	x
 x
 x
  
@@ -197887,7 +198084,7 @@ n
 a
 d
 y
-199657	x
+199854	x
 x
 x
 x
@@ -197900,7 +198097,7 @@ x
 x
 x
 x
-199671	 
+199868	 
 …
  
 x
@@ -197912,7 +198109,7 @@ x
 x
 x
 y
-199684	x
+199881	x
 x
 m
  
@@ -197921,7 +198118,7 @@ m
 s
 r
 y
-199694	m
+199891	m
 i
 ḫ
 d
@@ -197937,7 +198134,7 @@ n
 ʿ
 d
 y
-199711	x
+199908	x
 x
 x
 ḥ
@@ -198243,7 +198440,7 @@ x
 x
 x
 m
-200019	n
+200216	n
 s
 k
  
@@ -198475,7 +198672,7 @@ t
 ṯ
 r
 m
-200252	 
+200449	 
 …
  
 x
@@ -198513,7 +198710,7 @@ q
  
 …
  
-200292	 
+200489	 
 …
  
 x
@@ -198548,7 +198745,7 @@ w
 b
 n
 h
-200328	ʿ
+200525	ʿ
 š
 r
 m
@@ -198719,7 +198916,7 @@ y
 u
 z
 m
-200500	s
+200697	s
 ġ
 r
  
@@ -198738,7 +198935,7 @@ y
 a
 ḥ
 d
-200520	s
+200717	s
 ġ
 r
  
@@ -198752,7 +198949,7 @@ n
 a
 ḥ
 d
-200535	s
+200732	s
 ġ
 r
  
@@ -198765,7 +198962,7 @@ n
 a
 ḥ
 d
-200549	s
+200746	s
 ġ
 r
  
@@ -198780,7 +198977,7 @@ n
 a
 ḥ
 d
-200565	s
+200762	s
 ġ
 r
  
@@ -198794,7 +198991,7 @@ n
 a
 ḥ
 d
-200580	s
+200777	s
 ġ
 r
  
@@ -198809,7 +199006,7 @@ n
 a
 ḥ
 d
-200596	s
+200793	s
 ġ
 r
  
@@ -198828,7 +199025,7 @@ q
 a
 ḥ
 d
-200616	s
+200813	s
 ġ
 r
  
@@ -198842,7 +199039,7 @@ n
 a
 ḥ
 d
-200631	s
+200828	s
 ġ
 r
  
@@ -198858,7 +199055,7 @@ b
 a
 ḥ
 d
-200648	s
+200845	s
 ġ
 r
  
@@ -198872,7 +199069,7 @@ w
 a
 ḥ
 d
-200663	s
+200860	s
 ġ
 r
  
@@ -198889,7 +199086,7 @@ n
 a
 ḥ
 d
-200681	m
+200878	m
 š
 u
 ḫ
@@ -198927,7 +199124,7 @@ t
 b
 ʿ
 l
-200720	l
+200917	l
 q
 ḥ
  
@@ -198936,7 +199133,7 @@ q
 ʿ
 r
 t
-200730	u
+200927	u
 r
 ḫ
  
@@ -198967,7 +199164,7 @@ d
 š
 m
 n
-200762	d
+200959	d
 r
 t
  
@@ -198978,7 +199175,7 @@ b
 k
 k
 r
-200774	u
+200971	u
 b
  
  
@@ -198990,7 +199187,7 @@ b
 k
 k
 r
-200787	k
+200984	k
 k
 r
  
@@ -199004,7 +199201,7 @@ r
 š
 p
 y
-200802	t
+200999	t
 m
 r
 t
@@ -199022,7 +199219,7 @@ n
 k
 k
 r
-200821	b
+201018	b
 n
  
  
@@ -199044,7 +199241,7 @@ p
 k
 k
 r
-200844	b
+201041	b
 n
  
  
@@ -199061,7 +199258,7 @@ r
 w
 u
 r
-200862	ḫ
+201059	ḫ
 x
 a
 l
@@ -199116,7 +199313,7 @@ m
  
 t
 t
-200918	w
+201115	w
  
  
 ṯ
@@ -199132,7 +199329,7 @@ p
  
 h
 n
-200935	k
+201132	k
 t
 n
  
@@ -199236,7 +199433,7 @@ a
 r
 b
 n
-201040	ʿ
+201237	ʿ
 b
 d
 i
@@ -199252,7 +199449,7 @@ l
 m
 l
 k
-201057	ṯ
+201254	ṯ
 ʿ
 l
 y
@@ -199271,7 +199468,7 @@ n
 n
 s
 k
-201077	s
+201274	s
 p
 r
  
@@ -199280,7 +199477,7 @@ b
 d
 l
 m
-201087	n
+201284	n
 ʿ
 m
 n
@@ -199331,7 +199528,7 @@ n
 y
 p
 ʿ
-201139	ʿ
+201336	ʿ
 š
 r
 m
@@ -199395,7 +199592,7 @@ n
 b
 h
 m
-201204	ḫ
+201401	ḫ
 m
 š
  
@@ -199415,7 +199612,7 @@ r
 s
 n
 n
-201225	ṯ
+201422	ṯ
 l
 ṯ
  
@@ -199430,7 +199627,7 @@ r
 y
 n
 m
-201241	ḫ
+201438	ḫ
 m
 š
  
@@ -199440,7 +199637,7 @@ r
 t
 n
 m
-201252	ṯ
+201449	ṯ
 l
 ṯ
  
@@ -199455,7 +199652,7 @@ r
 y
 n
 m
-201268	ʿ
+201465	ʿ
 š
 r
  
@@ -199464,7 +199661,7 @@ m
 k
 r
 m
-201278	t
+201475	t
 š
 ʿ
  
@@ -199474,7 +199671,7 @@ b
 ṭ
 n
 m
-201289	ʿ
+201486	ʿ
 š
 r
  
@@ -199492,7 +199689,7 @@ b
 s
 n
 m
-201308	t
+201505	t
 š
 ʿ
 m
@@ -199533,13 +199730,13 @@ d
 s
 n
 m
-201350	u
+201547	u
 b
 n
 y
 m
  
-201357	ṯ
+201554	ṯ
 ṯ
 m
  
@@ -199583,7 +199780,7 @@ t
 m
 l
 k
-201402	ḫ
+201599	ḫ
 m
 š
  
@@ -199610,7 +199807,7 @@ x
  
 …
  
-201430	š
+201627	š
 b
 ʿ
  
@@ -199629,7 +199826,7 @@ s
 d
 w
 n
-201450	l
+201647	l
 m
 d
  
@@ -199646,7 +199843,7 @@ d
 y
 r
 x
-201468	l
+201665	l
 m
 d
  
@@ -199663,7 +199860,7 @@ d
 y
 ḥ
 n
-201486	ṯ
+201683	ṯ
 l
 ṯ
  
@@ -199681,7 +199878,7 @@ d
 n
 ḥ
 x
-201505	l
+201702	l
 m
 d
  
@@ -199700,7 +199897,7 @@ r
  
 …
  
-201525	ṯ
+201722	ṯ
 l
 ṯ
  
@@ -199719,7 +199916,7 @@ b
  
 …
  
-201545	ṯ
+201742	ṯ
 l
 ṯ
  
@@ -199755,7 +199952,7 @@ t
 s
 ġ
 y
-201582	k
+201779	k
 s
 n
  
@@ -199802,7 +199999,7 @@ m
 n
 ḥ
 m
-201630	ṯ
+201827	ṯ
 n
  
  
@@ -199819,7 +200016,7 @@ b
  
 a
 r
-201648	ṯ
+201845	ṯ
 n
  
  
@@ -199837,7 +200034,7 @@ t
 r
 m
 n
-201667	š
+201864	š
 b
 ʿ
  
@@ -199861,7 +200058,7 @@ t
 y
 ś
 d
-201692	š
+201889	š
 b
 ʿ
 m
@@ -199877,7 +200074,7 @@ x
 x
 b
 n
-201709	ṯ
+201906	ṯ
 n
  
  
@@ -199901,7 +200098,7 @@ t
 k
 r
 r
-201734	ṯ
+201931	ṯ
 q
 l
 m
@@ -199928,7 +200125,7 @@ t
  
 …
  
-201762	x
+201959	x
  
 …
  
@@ -199939,7 +200136,7 @@ t
  
 …
  
-201774	n
+201971	n
 g
  
 …
@@ -199955,7 +200152,7 @@ r
  
 …
  
-201792	x
+201989	x
 x
 x
 x
@@ -199985,7 +200182,7 @@ y
  
  
  
-201823	s
+202020	s
 p
 r
  
@@ -200023,7 +200220,7 @@ b
 r
 i
 š
-201862	y
+202059	y
 n
 ḥ
 m
@@ -200209,7 +200406,7 @@ t
 r
 š
 p
-202049	ḫ
+202246	ḫ
 m
 š
 n
@@ -200249,7 +200446,7 @@ d
 n
 ʿ
 m
-202090	š
+202287	š
 b
 ʿ
  
@@ -200261,7 +200458,7 @@ b
 r
 ṯ
 m
-202103	ṯ
+202300	ṯ
 l
 ṯ
  
@@ -200273,7 +200470,7 @@ b
 ġ
 r
 m
-202116	r
+202313	r
 b
  
 q
@@ -200284,7 +200481,7 @@ t
 a
 ḥ
 d
-202128	ṯ
+202325	ṯ
 m
 n
  
@@ -200322,7 +200519,7 @@ b
 p
 ḫ
 n
-202167	ṯ
+202364	ṯ
 ṯ
 t
 m
@@ -200367,7 +200564,7 @@ u
 g
 r
 t
-202213	ṯ
+202410	ṯ
 ṯ
 t
 m
@@ -200396,7 +200593,7 @@ t
 r
 ṯ
 m
-202243	ṯ
+202440	ṯ
 n
  
  
@@ -200411,7 +200608,7 @@ n
 b
 k
 m
-202259	ṯ
+202456	ṯ
 n
  
  
@@ -200428,7 +200625,7 @@ t
  
 ġ
 l
-202277	x
+202474	x
 x
  
 .
@@ -200442,7 +200639,7 @@ m
 d
 r
 ʿ
-202292	a
+202489	a
 ḥ
 d
  
@@ -200455,7 +200652,7 @@ r
 k
 r
 m
-202306	x
+202503	x
 x
  
 .
@@ -200483,7 +200680,7 @@ l
 ḥ
 ẓ
 m
-202335	x
+202532	x
 x
  
 .
@@ -200517,7 +200714,7 @@ x
 x
 x
 p
-202370	ḫ
+202567	ḫ
 m
 š
  
@@ -200530,7 +200727,7 @@ h
  
 …
  
-202384	ḫ
+202581	ḫ
 m
 š
  
@@ -200542,7 +200739,7 @@ h
 š
 r
 m
-202397	ṯ
+202594	ṯ
 n
  
  
@@ -200589,7 +200786,7 @@ r
 b
 ʿ
 m
-202445	ṯ
+202642	ṯ
 ṯ
 m
  
@@ -200619,7 +200816,7 @@ b
  
 …
  
-202476	x
+202673	x
 x
 x
  
@@ -200686,7 +200883,7 @@ m
  
 z
 t
-202544	w
+202741	w
  
  
 b
@@ -200718,7 +200915,7 @@ b
 k
 b
 d
-202577	s
+202774	s
 p
 r
  
@@ -200741,7 +200938,7 @@ d
 p
 r
 ṯ
-202601	t
+202798	t
 š
 ʿ
  
@@ -200763,7 +200960,7 @@ q
 l
 m
 t
-202624	ṯ
+202821	ṯ
 m
 n
  
@@ -200785,7 +200982,7 @@ q
 ʿ
 r
 t
-202647	ṯ
+202844	ṯ
 m
 n
  
@@ -200838,7 +201035,7 @@ t
 r
 h
 n
-202701	w
+202898	w
  
  
 l
@@ -201101,7 +201298,7 @@ i
 y
 r
 ḏ
-202965	ʿ
+203162	ʿ
 b
 d
 y
@@ -201193,7 +201390,7 @@ b
 m
 l
 k
-203058	k
+203255	k
 d
 m
  
@@ -201207,7 +201404,7 @@ i
 r
 y
  
-203073	ḫ
+203270	ḫ
 m
 š
  
@@ -201232,7 +201429,7 @@ m
 d
 r
 ʿ
-203099	ṯ
+203296	ṯ
 l
 ṯ
  
@@ -201245,7 +201442,7 @@ l
 a
 n
 n
-203113	k
+203310	k
 d
  
  
@@ -201258,7 +201455,7 @@ m
 r
 b
 m
-203127	k
+203324	k
 d
  
 l
@@ -201268,7 +201465,7 @@ i
 t
 n
 m
-203138	k
+203335	k
 d
  
 l
@@ -201282,7 +201479,7 @@ a
 ḫ
 d
 h
-203153	k
+203350	k
 d
  
 l
@@ -201292,7 +201489,7 @@ b
 l
 b
 n
-203164	k
+203361	k
 d
 m
  
@@ -201307,7 +201504,7 @@ a
 l
 ṯ
 y
-203180	k
+203377	k
 d
  
  
@@ -201318,7 +201515,7 @@ r
 y
 n
 m
-203192	k
+203389	k
 d
  
  
@@ -201350,7 +201547,7 @@ m
 š
 m
 n
-203225	ʿ
+203422	ʿ
 š
 r
 m
@@ -201467,7 +201664,7 @@ n
 m
 l
 k
-203343	x
+203540	x
 x
 x
 x
@@ -201477,7 +201674,7 @@ x
  
 …
  
-203354	 
+203551	 
 …
  
 n
@@ -201490,7 +201687,7 @@ n
  
 k
 n
-203368	a
+203565	a
 r
 b
 ʿ
@@ -201515,7 +201712,7 @@ t
  
 …
  
-203394	ṯ
+203591	ṯ
 n
  
  
@@ -201632,7 +201829,7 @@ d
 w
 ṯ
 n
-203512	i
+203709	i
 l
 k
  
@@ -201642,7 +201839,7 @@ y
  
 …
  
-203523	a
+203720	a
 r
 š
 m
@@ -201693,7 +201890,7 @@ l
 a
 ṯ
 t
-203575	p
+203772	p
 t
 m
  
@@ -201870,7 +202067,7 @@ r
 r
 š
 m
-203753	l
+203950	l
 i
 y
  
@@ -202007,7 +202204,7 @@ n
 r
 š
 p
-203892	 
+204089	 
 …
  
 x
@@ -202122,7 +202319,7 @@ m
 k
 b
 d
-204009	ṯ
+204206	ṯ
 n
  
  
@@ -202135,7 +202332,7 @@ x
  
 …
  
-204023	ṯ
+204220	ṯ
 n
  
  
@@ -202143,14 +202340,14 @@ n
  
 …
  
-204032	ṯ
+204229	ṯ
 m
 n
  
  
 …
  
-204040	ḫ
+204237	ḫ
 m
 š
  
@@ -202169,11 +202366,11 @@ d
  
 …
  
-204060	t
+204257	t
  
 …
  
-204065	ṯ
+204262	ṯ
 ṯ
  
  
@@ -202195,7 +202392,7 @@ y
 b
 n
 n
-204088	a
+204285	a
 r
 b
 ʿ
@@ -202437,7 +202634,7 @@ k
 s
 p
 h
-204331	ḫ
+204528	ḫ
 m
 š
  
@@ -202549,7 +202746,7 @@ i
  
 x
 x
-204444	y
+204641	y
 b
 n
 i
@@ -202569,7 +202766,7 @@ n
 w
  
 š
-204465	s
+204662	s
 p
 r
  
@@ -202595,7 +202792,7 @@ b
 w
  
 š
-204492	t
+204689	t
 t
  
  
@@ -202609,7 +202806,7 @@ x
 …
  
 x
-204507	s
+204704	s
 k
 n
  
@@ -202617,7 +202814,7 @@ n
 u
 l
 m
-204516	g
+204713	g
 x
 x
  
@@ -202711,7 +202908,7 @@ w
 s
 n
 m
-204611	 
+204808	 
 …
  
  
@@ -202728,7 +202925,7 @@ b
 s
 n
 m
-204629	 
+204826	 
 …
  
 m
@@ -202736,10 +202933,10 @@ r
 y
 n
 m
-204638	 
+204835	 
 …
  
-204642	 
+204839	 
 …
  
 m
@@ -202747,16 +202944,16 @@ r
 y
 n
 m
-204651	 
+204848	 
 …
  
-204655	 
+204852	 
 …
  
-204659	 
+204856	 
 …
  
-204663	 
+204860	 
 …
  
 k
@@ -202770,14 +202967,14 @@ r
 ġ
 l
 m
-204678	 
+204875	 
 …
  
 ḫ
 s
 n
 m
-204686	 
+204883	 
 …
  
 ʿ
@@ -202791,7 +202988,7 @@ n
 k
 b
 d
-204701	t
+204898	t
 š
 ʿ
  
@@ -202813,7 +203010,7 @@ b
 s
 n
 m
-204724	ʿ
+204921	ʿ
 š
 r
  
@@ -202834,7 +203031,7 @@ b
 s
 n
 m
-204746	t
+204943	t
 š
 ʿ
  
@@ -202847,7 +203044,7 @@ r
 y
 n
 m
-204760	ṯ
+204957	ṯ
 l
 ṯ
  
@@ -202875,7 +203072,7 @@ r
 y
 n
 m
-204789	a
+204986	a
 r
 b
 ʿ
@@ -202886,7 +203083,7 @@ r
 t
 n
 m
-204801	t
+204998	t
 š
 ʿ
  
@@ -202896,7 +203093,7 @@ b
 ṭ
 n
 m
-204812	ṯ
+205009	ṯ
 m
 n
 y
@@ -202935,7 +203132,7 @@ r
 s
 n
 m
-204852	ḫ
+205049	ḫ
 m
 š
 m
@@ -203008,7 +203205,7 @@ b
 m
 l
 k
-204926	s
+205123	s
 k
 n
  
@@ -203289,7 +203486,7 @@ w
 l
 p
 š
-205208	ḫ
+205405	ḫ
 m
 š
  
@@ -203318,7 +203515,7 @@ r
  
 b
 h
-205238	b
+205435	b
 d
  
  
@@ -203375,7 +203572,7 @@ d
 ṣ
 p
 y
-205296	w
+205493	w
  
  
 t
@@ -203391,7 +203588,7 @@ m
 p
 y
 m
-205313	ṯ
+205510	ṯ
 l
 ṯ
  
@@ -203474,7 +203671,7 @@ m
 š
 ḫ
 ṭ
-205397	d
+205594	d
  
  
 m
@@ -203485,7 +203682,7 @@ t
 m
 l
 k
-205409	m
+205606	m
 š
 ḫ
 ṭ
@@ -203531,7 +203728,7 @@ y
 b
 ʿ
 l
-205456	ṯ
+205653	ṯ
 l
 ṯ
 m
@@ -203561,7 +203758,7 @@ r
 t
 r
 t
-205487	m
+205684	m
 l
 b
 š
@@ -203605,7 +203802,7 @@ n
 l
 h
 m
-205532	š
+205729	š
 b
 ʿ
  
@@ -203628,7 +203825,7 @@ u
 ḫ
 r
 y
-205556	ṯ
+205753	ṯ
 l
 ṯ
  
@@ -203962,7 +204159,7 @@ l
 k
 n
 y
-205891	ṯ
+206088	ṯ
 m
 n
 y
@@ -203982,7 +204179,7 @@ n
 n
 ʿ
 m
-205912	b
+206109	b
  
  
 y
@@ -204060,7 +204257,7 @@ t
 ḫ
 r
 ṣ
-205991	š
+206188	š
 b
 ʿ
  
@@ -204083,7 +204280,7 @@ b
 s
 n
 m
-206015	ṯ
+206212	ṯ
 m
 n
  
@@ -204099,7 +204296,7 @@ r
 y
 n
 m
-206032	x
+206229	x
  
 ʿ
 š
@@ -204110,7 +204307,7 @@ m
 k
 r
 m
-206044	ḫ
+206241	ḫ
 m
 š
  
@@ -204120,7 +204317,7 @@ r
 t
 n
 m
-206055	ḫ
+206252	ḫ
 m
 š
  
@@ -204134,7 +204331,7 @@ r
 y
 n
 m
-206070	ʿ
+206267	ʿ
 š
 r
  
@@ -204157,7 +204354,7 @@ b
 s
 n
 m
-206094	t
+206291	t
 š
 ʿ
 m
@@ -204188,7 +204385,7 @@ m
 s
 n
 m
-206126	ʿ
+206323	ʿ
 š
 r
  
@@ -204198,7 +204395,7 @@ b
 ṭ
 n
 m
-206137	ṯ
+206334	ṯ
 ṯ
 m
  
@@ -204222,7 +204419,7 @@ t
 g
 m
 r
-206162	ḫ
+206359	ḫ
 m
 š
  
@@ -204246,7 +204443,7 @@ h
 s
 n
 m
-206187	ʿ
+206384	ʿ
 š
 r
  
@@ -204264,7 +204461,7 @@ r
  
 …
  
-206206	ʿ
+206403	ʿ
 š
 r
  
@@ -204273,7 +204470,7 @@ m
 k
 r
 m
-206216	a
+206413	a
 r
 b
 ʿ
@@ -204289,7 +204486,7 @@ r
 y
 n
 m
-206233	t
+206430	t
 š
 ʿ
  
@@ -204304,7 +204501,7 @@ b
 ṭ
 n
 m
-206249	ḫ
+206446	ḫ
 m
 š
  
@@ -204314,7 +204511,7 @@ r
 t
 n
 m
-206260	t
+206457	t
 š
 ʿ
  
@@ -204330,7 +204527,7 @@ r
 y
 n
 m
-206277	a
+206474	a
 r
 b
 ʿ
@@ -204371,7 +204568,7 @@ r
 ġ
 l
 m
-206319	ḫ
+206516	ḫ
 m
 š
 m
@@ -204392,7 +204589,7 @@ b
 k
 b
 d
-206341	 
+206538	 
 …
  
 x
@@ -204536,7 +204733,7 @@ x
  
 …
  
-206487	 
+206684	 
 …
  
 x
@@ -204596,7 +204793,7 @@ k
 …
  
 x
-206548	 
+206745	 
 …
  
 x
@@ -204697,7 +204894,7 @@ r
 ġ
 n
 r
-206651	x
+206848	x
 r
 x
  
@@ -204757,7 +204954,7 @@ i
  
 …
  
-206713	i
+206910	i
  
 …
  
@@ -204782,7 +204979,7 @@ t
  
 …
  
-206739	y
+206936	y
 r
 x
  
@@ -204811,7 +205008,7 @@ r
 s
 n
 m
-206769	n
+206966	n
 ʿ
 r
  
@@ -204824,7 +205021,7 @@ m
 ḫ
 m
 š
-206783	ṯ
+206980	ṯ
 r
 t
 n
@@ -204834,7 +205031,7 @@ m
 ḫ
 m
 š
-206794	m
+206991	m
 r
 u
 m
@@ -204852,11 +205049,11 @@ b
 s
 n
 m
-206813	m
+207010	m
 k
 r
 m
-206818	m
+207015	m
 r
 y
 n
@@ -204872,7 +205069,7 @@ r
  
 5
 0
-206835	h
+207032	h
 b
 ṭ
 n
@@ -204880,7 +205077,7 @@ m
 ṯ
 m
 n
-206844	m
+207041	m
 ḏ
 r
 ġ
@@ -204901,7 +205098,7 @@ n
 k
 b
 d
-206866	t
+207063	t
 g
 m
 r
@@ -204930,7 +205127,7 @@ n
 k
 b
 d
-206896	m
+207093	m
 r
 k
 b
@@ -204963,7 +205160,7 @@ x
 x
 g
 n
-206930	s
+207127	s
 p
 r
  
@@ -205001,7 +205198,7 @@ a
 ḫ
 d
 y
-206969	k
+207166	k
 k
 r
  
@@ -205024,7 +205221,7 @@ y
 a
 r
 y
-206993	a
+207190	a
 l
 p
 m
@@ -205049,7 +205246,7 @@ t
 m
 ʿ
 y
-207019	 
+207216	 
 …
  
 t
@@ -205319,7 +205516,7 @@ r
 m
 n
 m
-207290	 
+207487	 
 …
  
 x
@@ -205347,7 +205544,7 @@ n
 m
 l
 k
-207319	 
+207516	 
 …
  
 š
@@ -205386,7 +205583,7 @@ n
 q
 r
 t
-207359	 
+207556	 
 …
  
 l
@@ -205446,7 +205643,7 @@ b
 t
 b
 t
-207420	 
+207617	 
 …
  
 y
@@ -205680,7 +205877,7 @@ r
 m
 n
 m
-207655	 
+207852	 
 …
  
 š
@@ -205714,7 +205911,7 @@ k
  
 …
  
-207690	 
+207887	 
 …
  
 m
@@ -205749,7 +205946,7 @@ m
  
 …
  
-207726	 
+207923	 
 …
  
 y
@@ -205871,7 +206068,7 @@ u
  
 …
  
-207849	 
+208046	 
 …
  
 y
@@ -205909,7 +206106,7 @@ m
  
 …
  
-207888	 
+208085	 
 …
  
 y
@@ -205926,7 +206123,7 @@ m
  
 …
  
-207906	 
+208103	 
 …
  
 x
@@ -205990,7 +206187,7 @@ y
 …
  
 m
-207971	 
+208168	 
 …
  
 b
@@ -206082,7 +206279,7 @@ z
 z
 l
 t
-208064	 
+208261	 
 …
  
 k
@@ -206112,7 +206309,7 @@ b
 l
 n
 n
-208095	 
+208292	 
 …
  
 n
@@ -206137,7 +206334,7 @@ l
 n
 ṣ
 d
-208121	 
+208318	 
 …
  
 r
@@ -206246,7 +206443,7 @@ b
  
 l
 h
-208231	ḥ
+208428	ḥ
 r
 š
  
@@ -206311,7 +206508,7 @@ n
  
 …
  
-208297	 
+208494	 
 …
  
 r
@@ -206383,7 +206580,7 @@ n
 x
 x
 n
-208370	ḥ
+208567	ḥ
 r
 š
  
@@ -206403,7 +206600,7 @@ x
 x
 d
 d
-208391	b
+208588	b
 ʿ
 l
  
@@ -206417,7 +206614,7 @@ k
 r
 w
 n
-208406	ḥ
+208603	ḥ
 r
 š
  
@@ -206435,7 +206632,7 @@ m
 ṣ
 r
 n
-208425	m
+208622	m
 ḏ
 r
 ġ
@@ -206455,7 +206652,7 @@ d
 b
 ʿ
 l
-208446	ʿ
+208643	ʿ
 b
 d
 k
@@ -206466,7 +206663,7 @@ r
 ʿ
 b
 d
-208458	t
+208655	t
 d
 ġ
 l
@@ -206475,7 +206672,7 @@ b
 l
 ṣ
 n
-208468	n
+208665	n
 s
 k
  
@@ -206501,7 +206698,7 @@ m
 d
 q
 n
-208495	n
+208692	n
 s
 k
  
@@ -206515,7 +206712,7 @@ d
 a
 d
 t
-208510	b
+208707	b
 ṣ
 m
 n
@@ -206524,7 +206721,7 @@ n
 s
 p
 r
-208520	x
+208717	x
 x
 x
 x
@@ -206549,7 +206746,7 @@ d
 s
 k
 n
-208546	 
+208743	 
  
  
  
@@ -206649,7 +206846,7 @@ b
  
  
  
-208647	 
+208844	 
 …
  
 x
@@ -206693,7 +206890,7 @@ b
  
 ḥ
 l
-208693	 
+208890	 
 …
  
 ḥ
@@ -206701,7 +206898,7 @@ m
 ḫ
 ṣ
 m
-208702	i
+208899	i
 r
 p
 b
@@ -206793,199 +206990,199 @@ y
 š
 ʿ
 r
-t
-208796	ṯ
-l
-ṯ
- 
-l
- 
-.
- 
-m
-d
- 
- 
-a
-b
-ġ
-l
-l
- 
- 
-y
-d
-l
-n
- 
- 
-š
-ʿ
-r
-t
-l
- 
- 
-k
-ṯ
-r
-m
-l
-k
- 
- 
-ḫ
-p
-n
-l
- 
- 
-ʿ
-b
-d
-i
-l
-m
- 
- 
-ḫ
-p
-n
-208854	t
-m
-r
-t
-n
- 
- 
-š
-ʿ
-r
-t
-l
-m
-d
- 
- 
-n
- 
-.
- 
-r
-n
- 
-x
-a
- 
- 
-ḫ
-p
-n
- 
-ṣ
-d
-q
-n
- 
- 
-š
-ʿ
-r
-t
-208896	l
-m
-d
- 
- 
-y
-r
-ṯ
- 
- 
-ḫ
-p
-n
-l
- 
- 
-y
-n
-ḥ
-m
- 
- 
-ḫ
-p
-n
-208922	ṯ
-l
-ṯ
-x
- 
- 
-l
-m
-d
- 
- 
-b
-ʿ
-l
-n
-l
- 
-.
- 
-q
-ḥ
- 
- 
-ḫ
-p
-n
-t
-208950	ṯ
-ṯ
-x
-x
- 
-l
-x
-m
-d
- 
- 
-ʿ
-ṯ
-t
-r
- 
-…
- 
-l
- 
-.
- 
-q
-ḥ
- 
- 
-ḫ
-p
-n
-t
-208981	u
-ṯ
-k
-l
- 
-ṯ
-t
- 
-d
-q
 t
 208993	ṯ
+l
+ṯ
+ 
+l
+ 
+.
+ 
+m
+d
+ 
+ 
+a
+b
+ġ
+l
+l
+ 
+ 
+y
+d
+l
+n
+ 
+ 
+š
+ʿ
+r
+t
+l
+ 
+ 
+k
+ṯ
+r
+m
+l
+k
+ 
+ 
+ḫ
+p
+n
+l
+ 
+ 
+ʿ
+b
+d
+i
+l
+m
+ 
+ 
+ḫ
+p
+n
+209051	t
+m
+r
+t
+n
+ 
+ 
+š
+ʿ
+r
+t
+l
+m
+d
+ 
+ 
+n
+ 
+.
+ 
+r
+n
+ 
+x
+a
+ 
+ 
+ḫ
+p
+n
+ 
+ṣ
+d
+q
+n
+ 
+ 
+š
+ʿ
+r
+t
+209093	l
+m
+d
+ 
+ 
+y
+r
+ṯ
+ 
+ 
+ḫ
+p
+n
+l
+ 
+ 
+y
+n
+ḥ
+m
+ 
+ 
+ḫ
+p
+n
+209119	ṯ
+l
+ṯ
+x
+ 
+ 
+l
+m
+d
+ 
+ 
+b
+ʿ
+l
+n
+l
+ 
+.
+ 
+q
+ḥ
+ 
+ 
+ḫ
+p
+n
+t
+209147	ṯ
+ṯ
+x
+x
+ 
+l
+x
+m
+d
+ 
+ 
+ʿ
+ṯ
+t
+r
+ 
+…
+ 
+l
+ 
+.
+ 
+q
+ḥ
+ 
+ 
+ḫ
+p
+n
+t
+209178	u
+ṯ
+k
+l
+ 
+ṯ
+t
+ 
+d
+q
+t
+209190	ṯ
 x
 x
 x
@@ -207003,7 +207200,7 @@ w
 l
 t
 l
-209012	 
+209209	 
 …
  
 x
@@ -207076,7 +207273,7 @@ t
 b
 b
 r
-209086	x
+209283	x
 ʿ
  
 …
@@ -207274,7 +207471,7 @@ x
 x
 x
 x
-209285	b
+209482	b
  
 y
 r
@@ -207463,7 +207660,7 @@ t
 …
  
 x
-209475	ḫ
+209672	ḫ
 m
 š
 m
@@ -207507,7 +207704,7 @@ s
 g
 r
 m
-209520	w
+209717	w
  
  
 p
@@ -207531,7 +207728,7 @@ d
 a
 d
 r
-209545	x
+209742	x
  
 …
  
@@ -207549,7 +207746,7 @@ m
 š
 k
 b
-209564	ṯ
+209761	ṯ
 l
 ṯ
  
@@ -207571,7 +207768,7 @@ k
  
 b
 t
-209587	p
+209784	p
 t
 ḥ
  
@@ -207592,7 +207789,7 @@ t
 b
 d
 m
-209609	ṯ
+209806	ṯ
 n
  
  
@@ -207611,7 +207808,7 @@ t
  
 t
 u
-209629	ṯ
+209826	ṯ
 n
  
  
@@ -207628,7 +207825,7 @@ m
 m
 ṭ
 r
-209647	ṯ
+209844	ṯ
 ṯ
  
  
@@ -207666,7 +207863,7 @@ r
 ṯ
 ġ
 r
-209686	ṯ
+209883	ṯ
 m
 n
  
@@ -207675,7 +207872,7 @@ n
 l
 n
 m
-209696	ṯ
+209893	ṯ
 t
  
  
@@ -207689,7 +207886,7 @@ l
 m
 t
 m
-209711	 
+209908	 
 …
  
 x
@@ -207715,7 +207912,7 @@ x
 …
  
 s
-209738	 
+209935	 
 …
  
 x
@@ -207736,7 +207933,7 @@ k
 t
 x
 d
-209760	 
+209957	 
 …
  
 x
@@ -207750,7 +207947,7 @@ x
 x
 x
 x
-209775	 
+209972	 
 …
  
 k
@@ -207758,7 +207955,7 @@ t
  
 …
  
-209784	t
+209981	t
 x
 x
 x
@@ -207767,18 +207964,18 @@ x
 b
 x
 x
-209794	ʿ
+209991	ʿ
 x
  
 …
  
 t
-209801	x
+209998	x
 x
  
 …
  
-209807	a
+210004	a
 r
 p
  
@@ -207846,7 +208043,7 @@ d
 x
 x
 x
-209877	 
+210074	 
 …
  
 x
@@ -207886,200 +208083,9 @@ x
 x
 x
 y
-209918	 
+210115	 
 …
  
-209922	 
-…
- 
-k
-s
-p
- 
- 
-ʿ
-l
- 
-…
- 
-n
- 
- 
-b
-n
- 
- 
-k
-l
-x
-p
-t
- 
-…
- 
-ḫ
-209952	 
-…
- 
-x
- 
- 
-k
-s
-p
- 
- 
-ʿ
-l
- 
-…
- 
-ʿ
-b
-d
-n
- 
-…
- 
-x
-209977	 
-…
- 
-k
-s
-p
- 
- 
-ʿ
-l
- 
-…
- 
-x
-b
-t
- 
-…
- 
-x
-r
-ḫ
-y
- 
-…
- 
- 
-…
- 
- 
-…
- 
-k
-b
-d
- 
-…
- 
- 
- 
-k
-s
-p
- 
- 
-s
-r
-t
- 
- 
-ṯ
-l
-ṯ
-t
- 
-x
-x
-x
-210036	 
-…
- 
-x
- 
- 
-k
-s
-p
- 
-.
- 
-ʿ
-l
- 
-ḥ
-r
-p
- 
-…
- 
-210058	 
-…
- 
-a
-r
-b
-ʿ
-m
- 
- 
-k
-b
-d
- 
-…
- 
-m
-l
-k
-210078	 
-…
- 
-k
-s
-p
- 
- 
-ʿ
-l
- 
-…
- 
-m
-l
-ḥ
-b
- 
-…
- 
-a
-r
-b
-ʿ
-m
- 
- 
-k
-b
-d
- 
-…
- 
-d
-m
- 
- 
-ʿ
-m
-y
 210119	 
 …
  
@@ -208093,6 +208099,197 @@ l
  
 …
  
+n
+ 
+ 
+b
+n
+ 
+ 
+k
+l
+x
+p
+t
+ 
+…
+ 
+ḫ
+210149	 
+…
+ 
+x
+ 
+ 
+k
+s
+p
+ 
+ 
+ʿ
+l
+ 
+…
+ 
+ʿ
+b
+d
+n
+ 
+…
+ 
+x
+210174	 
+…
+ 
+k
+s
+p
+ 
+ 
+ʿ
+l
+ 
+…
+ 
+x
+b
+t
+ 
+…
+ 
+x
+r
+ḫ
+y
+ 
+…
+ 
+ 
+…
+ 
+ 
+…
+ 
+k
+b
+d
+ 
+…
+ 
+ 
+ 
+k
+s
+p
+ 
+ 
+s
+r
+t
+ 
+ 
+ṯ
+l
+ṯ
+t
+ 
+x
+x
+x
+210233	 
+…
+ 
+x
+ 
+ 
+k
+s
+p
+ 
+.
+ 
+ʿ
+l
+ 
+ḥ
+r
+p
+ 
+…
+ 
+210255	 
+…
+ 
+a
+r
+b
+ʿ
+m
+ 
+ 
+k
+b
+d
+ 
+…
+ 
+m
+l
+k
+210275	 
+…
+ 
+k
+s
+p
+ 
+ 
+ʿ
+l
+ 
+…
+ 
+m
+l
+ḥ
+b
+ 
+…
+ 
+a
+r
+b
+ʿ
+m
+ 
+ 
+k
+b
+d
+ 
+…
+ 
+d
+m
+ 
+ 
+ʿ
+m
+y
+210316	 
+…
+ 
+k
+s
+p
+ 
+ 
+ʿ
+l
+ 
+…
+ 
  
 …
  
@@ -208100,7 +208297,7 @@ y
  
 …
  
-210140	 
+210337	 
 …
  
 k
@@ -208128,7 +208325,7 @@ x
  
 …
  
-210170	x
+210367	x
 x
 ṯ
 x
@@ -208198,7 +208395,7 @@ x
 l
 ḫ
 y
-210241	k
+210438	k
 x
 x
 x
@@ -208247,7 +208444,7 @@ x
 x
 g
 b
-210291	 
+210488	 
 …
  
 k
@@ -208283,7 +208480,7 @@ d
  
 …
  
-210328	x
+210525	x
 x
 r
 m
@@ -208338,7 +208535,7 @@ t
 m
 l
 k
-210384	x
+210581	x
  
 …
  
@@ -208410,7 +208607,7 @@ x
  
 …
  
-210457	b
+210654	b
 n
  
  
@@ -208429,7 +208626,7 @@ t
 ġ
 l
 m
-210477	b
+210674	b
 n
  
  
@@ -208455,7 +208652,7 @@ x
  
 …
  
-210504	x
+210701	x
 x
  
 …
@@ -208483,7 +208680,7 @@ x
  
 …
  
-210534	x
+210731	x
 x
  
 …
@@ -208557,7 +208754,7 @@ d
  
 …
  
-210609	k
+210806	k
 k
 r
  
@@ -208655,7 +208852,7 @@ d
  
 …
  
-210709	 
+210906	 
 …
  
 ṭ
@@ -208667,7 +208864,7 @@ d
 a
 l
 p
-210722	 
+210919	 
 …
  
  
@@ -208676,7 +208873,7 @@ p
 q
 l
 m
-210732	ṯ
+210929	ṯ
 m
 n
  
@@ -208919,7 +209116,7 @@ t
 ḥ
 ẓ
 m
-210976	a
+211173	a
 n
 š
 r
@@ -208949,7 +209146,7 @@ d
 n
 n
 m
-211007	a
+211204	a
 w
 p
 n
@@ -208979,7 +209176,7 @@ d
 n
 n
 m
-211038	r
+211235	r
 p
 a
 n
@@ -208997,7 +209194,7 @@ d
 n
 n
 m
-211057	ṯ
+211254	ṯ
 b
 ʿ
 m
@@ -209015,7 +209212,7 @@ d
 n
 n
 m
-211076	b
+211273	b
 n
  
  
@@ -209037,7 +209234,7 @@ d
 n
 n
 m
-211099	a
+211296	a
 s
 r
 n
@@ -209055,7 +209252,7 @@ d
 n
 n
 m
-211118	b
+211315	b
 n
  
  
@@ -209076,7 +209273,7 @@ d
 n
 n
 m
-211140	y
+211337	y
 l
 y
  
@@ -209093,7 +209290,7 @@ d
 n
 n
 m
-211158	a
+211355	a
 r
 t
 ṯ
@@ -209249,7 +209446,7 @@ x
 x
 x
 y
-211315	 
+211512	 
 …
  
 ḥ
@@ -209368,7 +209565,7 @@ n
 ṣ
 r
 p
-211435	s
+211632	s
 p
 r
  
@@ -209393,7 +209590,7 @@ n
 n
 ʿ
 r
-211461	ḥ
+211658	ḥ
 r
 š
  
@@ -209441,7 +209638,7 @@ x
 x
  
 x
-211511	a
+211708	a
 ḥ
 d
 m
@@ -209451,7 +209648,7 @@ l
  
 …
  
-211522	ṣ
+211719	ṣ
 m
 d
 m
@@ -209461,7 +209658,7 @@ l
  
 …
  
-211533	ṣ
+211730	ṣ
 m
 d
 m
@@ -209471,7 +209668,7 @@ l
  
 …
  
-211544	ṣ
+211741	ṣ
 m
 d
 m
@@ -209481,7 +209678,7 @@ l
  
 …
  
-211555	a
+211752	a
 ḥ
 d
 m
@@ -209490,7 +209687,7 @@ m
  
 …
  
-211565	a
+211762	a
 ḥ
 d
 m
@@ -209502,7 +209699,7 @@ l
  
 …
  
-211578	a
+211775	a
 ḥ
 d
 m
@@ -209525,7 +209722,7 @@ l
  
 …
  
-211602	 
+211799	 
 …
  
 u
@@ -209753,7 +209950,7 @@ d
  
 …
  
-211831	 
+212028	 
 …
  
 x
@@ -209785,14 +209982,14 @@ n
 a
 ḥ
 d
-211864	 
+212061	 
 …
  
 x
  
 …
  
-211872	a
+212069	a
 l
 p
  
@@ -209804,7 +210001,7 @@ d
  
 …
  
-211885	m
+212082	m
 i
 t
  
@@ -209824,7 +210021,7 @@ d
 ḥ
 ṭ
 m
-211906	a
+212103	a
 p
 l
  
@@ -209850,7 +210047,7 @@ r
 b
 ʿ
 m
-211933	l
+212130	l
  
 a
 p
@@ -209943,7 +210140,7 @@ s
 k
 n
 m
-212027	ʿ
+212224	ʿ
 š
 r
  
@@ -209999,7 +210196,7 @@ t
 ṭ
 b
 q
-212084	m
+212281	m
 i
 t
  
@@ -210063,7 +210260,7 @@ m
 r
 b
 y
-212149	ṯ
+212346	ṯ
 ṯ
 m
  
@@ -210111,7 +210308,7 @@ b
 u
 l
 m
-212198	m
+212395	m
 i
 t
  
@@ -210164,7 +210361,7 @@ t
 d
 ṯ
 t
-212252	t
+212449	t
 š
 ʿ
 m
@@ -210244,7 +210441,7 @@ t
 s
 ġ
 y
-212333	a
+212530	a
 r
 b
 ʿ
@@ -210310,7 +210507,7 @@ t
 g
 w
 l
-212400	ṯ
+212597	ṯ
 l
 ṯ
 m
@@ -210351,7 +210548,7 @@ i
 p
 ṯ
 l
-212442	ṯ
+212639	ṯ
 m
 n
 y
@@ -210378,7 +210575,7 @@ t
 x
 x
 x
-212470	t
+212667	t
 š
 ʿ
 m
@@ -210408,7 +210605,7 @@ t
 ṯ
 p
 n
-212501	a
+212698	a
 r
 b
 ʿ
@@ -210472,7 +210669,7 @@ g
 n
 ʿ
 y
-212566	m
+212763	m
 i
 t
 m
@@ -210668,7 +210865,7 @@ g
 z
 z
 m
-212763	b
+212960	b
 n
  
  
@@ -210691,7 +210888,7 @@ n
 ʿ
 l
 n
-212787	b
+212984	b
 d
 l
  
@@ -210715,7 +210912,7 @@ r
 l
 h
 t
-212812	a
+213009	a
 r
 t
 s
@@ -210798,14 +210995,14 @@ p
 l
 s
 y
-212896	b
+213093	b
 n
  
  
 q
 r
 r
-212904	b
+213101	b
 n
  
  
@@ -210883,7 +211080,7 @@ p
 l
 s
 y
-212983	b
+213180	b
 n
  
  
@@ -211056,7 +211253,7 @@ m
 k
 r
 m
-213157	ʿ
+213354	ʿ
 z
 n
 y
@@ -211125,7 +211322,7 @@ p
  
 …
  
-213227	s
+213424	s
 p
 r
  
@@ -211395,7 +211592,7 @@ d
  
 d
 n
-213498	 
+213695	 
 …
  
 p
@@ -211420,7 +211617,7 @@ m
 k
 r
 m
-213525	ʿ
+213722	ʿ
 š
 r
  
@@ -211479,7 +211676,7 @@ r
  
 …
  
-213585	i
+213782	i
 r
 š
 t
@@ -211507,7 +211704,7 @@ x
  
 …
  
-213614	y
+213811	y
 n
  
  
@@ -211526,7 +211723,7 @@ b
 k
 s
 p
-213634	ṯ
+213831	ṯ
 m
 n
  
@@ -211677,7 +211874,7 @@ B
 B
 A
 R
-213786	b
+213983	b
  
  
 y
@@ -211779,7 +211976,7 @@ b
  
 …
  
-213889	 
+214086	 
 …
  
 x
@@ -211787,7 +211984,7 @@ r
  
 …
  
-213898	 
+214095	 
 …
  
 x
@@ -211803,7 +212000,7 @@ d
  
 …
  
-213915	 
+214112	 
 …
  
 y
@@ -211865,7 +212062,7 @@ b
  
 …
  
-213979	 
+214176	 
 …
  
 š
@@ -211916,7 +212113,7 @@ r
  
 …
  
-214031	 
+214228	 
 …
  
 k
@@ -211942,7 +212139,7 @@ n
  
 …
  
-214059	 
+214256	 
 …
  
 x
@@ -211973,7 +212170,7 @@ k
 z
 y
 m
-214091	 
+214288	 
 …
  
 x
@@ -211984,7 +212181,7 @@ y
  
 …
  
-214103	 
+214300	 
 …
  
 x
@@ -212055,7 +212252,7 @@ l
  
  
 6
-214175	š
+214372	š
 m
 n
 y
@@ -212234,206 +212431,206 @@ n
  
 …
  
-214355	 
-…
- 
-ṭ
-b
-q
- 
- 
-l
- 
- 
-i
-y
-t
-l
-m
- 
-…
- 
- 
- 
-l
- 
- 
-i
-y
-t
-l
-m
- 
-…
- 
-ʿ
-b
-d
-i
-l
-m
- 
- 
-l
- 
- 
-i
-y
-t
-l
-m
- 
-…
- 
-n
-ḥ
-l
-h
- 
- 
-l
-m
- 
- 
-i
-y
-t
-l
-m
-214422	 
-…
- 
-d
- 
-…
- 
-k
-b
-n
- 
-.
- 
-…
- 
-ḥ
- 
-…
- 
-ʿ
-n
-t
- 
-…
- 
-x
- 
-…
- 
-x
-b
-d
-b
-n
- 
-.
- 
-y
-b
-ʿ
- 
-.
- 
-b
-ʿ
-l
- 
-ḫ
-r
-t
-p
-q
-r
- 
- 
-y
-ḥ
-d
-b
-n
- 
- 
-k
-t
-m
-n
- 
- 
-ṯ
-ġ
-r
- 
- 
-h
-k
-l
-b
-n
- 
- 
-ṯ
-g
-b
-r
- 
- 
-ṯ
-ġ
-r
- 
- 
-h
-k
-l
-b
-n
- 
- 
-y
-d
-l
-n
-b
-n
- 
- 
-k
-t
-m
-n
-b
-n
- 
-…
- 
- 
-…
- 
-ʿ
-ṯ
-t
-r
-y
-214546	 
-…
- 
-y
-n
 214552	 
 …
  
+ṭ
+b
+q
+ 
+ 
+l
+ 
+ 
+i
+y
+t
+l
+m
+ 
+…
+ 
+ 
+ 
+l
+ 
+ 
+i
+y
+t
+l
+m
+ 
+…
+ 
+ʿ
+b
+d
+i
+l
+m
+ 
+ 
+l
+ 
+ 
+i
+y
+t
+l
+m
+ 
+…
+ 
+n
+ḥ
+l
+h
+ 
+ 
+l
+m
+ 
+ 
+i
+y
+t
+l
+m
+214619	 
+…
+ 
+d
+ 
+…
+ 
+k
+b
+n
+ 
+.
+ 
+…
+ 
+ḥ
+ 
+…
+ 
+ʿ
+n
+t
+ 
+…
+ 
+x
+ 
+…
+ 
+x
+b
+d
+b
+n
+ 
+.
+ 
+y
+b
+ʿ
+ 
+.
+ 
+b
+ʿ
+l
+ 
+ḫ
+r
+t
+p
+q
+r
+ 
+ 
+y
+ḥ
+d
+b
+n
+ 
+ 
+k
+t
 m
 n
-214558	 
+ 
+ 
+ṯ
+ġ
+r
+ 
+ 
+h
+k
+l
+b
+n
+ 
+ 
+ṯ
+g
+b
+r
+ 
+ 
+ṯ
+ġ
+r
+ 
+ 
+h
+k
+l
+b
+n
+ 
+ 
+y
+d
+l
+n
+b
+n
+ 
+ 
+k
+t
+m
+n
+b
+n
+ 
+…
+ 
+ 
+…
+ 
+ʿ
+ṯ
+t
+r
+y
+214743	 
+…
+ 
+y
+n
+214749	 
+…
+ 
+m
+n
+214755	 
 …
  
 m
@@ -212445,7 +212642,7 @@ l
  
 …
  
-214571	 
+214768	 
 …
  
 x
@@ -212453,7 +212650,7 @@ t
  
 …
  
-214580	 
+214777	 
 …
  
  
@@ -212489,7 +212686,7 @@ d
 n
 y
 n
-214617	d
+214814	d
 d
 m
  
@@ -212506,7 +212703,7 @@ l
 ś
 r
 n
-214635	ʿ
+214832	ʿ
 š
 r
 t
@@ -212525,7 +212722,7 @@ t
 l
 p
 y
-214655	b
+214852	b
 n
  
  
@@ -212605,7 +212802,7 @@ k
 r
 s
 i
-214736	a
+214933	a
 n
 n
 ṯ
@@ -212884,7 +213081,7 @@ m
 l
 ḥ
 m
-215016	 
+215213	 
 …
  
 n
@@ -212940,7 +213137,7 @@ l
 m
 d
 h
-215074	 
+215271	 
 …
  
  
@@ -212956,7 +213153,7 @@ m
  
 …
  
-215091	y
+215288	y
 ṣ
  
 …
@@ -212997,7 +213194,7 @@ y
  
 …
  
-215134	ʿ
+215331	ʿ
  
 …
  
@@ -213010,7 +213207,7 @@ r
  
 …
  
-215148	 
+215345	 
 …
  
 x
@@ -213063,7 +213260,7 @@ m
 k
 b
 d
-215202	 
+215399	 
 …
  
 n
@@ -213137,7 +213334,7 @@ p
 a
 ḥ
 d
-215277	b
+215474	b
 d
  
 l
@@ -213366,7 +213563,7 @@ m
 r
 y
 m
-215507	a
+215704	a
 r
 b
 ʿ
@@ -213381,7 +213578,7 @@ l
 ḫ
 r
 d
-215523	ḫ
+215720	ḫ
 m
 š
 m
@@ -213410,7 +213607,7 @@ n
 k
 l
 y
-215554	a
+215751	a
 l
 p
  
@@ -213475,7 +213672,7 @@ d
  
 …
  
-215620	 
+215817	 
 …
  
 a
@@ -213495,7 +213692,7 @@ a
 l
 p
 m
-215641	r
+215838	r
 q
 d
  
@@ -213953,7 +214150,7 @@ n
 m
  
 3
-216100	b
+216297	b
 d
 l
 m
@@ -214099,7 +214296,7 @@ n
 p
 š
 n
-216247	 
+216444	 
 …
  
 y
@@ -214108,7 +214305,7 @@ m
 …
  
 g
-216257	 
+216454	 
 …
  
 d
@@ -214126,7 +214323,7 @@ y
  
 …
  
-216277	 
+216474	 
 …
  
  
@@ -214143,7 +214340,7 @@ y
  
 …
  
-216295	q
+216492	q
 r
 h
 t
@@ -214163,7 +214360,7 @@ i
  
 …
  
-216316	a
+216513	a
 r
 t
  
@@ -214195,18 +214392,18 @@ q
  
 …
  
-216349	ḫ
+216546	ḫ
 l
 b
  
 …
  
-216356	ḫ
+216553	ḫ
 r
  
 …
  
-216363	 
+216560	 
 …
  
 r
@@ -214239,7 +214436,7 @@ r
 k
 ṯ
  
-216398	 
+216595	 
 …
  
 z
@@ -214254,7 +214451,7 @@ t
  
 …
  
-216414	 
+216611	 
 …
  
 u
@@ -214267,7 +214464,7 @@ w
  
 …
  
-216428	 
+216625	 
 …
  
 a
@@ -214281,30 +214478,30 @@ d
  
 …
  
-216444	 
+216641	 
 …
  
 d
 y
-216450	 
+216647	 
 …
  
 š
 p
 š
-216457	 
+216654	 
 …
  
 x
-216462	 
+216659	 
 …
  
 x
 t
-216468	 
+216665	 
 …
  
-216472	 
+216669	 
 …
  
  
@@ -214315,7 +214512,7 @@ x
 …
  
 š
-216484	 
+216681	 
 …
  
  
@@ -214341,7 +214538,7 @@ r
 a
 ḥ
 t
-216511	 
+216708	 
 …
  
 k
@@ -214362,16 +214559,16 @@ r
  
 ṯ
 t
-216533	 
+216730	 
 …
  
  
 …
  
-216540	 
+216737	 
 …
  
-216544	 
+216741	 
 …
  
 ʿ
@@ -214396,7 +214593,7 @@ h
  
 …
  
-216570	 
+216767	 
 …
  
 k
@@ -214422,7 +214619,7 @@ n
  
 …
  
-216597	 
+216794	 
 …
  
 ʿ
@@ -214450,7 +214647,7 @@ l
  
 …
  
-216626	 
+216823	 
 …
  
 k
@@ -214473,7 +214670,7 @@ d
  
 …
  
-216650	 
+216847	 
 …
  
 š
@@ -214484,7 +214681,7 @@ m
  
 …
  
-216662	 
+216859	 
 …
  
 x
@@ -214492,7 +214689,7 @@ x
  
 …
  
-216671	a
+216868	a
 l
 p
  
@@ -214509,12 +214706,12 @@ b
  
 …
  
-216689	ʿ
+216886	ʿ
 š
  
 …
  
-216697	 
+216894	 
 …
  
 ḫ
@@ -214549,7 +214746,7 @@ x
  
 …
  
-216733	x
+216930	x
 x
 x
 x
@@ -214630,7 +214827,7 @@ n
 š
 r
 h
-216815	x
+217012	x
 x
 x
 x
@@ -214722,7 +214919,7 @@ l
 r
 p
 š
-216908	x
+217105	x
 x
 x
 x
@@ -214789,7 +214986,7 @@ n
  
 š
 m
-216976	b
+217173	b
  
  
 g
@@ -214887,7 +215084,7 @@ u
 l
 m
  
-217075	b
+217272	b
  
  
 ṭ
@@ -214962,7 +215159,7 @@ l
 b
 n
 h
-217151	b
+217348	b
  
  
 g
@@ -215039,7 +215236,7 @@ b
 n
 š
 m
-217229	b
+217426	b
  
  
 g
@@ -215112,7 +215309,7 @@ b
 n
 š
 m
-217303	b
+217500	b
  
  
 g
@@ -215168,7 +215365,7 @@ b
 n
 š
 m
-217360	b
+217557	b
  
  
 g
@@ -215232,7 +215429,7 @@ b
 n
 š
 m
-217425	b
+217622	b
  
  
 g
@@ -215301,7 +215498,7 @@ b
 n
 š
 m
-217495	b
+217692	b
  
  
 g
@@ -215369,7 +215566,7 @@ b
 n
 š
 m
-217564	b
+217761	b
  
  
 n
@@ -215438,7 +215635,7 @@ b
 n
 š
 m
-217634	b
+217831	b
  
  
 y
@@ -215551,7 +215748,7 @@ r
  
 …
  
-217748	i
+217945	i
 w
 r
 ḏ
@@ -215644,7 +215841,7 @@ d
 ḥ
 p
 r
-217842	a
+218039	a
 x
  
 …
@@ -215870,7 +216067,7 @@ m
  
 d
 d
-218069	 
+218266	 
 …
  
  
@@ -215906,7 +216103,7 @@ m
  
 d
 d
-218106	 
+218303	 
 …
  
 .
@@ -216703,7 +216900,7 @@ b
  
 …
  
-218904	s
+219101	s
 p
 r
  
@@ -216753,7 +216950,7 @@ k
 n
 m
 m
-218955	b
+219152	b
 n
  
  
@@ -216771,7 +216968,7 @@ x
 t
 t
 n
-218974	m
+219171	m
 d
  
  
@@ -216798,7 +216995,7 @@ y
  
 …
  
-219003	m
+219200	m
 d
  
  
@@ -216833,7 +217030,7 @@ g
 r
 b
 n
-219039	b
+219236	b
 n
  
 .
@@ -216850,7 +217047,7 @@ n
 ṯ
 i
 y
-219057	b
+219254	b
  
 y
 r
@@ -216878,7 +217075,7 @@ t
  
 …
  
-219086	k
+219283	k
 d
  
  
@@ -216905,7 +217102,7 @@ x
  
 …
  
-219114	a
+219311	a
 r
 b
 ʿ
@@ -216936,7 +217133,7 @@ x
 q
 y
 m
-219146	s
+219343	s
 p
 r
  
@@ -217280,7 +217477,7 @@ m
  
 …
  
-219491	ṯ
+219688	ṯ
 n
  
  
@@ -217357,7 +217554,7 @@ n
 b
 d
 n
-219570	 
+219767	 
 …
  
 ʿ
@@ -217388,7 +217585,7 @@ x
 q
 y
 m
-219602	 
+219799	 
 …
  
 b
@@ -217399,7 +217596,7 @@ x
  
 …
  
-219614	 
+219811	 
 …
  
  
@@ -217444,7 +217641,7 @@ p
  
 ʿ
 t
-219660	 
+219857	 
 …
  
 ṯ
@@ -217470,7 +217667,7 @@ t
  
 …
  
-219687	 
+219884	 
 …
  
 x
@@ -217482,7 +217679,7 @@ t
  
 …
  
-219700	 
+219897	 
 …
  
 š
@@ -217500,7 +217697,7 @@ x
  
 …
  
-219720	x
+219917	x
  
 …
  
@@ -217525,7 +217722,7 @@ m
  
 …
  
-219747	 
+219944	 
 …
  
 d
@@ -217571,7 +217768,7 @@ n
  
 …
  
-219795	b
+219992	b
 t
  
  
@@ -217579,7 +217776,7 @@ b
  
 …
  
-219804	g
+220001	g
 b
 ʿ
 l
@@ -217595,7 +217792,7 @@ y
  
 …
  
-219821	u
+220018	u
 l
 m
  
@@ -217613,7 +217810,7 @@ u
  
 …
  
-219841	b
+220038	b
 n
  
 .
@@ -217668,7 +217865,7 @@ x
  
 …
  
-219898	l
+220095	l
  
 …
  
@@ -217679,7 +217876,7 @@ b
  
 …
  
-219911	a
+220108	a
 r
 b
 ʿ
@@ -217687,7 +217884,7 @@ m
  
 …
  
-219920	a
+220117	a
 r
 b
 ʿ
@@ -217705,7 +217902,7 @@ t
  
 …
  
-219939	a
+220136	a
 r
 b
 ʿ
@@ -217724,7 +217921,7 @@ t
  
 …
  
-219960	 
+220157	 
 …
  
 ṯ
@@ -217737,7 +217934,7 @@ w
  
 x
 n
-219974	 
+220171	 
 …
  
 x
@@ -217753,7 +217950,7 @@ n
  
 …
  
-219991	 
+220188	 
 …
  
 ṯ
@@ -217817,7 +218014,7 @@ x
  
 …
  
-220057	 
+220254	 
 …
  
  
@@ -217974,7 +218171,7 @@ n
 …
  
  
-220215	s
+220412	s
 p
 r
  
@@ -218130,7 +218327,7 @@ d
 m
 a
 t
-220372	u
+220569	u
 š
 k
 n
@@ -218196,7 +218393,7 @@ a
 l
 p
 m
-220439	l
+220636	l
 b
 n
 y
@@ -218242,7 +218439,7 @@ m
 m
 a
 t
-220486	b
+220683	b
 n
  
  
@@ -218269,7 +218466,7 @@ n
 m
 a
 t
-220514	 
+220711	 
 …
  
 l
@@ -218294,7 +218491,7 @@ x
  
 …
  
-220540	 
+220737	 
 …
  
 l
@@ -218315,7 +218512,7 @@ l
  
 …
  
-220562	 
+220759	 
 …
  
 k
@@ -218334,7 +218531,7 @@ m
  
 …
  
-220582	 
+220779	 
 …
  
  
@@ -218354,7 +218551,7 @@ p
  
 …
  
-220603	 
+220800	 
 …
  
 k
@@ -218375,7 +218572,7 @@ y
  
 …
  
-220625	 
+220822	 
 …
  
 d
@@ -218411,7 +218608,7 @@ u
  
 …
  
-220662	 
+220859	 
 …
  
 k
@@ -218429,7 +218626,7 @@ q
  
 …
  
-220681	 
+220878	 
 …
  
 x
@@ -218449,14 +218646,14 @@ n
  
 …
  
-220702	 
+220899	 
 …
  
 x
  
 …
  
-220710	s
+220907	s
 p
 r
  
@@ -218465,7 +218662,7 @@ m
 k
 r
 m
-220720	b
+220917	b
 n
  
  
@@ -218491,7 +218688,7 @@ n
 l
 t
 ḥ
-220747	b
+220944	b
 n
  
  
@@ -218518,7 +218715,7 @@ n
 l
 t
 ḥ
-220775	s
+220972	s
 r
 n
  
@@ -218526,7 +218723,7 @@ n
 l
 t
 ḥ
-220784	y
+220981	y
 k
 n
  
@@ -218534,7 +218731,7 @@ n
 l
 t
 ḥ
-220793	ḥ
+220990	ḥ
 g
 b
 n
@@ -218564,7 +218761,7 @@ k
 y
 t
 n
-220824	k
+221021	k
 d
 n
 r
@@ -218601,7 +218798,7 @@ r
 k
 y
 ṯ
-220862	m
+221059	m
 š
 q
  
@@ -218631,7 +218828,7 @@ k
 s
 p
  
-220893	ṯ
+221090	ṯ
 m
 n
 y
@@ -218639,7 +218836,7 @@ m
 ḫ
 r
 ṣ
-220902	b
+221099	b
  
  
 y
@@ -218703,7 +218900,7 @@ t
 ḫ
 r
 ṣ
-220967	x
+221164	x
 x
 x
  
@@ -218768,7 +218965,7 @@ b
 r
 t
  
-221033	a
+221230	a
 r
 b
 ʿ
@@ -218869,7 +219066,7 @@ m
  
 …
  
-221135	s
+221332	s
 p
 r
  
@@ -218911,7 +219108,7 @@ t
  
 …
  
-221178	ḫ
+221375	ḫ
 m
 š
  
@@ -218928,7 +219125,7 @@ l
 t
 y
 t
-221196	ṯ
+221393	ṯ
 l
 ṯ
 m
@@ -218967,7 +219164,7 @@ d
 p
 d
 r
-221236	m
+221433	m
 y
 ṣ
 m
@@ -219028,7 +219225,7 @@ l
 m
 d
 h
-221298	k
+221495	k
 r
 w
 n
@@ -219073,7 +219270,7 @@ r
 b
 n
 n
-221344	d
+221541	d
 d
 m
  
@@ -219130,7 +219327,7 @@ r
 ḥ
 ṭ
 b
-221402	d
+221599	d
 d
  
  
@@ -219162,7 +219359,7 @@ g
 z
 z
 m
-221435	k
+221632	k
 d
  
 y
@@ -219338,7 +219535,7 @@ m
 k
 n
  
-221612	 
+221809	 
 …
  
 b
@@ -219365,7 +219562,7 @@ k
 b
 d
  
-221640	m
+221837	m
 i
 t
  
@@ -219541,7 +219738,7 @@ x
 x
 y
 t
-221817	 
+222014	 
 …
  
 x
@@ -219573,7 +219770,7 @@ y
 a
 l
 p
-221850	t
+222047	t
 g
 m
 r
@@ -219594,7 +219791,7 @@ t
  
 …
  
-221872	t
+222069	t
 g
 m
 r
@@ -219629,13 +219826,13 @@ x
  
 …
  
-221908	 
+222105	 
 …
  
  
 …
  
-221915	 
+222112	 
 …
  
 b
@@ -219663,7 +219860,7 @@ t
 k
 b
 d
-221944	 
+222141	 
 …
  
 g
@@ -219683,7 +219880,7 @@ t
  
 …
  
-221965	 
+222162	 
 …
  
 x
@@ -219743,7 +219940,7 @@ r
 ḥ
 l
 b
-222026	ḫ
+222223	ḫ
 m
 š
  
@@ -219784,7 +219981,7 @@ l
 š
 m
 n
-222068	a
+222265	a
 l
 p
  
@@ -219808,7 +220005,7 @@ l
 ḥ
 l
 b
-222093	š
+222290	š
 b
 ʿ
  
@@ -219854,7 +220051,7 @@ t
  
 …
  
-222140	s
+222337	s
 n
 r
  
@@ -219865,7 +220062,7 @@ m
  
 …
  
-222152	x
+222349	x
 x
 x
 x
@@ -219885,7 +220082,7 @@ d
 m
 š
 m
-222173	x
+222370	x
 x
 x
 x
@@ -219905,7 +220102,7 @@ d
 m
 š
 m
-222194	ʿ
+222391	ʿ
 y
 n
  
@@ -219923,7 +220120,7 @@ d
 m
 š
 m
-222213	x
+222410	x
 x
 x
  
@@ -219941,7 +220138,7 @@ d
 m
 š
 m
-222232	x
+222429	x
 x
 x
  
@@ -219959,7 +220156,7 @@ d
 m
 š
 m
-222251	ʿ
+222448	ʿ
 d
 y
  
@@ -219977,7 +220174,7 @@ d
 m
 š
 m
-222270	b
+222467	b
 n
  
  
@@ -219991,7 +220188,7 @@ x
  
 …
  
-222285	b
+222482	b
 x
 x
 x
@@ -220009,7 +220206,7 @@ t
 m
 m
 x
-222304	ṯ
+222501	ṯ
 n
  
  
@@ -220115,7 +220312,7 @@ t
 m
 l
 k
-222411	 
+222608	 
 …
  
 x
@@ -220239,7 +220436,7 @@ n
  
 …
  
-222537	 
+222734	 
 …
  
 ṯ
@@ -220353,7 +220550,7 @@ x
  
 …
  
-222652	ḫ
+222849	ḫ
 m
 š
 t
@@ -220452,7 +220649,7 @@ l
 ḏ
 r
 m
-222752	t
+222949	t
 g
 m
 r
@@ -220467,7 +220664,7 @@ t
 š
 ʿ
 m
-222769	b
+222966	b
 n
 š
  
@@ -220532,7 +220729,7 @@ a
 r
 ṯ
 p
-222835	i
+223032	i
 l
 y
 n
@@ -220577,7 +220774,7 @@ a
 r
 k
 d
-222881	b
+223078	b
 l
 š
 š
@@ -220645,7 +220842,7 @@ n
 r
 ṣ
 n
-222950	ġ
+223147	ġ
 r
 t
 ḫ
@@ -220658,7 +220855,7 @@ p
 i
 l
 n
-222964	b
+223161	b
 r
 q
 n
@@ -220666,7 +220863,7 @@ y
 ẓ
 r
 ḫ
-222973	b
+223170	b
 n
  
  
@@ -220677,7 +220874,7 @@ m
 r
 n
 n
-222985	k
+223182	k
 l
 h
 m
@@ -220816,7 +221013,7 @@ m
 ṯ
 l
 ṯ
-223125	m
+223322	m
 i
 t
  
@@ -220850,7 +221047,7 @@ r
 ṯ
 l
 ṯ
-223160	k
+223357	k
 s
 p
  
@@ -220923,7 +221120,7 @@ y
 š
 m
 ʿ
-223234	m
+223431	m
 i
 t
  
@@ -220954,7 +221151,7 @@ n
 m
 y
 n
-223266	m
+223463	m
 i
 t
  
@@ -220986,7 +221183,7 @@ s
 i
 l
 m
-223300	x
+223497	x
  
 …
  
@@ -221384,7 +221581,7 @@ w
 r
 k
 l
-223699	ṯ
+223896	ṯ
 l
 ṯ
  
@@ -221405,7 +221602,7 @@ l
 k
 y
 y
-223721	k
+223918	k
 m
 s
 k
@@ -221419,7 +221616,7 @@ i
 ḫ
 m
 n
-223736	š
+223933	š
 i
 r
 m
@@ -221432,7 +221629,7 @@ d
 k
 h
 n
-223750	ṯ
+223947	ṯ
 l
 ṯ
  
@@ -221460,7 +221657,7 @@ d
 ḫ
 l
 i
-223779	š
+223976	š
 i
 r
 m
@@ -221499,7 +221696,7 @@ k
 r
 w
 n
-223819	š
+224016	š
 i
 r
  
@@ -221523,7 +221720,7 @@ a
 b
 m
 n
-223844	š
+224041	š
 i
 r
  
@@ -221542,7 +221739,7 @@ y
 r
 m
 n
-223864	š
+224061	š
 i
 r
  
@@ -221571,7 +221768,7 @@ y
 n
 ḥ
 m
-223894	t
+224091	t
 g
 m
 r
@@ -221595,7 +221792,7 @@ w
 t
 r
 x
-223919	ṯ
+224116	ṯ
 l
 ṯ
 m
@@ -221614,7 +221811,7 @@ i
 z
 m
 l
-223939	ḫ
+224136	ḫ
 m
 š
  
@@ -221636,7 +221833,7 @@ d
 a
 k
 l
-223962	ṯ
+224159	ṯ
 ṯ
  
 l
@@ -221668,7 +221865,7 @@ r
 i
 l
 m
-223995	k
+224192	k
 d
 m
  
@@ -221676,7 +221873,7 @@ m
 d
 ġ
 m
-224004	ṯ
+224201	ṯ
 ṯ
  
  
@@ -221688,7 +221885,7 @@ m
 z
 t
 m
-224017	 
+224214	 
 …
  
 ṯ
@@ -221772,7 +221969,7 @@ m
  
 y
 n
-224102	š
+224299	š
 b
 n
  
@@ -221824,7 +222021,7 @@ m
  
 y
 n
-224155	a
+224352	a
 ġ
 l
 t
@@ -221841,7 +222038,7 @@ k
 s
 d
 m
-224173	ṣ
+224370	ṣ
 d
 q
 n
@@ -221854,7 +222051,7 @@ r
 r
 i
 n
-224187	ʿ
+224384	ʿ
 d
 r
 š
@@ -221908,7 +222105,7 @@ t
  
 …
  
-224242	s
+224439	s
 p
 r
  
@@ -221917,7 +222114,7 @@ l
 b
 l
 m
-224252	s
+224449	s
 k
 n
  
@@ -221962,7 +222159,7 @@ t
 b
 t
 š
-224298	w
+224495	w
  
  
 ʿ
@@ -221996,7 +222193,7 @@ l
 k
 t
 t
-224333	x
+224530	x
 l
 ṯ
  
@@ -222051,7 +222248,7 @@ l
  
 …
  
-224389	a
+224586	a
 r
 b
 ʿ
@@ -222101,7 +222298,7 @@ m
 q
 r
 t
-224440	ʿ
+224637	ʿ
 š
 t
  
@@ -222129,7 +222326,7 @@ a
 l
 m
 n
-224469	a
+224666	a
 r
 b
 ʿ
@@ -222148,7 +222345,7 @@ l
 q
 r
 t
-224489	b
+224686	b
  
  
 š
@@ -222174,7 +222371,7 @@ t
 š
 r
 t
-224516	b
+224713	b
  
  
 š
@@ -222198,7 +222395,7 @@ t
 š
 r
 t
-224541	b
+224738	b
  
  
 š
@@ -222217,7 +222414,7 @@ n
 m
 š
 t
-224561	b
+224758	b
  
  
 š
@@ -222244,7 +222441,7 @@ t
 š
 r
 t
-224589	a
+224786	a
 r
 b
 ʿ
@@ -222262,7 +222459,7 @@ x
 x
 y
 n
-224608	t
+224805	t
 g
 m
 r
@@ -222294,7 +222491,7 @@ t
 k
 b
 d
-224641	 
+224838	 
 …
  
 x
@@ -222340,7 +222537,7 @@ t
 ḫ
 m
 š
-224689	k
+224886	k
 r
 m
  
@@ -222349,7 +222546,7 @@ n
 n
 ḏ
 r
-224700	 
+224897	 
 …
  
 x
@@ -222361,7 +222558,7 @@ l
 š
 l
 m
-224714	 
+224911	 
 …
  
 x
@@ -222373,7 +222570,7 @@ d
  
 …
  
-224727	 
+224924	 
 …
  
 t
@@ -222394,7 +222591,7 @@ x
  
 …
  
-224749	ġ
+224946	ġ
 ḏ
 m
 u
@@ -222446,7 +222643,7 @@ n
 ṣ
 i
 n
-224802	t
+224999	t
 d
 l
 n
@@ -222476,7 +222673,7 @@ n
 b
 n
 h
-224833	ṯ
+225030	ṯ
 m
 g
 d
@@ -222517,7 +222714,7 @@ p
 a
 ḥ
 d
-224875	a
+225072	a
 ġ
 l
 t
@@ -222560,7 +222757,7 @@ x
  
 …
  
-224919	p
+225116	p
 l
 n
  
@@ -222591,7 +222788,7 @@ h
  
 …
  
-224951	p
+225148	p
 r
 d
  
@@ -222610,7 +222807,7 @@ a
 ṯ
 t
 h
-224971	s
+225168	s
 w
 n
  
@@ -222659,7 +222856,7 @@ m
 ṣ
 i
 n
-225021	a
+225218	a
 n
 n
 ḏ
@@ -222706,7 +222903,7 @@ r
 ṣ
 i
 n
-225069	 
+225266	 
 …
  
  
@@ -222731,7 +222928,7 @@ l
 k
 b
 d
-225095	t
+225292	t
 g
 m
 r
@@ -222765,7 +222962,7 @@ t
 k
 b
 d
-225130	t
+225327	t
 g
 m
 r
@@ -222789,7 +222986,7 @@ b
 m
 a
 t
-225155	t
+225352	t
 g
 m
 r
@@ -222902,7 +223099,7 @@ t
 r
 m
 n
-225269	a
+225466	a
 ḥ
 d
  
@@ -222932,7 +223129,7 @@ q
 p
 a
 t
-225300	a
+225497	a
 ḥ
 d
  
@@ -222968,7 +223165,7 @@ g
 b
 r
 y
-225337	x
+225534	x
 x
 x
 x
@@ -222993,7 +223190,7 @@ y
 ʿ
 n
 y
-225363	 
+225560	 
 …
  
 x
@@ -223013,7 +223210,7 @@ d
 r
 ṯ
  
-225384	 
+225581	 
 …
  
 x
@@ -223042,7 +223239,7 @@ u
 š
 k
 n
-225414	 
+225611	 
 …
  
  
@@ -223177,7 +223374,7 @@ b
  
 …
  
-225551	 
+225748	 
 …
  
 i
@@ -223218,7 +223415,7 @@ x
  
 …
  
-225594	 
+225791	 
 …
  
 x
@@ -223235,7 +223432,7 @@ n
 s
 k
 t
-225612	x
+225809	x
 x
 x
  
@@ -223263,7 +223460,7 @@ t
 k
 b
 d
-225641	m
+225838	m
 l
 k
 y
@@ -223303,7 +223500,7 @@ n
 s
 k
 t
-225682	Š
+225879	Š
 U
 .
 N
@@ -223357,7 +223554,7 @@ k
 n
 y
 m
-225737	b
+225934	b
 r
 q
  
@@ -223402,7 +223599,7 @@ x
  
 …
  
-225783	 
+225980	 
 …
  
 ḫ
@@ -223414,7 +223611,7 @@ b
 n
 š
 m
-225797	 
+225994	 
 …
  
 x
@@ -223426,7 +223623,7 @@ l
  
 …
  
-225811	 
+226008	 
 …
  
 ṣ
@@ -223558,7 +223755,7 @@ b
  
 …
  
-225945	m
+226142	m
 r
 i
 l
@@ -223630,7 +223827,7 @@ x
  
 …
  
-226018	 
+226215	 
 …
  
  
@@ -223647,7 +223844,7 @@ m
 …
  
 r
-226037	 
+226234	 
 …
  
  
@@ -223685,7 +223882,7 @@ r
 …
  
 r
-226078	ṯ
+226275	ṯ
 ṯ
 m
  
@@ -223700,7 +223897,7 @@ t
  
 …
  
-226094	ḫ
+226291	ḫ
 m
 š
  
@@ -223714,14 +223911,14 @@ t
  
 …
  
-226109	a
+226306	a
 r
 b
 ʿ
  
 …
  
-226118	 
+226315	 
 …
  
 ṣ
@@ -223794,7 +223991,7 @@ d
  
 …
  
-226192	 
+226389	 
 …
  
 a
@@ -223814,7 +224011,7 @@ d
  
 …
  
-226213	 
+226410	 
 …
  
 x
@@ -223823,7 +224020,7 @@ l
  
 …
  
-226223	ṯ
+226420	ṯ
 n
  
  
@@ -223862,10 +224059,10 @@ m
 ʿ
 r
 b
-226263	a
+226460	a
 t
 n
-226267	ḫ
+226464	ḫ
 y
 r
 n
@@ -223885,7 +224082,7 @@ g
 d
 ṯ
 b
-226288	a
+226485	a
 ġ
 l
 t
@@ -223898,7 +224095,7 @@ b
 l
 d
 n
-226302	x
+226499	x
 ḥ
 l
 n
@@ -223912,7 +224109,7 @@ w
 r
 y
 n
-226317	ḫ
+226514	ḫ
 b
 s
 n
@@ -223948,7 +224145,7 @@ l
  
 ṯ
 n
-226354	k
+226551	k
 d
 l
 n
@@ -223973,7 +224170,7 @@ k
 n
 ʿ
 m
-226380	x
+226577	x
 k
  
 …
@@ -224093,7 +224290,7 @@ l
  
 …
  
-226501	 
+226698	 
 …
  
  
@@ -224483,7 +224680,7 @@ n
 ḥ
 l
 h
-226892	 
+227089	 
 …
  
 x
@@ -224504,7 +224701,7 @@ l
  
 …
  
-226914	 
+227111	 
 …
  
 ġ
@@ -224560,7 +224757,7 @@ r
  
 …
  
-226971	 
+227168	 
 …
  
 x
@@ -224597,7 +224794,7 @@ m
  
 …
  
-227009	 
+227206	 
 …
  
 t
@@ -224631,7 +224828,7 @@ r
  
 …
  
-227044	 
+227241	 
 …
  
 š
@@ -224647,7 +224844,7 @@ x
  
 …
  
-227061	k
+227258	k
 d
  
  
@@ -225060,7 +225257,7 @@ m
  
 …
  
-227475	t
+227672	t
 g
 r
 m
@@ -225163,7 +225360,7 @@ m
  
 …
  
-227580	w
+227777	w
  
  
 n
@@ -225230,7 +225427,7 @@ x
  
 …
  
-227649	 
+227846	 
 …
  
 y
@@ -225255,7 +225452,7 @@ m
  
 …
  
-227675	 
+227872	 
 …
  
 y
@@ -225286,7 +225483,7 @@ i
  
 …
  
-227707	 
+227904	 
 …
  
  
@@ -225332,7 +225529,7 @@ d
  
 …
  
-227755	p
+227952	p
 r
 ġ
 ṯ
@@ -225361,7 +225558,7 @@ t
  
 …
  
-227785	k
+227982	k
 b
 l
 n
@@ -225376,7 +225573,7 @@ y
  
 …
  
-227801	ʿ
+227998	ʿ
 m
 n
  
@@ -225394,7 +225591,7 @@ x
  
 …
  
-227820	i
+228017	i
 ḫ
 n
  
@@ -225411,7 +225608,7 @@ r
  
 …
  
-227838	ṯ
+228035	ṯ
 l
 ṯ
  
@@ -225427,7 +225624,7 @@ x
  
 …
  
-227856	ṯ
+228053	ṯ
 l
 ṯ
 m
@@ -225465,7 +225662,7 @@ y
  
 …
  
-227895	a
+228092	a
 r
 b
 ʿ
@@ -225490,7 +225687,7 @@ x
 x
 p
 m
-227921	s
+228118	s
 p
 r
  
@@ -225499,7 +225696,7 @@ r
 b
 d
 m
-227931	b
+228128	b
  
 g
 t
@@ -225530,7 +225727,7 @@ n
 d
 b
 ṯ
-227963	b
+228160	b
  
 ḥ
 l
@@ -225575,7 +225772,7 @@ b
 t
 w
 m
-228009	x
+228206	x
 b
 l
 n
@@ -225592,12 +225789,12 @@ b
 ʿ
 l
 n
-228027	b
+228224	b
  
 š
 d
 m
-228033	i
+228230	i
 w
 r
 y
@@ -225606,7 +225803,7 @@ n
 ʿ
 m
 n
-228043	b
+228240	b
 n
  
  
@@ -225682,7 +225879,7 @@ d
  
 …
  
-228121	b
+228318	b
 n
  
 …
@@ -225804,7 +226001,7 @@ p
  
 …
  
-228244	ʿ
+228441	ʿ
 š
 t
  
@@ -225831,7 +226028,7 @@ l
  
 …
  
-228272	ṯ
+228469	ṯ
 m
  
 …
@@ -225841,7 +226038,7 @@ r
  
 …
  
-228284	 
+228481	 
 …
  
 ḫ
@@ -225915,7 +226112,7 @@ m
  
 …
  
-228360	 
+228557	 
 …
  
 x
@@ -225924,7 +226121,7 @@ x
  
 …
  
-228370	 
+228567	 
 …
  
 b
@@ -225950,7 +226147,7 @@ k
  
 …
  
-228397	 
+228594	 
 …
  
 m
@@ -225975,7 +226172,7 @@ i
  
 …
  
-228423	 
+228620	 
 …
  
 ḥ
@@ -225995,7 +226192,7 @@ x
  
 …
  
-228445	ṯ
+228642	ṯ
 ṯ
  
  
@@ -226085,7 +226282,7 @@ x
  
 …
  
-228537	 
+228734	 
 …
  
 x
@@ -226164,7 +226361,7 @@ x
  
 …
  
-228617	 
+228814	 
 …
  
 n
@@ -226277,7 +226474,7 @@ n
 š
 l
 m
-228731	b
+228928	b
  
 …
  
@@ -226293,7 +226490,7 @@ r
  
 …
  
-228748	t
+228945	t
 l
  
 …
@@ -226302,7 +226499,7 @@ x
  
 …
  
-228759	 
+228956	 
 …
  
  
@@ -226325,7 +226522,7 @@ m
  
 …
  
-228783	 
+228980	 
 …
  
  
@@ -226334,7 +226531,7 @@ l
 m
 y
 n
-228795	 
+228992	 
 …
  
 x
@@ -226399,7 +226596,7 @@ r
  
 …
  
-228862	b
+229059	b
 b
 y
  
@@ -226427,7 +226624,7 @@ n
  
 …
  
-228891	b
+229088	b
  
 q
 r
@@ -226598,7 +226795,7 @@ n
  
 …
  
-229063	a
+229260	a
 b
  
 …
@@ -226620,7 +226817,7 @@ m
  
 …
  
-229086	ṯ
+229283	ṯ
 ṯ
 m
  
@@ -226652,7 +226849,7 @@ k
 s
 p
 h
-229119	ṯ
+229316	ṯ
 m
 n
  
@@ -226735,14 +226932,14 @@ k
 s
 p
 h
-229203	d
+229400	d
  
  
 ġ
 l
 k
 z
-229211	b
+229408	b
 n
  
 .
@@ -227044,7 +227241,7 @@ n
  
 …
  
-229515	b
+229712	b
 n
  
 .
@@ -227296,7 +227493,7 @@ d
 ḫ
 r
 ṣ
-229768	s
+229965	s
 p
 r
  
@@ -227313,7 +227510,7 @@ r
 d
 n
 m
-229786	ḫ
+229983	ḫ
 m
 š
 x
@@ -227403,7 +227600,7 @@ t
 k
 b
 d
-229877	ḫ
+230074	ḫ
 m
 š
  
@@ -227456,7 +227653,7 @@ d
 k
 s
 p
-229931	k
+230128	k
 k
 r
 m
@@ -227494,7 +227691,7 @@ t
 k
 s
 p
-229970	ṯ
+230167	ṯ
 l
 ṯ
  
@@ -227528,7 +227725,7 @@ t
 k
 s
 p
-230005	r
+230202	r
 ṭ
  
  
@@ -227570,7 +227767,7 @@ p
 k
 s
 p
-230048	ṯ
+230245	ṯ
 m
 n
  
@@ -227616,7 +227813,7 @@ t
 k
 s
 p
-230095	š
+230292	š
 b
 ʿ
 m
@@ -227664,7 +227861,7 @@ d
 k
 s
 p
-230144	ṯ
+230341	ṯ
 l
 ṯ
  
@@ -227705,7 +227902,7 @@ b
 a
 x
 r
-230186	ṯ
+230383	ṯ
 q
 l
 m
@@ -227728,7 +227925,7 @@ t
 k
 s
 p
-230210	ʿ
+230407	ʿ
 š
 r
 t
@@ -227759,7 +227956,7 @@ m
  
 …
  
-230242	t
+230439	t
 š
 ʿ
  
@@ -227781,7 +227978,7 @@ t
 k
 s
 p
-230265	m
+230462	m
 š
 l
 t
@@ -227798,7 +227995,7 @@ l
 k
 s
 p
-230283	k
+230480	k
 d
 w
 ṯ
@@ -227825,7 +228022,7 @@ l
 k
 s
 p
-230311	ḫ
+230508	ḫ
 m
 š
 m
@@ -227847,7 +228044,7 @@ l
 k
 s
 p
-230334	k
+230531	k
 k
 r
  
@@ -227892,7 +228089,7 @@ p
 k
 s
 p
-230380	t
+230577	t
 g
 m
 r
@@ -227953,7 +228150,7 @@ l
  
 š
 t
-230442	y
+230639	y
 r
 m
 ʿ
@@ -227994,7 +228191,7 @@ l
 t
  
 1
-230484	ḫ
+230681	ḫ
 m
 š
  
@@ -228319,7 +228516,7 @@ r
 k
 b
 t
-230810	b
+231007	b
 n
 š
 m
@@ -228481,7 +228678,7 @@ n
 h
 y
 t
-230973	ṣ
+231170	ṣ
 ṣ
  
 b
@@ -228878,7 +229075,7 @@ m
 k
 s
 p
-231371	b
+231568	b
 d
  
  
@@ -228925,7 +229122,7 @@ k
 s
 p
 h
-231419	ḫ
+231616	ḫ
 m
 š
 t
@@ -228960,7 +229157,7 @@ t
 k
 s
 p
-231455	ḫ
+231652	ḫ
 m
 š
  
@@ -228985,7 +229182,7 @@ t
 k
 s
 p
-231481	ʿ
+231678	ʿ
 š
 r
  
@@ -229010,7 +229207,7 @@ k
 m
 s
 k
-231507	a
+231704	a
 r
 b
 ʿ
@@ -229049,7 +229246,7 @@ t
 k
 s
 p
-231547	ḫ
+231744	ḫ
 m
 š
  
@@ -229082,7 +229279,7 @@ n
 k
 y
 n
-231581	ʿ
+231778	ʿ
 š
 r
  
@@ -229114,7 +229311,7 @@ r
 b
 ʿ
 m
-231614	a
+231811	a
 r
 b
 ʿ
@@ -229149,7 +229346,7 @@ r
 b
 ʿ
 m
-231650	ʿ
+231847	ʿ
 š
 r
 t
@@ -229168,7 +229365,7 @@ r
 b
 ʿ
 m
-231670	m
+231867	m
 i
 t
  
@@ -229186,7 +229383,7 @@ b
 q
 l
 m
-231689	w
+231886	w
  
  
 š
@@ -229220,7 +229417,7 @@ t
 m
 l
 k
-231724	t
+231921	t
 g
 m
 r
@@ -229244,7 +229441,7 @@ m
 k
 b
 d
-231749	s
+231946	s
 k
 n
  
@@ -229262,7 +229459,7 @@ r
  
 …
  
-231768	m
+231965	m
 š
 r
 n
@@ -229283,7 +229480,7 @@ r
  
 …
  
-231790	b
+231987	b
 n
  
  
@@ -229303,7 +229500,7 @@ r
  
 …
  
-231811	a
+232008	a
 r
 b
 ʿ
@@ -229319,7 +229516,7 @@ x
  
 …
  
-231828	b
+232025	b
 d
  
  
@@ -229338,7 +229535,7 @@ m
  
 …
  
-231848	s
+232045	s
 ġ
 r
  
@@ -229779,7 +229976,7 @@ m
 ṣ
 b
 t
-232290	m
+232487	m
 i
 t
  
@@ -229843,7 +230040,7 @@ t
 ḥ
 m
 i
-232355	m
+232552	m
 i
 t
  
@@ -229874,7 +230071,7 @@ m
 r
 i
 l
-232387	r
+232584	r
 k
 b
 y
@@ -230064,7 +230261,7 @@ m
 r
 a
 t
-232578	a
+232775	a
 r
 b
 ʿ
@@ -230079,7 +230276,7 @@ r
 z
 r
 m
-232594	a
+232791	a
 r
 b
 ʿ
@@ -230088,7 +230285,7 @@ b
 a
 ṯ
 t
-232604	p
+232801	p
 ġ
 t
  
@@ -230107,7 +230304,7 @@ y
 a
 ḥ
 d
-232624	 
+232821	 
 …
  
  
@@ -230332,7 +230529,7 @@ m
 b
 n
 š
-232850	 
+233047	 
 …
  
 i
@@ -230344,7 +230541,7 @@ t
 k
 x
 t
-232863	 
+233060	 
 …
  
 r
@@ -230382,7 +230579,7 @@ p
  
 …
  
-232902	 
+233099	 
 …
  
 b
@@ -230392,7 +230589,7 @@ x
  
 …
  
-232913	 
+233110	 
 …
  
 x
@@ -230413,11 +230610,11 @@ x
  
 …
  
-232936	 
+233133	 
 …
  
 x
-232941	ṯ
+233138	ṯ
 ṯ
  
  
@@ -230453,7 +230650,7 @@ l
 ṯ
 y
 y
-232978	m
+233175	m
 i
 t
  
@@ -230486,7 +230683,7 @@ m
 ṣ
 r
 m
-233012	m
+233209	m
 i
 t
 m
@@ -230521,7 +230718,7 @@ r
 d
 n
 m
-233048	m
+233245	m
 i
 t
  
@@ -230543,7 +230740,7 @@ r
 i
 š
 y
-233071	m
+233268	m
 i
 t
  
@@ -230565,7 +230762,7 @@ n
 ʿ
 d
 y
-233094	x
+233291	x
 x
 x
 x
@@ -230584,7 +230781,7 @@ a
 d
 d
 y
-233114	x
+233311	x
 x
 x
 x
@@ -230601,7 +230798,7 @@ k
 k
 l
 n
-233132	x
+233329	x
 x
 x
 x
@@ -230623,7 +230820,7 @@ l
  
 …
  
-233155	x
+233352	x
 x
 x
 x
@@ -230645,7 +230842,7 @@ l
  
 …
  
-233178	ʿ
+233375	ʿ
 š
 r
 m
@@ -230747,7 +230944,7 @@ y
  
 …
  
-233281	ṯ
+233478	ṯ
 ṯ
  
  
@@ -231750,7 +231947,7 @@ n
 b
 l
 y
-234285	š
+234482	š
 d
  
  
@@ -232261,7 +232458,7 @@ b
 n
 š
 m
-234797	ḫ
+234994	ḫ
 m
 š
  
@@ -232278,7 +232475,7 @@ t
  
 …
  
-234815	ʿ
+235012	ʿ
 š
 r
  
@@ -232297,7 +232494,7 @@ t
  
 …
  
-234835	ṯ
+235032	ṯ
 n
  
  
@@ -232317,7 +232514,7 @@ i
 r
 b
 ṣ
-234856	a
+235053	a
 r
 b
 ʿ
@@ -232334,7 +232531,7 @@ b
 ʿ
 l
 n
-234874	ʿ
+235071	ʿ
 š
 t
  
@@ -232359,7 +232556,7 @@ d
 d
 n
 m
-234900	a
+235097	a
 r
 b
 ʿ
@@ -232369,7 +232566,7 @@ b
 z
 l
 m
-234911	ṯ
+235108	ṯ
 n
  
  
@@ -232377,7 +232574,7 @@ y
 ṣ
 r
 m
-234920	x
+235117	x
 ḫ
  
 …
@@ -232448,7 +232645,7 @@ n
 …
  
 x
-234992	b
+235189	b
 n
  
  
@@ -232498,7 +232695,7 @@ b
 n
 t
 h
-235043	y
+235240	y
 r
 ḫ
 m
@@ -232545,7 +232742,7 @@ t
 a
 ḥ
 t
-235091	b
+235288	b
 n
  
  
@@ -232565,7 +232762,7 @@ b
 ʿ
 l
 m
-235112	b
+235309	b
 n
  
  
@@ -232637,13 +232834,13 @@ a
 ḫ
 t
 h
-235185	b
+235382	b
  
  
 š
 r
 t
-235192	š
+235389	š
 t
 y
  
@@ -232654,7 +232851,7 @@ w
 b
 n
 h
-235204	q
+235401	q
 m
 ḥ
  
@@ -232708,7 +232905,7 @@ b
 d
 d
 m
-235259	q
+235456	q
 m
 ḥ
  
@@ -232813,7 +233010,7 @@ l
 b
 d
 m
-235366	k
+235563	k
 t
 n
 t
@@ -232851,7 +233048,7 @@ b
 z
 h
 m
-235405	w
+235602	w
  
  
 ṯ
@@ -232961,7 +233158,7 @@ t
 r
 h
 m
-235516	ṯ
+235713	ṯ
 n
  
  
@@ -233270,7 +233467,7 @@ x
 r
  
 x
-235826	š
+236023	š
 m
 x
  
@@ -233533,7 +233730,7 @@ p
 ṯ
 k
 t
-236090	x
+236287	x
 x
 x
 r
@@ -233552,7 +233749,7 @@ x
 ṯ
 k
 t
-236110	s
+236307	s
 p
 r
  
@@ -233576,10 +233773,10 @@ b
 t
 b
 q
-236135	 
+236332	 
 …
  
-236139	 
+236336	 
 …
  
 n
@@ -233597,7 +233794,7 @@ n
 ʿ
 ṣ
 y
-236158	ṯ
+236355	ṯ
 n
  
  
@@ -233641,7 +233838,7 @@ y
 t
 l
 m
-236203	w
+236400	w
  
  
 ʿ
@@ -233879,196 +234076,6 @@ g
 m
 n
 m
-236442	ʿ
-š
-r
-m
- 
- 
-k
-s
-p
- 
- 
-d
- 
-m
-k
-r
-m
-l
-k
-236462	ṯ
-l
-ṯ
- 
- 
-m
-a
-t
- 
- 
-k
-s
-p
- 
- 
-d
- 
- 
-š
-b
-n
-m
-i
-t
- 
- 
-k
-s
-p
- 
- 
-d
- 
- 
-ṭ
-b
-q
-236500	ṯ
-m
-n
-y
-m
- 
- 
-a
-r
-b
-ʿ
-t
-k
-b
-d
- 
- 
-k
-s
-p
-d
- 
- 
-n
-q
-d
-m
-236528	ḫ
-m
-š
-m
- 
- 
-l
- 
- 
-m
-i
-t
-k
-s
-p
- 
- 
-d
- 
- 
-m
-k
-r
- 
- 
-a
-r
-236556	a
-r
-b
-ʿ
-m
- 
- 
-k
-s
-p
- 
- 
-d
- 
-.
- 
-m
-k
-r
-a
-t
-l
-g
-236580	m
-i
-t
- 
- 
-k
-s
-p
- 
- 
-d
- 
-m
-k
-r
- 
-i
-l
-š
-t
-m
-ʿ
-236603	ʿ
-š
-r
-m
- 
- 
-l
- 
-m
-i
-t
- 
- 
-k
-s
-p
-ʿ
-l
- 
- 
-b
-n
- 
- 
-a
-l
-k
-b
-l
- 
- 
-š
-b
-n
-y
 236639	ʿ
 š
 r
@@ -234080,6 +234087,196 @@ s
 p
  
  
+d
+ 
+m
+k
+r
+m
+l
+k
+236659	ṯ
+l
+ṯ
+ 
+ 
+m
+a
+t
+ 
+ 
+k
+s
+p
+ 
+ 
+d
+ 
+ 
+š
+b
+n
+m
+i
+t
+ 
+ 
+k
+s
+p
+ 
+ 
+d
+ 
+ 
+ṭ
+b
+q
+236697	ṯ
+m
+n
+y
+m
+ 
+ 
+a
+r
+b
+ʿ
+t
+k
+b
+d
+ 
+ 
+k
+s
+p
+d
+ 
+ 
+n
+q
+d
+m
+236725	ḫ
+m
+š
+m
+ 
+ 
+l
+ 
+ 
+m
+i
+t
+k
+s
+p
+ 
+ 
+d
+ 
+ 
+m
+k
+r
+ 
+ 
+a
+r
+236753	a
+r
+b
+ʿ
+m
+ 
+ 
+k
+s
+p
+ 
+ 
+d
+ 
+.
+ 
+m
+k
+r
+a
+t
+l
+g
+236777	m
+i
+t
+ 
+ 
+k
+s
+p
+ 
+ 
+d
+ 
+m
+k
+r
+ 
+i
+l
+š
+t
+m
+ʿ
+236800	ʿ
+š
+r
+m
+ 
+ 
+l
+ 
+m
+i
+t
+ 
+ 
+k
+s
+p
+ʿ
+l
+ 
+ 
+b
+n
+ 
+ 
+a
+l
+k
+b
+l
+ 
+ 
+š
+b
+n
+y
+236836	ʿ
+š
+r
+m
+ 
+ 
+k
+s
+p
+ 
+ 
 ʿ
 l
  
@@ -234136,7 +234333,7 @@ n
 m
 s
 n
-236707	b
+236904	b
 ṣ
 r
  
@@ -234151,7 +234348,7 @@ p
 š
 y
 n
-236723	d
+236920	d
 q
 n
 a
@@ -234473,7 +234670,7 @@ n
 ś
 r
 n
-237046	x
+237243	x
  
 …
  
@@ -234515,7 +234712,7 @@ d
  
 …
  
-237089	 
+237286	 
 …
  
 x
@@ -234614,7 +234811,7 @@ x
 x
 p
 t
-237189	r
+237386	r
 ʿ
 y
 m
@@ -234806,7 +235003,7 @@ u
 š
 k
 n
-237382	ṣ
+237579	ṣ
 b
 r
  
@@ -234819,7 +235016,7 @@ b
  
 a
 r
-237396	ṣ
+237593	ṣ
 b
 r
  
@@ -234849,7 +235046,7 @@ m
 r
 b
 y
-237427	ṣ
+237624	ṣ
 b
 r
  
@@ -234863,7 +235060,7 @@ b
 u
 l
 m
-237442	ṣ
+237639	ṣ
 b
 r
  
@@ -234879,7 +235076,7 @@ b
 r
 ʿ
 y
-237459	b
+237656	b
 ʿ
 l
 d
@@ -234920,7 +235117,7 @@ k
 s
 p
 h
-237501	d
+237698	d
 n
 n
  
@@ -235138,7 +235335,7 @@ y
  
 …
  
-237720	ʿ
+237917	ʿ
 š
 r
 m
@@ -235173,7 +235370,7 @@ b
 m
 r
 m
-237756	b
+237953	b
  
 m
 ʿ
@@ -235193,7 +235390,7 @@ n
 m
 d
 m
-237777	b
+237974	b
 d
  
  
@@ -235219,7 +235416,7 @@ r
 m
 r
 m
-237804	d
+238001	d
 d
 m
  
@@ -235253,7 +235450,7 @@ u
 d
 m
 y
-237839	ṯ
+238036	ṯ
 m
 n
  
@@ -235281,7 +235478,7 @@ r
 y
 n
 m
-237868	s
+238065	s
 p
 r
  
@@ -235323,7 +235520,7 @@ n
 ʿ
 l
 n
-237911	ʿ
+238108	ʿ
 š
 r
 m
@@ -235349,7 +235546,7 @@ q
 l
 m
 t
-237938	m
+238135	m
 ḏ
 r
 ġ
@@ -235373,7 +235570,7 @@ l
 m
 y
 n
-237963	b
+238160	b
 n
  
  
@@ -235385,7 +235582,7 @@ n
 a
 r
 y
-237976	t
+238173	t
 g
 y
 n
@@ -235396,8 +235593,8 @@ y
 r
 t
 y
-237988	y
-237990	b
+238185	y
+238187	b
 n
  
  
@@ -235438,7 +235635,7 @@ b
 y
 n
 y
-238032	b
+238229	b
 n
  
  
@@ -235455,7 +235652,7 @@ r
 k
 b
 y
-238050	a
+238247	a
 g
 y
 n
@@ -235465,7 +235662,7 @@ a
 g
 n
 y
-238061	ṯ
+238258	ṯ
 q
 b
 n
@@ -236279,7 +236476,7 @@ r
  
 …
  
-238876	ḫ
+239073	ḫ
 m
 š
  
@@ -236292,7 +236489,7 @@ n
  
 …
  
-238890	ḫ
+239087	ḫ
 m
 š
  
@@ -236306,7 +236503,7 @@ l
  
 …
  
-238905	ḫ
+239102	ḫ
 m
 š
  
@@ -236319,7 +236516,7 @@ n
  
 …
  
-238919	ḫ
+239116	ḫ
 m
 š
  
@@ -236333,7 +236530,7 @@ l
  
 …
  
-238934	ḫ
+239131	ḫ
 m
 š
  
@@ -236348,7 +236545,7 @@ l
  
 …
  
-238950	ʿ
+239147	ʿ
 š
 r
  
@@ -236360,7 +236557,7 @@ b
  
 …
  
-238963	 
+239160	 
 …
  
 y
@@ -236379,7 +236576,7 @@ m
 l
 k
 t
-238983	 
+239180	 
 …
  
 b
@@ -236395,7 +236592,7 @@ m
 l
 k
 t
-239000	 
+239197	 
 …
  
 x
@@ -236409,7 +236606,7 @@ m
 r
 š
 p
-239015	 
+239212	 
 …
  
 i
@@ -236423,7 +236620,7 @@ d
 r
 b
 ṣ
-239030	 
+239227	 
 …
  
 x
@@ -236437,42 +236634,42 @@ b
 n
 n
 m
-239045	 
+239242	 
 …
  
 a
 s
 r
 m
-239053	 
+239250	 
 …
  
 k
 n
-239059	 
+239256	 
 …
  
 x
-239064	 
+239261	 
 …
  
-239068	 
+239265	 
 …
  
 m
-239073	 
+239270	 
 …
  
-239077	 
+239274	 
 …
  
 k
-239082	 
+239279	 
 …
  
 k
 t
-239088	 
+239285	 
 …
  
 d
@@ -236489,7 +236686,7 @@ b
 g
 n
 ʿ
-239106	 
+239303	 
 …
  
 d
@@ -236506,7 +236703,7 @@ b
 ḫ
 b
 t
-239124	 
+239321	 
 …
  
 d
@@ -236524,7 +236721,7 @@ b
 q
 m
 y
-239143	 
+239340	 
 …
  
 d
@@ -236542,7 +236739,7 @@ b
 q
 m
 y
-239162	 
+239359	 
 …
  
 d
@@ -236559,7 +236756,7 @@ b
 ḫ
 l
 b
-239180	b
+239377	b
 n
  
  
@@ -236582,7 +236779,7 @@ b
 a
 ġ
 t
-239204	š
+239401	š
 p
 š
 n
@@ -236607,7 +236804,7 @@ b
 r
 ʿ
 y
-239230	i
+239427	i
 l
 n
  
@@ -236637,7 +236834,7 @@ y
 r
 q
 n
-239261	b
+239458	b
 n
  
  
@@ -236659,200 +236856,200 @@ b
  
 a
 r
-239284	b
-n
- 
-n
-g
-r
-š
-p
- 
- 
-d
- 
- 
-y
-ṯ
-b
- 
- 
-b
- 
- 
-a
-r
-239308	š
-p
-š
-y
-n
- 
- 
-b
-n
- 
- 
-a
-b
-x
-x
-x
- 
- 
-d
- 
-.
- 
-y
-ṯ
-b
- 
- 
-b
- 
- 
-a
-r
-239341	b
-n
- 
- 
-a
-g
-p
-ṯ
- 
- 
-ḫ
-p
-ṯ
- 
- 
-d
- 
- 
-y
-ṯ
-b
- 
-.
- 
-b
- 
- 
-š
-ʿ
-r
-t
-239373	y
-l
-y
- 
- 
-b
-n
- 
- 
-ṯ
-r
-n
-q
- 
- 
-y
-ṣ
-r
- 
- 
-d
- 
- 
-y
-ṯ
-b
- 
- 
-b
- 
- 
-i
-š
-t
-m
-ʿ
-239410	i
-l
-š
-l
-m
- 
- 
-b
-n
- 
- 
-g
-s
-n
- 
- 
-y
-ṣ
-r
- 
- 
-d
- 
- 
-y
-ṯ
-b
- 
- 
-b
- 
- 
-g
-t
- 
- 
-a
-l
-239449	i
-l
-m
-l
-k
- 
- 
-b
-n
- 
- 
-k
-t
-t
- 
- 
-d
- 
-.
- 
-y
-ṯ
-b
- 
- 
-b
- 
- 
-š
-b
-n
 239481	b
 n
  
+n
+g
+r
+š
+p
+ 
+ 
+d
+ 
+ 
+y
+ṯ
+b
+ 
+ 
+b
+ 
+ 
+a
+r
+239505	š
+p
+š
+y
+n
+ 
+ 
+b
+n
+ 
+ 
+a
+b
+x
+x
+x
+ 
+ 
+d
+ 
+.
+ 
+y
+ṯ
+b
+ 
+ 
+b
+ 
+ 
+a
+r
+239538	b
+n
+ 
+ 
+a
+g
+p
+ṯ
+ 
+ 
+ḫ
+p
+ṯ
+ 
+ 
+d
+ 
+ 
+y
+ṯ
+b
+ 
+.
+ 
+b
+ 
+ 
+š
+ʿ
+r
+t
+239570	y
+l
+y
+ 
+ 
+b
+n
+ 
+ 
+ṯ
+r
+n
+q
+ 
+ 
+y
+ṣ
+r
+ 
+ 
+d
+ 
+ 
+y
+ṯ
+b
+ 
+ 
+b
+ 
+ 
+i
+š
+t
+m
+ʿ
+239607	i
+l
+š
+l
+m
+ 
+ 
+b
+n
+ 
+ 
+g
+s
+n
+ 
+ 
+y
+ṣ
+r
+ 
+ 
+d
+ 
+ 
+y
+ṯ
+b
+ 
+ 
+b
+ 
+ 
+g
+t
+ 
+ 
+a
+l
+239646	i
+l
+m
+l
+k
+ 
+ 
+b
+n
+ 
+ 
+k
+t
+t
+ 
+ 
+d
+ 
+.
+ 
+y
+ṯ
+b
+ 
+ 
+b
+ 
+ 
+š
+b
+n
+239678	b
+n
+ 
  
 p
 r
@@ -236876,7 +237073,7 @@ b
 l
 m
 y
-239508	t
+239705	t
 l
 š
  
@@ -236920,7 +237117,7 @@ y
 x
 n
 h
-239553	a
+239750	a
 n
 n
 x
@@ -236957,7 +237154,7 @@ a
 ġ
 l
 d
-239591	ś
+239788	ś
 g
 n
  
@@ -236994,7 +237191,7 @@ l
 t
 m
 ʿ
-239629	a
+239826	a
 b
 m
 n
@@ -237028,7 +237225,7 @@ b
 s
 y
 n
-239664	b
+239861	b
 n
  
  
@@ -237054,7 +237251,7 @@ s
 y
 n
 h
-239691	š
+239888	š
 d
 y
 n
@@ -237081,7 +237278,7 @@ i
 r
 b
 n
-239719	m
+239916	m
 i
 ḫ
 d
@@ -237181,7 +237378,7 @@ n
  
 …
  
-239820	 
+240017	 
 …
  
 ś
@@ -237267,11 +237464,11 @@ u
 š
 k
 n
-239909	 
+240106	 
 …
  
 n
-239914	x
+240111	x
 x
 x
  
@@ -237358,7 +237555,7 @@ a
 ḥ
 d
 m
-240002	s
+240199	s
 p
 r
  
@@ -237472,7 +237669,7 @@ m
  
 …
  
-240117	b
+240314	b
  
 y
 r
@@ -237574,7 +237771,7 @@ l
 m
 d
 ʿ
-240220	b
+240417	b
  
 y
 r
@@ -237702,7 +237899,7 @@ r
 ġ
 l
 m
-240349	b
+240546	b
  
  
 y
@@ -237801,7 +237998,7 @@ y
 r
 i
 š
-240449	b
+240646	b
  
 …
  
@@ -237871,7 +238068,7 @@ t
 ḫ
 r
 ṣ
-240520	 
+240717	 
 …
  
 x
@@ -238064,7 +238261,7 @@ n
 ṯ
 ṯ
 y
-240714	 
+240911	 
 …
  
 x
@@ -238075,7 +238272,7 @@ x
  
 …
  
-240726	a
+240923	a
 n
 y
  
@@ -238177,7 +238374,7 @@ k
  
 …
  
-240829	ḫ
+241026	ḫ
 r
 n
 y
@@ -238397,7 +238594,7 @@ a
 ḥ
 d
 h
-241050	l
+241247	l
  
 ḫ
 m
@@ -238480,7 +238677,7 @@ m
 k
 b
 d
-241134	x
+241331	x
 r
  
 …
@@ -238567,7 +238764,7 @@ q
  
 …
  
-241222	b
+241419	b
 n
 š
 m
@@ -238596,7 +238793,7 @@ n
  
 …
  
-241252	b
+241449	b
  
 …
  
@@ -238657,7 +238854,7 @@ w
  
 …
  
-241314	m
+241511	m
 i
 t
  
@@ -238700,7 +238897,7 @@ m
 d
 y
 m
-241358	ʿ
+241555	ʿ
 š
 r
  
@@ -238744,7 +238941,7 @@ n
 ʿ
 r
 t
-241403	š
+241600	š
 b
 ʿ
  
@@ -238760,7 +238957,7 @@ n
 l
 m
 t
-241420	ṯ
+241617	ṯ
 l
 ṯ
  
@@ -238803,7 +239000,7 @@ x
 …
  
 x
-241464	ṯ
+241661	ṯ
 l
 ṯ
  
@@ -238821,7 +239018,7 @@ d
  
 …
  
-241483	m
+241680	m
 l
 x
  
@@ -238832,7 +239029,7 @@ x
  
 …
  
-241495	x
+241692	x
 x
  
 …
@@ -238850,7 +239047,7 @@ t
 d
 l
 y
-241514	 
+241711	 
 …
  
 x
@@ -238892,7 +239089,7 @@ l
  
 …
  
-241557	a
+241754	a
 r
 b
 ʿ
@@ -238908,7 +239105,7 @@ n
  
 …
  
-241574	k
+241771	k
 k
 r
  
@@ -238916,7 +239113,7 @@ r
  
 …
  
-241583	k
+241780	k
 k
 r
  
@@ -238931,7 +239128,7 @@ l
  
 …
  
-241599	k
+241796	k
 k
 r
  
@@ -238957,7 +239154,7 @@ l
 m
 l
 k
-241626	w
+241823	w
  
  
 m
@@ -238973,7 +239170,7 @@ y
 ṣ
 ḥ
 m
-241643	d
+241840	d
  
  
 p
@@ -238995,7 +239192,7 @@ y
 n
 s
 k
-241666	 
+241863	 
 …
  
 x
@@ -239070,7 +239267,7 @@ x
  
 …
  
-241742	m
+241939	m
 i
 t
  
@@ -239105,7 +239302,7 @@ i
 p
 ṯ
 l
-241778	x
+241975	x
  
 …
  
@@ -239130,7 +239327,7 @@ t
 g
 w
 l
-241804	ṯ
+242001	ṯ
 l
 ṯ
  
@@ -239161,7 +239358,7 @@ b
 š
 r
 š
-241836	ṯ
+242033	ṯ
 l
 ṯ
  
@@ -239199,7 +239396,7 @@ b
 r
 q
 d
-241875	m
+242072	m
 i
 t
  
@@ -239228,7 +239425,7 @@ t
 b
 i
 r
-241905	ʿ
+242102	ʿ
 l
  
  
@@ -239281,7 +239478,7 @@ t
 ṯ
 m
 n
-241959	š
+242156	š
 a
 l
  
@@ -239325,7 +239522,7 @@ y
 š
 l
 m
-242004	ʿ
+242201	ʿ
 š
 r
 m
@@ -239403,7 +239600,7 @@ x
 …
  
 h
-242083	ʿ
+242280	ʿ
 d
 n
  
@@ -239425,7 +239622,7 @@ x
  
 …
  
-242106	 
+242303	 
 …
  
 x
@@ -239436,7 +239633,7 @@ x
  
 …
  
-242118	x
+242315	x
 x
 x
  
@@ -239702,7 +239899,7 @@ x
 x
 x
 x
-242385	ṯ
+242582	ṯ
 l
 ṯ
 m
@@ -239732,7 +239929,7 @@ t
 ṣ
 b
 r
-242416	m
+242613	m
 i
 t
  
@@ -239802,7 +239999,7 @@ t
  
 …
  
-242487	m
+242684	m
 i
 t
 m
@@ -239978,7 +240175,7 @@ r
 n
 d
 s
-242664	t
+242861	t
 š
 ʿ
  
@@ -240036,7 +240233,7 @@ x
  
 …
  
-242723	x
+242920	x
 x
 x
 x
@@ -240066,7 +240263,7 @@ x
  
 …
  
-242754	b
+242951	b
 n
  
  
@@ -240099,7 +240296,7 @@ x
  
 b
 h
-242788	x
+242985	x
 x
 r
 m
@@ -240127,7 +240324,7 @@ x
 x
 x
 x
-242817	ḥ
+243014	ḥ
 n
 i
 l
@@ -240162,7 +240359,7 @@ x
 x
 x
 x
-242853	x
+243050	x
 x
  
 x
@@ -240256,7 +240453,7 @@ x
  
 …
  
-242948	ḫ
+243145	ḫ
 m
 š
 m
@@ -240267,7 +240464,7 @@ d
 n
 ʿ
 r
-242960	ḫ
+243157	ḫ
 m
 š
 m
@@ -240277,7 +240474,7 @@ t
 i
 š
 r
-242971	ḫ
+243168	ḫ
 m
 š
  
@@ -240286,7 +240483,7 @@ k
 t
 n
 t
-242981	ḫ
+243178	ḫ
 m
 š
  
@@ -240300,7 +240497,7 @@ a
 l
 p
 m
-242996	ʿ
+243193	ʿ
 š
 r
 m
@@ -240309,7 +240506,7 @@ m
 h
 b
 n
-243006	ṯ
+243203	ṯ
 l
 ṯ
  
@@ -240326,7 +240523,7 @@ d
 ʿ
 r
 m
-243024	m
+243221	m
 i
 t
  
@@ -240334,7 +240531,7 @@ t
 š
 m
 n
-243033	ʿ
+243230	ʿ
 š
 r
  
@@ -240345,7 +240542,7 @@ t
 ẓ
 r
 w
-243045	š
+243242	š
 d
 m
  
@@ -240463,7 +240660,7 @@ d
  
 …
  
-243164	ṯ
+243361	ṯ
 ṯ
 m
  
@@ -240482,12 +240679,12 @@ d
  
 …
  
-243184	ʿ
+243381	ʿ
 x
  
 …
  
-243190	ṯ
+243387	ṯ
  
 …
  
@@ -240499,7 +240696,7 @@ x
  
 …
  
-243204	x
+243401	x
  
 …
  
@@ -240614,7 +240811,7 @@ x
  
 …
  
-243321	x
+243518	x
  
 …
  
@@ -240646,7 +240843,7 @@ n
  
 …
  
-243355	 
+243552	 
 …
  
 n
@@ -240729,7 +240926,7 @@ d
  
 …
  
-243439	x
+243636	x
 x
 x
 t
@@ -240795,7 +240992,7 @@ l
 t
 k
 y
-243506	 
+243703	 
 …
  
  
@@ -240823,7 +241020,7 @@ y
 x
 x
 x
-243535	 
+243732	 
 …
  
  
@@ -240831,7 +241028,7 @@ x
  
 r
 d
-243544	 
+243741	 
 …
  
 b
@@ -240857,14 +241054,14 @@ t
 n
 ṯ
 ṯ
-243571	 
+243768	 
 …
  
 x
  
 …
  
-243579	 
+243776	 
 …
  
 b
@@ -241795,7 +241992,7 @@ t
 a
 ḥ
 t
-244512	 
+244709	 
 …
  
 x
@@ -241812,7 +242009,7 @@ x
  
 …
  
-244530	y
+244727	y
 r
 y
 t
@@ -241845,7 +242042,7 @@ b
 k
 b
 d
-244564	w
+244761	w
  
  
 y
@@ -241870,7 +242067,7 @@ n
 k
 b
 d
-244592	 
+244789	 
 …
  
 n
@@ -242046,7 +242243,7 @@ a
 b
 l
 ḥ
-244770	x
+244967	x
  
 …
  
@@ -242101,7 +242298,7 @@ r
 n
 b
 t
-244826	q
+245023	q
 d
 š
 m
@@ -242252,7 +242449,7 @@ n
 r
 ṭ
 n
-244979	b
+245176	b
 n
  
  
@@ -242313,7 +242510,7 @@ n
 m
 l
 ṣ
-245041	p
+245238	p
 s
 l
 m
@@ -242357,7 +242554,7 @@ b
 m
 m
 t
-245086	ʿ
+245283	ʿ
 š
 r
 m
@@ -242416,7 +242613,7 @@ d
 m
 l
 k
-245148	w
+245345	w
  
  
 n
@@ -242477,7 +242674,7 @@ m
  
 …
  
-245211	 
+245408	 
 …
  
 š
@@ -242523,7 +242720,7 @@ p
  
 …
  
-245258	 
+245455	 
 …
  
 x
@@ -242552,7 +242749,7 @@ x
  
 …
  
-245289	d
+245486	d
  
  
 b
@@ -242610,7 +242807,7 @@ y
  
 …
  
-245348	m
+245545	m
 r
 y
 n
@@ -242669,7 +242866,7 @@ m
  
 …
  
-245409	x
+245606	x
 x
  
 …
@@ -242683,7 +242880,7 @@ t
 …
  
 x
-245424	y
+245621	y
 x
 d
  
@@ -242715,7 +242912,7 @@ x
  
 …
  
-245457	ḫ
+245654	ḫ
 ḏ
 m
 t
@@ -242746,7 +242943,7 @@ h
  
 …
  
-245489	s
+245686	s
 w
 n
  
@@ -242802,7 +242999,7 @@ m
 ṣ
 i
 n
-245546	p
+245743	p
 l
 n
  
@@ -242832,7 +243029,7 @@ a
 ṯ
 t
 h
-245577	y
+245774	y
 m
 r
 n
@@ -242861,7 +243058,7 @@ n
  
 …
  
-245607	p
+245804	p
 r
 d
  
@@ -242887,7 +243084,7 @@ x
  
 …
  
-245634	p
+245831	p
 r
 ṯ
  
@@ -242910,7 +243107,7 @@ h
  
 …
  
-245658	ʿ
+245855	ʿ
 d
 y
 n
@@ -242940,7 +243137,7 @@ w
  
 …
  
-245689	i
+245886	i
 w
 r
 m
@@ -242990,7 +243187,7 @@ x
  
 …
  
-245740	a
+245937	a
 ġ
 l
 t
@@ -243019,7 +243216,7 @@ h
  
 …
  
-245770	 
+245967	 
 …
  
  
@@ -243032,7 +243229,7 @@ a
 n
 ġ
 n
-245785	 
+245982	 
 …
  
 ġ
@@ -243053,7 +243250,7 @@ x
 a
 ṯ
 t
-245807	 
+246004	 
 …
  
 w
@@ -243086,17 +243283,17 @@ l
 a
 ṯ
 t
-245841	 
+246038	 
 …
  
-245846	 
+246043	 
 …
  
 m
  
 …
  
-245854	 
+246051	 
 …
  
  
@@ -243107,11 +243304,11 @@ n
  
 …
  
-245866	 
+246063	 
 …
  
 x
-245871	 
+246068	 
 …
  
 x
@@ -243149,7 +243346,7 @@ t
 g
 r
 m
-245910	 
+246107	 
 …
  
 ṣ
@@ -243172,7 +243369,7 @@ y
  
 r
  
-245934	 
+246131	 
 …
  
  
@@ -243200,18 +243397,18 @@ t
 g
 r
 m
-245963	 
+246160	 
 …
  
  
 …
  
-245971	p
+246168	p
 x
  
 …
  
-245977	a
+246174	a
 n
 y
 t
@@ -243276,7 +243473,7 @@ x
 x
 x
 x
-246043	b
+246240	b
 n
 š
 m
@@ -243299,7 +243496,7 @@ m
 l
 h
 m
-246067	b
+246264	b
 n
  
  
@@ -243563,7 +243760,7 @@ n
  
 …
  
-246333	b
+246530	b
 n
  
 .
@@ -243794,7 +243991,7 @@ w
 r
 m
 ḏ
-246565	š
+246762	š
 d
  
  
@@ -243814,7 +244011,7 @@ d
  
 …
  
-246586	š
+246783	š
 d
  
  
@@ -243832,7 +244029,7 @@ b
  
 …
  
-246605	š
+246802	š
 d
  
  
@@ -243849,7 +244046,7 @@ b
  
 …
  
-246623	š
+246820	š
 d
  
  
@@ -243861,7 +244058,7 @@ d
  
 …
  
-246636	š
+246833	š
 d
  
  
@@ -243874,7 +244071,7 @@ d
  
 …
  
-246650	š
+246847	š
 d
  
  
@@ -243892,7 +244089,7 @@ d
  
 …
  
-246669	š
+246866	š
 d
  
  
@@ -243909,7 +244106,7 @@ m
  
 …
  
-246687	š
+246884	š
 d
  
  
@@ -243926,7 +244123,7 @@ l
  
 …
  
-246705	š
+246902	š
 d
  
  
@@ -243943,7 +244140,7 @@ r
 m
 w
 l
-246723	š
+246920	š
 d
  
  
@@ -243963,7 +244160,7 @@ r
 m
 w
 l
-246744	š
+246941	š
 d
  
  
@@ -244039,7 +244236,7 @@ n
  
 …
  
-246821	 
+247018	 
 …
  
  
@@ -244145,7 +244342,7 @@ x
  
 …
  
-246929	 
+247126	 
 …
  
 b
@@ -244170,7 +244367,7 @@ n
  
 …
  
-246955	 
+247152	 
 …
  
  
@@ -244335,7 +244532,7 @@ n
 d
 b
 n
-247121	 
+247318	 
 …
  
 š
@@ -244434,7 +244631,7 @@ d
  
 …
  
-247222	š
+247419	š
 d
  
 .
@@ -244584,7 +244781,7 @@ n
 x
 x
 x
-247373	 
+247570	 
 …
  
 ʿ
@@ -244635,7 +244832,7 @@ l
  
 …
  
-247425	x
+247622	x
 k
 k
  
@@ -244646,7 +244843,7 @@ k
  
 …
  
-247437	s
+247634	s
 p
 r
  
@@ -244737,7 +244934,7 @@ x
  
 …
  
-247530	ṯ
+247727	ṯ
 b
 x
  
@@ -244825,7 +245022,7 @@ d
 ś
 ś
 w
-247619	 
+247816	 
 …
  
 x
@@ -244884,7 +245081,7 @@ u
 ḏ
 r
 n
-247679	 
+247876	 
 …
  
 x
@@ -244897,7 +245094,7 @@ n
  
 …
  
-247695	 
+247892	 
 …
  
 k
@@ -244915,7 +245112,7 @@ d
  
 …
  
-247714	 
+247911	 
 …
  
 k
@@ -244935,7 +245132,7 @@ i
  
 …
  
-247736	 
+247933	 
 …
  
 l
@@ -244991,7 +245188,7 @@ y
  
 …
  
-247794	 
+247991	 
  
  
  
@@ -246220,7 +246417,7 @@ n
  
  
  
-249025	 
+249222	 
 …
  
 x
@@ -246353,7 +246550,7 @@ x
  
 …
  
-249160	 
+249357	 
 …
  
 b
@@ -246468,7 +246665,7 @@ x
  
 …
  
-249277	 
+249474	 
 …
  
  
@@ -246696,7 +246893,7 @@ R
  
 …
  
-249507	 
+249704	 
 …
  
 1
@@ -246777,7 +246974,7 @@ k
  
  
 2
-249590	 
+249787	 
 …
  
 w
@@ -246920,7 +247117,7 @@ x
  
 …
  
-249735	 
+249932	 
 …
  
  
@@ -246997,7 +247194,7 @@ x
  
 …
  
-249814	x
+250011	x
 x
 d
 g
@@ -247079,7 +247276,7 @@ x
  
 …
  
-249898	 
+250095	 
 …
  
 k
@@ -247121,7 +247318,7 @@ x
  
 …
  
-249942	b
+250139	b
 n
  
 .
@@ -247170,7 +247367,7 @@ r
  
 …
  
-249993	 
+250190	 
 …
  
 n
@@ -247185,7 +247382,7 @@ x
  
 …
  
-250009	 
+250206	 
 …
  
 ṯ
@@ -247213,7 +247410,7 @@ r
  
 …
  
-250038	 
+250235	 
 …
  
 x
@@ -247268,7 +247465,7 @@ t
 r
 h
 d
-250094	 
+250291	 
 …
  
 x
@@ -247281,7 +247478,7 @@ t
  
 …
  
-250110	 
+250307	 
 …
  
 x
@@ -247349,7 +247546,7 @@ x
  
 …
  
-250180	b
+250377	b
 n
  
  
@@ -247399,7 +247596,7 @@ x
  
 …
  
-250232	 
+250429	 
 …
  
 x
@@ -247447,7 +247644,7 @@ n
  
 …
  
-250282	b
+250479	b
 n
  
  
@@ -247484,7 +247681,7 @@ b
  
 …
  
-250320	b
+250517	b
 n
  
  
@@ -247523,7 +247720,7 @@ n
  
 …
  
-250361	 
+250558	 
 …
  
 x
@@ -247552,7 +247749,7 @@ l
  
 …
  
-250392	 
+250589	 
 …
  
 x
@@ -247576,191 +247773,6 @@ n
  
 …
  
-x
- 
-…
- 
-250422	b
-n
- 
- 
-ḥ
-d
- 
-…
- 
-b
-n
- 
- 
-i
-d
-r
- 
-…
- 
-b
-n
- 
- 
-ḥ
-x
- 
-…
- 
-250452	b
-n
- 
- 
- 
-…
- 
-b
-n
- 
- 
- 
-…
- 
-b
-n
- 
-.
- 
-…
- 
-b
-n
- 
-.
- 
-…
- 
-250482	 
-…
- 
-n
- 
- 
-x
-x
- 
-…
- 
- 
-…
- 
-x
- 
- 
-k
-d
- 
- 
-a
-ḥ
-d
- 
-…
- 
-250511	b
-n
- 
-.
- 
-…
- 
-b
-n
- 
-.
- 
-…
- 
-b
-n
- 
- 
-m
- 
-…
- 
-b
-n
- 
- 
-a
- 
-…
- 
-b
-n
- 
- 
-y
- 
-…
- 
-250551	 
-…
- 
-x
-x
-x
- 
-…
- 
- 
-…
- 
-ṯ
-l
-ṯ
-m
- 
-…
- 
-250571	 
-…
- 
-š
-b
-ʿ
- 
- 
- 
-…
- 
- 
-…
- 
-x
- 
-…
- 
-250590	 
-…
- 
-m
-r
-y
-n
- 
-…
- 
- 
-…
- 
-d
-r
-m
- 
-…
- 
- 
-…
- 
-x
 x
  
 …
@@ -247769,6 +247781,191 @@ x
 n
  
  
+ḥ
+d
+ 
+…
+ 
+b
+n
+ 
+ 
+i
+d
+r
+ 
+…
+ 
+b
+n
+ 
+ 
+ḥ
+x
+ 
+…
+ 
+250649	b
+n
+ 
+ 
+ 
+…
+ 
+b
+n
+ 
+ 
+ 
+…
+ 
+b
+n
+ 
+.
+ 
+…
+ 
+b
+n
+ 
+.
+ 
+…
+ 
+250679	 
+…
+ 
+n
+ 
+ 
+x
+x
+ 
+…
+ 
+ 
+…
+ 
+x
+ 
+ 
+k
+d
+ 
+ 
+a
+ḥ
+d
+ 
+…
+ 
+250708	b
+n
+ 
+.
+ 
+…
+ 
+b
+n
+ 
+.
+ 
+…
+ 
+b
+n
+ 
+ 
+m
+ 
+…
+ 
+b
+n
+ 
+ 
+a
+ 
+…
+ 
+b
+n
+ 
+ 
+y
+ 
+…
+ 
+250748	 
+…
+ 
+x
+x
+x
+ 
+…
+ 
+ 
+…
+ 
+ṯ
+l
+ṯ
+m
+ 
+…
+ 
+250768	 
+…
+ 
+š
+b
+ʿ
+ 
+ 
+ 
+…
+ 
+ 
+…
+ 
+x
+ 
+…
+ 
+250787	 
+…
+ 
+m
+r
+y
+n
+ 
+…
+ 
+ 
+…
+ 
+d
+r
+m
+ 
+…
+ 
+ 
+…
+ 
+x
+x
+ 
+…
+ 
+250816	b
+n
+ 
+ 
  
 …
  
@@ -247821,7 +248018,7 @@ n
  
 …
  
-250677	 
+250874	 
 …
  
 q
@@ -247847,7 +248044,7 @@ w
  
 …
  
-250704	 
+250901	 
 …
  
 x
@@ -247887,7 +248084,7 @@ x
  
 …
  
-250746	 
+250943	 
 …
  
 l
@@ -247935,7 +248132,7 @@ l
  
 …
  
-250795	 
+250992	 
 …
  
 w
@@ -247968,7 +248165,7 @@ x
  
 …
  
-250830	 
+251027	 
 …
  
 b
@@ -247985,14 +248182,14 @@ a
 ġ
 y
 n
-250848	 
+251045	 
 …
  
 ṯ
 b
 ʿ
 m
-250856	 
+251053	 
 …
  
 ẓ
@@ -248001,7 +248198,7 @@ x
  
 …
  
-250867	 
+251064	 
 …
  
 b
@@ -248012,7 +248209,7 @@ x
  
 …
  
-250879	 
+251076	 
 …
  
 b
@@ -248024,7 +248221,7 @@ d
  
 …
  
-250892	 
+251089	 
 …
  
 b
@@ -248035,7 +248232,7 @@ m
  
 …
  
-250905	 
+251102	 
 …
  
 b
@@ -248046,7 +248243,7 @@ d
  
 …
  
-250917	 
+251114	 
 …
  
 k
@@ -248056,7 +248253,7 @@ t
  
 …
  
-250928	 
+251125	 
 …
  
 x
@@ -248069,7 +248266,7 @@ n
  
 …
  
-250942	 
+251139	 
 …
  
  
@@ -248080,14 +248277,14 @@ n
  
 …
  
-250955	 
+251152	 
 …
  
 x
  
 …
  
-250963	b
+251160	b
 n
  
  
@@ -248096,7 +248293,7 @@ x
  
 …
  
-250973	b
+251170	b
 n
  
  
@@ -248104,7 +248301,7 @@ n
  
 …
  
-250983	 
+251180	 
 …
  
 x
@@ -248130,7 +248327,7 @@ l
  
 …
  
-251010	 
+251207	 
 …
  
 x
@@ -248138,7 +248335,7 @@ x
  
 …
  
-251020	 
+251217	 
 …
  
 ʿ
@@ -248183,7 +248380,7 @@ d
  
 …
  
-251066	 
+251263	 
 …
  
 x
@@ -248207,7 +248404,7 @@ x
  
 …
  
-251091	 
+251288	 
 …
  
 x
@@ -248216,7 +248413,7 @@ n
  
 …
  
-251102	 
+251299	 
 …
  
 t
@@ -248224,7 +248421,7 @@ n
  
 …
  
-251111	 
+251308	 
 …
  
 ṯ
@@ -248238,7 +248435,7 @@ m
  
 …
  
-251126	 
+251323	 
 …
  
 ṯ
@@ -248251,7 +248448,7 @@ m
  
 …
  
-251141	x
+251338	x
  
 …
  
@@ -248282,7 +248479,7 @@ x
  
 …
  
-251174	 
+251371	 
 …
  
 m
@@ -248306,7 +248503,7 @@ w
  
 …
  
-251201	 
+251398	 
 …
  
  
@@ -248318,14 +248515,14 @@ n
  
 …
  
-251216	 
+251413	 
 …
  
 x
  
 …
  
-251224	 
+251421	 
 …
  
  
@@ -248334,7 +248531,7 @@ x
  
 …
  
-251234	 
+251431	 
 …
  
  
@@ -248343,7 +248540,7 @@ x
  
 …
  
-251246	 
+251443	 
 …
  
  
@@ -248353,7 +248550,7 @@ n
  
 …
  
-251257	 
+251454	 
 …
  
 x
@@ -248362,7 +248559,7 @@ x
  
 …
  
-251267	 
+251464	 
 …
  
 b
@@ -248373,7 +248570,7 @@ p
  
 …
  
-251279	 
+251476	 
 …
  
 x
@@ -248381,7 +248578,7 @@ x
  
 …
  
-251289	 
+251486	 
 …
  
 x
@@ -248390,7 +248587,7 @@ h
  
 …
  
-251299	 
+251496	 
 …
  
 b
@@ -248402,7 +248599,7 @@ x
  
 …
  
-251313	 
+251510	 
 …
  
 x
@@ -248415,7 +248612,7 @@ x
  
 …
  
-251327	 
+251524	 
 …
  
 ʿ
@@ -248424,7 +248621,7 @@ r
  
 …
  
-251338	 
+251535	 
 …
  
 x
@@ -248456,7 +248653,7 @@ y
  
 …
  
-251372	 
+251569	 
 …
  
 x
@@ -248483,25 +248680,25 @@ m
  
 …
  
-251401	ʿ
+251598	ʿ
 š
 r
  
 …
  
-251408	ʿ
+251605	ʿ
 š
 r
  
 …
  
-251415	ṯ
+251612	ṯ
 l
 ṯ
  
 …
  
-251423	 
+251620	 
 …
  
 x
@@ -248510,7 +248707,7 @@ n
  
 …
  
-251433	 
+251630	 
 …
  
 x
@@ -248525,7 +248722,7 @@ r
  
 …
  
-251450	 
+251647	 
 …
  
 b
@@ -248544,7 +248741,7 @@ n
  
 …
  
-251471	 
+251668	 
 …
  
  
@@ -248588,7 +248785,7 @@ x
 2
  
 ½
-251516	 
+251713	 
 …
  
 l
@@ -248631,7 +248828,7 @@ x
  
 …
  
-251561	 
+251758	 
 …
  
 w
@@ -248654,7 +248851,7 @@ d
  
 …
  
-251587	 
+251784	 
 …
  
 m
@@ -248681,10 +248878,10 @@ r
 p
 r
 n
-251615	 
+251812	 
 …
  
-251619	s
+251816	s
 p
 r
  
@@ -248698,11 +248895,11 @@ m
  
 …
  
-251634	x
+251831	x
  
 …
  
-251640	ʿ
+251837	ʿ
 ṯ
 t
 r
@@ -248740,7 +248937,7 @@ m
  
 …
  
-251679	 
+251876	 
 …
  
 x
@@ -248781,7 +248978,7 @@ x
  
 …
  
-251722	 
+251919	 
 …
  
 i
@@ -248821,7 +249018,7 @@ x
  
 …
  
-251763	k
+251960	k
 s
 p
  
@@ -248850,7 +249047,7 @@ y
  
 …
  
-251794	 
+251991	 
 …
  
  
@@ -248877,7 +249074,7 @@ r
  
  
 1
-251823	 
+252020	 
 …
  
 ḥ
@@ -248911,7 +249108,7 @@ l
  
 …
  
-251859	 
+252056	 
 …
  
 x
@@ -248939,7 +249136,7 @@ i
  
 …
  
-251888	s
+252085	s
 p
 r
  
@@ -248974,7 +249171,7 @@ x
  
 …
  
-251926	n
+252123	n
 ʿ
 r
 t
@@ -249012,14 +249209,14 @@ y
  
 …
  
-251967	b
+252164	b
 n
  
 .
  
 …
  
-251975	b
+252172	b
 n
  
  
@@ -249029,7 +249226,7 @@ n
  
 …
  
-251986	b
+252183	b
 n
  
  
@@ -249037,7 +249234,7 @@ x
  
 …
  
-251997	x
+252194	x
 r
 t
  
@@ -249057,7 +249254,7 @@ n
  
 …
  
-252018	k
+252215	k
 s
 a
  
@@ -249073,11 +249270,11 @@ n
  
 …
  
-252035	t
+252232	t
  
 …
  
-252040	ṯ
+252237	ṯ
 r
 t
 n
@@ -249093,7 +249290,7 @@ u
 r
 š
 x
-252057	ḥ
+252254	ḥ
 y
 i
 l
@@ -249156,7 +249353,7 @@ r
 k
 b
 t
-252122	 
+252319	 
 …
  
 y
@@ -249260,7 +249457,7 @@ x
  
 …
  
-252228	 
+252425	 
 …
  
 x
@@ -249289,7 +249486,7 @@ x
  
 …
  
-252259	 
+252456	 
 …
 m
 r
@@ -249340,7 +249537,7 @@ t
  
 …
  
-252312	 
+252509	 
 …
  
 x
@@ -249370,7 +249567,7 @@ x
  
 …
  
-252344	 
+252541	 
 …
  
  
@@ -249414,7 +249611,7 @@ y
  
 …
  
-252390	 
+252587	 
 …
  
  
@@ -249426,7 +249623,7 @@ y
  
 …
  
-252404	b
+252601	b
 x
  
 …
@@ -249437,7 +249634,7 @@ m
  
 …
  
-252416	n
+252613	n
 ʿ
  
 …
@@ -249447,7 +249644,7 @@ l
  
 …
  
-252429	 
+252626	 
 …
  
 x
@@ -249511,7 +249708,7 @@ x
  
 …
  
-252495	x
+252692	x
  
 …
  
@@ -249539,7 +249736,7 @@ x
  
 …
  
-252525	a
+252722	a
 ġ
 l
  
@@ -249565,7 +249762,7 @@ n
  
 …
  
-252553	 
+252750	 
 …
  
 x
@@ -249584,7 +249781,7 @@ r
  
 …
  
-252574	 
+252771	 
 …
  
 x
@@ -249629,7 +249826,7 @@ k
  
 …
  
-252621	 
+252818	 
 …
  
 x
@@ -249676,7 +249873,7 @@ x
  
 …
  
-252669	 
+252866	 
 …
  
 ṯ
@@ -249694,14 +249891,14 @@ x
  
 …
  
-252688	 
+252885	 
 …
  
 x
  
 …
  
-252697	 
+252894	 
 …
  
 x
@@ -249725,7 +249922,7 @@ x
  
 …
  
-252723	i
+252920	i
 r
 y
 n
@@ -249753,7 +249950,7 @@ h
  
 …
  
-252753	p
+252950	p
 l
  
 …
@@ -249777,7 +249974,7 @@ t
  
 …
  
-252779	b
+252976	b
 n
  
 …
@@ -249797,7 +249994,7 @@ n
  
 …
  
-252800	s
+252997	s
 p
 r
  
@@ -249807,7 +250004,7 @@ r
  
 …
  
-252812	 
+253009	 
 …
  
 š
@@ -249839,7 +250036,7 @@ d
  
 …
  
-252846	 
+253043	 
 …
  
 r
@@ -249867,7 +250064,7 @@ p
  
 …
  
-252876	 
+253073	 
 …
  
  
@@ -249921,7 +250118,7 @@ x
  
 …
  
-252932	 
+253129	 
 …
  
 w
@@ -249948,7 +250145,7 @@ h
  
 …
  
-252960	 
+253157	 
 …
  
 a
@@ -249962,7 +250159,7 @@ w
 b
 t
 h
-252975	 
+253172	 
 …
  
 w
@@ -249970,7 +250167,7 @@ w
 b
 t
 h
-252986	b
+253183	b
 n
  
  
@@ -249978,7 +250175,7 @@ x
  
 …
  
-252995	b
+253192	b
 n
  
  
@@ -249987,7 +250184,7 @@ g
  
 …
  
-253005	b
+253202	b
 ʿ
 l
  
@@ -250019,7 +250216,7 @@ n
  
 …
  
-253039	 
+253236	 
 …
  
 w
@@ -250028,7 +250225,7 @@ w
  
 …
  
-253049	 
+253246	 
 …
  
 g
@@ -250040,7 +250237,7 @@ l
  
 …
  
-253062	 
+253259	 
 …
  
 x
@@ -250052,7 +250249,7 @@ w
  
 …
  
-253075	 
+253272	 
 …
  
 n
@@ -250062,7 +250259,7 @@ w
  
 …
  
-253087	 
+253284	 
 …
  
 g
@@ -250094,7 +250291,7 @@ x
  
 …
  
-253120	 
+253317	 
 …
  
 ḫ
@@ -250115,7 +250312,7 @@ k
  
 …
  
-253143	b
+253340	b
 n
  
  
@@ -250123,7 +250320,7 @@ m
  
 …
  
-253152	b
+253349	b
 n
  
  
@@ -250131,14 +250328,14 @@ n
  
 …
  
-253161	b
+253358	b
 n
  
 .
  
 …
  
-253170	 
+253367	 
 …
  
 s
@@ -250146,7 +250343,7 @@ k
  
 …
  
-253179	 
+253376	 
 …
  
 ṯ
@@ -250158,7 +250355,7 @@ x
  
 …
  
-253192	 
+253389	 
 …
  
 ḫ
@@ -250167,7 +250364,7 @@ m
  
 …
  
-253203	 
+253400	 
 …
  
 a
@@ -250179,7 +250376,7 @@ n
  
 …
  
-253216	 
+253413	 
 …
  
 ḫ
@@ -250189,7 +250386,7 @@ n
  
 …
  
-253227	 
+253424	 
 …
  
 a
@@ -250200,7 +250397,7 @@ z
  
 …
  
-253239	 
+253436	 
 …
  
 m
@@ -250212,7 +250409,7 @@ x
  
 …
  
-253252	 
+253449	 
 …
  
 x
@@ -250222,7 +250419,7 @@ x
  
 …
  
-253263	 
+253460	 
 …
  
 x
@@ -250230,7 +250427,7 @@ r
  
 …
  
-253273	 
+253470	 
 …
  
  
@@ -250278,7 +250475,7 @@ t
  
 …
  
-253324	 
+253521	 
 …
  
 ś
@@ -250298,7 +250495,7 @@ t
  
 …
  
-253345	 
+253542	 
 …
  
  
@@ -250328,7 +250525,7 @@ r
  
 …
  
-253377	 
+253574	 
 …
  
 b
@@ -250376,7 +250573,7 @@ n
  
 …
  
-253427	a
+253624	a
 r
 b
 ʿ
@@ -250392,194 +250589,6 @@ b
  
 b
 t
- 
- 
-…
- 
-253449	 
-…
- 
-š
-x
- 
-…
- 
- 
-…
- 
-ḫ
- 
- 
-ṯ
-ṯ
- 
- 
- 
-…
- 
- 
-…
- 
-m
-a
-t
- 
- 
-a
-r
-b
-ʿ
-m
- 
-…
- 
- 
-…
- 
-š
-b
-ʿ
- 
- 
- 
-…
- 
-253500	 
-…
- 
-.
- 
-a
-ḥ
-d
-m
- 
- 
-…
- 
- 
-…
- 
-.
- 
-a
-ḥ
-d
-m
- 
- 
-…
- 
- 
-…
- 
- 
- 
-a
-ḥ
-d
-m
- 
- 
-…
- 
- 
-…
- 
- 
- 
-a
-ḥ
-d
-m
- 
- 
-…
- 
- 
-…
- 
- 
- 
-a
-ḥ
-d
-m
- 
-…
- 
- 
-…
- 
-.
- 
-a
-ḥ
-d
-m
- 
-…
- 
- 
-…
- 
- 
-a
-ḥ
-d
-m
- 
-…
- 
-253589	 
-…
- 
-n
- 
- 
-x
- 
-…
- 
- 
-…
- 
-k
-b
-d
- 
- 
-x
- 
-…
- 
- 
-…
- 
-ʿ
-l
- 
-…
- 
-253621	 
-…
- 
-r
- 
- 
-l
- 
- 
-…
- 
- 
-…
- 
-r
- 
- 
-l
- 
  
  
 …
@@ -250587,6 +250596,194 @@ l
 253646	 
 …
  
+š
+x
+ 
+…
+ 
+ 
+…
+ 
+ḫ
+ 
+ 
+ṯ
+ṯ
+ 
+ 
+ 
+…
+ 
+ 
+…
+ 
+m
+a
+t
+ 
+ 
+a
+r
+b
+ʿ
+m
+ 
+…
+ 
+ 
+…
+ 
+š
+b
+ʿ
+ 
+ 
+ 
+…
+ 
+253697	 
+…
+ 
+.
+ 
+a
+ḥ
+d
+m
+ 
+ 
+…
+ 
+ 
+…
+ 
+.
+ 
+a
+ḥ
+d
+m
+ 
+ 
+…
+ 
+ 
+…
+ 
+ 
+ 
+a
+ḥ
+d
+m
+ 
+ 
+…
+ 
+ 
+…
+ 
+ 
+ 
+a
+ḥ
+d
+m
+ 
+ 
+…
+ 
+ 
+…
+ 
+ 
+ 
+a
+ḥ
+d
+m
+ 
+…
+ 
+ 
+…
+ 
+.
+ 
+a
+ḥ
+d
+m
+ 
+…
+ 
+ 
+…
+ 
+ 
+a
+ḥ
+d
+m
+ 
+…
+ 
+253786	 
+…
+ 
+n
+ 
+ 
+x
+ 
+…
+ 
+ 
+…
+ 
+k
+b
+d
+ 
+ 
+x
+ 
+…
+ 
+ 
+…
+ 
+ʿ
+l
+ 
+…
+ 
+253818	 
+…
+ 
+r
+ 
+ 
+l
+ 
+ 
+…
+ 
+ 
+…
+ 
+r
+ 
+ 
+l
+ 
+ 
+ 
+…
+ 
+253843	 
+…
+ 
 x
 n
  
@@ -250620,7 +250817,7 @@ m
 d
 …
  
-253684	š
+253881	š
 d
  
  
@@ -250638,7 +250835,7 @@ d
  
 …
  
-253703	b
+253900	b
 n
  
  
@@ -250683,7 +250880,7 @@ n
  
 …
  
-253750	 
+253947	 
 …
  
 x
@@ -250729,7 +250926,7 @@ x
  
 …
  
-253798	b
+253995	b
 n
  
  
@@ -250751,7 +250948,7 @@ x
  
 …
  
-253822	 
+254019	 
 …
  
 x
@@ -250799,7 +250996,7 @@ l
  
 …
  
-253872	 
+254069	 
 …
  
 ṯ
@@ -250808,7 +251005,7 @@ l
  
 …
  
-253882	 
+254079	 
 …
  
 x
@@ -250819,7 +251016,7 @@ d
  
 …
  
-253895	s
+254092	s
 p
 r
  
@@ -250840,7 +251037,7 @@ b
 g
 r
 x
-253917	 
+254114	 
 …
  
 i
@@ -250855,12 +251052,12 @@ d
  
 …
  
-253933	 
+254130	 
 …
  
 x
 h
-253940	b
+254137	b
 n
  
 …
@@ -250897,7 +251094,7 @@ w
  
 …
  
-253979	b
+254176	b
 d
  
  
@@ -250954,7 +251151,7 @@ n
  
 …
  
-254038	 
+254235	 
 …
  
  
@@ -250970,7 +251167,7 @@ x
 ṣ
 m
 l
-254055	 
+254252	 
 …
  
 s
@@ -250998,7 +251195,7 @@ x
  
 …
  
-254085	b
+254282	b
 n
  
  
@@ -251046,7 +251243,7 @@ x
  
 …
  
-254134	ḥ
+254331	ḥ
 r
 š
  
@@ -251094,7 +251291,7 @@ n
  
 …
  
-254184	 
+254381	 
 …
  
 m
@@ -251106,7 +251303,7 @@ b
 h
 r
 y
-254198	 
+254395	 
 …
  
  
@@ -251224,7 +251421,7 @@ x
  
 …
  
-254317	 
+254514	 
  
  
  
@@ -251245,7 +251442,7 @@ l
  
  
  
-254339	ḫ
+254536	ḫ
 m
 š
  
@@ -251256,7 +251453,7 @@ t
  
 …
  
-254352	m
+254549	m
 r
 k
 b
@@ -251320,7 +251517,7 @@ t
  
 …
  
-254418	 
+254615	 
 …
  
 ṯ
@@ -251391,7 +251588,7 @@ m
  
 …
  
-254490	 
+254687	 
 …
  
 ʿ
@@ -251455,7 +251652,7 @@ x
 š
 r
 t
-254556	ẓ
+254753	ẓ
 r
 n
  
@@ -251529,7 +251726,7 @@ m
  
 …
  
-254631	s
+254828	s
 p
 r
  
@@ -251570,7 +251767,7 @@ d
  
 …
  
-254674	 
+254871	 
 …
  
 s
@@ -251581,7 +251778,7 @@ n
 q
 r
 t
-254687	 
+254884	 
 …
  
 x
@@ -251592,15 +251789,15 @@ l
  
 …
  
-254699	 
+254896	 
 …
  
 t
-254704	 
+254901	 
 …
  
 t
-254711	ṯ
+254908	ṯ
 n
 n
  
@@ -251626,7 +251823,7 @@ n
  
 …
  
-254738	 
+254935	 
 …
 d
 t
@@ -251666,7 +251863,7 @@ t
  
 t
 h
-254780	w
+254977	w
  
 .
  
@@ -251703,7 +251900,7 @@ d
  
 …
  
-254818	ʿ
+255015	ʿ
 š
 r
  
@@ -251734,7 +251931,7 @@ s
  
 …
  
-254851	 
+255048	 
 …
  
 y
@@ -251796,7 +251993,7 @@ y
  
 …
  
-254914	k
+255111	k
  
 …
  
@@ -251820,7 +252017,7 @@ n
  
 …
  
-254939	 
+255136	 
 …
  
 b
@@ -251834,7 +252031,7 @@ y
  
 y
 n
-254954	s
+255151	s
 p
 r
  
@@ -251879,7 +252076,7 @@ h
  
 …
  
-255000	 
+255197	 
 …
  
 d
@@ -251930,7 +252127,7 @@ x
  
 …
  
-255053	 
+255250	 
 …
  
 b
@@ -251984,7 +252181,7 @@ g
  
 …
  
-255109	 
+255306	 
 …
  
 ṭ
@@ -252025,7 +252222,7 @@ n
  
 …
  
-255152	 
+255349	 
 …
  
  
@@ -252050,7 +252247,7 @@ n
  
  
 1
-255179	b
+255376	b
 n
  
  
@@ -252080,7 +252277,7 @@ n
  
 …
  
-255212	 
+255409	 
 …
  
 x
@@ -252128,7 +252325,7 @@ x
  
 …
  
-255262	ṣ
+255459	ṣ
 q
 n
  
@@ -252149,7 +252346,7 @@ l
  
 …
  
-255285	 
+255482	 
 …
  
 n
@@ -252164,7 +252361,7 @@ m
 …
  
 ḥ
-255302	 
+255499	 
 …
  
 l
@@ -252206,7 +252403,7 @@ r
  
 …
  
-255346	 
+255543	 
 …
  
 x
@@ -252248,7 +252445,7 @@ m
  
 …
  
-255390	w
+255587	w
  
  
 n
@@ -252331,7 +252528,7 @@ h
  
 …
  
-255474	 
+255671	 
 …
  
 š
@@ -252400,7 +252597,7 @@ t
 ṯ
 t
 m
-255544	 
+255741	 
 …
  
 y
@@ -252453,7 +252650,7 @@ a
 r
 b
 ʿ
-255599	 
+255796	 
 …
  
 x
@@ -252508,14 +252705,14 @@ r
  
 …
  
-255655	š
+255852	š
 b
 r
 m
  
 …
  
-255664	b
+255861	b
  
 …
  
@@ -252537,7 +252734,7 @@ x
  
 …
  
-255688	x
+255885	x
 s
 r
 x
@@ -252564,7 +252761,7 @@ b
  
 …
  
-255716	m
+255913	m
 r
 d
  
@@ -252577,7 +252774,7 @@ m
  
 …
  
-255731	 
+255928	 
 …
  
 ṣ
@@ -252597,7 +252794,7 @@ d
  
 …
  
-255752	 
+255949	 
 …
  
 ṣ
@@ -252608,7 +252805,7 @@ m
  
 …
  
-255764	 
+255961	 
 …
  
 x
@@ -252620,7 +252817,7 @@ d
  
 …
  
-255778	 
+255975	 
 …
  
 x
@@ -252639,7 +252836,7 @@ r
 ḥ
 r
 ṣ
-255799	w
+255996	w
  
  
 n
@@ -252681,7 +252878,7 @@ n
  
 …
  
-255843	 
+256040	 
 …
  
  
@@ -252696,7 +252893,7 @@ l
  
 …
  
-255859	 
+256056	 
 …
  
  
@@ -252712,7 +252909,7 @@ d
  
 …
  
-255876	 
+256073	 
 …
  
 ṯ
@@ -252723,7 +252920,7 @@ l
  
 …
  
-255890	 
+256087	 
 …
  
 x
@@ -252736,7 +252933,7 @@ m
  
 …
  
-255904	 
+256101	 
 …
  
 x
@@ -252750,7 +252947,7 @@ n
  
 …
  
-255919	 
+256116	 
 …
  
 l
@@ -252760,7 +252957,7 @@ t
  
 …
  
-255931	 
+256128	 
 …
  
 x
@@ -252871,7 +253068,7 @@ n
 ḥ
 l
 h
-256044	 
+256241	 
 …
  
 x
@@ -252911,7 +253108,7 @@ r
  
 …
  
-256085	 
+256282	 
 …
  
 ʿ
@@ -252941,7 +253138,7 @@ x
  
 …
  
-256116	b
+256313	b
 n
  
  
@@ -253000,7 +253197,7 @@ a
  
 …
  
-256177	 
+256374	 
 …
  
 ṣ
@@ -253059,7 +253256,7 @@ r
  
 …
  
-256238	d
+256435	d
  
  
 x
@@ -253103,7 +253300,7 @@ m
  
 …
  
-256284	 
+256481	 
 …
  
 ṣ
@@ -253117,7 +253314,7 @@ n
  
 …
  
-256299	 
+256496	 
 …
  
 ʿ
@@ -253148,7 +253345,7 @@ x
  
 …
  
-256332	 
+256529	 
 …
  
  
@@ -253157,216 +253354,216 @@ n
  
 .
  
-…
- 
-256344	 
-…
- 
- 
-b
-n
- 
- 
- 
-…
- 
-256356	 
-…
- 
- 
-b
-n
- 
- 
-x
- 
-…
- 
-256369	 
-…
- 
-b
-n
- 
- 
- 
-…
- 
-256382	 
-…
- 
- 
- 
-1
- 
-…
-y
-m
-i
-l
- 
- 
-1
- 
-…
- 
-ġ
-l
-p
- 
- 
-1
- 
-…
- 
-n
-z
-ʿ
-n
- 
- 
-1
-256417	 
-…
- 
-ʿ
-š
-r
- 
- 
-ś
-ś
-w
-n
- 
-…
- 
- 
-…
- 
-x
-y
- 
- 
- 
-…
- 
- 
-…
- 
-x
- 
- 
-b
- 
-l
- 
-…
- 
- 
-…
- 
-x
-l
-m
-y
- 
-…
- 
- 
-…
- 
-m
-i
-d
-ḫ
-y
- 
-…
- 
- 
-…
- 
-x
- 
-…
- 
-256484	 
-…
- 
-m
-l
-ṣ
- 
-…
- 
- 
-…
- 
-x
-t
-n
- 
-…
- 
- 
-…
- 
-ġ
-l
-b
- 
-…
- 
- 
-…
- 
-b
-ʿ
-l
- 
-…
- 
- 
-…
- 
-x
-d
-x
- 
-…
- 
- 
-…
- 
-d
- 
-…
- 
-256537	 
 …
  
 256541	 
 …
  
-x
+ 
+b
 n
-256547	 
+ 
+ 
+ 
 …
  
-ṣ
-t
 256553	 
 …
  
  
+b
+n
+ 
+ 
+x
+ 
+…
+ 
+256566	 
+…
+ 
+b
+n
+ 
+ 
+ 
+…
+ 
+256579	 
+…
+ 
+ 
+ 
+1
+ 
+…
+y
+m
+i
+l
+ 
+ 
+1
+ 
+…
+ 
+ġ
+l
+p
+ 
+ 
+1
+ 
+…
+ 
+n
+z
+ʿ
+n
+ 
+ 
+1
+256614	 
+…
+ 
+ʿ
+š
+r
+ 
+ 
+ś
+ś
+w
+n
+ 
 …
  
  
 …
  
 x
-256564	 
+y
+ 
+ 
+ 
+…
+ 
+ 
+…
+ 
+x
+ 
+ 
+b
+ 
+l
+ 
+…
+ 
+ 
+…
+ 
+x
+l
+m
+y
+ 
+…
+ 
+ 
+…
+ 
+m
+i
+d
+ḫ
+y
+ 
+…
+ 
+ 
+…
+ 
+x
+ 
+…
+ 
+256681	 
+…
+ 
+m
+l
+ṣ
+ 
+…
+ 
+ 
+…
+ 
+x
+t
+n
+ 
+…
+ 
+ 
+…
+ 
+ġ
+l
+b
+ 
+…
+ 
+ 
+…
+ 
+b
+ʿ
+l
+ 
+…
+ 
+ 
+…
+ 
+x
+d
+x
+ 
+…
+ 
+ 
+…
+ 
+d
+ 
+…
+ 
+256734	 
+…
+ 
+256738	 
+…
+ 
+x
+n
+256744	 
+…
+ 
+ṣ
+t
+256750	 
+…
+ 
+ 
+…
+ 
+ 
+…
+ 
+x
+256761	 
 …
  
 x
@@ -253389,7 +253586,7 @@ t
 s
 k
 n
-256588	 
+256785	 
 …
  
 ʿ
@@ -253415,7 +253612,7 @@ y
 …
  
 r
-256616	x
+256813	x
  
 …
  
@@ -253487,7 +253684,7 @@ b
  
 …
  
-256690	 
+256887	 
 …
  
  
@@ -253566,7 +253763,7 @@ x
  
 …
  
-256770	t
+256967	t
 š
 ʿ
 m
@@ -253596,7 +253793,7 @@ t
 ś
 w
 m
-256801	ṯ
+256998	ṯ
 ṯ
 m
  
@@ -253612,7 +253809,7 @@ d
 a
 y
 m
-256818	a
+257015	a
 r
 b
 ʿ
@@ -253630,7 +253827,7 @@ d
 d
 n
 n
-256838	 
+257035	 
 …
  
 b
@@ -253663,7 +253860,7 @@ a
  
 …
  
-256872	 
+257069	 
 …
  
  
@@ -253734,7 +253931,7 @@ n
  
  
 5
-256944	 
+257141	 
 …
  
  
@@ -253749,7 +253946,7 @@ p
  
 …
  
-256961	 
+257158	 
 …
  
 x
@@ -253792,7 +253989,7 @@ n
  
 …
  
-257006	š
+257203	š
 d
  
 .
@@ -253817,7 +254014,7 @@ b
  
 …
  
-257033	 
+257230	 
 …
  
  
@@ -253842,7 +254039,7 @@ x
  
 …
  
-257060	 
+257257	 
 …
  
 l
@@ -253867,7 +254064,7 @@ x
  
 …
  
-257087	 
+257284	 
 …
  
 x
@@ -253896,7 +254093,7 @@ y
  
 …
  
-257118	w
+257315	w
  
  
 n
@@ -253924,7 +254121,7 @@ h
  
 …
  
-257148	 
+257345	 
 …
  
  
@@ -253963,7 +254160,7 @@ n
  
 …
  
-257188	 
+257385	 
 …
  
  
@@ -254290,7 +254487,7 @@ r
  
 …
  
-257516	y
+257713	y
  
 …
  
@@ -254446,7 +254643,7 @@ n
 m
 d
 ʿ
-257673	š
+257870	š
 m
 ʿ
 n
@@ -254490,7 +254687,7 @@ n
 d
 q
 n
-257718	ʿ
+257915	ʿ
 b
 d
 ʿ
@@ -254533,7 +254730,7 @@ i
 l
 h
 d
-257762	b
+257959	b
 n
 i
 l
@@ -254564,7 +254761,7 @@ x
 x
 a
 b
-257794	y
+257991	y
 ṣ
 ḥ
 m
@@ -254594,7 +254791,7 @@ m
 n
 ḥ
 m
-257825	ʿ
+258022	ʿ
 p
 ṯ
 r
@@ -254644,7 +254841,7 @@ n
 q
 r
 t
-257876	n
+258073	n
 ġ
 r
  
@@ -254673,7 +254870,7 @@ p
 m
 l
 k
-257906	ṯ
+258103	ṯ
 ġ
 r
 m
@@ -254716,7 +254913,7 @@ n
 ġ
 r
 n
-257950	š
+258147	š
 i
 b
  
@@ -254748,7 +254945,7 @@ m
 r
 ṭ
 n
-257983	ḫ
+258180	ḫ
 ḏ
 ġ
 l
@@ -254779,7 +254976,7 @@ n
 s
 b
 d
-258015	š
+258212	š
 r
 m
  
@@ -254804,7 +255001,7 @@ x
 g
 p
 n
-258041	ḥ
+258238	ḥ
 r
 š
  
@@ -254867,7 +255064,7 @@ b
 n
 i
 l
-258105	ʿ
+258302	ʿ
 d
 n
  
@@ -254887,7 +255084,7 @@ n
 ṭ
 b
 m
-258126	t
+258323	t
 d
 ġ
 l
@@ -254909,7 +255106,7 @@ k
 l
 ḏ
 y
-258149	t
+258346	t
 d
 n
  
@@ -254943,7 +255140,7 @@ x
 x
 l
 g
-258184	ḥ
+258381	ḥ
 r
 š
  
@@ -254985,7 +255182,7 @@ x
 x
 x
 n
-258227	n
+258424	n
 s
 k
  
@@ -255041,7 +255238,7 @@ d
 q
 n
  
-258284	ḥ
+258481	ḥ
 r
 ṯ
 m
@@ -255066,7 +255263,7 @@ m
  
 …
  
-258310	ḥ
+258507	ḥ
 r
 š
  
@@ -255104,7 +255301,7 @@ t
 r
 t
 n
-258349	x
+258546	x
 k
 m
 m
@@ -255176,7 +255373,7 @@ n
 s
 n
 y
-258422	n
+258619	n
 s
 k
  
@@ -255251,7 +255448,7 @@ y
 d
 l
 n
-258498	b
+258695	b
 ʿ
 l
  
@@ -255270,7 +255467,7 @@ n
 y
 t
 n
-258518	b
+258715	b
 ʿ
 l
  
@@ -255297,7 +255494,7 @@ a
 g
 y
 n
-258546	m
+258743	m
 n
 n
  
@@ -255320,7 +255517,7 @@ r
 y
 ṣ
 r
-258570	t
+258767	t
 g
 ġ
 l
@@ -255335,7 +255532,7 @@ m
 d
 d
 m
-258586	 
+258783	 
 …
  
 x
@@ -255758,7 +255955,7 @@ t
 y
  
 6
-259010	y
+259207	y
 p
 r
  
@@ -255969,7 +256166,7 @@ m
  
 2
 1
-259222	š
+259419	š
 l
 m
 ḫ
@@ -256307,13 +256504,13 @@ m
  
 1
 0
-259561	k
+259758	k
 b
 s
 m
  
 8
-259568	i
+259765	i
 n
 š
 t
@@ -256321,7 +256518,7 @@ t
 2
 5
 x
-259577	1
+259774	1
  
 l
 i
@@ -256418,7 +256615,7 @@ U
 M
 E
 Š
-259675	3
+259872	3
  
 l
 i
@@ -256454,7 +256651,7 @@ R
 M
 E
 Š
-259712	m
+259909	m
 i
 ḫ
 d
@@ -256642,7 +256839,7 @@ x
  
  
 1
-259901	b
+260098	b
 n
  
  
@@ -256874,7 +257071,7 @@ n
 …
  
 x
-260135	b
+260332	b
 n
  
 x
@@ -256943,7 +257140,7 @@ n
  
 …
  
-260207	 
+260404	 
 …
  
  
@@ -257025,7 +257222,7 @@ x
  
 …
  
-260291	 
+260488	 
 …
  
 ḫ
@@ -257134,7 +257331,7 @@ b
 n
  
 1
-260402	 
+260599	 
 …
  
 x
@@ -257147,7 +257344,7 @@ n
  
 …
  
-260416	 
+260613	 
 …
  
 i
@@ -257185,7 +257382,7 @@ n
 u
 n
 n
-260457	 
+260654	 
 …
  
 x
@@ -257345,7 +257542,7 @@ q
 a
 l
 p
-260618	b
+260815	b
 n
 š
 m
@@ -257853,7 +258050,7 @@ r
  
  
 1
-261127	b
+261324	b
 n
  
  
@@ -257863,7 +258060,7 @@ l
  
  
 1
-261138	b
+261335	b
 n
  
  
@@ -258155,7 +258352,7 @@ b
 l
  
 x
-261431	b
+261628	b
  
 .
  
@@ -258215,7 +258412,7 @@ y
 m
 r
 m
-261492	b
+261689	b
  
  
 g
@@ -258276,7 +258473,7 @@ d
 b
 r
 m
-261554	b
+261751	b
  
  
 g
@@ -258320,7 +258517,7 @@ d
 b
 r
 m
-261599	b
+261796	b
  
  
 u
@@ -258400,7 +258597,7 @@ r
 k
 b
 t
-261680	b
+261877	b
  
  
 a
@@ -258435,7 +258632,7 @@ b
 n
 š
 m
-261716	b
+261913	b
  
  
 g
@@ -258468,7 +258665,7 @@ b
 n
 š
 m
-261750	b
+261947	b
  
  
 ẓ
@@ -258503,7 +258700,7 @@ b
 n
 š
 m
-261786	b
+261983	b
  
  
 ġ
@@ -258574,7 +258771,7 @@ b
 n
 š
 m
-261858	b
+262055	b
  
  
 g
@@ -258832,7 +259029,7 @@ x
  
 …
  
-262117	ś
+262314	ś
 n
 r
  
@@ -258884,7 +259081,7 @@ b
  
 …
  
-262170	g
+262367	g
 l
 ʿ
 d
@@ -258909,7 +259106,7 @@ x
 x
 n
 b
-262196	n
+262393	n
 n
 u
  
@@ -258924,7 +259121,7 @@ m
  
 …
  
-262212	x
+262409	x
 x
 y
  
@@ -258957,7 +259154,7 @@ x
  
 …
  
-262247	 
+262444	 
 …
  
 ṯ
@@ -258988,7 +259185,7 @@ b
  
 …
  
-262279	 
+262476	 
 …
  
 ṯ
@@ -259009,7 +259206,7 @@ x
  
 …
  
-262302	l
+262499	l
 b
 n
 m
@@ -259107,7 +259304,7 @@ y
  
 …
  
-262401	m
+262598	m
 r
 y
 n
@@ -259262,7 +259459,7 @@ x
  
 …
  
-262557	n
+262754	n
 q
 d
 m
@@ -259578,7 +259775,7 @@ m
  
 …
  
-262874	 
+263071	 
 …
  
 ṯ
@@ -259637,7 +259834,7 @@ u
 ṯ
 p
 t
-262934	b
+263131	b
  
  
 a
@@ -259707,7 +259904,7 @@ b
 š
 r
 m
-263005	b
+263202	b
  
  
 u
@@ -259767,7 +259964,7 @@ k
 a
 ḥ
 t
-263066	b
+263263	b
  
  
 s
@@ -259799,7 +259996,7 @@ d
 m
 q
 b
-263099	b
+263296	b
  
  
 g
@@ -259840,7 +260037,7 @@ d
 m
 q
 b
-263141	b
+263338	b
  
  
 g
@@ -259877,7 +260074,7 @@ d
 m
 q
 b
-263179	b
+263376	b
  
 .
  
@@ -259919,7 +260116,7 @@ d
 m
 q
 b
-263222	b
+263419	b
  
  
 g
@@ -259960,7 +260157,7 @@ d
 m
 q
 b
-263264	b
+263461	b
  
 .
  
@@ -260003,7 +260200,7 @@ d
 m
 q
 b
-263308	b
+263505	b
  
  
 ḫ
@@ -260093,7 +260290,7 @@ d
 ṯ
 l
 ṯ
-263399	a
+263596	a
 r
 b
 ʿ
@@ -260119,7 +260316,7 @@ d
 p
 w
 t
-263426	ṯ
+263623	ṯ
 m
 n
  
@@ -260133,7 +260330,7 @@ p
 ṯ
 t
 m
-263441	k
+263638	k
 k
 r
 m
@@ -260164,7 +260361,7 @@ n
 ṣ
 r
 p
-263473	s
+263670	s
 p
 r
  
@@ -260357,7 +260554,7 @@ b
  
 l
 h
-263667	 
+263864	 
 …
  
  
@@ -260509,7 +260706,7 @@ t
  
 …
  
-263821	u
+264018	u
 b
  
  
@@ -260592,7 +260789,7 @@ r
  
 …
  
-263906	x
+264103	x
 x
 x
  
@@ -260608,7 +260805,7 @@ u
 š
 k
 n
-263923	a
+264120	a
 ḥ
 d
  
@@ -260636,7 +260833,7 @@ q
 ʿ
 r
 t
-263952	ṯ
+264149	ṯ
 ṯ
  
 ʿ
@@ -260653,7 +260850,7 @@ l
 p
 n
 t
-263970	ṯ
+264167	ṯ
 ṯ
  
  
@@ -260669,7 +260866,7 @@ q
 ʿ
 r
 t
-263987	ʿ
+264184	ʿ
 š
 r
  
@@ -260690,7 +260887,7 @@ q
 ʿ
 r
 t
-264009	a
+264206	a
 r
 b
 ʿ
@@ -260710,7 +260907,7 @@ q
 ʿ
 r
 t
-264030	ṯ
+264227	ṯ
 ṯ
  
 n
@@ -260730,7 +260927,7 @@ q
 ʿ
 r
 t
-264051	s
+264248	s
 p
 r
  
@@ -260769,7 +260966,7 @@ n
 ḥ
 l
 h
-264091	š
+264288	š
 d
  
  
@@ -260792,7 +260989,7 @@ n
 ḥ
 l
 h
-264115	š
+264312	š
 d
  
  
@@ -260827,7 +261024,7 @@ n
 q
 r
 t
-264151	š
+264348	š
 d
  
  
@@ -260868,7 +261065,7 @@ n
 ḥ
 l
 h
-264193	š
+264390	š
 d
  
  
@@ -260892,7 +261089,7 @@ n
 ḥ
 l
 h
-264218	š
+264415	š
 d
  
  
@@ -260913,7 +261110,7 @@ l
 q
 r
 t
-264240	š
+264437	š
 d
  
  
@@ -260938,7 +261135,7 @@ n
 ḥ
 l
 h
-264266	š
+264463	š
 d
  
  
@@ -260962,7 +261159,7 @@ n
 ḥ
 l
 h
-264291	š
+264488	š
 d
  
  
@@ -260994,7 +261191,7 @@ n
 ḥ
 l
 h
-264324	š
+264521	š
 d
  
  
@@ -261015,7 +261212,7 @@ n
 ʿ
 d
 b
-264346	š
+264543	š
 d
  
  
@@ -261041,7 +261238,7 @@ d
 q
 r
 t
-264373	š
+264570	š
 d
  
  
@@ -261065,7 +261262,7 @@ n
 ḥ
 l
 h
-264398	š
+264595	š
 d
  
  
@@ -261093,7 +261290,7 @@ l
 q
 r
 t
-264427	š
+264624	š
 d
  
  
@@ -261120,7 +261317,7 @@ l
 q
 r
 t
-264455	š
+264652	š
 d
  
  
@@ -261154,7 +261351,7 @@ n
 ḥ
 l
 h
-264490	š
+264687	š
 d
  
  
@@ -261175,7 +261372,7 @@ n
 ʿ
 d
 b
-264512	š
+264709	š
 d
  
  
@@ -261210,7 +261407,7 @@ n
 ḥ
 l
 h
-264548	š
+264745	š
 d
  
  
@@ -261288,7 +261485,7 @@ l
  
 …
  
-264627	k
+264824	k
 h
 n
 m
@@ -261399,7 +261596,7 @@ n
  
 …
  
-264739	 
+264936	 
 …
  
 m
@@ -261460,7 +261657,7 @@ m
 ʿ
 r
 b
-264801	x
+264998	x
 x
  
 x
@@ -262297,7 +262494,7 @@ t
 r
 y
 n
-265639	t
+265836	t
 g
 m
 r
@@ -262377,7 +262574,7 @@ a
 l
 p
 m
-265720	t
+265917	t
 g
 m
 r
@@ -262469,7 +262666,7 @@ a
 l
 p
 m
-265813	t
+266010	t
 g
 m
 r
@@ -262560,7 +262757,7 @@ a
 l
 p
 m
-265905	t
+266102	t
 g
 m
 r
@@ -262652,7 +262849,7 @@ r
 b
 d
 m
-265998	t
+266195	t
 g
 m
 r
@@ -262736,7 +262933,7 @@ a
 l
 p
 m
-266083	t
+266280	t
 g
 m
 r
@@ -262819,7 +263016,7 @@ a
 l
 p
 m
-266167	t
+266364	t
 g
 m
 r
@@ -262894,7 +263091,7 @@ a
 l
 p
 m
-266244	 
+266441	 
 …
  
 x
@@ -263002,7 +263199,7 @@ b
 …
  
 l
-266354	 
+266551	 
 …
  
 š
@@ -263031,7 +263228,7 @@ d
  
 …
  
-266385	 
+266582	 
 …
  
 x
@@ -263049,16 +263246,16 @@ h
 n
 k
 t
-266404	 
+266601	 
 …
  
-266408	 
+266605	 
 …
  
 x
 x
 x
-266416	 
+266613	 
 …
  
 š
@@ -263102,7 +263299,7 @@ l
  
 …
  
-266461	 
+266658	 
 …
  
 x
@@ -263179,7 +263376,7 @@ m
  
 …
  
-266540	 
+266737	 
 …
  
 x
@@ -263204,12 +263401,12 @@ l
  
 x
 x
-266567	x
+266764	x
 x
  
 …
  
-266573	m
+266770	m
 r
 x
  
@@ -263227,14 +263424,14 @@ d
  
 …
  
-266594	 
+266791	 
 …
  
 x
  
 …
  
-266602	 
+266799	 
 …
  
 m
@@ -263246,7 +263443,7 @@ z
 ʿ
 n
 t
-266615	 
+266812	 
 …
  
 š
@@ -263261,7 +263458,7 @@ d
 k
 r
 m
-266631	 
+266828	 
 …
  
 x
@@ -263277,7 +263474,7 @@ z
 ʿ
 n
 t
-266648	 
+266845	 
 …
  
 l
@@ -263292,7 +263489,7 @@ z
 ʿ
 n
 t
-266664	 
+266861	 
 …
  
 l
@@ -263307,7 +263504,7 @@ z
 ʿ
 n
 t
-266680	 
+266877	 
 …
  
 m
@@ -263319,7 +263516,7 @@ z
 ʿ
 n
 t
-266694	 
+266891	 
 …
  
  
@@ -263590,7 +263787,7 @@ i
  
 …
  
-266966	 
+267163	 
 …
  
 y
@@ -263655,7 +263852,7 @@ a
 y
 l
 y
-267032	š
+267229	š
 d
  
  
@@ -263767,202 +263964,202 @@ x
 x
 x
 y
-267145	 
-…
- 
-x
-n
- 
- 
-1
- 
-…
- 
- 
-…
- 
-i
-r
-š
-y
- 
- 
-1
- 
-…
- 
-267170	 
-…
- 
-m
-d
-r
-g
- 
- 
-1
- 
-…
- 
- 
-…
- 
-b
-t
-y
- 
- 
-1
- 
-…
- 
-267196	 
-…
- 
-m
-r
-ṭ
-n
- 
- 
-1
- 
-…
- 
- 
-…
- 
-ġ
-d
-d
-n
- 
-…
- 
-267220	ḏ
-m
-r
- 
- 
-r
- 
-…
- 
-w
- 
- 
-b
-r
-267235	b
-n
- 
- 
-i
-r
-x
- 
-x
-x
-x
-x
-x
-w
- 
- 
-r
-x
-x
- 
-x
-x
-x
-x
-x
- 
-b
-d
- 
- 
-y
-ḥ
-m
-n
-y
-r
-y
- 
-x
-x
-x
-x
- 
-x
-x
-x
- 
-b
-r
-y
-d
-n
- 
- 
-x
-x
-x
- 
-x
-x
-k
- 
- 
-k
-r
-y
-b
-n
- 
- 
-y
-d
-d
-x
-x
- 
-b
-r
-p
-r
-k
-l
- 
- 
-b
-ʿ
-l
- 
- 
-a
-n
-y
- 
- 
-d
- 
-b
-d
- 
- 
-a
-b
-r
- 
-…
- 
 267342	 
 …
  
 x
+n
+ 
+ 
+1
+ 
+…
+ 
+ 
+…
+ 
+i
+r
+š
+y
+ 
+ 
+1
+ 
+…
+ 
+267367	 
+…
+ 
+m
+d
+r
+g
+ 
+ 
+1
+ 
+…
+ 
+ 
+…
+ 
+b
+t
+y
+ 
+ 
+1
+ 
+…
+ 
+267393	 
+…
+ 
+m
+r
+ṭ
+n
+ 
+ 
+1
+ 
+…
+ 
+ 
+…
+ 
+ġ
+d
+d
+n
+ 
+…
+ 
+267417	ḏ
+m
+r
+ 
+ 
+r
+ 
+…
+ 
+w
+ 
+ 
+b
+r
+267432	b
+n
+ 
+ 
+i
+r
+x
+ 
+x
+x
+x
+x
+x
+w
+ 
+ 
+r
+x
+x
+ 
+x
+x
+x
+x
+x
+ 
+b
+d
+ 
+ 
+y
+ḥ
+m
+n
+y
+r
+y
+ 
+x
+x
+x
+x
+ 
+x
+x
+x
+ 
+b
+r
+y
+d
+n
+ 
+ 
+x
+x
+x
+ 
+x
+x
+k
+ 
+ 
+k
+r
+y
+b
+n
+ 
+ 
+y
+d
+d
+x
+x
+ 
+b
+r
+p
+r
+k
+l
+ 
+ 
+b
+ʿ
+l
+ 
+ 
+a
+n
+y
+ 
+ 
+d
+ 
+b
+d
+ 
+ 
+a
+b
+r
+ 
+…
+ 
+267539	 
+…
+ 
+x
 w
 y
 n
@@ -264090,7 +264287,7 @@ m
 k
 t
 y
-267474	 
+267671	 
 …
  
 y
@@ -264215,7 +264412,7 @@ a
 -
 n
 a
-267600	x
+267797	x
 x
 x
  
@@ -264261,7 +264458,7 @@ x
  
 …
  
-267647	p
+267844	p
 d
 n
  
@@ -264280,7 +264477,7 @@ x
  
 …
  
-267668	 
+267865	 
 …
  
 ś
@@ -264289,7 +264486,7 @@ w
  
 …
  
-267678	 
+267875	 
 …
  
 y
@@ -264343,7 +264540,7 @@ x
  
 …
  
-267734	x
+267931	x
 x
 x
  
@@ -264385,7 +264582,7 @@ x
  
 …
  
-267778	 
+267975	 
 …
  
 x
@@ -264413,7 +264610,7 @@ x
  
 …
  
-267807	 
+268004	 
 …
  
 x
@@ -264455,7 +264652,7 @@ x
  
 …
  
-267851	 
+268048	 
 …
  
 x
@@ -264501,7 +264698,7 @@ r
  
 …
  
-267899	 
+268096	 
 …
  
 x
@@ -264510,7 +264707,7 @@ x
  
 …
  
-267909	 
+268106	 
 …
  
 ḫ
@@ -264541,7 +264738,7 @@ x
  
 …
  
-267941	b
+268138	b
 n
 š
 m
@@ -264581,18 +264778,18 @@ x
  
 …
  
-267983	y
+268180	y
  
 …
  
  
 …
  
-267991	x
+268188	x
  
 …
  
-267997	b
+268194	b
 n
  
  
@@ -264619,7 +264816,7 @@ r
  
  
 3
-268026	 
+268223	 
 …
  
  
@@ -264641,7 +264838,7 @@ d
  
 …
  
-268050	 
+268247	 
 …
  
 p
@@ -264649,7 +264846,7 @@ y
  
 …
  
-268059	 
+268256	 
 …
  
 u
@@ -264699,7 +264896,7 @@ x
  
 …
  
-268110	x
+268307	x
 x
 x
 x
@@ -265138,7 +265335,7 @@ l
  
 …
  
-268551	b
+268748	b
  
  
 x
@@ -265775,7 +265972,7 @@ x
 š
 r
 m
-269189	 
+269386	 
 …
  
 x
@@ -265849,7 +266046,7 @@ l
  
 …
  
-269265	b
+269462	b
 n
  
  
@@ -265888,7 +266085,7 @@ n
  
 …
  
-269306	 
+269503	 
 …
  
  
@@ -265910,7 +266107,7 @@ m
 n
 ḥ
 l
-269329	 
+269526	 
 …
  
 ṯ
@@ -265944,7 +266141,7 @@ t
  
 …
  
-269364	 
+269561	 
 …
  
 ṯ
@@ -265965,19 +266162,19 @@ m
  
 …
  
-269387	 
+269584	 
 …
  
 x
-269392	 
+269589	 
 …
  
-269396	 
+269593	 
 …
  
 x
 x
-269402	 
+269599	 
 …
  
  
@@ -266071,7 +266268,7 @@ m
  
 1
 0
-269498	 
+269695	 
 …
  
  
@@ -266172,7 +266369,7 @@ d
 x
  
 ½
-269601	 
+269798	 
 …
  
 b
@@ -266247,7 +266444,7 @@ m
  
 1
 0
-269677	 
+269874	 
 …
  
 x
@@ -266281,7 +266478,7 @@ n
 ḥ
 l
 h
-269712	 
+269909	 
 …
  
  
@@ -266323,7 +266520,7 @@ x
  
 …
  
-269755	 
+269952	 
 …
  
 d
@@ -266335,7 +266532,7 @@ n
  
 …
  
-269769	 
+269966	 
 …
  
 x
@@ -266392,7 +266589,7 @@ r
  
 …
  
-269828	x
+270025	x
  
 …
  
@@ -266409,7 +266606,7 @@ p
  
 …
  
-269846	w
+270043	w
  
 .
  
@@ -266475,7 +266672,7 @@ n
  
 …
  
-269913	 
+270110	 
 …
  
 x
@@ -266520,7 +266717,7 @@ x
  
 …
  
-269959	 
+270156	 
 …
  
 r
@@ -266580,7 +266777,7 @@ x
  
 …
  
-270021	 
+270218	 
 …
  
 x
@@ -266614,7 +266811,7 @@ m
  
 …
  
-270057	 
+270254	 
 …
  
 x
@@ -266677,7 +266874,7 @@ t
  
 …
  
-270121	 
+270318	 
 …
  
 x
@@ -266692,7 +266889,7 @@ d
  
 …
  
-270138	 
+270335	 
 …
  
 x
@@ -266786,12 +266983,12 @@ t
 x
  
 x
-270234	i
+270431	i
 k
  
 …
  
-270240	a
+270437	a
 r
 b
 ʿ
@@ -266805,7 +267002,7 @@ x
  
 …
  
-270255	ṯ
+270452	ṯ
 ṯ
  
  
@@ -266829,7 +267026,7 @@ n
  
 …
  
-270281	x
+270478	x
  
 x
 x
@@ -266899,7 +267096,7 @@ x
  
 …
  
-270353	b
+270550	b
 n
  
  
@@ -266961,7 +267158,7 @@ r
  
 …
  
-270416	s
+270613	s
 p
 r
  
@@ -266970,7 +267167,7 @@ g
  
 …
  
-270426	i
+270623	i
 y
 t
 l
@@ -267001,7 +267198,7 @@ x
  
 …
  
-270458	n
+270655	n
 q
 d
 m
@@ -267097,7 +267294,7 @@ x
 …
  
 x
-270555	 
+270752	 
 …
  
 š
@@ -267558,7 +267755,7 @@ l
  
 …
  
-271017	ṯ
+271214	ṯ
 m
 r
  
@@ -267601,7 +267798,7 @@ r
  
 …
  
-271062	m
+271259	m
 g
 d
 l
@@ -267609,7 +267806,7 @@ y
  
 …
  
-271071	x
+271268	x
  
 …
  
@@ -267688,7 +267885,7 @@ q
  
 …
  
-271152	x
+271349	x
 x
  
 …
@@ -267793,7 +267990,7 @@ m
  
 …
  
-271258	z
+271455	z
 l
 y
 y
@@ -267808,7 +268005,7 @@ k
  
 …
  
-271274	l
+271471	l
 b
 n
 m
@@ -267825,7 +268022,7 @@ b
  
 …
  
-271292	b
+271489	b
 n
  
  
@@ -267937,7 +268134,7 @@ l
 ḥ
 d
 ṯ
-271405	w
+271602	w
  
  
 m
@@ -267969,7 +268166,7 @@ w
 k
 p
 ṯ
-271438	s
+271635	s
 p
 r
  
@@ -268069,7 +268266,7 @@ a
 g
 m
 y
-271539	m
+271736	m
 i
 t
 m
@@ -268912,7 +269109,7 @@ p
  
 …
  
-272384	q
+272581	q
 ṭ
 n
  
@@ -268962,7 +269159,7 @@ w
  
 …
  
-272435	ṯ
+272632	ṯ
 r
 n
  
@@ -269257,7 +269454,7 @@ x
  
 …
  
-272731	b
+272928	b
 n
  
 x
@@ -269322,7 +269519,7 @@ n
 b
 ʿ
 r
-272797	 
+272994	 
 …
  
 x
@@ -269415,14 +269612,14 @@ x
 …
  
 x
-272892	 
+273089	 
 …
  
 x
  
 …
  
-272900	 
+273097	 
 …
  
 m
@@ -269432,7 +269629,7 @@ n
  
 …
  
-272911	 
+273108	 
 …
  
 x
@@ -269441,7 +269638,7 @@ k
  
 …
  
-272921	b
+273118	b
 n
  
  
@@ -269594,7 +269791,7 @@ d
 r
 a
 y
-273075	š
+273272	š
 ʿ
 r
 t
@@ -269616,7 +269813,7 @@ a
 l
 ṯ
 y
-273098	 
+273295	 
 …
  
 2
@@ -269632,7 +269829,7 @@ b
  
 …
  
-273115	 
+273312	 
 …
  
 x
@@ -269762,7 +269959,7 @@ x
  
 …
  
-273247	 
+273444	 
 …
  
 m
@@ -269779,7 +269976,7 @@ r
 b
 ʿ
 t
-273265	 
+273462	 
 …
  
 x
@@ -269812,7 +270009,7 @@ k
 m
 s
 k
-273299	w
+273496	w
  
 k
 ṯ
@@ -269837,7 +270034,7 @@ r
 b
 ʿ
 t
-273325	b
+273522	b
 d
  
  
@@ -269869,7 +270066,7 @@ r
 b
 ʿ
 t
-273358	b
+273555	b
 d
  
  
@@ -269917,7 +270114,7 @@ b
 q
 l
 m
-273407	b
+273604	b
 d
  
  
@@ -269942,7 +270139,7 @@ b
 ṯ
 q
 l
-273433	b
+273630	b
 d
  
  
@@ -269973,7 +270170,7 @@ k
 m
 s
 k
-273465	b
+273662	b
  
  
 g
@@ -270034,7 +270231,7 @@ k
 m
 s
 k
-273527	 
+273724	 
 …
  
 m
@@ -270049,7 +270246,7 @@ m
  
 r
 m
-273544	 
+273741	 
 …
  
 b
@@ -270172,7 +270369,7 @@ x
 ṯ
 q
 l
-273668	š
+273865	š
 b
 ʿ
  
@@ -270198,7 +270395,7 @@ a
 ḏ
 d
 d
-273695	w
+273892	w
  
  
 b
@@ -270274,7 +270471,7 @@ t
 m
 n
 ḥ
-273772	w
+273969	w
  
  
 ṯ
@@ -270311,7 +270508,7 @@ g
 d
 n
  
-273810	b
+274007	b
  
 k
 d
@@ -270334,7 +270531,7 @@ m
 ḫ
 ṭ
 m
-273834	k
+274031	k
 h
  
  
@@ -270356,7 +270553,7 @@ b
 ṯ
 q
 l
-273857	y
+274054	y
 t
 t
  
@@ -270368,7 +270565,7 @@ t
 y
 t
 r
-273870	ṯ
+274067	ṯ
 m
 n
 t
@@ -270409,13 +270606,13 @@ b
 l
 ṯ
 t
-273912	b
+274109	b
  
 k
 d
 m
  
-273919	w
+274116	w
  
  
 ṯ
@@ -270426,7 +270623,7 @@ t
 k
 s
 t
-273931	b
+274128	b
 n
  
 .
@@ -270584,7 +270781,7 @@ x
 x
 x
 x
-274090	s
+274287	s
 p
 r
  
@@ -270596,7 +270793,7 @@ b
 š
 r
 t
-274103	b
+274300	b
 n
  
  
@@ -270609,7 +270806,7 @@ r
  
 1
 0
-274117	b
+274314	b
 n
  
  
@@ -270620,7 +270817,7 @@ r
  
 1
 1
-274129	b
+274326	b
 n
  
  
@@ -270630,7 +270827,7 @@ y
  
 1
 5
-274140	b
+274337	b
 n
  
  
@@ -270641,7 +270838,7 @@ n
  
 1
 1
-274152	b
+274349	b
 n
  
  
@@ -270654,7 +270851,7 @@ k
  
 1
 5
-274166	b
+274363	b
 n
  
  
@@ -270665,7 +270862,7 @@ n
  
 1
 4
-274178	u
+274375	u
 š
 k
 n
@@ -270794,7 +270991,7 @@ x
  
 …
  
-274309	b
+274506	b
 n
  
  
@@ -271048,7 +271245,7 @@ d
  
 ṯ
 n
-274564	 
+274761	 
 …
  
 k
@@ -271105,7 +271302,7 @@ b
 k
 d
 m
-274623	 
+274820	 
 …
  
 ṯ
@@ -271120,29 +271317,29 @@ m
 ṯ
 q
 l
-274639	 
+274836	 
 …
  
 l
 n
-274645	 
+274842	 
 …
  
 n
 n
-274651	 
+274848	 
 …
  
 p
 g
 š
-274658	 
+274855	 
 …
  
 x
 y
 n
-274665	 
+274862	 
 …
  
 n
@@ -271234,7 +271431,7 @@ i
  
 …
  
-274759	 
+274956	 
 …
  
 x
@@ -271545,7 +271742,7 @@ b
  
 …
  
-275071	x
+275268	x
 x
 x
  
@@ -271585,7 +271782,7 @@ x
 x
 x
 x
-275112	x
+275309	x
 x
 x
 x
@@ -271778,30 +271975,20 @@ r
 h
 n
 h
-275307	 
+275504	 
 …
  
 ṯ
 l
 ṯ
-275314	 
+275511	 
 …
  
  
 ṯ
 l
 ṯ
-275322	 
-…
- 
-t
-y
-k
- 
-ṯ
-l
-ṯ
-275333	 
+275519	 
 …
  
 t
@@ -271811,7 +271998,17 @@ k
 ṯ
 l
 ṯ
-275344	 
+275530	 
+…
+ 
+t
+y
+k
+ 
+ṯ
+l
+ṯ
+275541	 
 …
  
 ṭ
@@ -271821,14 +272018,14 @@ k
 ṯ
 l
 ṯ
-275355	 
+275552	 
 …
  
  
 ṯ
 l
 ṯ
-275364	b
+275561	b
 n
  
  
@@ -271962,7 +272159,7 @@ x
 x
 x
 m
-275499	b
+275696	b
 n
  
  
@@ -272047,7 +272244,7 @@ y
 x
 x
 x
-275585	i
+275782	i
 w
 r
  
@@ -272097,7 +272294,7 @@ n
  
 …
  
-275636	 
+275833	 
 …
  
  
@@ -272137,7 +272334,7 @@ d
  
 …
  
-275678	b
+275875	b
 t
  
 x
@@ -272314,7 +272511,7 @@ d
  
 …
  
-275856	ʿ
+276053	ʿ
 r
 k
  
@@ -272339,7 +272536,7 @@ n
 š
 m
 n
-275882	m
+276079	m
 n
 ḥ
 m
@@ -272486,13 +272683,13 @@ w
 ġ
 r
 h
-276031	t
+276228	t
 š
 ʿ
  
 …
  
-276038	a
+276235	a
 r
 b
 ʿ
@@ -272505,7 +272702,7 @@ m
  
 …
  
-276052	ʿ
+276249	ʿ
 š
 r
 m
@@ -272518,7 +272715,7 @@ n
 k
 b
 d
-276066	 
+276263	 
 …
  
 x
@@ -272560,7 +272757,7 @@ b
 d
 i
 l
-276110	 
+276307	 
  
  
  
@@ -272576,7 +272773,7 @@ l
  
  
  
-276127	 
+276324	 
 …
  
 x
@@ -272611,7 +272808,7 @@ x
 r
 ʿ
 x
-276164	 
+276361	 
 …
  
 l
@@ -272659,7 +272856,7 @@ x
  
 …
  
-276214	 
+276411	 
 …
  
 m
@@ -272816,7 +273013,7 @@ x
  
 …
  
-276373	 
+276570	 
 …
  
 x
@@ -272825,7 +273022,7 @@ x
  
 …
  
-276383	 
+276580	 
 …
  
 k
@@ -272836,7 +273033,7 @@ p
  
 …
  
-276395	 
+276592	 
 …
  
 m
@@ -272845,7 +273042,7 @@ m
  
 …
  
-276406	 
+276603	 
 …
  
 x
@@ -272917,7 +273114,7 @@ w
  
 …
  
-276480	 
+276677	 
 …
  
 b
@@ -272952,7 +273149,7 @@ p
  
 …
  
-276517	ḫ
+276714	ḫ
 r
 ṣ
 k
@@ -272986,7 +273183,7 @@ x
  
 …
  
-276553	b
+276750	b
 n
  
 .
@@ -273042,14 +273239,14 @@ n
 a
 ḫ
 y
-276610	m
+276807	m
 l
 k
 y
 y
 y
 n
-276619	 
+276816	 
 …
  
 x
@@ -273078,7 +273275,7 @@ w
 r
 ʿ
 h
-276650	x
+276847	x
 x
 x
 x
@@ -273093,7 +273290,7 @@ p
 š
 y
 n
-276666	 
+276863	 
 …
  
 x
@@ -273113,7 +273310,7 @@ y
  
 …
  
-276687	 
+276884	 
 …
  
 ʿ
@@ -273145,7 +273342,7 @@ s
  
 …
  
-276720	 
+276917	 
 …
  
  
@@ -273208,7 +273405,7 @@ x
  
 …
  
-276784	 
+276981	 
 …
  
  
@@ -273241,7 +273438,7 @@ y
  
 …
  
-276818	x
+277015	x
  
 …
  
@@ -273301,7 +273498,7 @@ r
  
 …
  
-276879	w
+277076	w
  
 …
  
@@ -273418,7 +273615,7 @@ m
  
 š
  
-276997	m
+277194	m
 r
 u
 m
@@ -273496,9 +273693,9 @@ r
 m
  
 2
-277076	2
+277273	2
 2
-277079	d
+277276	d
 d
  
 l
@@ -273642,7 +273839,7 @@ l
  
 …
  
-277225	 
+277422	 
 …
  
 d
@@ -273709,7 +273906,7 @@ x
  
 …
  
-277294	 
+277491	 
 …
  
 d
@@ -273770,7 +273967,7 @@ x
  
 …
  
-277357	 
+277554	 
 …
  
 x
@@ -273820,7 +274017,7 @@ x
  
 …
  
-277408	x
+277605	x
 m
 ḥ
 n
@@ -273871,7 +274068,7 @@ m
  
 …
  
-277460	a
+277657	a
 ġ
 t
 y
@@ -273918,7 +274115,7 @@ x
  
 …
  
-277508	š
+277705	š
 l
 m
 y
@@ -273960,7 +274157,7 @@ x
  
 …
  
-277551	ḫ
+277748	ḫ
 m
 š
 m
@@ -273994,7 +274191,7 @@ d
 ṣ
 n
 r
-277586	š
+277783	š
 b
 ʿ
 m
@@ -274046,7 +274243,7 @@ b
 r
 g
 z
-277639	a
+277836	a
 n
 m
 n
@@ -274079,7 +274276,7 @@ d
 b
 ʿ
 l
-277673	b
+277870	b
 t
  
  
@@ -274386,7 +274583,7 @@ r
 m
 n
 m
-277981	b
+278178	b
 n
 š
 m
@@ -274548,7 +274745,7 @@ x
  
 x
 x
-278145	a
+278342	a
 g
 y
 n
@@ -274788,7 +274985,7 @@ r
 x
 1
 0
-278387	k
+278584	k
 ṯ
  
 …
@@ -274814,7 +275011,7 @@ p
 …
  
 y
-278414	a
+278611	a
 r
  
 …
@@ -274827,14 +275024,14 @@ n
 x
 x
 y
-278428	b
+278625	b
 n
  
  
  
 …
  
-278436	a
+278633	a
 ḫ
 x
  
@@ -274861,7 +275058,7 @@ h
 z
 p
 y
-278464	x
+278661	x
 y
 x
  
@@ -274875,7 +275072,7 @@ n
 m
 g
 y
-278479	x
+278676	x
 x
 t
 g
@@ -274946,7 +275143,7 @@ n
 b
 ṣ
 y
-278551	ʿ
+278748	ʿ
 b
 d
  
@@ -274962,7 +275159,7 @@ r
  
 …
  
-278568	b
+278765	b
 n
  
  
@@ -274970,7 +275167,7 @@ s
 p
 y
 y
-278578	Š
+278775	Š
 U
 .
 N
@@ -275007,7 +275204,7 @@ l
  
 b
 t
-278616	m
+278813	m
 i
 t
 m
@@ -275033,7 +275230,7 @@ p
 ṭ
 r
 y
-278643	ṯ
+278840	ṯ
 ṯ
 m
  
@@ -275064,7 +275261,7 @@ n
 ḏ
 y
 y
-278675	a
+278872	a
 r
 b
 ʿ
@@ -275081,7 +275278,7 @@ n
 a
 l
 z
-278693	ṯ
+278890	ṯ
 l
 ṯ
 m
@@ -275098,7 +275295,7 @@ l
  
 …
  
-278711	ʿ
+278908	ʿ
 š
 r
 m
@@ -275115,7 +275312,7 @@ n
 m
 y
 n
-278729	ʿ
+278926	ʿ
 š
 r
 t
@@ -275148,7 +275345,7 @@ k
 d
 r
 n
-278763	š
+278960	š
 x
 x
  
@@ -275159,7 +275356,7 @@ x
 x
 x
 t
-278775	ʿ
+278972	ʿ
 x
 x
  
@@ -275174,7 +275371,7 @@ d
 a
 š
 m
-278791	ʿ
+278988	ʿ
 x
 x
  
@@ -275189,7 +275386,7 @@ x
 r
 d
 n
-278807	ʿ
+279004	ʿ
 x
 x
 x
@@ -275199,7 +275396,7 @@ x
 i
 b
 y
-278819	 
+279016	 
 …
  
 y
@@ -275221,7 +275418,7 @@ m
 k
 b
 y
-278843	 
+279040	 
 …
  
 b
@@ -275230,10 +275427,10 @@ l
  
 …
  
-278853	 
+279050	 
 …
  
-278857	 
+279054	 
 …
  
 b
@@ -275243,13 +275440,13 @@ y
  
 …
  
-278869	 
+279066	 
 …
  
 k
 s
 p
-278876	 
+279073	 
 …
  
 k
@@ -275259,13 +275456,13 @@ p
 …
  
 l
-278887	 
+279084	 
 …
  
 k
 s
 p
-278894	n
+279091	n
 r
 n
  
@@ -275568,7 +275765,7 @@ d
 k
 d
 m
-279198	 
+279395	 
 …
  
 r
@@ -275678,7 +275875,7 @@ n
  
 …
  
-279309	ṯ
+279506	ṯ
 b
 ʿ
  
@@ -275755,11 +275952,11 @@ n
 y
  
 2
-279387	b
+279584	b
  
 …
  
-279392	b
+279589	b
 t
  
  
@@ -275785,7 +275982,7 @@ x
  
 …
  
-279419	b
+279616	b
 n
  
 p
@@ -275800,7 +275997,7 @@ r
  
 …
  
-279435	b
+279632	b
 n
  
  
@@ -275815,7 +276012,7 @@ y
  
 …
  
-279451	z
+279648	z
 t
  
  
@@ -275830,7 +276027,7 @@ y
  
 …
  
-279467	z
+279664	z
 t
  
  
@@ -275844,7 +276041,7 @@ b
  
 …
  
-279482	š
+279679	š
 b
 ʿ
  
@@ -275941,7 +276138,7 @@ b
 y
 n
 y
-279580	 
+279777	 
 …
  
  
@@ -275951,7 +276148,7 @@ m
  
 …
  
-279591	 
+279788	 
 …
  
  
@@ -276034,7 +276231,7 @@ p
 y
  
 1
-279676	 
+279873	 
 …
  
 b
@@ -276061,7 +276258,7 @@ p
  
 ʿ
 s
-279704	k
+279901	k
 p
 r
 t
@@ -276073,7 +276270,7 @@ k
 l
 d
 w
-279717	x
+279914	x
  
 G
 U
@@ -276384,7 +276581,7 @@ r
 ʿ
 y
 m
-280029	 
+280226	 
 …
  
  
@@ -277444,7 +277641,7 @@ n
 š
 r
 m
-281091	r
+281288	r
 q
 d
  
@@ -277604,7 +277801,7 @@ k
  
 …
  
-281253	ʿ
+281450	ʿ
 š
 r
 m
@@ -277617,7 +277814,7 @@ k
 t
 n
 t
-281267	w
+281464	w
  
 ḫ
 m
@@ -277628,7 +277825,7 @@ d
 p
 w
 t
-281279	ṯ
+281476	ṯ
 m
 n
  
@@ -277652,7 +277849,7 @@ w
 ʿ
 t
  
-281304	d
+281501	d
  
 m
 n
@@ -277662,7 +277859,7 @@ b
 i
 r
 t
-281315	 
+281512	 
 …
  
 x
@@ -277707,7 +277904,7 @@ x
 m
 ḏ
  
-281363	x
+281560	x
  
 …
  
@@ -277734,7 +277931,7 @@ x
  
 …
  
-281392	 
+281589	 
 …
  
 b
@@ -277779,7 +277976,7 @@ t
  
 …
  
-281438	s
+281635	s
 p
 r
  
@@ -277811,7 +278008,7 @@ d
 k
 b
 d
-281471	ḏ
+281668	ḏ
 m
 r
 d
@@ -278100,20 +278297,20 @@ m
  
 …
  
-281761	x
+281958	x
 x
 x
  
 …
  
-281768	s
+281965	s
 p
 r
  
 ḫ
 r
 d
-281776	u
+281973	u
 b
 r
 ʿ
@@ -278139,7 +278336,7 @@ d
 l
 i
 k
-281803	a
+282000	a
 r
  
  
@@ -278151,7 +278348,7 @@ t
 l
 i
 k
-281816	b
+282013	b
 q
 ʿ
 t
@@ -278161,7 +278358,7 @@ t
 š
 r
 m
-281827	u
+282024	u
 š
 k
 n
@@ -278195,7 +278392,7 @@ d
 l
 i
 k
-281862	r
+282059	r
 q
 d
  
@@ -278217,7 +278414,7 @@ m
 l
 i
 k
-281885	u
+282082	u
 ḫ
 n
 p
@@ -278226,7 +278423,7 @@ p
 t
 š
 ʿ
-281895	š
+282092	š
 r
 š
  
@@ -278246,7 +278443,7 @@ h
 l
 i
 k
-281916	m
+282113	m
 ʿ
 r
 b
@@ -278270,7 +278467,7 @@ m
 l
 i
 k
-281941	 
+282138	 
 …
  
  
@@ -278282,7 +278479,7 @@ t
 k
 b
 d
-281954	 
+282151	 
 …
  
  
@@ -278290,7 +278487,7 @@ m
  
 …
  
-281964	b
+282161	b
 ṣ
 r
  
@@ -278301,7 +278498,7 @@ l
  
 …
  
-281976	t
+282173	t
 g
 m
 r
@@ -278333,7 +278530,7 @@ m
 k
 b
 d
-282010	t
+282207	t
 š
 ʿ
 m
@@ -278380,7 +278577,7 @@ s
 p
 h
 m
-282058	ḫ
+282255	ḫ
 m
 š
 t
@@ -278405,12 +278602,12 @@ r
 b
 ʿ
 m
-282084	d
+282281	d
  
 k
 t
 n
-282090	a
+282287	a
 r
 b
 ʿ
@@ -278493,7 +278690,7 @@ g
 m
 š
 h
-282174	i
+282371	i
 p
 d
  
@@ -278530,7 +278727,7 @@ l
  
 i
 ḫ
-282212	i
+282409	i
 p
 d
  
@@ -278544,7 +278741,7 @@ r
 b
 d
  
-282227	i
+282424	i
 p
 d
  
@@ -278556,7 +278753,7 @@ l
 q
 l
 y
-282240	k
+282437	k
 d
 m
  
@@ -278580,7 +278777,7 @@ n
 l
 k
 n
-282265	i
+282462	i
 p
 d
  
@@ -278597,7 +278794,7 @@ p
 k
 l
 y
-282283	ṯ
+282480	ṯ
 n
  
  
@@ -278647,7 +278844,7 @@ d
 p
 r
 n
-282334	b
+282531	b
 d
  
  
@@ -278663,7 +278860,7 @@ n
 š
 m
 n
-282351	ʿ
+282548	ʿ
 š
 r
  
@@ -278745,7 +278942,7 @@ n
 p
 d
 n
-282434	a
+282631	a
 l
 p
  
@@ -278858,7 +279055,7 @@ r
 ḫ
 r
 d
-282548	a
+282745	a
 p
  
  
@@ -278950,7 +279147,7 @@ t
  
 …
  
-282642	 
+282839	 
 …
  
  
@@ -279293,7 +279490,7 @@ w
  
 …
  
-282987	x
+283184	x
 x
 d
  
@@ -279764,13 +279961,13 @@ i
 r
 b
 ṣ
-283459	q
+283656	q
 m
 ḥ
 p
 r
 ś
-283466	x
+283663	x
 x
 x
  
@@ -279795,7 +279992,7 @@ l
  
 …
  
-283492	ḫ
+283689	ḫ
 m
 š
 m
@@ -279812,7 +280009,7 @@ m
  
 …
  
-283510	a
+283707	a
 r
 b
 ʿ
@@ -279829,7 +280026,7 @@ l
  
 …
  
-283528	ṯ
+283725	ṯ
 l
 ṯ
 m
@@ -279845,7 +280042,7 @@ m
  
 …
  
-283545	ʿ
+283742	ʿ
 š
 r
 m
@@ -279854,7 +280051,7 @@ m
  
 …
  
-283555	a
+283752	a
 r
 b
 ʿ
@@ -279886,7 +280083,7 @@ x
 x
 ḥ
 m
-283588	ʿ
+283785	ʿ
 š
 r
 m
@@ -279933,7 +280130,7 @@ x
  
 …
  
-283636	š
+283833	š
 b
 ʿ
  
@@ -279966,7 +280163,7 @@ d
 m
 t
 n
-283670	ṯ
+283867	ṯ
 l
 ṯ
  
@@ -279997,7 +280194,7 @@ t
 b
 l
 m
-283702	ḫ
+283899	ḫ
 m
 š
  
@@ -280019,7 +280216,7 @@ w
 r
 š
 p
-283725	ḫ
+283922	ḫ
 m
 š
  
@@ -280047,7 +280244,7 @@ k
 t
 r
 t
-283754	ḫ
+283951	ḫ
 m
 š
  
@@ -280336,7 +280533,7 @@ r
 a
 ḥ
 d
-284044	b
+284241	b
 n
  
  
@@ -280413,7 +280610,7 @@ l
 š
 r
 m
-284122	x
+284319	x
 l
 m
 h
@@ -280572,7 +280769,7 @@ m
 k
 š
 r
-284282	ḫ
+284479	ḫ
 m
 š
  
@@ -280586,7 +280783,7 @@ k
 ṯ
 l
 ṯ
-284297	ʿ
+284494	ʿ
 š
 r
  
@@ -280601,7 +280798,7 @@ t
 p
 x
 x
-284313	ʿ
+284510	ʿ
 š
 r
 m
@@ -280612,23 +280809,23 @@ r
  
 …
  
-284325	š
+284522	š
 b
 ʿ
  
 …
  
-284332	ṯ
+284529	ṯ
 t
  
  
 …
  
-284340	 
+284537	 
 …
  
 d
-284345	x
+284542	x
 x
 x
  
@@ -280641,7 +280838,7 @@ a
 b
 n
 m
-284359	ṯ
+284556	ṯ
 m
 n
  
@@ -280666,7 +280863,7 @@ a
 l
 p
 m
-284385	ʿ
+284582	ʿ
 š
 r
 m
@@ -280688,7 +280885,7 @@ m
 r
 a
 t
-284408	t
+284605	t
 š
 ʿ
  
@@ -280710,7 +280907,7 @@ m
 ʿ
 r
 q
-284431	a
+284628	a
 r
 b
 ʿ
@@ -280732,7 +280929,7 @@ x
  
 …
  
-284454	x
+284651	x
 x
 x
 x
@@ -280751,7 +280948,7 @@ m
 r
 i
 m
-284474	x
+284671	x
 x
 x
 x
@@ -280764,7 +280961,7 @@ x
 …
  
 b
-284488	x
+284685	x
 x
 x
  
@@ -280857,7 +281054,7 @@ w
 r
 ʿ
 h
-284582	b
+284779	b
 n
  
 .
@@ -281038,7 +281235,7 @@ x
  
 …
  
-284764	m
+284961	m
 i
 t
  
@@ -281077,7 +281274,7 @@ d
  
 …
  
-284804	 
+285001	 
 …
  
 m
@@ -281641,7 +281838,7 @@ n
  
 7
 2
-285369	y
+285566	y
 p
 r
  
@@ -281665,7 +281862,7 @@ n
 y
  
 4
-285395	ṯ
+285592	ṯ
 l
 ḥ
 n
@@ -281687,7 +281884,7 @@ t
  
 3
 0
-285418	r
+285615	r
 i
 š
  
@@ -281718,7 +281915,7 @@ y
  
 4
 0
-285450	b
+285647	b
 n
  
  
@@ -281730,7 +281927,7 @@ t
 l
 ṯ
 m
-285463	b
+285660	b
 n
  
  
@@ -281750,7 +281947,7 @@ r
  
 …
  
-285484	x
+285681	x
  
 …
  
@@ -281764,7 +281961,7 @@ r
  
 …
  
-285499	b
+285696	b
 t
  
 š
@@ -281795,7 +281992,7 @@ l
 š
 r
 m
-285531	 
+285728	 
 …
  
 k
@@ -281805,7 +282002,7 @@ k
 š
 r
 m
-285542	 
+285739	 
 …
  
  
@@ -281823,23 +282020,23 @@ x
  
 x
 b
-285561	 
+285758	 
 …
  
 ʿ
 š
 r
 m
-285569	 
+285766	 
 …
  
 x
  
-285575	 
+285772	 
 …
  
 x
-285580	 
+285777	 
 …
  
  
@@ -281848,7 +282045,7 @@ r
 b
 ʿ
 m
-285590	 
+285787	 
 …
  
 z
@@ -281903,7 +282100,7 @@ b
 k
 b
 d
-285646	š
+285843	š
 b
 n
  
@@ -282032,7 +282229,7 @@ r
  
 …
  
-285776	m
+285973	m
 k
 r
 m
@@ -282096,7 +282293,7 @@ x
  
 …
  
-285842	k
+286039	k
 b
 ś
 m
@@ -282761,7 +282958,7 @@ b
  
  
 3
-286508	r
+286705	r
 b
  
  
@@ -282816,7 +283013,7 @@ n
  
 r
 t
-286564	k
+286761	k
 k
 r
  
@@ -282864,7 +283061,7 @@ r
 s
 i
 m
-286613	k
+286810	k
 k
 r
  
@@ -282893,7 +283090,7 @@ b
 š
 m
 n
-286643	ṯ
+286840	ṯ
 t
  
  
@@ -282921,7 +283118,7 @@ k
 r
 s
 i
-286672	t
+286869	t
 g
 m
 r
@@ -282965,7 +283162,7 @@ q
 l
 n
 y
-286717	w
+286914	w
  
 ʿ
 š
@@ -282992,7 +283189,7 @@ a
 l
 ṯ
 y
-286745	ḫ
+286942	ḫ
 m
 š
 m
@@ -283093,7 +283290,7 @@ k
 r
 k
 b
-286847	ṯ
+287044	ṯ
 ṯ
  
  
@@ -283177,7 +283374,7 @@ t
 k
 b
 d
-286932	ṯ
+287129	ṯ
 ṯ
  
  
@@ -283238,7 +283435,7 @@ m
 m
 a
 t
-286995	 
+287192	 
 …
  
 ḥ
@@ -283387,7 +283584,7 @@ I
 G
 Í
 N
-287145	a
+287342	a
 r
 b
 ʿ
@@ -283537,7 +283734,7 @@ t
  
 3
 0
-287296	1
+287493	1
 0
  
 É
@@ -283765,7 +283962,7 @@ I
 G
 Í
 N
-287525	3
+287722	3
 7
  
 É
@@ -283799,7 +283996,7 @@ m
 l
 ṯ
 m
-287560	ḫ
+287757	ḫ
 m
 š
  
@@ -283811,7 +284008,7 @@ r
  
 y
 n
-287573	š
+287770	š
 b
 ʿ
  
@@ -283829,7 +284026,7 @@ w
 p
 r
 ś
-287592	m
+287789	m
 ṯ
 l
 ṯ
@@ -283839,7 +284036,7 @@ m
 n
 ʿ
 r
-287603	ḫ
+287800	ḫ
 m
 š
  
@@ -283847,7 +284044,7 @@ m
 ṣ
 i
 n
-287612	ḫ
+287809	ḫ
 m
 š
  
@@ -283861,7 +284058,7 @@ u
 ṣ
 q
 m
-287627	ṯ
+287824	ṯ
 l
 ṯ
 m
@@ -283875,14 +284072,14 @@ t
 t
 y
 t
-287642	k
+287839	k
 ṯ
  
  
 k
 m
 n
-287650	k
+287847	k
 ṯ
  
  
@@ -283891,7 +284088,7 @@ b
 b
 y
 m
-287660	m
+287857	m
 l
 a
  
@@ -283909,7 +284106,7 @@ n
 ḫ
 r
 b
-287679	k
+287876	k
 r
 ś
 u
@@ -284062,7 +284259,7 @@ n
 q
 p
 t
-287834	 
+288031	 
 …
  
  
@@ -284079,7 +284276,7 @@ m
  
 …
  
-287852	 
+288049	 
 …
  
  
@@ -284099,7 +284296,7 @@ q
  
 …
  
-287873	 
+288070	 
 …
  
  
@@ -284121,7 +284318,7 @@ x
  
 …
  
-287896	 
+288093	 
 …
  
 s
@@ -284139,7 +284336,7 @@ x
  
 …
  
-287915	 
+288112	 
 …
  
 x
@@ -284152,7 +284349,7 @@ x
  
 …
  
-287930	 
+288127	 
 …
  
 ḥ
@@ -284163,7 +284360,7 @@ m
  
 …
  
-287942	 
+288139	 
 …
  
  
@@ -284177,7 +284374,7 @@ x
  
 …
  
-287957	 
+288154	 
 …
  
  
@@ -284191,7 +284388,7 @@ n
 …
  
 h
-287972	 
+288169	 
 …
  
 x
@@ -284201,7 +284398,7 @@ l
  
 …
  
-287983	 
+288180	 
 …
  
 y
@@ -284217,14 +284414,14 @@ y
  
 …
  
-288000	 
+288197	 
 …
  
 m
  
 …
  
-288008	ḫ
+288205	ḫ
 m
 š
  
@@ -284253,7 +284450,7 @@ b
  
 …
  
-288038	ḫ
+288235	ḫ
 m
 š
  
@@ -284293,7 +284490,7 @@ l
  
 …
  
-288079	s
+288276	s
 p
 r
  
@@ -284354,7 +284551,7 @@ n
 m
 a
 t
-288141	w
+288338	w
  
  
 h
@@ -284380,7 +284577,7 @@ l
 š
 p
 š
-288168	a
+288365	a
 l
  
  
@@ -284438,7 +284635,7 @@ b
 n
 h
  
-288227	y
+288424	y
 p
 h
  
@@ -284519,7 +284716,7 @@ m
 x
 r
 b
-288309	m
+288506	m
 ḏ
 r
 ġ
@@ -284618,7 +284815,7 @@ m
  
 1
 x
-288409	n
+288606	n
 ṣ
 k
  
@@ -284645,7 +284842,7 @@ r
 m
  
 3
-288437	2
+288634	2
 6
 a
 p
@@ -284802,7 +284999,7 @@ x
  
 …
  
-288595	Š
+288792	Š
 U
 .
 N
@@ -284833,7 +285030,7 @@ u
  
 …
  
-288627	b
+288824	b
 ṣ
 r
  
@@ -284924,13 +285121,13 @@ x
 x
 q
 ś
-288721	 
+288918	 
 …
  
  
 2
 x
-288730	q
+288927	q
 m
 n
 z
@@ -285069,7 +285266,7 @@ a
 p
  
 1
-288870	m
+289067	m
 ʿ
 r
 b
@@ -285152,7 +285349,7 @@ x
  
 …
  
-288955	 
+289152	 
 …
  
 x
@@ -285259,7 +285456,7 @@ n
  
 4
 x
-289063	ẓ
+289260	ẓ
 r
 n
 y
@@ -285363,7 +285560,7 @@ r
  
 …
  
-289168	ś
+289365	ś
 x
  
 …
@@ -285420,7 +285617,7 @@ n
  
 …
  
-289226	ʿ
+289423	ʿ
 ṣ
 b
 ṣ
@@ -285437,7 +285634,7 @@ r
  
 …
  
-289244	x
+289441	x
  
 …
  
@@ -285496,7 +285693,7 @@ x
  
 …
  
-289307	x
+289504	x
  
 …
  
@@ -285520,7 +285717,7 @@ x
  
 …
  
-289332	q
+289529	q
 r
 x
  
@@ -285547,7 +285744,7 @@ x
  
 …
  
-289360	i
+289557	i
 z
 z
  
@@ -285579,7 +285776,7 @@ x
  
 …
  
-289393	m
+289590	m
 g
 d
 l
@@ -285604,7 +285801,7 @@ x
  
 …
  
-289419	x
+289616	x
 n
 x
 x
@@ -285623,7 +285820,7 @@ r
 n
  
 x
-289439	b
+289636	b
 x
 a
 y
@@ -285645,7 +285842,7 @@ d
 u
  
 x
-289462	ḫ
+289659	ḫ
 l
 b
 y
@@ -285706,7 +285903,7 @@ x
  
 1
 5
-289524	y
+289721	y
 n
 y
 l
@@ -285751,7 +285948,7 @@ x
 n
  
 6
-289570	 
+289767	 
 …
  
  
@@ -285792,7 +285989,7 @@ n
  
 2
 x
-289612	 
+289809	 
 …
  
 x
@@ -285835,7 +286032,7 @@ x
 n
  
 x
-289656	x
+289853	x
 x
 b
  
@@ -285851,7 +286048,7 @@ x
 …
  
 x
-289673	 
+289870	 
 …
  
 x
@@ -285867,7 +286064,7 @@ b
 l
  
 x
-289690	h
+289887	h
 z
 p
 x
@@ -285953,14 +286150,14 @@ x
  
 1
 0
-289777	 
+289974	 
 …
  
  
 …
  
 x
-289789	b
+289986	b
 n
  
  
@@ -286067,7 +286264,7 @@ m
  
 …
  
-289902	 
+290099	 
 …
  
  
@@ -286078,7 +286275,7 @@ m
  
  
 3
-289914	 
+290111	 
 …
  
 x
@@ -286121,7 +286318,7 @@ n
  
 1
 4
-289958	 
+290155	 
 …
  
 x
@@ -286171,7 +286368,7 @@ n
 …
  
 x
-290010	 
+290207	 
 …
  
  
@@ -286188,7 +286385,7 @@ x
  
  
 6
-290028	 
+290225	 
 …
  
 x
@@ -286228,7 +286425,7 @@ g
 n
  
 4
-290069	k
+290266	k
 m
 k
 t
@@ -286247,19 +286444,19 @@ x
 n
  
 5
-290089	 
+290286	 
 …
  
 x
 y
 m
-290097	 
+290294	 
 …
  
  
 1
 x
-290108	 
+290305	 
 …
  
  
@@ -286285,7 +286482,7 @@ y
  
 …
  
-290135	 
+290332	 
 …
  
 m
@@ -286301,7 +286498,7 @@ y
  
 …
  
-290153	 
+290350	 
 …
  
 l
@@ -286318,7 +286515,7 @@ n
  
 …
  
-290172	 
+290369	 
 …
  
  
@@ -286349,7 +286546,7 @@ x
 n
  
 2
-290204	x
+290401	x
 m
 m
 y
@@ -286370,13 +286567,13 @@ u
  
 …
  
-290226	x
+290423	x
 x
  
  
 …
  
-290233	 
+290430	 
 …
  
 x
@@ -286390,7 +286587,7 @@ x
 ṭ
  
 6
-290248	 
+290445	 
 …
  
 x
@@ -286438,7 +286635,7 @@ x
  
  
 3
-290298	 
+290495	 
 …
  
 x
@@ -286559,7 +286756,7 @@ x
  
 …
  
-290420	b
+290617	b
 n
  
 .
@@ -286636,7 +286833,7 @@ y
  
 …
  
-290500	ṯ
+290697	ṯ
 l
 ṯ
  
@@ -286683,7 +286880,7 @@ t
  
 …
  
-290548	u
+290745	u
 b
 r
 ʿ
@@ -286851,7 +287048,7 @@ x
  
 …
  
-290717	ʿ
+290914	ʿ
 m
 l
 b
@@ -286940,7 +287137,7 @@ r
  
 …
  
-290807	ṯ
+291004	ṯ
 l
 ṯ
 t
@@ -287030,7 +287227,7 @@ d
  
 …
  
-290900	x
+291097	x
 x
 x
  
@@ -287094,7 +287291,7 @@ m
 a
 ḥ
 d
-290966	g
+291163	g
 l
  
  
@@ -287172,7 +287369,7 @@ t
  
 …
  
-291045	ġ
+291242	ġ
 m
 r
 m
@@ -287203,7 +287400,7 @@ x
  
 …
  
-291078	 
+291275	 
 …
  
  
@@ -287433,7 +287630,7 @@ n
  
 …
  
-291310	q
+291507	q
 d
 š
 m
@@ -287559,7 +287756,7 @@ r
  
  
 ½
-291437	ḥ
+291634	ḥ
 r
 š
  
@@ -288452,7 +288649,7 @@ t
 l
 š
 n
-292331	 
+292528	 
 …
  
  
@@ -288752,7 +288949,7 @@ n
  
  
 2
-292632	L
+292829	L
 Ú
 .
 M
@@ -288778,7 +288975,7 @@ a
 t
  
 4
-292659	b
+292856	b
 n
  
  
@@ -288906,7 +289103,7 @@ n
 d
 m
 n
-292788	b
+292985	b
 n
  
  
@@ -289115,7 +289312,7 @@ n
 ḥ
 l
 h
-292999	b
+293196	b
 n
  
  
@@ -289205,7 +289402,7 @@ x
  
 …
  
-293091	x
+293288	x
  
 …
  
@@ -289243,7 +289440,7 @@ n
  
 …
  
-293131	b
+293328	b
 n
  
 …
@@ -289289,7 +289486,7 @@ t
  
 …
  
-293178	 
+293375	 
 …
  
 x
@@ -289536,7 +289733,7 @@ x
  
 …
  
-293427	 
+293624	 
 …
  
 x
@@ -289642,7 +289839,7 @@ r
  
 …
  
-293534	 
+293731	 
 …
  
 x
@@ -289684,7 +289881,7 @@ x
  
 …
  
-293578	 
+293775	 
 …
  
 x
@@ -289711,7 +289908,7 @@ t
  
 …
  
-293606	 
+293803	 
 …
  
 x
@@ -289899,7 +290096,7 @@ x
  
 …
  
-293796	 
+293993	 
 …
  
 y
@@ -289934,7 +290131,7 @@ l
  
 …
  
-293832	 
+294029	 
 …
  
  
@@ -289968,7 +290165,7 @@ x
  
 …
  
-293867	a
+294064	a
 n
 n
 ḏ
@@ -290033,7 +290230,7 @@ x
  
 …
  
-293934	b
+294131	b
  
 …
  
@@ -290075,7 +290272,7 @@ x
  
 …
  
-293977	a
+294174	a
 b
 d
 ḫ
@@ -290136,7 +290333,7 @@ a
 r
 n
 y
-294039	a
+294236	a
  
 …
  
@@ -290157,7 +290354,7 @@ n
  
 …
  
-294061	 
+294258	 
 …
  
 k
@@ -290179,7 +290376,7 @@ x
 ḫ
 n
 ṣ
-294084	 
+294281	 
 …
  
 x
@@ -290189,7 +290386,7 @@ a
 b
 ġ
 l
-294095	 
+294292	 
 …
  
 k
@@ -290220,7 +290417,7 @@ n
 t
 m
 r
-294127	 
+294324	 
 …
  
 l
@@ -290237,7 +290434,7 @@ n
  
 …
  
-294145	 
+294342	 
 …
  
 i
@@ -290252,7 +290449,7 @@ u
 n
 p
 ṯ
-294161	 
+294358	 
 …
  
 x
@@ -290263,7 +290460,7 @@ p
  
 …
  
-294173	 
+294370	 
 …
  
 k
@@ -290284,7 +290481,7 @@ x
 ḫ
 b
 y
-294195	 
+294392	 
 …
  
 n
@@ -290298,7 +290495,7 @@ u
 n
 d
 k
-294210	 
+294407	 
 …
  
 k
@@ -290320,7 +290517,7 @@ x
  
 ʿ
 l
-294235	 
+294432	 
 …
  
 k
@@ -290329,7 +290526,7 @@ p
  
 …
  
-294245	 
+294442	 
 …
  
 ʿ
@@ -290348,7 +290545,7 @@ n
 ṯ
 g
 d
-294265	 
+294462	 
 …
  
 p
@@ -290361,7 +290558,7 @@ n
  
 …
  
-294279	 
+294476	 
 …
  
 m
@@ -290390,7 +290587,7 @@ n
 l
 m
 y
-294309	 
+294506	 
 …
  
  
@@ -290402,7 +290599,7 @@ n
  
 …
  
-294322	 
+294519	 
 …
  
 ṯ
@@ -290425,7 +290622,7 @@ i
 z
 l
 d
-294346	 
+294543	 
 …
  
 k
@@ -290485,7 +290682,7 @@ u
 g
 r
 t
-294407	ṯ
+294604	ṯ
 l
 ṯ
  
@@ -290509,7 +290706,7 @@ r
  
 …
  
-294432	ṯ
+294629	ṯ
 m
 n
 y
@@ -290535,7 +290732,7 @@ i
 l
 h
 d
-294459	ḫ
+294656	ḫ
 m
 š
  
@@ -290554,7 +290751,7 @@ r
 b
 ʿ
 m
-294479	b
+294676	b
  
  
 y
@@ -290607,7 +290804,7 @@ k
 l
 y
  
-294533	b
+294730	b
  
  
 y
@@ -290657,7 +290854,7 @@ k
 l
 y
  
-294584	 
+294781	 
 …
  
  
@@ -290716,7 +290913,7 @@ l
  
 k
 t
-294645	s
+294842	s
 p
 r
  
@@ -290936,7 +291133,7 @@ m
 r
 i
 m
-294866	t
+295063	t
 š
 ʿ
  
@@ -290952,7 +291149,7 @@ l
 y
 d
 d
-294883	d
+295080	d
 d
 m
  
@@ -291130,7 +291327,7 @@ l
  
 …
  
-295062	 
+295259	 
 …
  
 x
@@ -291628,7 +291825,7 @@ t
 r
  
 1
-295561	Š
+295758	Š
 U
 .
 N
@@ -291801,7 +291998,7 @@ r
 i
 š
 y
-295735	Š
+295932	Š
 U
 .
 N
@@ -291927,7 +292124,7 @@ n
 ṯ
 q
 l
-295862	b
+296059	b
 d
  
  
@@ -291935,7 +292132,7 @@ k
 l
 b
 y
-295872	x
+296069	x
  
  
  
@@ -292104,7 +292301,7 @@ l
 ś
 w
 m
-296042	m
+296239	m
 ʿ
 t
  
@@ -292387,7 +292584,7 @@ a
 -
 š
 i
-296326	w
+296523	w
  
  
 a
@@ -292402,7 +292599,7 @@ q
  
 …
  
-296342	b
+296539	b
  
  
 g
@@ -292428,7 +292625,7 @@ q
  
 …
  
-296369	b
+296566	b
  
  
 g
@@ -292456,7 +292653,7 @@ q
  
 …
  
-296398	b
+296595	b
  
  
 g
@@ -292489,7 +292686,7 @@ q
  
 …
  
-296432	b
+296629	b
  
 .
  
@@ -292523,7 +292720,7 @@ q
  
 …
  
-296468	 
+296665	 
 …
  
 g
@@ -292549,7 +292746,7 @@ r
 ʿ
 r
 m
-296496	a
+296693	a
 l
 p
 m
@@ -292595,7 +292792,7 @@ x
  
 …
  
-296543	ʿ
+296740	ʿ
 š
 r
 m
@@ -292659,7 +292856,7 @@ l
 m
 l
 k
-296608	ᵐ
+296805	ᵐ
 m
 u
 -
@@ -292774,7 +292971,7 @@ w
 a
 m
 t
-296724	l
+296921	l
  
  
 n
@@ -292827,7 +293024,7 @@ r
 l
 l
 m
-296778	w
+296975	w
  
 l
  
@@ -292861,7 +293058,7 @@ i
 q
 n
 i
-296813	w
+297010	w
  
  
 ṯ
@@ -292870,7 +293067,7 @@ n
 k
 h
 n
-296823	ᶠ
+297020	ᶠ
 a
 -
 n
@@ -292996,7 +293193,7 @@ A
  
 P
 A
-296951	 
+297148	 
 …
  
 š
@@ -293004,7 +293201,7 @@ t
  
 …
  
-296960	 
+297157	 
 …
  
  
@@ -293017,7 +293214,7 @@ y
  
 …
  
-296974	 
+297171	 
 …
  
  
@@ -293031,7 +293228,7 @@ x
  
 …
  
-296990	n
+297187	n
 ʿ
 m
 n
@@ -293079,7 +293276,7 @@ l
  
 …
  
-297040	 
+297237	 
 …
  
 x
@@ -293141,7 +293338,7 @@ x
  
 …
  
-297104	 
+297301	 
 …
  
 ś
@@ -293184,7 +293381,7 @@ x
  
 …
  
-297148	h
+297345	h
  
 l
  
@@ -293290,7 +293487,7 @@ d
 z
  
 y
-297255	x
+297452	x
  
  
 q
@@ -293742,7 +293939,7 @@ i
 -
 i
 t
-297708	 
+297905	 
  
  
  
@@ -293795,7 +293992,7 @@ x
  
  
  
-297763	 
+297960	 
  
  
  
