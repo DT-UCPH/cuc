@@ -61,13 +61,13 @@
           "occurrence": 1,
           "offset": 0
         },
-        "suffix": "agpṯr k yqny ġzr b alṯyy"
+        "suffix": "agpṯr k yqny ġzr b altyy"
       },
       "words": [
         {
           "signSpan": "l ",
           "surface": "l",
-          "tokenId": 348626
+          "tokenId": 348622
         }
       ]
     },
@@ -118,13 +118,13 @@
           "occurrence": 1,
           "offset": 2
         },
-        "suffix": "k yqny ġzr b alṯyy"
+        "suffix": "k yqny ġzr b altyy"
       },
       "words": [
         {
           "signSpan": "agpṯr ",
           "surface": "agpṯr",
-          "tokenId": 348627
+          "tokenId": 348623
         }
       ]
     },
@@ -201,13 +201,13 @@
           "occurrence": 1,
           "offset": 8
         },
-        "suffix": "yqny ġzr b alṯyy"
+        "suffix": "yqny ġzr b altyy"
       },
       "words": [
         {
           "signSpan": "k ",
           "surface": "k",
-          "tokenId": 348628
+          "tokenId": 348624
         }
       ]
     },
@@ -285,13 +285,13 @@
           "occurrence": 1,
           "offset": 10
         },
-        "suffix": "ġzr b alṯyy"
+        "suffix": "ġzr b altyy"
       },
       "words": [
         {
           "signSpan": "yqny ",
           "surface": "yqny",
-          "tokenId": 348629
+          "tokenId": 348625
         }
       ]
     },
@@ -383,13 +383,13 @@
           "occurrence": 1,
           "offset": 15
         },
-        "suffix": "b alṯyy"
+        "suffix": "b altyy"
       },
       "words": [
         {
           "signSpan": "ġzr ",
           "surface": "ġzr",
-          "tokenId": 348630
+          "tokenId": 348626
         }
       ]
     },
@@ -480,13 +480,13 @@
           "occurrence": 1,
           "offset": 19
         },
-        "suffix": "alṯyy"
+        "suffix": "altyy"
       },
       "words": [
         {
           "signSpan": "b ",
           "surface": "b",
-          "tokenId": 348631
+          "tokenId": 348627
         }
       ]
     },
@@ -500,7 +500,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "So also "
+                  "text": "KTU³ has t; the other editions read alṯyy: "
                 },
                 {
                   "kind": "citation",
@@ -517,6 +517,16 @@
                 }
               ],
               "created": "2026-12-24T07:06:17+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The photograph shows ṯ: note in the corpus."
+                }
+              ],
+              "created": "2026-12-27T14:00:00+00:00"
             }
           ],
           "gloss": "Alashian, Cypriot",
@@ -529,6 +539,7 @@
           ],
           "parallels": [],
           "pos": "GN m. sg. abs. gen.",
+          "reading": "alṯyy",
           "writingSystem": "alphabetic"
         }
       ],
@@ -543,7 +554,7 @@
           "occurrence": 1,
           "offset": 26
         },
-        "exact": "alṯyy",
+        "exact": "altyy",
         "prefix": "l agpṯr k yqny ġzr b ",
         "start": {
           "line": "KTU 1.141 1",
@@ -554,15 +565,15 @@
       },
       "words": [
         {
-          "signSpan": "alṯyy",
-          "surface": "alṯyy",
-          "tokenId": 348632
+          "signSpan": "altyy",
+          "surface": "altyy",
+          "tokenId": 348628
         }
       ]
     }
   ],
   "corpus": {
-    "sha256": "8241c5c69123539e7c4fb614f534f9b06eb2df772c1e2ffa74f4472a362b22be",
+    "sha256": "380d4b5c3175e86b985c14bdaaa01d181e6cfe00c1e8658a5f07be29e31e9dda",
     "tfVersion": "0.5.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
