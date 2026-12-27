@@ -431,7 +431,7 @@ def test_050_keeps_every_040_tablet_and_adds_828_texts(api040, api050):
         expected = "Pardee 2020" if name == "KTU 1.7" else api040.F.source_edition.v(old[name])
         assert F.source_edition.v(new[name]) == expected
     counts = {kind: len(F.otype.s(kind)) for kind in F.otype.all}
-    assert counts == {"sign": 297816, "word": 61862, "line": 20252, "column": 1451,
+    assert counts == {"sign": 297815, "word": 61861, "line": 20252, "column": 1451,
                       "tablet": 1284, "boundary": 3977, "alias": 38, "stroke": 8}
     assert len(F.synthetic.s("True")) == 3978
 
