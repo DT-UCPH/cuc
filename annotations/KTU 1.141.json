@@ -61,13 +61,13 @@
           "occurrence": 1,
           "offset": 0
         },
-        "suffix": "agpṯr k yqny ġzr b altyy"
+        "suffix": "agpṯr k yqny ġzr b alṯyy"
       },
       "words": [
         {
           "signSpan": "l ",
           "surface": "l",
-          "tokenId": 348629
+          "tokenId": 348626
         }
       ]
     },
@@ -118,13 +118,13 @@
           "occurrence": 1,
           "offset": 2
         },
-        "suffix": "k yqny ġzr b altyy"
+        "suffix": "k yqny ġzr b alṯyy"
       },
       "words": [
         {
           "signSpan": "agpṯr ",
           "surface": "agpṯr",
-          "tokenId": 348630
+          "tokenId": 348627
         }
       ]
     },
@@ -201,13 +201,13 @@
           "occurrence": 1,
           "offset": 8
         },
-        "suffix": "yqny ġzr b altyy"
+        "suffix": "yqny ġzr b alṯyy"
       },
       "words": [
         {
           "signSpan": "k ",
           "surface": "k",
-          "tokenId": 348631
+          "tokenId": 348628
         }
       ]
     },
@@ -285,13 +285,13 @@
           "occurrence": 1,
           "offset": 10
         },
-        "suffix": "ġzr b altyy"
+        "suffix": "ġzr b alṯyy"
       },
       "words": [
         {
           "signSpan": "yqny ",
           "surface": "yqny",
-          "tokenId": 348632
+          "tokenId": 348629
         }
       ]
     },
@@ -383,13 +383,13 @@
           "occurrence": 1,
           "offset": 15
         },
-        "suffix": "b altyy"
+        "suffix": "b alṯyy"
       },
       "words": [
         {
           "signSpan": "ġzr ",
           "surface": "ġzr",
-          "tokenId": 348633
+          "tokenId": 348630
         }
       ]
     },
@@ -480,13 +480,13 @@
           "occurrence": 1,
           "offset": 19
         },
-        "suffix": "altyy"
+        "suffix": "alṯyy"
       },
       "words": [
         {
           "signSpan": "b ",
           "surface": "b",
-          "tokenId": 348634
+          "tokenId": 348631
         }
       ]
     },
@@ -500,7 +500,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "Written with t in the text edition; the other editions read alṯyy: "
+                  "text": "So also "
                 },
                 {
                   "kind": "citation",
@@ -529,13 +529,12 @@
           ],
           "parallels": [],
           "pos": "GN m. sg. abs. gen.",
-          "reading": "alṯyy",
           "writingSystem": "alphabetic"
         }
       ],
       "attribution": {
         "reviewer": "Claude",
-        "updated": "2026-12-24T07:06:17+00:00"
+        "updated": "2026-12-27T12:00:00+00:00"
       },
       "id": "a9f1bbaf-79b7-56ee-a476-ce65e5bb6a31",
       "target": {
@@ -544,7 +543,7 @@
           "occurrence": 1,
           "offset": 26
         },
-        "exact": "altyy",
+        "exact": "alṯyy",
         "prefix": "l agpṯr k yqny ġzr b ",
         "start": {
           "line": "KTU 1.141 1",
@@ -555,15 +554,15 @@
       },
       "words": [
         {
-          "signSpan": "altyy",
-          "surface": "altyy",
-          "tokenId": 348635
+          "signSpan": "alṯyy",
+          "surface": "alṯyy",
+          "tokenId": 348632
         }
       ]
     }
   ],
   "corpus": {
-    "sha256": "ab9c425b6df124e1f72778aa6371214bcd967ecc419363455efc7d14da1bcfe0",
+    "sha256": "8241c5c69123539e7c4fb614f534f9b06eb2df772c1e2ffa74f4472a362b22be",
     "tfVersion": "0.5.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
