@@ -7,7 +7,7 @@
 @valueType=str
 @version=0.5.0
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-26T23:27:12+00:00Z
+@dateWritten=2026-12-26T23:59:37+00:00Z
 
 editorial
 cons
@@ -202533,7 +202533,6 @@ sep
 cons
 cons
 sep
-divider
 sep
 cons
 cons
@@ -297825,7 +297824,7 @@ gap
 gap
 gap
 empty
-323535	horizontal
+323534	horizontal
 horizontal
 horizontal
 horizontal
@@ -297833,7 +297832,7 @@ vertical
 vertical
 horizontal
 vertical
-324827	lexical
+324826	lexical
 lexical
 unreadable
 editorial
@@ -315278,8 +315277,6 @@ unreadable
 gap
 lexical
 lexical
-lexical
-lexical
 gap
 lexical
 lexical
@@ -336663,6 +336660,7 @@ lexical
 editorial
 lexical
 editorial
+lexical
 lexical
 lexical
 lexical

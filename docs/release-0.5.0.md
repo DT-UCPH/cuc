@@ -5,8 +5,8 @@ text only: the analyses in `annotations/` are not part of these files.
 
 | Node type | 0.4.0 | 0.5.0 |
 | --- | ---: | ---: |
-| `sign` | 177,132 | 297,816 |
-| `word` | 33,012 | 61,862 |
+| `sign` | 177,132 | 297,815 |
+| `word` | 33,012 | 61,861 |
 | `line` | 9,554 | 20,252 |
 | `column` | 534 | 1,451 |
 | `tablet` | 456 | 1,284 |
@@ -41,7 +41,8 @@ KTU 1.145 → KTU 1.103 and KTU 4.26 → KTU 2.7.
 - KTU 9.446 and 9.525: the line numbers have primes (1′-7′ and 1′-3′). KTU
   9.463, line 1 ends with a divider.
 - KTU 4.48 has its Akkadian line.
-- Slips of the transcription are corrected in single lines of KTU 1.17, 2.14,
+- Slips of the transcription are corrected in single lines of KTU 1.17, 1.39,
+  1.41, 1.43, 1.55, 1.57, 1.63, 1.71, 1.87, 1.92, 1.96, 1.102, 1.141, 2.14,
   2.32, 2.70, 2.90, 2.107, 2.111, 3.16, 3.21, 4.22, 4.38, 4.44 and 4.46.
 - Word division follows the dividers more closely. A divider without a space
   after it now separates two words, and an erased or superfluous divider no
@@ -51,7 +52,7 @@ KTU 1.145 → KTU 1.103 and KTU 4.26 → KTU 2.7.
 - The words of KTU 1.111, 1.116 and 1.132, which mix Hurrian and Ugaritic, now
   have a `language`. Nine of them are still undecided. Three words of KTU 1.42
   are marked Ugaritic, and five of KTU 4.38 Akkadian.
-- 389 of the 456 tablets have the same lines and signs as in 0.4.0.
+- 378 of the 456 tablets have the same lines and signs as in 0.4.0.
 
 ## New features
 
