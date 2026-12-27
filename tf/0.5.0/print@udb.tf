@@ -7,7 +7,7 @@
 @valueType=str
 @version=0.5.0
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-26T23:59:36+00:00Z
+@dateWritten=2026-12-27T09:47:35+00:00Z
 
 [ … ]
 5	 .
@@ -22868,7 +22868,7 @@ l̊
 54961	m̊
  .
 54964	l̊
-54966	h̊
+54966	ḥ̊
 ṭ̊
 54969	 .
 54972	ʿ̊

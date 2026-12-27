@@ -7,7 +7,7 @@
 @valueType=str
 @version=0.5.0
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-26T23:59:36+00:00Z
+@dateWritten=2026-12-27T09:47:34+00:00Z
 
 324826	nšm
 nʿm
@@ -11112,7 +11112,7 @@ mṭr
 ʿly
 nʿm
 l
-hṭt
+ḥṭt
 bʿn
 bm
 nrt
