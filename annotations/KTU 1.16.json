@@ -30670,7 +30670,7 @@
           "occurrence": 1,
           "offset": 2
         },
-        "suffix": "šd . mṭr . ʿly\nnʿm . l h"
+        "suffix": "šd . mṭr . ʿly\nnʿm . l ḥ"
       },
       "words": [
         {
@@ -30716,7 +30716,7 @@
           "occurrence": 1,
           "offset": 4
         },
-        "suffix": "mṭr . ʿly\nnʿm . l hṭt . "
+        "suffix": "mṭr . ʿly\nnʿm . l ḥṭt . "
       },
       "words": [
         {
@@ -30762,7 +30762,7 @@
           "occurrence": 1,
           "offset": 9
         },
-        "suffix": "ʿly\nnʿm . l hṭt . bʿn\nbm"
+        "suffix": "ʿly\nnʿm . l ḥṭt . bʿn\nbm"
       },
       "words": [
         {
@@ -30832,7 +30832,7 @@
           "occurrence": 1,
           "offset": 15
         },
-        "suffix": "\nnʿm . l hṭt . bʿn\nbm . "
+        "suffix": "\nnʿm . l ḥṭt . bʿn\nbm . "
       },
       "words": [
         {
@@ -30951,7 +30951,7 @@
           "occurrence": 1,
           "offset": 0
         },
-        "suffix": "l hṭt . bʿn\nbm . nrt . k"
+        "suffix": "l ḥṭt . bʿn\nbm . nrt . k"
       },
       "words": [
         {
@@ -30997,7 +30997,7 @@
           "occurrence": 1,
           "offset": 6
         },
-        "suffix": "hṭt . bʿn\nbm . nrt . k s"
+        "suffix": "ḥṭt . bʿn\nbm . nrt . k s"
       },
       "words": [
         {
@@ -31010,14 +31010,14 @@
     {
       "alternatives": [
         {
-          "analysis": "(ḥ&hṭ(t/t",
+          "analysis": "ḥṭ(t/t",
           "comments": [
             {
               "author": "Claude",
               "content": [
                 {
                   "kind": "text",
-                  "text": "The Text-Fabric edition has hṭt. Others read ḥṭt: DULAT; "
+                  "text": "So DULAT; "
                 },
                 {
                   "kind": "citation",
@@ -31051,7 +31051,7 @@
       ],
       "attribution": {
         "reviewer": "Claude",
-        "updated": "2026-12-26T16:00:00+00:00"
+        "updated": "2026-12-27T12:00:00+00:00"
       },
       "id": "77c7605b-891d-5825-bcb6-82114345ce45",
       "target": {
@@ -31060,7 +31060,7 @@
           "occurrence": 1,
           "offset": 14
         },
-        "exact": "hṭt . ",
+        "exact": "ḥṭt . ",
         "prefix": " šd . mṭr . ʿly\nnʿm . l ",
         "start": {
           "line": "KTU 1.16 III:9",
@@ -31071,8 +31071,8 @@
       },
       "words": [
         {
-          "signSpan": "hṭt . ",
-          "surface": "hṭt",
+          "signSpan": "ḥṭt . ",
+          "surface": "ḥṭt",
           "tokenId": 335929
         }
       ]
@@ -31182,7 +31182,7 @@
           "offset": 17
         },
         "exact": "bʿn",
-        "prefix": "mṭr . ʿly\nnʿm . l hṭt . ",
+        "prefix": "mṭr . ʿly\nnʿm . l ḥṭt . ",
         "start": {
           "line": "KTU 1.16 III:9",
           "occurrence": 1,
@@ -31228,7 +31228,7 @@
           "offset": 5
         },
         "exact": "bm . ",
-        "prefix": ". ʿly\nnʿm . l hṭt . bʿn\n",
+        "prefix": ". ʿly\nnʿm . l ḥṭt . bʿn\n",
         "start": {
           "line": "KTU 1.16 III:10",
           "occurrence": 1,
@@ -31285,7 +31285,7 @@
           "offset": 11
         },
         "exact": "nrt . ",
-        "prefix": "\nnʿm . l hṭt . bʿn\nbm . ",
+        "prefix": "\nnʿm . l ḥṭt . bʿn\nbm . ",
         "start": {
           "line": "KTU 1.16 III:10",
           "occurrence": 1,
@@ -31368,7 +31368,7 @@
           "offset": 13
         },
         "exact": "k ",
-        "prefix": " l hṭt . bʿn\nbm . nrt . ",
+        "prefix": " l ḥṭt . bʿn\nbm . nrt . ",
         "start": {
           "line": "KTU 1.16 III:10",
           "occurrence": 1,
@@ -31414,7 +31414,7 @@
           "offset": 16
         },
         "exact": "smm",
-        "prefix": " hṭt . bʿn\nbm . nrt . k ",
+        "prefix": " ḥṭt . bʿn\nbm . nrt . k ",
         "start": {
           "line": "KTU 1.16 III:10",
           "occurrence": 1,
@@ -63232,7 +63232,7 @@
     }
   ],
   "corpus": {
-    "sha256": "391261a259a261e14fc00aaeeafbd05b534762d664803d17c845496bd1613258",
+    "sha256": "05fef55bc326a56d1919e0648468f4f5b0c4e3cbb38c986907b75598a8dd76b5",
     "tfVersion": "0.5.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
