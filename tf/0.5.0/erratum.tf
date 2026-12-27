@@ -7,7 +7,7 @@
 @valueType=str
 @version=0.5.0
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-26T23:59:36+00:00Z
+@dateWritten=2026-12-27T09:47:34+00:00Z
 
 304280	Smith 1994, 265 / 269 / 277–278
 Smith 1994, 265 / 269 / 277–278
@@ -50,3 +50,4 @@ CTA 83 n. 8
 308442	Pardee 2008, 14 / 16
 308458	Pardee 2008, 14 / 17 / 28
 308461	Pardee 2008, 14 / 18 / 29
+309489	del Olmo Lete, PACR 103, Plate XCII (photograph)

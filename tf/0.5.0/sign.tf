@@ -7,7 +7,7 @@
 @valueType=str
 @version=0.5.0
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-26T23:59:37+00:00Z
+@dateWritten=2026-12-27T09:47:35+00:00Z
 
 …
 n
@@ -54600,7 +54600,7 @@ m
  
 l
  
-h
+ḥ
 ṭ
 t
  

@@ -42,8 +42,10 @@ KTU 1.145 → KTU 1.103 and KTU 4.26 → KTU 2.7.
   9.463, line 1 ends with a divider.
 - KTU 4.48 has its Akkadian line.
 - Slips of the transcription are corrected in single lines of KTU 1.17, 1.39,
-  1.41, 1.43, 1.55, 1.57, 1.63, 1.71, 1.87, 1.92, 1.96, 1.102, 1.141, 2.14,
-  2.32, 2.70, 2.90, 2.107, 2.111, 3.16, 3.21, 4.22, 4.38, 4.44 and 4.46.
+  1.41, 1.43, 1.55, 1.57, 1.63, 1.71, 1.87, 1.92, 1.96, 1.102, 2.14, 2.32,
+  2.70, 2.90, 2.107, 2.111, 3.16, 3.21, 4.22, 4.38, 4.44 and 4.46.
+- KTU 1.141, line 1 reads `alṯyy`; KTU³ prints `altyy`. `erratum` names the
+  source, a photograph in del Olmo Lete, PACR 103, Plate XCII.
 - Word division follows the dividers more closely. A divider without a space
   after it now separates two words, and an erased or superfluous divider no
   longer splits one: `yʿny.nn` in KTU 1.124, line 4 is two words, and

@@ -7,7 +7,7 @@
 @valueType=str
 @version=0.5.0
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-26T23:59:35+00:00Z
+@dateWritten=2026-12-27T09:47:33+00:00Z
 
 297816	RIH II p. 125; KTU³ p. 733: 9.466 is RIH 83/11 B
 RIH II p. 268 n. 544; KTU³ p. 733: 9.469 is RIH 83/15 B
