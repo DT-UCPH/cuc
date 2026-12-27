@@ -1,0 +1,68 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "ḏmrbˤl/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT. The last letters are restored; the context is broken: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 568."
+                }
+              ],
+              "created": "2026-12-27T12:35:00+00:00"
+            }
+          ],
+          "gloss": "Ḏmrbʿl",
+          "id": "a2436c5d-075a-5ba8-b99f-1a10a1e83324",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04319"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T12:35:00+00:00"
+      },
+      "id": "759440e6-8390-5c0e-850d-444c8a4b75ce",
+      "target": {
+        "end": {
+          "line": "KTU 4.731 1",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "[      ]ḏmrb[ʿl]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.731 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " [    ]"
+      },
+      "words": [
+        {
+          "signSpan": "[      ]ḏmrb[ʿl]",
+          "surface": "ḏmrbˤl",
+          "tokenId": 381085
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "2694e550c03ae7667824d25b68f68c68d44814332eaae651a8e1a403f9b873b8",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.731"
+}
