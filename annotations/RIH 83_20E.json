@@ -1,0 +1,135 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A small fragment: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 270."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "5d4b83d7-2281-5b34-abee-54df72600f21",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "87f18a93-1ab6-555a-b465-405eee17c142",
+      "target": {
+        "end": {
+          "line": "RIH 83/20E 1",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "x[…]",
+        "prefix": "[…   ] ",
+        "start": {
+          "line": "RIH 83/20E 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\n[…]d[…]"
+      },
+      "words": [
+        {
+          "signSpan": "x[…]",
+          "surface": "x",
+          "tokenId": 326524
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Part of a broken word."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "ddb26482-64c0-54ec-8208-35a34012c924",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "2333043b-8eb8-545c-997c-5c0a35298ae6",
+      "target": {
+        "end": {
+          "line": "RIH 83/20E 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "[…]d[…]",
+        "prefix": "[…   ] x[…]\n",
+        "start": {
+          "line": "RIH 83/20E 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[…]d[…]",
+          "surface": "d",
+          "tokenId": 326525
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "bd856257dfb827aed874d603c2cc54764a070d636510b662f33232bcde06dc02",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "RIH 83_20E"
+}

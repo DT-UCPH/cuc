@@ -1,0 +1,78 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A small fragment: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 280."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "d815d5dd-bd67-5d3c-b381-daca3c00fd52",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "e36d03ff-ed6b-54ae-afe4-eebff22bbbe9",
+      "target": {
+        "end": {
+          "line": "RIH 98/01 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "[…]xty",
+        "prefix": "",
+        "start": {
+          "line": "RIH 98/01 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[…]xty",
+          "surface": "xty",
+          "tokenId": 326585
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "9d128da725193ab83c675a22a6b77a2bd7ffc274645b6ef654f4249734350339",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "RIH 98_01"
+}

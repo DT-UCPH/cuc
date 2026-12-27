@@ -1,0 +1,78 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A small fragment. It is not certain that the script is alphabetic: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 271."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "39b5a0a1-377c-5a50-b8bd-bab5a57eb0e2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "bcea9fd1-7705-58fe-8128-c98f2295a105",
+      "target": {
+        "end": {
+          "line": "RIH 84/[30B] 1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "[…]xx[…]",
+        "prefix": "",
+        "start": {
+          "line": "RIH 84/[30B] 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[…]xx[…]",
+          "surface": "xx",
+          "tokenId": 326530
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "ddf702f739788a7e9d5f4dbee97e26f585fc5d55ea775aca6cfac1bf4ca23c52",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "RIH 84_[30B]"
+}

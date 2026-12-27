@@ -1,0 +1,78 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A pierced clay bead with a few signs: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 279."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "d6e6b054-02f9-59d3-a7ea-1ab398140774",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "fbc066f6-16e4-5542-9e00-49516db90e4d",
+      "target": {
+        "end": {
+          "line": "RIH 86/[03] 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "[…]xbtm",
+        "prefix": "",
+        "start": {
+          "line": "RIH 86/[03] 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[…]xbtm",
+          "surface": "xbtm",
+          "tokenId": 326579
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "497bc02dfa5416f1fa35e311785000ba1f110248b29503842ceeb6446c93d18f",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "RIH 86_[03]"
+}

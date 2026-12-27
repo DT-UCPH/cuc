@@ -1,0 +1,286 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A list of persons, each followed by the heir: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 75."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "son",
+          "id": "d8f2b501-a4a8-569e-9193-340a0eaf54fc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "b94e66b0-e8b9-54ee-9afd-8ddadebdd075",
+      "target": {
+        "end": {
+          "line": "RIH 83/20C II:1",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "bn . ",
+        "prefix": "",
+        "start": {
+          "line": "RIH 83/20C II:1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "x[…]\nw n[ḥlh…]\nx[…]"
+      },
+      "words": [
+        {
+          "signSpan": "bn . ",
+          "surface": "bn",
+          "tokenId": 325403
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name is broken."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "e88a8db0-bb15-5a9f-825a-8cf076f28025",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "f58f6157-470c-5a56-8407-2fb4e1ad7aab",
+      "target": {
+        "end": {
+          "line": "RIH 83/20C II:1",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "x[…]",
+        "prefix": "bn . ",
+        "start": {
+          "line": "RIH 83/20C II:1",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "\nw n[ḥlh…]\nx[…]"
+      },
+      "words": [
+        {
+          "signSpan": "x[…]",
+          "surface": "x",
+          "tokenId": 325404
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "a3becdc6-a121-59a3-bd8e-345df8d3836b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "83d8cfc0-ac7f-5e71-b3fd-9e0e6d6efb09",
+      "target": {
+        "end": {
+          "line": "RIH 83/20C II:2",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "w ",
+        "prefix": "bn . x[…]\n",
+        "start": {
+          "line": "RIH 83/20C II:2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "n[ḥlh…]\nx[…]"
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 325405
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nḥl/+h",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“And his heir”; the last letters are restored: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 75."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "his feudatory, sharecropper",
+          "id": "927305ce-2313-52c2-9110-c23bc0fa756f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02635",
+              "sense": "ULR-02635-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom. + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "06340fc2-1964-5a21-9f26-8a9dcf1ff10e",
+      "target": {
+        "end": {
+          "line": "RIH 83/20C II:2",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "n[ḥlh…]",
+        "prefix": "bn . x[…]\nw ",
+        "start": {
+          "line": "RIH 83/20C II:2",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "\nx[…]"
+      },
+      "words": [
+        {
+          "signSpan": "n[ḥlh…]",
+          "surface": "nḥlh",
+          "tokenId": 325406
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "bc5a681a-c49f-5324-8389-e3196e95ab9b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "c6846b03-2224-5920-9e0e-b34aed3eec91",
+      "target": {
+        "end": {
+          "line": "RIH 83/20C II:3",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "x[…]",
+        "prefix": "bn . x[…]\nw n[ḥlh…]\n",
+        "start": {
+          "line": "RIH 83/20C II:3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "x[…]",
+          "surface": "x",
+          "tokenId": 325407
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "c368fba73a9fed8128cfff708790651ce6ae1dca33dfa5e840c21b8dd862ba69",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "RIH 83_20C"
+}
