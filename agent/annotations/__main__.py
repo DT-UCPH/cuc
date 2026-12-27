@@ -36,7 +36,7 @@ def import_legacy(args) -> int:
     results = []
     names = set()
     for path in args.files:
-        if not re.fullmatch(r"KTU [0-9]+\.[0-9]+\.tsv", path.name):
+        if not re.fullmatch(r"(KTU [0-9]+\.[0-9]+|RIH [0-9]+_[^/]+)\.tsv", path.name):
             raise ValueError(f"Expected a legacy tablet TSV name: {path}")
         if path.stem in names:
             raise ValueError(f"More than one input for {path.stem}")

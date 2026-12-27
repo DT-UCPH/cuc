@@ -216,7 +216,7 @@ def import_tablet(text: str, source: TabletSource) -> tuple[dict, list[dict]]:
                 data = strict_json(raw[len(RANGE_PREFIX):])
                 document["annotations"].append(legacy_range(source, data))
                 continue
-            if raw.startswith("# KTU "):
+            if raw.startswith(("# KTU ", "# RIH ")):
                 line_ref = raw[2:].split("\t", 1)[0]
                 continue
             parts = raw.split("\t")
