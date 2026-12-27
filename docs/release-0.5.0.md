@@ -5,16 +5,16 @@ text only: the analyses in `annotations/` are not part of these files.
 
 | Node type | 0.4.0 | 0.5.0 |
 | --- | ---: | ---: |
-| `sign` | 177,132 | 297,815 |
-| `word` | 33,012 | 61,861 |
+| `sign` | 177,132 | 297,802 |
+| `word` | 33,012 | 61,871 |
 | `line` | 9,554 | 20,252 |
 | `column` | 534 | 1,451 |
 | `tablet` | 456 | 1,284 |
-| `boundary` | 1,417 | 3,977 |
+| `boundary` | 1,417 | 3,976 |
 | `alias` | 3 | 38 |
 | `stroke` | 0 | 8 |
 
-Of the signs, 3,978 are invisible synthetic slots (1,418 in 0.4.0). Node
+Of the signs, 3,977 are invisible synthetic slots (1,418 in 0.4.0). Node
 numbers differ from those of 0.4.0. Match words by tablet, line and reading.
 
 ## New texts
@@ -44,8 +44,17 @@ KTU 1.145 → KTU 1.103 and KTU 4.26 → KTU 2.7.
 - Slips of the transcription are corrected in single lines of KTU 1.17, 1.39,
   1.41, 1.43, 1.55, 1.57, 1.63, 1.71, 1.87, 1.92, 1.96, 1.102, 2.14, 2.32,
   2.70, 2.90, 2.107, 2.111, 3.16, 3.21, 4.22, 4.38, 4.44 and 4.46.
-- KTU 1.141, line 1 reads `alṯyy`; KTU³ prints `altyy`. `erratum` names the
-  source, a photograph in del Olmo Lete, PACR 103, Plate XCII.
+- The text of every line is that of its edition. In 0.4.0, corrections to KTU³
+  from later studies stood in the text of 41 lines. They now stand beside it:
+  `erratum` names the source, `erratum_text` has the corrected line, and
+  `erratum_note` a remark. 43 lines in 12 tablets have one. In KTU 1.17 VI 52
+  the text is `[tqll . kdd . dn]il`, as in KTU³, and `erratum_text` has
+  `[xxx(x) . kdd . dn]⸢i⸣l` (Müller / Steinberger 2021, 167). To find a
+  corrected word, search `erratum_text`. Most of the corrections are from
+  Clemens Steinberger, *Verbesserungen zu KTU³*; `erratum_text` and
+  `erratum_note` are under its licence, CC BY-SA 4.0.
+- The ruling above KTU 1.107, line 1 is no longer a `boundary` but a remark:
+  KTU³ does not print it.
 - Word division follows the dividers more closely. A divider without a space
   after it now separates two words, and an erased or superfluous divider no
   longer splits one: `yʿny.nn` in KTU 1.124, line 4 is two words, and
@@ -54,7 +63,7 @@ KTU 1.145 → KTU 1.103 and KTU 4.26 → KTU 2.7.
 - The words of KTU 1.111, 1.116 and 1.132, which mix Hurrian and Ugaritic, now
   have a `language`. Nine of them are still undecided. Three words of KTU 1.42
   are marked Ugaritic, and five of KTU 4.38 Akkadian.
-- 378 of the 456 tablets have the same lines and signs as in 0.4.0.
+- 376 of the 456 tablets have the same lines and signs as in 0.4.0.
 
 ## New features
 
@@ -64,6 +73,7 @@ KTU 1.145 → KTU 1.103 and KTU 4.26 → KTU 2.7.
 - `stroke` nodes, with `stroke_function` and `stroke_function_source`, are
   lines drawn inside a line of text.
 - `prime` counts the primes after a line number.
+- `erratum_text` and `erratum_note`: see above.
 
 ## Not included
 

@@ -7,9 +7,9 @@
 @valueType=str
 @version=0.5.0
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-27T09:47:34+00:00Z
+@dateWritten=2026-12-27T11:52:23+00:00Z
 
-324826	nšm
+324812	nšm
 nʿm
 xdyn
 
@@ -2329,15 +2329,13 @@ aymr
 ṯpṭ
 nhr
 yṯbr
-ḥrn
-yymm
-yṯbr
-ḥrn
+
 rišk
 ʿṯtrt
 šm
 bʿl
-qdqdk
+qdqd
+
 rʿt
 mṭ
 tpln
@@ -2461,8 +2459,8 @@ ym
 tʿdṯpṭt
 ṯpṭ
 nhr
-ttly
-hlm
+tġly
+ilm
 rišthm
 l
 ẓr
@@ -2624,9 +2622,7 @@ tuḫd
 ʿṯtrt
 ik
 mḫṣt
-ml
-ak
-ym
+xx
 tʿdt
 ṯpṭ
 nhr
@@ -3319,7 +3315,7 @@ yšqynh
 ytn
 ks
 bdh
-krpnx
+krpmnm
 b
 klat
 ydh
@@ -3593,7 +3589,8 @@ ym
 xxxxxx
 xxxrn
 lxxxxxx
-xxxxxxxxxmšt
+xxxxxxxxxxn
+tšt
 rimt
 l
 irth
@@ -4135,7 +4132,7 @@ k
 bn
 aṯrt
 tdʿṣ
-pʿnm
+pʿn
 w
 tr
 arṣ
@@ -4159,18 +4156,21 @@ qrš
 mlk
 ab
 šnm
-tṣr
+mṣr
 tbu
 ḏdm
-tṯny
-ladn
+qny
+w
+adn
+bn
 ilm
 qlh
 yšʿmʿ
 ṯr
 il
 abh
-yʿny
+yʿn
+il
 b
 šbʿt
 ḥdrm
@@ -4405,7 +4405,7 @@ m
 brqm
 bn
 ʿnkm
-ymtm
+ymtn
 xx
 alp
 šir
@@ -4588,7 +4588,7 @@ il
 nbt
 b
 ksp
-šmrḫtx
+šmrḫt
 b
 dm
 ḫrṣ
@@ -4732,7 +4732,7 @@ tʿn
 ẓl
 ksp
 w
-nrt
+nr
 ḫrṣ
 šmḫ
 rbt
@@ -4838,7 +4838,7 @@ pḫr
 bn
 ilm
 štt
-pxxt
+pglt
 b
 ṯlḥny
 qlt
@@ -5580,7 +5580,7 @@ tṯb
 bʿl
 l
 hwty
-xxxx
+ilm
 bhth
 tbnn
 xxx
@@ -5766,7 +5766,8 @@ xt
 x
 xxxxxx
 
-iqnimxx
+iqnim
+xxx
 xxxxxx
 aliyn
 bʿl
@@ -5898,7 +5899,7 @@ arṣ
 ṣat
 špth
 ġrm
-tḫšn
+aḫšn
 rtq
 xxxxxxxx
 qdmym
@@ -6417,14 +6418,16 @@ d
 bn
 ilm
 mt
-yšu
+ytn
 gh
-waṣḥ
+w
+aṣḥ
 ik
 yṣḥn
 bʿl
 xxxxxx
-yqrun
+yqr
+un
 hd
 xxxxxxxxxp
 mlḥmy
@@ -6618,7 +6621,7 @@ xxxxxx
 ipd
 prk
 xxxxxxx
-xmnk
+ymnk
 ššrt
 xxxxxk
 npš
@@ -7560,7 +7563,7 @@ dkym
 ymḫṣ
 b
 ṣmd
-ṣḥrxm
+ṣġrm
 ymṣḫ
 l
 arṣ
@@ -8136,7 +8139,7 @@ xx
 d
 ṯbil
 k
-yg
+yṯb
 rbx
 šr
 bʿl
@@ -11389,7 +11392,7 @@ tbu
 pnm
 ʿrm
 tdu
-mtx
+mhpd
 pdrm
 tdu
 šrr
@@ -11415,7 +11418,7 @@ l
 mt
 dm
 ḫt
-šʿtqt
+šʿtẓt
 dm
 lan
 w
@@ -11619,10 +11622,10 @@ ilmlk
 dnil
 mt
 rpi
-aphn
-ġzr
-mt
-hrnmy
+apnk
+uzr
+ilm
+dnil
 uzr
 ilm
 ylḥm
@@ -11703,7 +11706,9 @@ yqrb
 bʿl
 b
 ḥnth
-abynn
+abyxn
+
+ġzr
 dnil
 mt
 rpi
@@ -12303,23 +12308,23 @@ yn
 ay
 ʿd
 xxx
-wpq
-mrġṯm
-ṯd
-bḥrb
+xxxxxx
+b
+ḥrb
 mlḥt
 qṣ
 mri
 tšty
-krpnm
+b
+ks
+ksp
 yn
-bks
+b
+ks
 ḫrṣ
 dm
 ʿṣm
-ks
-ksp
-xxxn
+ymlun
 krpn
 ʿl
 krpn
@@ -12394,9 +12399,9 @@ ašlḥk
 w
 tn
 qštk
-l
+ʿm
+btlt
 ʿnt
-šlḥ
 qṣʿtk
 ybmt
 limm
@@ -12478,7 +12483,7 @@ ybd
 w
 yšr
 ʿlh
-nʿmn
+nʿmt
 yʿnynn
 ap
 ank
@@ -12608,7 +12613,7 @@ tkbdnh
 tlšn
 aqht
 ġzr
-xxxx
+tqll
 kdd
 dnil
 mt
@@ -16949,8 +16954,9 @@ ylk
 pamt
 l
 klhm
-byn
-išxxxilnr
+yn
+išryt
+hlnr
 spr
 xxxk
 šbʿt
@@ -19849,7 +19855,7 @@ l
 tṯb
 ʿṯtrt
 b
-ġlh
+ġlx
 qrẓ
 tšt
 l
@@ -19868,7 +19874,7 @@ qr
 mrḥh
 tiḫd
 
-šḫrh
+šbrh
 bm
 ymn
 tr
@@ -19917,7 +19923,7 @@ xb
 km
 kbkbt
 kṯn
-xxla
+btlt
 bʿl
 yḥmdnh
 yrṯy
@@ -19931,7 +19937,11 @@ bʿl
 šmḫ
 rgbt
 yu
-xbmnxwsrmydyrnh
+hb
+mnx
+w
+yrmy
+qrnh
 l
 nġr
 w
@@ -23815,7 +23825,7 @@ k
 yqny
 ġzr
 b
-alṯyy
+altyy
 dbḥt
 byy
 bn
