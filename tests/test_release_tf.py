@@ -431,9 +431,9 @@ def test_050_keeps_every_040_tablet_and_adds_828_texts(api040, api050):
         expected = "Pardee 2020" if name == "KTU 1.7" else api040.F.source_edition.v(old[name])
         assert F.source_edition.v(new[name]) == expected
     counts = {kind: len(F.otype.s(kind)) for kind in F.otype.all}
-    assert counts == {"sign": 297815, "word": 61861, "line": 20252, "column": 1451,
-                      "tablet": 1284, "boundary": 3977, "alias": 38, "stroke": 8}
-    assert len(F.synthetic.s("True")) == 3978
+    assert counts == {"sign": 297802, "word": 61871, "line": 20252, "column": 1451,
+                      "tablet": 1284, "boundary": 3976, "alias": 38, "stroke": 8}
+    assert len(F.synthetic.s("True")) == 3977
 
 
 def test_mixed_hurrian_and_ugaritic_texts_have_word_languages_since_050(api040, api050):
@@ -460,3 +460,15 @@ def test_050_prints_a_line_in_the_notations_of_the_editions(api050):
     assert "text-trans-ktu" in api050.T.formats
     assert api050.T.text(line, fmt="text-trans-ktu").strip() == "l rḥq . ilm . ḥkp[t . l rḥq . ilnym]"
     assert api050.T.text(line, fmt="text-trans-dulat").strip() == "l rḥq ỉlm ḥkp[t l rḥq ỉlnym]"
+
+
+def test_050_has_ktu3s_text_and_the_correction_beside_it(api050):
+    F, T = api050.F, api050.T
+    corrected = [n for n in F.otype.s("line") if F.erratum.v(n)]
+    assert len(corrected) == 43
+    # the ruling above KTU 1.107, line 1 is a remark, and no reading
+    assert [T.sectionFromNode(n) for n in corrected if not F.erratum_text.v(n)] == [("KTU 1.107", "I", "1")]
+    line = T.nodeFromSection(("KTU 1.17", "VI", "52"))
+    assert T.text(line, fmt="text-trans-ktu").strip() == "[tqll . kdd . dn]il. mt. rpi. w tʿn"
+    assert F.erratum_text.v(line) == "[xxx(x) . kdd . dn]⸢i⸣l. mt. rpi. w tʿn"
+    assert F.erratum.v(line) == "Müller / Steinberger 2021, 167"
