@@ -538,6 +538,7 @@ def test_060_has_the_analyses_of_every_file(api060):
     assert {F.tablet.v(L.u(node, "tablet")[0]) for node in F.otype.s("analysis")} == files
 
 
-def test_060_says_that_most_analyses_are_not_checked(api060):
+def test_060_says_what_the_analyses_rest_on_and_that_most_await_review(api060):
     for feature in ("analysis", "gloss", "comment", "sp"):
-        assert "have not been checked by a person" in api060.TF.features[feature].metaData["status"]
+        status = api060.TF.features[feature].metaData["status"]
+        assert "from the scholarly literature" in status and "await review" in status

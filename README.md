@@ -73,7 +73,7 @@ The texts are annotated with the following features:
 - analysis, pos: the analysis as its author wrote it
 - reviewer: who made or checked it
 
-A word has the values of its first analysis. Other analyses, notes and lexemes are nodes of the types `analysis`, `comment` and `lex`; the [notes on 0.6.0](docs/release-0.6.0.md) explain them. **Most of the analyses were written by AI programs, and most have not been checked by a person.**
+A word has the values of its first analysis. Other analyses, notes and lexemes are nodes of the types `analysis`, `comment` and `lex`; the [notes on 0.6.0](docs/release-0.6.0.md) explain them. The analyses are based on the scholarly literature. Most of them were compiled with AI from DULAT, Tropper's grammar (2012), KTU³, EUPT, and studies and translations of the single texts. Where a word is discussed or a reading is not obvious, a note names the work, usually with the page. Most of them still await review by a specialist.
 
 The text can be printed in the notation of KTU, UDB, EUPT, DULAT or D. Pardee with the text formats `text-trans-ktu`, `text-trans-udb`, `text-trans-eupt`, `text-trans-dulat` and `text-trans-pardee`. Only the notation changes, not the readings.
 

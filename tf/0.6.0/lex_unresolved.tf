@@ -1,11 +1,11 @@
 @node
 @dataset=cuc
 @datasetName=Copenhagen Ugarit Corpus
-@dateWritten=2026-12-28T17:01:53Z
+@dateWritten=2026-12-28T18:40:27Z
 @description=why no lexeme is given: unidentified, not-found, ambiguous; on a word, of its first analysis
 @licence=Creative Commons Attribution-NonCommercial 4.0 International License
 @licenceUrl=http://creativecommons.org/licenses/by-nc/4.0/
-@status=The analyses, comments and lexicon were made mostly by AI models (Claude, Codex) and most of them have not been checked by a person; see reviewer, author and lex_decided
+@status=The analyses, comments and lexicon were compiled from the scholarly literature, which the comments cite, mostly with AI (Claude, Codex). Most of them still await review by a specialist; see reviewer, author and lex_decided
 @valueType=str
 @version=0.6.0
 @writtenBy=cuc-convert annotate

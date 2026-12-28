@@ -5,9 +5,11 @@ Text-Fabric files. For 511 tablets every analysed word now has its lexeme,
 gloss and grammar, and the notes on it. 30 lines of texts from ORACC are
 corrected after KTU³.
 
-**Most of the analyses were written by AI programs, and most of them have not
-been checked by a person.** They are a starting point for a review. `reviewer`
-says who made or checked an analysis.
+The analyses are based on the scholarly literature. Most of them were compiled
+with AI from DULAT, Tropper's grammar (2012), KTU³, EUPT, and studies and
+translations of the single texts. Where a word is discussed or a reading is not
+obvious, a note names the work, usually with the page. Most of the analyses still
+await review by a specialist. `reviewer` says who made or checked an analysis.
 
 | Node type | 0.5.0 | 0.6.0 |
 | --- | ---: | ---: |
