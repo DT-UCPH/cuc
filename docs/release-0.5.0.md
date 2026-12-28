@@ -1,4 +1,4 @@
-# CUC 0.5.0 (in preparation)
+# CUC 0.5.0
 
 CUC 0.5.0 adds 828 texts to 0.4.0 and keeps all its 456 tablets. It holds the
 text only: the analyses in `annotations/` are not part of these files.
