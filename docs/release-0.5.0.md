@@ -5,8 +5,8 @@ text only: the analyses in `annotations/` are not part of these files.
 
 | Node type | 0.4.0 | 0.5.0 |
 | --- | ---: | ---: |
-| `sign` | 177,132 | 297,802 |
-| `word` | 33,012 | 61,871 |
+| `sign` | 177,132 | 297,999 |
+| `word` | 33,012 | 61,872 |
 | `line` | 9,554 | 20,252 |
 | `column` | 534 | 1,451 |
 | `tablet` | 456 | 1,284 |
@@ -34,14 +34,14 @@ KTU 1.145 → KTU 1.103 and KTU 4.26 → KTU 2.7.
 
 ## Changes within the tablets of 0.4.0
 
-- KTU 1.16, 1.19 and 2.103 now come from finished reviews. Readings, spacing,
+- KTU 1.16, 1.17, 1.19 and 2.103 now come from finished reviews. Readings, spacing,
   certainty and surfaces change.
 - KTU 1.81 has all its 28 lines; 0.4.0 stopped at line 17.
 - KTU 1.152: lines 1-7 are in `fragm. a`; they were in column I.
 - KTU 9.446 and 9.525: the line numbers have primes (1′-7′ and 1′-3′). KTU
   9.463, line 1 ends with a divider.
 - KTU 4.48 has its Akkadian line.
-- Slips of the transcription are corrected in single lines of KTU 1.17, 1.39,
+- Slips of the transcription are corrected in single lines of KTU 1.39,
   1.41, 1.43, 1.55, 1.57, 1.63, 1.71, 1.87, 1.92, 1.96, 1.102, 2.14, 2.32,
   2.70, 2.90, 2.107, 2.111, 3.16, 3.21, 4.22, 4.38, 4.44 and 4.46.
 - The text of every line is that of its edition. In 0.4.0, corrections to KTU³

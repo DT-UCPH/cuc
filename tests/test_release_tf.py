@@ -431,7 +431,7 @@ def test_050_keeps_every_040_tablet_and_adds_828_texts(api040, api050):
         expected = "Pardee 2020" if name == "KTU 1.7" else api040.F.source_edition.v(old[name])
         assert F.source_edition.v(new[name]) == expected
     counts = {kind: len(F.otype.s(kind)) for kind in F.otype.all}
-    assert counts == {"sign": 297802, "word": 61871, "line": 20252, "column": 1451,
+    assert counts == {"sign": 297999, "word": 61872, "line": 20252, "column": 1451,
                       "tablet": 1284, "boundary": 3976, "alias": 38, "stroke": 8}
     assert len(F.synthetic.s("True")) == 3977
 
@@ -469,6 +469,6 @@ def test_050_has_ktu3s_text_and_the_correction_beside_it(api050):
     # the ruling above KTU 1.107, line 1 is a remark, and no reading
     assert [T.sectionFromNode(n) for n in corrected if not F.erratum_text.v(n)] == [("KTU 1.107", "I", "1")]
     line = T.nodeFromSection(("KTU 1.17", "VI", "52"))
-    assert T.text(line, fmt="text-trans-ktu").strip() == "[tqll . kdd . dn]il. mt. rpi. w tʿn"
-    assert F.erratum_text.v(line) == "[xxx(x) . kdd . dn]⸢i⸣l. mt. rpi. w tʿn"
+    assert T.text(line, fmt="text-trans-ktu").strip() == "[tqll . kdd . dn]il . mt . rpi . w tʿn"
+    assert F.erratum_text.v(line) == "[xxx(x) . kdd . dn]⸢i⸣l . mt . rpi . w tʿn"
     assert F.erratum.v(line) == "Müller / Steinberger 2021, 167"

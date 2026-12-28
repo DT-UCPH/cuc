@@ -7,9 +7,9 @@
 @valueType=str
 @version=0.5.0
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-27T11:52:23+00:00Z
+@dateWritten=2026-12-27T21:16:11+00:00Z
 
-324812	Ugaritic
+325009	Ugaritic
 Ugaritic
 Ugaritic
 Ugaritic
@@ -15454,6 +15454,7 @@ Ugaritic
 Ugaritic
 Ugaritic
 Ugaritic
+Ugaritic
 Hurrian
 Hurrian
 Hurrian
@@ -22207,8 +22208,8 @@ Hurrian
 Hurrian
 Hurrian
 Hurrian
-347011	Hurrian
-347014	Ugaritic
+347209	Hurrian
+347212	Ugaritic
 Ugaritic
 Ugaritic
 Ugaritic
@@ -22704,10 +22705,10 @@ Hurrian
 Hurrian
 Hurrian
 Hurrian
-347511	Hurrian
+347709	Hurrian
 Hurrian
 Hurrian
-347517	Ugaritic
+347715	Ugaritic
 Ugaritic
 Ugaritic
 Ugaritic
@@ -22749,7 +22750,7 @@ Hurrian
 Hurrian
 Hurrian
 Hurrian
-347560	Hurrian
+347758	Hurrian
 Hurrian
 Hurrian
 Hurrian
@@ -22762,7 +22763,7 @@ Hurrian
 Hurrian
 Hurrian
 Hurrian
-347574	Ugaritic
+347772	Ugaritic
 Ugaritic
 Ugaritic
 Ugaritic
@@ -61686,7 +61687,7 @@ Ugaritic
 Ugaritic
 Ugaritic
 Ugaritic
-386556	Ugaritic
+386754	Ugaritic
 Ugaritic
 Ugaritic
 Ugaritic

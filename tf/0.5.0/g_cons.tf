@@ -7,9 +7,9 @@
 @valueType=str
 @version=0.5.0
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-27T11:52:23+00:00Z
+@dateWritten=2026-12-27T21:16:11+00:00Z
 
-324812	nšm
+325009	nšm
 nʿm
 xdyn
 
@@ -11775,7 +11775,7 @@ mšṣu
 qṭrh
 l
 ʿpr
-dmr
+ḏmr
 aṯrh
 ṭbq
 lḥt
@@ -11945,7 +11945,8 @@ hdm
 yṯpd
 yšu
 gh
-wyṣḥ
+w
+yṣḥ
 aṯbn
 ank
 w
@@ -12007,7 +12008,7 @@ b
 ym
 ṯiṭ
 rḥṣ
-npsy
+npṣy
 b
 ym
 rṯ
@@ -12058,7 +12059,8 @@ bnt
 hll
 snnt
 ṯlṯ
-rbʿym
+rbʿ
+ym
 yšl
 ḥm
 kṯrt
@@ -12110,7 +12112,7 @@ yrḫ
 yrḫm
 ymġy
 xxxx
-rhm
+rḥm
 xxxxxxx
 xxxxxxxšt
 xxxxx
@@ -12239,7 +12241,7 @@ aḫr
 ymġy
 kṯr
 w
-hss
+ḫss
 bd
 dnil
 ytnn
@@ -12286,8 +12288,7 @@ rk
 ʿl
 aqht
 k
-yq
-bh
+yqbh
 prʿm
 ṣdk
 y
