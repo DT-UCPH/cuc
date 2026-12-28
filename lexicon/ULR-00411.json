@@ -55,15 +55,6 @@
       "source": "lupt"
     },
     {
-      "by": "claude-preliminary",
-      "confidence": 1.0,
-      "decided": "review",
-      "evidence": "only candidate for this lemma",
-      "key": "šry",
-      "note": "the LUPT root šry is the root /š-r-y/w/",
-      "source": "lupt"
-    },
-    {
       "by": "link-books",
       "decided": "review",
       "evidence": "1 KTU line in common with DULAT",
@@ -80,6 +71,14 @@
       "label": "šry/w/h",
       "page": "332",
       "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "key": "123:13",
+      "label": "√šrw/y₍₁₎",
+      "page": "123",
+      "source": "kwu"
     }
   ]
 }

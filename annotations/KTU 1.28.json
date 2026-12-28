@@ -1,0 +1,182 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The context is broken."
+                }
+              ],
+              "created": "2026-12-24T13:37:02+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "5b40cc66-fc44-4c87-9fed-d6aad94bb3b4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:37:02+00:00"
+      },
+      "id": "2eb28f27-05e6-528f-ba20-89b7dda24ef1",
+      "target": {
+        "end": {
+          "line": "KTU 1.28 1",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "[           ]l . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 1.28 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[         ]\n[           "
+      },
+      "words": [
+        {
+          "signSpan": "[           ]l   ",
+          "surface": "l",
+          "tokenId": 203948
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "gdl(t(I)/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A sacrifice in a list; the first letter is restored: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 72."
+                }
+              ],
+              "created": "2026-12-24T13:37:02+00:00"
+            }
+          ],
+          "gloss": "cow for sacrifice",
+          "id": "3acdce54-f9e0-43b0-a377-19ddc17b9739",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01328"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:37:02+00:00"
+      },
+      "id": "01062046-88e8-56e4-bebc-3c630906f74c",
+      "target": {
+        "end": {
+          "line": "KTU 1.28 2",
+          "occurrence": 1,
+          "offset": 30
+        },
+        "exact": "[g]dlt[        ]",
+        "prefix": "        ]\n[           ] ",
+        "start": {
+          "line": "KTU 1.28 2",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "\n[          ] . pl/u/d[ "
+      },
+      "words": [
+        {
+          "signSpan": "[g]dlt[        ]        ",
+          "surface": "gdlt",
+          "tokenId": 203951
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The context is broken."
+                }
+              ],
+              "created": "2026-12-24T13:37:02+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "bc9596d9-8e01-4b8e-aebc-d0e87dc20362",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:37:02+00:00"
+      },
+      "id": "77c91417-d704-531c-85f7-39542ee961ed",
+      "target": {
+        "end": {
+          "line": "KTU 1.28 3",
+          "occurrence": 1,
+          "offset": 26
+        },
+        "exact": "pl/u/d[   ]",
+        "prefix": "       ]\n[          ] . ",
+        "start": {
+          "line": "KTU 1.28 3",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "pl[   ]   ",
+          "surface": "pl",
+          "tokenId": 203953
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "5e6b81ef0c8b764975b84ec70e75cf591a970fa1b50be6c1bda0cc661014c9de",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 1.28"
+}

@@ -1,52 +1,5 @@
 {
   "id": "ULR-03942",
-  "language": "ugaritic",
-  "lemma": "šmrḫt",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "DULAT refers to /m-r-ḫ/: ULR-00168; gloss: DULAT, LUPT",
-      "gloss": {
-        "de": "mästen",
-        "en": "to fatten",
-        "he": "להבריא",
-        "ru": "откармливать",
-        "uk": "відгодовувати"
-      },
-      "id": "ULR-03942-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "anchor source",
-      "key": "4088",
-      "label": "šmrḫt",
-      "page": "818",
-      "source": "dulat"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "šmrḫt",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "review",
-      "evidence": "same spelling only",
-      "key": "120:15",
-      "label": "šmrḫt",
-      "page": "120",
-      "source": "kwu"
-    }
-  ],
-  "variants": [
-    "ULR-00168"
-  ]
+  "mergedInto": "ULR-00168",
+  "note": "DULAT only refers from this form to the root"
 }

@@ -14,6 +14,13 @@ UNLINKED = "unlinked-entries.json"
 LEXEME_FILE = re.compile(r"^ULR-[0-9a-z]+\.json$")
 ID_LETTERS = "0123456789abcdefghjkmnpqrstvwxyz"
 
+# How a Ugaritic lemma is written; docs/lexicon.md gives the rule. A root has its consonants between slashes and hyphens,
+# with a consonant that can be missing in brackets and two that vary set apart by / or :.
+_CONSONANT = "[bgdhwzḥḫṭẓyklmnsṣʕġpqrśštṯʔḏḍ]"
+_RADICAL = rf"{_CONSONANT}(?:[/:]{_CONSONANT})*(?:\(/{_CONSONANT}\))?"
+ROOT = re.compile(rf"\*?/{_RADICAL}(?:-{_RADICAL}|\(-{_RADICAL}\))+/")
+VOWEL = re.compile("[aeiouāēīōūâêîôû]")
+
 # A word of another category is another lexeme; the parts of speech of its senses stay within one category.
 CATEGORY = {
     "noun": "noun",
@@ -86,6 +93,22 @@ def schema_issues(name, document):
             for error in sorted(_validator(name).iter_errors(document), key=lambda error: list(error.absolute_path))]
 
 
+def lemma_issue(document):
+    """What is wrong with the way a Ugaritic lemma is written, or None."""
+    lemma = document["lemma"]
+    if document["language"] != "ugaritic" or "lemma" in document.get("uncertain", []):
+        return None
+    if document.get("pos") == "verb":
+        if not ROOT.fullmatch(lemma):
+            return (f"The lemma of a verb is its root, written like /q-r-ʔ/, not {lemma}; "
+                    "where the root is unknown, mark the lemma uncertain")
+    elif lemma.startswith(("/", "*/")):
+        return f"Only a verb is written as a root between slashes, not {lemma}"
+    elif VOWEL.search(lemma):
+        return f"A lemma is written in the signs of the tablets, without vowels and with ả, ỉ, ủ for alef, not {lemma}"
+    return None
+
+
 def _lexeme_issues(document, lexemes, named_by):
     issues = []
     identifier = document["id"]
@@ -104,6 +127,7 @@ def _lexeme_issues(document, lexemes, named_by):
             else:
                 issues.append(f"{target['id']} is itself merged; point to {final['id']}")
         return issues
+    issues += filter(None, [lemma_issue(document)])
     if not [sense for sense in document["senses"] if not sense.get("retired")]:
         issues.append("A lexeme has at least one sense; a word the sources gloss once has one")
     for field in document.get("uncertain", []):

@@ -1,0 +1,125 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The context is broken."
+                }
+              ],
+              "created": "2026-12-24T13:37:02+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "0de81c03-fdde-4041-a6f7-c7cd18a365c6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:37:02+00:00"
+      },
+      "id": "8c67662d-9a14-5f63-8d4a-d4d5f57580d1",
+      "target": {
+        "end": {
+          "line": "KTU 1.29 1",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "bl ",
+        "prefix": "[            ] ",
+        "start": {
+          "line": "KTU 1.29 1",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "suffix": "[      ]\n[            ]x"
+      },
+      "words": [
+        {
+          "signSpan": "bl ",
+          "surface": "bl",
+          "tokenId": 203955
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The context is broken."
+                }
+              ],
+              "created": "2026-12-24T13:37:02+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "5fe36210-c2bd-4646-807c-fd799e00487f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:37:02+00:00"
+      },
+      "id": "4ffe589b-fece-5cdc-b3ac-8c158dbd1007",
+      "target": {
+        "end": {
+          "line": "KTU 1.29 2",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "[            ]xš . ",
+        "prefix": "          ] bl [      ]\n",
+        "start": {
+          "line": "KTU 1.29 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[     ]\n[            ]xx"
+      },
+      "words": [
+        {
+          "signSpan": "[            ]xš   ",
+          "surface": "xš",
+          "tokenId": 203957
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "d4227c43abe0b08981afcceb39536dae690e5894a488f2fa55ba96f37beab495",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 1.29"
+}

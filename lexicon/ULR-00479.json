@@ -17,6 +17,36 @@
       "id": "ULR-00479-1",
       "pos": "root",
       "stem": "G"
+    },
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "evidence": "DULAT 176–178; KWU 19; Huehnergard, An Introduction to Ugaritic, glossary",
+      "gloss": {
+        "de": "hineinführen, eintreten lassen",
+        "en": "to bring in, lead in",
+        "he": "להכניס, להביא פנימה",
+        "ru": "вводить, вносить",
+        "uk": "вводити, вносити"
+      },
+      "id": "ULR-00479-2",
+      "pos": "verb",
+      "stem": "Š"
+    },
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "evidence": "DULAT 176–178; KWU 19",
+      "gloss": {
+        "de": "einverleibt, einbezogen werden",
+        "en": "to be annexed, incorporated",
+        "he": "להיות מסופח",
+        "ru": "присоединяться, быть включённым",
+        "uk": "бути приєднаним, включеним"
+      },
+      "id": "ULR-00479-3",
+      "pos": "verb",
+      "stem": "N"
     }
   ],
   "sources": [
@@ -59,6 +89,14 @@
       "label": "(ʿrb",
       "page": "88",
       "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "key": "19:10",
+      "label": "√ʿrb",
+      "page": "19",
+      "source": "kwu"
     }
   ]
 }

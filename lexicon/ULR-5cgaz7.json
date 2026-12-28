@@ -1,0 +1,43 @@
+{
+  "homonym": "II",
+  "id": "ULR-5cgaz7",
+  "language": "ugaritic",
+  "lemma": "gp",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "gloss": {
+        "de": "ein Gegenstand, Bedeutung unbekannt",
+        "en": "an object, meaning unknown",
+        "he": "חפץ, משמעותו אינה ידועה",
+        "ru": "предмет, значение неизвестно",
+        "uk": "предмет, значення невідоме"
+      },
+      "id": "ULR-5cgaz7-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "35:11",
+      "label": "gp₂*",
+      "note": "KWU and LUPT have gpm in RS 94.2406:27, next to sp \"bowl\", without a meaning",
+      "page": "35",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gp-II",
+      "note": "KWU and LUPT have gpm in RS 94.2406:27, next to sp \"bowl\", without a meaning",
+      "source": "lupt"
+    }
+  ]
+}

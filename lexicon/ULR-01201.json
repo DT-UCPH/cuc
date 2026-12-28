@@ -1,7 +1,7 @@
 {
   "id": "ULR-01201",
   "language": "ugaritic",
-  "lemma": "d-k(-k)/",
+  "lemma": "/d-k(-k)/",
   "pos": "verb",
   "senses": [
     {
@@ -90,9 +90,30 @@
       "label": "d(w)k(k)",
       "page": "126",
       "source": "halayqa"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "1383",
+      "label": "dkym",
+      "page": "267–268",
+      "source": "dulat"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "dkym",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "key": "30:14",
+      "label": "dkym",
+      "page": "30",
+      "source": "kwu"
     }
-  ],
-  "variants": [
-    "ULR-01235"
   ]
 }

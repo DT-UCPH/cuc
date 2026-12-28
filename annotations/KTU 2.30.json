@@ -349,7 +349,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-02813"
+              "id": "ULR-02813",
+              "sense": "ULR-02813-1"
             }
           ],
           "parallels": [],
@@ -433,7 +434,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00266"
+              "id": "ULR-00266",
+              "sense": "ULR-00266-1"
             }
           ],
           "parallels": [],
@@ -559,7 +561,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00391"
+              "id": "ULR-00391",
+              "sense": "ULR-00391-1"
             }
           ],
           "parallels": [],
@@ -637,7 +640,31 @@
       "alternatives": [
         {
           "analysis": "!t!(nġr[:w+k=",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A wish in the greeting formula: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "555"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 555"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:38:08+00:00"
+            }
+          ],
           "gloss": "to protect",
           "id": "c94c52ed-fc73-59d0-a5ce-7b6999eb1b6e",
           "language": "ugaritic",
@@ -648,7 +675,7 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 m. pl. + 2 f. sg. suff.",
+          "pos": "vb G prefc. juss. 3 m. pl. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -686,11 +713,12 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00391"
+              "id": "ULR-00391",
+              "sense": "ULR-00391-3"
             }
           ],
           "parallels": [],
-          "pos": "vb D prefc. 3 m. pl. + 2 f. sg. suff.",
+          "pos": "vb D prefc. juss. 3 m. pl. + 2 f. sg. suff.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -794,7 +822,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -962,7 +991,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -1046,7 +1076,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-02217"
+              "id": "ULR-02217",
+              "sense": "ULR-02217-1"
             }
           ],
           "parallels": [],
@@ -1366,7 +1397,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -1505,7 +1537,7 @@
             }
           ],
           "parallels": [],
-          "pos": "TN sg. abs. gen.",
+          "pos": "TN gender? sg. abs. gen.",
           "writingSystem": "alphabetic"
         },
         {
@@ -1550,6 +1582,32 @@
             }
           ],
           "reading": "ty ndr",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "(ṯ&tyndr/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "One word, with no divider on the tablet: the name of a place, as in KTU 2.13:14, Cunchillos 1989 (TO II), p. 323."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
+            }
+          ],
+          "gloss": "Ṯyndr",
+          "id": "e86ef015-bfbf-4bcc-a9b9-beeaa19d2e72",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN gender? sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1630,19 +1688,6 @@
                   "kind": "citation",
                   "locator": {
                     "book": "hawley",
-                    "page": "729"
-                  },
-                  "source": "hawley",
-                  "text": "Hawley 2003, p. 729"
-                },
-                {
-                  "kind": "text",
-                  "text": "So also "
-                },
-                {
-                  "kind": "citation",
-                  "locator": {
-                    "book": "hawley",
                     "page": "741"
                   },
                   "source": "hawley",
@@ -1654,6 +1699,16 @@
                 }
               ],
               "created": "2026-12-22T10:50:37.445483+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Here I am at Ṯyndr with the king”: Cunchillos 1989 (TO II), pp. 322–323."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
             }
           ],
           "gloss": "I am",
@@ -1741,7 +1796,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. sg. abs. acc.",
+          "pos": "n. gender? sg. abs. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1865,6 +1920,16 @@
                   "text": "DULAT identifies Ysny as a personal name; it records verbal and common-noun interpretations as dissenting readings."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Cunchillos 1989 (TO II), pp. 323–324 restores a different first letter, ḫsny, and guesses “my squire” for it."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
             }
           ],
           "gloss": "Ysny",
@@ -1916,6 +1981,16 @@
                   "text": "DULAT reads “Ysny is his courier”; Bordreuil-Pardee instead understands “his vow.”"
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“My squire is his courier”: Cunchillos 1989 (TO II), pp. 323–324."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
             }
           ],
           "gloss": "express messenger, courier",
@@ -2054,7 +2129,7 @@
             }
           ],
           "parallels": [],
-          "pos": "TN sg. abs. nom.",
+          "pos": "TN gender? sg. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2086,7 +2161,18 @@
       "alternatives": [
         {
           "analysis": "ˤl(y[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“If the Hittite attacks”; “to do wrong” is another proposal: Cunchillos 1989 (TO II), p. 324."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
+            }
+          ],
           "gloss": "to attack",
           "id": "4674f2ea-ef0d-5f11-8cda-4f38b3d53c1f",
           "language": "ugaritic",
@@ -2176,7 +2262,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00149"
+              "id": "ULR-00149",
+              "sense": "ULR-00149-1"
             }
           ],
           "parallels": [],
@@ -2218,7 +2305,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04150"
+              "id": "ULR-04150",
+              "sense": "ULR-04150-1"
             }
           ],
           "parallels": [],
@@ -2465,17 +2553,29 @@
       "alternatives": [
         {
           "analysis": "!!l(ʔ&ak[/~m",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The infinitive strengthens the verb, “I will send in any case”: Cunchillos 1989 (TO II), p. 324."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
+            }
+          ],
           "gloss": "to send (a message)",
           "id": "82c68fd6-a373-5ab7-90e4-05ab356b8a09",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00149"
+              "id": "ULR-00149",
+              "sense": "ULR-00149-1"
             }
           ],
           "parallels": [],
-          "pos": "vb G inf. abs. + encl. -m",
+          "pos": "vb G inf. abs. loc. + encl. -m",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2507,17 +2607,42 @@
       "alternatives": [
         {
           "analysis": "!(ʔ&i!l(ʔ&ak[",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“I will certainly send”, a statement about the future: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "687"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 687"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:38:08+00:00"
+            }
+          ],
           "gloss": "to send (a message)",
           "id": "eef94e84-7be9-5c93-9c3f-be3ee129c295",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00149"
+              "id": "ULR-00149",
+              "sense": "ULR-00149-1"
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 1 c. sg.",
+          "pos": "vb G prefc. long 1 c. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2597,7 +2722,8 @@
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00917"
+              "id": "ULR-00917",
+              "sense": "ULR-00917-2"
             }
           ],
           "parallels": [],
@@ -2749,6 +2875,16 @@
                   "text": "Cunchillos reads /d-ḥ-l/, as recorded under DULAT's /d-ḥ-ṣ/ entry; Tania independently adopts this lexical substitution."
                 }
               ]
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Do not be afraid”: Cunchillos 1989 (TO II), p. 324."
+                }
+              ],
+              "created": "2026-12-24T12:09:13+00:00"
             }
           ],
           "gloss": "to fear",

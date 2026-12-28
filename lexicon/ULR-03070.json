@@ -41,10 +41,35 @@
       "label": "s/śs/św, fem. sswt",
       "page": "538",
       "source": "richter"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 2.00",
+      "key": "ssw",
+      "source": "huehnergard"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "ssw",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "śśw",
+      "note": "'horse' spelled śśw. It had resolved to DULAT's śśw PN 'elem. in bkn PN' — a different word. Separate ULI per spelling, linked as a variant of ssw",
+      "source": "huehnergard"
+    },
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "key": "111:16",
+      "label": "ssw / s̀s̀w",
+      "page": "111",
+      "source": "kwu"
     }
-  ],
-  "variants": [
-    "ULR-05284",
-    "ULR-05777"
   ]
 }

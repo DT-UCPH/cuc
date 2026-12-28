@@ -57,29 +57,41 @@
       "alternatives": [
         {
           "analysis": "tšˤ/",
-          "comments": [],
-          "gloss": "2) compound numbers a) nineteen",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "With ʕšrh: “on the nineteenth (day)”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "353"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 353"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
+          "gloss": "nine",
           "id": "905e75fb-0d17-5381-bcd9-5409286d94d1",
           "language": "ugaritic",
           "lexemes": [
             {
-              "references": {
-                "dulat": {
-                  "key": "4381",
-                  "label": "tšʕ",
-                  "locator": "3rd ed. · p.868"
-                },
-                "glos": {
-                  "key": "2:|t-s1-ʕ|#2",
-                  "label": "|t-s¹-ʕ| → ts¹ʕ",
-                  "locator": "vol. 2"
-                }
-              },
-              "unresolved": "ambiguous"
+              "id": "ULR-03364"
             }
           ],
           "parallels": [],
-          "pos": "num.",
+          "pos": "num. card. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -144,66 +156,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num. cstr.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "ˤšr[:d+h",
-          "comments": [],
-          "gloss": "to invite",
-          "id": "b26ec7e3-b2ef-5b2c-858f-552633475332",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00492",
-              "references": {
-                "glos": {
-                  "key": "1:|ʕ-s2-r| (1)#2",
-                  "label": "|ʕ-s²-r| (1) → |ʕ-s¹-r|",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "vb D suffc. 3 + 3 m. sg. suff.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "ˤšr[:d:pass+h",
-          "comments": [],
-          "gloss": "a banquet to be given, held",
-          "id": "b04209f7-0db2-5e01-8ccd-fe9459a89362",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00492",
-              "references": {
-                "glos": {
-                  "key": "1:|ʕ-s2-r| (1)#2",
-                  "label": "|ʕ-s²-r| (1) → |ʕ-s¹-r|",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "vb Dpass suffc. 3 + 3 m. sg. suff.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "ˤšr(I)/+h",
-          "comments": [],
-          "gloss": "banquet",
-          "id": "4ba98fb4-3a7c-5f62-b896-bf76ba70441b",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-04267"
-            }
-          ],
-          "parallels": [],
-          "pos": "n. m. cstr. nom. + 3 m. sg. suff.",
+          "pos": "num. card. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -238,9 +191,33 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!rbd[",
-          "comments": [],
-          "gloss": "to (be) prepare(d), get (a bed) ready",
+          "analysis": "!t!rbd[:pass",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The bed of Pidray is prepared”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "513"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 513"
+                },
+                {
+                  "kind": "text",
+                  "text": "; T. Notarius also takes the form as passive."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
+          "gloss": "to be prepared (a bed)",
           "id": "93aebc36-6394-5552-aaeb-0e22b852969c",
           "language": "ugaritic",
           "lexemes": [
@@ -256,249 +233,59 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb Gpass prefc. long 3 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!(]n]rbd[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT allows the G and the N stem here: DULAT, /r-b-d/."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
+          "gloss": "to be prepared (a bed)",
+          "id": "ad1a2040-29f7-4b0c-bdd1-81002ad2ac3e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00281"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb N prefc. long 3 f. sg.",
           "writingSystem": "alphabetic"
         },
         {
           "analysis": "!t=!rbd[",
-          "comments": [],
-          "gloss": "to (be) prepare(d), get (a bed) ready",
-          "id": "6bfd2038-d1a9-5e37-a57d-00b47ea4b231",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee takes it as an instruction to the officiant, “you”: Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
+          "gloss": "to prepare (a bed)",
+          "id": "d15e4f1c-223c-4a75-99c5-17ad3a3a45c1",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00281",
-              "references": {
-                "glos": {
-                  "key": "2:|r-b-d|#1",
-                  "label": "|r-b-d| → |r-b-d|",
-                  "locator": "vol. 2"
-                }
-              }
+              "id": "ULR-00281"
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 m. sg.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "!t==!rbd[",
-          "comments": [],
-          "gloss": "to (be) prepare(d), get (a bed) ready",
-          "id": "d620ae65-59fd-5c19-8a0b-691a84a12e16",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00281",
-              "references": {
-                "glos": {
-                  "key": "2:|r-b-d|#1",
-                  "label": "|r-b-d| → |r-b-d|",
-                  "locator": "vol. 2"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "vb G prefc. 2 f. sg.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "!t!rbd[",
-          "comments": [],
-          "gloss": "to (be) prepare(d), get (a bed) ready",
-          "id": "0de76354-ad05-5799-8a8d-59df5f35b89b",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00281",
-              "references": {
-                "glos": {
-                  "key": "2:|r-b-d|#1",
-                  "label": "|r-b-d| → |r-b-d|",
-                  "locator": "vol. 2"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "vb G prefc. 3 m. du.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "!t!rbd[:w",
-          "comments": [],
-          "gloss": "to (be) prepare(d), get (a bed) ready",
-          "id": "18c70751-056d-5882-8e37-34f7ff49b9fa",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00281",
-              "references": {
-                "glos": {
-                  "key": "2:|r-b-d|#1",
-                  "label": "|r-b-d| → |r-b-d|",
-                  "locator": "vol. 2"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "vb G prefc. 3 m. pl.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "!t===!rbd[",
-          "comments": [],
-          "gloss": "to (be) prepare(d), get (a bed) ready",
-          "id": "75cbba09-96a5-5428-9261-53dcb2dbbd6a",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00281",
-              "references": {
-                "glos": {
-                  "key": "2:|r-b-d|#1",
-                  "label": "|r-b-d| → |r-b-d|",
-                  "locator": "vol. 2"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "vb G prefc. 2 m. pl.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "!t!(]n]rbd[",
-          "comments": [],
-          "gloss": "to (be) prepare(d), get (a bed) ready",
-          "id": "1be416c1-c937-59f2-ade4-2b38c71cd7a3",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00281",
-              "references": {
-                "glos": {
-                  "key": "2:|r-b-d|#1",
-                  "label": "|r-b-d| → |r-b-d|",
-                  "locator": "vol. 2"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "vb N prefc. 3 f. sg.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "!t=!(]n]rbd[",
-          "comments": [],
-          "gloss": "to (be) prepare(d), get (a bed) ready",
-          "id": "cbcd5a76-533c-5228-857a-d6a7255876a3",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00281",
-              "references": {
-                "glos": {
-                  "key": "2:|r-b-d|#1",
-                  "label": "|r-b-d| → |r-b-d|",
-                  "locator": "vol. 2"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "vb N prefc. 2 m. sg.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "!t==!(]n]rbd[",
-          "comments": [],
-          "gloss": "to (be) prepare(d), get (a bed) ready",
-          "id": "8b173110-f9d6-5f39-a63a-326395f52d3b",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00281",
-              "references": {
-                "glos": {
-                  "key": "2:|r-b-d|#1",
-                  "label": "|r-b-d| → |r-b-d|",
-                  "locator": "vol. 2"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "vb N prefc. 2 f. sg.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "!t!(]n]rbd[",
-          "comments": [],
-          "gloss": "to (be) prepare(d), get (a bed) ready",
-          "id": "cba80d2c-2c9e-5adc-bcc2-3b7295ff9ea0",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00281",
-              "references": {
-                "glos": {
-                  "key": "2:|r-b-d|#1",
-                  "label": "|r-b-d| → |r-b-d|",
-                  "locator": "vol. 2"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "vb N prefc. 3 m. du.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "!t!(]n]rbd[:w",
-          "comments": [],
-          "gloss": "to (be) prepare(d), get (a bed) ready",
-          "id": "830af59b-6c10-5010-be37-b920dc645af7",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00281",
-              "references": {
-                "glos": {
-                  "key": "2:|r-b-d|#1",
-                  "label": "|r-b-d| → |r-b-d|",
-                  "locator": "vol. 2"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "vb N prefc. 3 m. pl.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "!t===!(]n]rbd[",
-          "comments": [],
-          "gloss": "to (be) prepare(d), get (a bed) ready",
-          "id": "92f31a9e-205a-548b-8aed-24eadc7f229d",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00281",
-              "references": {
-                "glos": {
-                  "key": "2:|r-b-d|#1",
-                  "label": "|r-b-d| → |r-b-d|",
-                  "locator": "vol. 2"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "vb N prefc. 2 m. pl.",
+          "pos": "vb G prefc. juss./long 2 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -533,18 +320,33 @@
     {
       "alternatives": [
         {
-          "analysis": "",
           "comments": [],
-          "gloss": "",
-          "id": "c50e0586-65fd-5360-bc42-650a82b22728",
+          "id": "697fd1ec-44e8-4dcf-be32-277e50274a8c",
           "language": "ugaritic",
-          "lexemes": [
+          "parallels": [],
+          "parts": [
             {
-              "unresolved": "unidentified"
+              "analysis": "ˤrš/",
+              "gloss": "bed",
+              "lexemes": [
+                {
+                  "id": "ULR-04237"
+                }
+              ],
+              "pos": "n. f. sg. cstr. nom."
+            },
+            {
+              "analysis": "pdry/",
+              "gloss": "Pidray",
+              "lexemes": [
+                {
+                  "id": "ULR-02678"
+                }
+              ],
+              "pos": "DN f. sg. abs. gen."
             }
           ],
-          "parallels": [],
-          "pos": "",
+          "reading": "ˤrš pdry",
           "writingSystem": "alphabetic"
         }
       ],
@@ -555,66 +357,25 @@
       "id": "e62aba70-274c-5e27-941d-13c15fecfead",
       "target": {
         "end": {
-          "line": "KTU 1.132 2",
+          "line": "KTU 1.132 3",
           "occurrence": 1,
-          "offset": 16
+          "offset": 5
         },
-        "exact": "ʿrš [.]pd",
+        "exact": "ʿrš [.]pd\nry . ",
         "prefix": "b tšʿ ʿšrh\ntrbd . ",
         "start": {
           "line": "KTU 1.132 2",
           "occurrence": 1,
           "offset": 7
         },
-        "suffix": "\nry . b bt . mlk\naṯḫl[m "
+        "suffix": "b bt . mlk\naṯḫl[m . ] in"
       },
       "words": [
         {
           "signSpan": "ʿrš [.]pd",
           "surface": "ˤršpd",
           "tokenId": 211807
-        }
-      ]
-    },
-    {
-      "alternatives": [
-        {
-          "analysis": "",
-          "comments": [],
-          "gloss": "",
-          "id": "6a78f757-e61d-5e21-bcef-0c9343504974",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "unresolved": "unidentified"
-            }
-          ],
-          "parallels": [],
-          "pos": "",
-          "writingSystem": "alphabetic"
-        }
-      ],
-      "attribution": {
-        "reviewer": "Alex",
-        "updated": "2026-12-13T18:44:21.296155+00:00"
-      },
-      "id": "926b1d19-830a-5b61-937a-c71da8daf6c5",
-      "target": {
-        "end": {
-          "line": "KTU 1.132 3",
-          "occurrence": 1,
-          "offset": 5
         },
-        "exact": "ry . ",
-        "prefix": "ʿ ʿšrh\ntrbd . ʿrš [.]pd\n",
-        "start": {
-          "line": "KTU 1.132 3",
-          "occurrence": 1,
-          "offset": 0
-        },
-        "suffix": "b bt . mlk\naṯḫl[m . ] in"
-      },
-      "words": [
         {
           "signSpan": "ry . ",
           "surface": "ry",
@@ -678,25 +439,29 @@
     {
       "alternatives": [
         {
-          "analysis": "b(t(I)/t",
-          "comments": [],
-          "gloss": "daughter",
+          "analysis": "bt(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“In the house of the king”. Pardee reads another word here, the bed-covers of the king: Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
+          "gloss": "house",
           "id": "17d1273b-36a1-5e3c-8648-5bbf93df1c98",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-01138",
-              "references": {
-                "glos": {
-                  "key": "1:|b-n|#5",
-                  "label": "|b-n| → bt (A)",
-                  "locator": "vol. 1"
-                }
-              }
+              "id": "ULR-01139"
             }
           ],
           "parallels": [],
-          "pos": "n. f. sg. abs. gen.",
+          "pos": "n. m. sg. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -742,7 +507,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
+          "pos": "n. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -777,31 +542,180 @@
     {
       "alternatives": [
         {
-          "analysis": "gdlt(I)/",
-          "comments": [],
-          "gloss": "head of cattle",
-          "id": "2a961a35-bf67-5224-ae65-e1a29870d327",
-          "language": "ugaritic",
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Sacrifice: for the god Talanni a cow”. The names of the gods stand in Hurrian, with the ending -d, “for”, and the animals in Ugaritic: Pardee 2002, pp. 96–98."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "sacrifice, offering",
+          "id": "34aa257a-c518-44e6-b6e9-1ecb4721ce40",
+          "language": "hurrian",
           "lexemes": [
             {
-              "id": "ULR-01328",
-              "references": {
-                "glos": {
-                  "key": "1:|g-d-l|#4",
-                  "label": "|g-d-l| → gdlt (A) qualifying",
-                  "locator": "vol. 1"
-                }
-              }
+              "id": "ULR-h0s0h3"
             }
           ],
           "parallels": [],
-          "pos": "n. f. pl. abs. nom.",
+          "pos": "",
           "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "5aa79817-840a-5464-8ef5-a3d53124fe64",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 4",
+          "occurrence": 1,
+          "offset": 10
         },
+        "exact": "aṯḫl[m . ]",
+        "prefix": "š [.]pd\nry . b bt . mlk\n",
+        "start": {
+          "line": "KTU 1.132 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " in ṯlnd\ngdlt . ḫbtd . š"
+      },
+      "words": [
         {
-          "analysis": "gdlt(I)/",
+          "signSpan": "aṯḫl[m  ] ",
+          "surface": "aṯḫlm",
+          "tokenId": 211812
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The Hurrian word for “god”: Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "god",
+          "id": "ac3b8f8d-0221-4976-9480-ec14358c1020",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-wnchqv"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "a5a53fe4-bd06-5111-9874-249babc7080e",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 4",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "in ",
+        "prefix": ". b bt . mlk\naṯḫl[m . ] ",
+        "start": {
+          "line": "KTU 1.132 4",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "ṯlnd\ngdlt . ḫbtd . š\nšbr"
+      },
+      "words": [
+        {
+          "signSpan": "in ",
+          "surface": "in",
+          "tokenId": 211813
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Talanni",
+          "id": "08ac60e1-0fd4-4f0f-89a2-c7051d74643f",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "415fb699-59e0-5961-bef5-0374cc1466c3",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 4",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "ṯlnd",
+        "prefix": " bt . mlk\naṯḫl[m . ] in ",
+        "start": {
+          "line": "KTU 1.132 4",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "\ngdlt . ḫbtd . š\nšbrd . "
+      },
+      "words": [
+        {
+          "signSpan": "ṯlnd",
+          "surface": "ṯlnd",
+          "tokenId": 211814
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "gdl(t(I)/t",
           "comments": [],
-          "gloss": "head of cattle",
+          "gloss": "cow for sacrifice",
           "id": "91897bd1-9549-55c2-b83a-ef7f7dec701e",
           "language": "ugaritic",
           "lexemes": [
@@ -811,28 +725,6 @@
                 "glos": {
                   "key": "1:|g-d-l|#4",
                   "label": "|g-d-l| → gdlt (A) qualifying",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "n. f. sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "gdl(t(II)/t",
-          "comments": [],
-          "gloss": "power",
-          "id": "4a23fa20-f944-5b15-96cf-f9b2769ec289",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-01329",
-              "references": {
-                "glos": {
-                  "key": "1:|g-d-l|#5",
-                  "label": "|g-d-l| → gdlt (B)",
                   "locator": "vol. 1"
                 }
               }
@@ -868,6 +760,63 @@
           "signSpan": "gdlt . ",
           "surface": "gdlt",
           "tokenId": 211815
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Ḫebat",
+          "id": "3d03d7e7-fdaa-4c0a-ba30-fa92d968b0e1",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-04481"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "60e8c8d5-7191-5e0e-8381-c76c8f9ada84",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 5",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "ḫbtd . ",
+        "prefix": "ḫl[m . ] in ṯlnd\ngdlt . ",
+        "start": {
+          "line": "KTU 1.132 5",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "š\nšbrd . gdlt\ndqt[[d]] ."
+      },
+      "words": [
+        {
+          "signSpan": "ḫbtd . ",
+          "surface": "ḫbtd",
+          "tokenId": 211816
         }
       ]
     },
@@ -927,31 +876,66 @@
     {
       "alternatives": [
         {
-          "analysis": "gdlt(I)/",
-          "comments": [],
-          "gloss": "head of cattle",
-          "id": "c40a27ff-88c6-5509-a460-b3b088b29ce8",
-          "language": "ugaritic",
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 98, with šbr untranslated. The third sign is damaged. If it is read as d, the word is “for the protective spirit”: opinions in Richter 2012, p. 539."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Šbr",
+          "id": "621258f7-63ff-43eb-80f2-d0affb209314",
+          "language": "hurrian",
           "lexemes": [
             {
-              "id": "ULR-01328",
-              "references": {
-                "glos": {
-                  "key": "1:|g-d-l|#4",
-                  "label": "|g-d-l| → gdlt (A) qualifying",
-                  "locator": "vol. 1"
-                }
-              }
+              "unresolved": "unidentified"
             }
           ],
           "parallels": [],
-          "pos": "n. f. pl. abs. nom.",
+          "pos": "",
           "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "221915be-421f-546c-ae3e-79ca7ecd9c01",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 6",
+          "occurrence": 1,
+          "offset": 7
         },
+        "exact": "šbrd . ",
+        "prefix": "in ṯlnd\ngdlt . ḫbtd . š\n",
+        "start": {
+          "line": "KTU 1.132 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "gdlt\ndqt[[d]] . gdlt\nḫdn"
+      },
+      "words": [
         {
-          "analysis": "gdlt(I)/",
+          "signSpan": "šbrd . ",
+          "surface": "šbrd",
+          "tokenId": 211818
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "gdl(t(I)/t",
           "comments": [],
-          "gloss": "head of cattle",
+          "gloss": "cow for sacrifice",
           "id": "40176868-26dd-525e-b8f5-db237936fed3",
           "language": "ugaritic",
           "lexemes": [
@@ -961,28 +945,6 @@
                 "glos": {
                   "key": "1:|g-d-l|#4",
                   "label": "|g-d-l| → gdlt (A) qualifying",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "n. f. sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "gdl(t(II)/t",
-          "comments": [],
-          "gloss": "power",
-          "id": "c157e9a1-80e0-5982-bbf3-521118a327b9",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-01329",
-              "references": {
-                "glos": {
-                  "key": "1:|g-d-l|#5",
-                  "label": "|g-d-l| → gdlt (B)",
                   "locator": "vol. 1"
                 }
               }
@@ -1024,31 +986,66 @@
     {
       "alternatives": [
         {
-          "analysis": "gdlt(I)/",
-          "comments": [],
-          "gloss": "head of cattle",
-          "id": "051a6ccf-a0c9-56ed-b445-9ceb80caafb2",
-          "language": "ugaritic",
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Daqqitu",
+          "id": "3329ffed-e3ce-4c34-ac95-c9357e2ac83a",
+          "language": "hurrian",
           "lexemes": [
             {
-              "id": "ULR-01328",
-              "references": {
-                "glos": {
-                  "key": "1:|g-d-l|#4",
-                  "label": "|g-d-l| → gdlt (A) qualifying",
-                  "locator": "vol. 1"
-                }
-              }
+              "id": "ULR-32rx98"
             }
           ],
           "parallels": [],
-          "pos": "n. f. pl. abs. nom.",
+          "pos": "",
           "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T20:06:05+00:00"
+      },
+      "id": "9c6582ef-7442-529e-9237-c3bf5d5d57a1",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 7",
+          "occurrence": 1,
+          "offset": 11
         },
+        "exact": "dqt[[d]] . ",
+        "prefix": " . ḫbtd . š\nšbrd . gdlt\n",
+        "start": {
+          "line": "KTU 1.132 7",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "gdlt\nḫdn ḫdlr dqt[[t]]\nḫ"
+      },
+      "words": [
         {
-          "analysis": "gdlt(I)/",
+          "signSpan": "dqt[[d]]   ",
+          "surface": "dqtd",
+          "tokenId": 211820
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "gdl(t(I)/t",
           "comments": [],
-          "gloss": "head of cattle",
+          "gloss": "cow for sacrifice",
           "id": "0ccd39dd-c1f4-5c05-87b5-131c10e88134",
           "language": "ugaritic",
           "lexemes": [
@@ -1058,28 +1055,6 @@
                 "glos": {
                   "key": "1:|g-d-l|#4",
                   "label": "|g-d-l| → gdlt (A) qualifying",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "n. f. sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "gdl(t(II)/t",
-          "comments": [],
-          "gloss": "power",
-          "id": "6fe2a981-ac6d-58b4-9b1a-0f7c10766da4",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-01329",
-              "references": {
-                "glos": {
-                  "key": "1:|g-d-l|#5",
-                  "label": "|g-d-l| → gdlt (B)",
                   "locator": "vol. 1"
                 }
               }
@@ -1122,17 +1097,142 @@
       "alternatives": [
         {
           "analysis": "",
-          "comments": [],
-          "gloss": "",
-          "id": "dcc33e35-2620-5a0c-b694-9391731b4e2e",
-          "language": "ugaritic",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 98. A group of goddesses. The name has no ending here."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "the Ḫudena",
+          "id": "13abeedd-eefa-4685-9341-e384c6c92315",
+          "language": "hurrian",
           "lexemes": [
             {
-              "unresolved": "unidentified"
+              "id": "ULR-gexj8e"
             }
           ],
           "parallels": [],
           "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "a4b8935c-22ae-5f8d-8626-899d95fb422d",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 8",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "ḫdn ",
+        "prefix": " . gdlt\ndqt[[d]] . gdlt\n",
+        "start": {
+          "line": "KTU 1.132 8",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ḫdlr dqt[[t]]\nḫnnġd ṯt d"
+      },
+      "words": [
+        {
+          "signSpan": "ḫdn ",
+          "surface": "ḫdn",
+          "tokenId": 211822
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 98. A group of goddesses. The name has no ending here."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "the Ḫudellurra",
+          "id": "3c94057e-53ee-404c-9675-11a1c7e51a74",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-k5bg1n"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "e656deda-d058-509b-b10e-d2256d0a5795",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 8",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "ḫdlr ",
+        "prefix": "dlt\ndqt[[d]] . gdlt\nḫdn ",
+        "start": {
+          "line": "KTU 1.132 8",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "dqt[[t]]\nḫnnġd ṯt dqt\nnb"
+      },
+      "words": [
+        {
+          "signSpan": "ḫdlr ",
+          "surface": "ḫdlr",
+          "tokenId": 211823
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "dq(t(I)/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The second t is erased in this edition. Pardee keeps it and leaves open whether one ewe or more are meant: Pardee 2002, p. 116, n. 154."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
+          "gloss": "ewe",
+          "id": "dcc33e35-2620-5a0c-b694-9391731b4e2e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-affytf"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1167,8 +1267,89 @@
     {
       "alternatives": [
         {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 98, who leaves the name untranslated. “The merciful one” in the glossary of Richter: Richter 2012, p. 525."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Ḫnnġ",
+          "id": "51ddd3d2-752f-4920-8cf1-28b6f43ffaec",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-wvsg8c"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "d0d44954-b056-5572-b378-9963214edb8c",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 9",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ḫnnġd ",
+        "prefix": " gdlt\nḫdn ḫdlr dqt[[t]]\n",
+        "start": {
+          "line": "KTU 1.132 9",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ṯt dqt\nnbdgd . dqt\ntgnd "
+      },
+      "words": [
+        {
+          "signSpan": "ḫnnġd ",
+          "surface": "ḫnnġd",
+          "tokenId": 211825
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
           "analysis": "ṯt(I)/",
-          "comments": [],
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper and Pardee join these letters to the divine name before them, so that only one ewe is offered: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "390"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 390"
+                },
+                {
+                  "kind": "text",
+                  "text": "; Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
           "gloss": "two",
           "id": "3102b1fe-09d6-5866-bc78-8cf7d24b9f1c",
           "language": "ugaritic",
@@ -1185,7 +1366,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num. f.",
+          "pos": "num. card. f. du. cstr. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1220,65 +1401,14 @@
     {
       "alternatives": [
         {
-          "analysis": "dqt(I)/",
+          "analysis": "dq(t(I)/t",
           "comments": [],
-          "gloss": "small",
-          "id": "1704a549-9993-5a98-8039-6624ebc55e4e",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-01277",
-              "references": {
-                "glos": {
-                  "key": "1:|d-G(-G)| (1)#6",
-                  "label": "|d-G(-G)| (1) → dḳt (A) f.",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "adj. f. pl. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "dqt(I)/",
-          "comments": [],
-          "gloss": "small",
+          "gloss": "ewe",
           "id": "bae85dd8-a9ee-5365-81f2-e8f747c3848b",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-01277",
-              "references": {
-                "glos": {
-                  "key": "1:|d-G(-G)| (1)#6",
-                  "label": "|d-G(-G)| (1) → dḳt (A) f.",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "adj. f. sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "dq(t(II)/t",
-          "comments": [],
-          "gloss": "manufacture",
-          "id": "22aeaa64-4378-5b92-91c0-bc46d4d49d18",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-01278",
-              "references": {
-                "glos": {
-                  "key": "1:|d-G(-G)| (1)#7",
-                  "label": "|d-G(-G)| (1) → dḳt (B)",
-                  "locator": "vol. 1"
-                }
-              }
+              "id": "ULR-affytf"
             }
           ],
           "parallels": [],
@@ -1317,65 +1447,71 @@
     {
       "alternatives": [
         {
-          "analysis": "dqt(I)/",
-          "comments": [],
-          "gloss": "small",
-          "id": "f7cdaa2b-7d4f-5b45-b7e9-de85bf496714",
-          "language": "ugaritic",
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Nubadig",
+          "id": "eb161f0e-12ac-4a91-8469-8077682b4876",
+          "language": "hurrian",
           "lexemes": [
             {
-              "id": "ULR-01277",
-              "references": {
-                "glos": {
-                  "key": "1:|d-G(-G)| (1)#6",
-                  "label": "|d-G(-G)| (1) → dḳt (A) f.",
-                  "locator": "vol. 1"
-                }
-              }
+              "id": "ULR-02493"
             }
           ],
           "parallels": [],
-          "pos": "adj. f. pl. abs. nom.",
+          "pos": "",
           "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "322ea261-2ee0-5853-825b-728f55cd0521",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 10",
+          "occurrence": 1,
+          "offset": 8
         },
+        "exact": "nbdgd . ",
+        "prefix": "r dqt[[t]]\nḫnnġd ṯt dqt\n",
+        "start": {
+          "line": "KTU 1.132 10",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "dqt\ntgnd . dqt\nkldnd . d"
+      },
+      "words": [
         {
-          "analysis": "dqt(I)/",
+          "signSpan": "nbdgd . ",
+          "surface": "nbdgd",
+          "tokenId": 211828
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "dq(t(I)/t",
           "comments": [],
-          "gloss": "small",
+          "gloss": "ewe",
           "id": "1120de2f-b27e-51dd-945a-34f01ed82f11",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-01277",
-              "references": {
-                "glos": {
-                  "key": "1:|d-G(-G)| (1)#6",
-                  "label": "|d-G(-G)| (1) → dḳt (A) f.",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "adj. f. sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "dq(t(II)/t",
-          "comments": [],
-          "gloss": "manufacture",
-          "id": "9ae85797-853f-562f-b7b7-1a5c27ee8692",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-01278",
-              "references": {
-                "glos": {
-                  "key": "1:|d-G(-G)| (1)#7",
-                  "label": "|d-G(-G)| (1) → dḳt (B)",
-                  "locator": "vol. 1"
-                }
-              }
+              "id": "ULR-affytf"
             }
           ],
           "parallels": [],
@@ -1414,65 +1550,71 @@
     {
       "alternatives": [
         {
-          "analysis": "dqt(I)/",
-          "comments": [],
-          "gloss": "small",
-          "id": "86cb250d-e93e-5ff4-a2b0-346d9822e00b",
-          "language": "ugaritic",
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 98. The name means “beautiful, good”: Richter 2012, p. 540."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Tagi",
+          "id": "877af61a-c143-415b-b019-965409091282",
+          "language": "hurrian",
           "lexemes": [
             {
-              "id": "ULR-01277",
-              "references": {
-                "glos": {
-                  "key": "1:|d-G(-G)| (1)#6",
-                  "label": "|d-G(-G)| (1) → dḳt (A) f.",
-                  "locator": "vol. 1"
-                }
-              }
+              "id": "ULR-jgtfwd"
             }
           ],
           "parallels": [],
-          "pos": "adj. f. pl. abs. nom.",
+          "pos": "",
           "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "3400f4de-8dee-5a38-929f-c561969abfa7",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 11",
+          "occurrence": 1,
+          "offset": 7
         },
+        "exact": "tgnd . ",
+        "prefix": "nnġd ṯt dqt\nnbdgd . dqt\n",
+        "start": {
+          "line": "KTU 1.132 11",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "dqt\nkldnd . dqt\nʿlm . ṯn"
+      },
+      "words": [
         {
-          "analysis": "dqt(I)/",
+          "signSpan": "tgnd . ",
+          "surface": "tgnd",
+          "tokenId": 211830
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "dq(t(I)/t",
           "comments": [],
-          "gloss": "small",
+          "gloss": "ewe",
           "id": "2d943bad-54ae-585d-85c1-cf4fbc0f0cfa",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-01277",
-              "references": {
-                "glos": {
-                  "key": "1:|d-G(-G)| (1)#6",
-                  "label": "|d-G(-G)| (1) → dḳt (A) f.",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "adj. f. sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "dq(t(II)/t",
-          "comments": [],
-          "gloss": "manufacture",
-          "id": "195e17c4-b68e-5a3d-9f3b-a47df76f45e5",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-01278",
-              "references": {
-                "glos": {
-                  "key": "1:|d-G(-G)| (1)#7",
-                  "label": "|d-G(-G)| (1) → dḳt (B)",
-                  "locator": "vol. 1"
-                }
-              }
+              "id": "ULR-affytf"
             }
           ],
           "parallels": [],
@@ -1511,65 +1653,71 @@
     {
       "alternatives": [
         {
-          "analysis": "dqt(I)/",
-          "comments": [],
-          "gloss": "small",
-          "id": "32a86a7c-7b90-59b8-80e8-4fa4d07e674d",
-          "language": "ugaritic",
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 98. The name means “well-being”: Richter 2012, p. 529."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Keldi",
+          "id": "a1df156f-9285-47dd-93f0-3af80e59e2f6",
+          "language": "hurrian",
           "lexemes": [
             {
-              "id": "ULR-01277",
-              "references": {
-                "glos": {
-                  "key": "1:|d-G(-G)| (1)#6",
-                  "label": "|d-G(-G)| (1) → dḳt (A) f.",
-                  "locator": "vol. 1"
-                }
-              }
+              "id": "ULR-35zkcy"
             }
           ],
           "parallels": [],
-          "pos": "adj. f. pl. abs. nom.",
+          "pos": "",
           "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "70167b05-0785-5b65-a97f-6cc8da621413",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 12",
+          "occurrence": 1,
+          "offset": 8
         },
+        "exact": "kldnd . ",
+        "prefix": "\nnbdgd . dqt\ntgnd . dqt\n",
+        "start": {
+          "line": "KTU 1.132 12",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "dqt\nʿlm . ṯn šm\nḫbtd . w"
+      },
+      "words": [
         {
-          "analysis": "dqt(I)/",
+          "signSpan": "kldnd . ",
+          "surface": "kldnd",
+          "tokenId": 211832
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "dq(t(I)/t",
           "comments": [],
-          "gloss": "small",
+          "gloss": "ewe",
           "id": "f78894f1-3820-5ed4-9ca9-c1940f296370",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-01277",
-              "references": {
-                "glos": {
-                  "key": "1:|d-G(-G)| (1)#6",
-                  "label": "|d-G(-G)| (1) → dḳt (A) f.",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "adj. f. sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "dq(t(II)/t",
-          "comments": [],
-          "gloss": "manufacture",
-          "id": "1cf3d067-d033-5cca-bd1d-e7be4620f37b",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-01278",
-              "references": {
-                "glos": {
-                  "key": "1:|d-G(-G)| (1)#7",
-                  "label": "|d-G(-G)| (1) → dḳt (B)",
-                  "locator": "vol. 1"
-                }
-              }
+              "id": "ULR-affytf"
             }
           ],
           "parallels": [],
@@ -1608,47 +1756,38 @@
     {
       "alternatives": [
         {
-          "analysis": "ˤl(I)~m",
-          "comments": [],
-          "gloss": "upon",
-          "id": "cfbd26d6-2b95-5879-82df-0639469fd323",
-          "language": "ugaritic",
-          "lexemes": [
+          "analysis": "ˤlm(II)",
+          "comments": [
             {
-              "id": "ULR-04129",
-              "references": {
-                "glos": {
-                  "key": "1:|ʕ-l-y|#8",
-                  "label": "|ʕ-l-y| → ʕl (A)",
-                  "locator": "vol. 1"
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "332"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 332"
+                },
+                {
+                  "kind": "text",
+                  "text": "; DULAT, ʕl (I)."
                 }
-              }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
             }
           ],
-          "parallels": [],
-          "pos": "prep. + encl. -m",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "ˤlm(I)/",
-          "comments": [],
-          "gloss": "eternity",
+          "gloss": "on the next day",
           "id": "e7606eef-87b3-5de5-9d3c-9cce993cb95d",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-04137",
-              "references": {
-                "glos": {
-                  "key": "1:|ʕ-l-m| (1)#1",
-                  "label": "|ʕ-l-m| (1) → ʕlm",
-                  "locator": "vol. 1"
-                }
-              }
+              "id": "ULR-04138"
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
+          "pos": "adv.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1683,50 +1822,6 @@
     {
       "alternatives": [
         {
-          "analysis": "ṯn(II)/",
-          "comments": [],
-          "gloss": "second",
-          "id": "3543ab9e-a31f-57bc-817d-ecdb2c745e11",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-04856",
-              "references": {
-                "glos": {
-                  "key": "2:|θ-n|#3",
-                  "label": "|θ-n| → θn (B)",
-                  "locator": "vol. 2"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "adj./num. m. sg.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "ṯn(III)/",
-          "comments": [],
-          "gloss": "crimson (cloth, wool, purple)",
-          "id": "12322559-d352-5237-aa09-bda4cbf7d13f",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-04857",
-              "references": {
-                "glos": {
-                  "key": "2:|θ-n-y|#1",
-                  "label": "|θ-n-y| → θn (C)",
-                  "locator": "vol. 2"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
           "analysis": "ṯn(I)/",
           "comments": [],
           "gloss": "two",
@@ -1745,7 +1840,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num.",
+          "pos": "num. card. m. du. cstr. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1798,30 +1893,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "šm(I)/",
-          "comments": [],
-          "gloss": "name",
-          "id": "6fbccf79-071b-5ca3-b29d-5b6d2fb549c0",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-03919",
-              "references": {
-                "glos": {
-                  "key": "2:|s1-m| (1)#4",
-                  "label": "|s¹-m| (1) → s¹m",
-                  "locator": "vol. 2"
-                }
-              },
-              "sense": "ULR-03919-1"
-            }
-          ],
-          "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
+          "pos": "n. m. du. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1850,6 +1922,63 @@
           "signSpan": "šm",
           "surface": "šm",
           "tokenId": 211836
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Ḫebat",
+          "id": "904beb72-fa28-4201-bce7-e7eba1bfed7a",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-04481"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "af66b599-4176-5f79-8ae5-767ea2cf3f94",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 14",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ḫbtd . ",
+        "prefix": "kldnd . dqt\nʿlm . ṯn šm\n",
+        "start": {
+          "line": "KTU 1.132 14",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "w i\nnš ilm\nkmm . l pn\nll"
+      },
+      "words": [
+        {
+          "signSpan": "ḫbtd . ",
+          "surface": "ḫbtd",
+          "tokenId": 211837
         }
       ]
     },
@@ -1902,25 +2031,30 @@
     {
       "alternatives": [
         {
-          "analysis": "i(I)",
-          "comments": [],
-          "gloss": "woe",
-          "id": "b23229e7-0dde-5cf2-85e7-ad2172b1971f",
+          "analysis": "inš/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "With ilm: “the divine people”, the recipients of the offering."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
+          "gloss": "people",
+          "id": "a98eade4-920b-4092-9436-dbd3813cd7b4",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-01505",
-              "references": {
-                "glos": {
-                  "key": "1:|ʔ|#1",
-                  "label": "|ʔ| → ỉ",
-                  "locator": "vol. 1"
-                }
-              }
+              "id": "ULR-01632"
             }
           ],
           "parallels": [],
-          "pos": "interj.",
+          "pos": "n. m. sg. cstr. case?",
+          "reading": "inš",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1931,66 +2065,25 @@
       "id": "2665a08e-0abc-5bab-8acc-a5cd4eb475e2",
       "target": {
         "end": {
-          "line": "KTU 1.132 14",
+          "line": "KTU 1.132 15",
           "occurrence": 1,
-          "offset": 10
+          "offset": 3
         },
-        "exact": "i",
+        "exact": "i\nnš ",
         "prefix": "qt\nʿlm . ṯn šm\nḫbtd . w ",
         "start": {
           "line": "KTU 1.132 14",
           "occurrence": 1,
           "offset": 9
         },
-        "suffix": "\nnš ilm\nkmm . l pn\nll . "
+        "suffix": "ilm\nkmm . l pn\nll . ʿṣrm"
       },
       "words": [
         {
           "signSpan": "i",
           "surface": "i",
           "tokenId": 211839
-        }
-      ]
-    },
-    {
-      "alternatives": [
-        {
-          "analysis": "nš",
-          "comments": [],
-          "gloss": "",
-          "id": "8e37fdfa-538b-53cb-8eab-510926774325",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-02606"
-            }
-          ],
-          "parallels": [],
-          "pos": "",
-          "writingSystem": "alphabetic"
-        }
-      ],
-      "attribution": {
-        "reviewer": "Alex",
-        "updated": "2026-12-13T18:44:21.296155+00:00"
-      },
-      "id": "ebbcfc9d-6d45-51d5-af1b-23593828fb6a",
-      "target": {
-        "end": {
-          "line": "KTU 1.132 15",
-          "occurrence": 1,
-          "offset": 3
         },
-        "exact": "nš ",
-        "prefix": "\nʿlm . ṯn šm\nḫbtd . w i\n",
-        "start": {
-          "line": "KTU 1.132 15",
-          "occurrence": 1,
-          "offset": 0
-        },
-        "suffix": "ilm\nkmm . l pn\nll . ʿṣrm"
-      },
-      "words": [
         {
           "signSpan": "nš ",
           "surface": "nš",
@@ -2019,7 +2112,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. abs. nom.",
+          "pos": "n. m. pl. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2186,11 +2279,12 @@
                   "label": "|p-n| → pnm",
                   "locator": "vol. 2"
                 }
-              }
+              },
+              "sense": "ULR-02726-2"
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. tant. gen.",
+          "pos": "n. m. pl. tant. cstr. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2243,7 +2337,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
+          "pos": "n. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2278,18 +2372,55 @@
     {
       "alternatives": [
         {
-          "analysis": "",
-          "comments": [],
-          "gloss": "",
+          "analysis": "ˤṣr(I)/m~m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Two birds”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "778"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 778"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "832"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 832"
+                },
+                {
+                  "kind": "text",
+                  "text": " discusses the second m."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
+          "gloss": "bird",
           "id": "30578174-cef4-537f-80be-40373100195f",
           "language": "ugaritic",
           "lexemes": [
             {
-              "unresolved": "unidentified"
+              "id": "ULR-04280"
             }
           ],
           "parallels": [],
-          "pos": "",
+          "pos": "n. f. du. abs. nom. + encl. -m",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2324,31 +2455,123 @@
     {
       "alternatives": [
         {
-          "analysis": "gdlt(I)/",
-          "comments": [],
-          "gloss": "head of cattle",
-          "id": "3f32ed18-b733-5aba-b087-4b1fee567f69",
-          "language": "ugaritic",
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The Hurrian word for “god”: Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "god",
+          "id": "1b3d18c4-8636-4d2d-b79d-ccaa4897e4d7",
+          "language": "hurrian",
           "lexemes": [
             {
-              "id": "ULR-01328",
-              "references": {
-                "glos": {
-                  "key": "1:|g-d-l|#4",
-                  "label": "|g-d-l| → gdlt (A) qualifying",
-                  "locator": "vol. 1"
-                }
-              }
+              "id": "ULR-wnchqv"
             }
           ],
           "parallels": [],
-          "pos": "n. f. pl. abs. nom.",
+          "pos": "",
           "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "3f528814-7a5d-5ee4-a902-5c76d3c43dff",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 18",
+          "occurrence": 1,
+          "offset": 3
         },
+        "exact": "in ",
+        "prefix": "m\nkmm . l pn\nll . ʿṣrmm\n",
+        "start": {
+          "line": "KTU 1.132 18",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ṯlnd gdlt\nalnd . gdlt\nḫb"
+      },
+      "words": [
         {
-          "analysis": "gdlt(I)/",
+          "signSpan": "in ",
+          "surface": "in",
+          "tokenId": 211847
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Talanni",
+          "id": "bb61b382-9b88-480f-8144-8bc0110ead56",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "357ed3eb-869a-5826-9102-1297effee1e3",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 18",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ṯlnd ",
+        "prefix": "mm . l pn\nll . ʿṣrmm\nin ",
+        "start": {
+          "line": "KTU 1.132 18",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "suffix": "gdlt\nalnd . gdlt\nḫbtd . "
+      },
+      "words": [
+        {
+          "signSpan": "ṯlnd ",
+          "surface": "ṯlnd",
+          "tokenId": 211848
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "gdl(t(I)/t",
           "comments": [],
-          "gloss": "head of cattle",
+          "gloss": "cow for sacrifice",
           "id": "292db43c-bb24-5fbe-b304-461fd06ae545",
           "language": "ugaritic",
           "lexemes": [
@@ -2358,28 +2581,6 @@
                 "glos": {
                   "key": "1:|g-d-l|#4",
                   "label": "|g-d-l| → gdlt (A) qualifying",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "n. f. sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "gdl(t(II)/t",
-          "comments": [],
-          "gloss": "power",
-          "id": "ff041c47-ca2a-52da-861b-84cb65c87a11",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-01329",
-              "references": {
-                "glos": {
-                  "key": "1:|g-d-l|#5",
-                  "label": "|g-d-l| → gdlt (B)",
                   "locator": "vol. 1"
                 }
               }
@@ -2421,31 +2622,66 @@
     {
       "alternatives": [
         {
-          "analysis": "gdlt(I)/",
-          "comments": [],
-          "gloss": "head of cattle",
-          "id": "545a9ec3-c7df-5d9f-a575-096c4058a94f",
-          "language": "ugaritic",
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for ʾAllani",
+          "id": "7526dc86-2e41-47be-8f27-747c8d2abc16",
+          "language": "hurrian",
           "lexemes": [
             {
-              "id": "ULR-01328",
-              "references": {
-                "glos": {
-                  "key": "1:|g-d-l|#4",
-                  "label": "|g-d-l| → gdlt (A) qualifying",
-                  "locator": "vol. 1"
-                }
-              }
+              "id": "ULR-00739"
             }
           ],
           "parallels": [],
-          "pos": "n. f. pl. abs. nom.",
+          "pos": "",
           "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "1cd7aee0-c6a5-506d-89ba-c46a72ee2aa2",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 19",
+          "occurrence": 1,
+          "offset": 7
         },
+        "exact": "alnd . ",
+        "prefix": "ll . ʿṣrmm\nin ṯlnd gdlt\n",
+        "start": {
+          "line": "KTU 1.132 19",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "gdlt\nḫbtd . g<d>lt\ninš i"
+      },
+      "words": [
         {
-          "analysis": "gdlt(I)/",
+          "signSpan": "alnd . ",
+          "surface": "alnd",
+          "tokenId": 211850
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "gdl(t(I)/t",
           "comments": [],
-          "gloss": "head of cattle",
+          "gloss": "cow for sacrifice",
           "id": "0ed48634-87eb-5c51-8fee-50f74e5f8e77",
           "language": "ugaritic",
           "lexemes": [
@@ -2455,28 +2691,6 @@
                 "glos": {
                   "key": "1:|g-d-l|#4",
                   "label": "|g-d-l| → gdlt (A) qualifying",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "n. f. sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "gdl(t(II)/t",
-          "comments": [],
-          "gloss": "power",
-          "id": "099fa12b-bc43-51c2-906e-0bfda45f0b96",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-01329",
-              "references": {
-                "glos": {
-                  "key": "1:|g-d-l|#5",
-                  "label": "|g-d-l| → gdlt (B)",
                   "locator": "vol. 1"
                 }
               }
@@ -2518,31 +2732,66 @@
     {
       "alternatives": [
         {
-          "analysis": "gdlt(I)/",
-          "comments": [],
-          "gloss": "head of cattle",
-          "id": "93818e18-eb76-555e-a873-7ad67ab883fb",
-          "language": "ugaritic",
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Ḫebat",
+          "id": "31b67404-2ffd-4252-bf7c-ee37841ecb3c",
+          "language": "hurrian",
           "lexemes": [
             {
-              "id": "ULR-01328",
-              "references": {
-                "glos": {
-                  "key": "1:|g-d-l|#4",
-                  "label": "|g-d-l| → gdlt (A) qualifying",
-                  "locator": "vol. 1"
-                }
-              }
+              "id": "ULR-04481"
             }
           ],
           "parallels": [],
-          "pos": "n. f. pl. abs. nom.",
+          "pos": "",
           "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "372b91be-f64d-5f38-a5c5-460b09a1080e",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 20",
+          "occurrence": 1,
+          "offset": 7
         },
+        "exact": "ḫbtd . ",
+        "prefix": "n ṯlnd gdlt\nalnd . gdlt\n",
+        "start": {
+          "line": "KTU 1.132 20",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "g<d>lt\ninš ilm kmm\nb ṯlṯ"
+      },
+      "words": [
         {
-          "analysis": "gdlt(I)/",
+          "signSpan": "ḫbtd . ",
+          "surface": "ḫbtd",
+          "tokenId": 211852
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "gdl(t(I)/t",
           "comments": [],
-          "gloss": "head of cattle",
+          "gloss": "cow for sacrifice",
           "id": "3c6ab84a-7358-5777-b5f3-7f33bee46aca",
           "language": "ugaritic",
           "lexemes": [
@@ -2552,28 +2801,6 @@
                 "glos": {
                   "key": "1:|g-d-l|#4",
                   "label": "|g-d-l| → gdlt (A) qualifying",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "n. f. sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "gdl(t(II)/t",
-          "comments": [],
-          "gloss": "power",
-          "id": "3ffe94de-cb9b-5494-b845-8277fd241cf5",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-01329",
-              "references": {
-                "glos": {
-                  "key": "1:|g-d-l|#5",
-                  "label": "|g-d-l| → gdlt (B)",
                   "locator": "vol. 1"
                 }
               }
@@ -2633,7 +2860,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
+          "pos": "n. m. sg. cstr. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2686,7 +2913,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. abs. nom.",
+          "pos": "n. m. pl. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2827,50 +3054,6 @@
     {
       "alternatives": [
         {
-          "analysis": "ṯlṯ(I)/",
-          "comments": [],
-          "gloss": "three",
-          "id": "b272fde9-a68e-5be6-a471-2645a8717a9d",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-04824",
-              "references": {
-                "glos": {
-                  "key": "2:|s2-l-θ|#2",
-                  "label": "|s²-l-θ| → θlθ (A)",
-                  "locator": "vol. 2"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "num.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "ṯlṯ(V)/",
-          "comments": [],
-          "gloss": "copper",
-          "id": "8d4e808f-376e-59ad-b5f9-edbd3ce42848",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-04828",
-              "references": {
-                "glos": {
-                  "key": "2:|θ-l-θ|#2",
-                  "label": "|θ-l-θ| → θlθ (E)",
-                  "locator": "vol. 2"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
           "analysis": "ṯlṯ(II)/",
           "comments": [],
           "gloss": "third",
@@ -2889,7 +3072,7 @@
             }
           ],
           "parallels": [],
-          "pos": "adj. m. sg. abs. nom.",
+          "pos": "num. ord. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -2924,49 +3107,176 @@
     {
       "alternatives": [
         {
-          "analysis": "ṯn(II)/",
-          "comments": [],
-          "gloss": "second",
-          "id": "4eea8448-959e-5063-8e8a-ad680054ca91",
-          "language": "ugaritic",
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The Hurrian word for “god”: Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "god",
+          "id": "b3947242-6254-418e-8424-89fbb7080203",
+          "language": "hurrian",
           "lexemes": [
             {
-              "id": "ULR-04856",
-              "references": {
-                "glos": {
-                  "key": "2:|θ-n|#3",
-                  "label": "|θ-n| → θn (B)",
-                  "locator": "vol. 2"
-                }
-              }
+              "id": "ULR-wnchqv"
             }
           ],
           "parallels": [],
-          "pos": "adj./num. m. sg.",
+          "pos": "",
           "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "7c56a38b-c929-5a0d-8b04-fa4e765d5945",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 22",
+          "occurrence": 1,
+          "offset": 9
         },
+        "exact": "in ",
+        "prefix": "<d>lt\ninš ilm kmm\nb ṯlṯ ",
+        "start": {
+          "line": "KTU 1.132 22",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "ṯlnd \nalnd ṯn šm\ninš ilm"
+      },
+      "words": [
         {
-          "analysis": "ṯn(III)/",
-          "comments": [],
-          "gloss": "crimson (cloth, wool, purple)",
-          "id": "3c849b80-9a70-5c40-91a3-f705db164f77",
-          "language": "ugaritic",
+          "signSpan": "in ",
+          "surface": "in",
+          "tokenId": 211859
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for Talanni",
+          "id": "dbb46a1e-6d88-4dbe-8244-8cb468188e66",
+          "language": "hurrian",
           "lexemes": [
             {
-              "id": "ULR-04857",
-              "references": {
-                "glos": {
-                  "key": "2:|θ-n-y|#1",
-                  "label": "|θ-n-y| → θn (C)",
-                  "locator": "vol. 2"
-                }
-              }
+              "unresolved": "unidentified"
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
+          "pos": "",
           "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "a945eaf7-ae82-51bb-9ee0-47f6cee4d6fb",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 22",
+          "occurrence": 1,
+          "offset": 14
         },
+        "exact": "ṯlnd ",
+        "prefix": "lt\ninš ilm kmm\nb ṯlṯ in ",
+        "start": {
+          "line": "KTU 1.132 22",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\nalnd ṯn šm\ninš ilm . km"
+      },
+      "words": [
+        {
+          "signSpan": "ṯlnd ",
+          "surface": "ṯlnd",
+          "tokenId": 211860
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 97."
+                }
+              ],
+              "created": "2026-12-24T16:32:39+00:00"
+            }
+          ],
+          "gloss": "for ʾAllani",
+          "id": "cdd4689a-6063-4e78-bc49-8847b2d58374",
+          "language": "hurrian",
+          "lexemes": [
+            {
+              "id": "ULR-00739"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:32:39+00:00"
+      },
+      "id": "2686d7ba-689b-5054-9af4-bbf8e573ea23",
+      "target": {
+        "end": {
+          "line": "KTU 1.132 23",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "alnd ",
+        "prefix": " ilm kmm\nb ṯlṯ in ṯlnd \n",
+        "start": {
+          "line": "KTU 1.132 23",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ṯn šm\ninš ilm . kmm\npn l"
+      },
+      "words": [
+        {
+          "signSpan": "alnd ",
+          "surface": "alnd",
+          "tokenId": 211861
+        }
+      ]
+    },
+    {
+      "alternatives": [
         {
           "analysis": "ṯn(I)/",
           "comments": [],
@@ -2986,7 +3296,7 @@
             }
           ],
           "parallels": [],
-          "pos": "num.",
+          "pos": "num. card. m. du. cstr. nom.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3039,30 +3349,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "šm(I)/",
-          "comments": [],
-          "gloss": "name",
-          "id": "3020156a-af76-56e1-9a14-92e1c1903f90",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-03919",
-              "references": {
-                "glos": {
-                  "key": "2:|s1-m| (1)#4",
-                  "label": "|s¹-m| (1) → s¹m",
-                  "locator": "vol. 2"
-                }
-              },
-              "sense": "ULR-03919-1"
-            }
-          ],
-          "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
+          "pos": "n. m. du. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3115,7 +3402,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
+          "pos": "n. m. sg. cstr. case?",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3168,7 +3455,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. abs. nom.",
+          "pos": "n. m. pl. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3257,8 +3544,32 @@
       "alternatives": [
         {
           "analysis": "pn(m/",
-          "comments": [],
-          "gloss": "face",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "pn alone is used like l pn, “before nightfall”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "769"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 769"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
+          "gloss": "in front of, before",
           "id": "a14ad538-13a0-5987-998d-bc387a1bd61d",
           "language": "ugaritic",
           "lexemes": [
@@ -3275,22 +3586,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. pl. cstr. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "pn",
-          "comments": [],
-          "gloss": "lest",
-          "id": "cd10ca55-ba8f-5f48-acb4-fb8c769b560a",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-02721"
-            }
-          ],
-          "parallels": [],
-          "pos": "neg.",
+          "pos": "n. m. pl. tant. cstr. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3343,7 +3639,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
+          "pos": "n. m. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3378,9 +3674,33 @@
     {
       "alternatives": [
         {
-          "analysis": "!t!nˤr[",
-          "comments": [],
-          "gloss": "to shake",
+          "analysis": "!t!nˤr[:d:pass",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The bed is shaken out” or “cleared away”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "568"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 568"
+                },
+                {
+                  "kind": "text",
+                  "text": ", which also allows the N stem and the G passive."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
+          "gloss": "to be shaken out",
           "id": "30b214d4-29e8-5e44-b77a-47a499840b3a",
           "language": "ugaritic",
           "lexemes": [
@@ -3396,117 +3716,59 @@
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 3 f. sg.",
+          "pos": "vb Dpass prefc. long 3 f. sg.",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!t=!nˤr[",
-          "comments": [],
-          "gloss": "to shake",
-          "id": "4ce586b3-c4e1-5a2f-984f-0533d9ab02bb",
+          "analysis": "!t!(]n]nˤr[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, /n-ʕ-r/."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
+          "gloss": "to be unmade",
+          "id": "a2d0e679-6b89-4bed-8be8-e9973b04f88d",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00227",
-              "references": {
-                "glos": {
-                  "key": "2:|n-ʕ-r| (2)#1",
-                  "label": "|n-ʕ-r| (2) → |n-ʕ-r|",
-                  "locator": "vol. 2"
-                }
-              }
+              "id": "ULR-00227"
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 m. sg.",
+          "pos": "vb N prefc. long 3 f. sg.",
           "writingSystem": "alphabetic"
         },
         {
-          "analysis": "!t==!nˤr[",
-          "comments": [],
-          "gloss": "to shake",
-          "id": "53a64736-a174-59fb-8050-7ac8371aa206",
+          "analysis": "!t=!nˤr[:d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee takes it as an instruction to the officiant, “you”: Pardee 2002, p. 98."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
+          "gloss": "to remove, clear away",
+          "id": "b7dc0b74-eb4a-45bf-8225-5ee0005c3fe8",
           "language": "ugaritic",
           "lexemes": [
             {
-              "id": "ULR-00227",
-              "references": {
-                "glos": {
-                  "key": "2:|n-ʕ-r| (2)#1",
-                  "label": "|n-ʕ-r| (2) → |n-ʕ-r|",
-                  "locator": "vol. 2"
-                }
-              }
+              "id": "ULR-00227"
             }
           ],
           "parallels": [],
-          "pos": "vb G prefc. 2 f. sg.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "!t!nˤr[",
-          "comments": [],
-          "gloss": "to shake",
-          "id": "010fbfda-179f-543e-a81d-4b1aa1ee1e7b",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00227",
-              "references": {
-                "glos": {
-                  "key": "2:|n-ʕ-r| (2)#1",
-                  "label": "|n-ʕ-r| (2) → |n-ʕ-r|",
-                  "locator": "vol. 2"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "vb G prefc. 3 m. du.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "!t!nˤr[:w",
-          "comments": [],
-          "gloss": "to shake",
-          "id": "f9854ffa-799d-51fa-ab1b-0cc3ff949e6a",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00227",
-              "references": {
-                "glos": {
-                  "key": "2:|n-ʕ-r| (2)#1",
-                  "label": "|n-ʕ-r| (2) → |n-ʕ-r|",
-                  "locator": "vol. 2"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "vb G prefc. 3 m. pl.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "!t===!nˤr[",
-          "comments": [],
-          "gloss": "to shake",
-          "id": "d92ea388-322d-59de-b6ee-ebbd71150489",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00227",
-              "references": {
-                "glos": {
-                  "key": "2:|n-ʕ-r| (2)#1",
-                  "label": "|n-ʕ-r| (2) → |n-ʕ-r|",
-                  "locator": "vol. 2"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "vb G prefc. 2 m. pl.",
+          "pos": "vb D prefc. juss./long 2 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3594,53 +3856,20 @@
     {
       "alternatives": [
         {
-          "analysis": "ˤrb[",
-          "comments": [],
-          "gloss": "to enter",
-          "id": "5cf97712-8d1f-57b1-a97b-97a8744ef816",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00479",
-              "references": {
-                "glos": {
-                  "key": "1:|ɣ-r-b| (1)#1",
-                  "label": "|ɣ-r-b| (1) → |ʕ-r-b| (A)",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "vb G suffc. 3 m. sg.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "ˤrb[:w",
-          "comments": [],
-          "gloss": "to enter",
-          "id": "262c3edc-e2dc-5572-aac5-f3ab4d798dcb",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-00479",
-              "references": {
-                "glos": {
-                  "key": "1:|ɣ-r-b| (1)#1",
-                  "label": "|ɣ-r-b| (1) → |ʕ-r-b| (A)",
-                  "locator": "vol. 1"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "vb G suffc. 3 m. pl.",
-          "writingSystem": "alphabetic"
-        },
-        {
           "analysis": "ˤrb(I)/",
-          "comments": [],
-          "gloss": "entry",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A verb would need the feminine form ʕrbt. Pardee also takes the phrase as nominal, “at the entering of the sun”: Pardee 2002, p. 99, n. 4."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
+          "gloss": "entering, sunset",
           "id": "f74ca54b-1285-58ea-a383-eb57cc1a611a",
           "language": "ugaritic",
           "lexemes": [
@@ -3656,7 +3885,7 @@
             }
           ],
           "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
+          "pos": "n. m. sg. cstr. acc.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3693,28 +3922,6 @@
         {
           "analysis": "špš/",
           "comments": [],
-          "gloss": "Šapšu/Shapsh/Shapshu",
-          "id": "a2d3cb0f-7509-56c4-a7d7-2cc67fa9bbb3",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-4hf1eh",
-              "references": {
-                "glos": {
-                  "key": "2:|S-m-s1|#5",
-                  "label": "|S-m-s¹| → s¹ps¹",
-                  "locator": "vol. 2"
-                }
-              }
-            }
-          ],
-          "parallels": [],
-          "pos": "DN f. sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
-          "analysis": "špš/",
-          "comments": [],
           "gloss": "sun",
           "id": "cb259f02-29c5-5835-b6b7-29aa2b2cecda",
           "language": "ugaritic",
@@ -3727,11 +3934,12 @@
                   "label": "|S-m-s¹| → s¹ps¹",
                   "locator": "vol. 2"
                 }
-              }
+              },
+              "sense": "ULR-03972-1"
             }
           ],
           "parallels": [],
-          "pos": "n. f. sg. abs. nom.",
+          "pos": "n. f. sg. abs. gen.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -3812,27 +4020,6 @@
     {
       "alternatives": [
         {
-          "analysis": "ḥl(I)/",
-          "comments": [],
-          "gloss": "strength",
-          "id": "4379b952-8b40-5d10-bada-d8350f909717",
-          "language": "ugaritic",
-          "lexemes": [
-            {
-              "id": "ULR-04361",
-              "references": {
-                "glos": {
-                  "label": "|H-y-l| → ħl (A); |ħ-l-l| (1) → ħl (B)"
-                }
-              },
-              "sense": "ULR-04361-1"
-            }
-          ],
-          "parallels": [],
-          "pos": "n. m. sg. abs. nom.",
-          "writingSystem": "alphabetic"
-        },
-        {
           "analysis": "ḥl(II)/",
           "comments": [],
           "gloss": "desacralised",
@@ -3845,6 +4032,42 @@
           ],
           "parallels": [],
           "pos": "adj. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ḥl(l[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "675"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 675"
+                },
+                {
+                  "kind": "text",
+                  "text": " prefers the verb, but also allows the adjective."
+                }
+              ],
+              "created": "2026-12-23T01:43:42+00:00"
+            }
+          ],
+          "gloss": "to be free of cultic obligations",
+          "id": "e63f8c9f-2471-452c-a68a-73a63e6c58fc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05841",
+              "sense": "ULR-05841-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. sg.",
           "writingSystem": "alphabetic"
         }
       ],

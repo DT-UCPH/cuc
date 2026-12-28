@@ -1,40 +1,5 @@
 {
   "id": "ULR-05346",
-  "language": "ugaritic",
-  "lemma": "yṣbt",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "EUPT (LUPT yṣbt): verb 7; gloss: KWU, LUPT",
-      "gloss": {
-        "de": "aufstellen",
-        "en": "to set up",
-        "he": "להציב",
-        "ru": "ставить",
-        "uk": "ставити"
-      },
-      "id": "ULR-05346-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "yṣbt",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "review",
-      "evidence": "same gloss",
-      "key": "142:4",
-      "label": "yṣbt",
-      "page": "142",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00352",
+  "note": "The same verb, under the root the other dictionaries give"
 }

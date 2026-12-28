@@ -1,44 +1,5 @@
 {
   "id": "ULR-05497",
-  "language": "ugaritic",
-  "lemma": "ḫḏḏ",
-  "pos": "noun",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "variant of ULR-04632; gloss: KWU, LUPT",
-      "gender": [
-        "m"
-      ],
-      "gloss": {
-        "de": "Gewittersturm",
-        "en": "storm, storm clouds",
-        "he": "סערה",
-        "ru": "гроза, тучи",
-        "uk": "гроза, хмари"
-      },
-      "id": "ULR-05497-1",
-      "pos": "noun"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 3.0,
-      "decided": "auto",
-      "evidence": "scored 3.00 vs 2.00",
-      "key": "ḫḏḏ",
-      "source": "huehnergard"
-    },
-    {
-      "confidence": 3.0,
-      "decided": "auto",
-      "evidence": "scored 3.00 vs 1.00",
-      "key": "ḫḏḏ",
-      "source": "lupt"
-    }
-  ],
-  "variants": [
-    "ULR-04632"
-  ]
+  "mergedInto": "ULR-04632",
+  "note": "The headword of the other lexeme covers this spelling too"
 }

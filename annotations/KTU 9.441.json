@@ -1,0 +1,125 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A small fragment with a few signs: Bordreuil, Pardee and Roche-Hawley 2019, p. 259. The letters cannot all be read."
+                }
+              ],
+              "created": "2026-12-24T16:20:01+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "262d792f-38be-4639-9180-7f93a37d09a8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:01+00:00"
+      },
+      "id": "25f3b353-8450-5198-adcd-6928d9688116",
+      "target": {
+        "end": {
+          "line": "KTU 9.441 2",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "bx[…]",
+        "prefix": "[…   ] x[…]\n[…]x . ",
+        "start": {
+          "line": "KTU 9.441 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\n[…]xd[…]"
+      },
+      "words": [
+        {
+          "signSpan": "bx[…]",
+          "surface": "bx",
+          "tokenId": 190072
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2026-12-24T16:20:01+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "37acd922-a9c0-47f1-9bc7-93686dad8492",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:01+00:00"
+      },
+      "id": "72a0b460-e9a6-5195-8b5b-8313bf4f021c",
+      "target": {
+        "end": {
+          "line": "KTU 9.441 3",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "[…]xd[…]",
+        "prefix": "…   ] x[…]\n[…]x . bx[…]\n",
+        "start": {
+          "line": "KTU 9.441 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[…]xd[…]",
+          "surface": "xd",
+          "tokenId": 190073
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "830ce6c7069569052f369111d7ff7468acfb6a12ea325fbb058d3a5308e2aecf",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 9.441"
+}

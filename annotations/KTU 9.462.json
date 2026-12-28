@@ -1,0 +1,182 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A fragment with numbers: Bordreuil, Pardee and Roche-Hawley 2019, p. 171."
+                }
+              ],
+              "created": "2026-12-24T16:20:01+00:00"
+            }
+          ],
+          "gloss": "to, for",
+          "id": "9e98f9a6-0712-44bf-bc2b-bba681d441b7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:01+00:00"
+      },
+      "id": "84273bb8-ce1a-53b0-8002-c517031407a9",
+      "target": {
+        "end": {
+          "line": "KTU 9.462 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "[…]l . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 9.462 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ʿšr[…]\n[…]rbʿ[…]"
+      },
+      "words": [
+        {
+          "signSpan": "[…]l   ",
+          "surface": "l",
+          "tokenId": 189988
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Ten” or “twenty”: the end is broken."
+                }
+              ],
+              "created": "2026-12-24T16:20:01+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "6f04f35e-16b2-43d9-9684-697f4be1b460",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:01+00:00"
+      },
+      "id": "4918ab7b-e9e5-56ab-a22b-eaa395af74b4",
+      "target": {
+        "end": {
+          "line": "KTU 9.462 1",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "ʿšr[…]",
+        "prefix": "[…]l . ",
+        "start": {
+          "line": "KTU 9.462 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\n[…]rbʿ[…]"
+      },
+      "words": [
+        {
+          "signSpan": "ʿšr[…]",
+          "surface": "ˤšr",
+          "tokenId": 189989
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Perhaps part of the numeral “four” or “forty”: Bordreuil, Pardee and Roche-Hawley 2019, p. 171."
+                }
+              ],
+              "created": "2026-12-24T16:20:01+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "e4d7079f-ab5c-4881-bcc3-b34c72e86ae2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:01+00:00"
+      },
+      "id": "bdb54460-46d9-5e72-af2a-9a7033ec2cce",
+      "target": {
+        "end": {
+          "line": "KTU 9.462 2",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "[…]rbʿ[…]",
+        "prefix": "[…]l . ʿšr[…]\n",
+        "start": {
+          "line": "KTU 9.462 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[…]rbʿ[…]",
+          "surface": "rbˤ",
+          "tokenId": 189990
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "81a2349161ef1145c6e6aaac466be16edfb46c450ad0ad466cfb867fd999c95e",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 9.462"
+}

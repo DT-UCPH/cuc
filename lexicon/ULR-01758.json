@@ -47,9 +47,30 @@
       "label": "kbS",
       "page": "183",
       "source": "halayqa"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "kbs",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "135:3",
+      "label": "kbs",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "135",
+      "source": "huehnergard-syllabic"
+    },
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "key": "56:15",
+      "label": "kbs/s̀",
+      "page": "56",
+      "source": "kwu"
     }
-  ],
-  "variants": [
-    "ULR-05079"
   ]
 }

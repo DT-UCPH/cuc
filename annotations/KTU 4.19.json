@@ -1,0 +1,467 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "kwn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A list of hamlets with numbers; it comes from the same tablet as KTU 4.5: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 254. Restored after KTU 4.5:1: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 254."
+                }
+              ],
+              "created": "2026-12-24T16:13:34+00:00"
+            }
+          ],
+          "gloss": "Kwn",
+          "id": "7620cb60-321e-4182-a654-6274003f07f4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:13:34+00:00"
+      },
+      "id": "87cef84a-7e04-5d12-b264-b12238e53d63",
+      "target": {
+        "end": {
+          "line": "KTU 4.19 1",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "[kwn . ]",
+        "prefix": "[     ] ",
+        "start": {
+          "line": "KTU 4.19 1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": " [aḥd]\n[pd]r . ḫs[yn . ]"
+      },
+      "words": [
+        {
+          "signSpan": "[kwn  ] ",
+          "surface": "kwn",
+          "tokenId": 220735
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "aḥd/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Partly restored: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 254."
+                }
+              ],
+              "created": "2026-12-24T16:13:34+00:00"
+            }
+          ],
+          "gloss": "one",
+          "id": "49dc4e15-4576-4c19-a110-a6c772665d5b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00975"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:13:34+00:00"
+      },
+      "id": "e63ef484-9209-5204-97a6-cff2b585ed61",
+      "target": {
+        "end": {
+          "line": "KTU 4.19 1",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "exact": "[aḥd]",
+        "prefix": "[     ] [kwn . ] ",
+        "start": {
+          "line": "KTU 4.19 1",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "suffix": "\n[pd]r . ḫs[yn . ] [aḥd]"
+      },
+      "words": [
+        {
+          "signSpan": "[aḥd]",
+          "surface": "aḥd",
+          "tokenId": 220736
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "pdr(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The first word of a place-name of two words, “pdr ḫsyn”: DULAT."
+                }
+              ],
+              "created": "2026-12-24T16:13:34+00:00"
+            }
+          ],
+          "gloss": "town, hamlet",
+          "id": "2d275ca5-ef34-4c71-b124-7b3b7c9fb481",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02675"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:13:34+00:00"
+      },
+      "id": "ee7dd913-9c73-509b-97ee-28cdf01b634d",
+      "target": {
+        "end": {
+          "line": "KTU 4.19 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "[pd]r . ",
+        "prefix": "[     ] [kwn . ] [aḥd]\n",
+        "start": {
+          "line": "KTU 4.19 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ḫs[yn . ] [aḥd]\npdr . ml"
+      },
+      "words": [
+        {
+          "signSpan": "[pd]r   ",
+          "surface": "pdr",
+          "tokenId": 220737
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḫsyn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A name inside a place-name: DULAT. The end is restored: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 254."
+                }
+              ],
+              "created": "2026-12-24T16:13:34+00:00"
+            }
+          ],
+          "gloss": "Ḫsyn",
+          "id": "21c2e858-b912-4d8e-9228-f28d55f9d3e2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04603"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:13:34+00:00"
+      },
+      "id": "bfdfe038-b092-526d-96f2-55d392aeaf64",
+      "target": {
+        "end": {
+          "line": "KTU 4.19 2",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "ḫs[yn . ]",
+        "prefix": " [kwn . ] [aḥd]\n[pd]r . ",
+        "start": {
+          "line": "KTU 4.19 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": " [aḥd]\npdr . ml[k . ] [a"
+      },
+      "words": [
+        {
+          "signSpan": "ḫs[yn  ] ",
+          "surface": "ḫsyn",
+          "tokenId": 220738
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "aḥd/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Partly restored: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 254."
+                }
+              ],
+              "created": "2026-12-24T16:13:34+00:00"
+            }
+          ],
+          "gloss": "one",
+          "id": "c3c26317-cacd-4fb9-a1e7-81107b7c8dab",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00975"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:13:34+00:00"
+      },
+      "id": "908a5d13-b8df-59e6-a06e-2b67f8179ba9",
+      "target": {
+        "end": {
+          "line": "KTU 4.19 2",
+          "occurrence": 1,
+          "offset": 23
+        },
+        "exact": "[aḥd]",
+        "prefix": "[aḥd]\n[pd]r . ḫs[yn . ] ",
+        "start": {
+          "line": "KTU 4.19 2",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "suffix": "\npdr . ml[k . ] [aḥd]"
+      },
+      "words": [
+        {
+          "signSpan": "[aḥd]",
+          "surface": "aḥd",
+          "tokenId": 220739
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "pdr(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The first word of a place-name of two words: DULAT."
+                }
+              ],
+              "created": "2026-12-24T16:13:34+00:00"
+            }
+          ],
+          "gloss": "town, hamlet",
+          "id": "fe749046-70e5-4305-9e8d-5f27dc14ed39",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02675"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:13:34+00:00"
+      },
+      "id": "d9f65448-6817-597d-9a1c-d75fcf4e4102",
+      "target": {
+        "end": {
+          "line": "KTU 4.19 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "pdr . ",
+        "prefix": "[pd]r . ḫs[yn . ] [aḥd]\n",
+        "start": {
+          "line": "KTU 4.19 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ml[k . ] [aḥd]"
+      },
+      "words": [
+        {
+          "signSpan": "pdr . ",
+          "surface": "pdr",
+          "tokenId": 220740
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mlk(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The king’s hamlet”. The end is restored: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 254."
+                }
+              ],
+              "created": "2026-12-24T16:13:34+00:00"
+            }
+          ],
+          "gloss": "king",
+          "id": "e1658729-b203-4dfe-bea6-d0da373a27ad",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05771"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:13:34+00:00"
+      },
+      "id": "9360ecf9-60e3-58b4-9938-f066a4f2b1a5",
+      "target": {
+        "end": {
+          "line": "KTU 4.19 3",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "ml[k . ]",
+        "prefix": ". ḫs[yn . ] [aḥd]\npdr . ",
+        "start": {
+          "line": "KTU 4.19 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": " [aḥd]"
+      },
+      "words": [
+        {
+          "signSpan": "ml[k  ] ",
+          "surface": "mlk",
+          "tokenId": 220741
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "aḥd/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Partly restored: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 254."
+                }
+              ],
+              "created": "2026-12-24T16:13:34+00:00"
+            }
+          ],
+          "gloss": "one",
+          "id": "ef27ff85-37e3-4239-8d86-24d1a6992c56",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00975"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:13:34+00:00"
+      },
+      "id": "448777fd-c08b-583d-9562-831add5d4b06",
+      "target": {
+        "end": {
+          "line": "KTU 4.19 3",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "[aḥd]",
+        "prefix": " ] [aḥd]\npdr . ml[k . ] ",
+        "start": {
+          "line": "KTU 4.19 3",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[aḥd]",
+          "surface": "aḥd",
+          "tokenId": 220742
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "a5410ae19e1337669b6e5d35c75b2ad2aa05989d3e3771fb06e1fba28d4cdc8a",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.19"
+}

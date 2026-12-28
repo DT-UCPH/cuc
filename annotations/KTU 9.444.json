@@ -1,0 +1,182 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯlṯm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The first letter is restored: Bordreuil, Pardee and Roche-Hawley 2019, p. 262. A fragment with a number of sheep and goats; the kind of text is not certain."
+                }
+              ],
+              "created": "2026-12-24T16:20:25+00:00"
+            }
+          ],
+          "gloss": "thirty",
+          "id": "04328343-9fba-47be-b0ab-3a0532f9af2d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04830"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:25+00:00"
+      },
+      "id": "d3e917b6-df70-5ca8-a802-84517dabab60",
+      "target": {
+        "end": {
+          "line": "KTU 9.444 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "[ṯ]lṯm . ",
+        "prefix": "[… ] ",
+        "start": {
+          "line": "KTU 9.444 1",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "ṣin[…]\n[…    ] mx[…]"
+      },
+      "words": [
+        {
+          "signSpan": "[ṯ]lṯm   ",
+          "surface": "ṯlṯm",
+          "tokenId": 190087
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṣin(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Thirty head of small cattle”: Bordreuil, Pardee and Roche-Hawley 2019, p. 262."
+                }
+              ],
+              "created": "2026-12-24T16:20:25+00:00"
+            }
+          ],
+          "gloss": "small cattle, sheep and goats",
+          "id": "90f5e373-68e3-4f44-b20a-57ea77ae84f4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04672"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:25+00:00"
+      },
+      "id": "e8f31d24-1ff3-537a-bc6f-022346e924ce",
+      "target": {
+        "end": {
+          "line": "KTU 9.444 1",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "ṣin[…]",
+        "prefix": "[… ] [ṯ]lṯm . ",
+        "start": {
+          "line": "KTU 9.444 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "\n[…    ] mx[…]"
+      },
+      "words": [
+        {
+          "signSpan": "ṣin[…]",
+          "surface": "ṣin",
+          "tokenId": 190088
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2026-12-24T16:20:25+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "52a33533-11af-486e-b9dd-b86e199c063f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:25+00:00"
+      },
+      "id": "611f3b94-be19-51d2-b7ed-30188015d876",
+      "target": {
+        "end": {
+          "line": "KTU 9.444 2",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "mx[…]",
+        "prefix": "[ṯ]lṯm . ṣin[…]\n[…    ] ",
+        "start": {
+          "line": "KTU 9.444 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "mx[…]",
+          "surface": "mx",
+          "tokenId": 190090
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "c9b143911a574df8938a9696adc18f705e7f76e0c627ddc39ce0c17e6fa4f28d",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 9.444"
+}

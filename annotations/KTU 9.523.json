@@ -1,0 +1,160 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A fragment of a list; the persons are called by the names of their fathers. It is probably from the same tablet as KTU 9.506: Bordreuil, Pardee and Roche-Hawley 2019, p. 82."
+                }
+              ],
+              "created": "2026-12-24T16:20:57+00:00"
+            }
+          ],
+          "gloss": "son",
+          "id": "e736653e-182e-4338-84ab-4d6532a41c42",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:57+00:00"
+      },
+      "id": "15fd9540-6ba2-51ce-a8f7-70e197dc4d39",
+      "target": {
+        "end": {
+          "line": "KTU 9.523 1",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "bn[…]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 9.523 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nbn .[…]\nbn .[…]"
+      },
+      "words": [
+        {
+          "signSpan": "bn[…]",
+          "surface": "bn",
+          "tokenId": 189406
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [],
+          "gloss": "son",
+          "id": "44c7a203-4cd8-4643-b60b-28bb4251b39b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:57+00:00"
+      },
+      "id": "1135cf99-53c4-52cd-86dc-84906451d68f",
+      "target": {
+        "end": {
+          "line": "KTU 9.523 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "bn .[…]",
+        "prefix": "bn[…]\n",
+        "start": {
+          "line": "KTU 9.523 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nbn .[…]"
+      },
+      "words": [
+        {
+          "signSpan": "bn .[…]",
+          "surface": "bn",
+          "tokenId": 189407
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [],
+          "gloss": "son",
+          "id": "943559ec-6678-4701-a932-e8dfc2c4367a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:57+00:00"
+      },
+      "id": "a69f18bf-d4cc-5a4e-9f08-db981b364e39",
+      "target": {
+        "end": {
+          "line": "KTU 9.523 3",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "bn .[…]",
+        "prefix": "bn[…]\nbn .[…]\n",
+        "start": {
+          "line": "KTU 9.523 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "bn .[…]",
+          "surface": "bn",
+          "tokenId": 189408
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "47ec3ab13bbbf9f92dc55d414286e858ec5d7300bc8a0edebdaf9d4e6dddece0",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 9.523"
+}

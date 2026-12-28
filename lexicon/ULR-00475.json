@@ -1,36 +1,5 @@
 {
   "id": "ULR-00475",
-  "language": "ugaritic",
-  "lemma": "/ʕ-p(-p)/",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "ULR: V; gloss: DULAT",
-      "gloss": {
-        "de": "fliegen",
-        "en": "to fly",
-        "he": "לעוף",
-        "ru": "летать",
-        "uk": "літати"
-      },
-      "id": "ULR-00475-1",
-      "pos": "verb",
-      "uncertain": [
-        "gloss"
-      ]
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "anchor source",
-      "key": "988",
-      "label": "/ʕ-p(-p)/",
-      "page": "170",
-      "source": "dulat"
-    }
-  ]
+  "mergedInto": "ULR-00477",
+  "note": "DULAT only refers from this form to the root"
 }

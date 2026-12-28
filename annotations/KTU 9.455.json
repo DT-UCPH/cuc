@@ -1,0 +1,274 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A fragment that names a governor: Bordreuil, Pardee and Roche-Hawley 2019, p. 267. The letters cannot all be read."
+                }
+              ],
+              "created": "2026-12-24T16:20:58+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "2ab55d1a-3823-4e2c-bfa4-16d639a7db1b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:58+00:00"
+      },
+      "id": "9a258636-e7c0-508b-b112-48b7e4df99c3",
+      "target": {
+        "end": {
+          "line": "KTU 9.455 1",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "[…]xy",
+        "prefix": "",
+        "start": {
+          "line": "KTU 9.455 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[… ] x\n[…   ] skn . q[r"
+      },
+      "words": [
+        {
+          "signSpan": "[…]xy",
+          "surface": "xy",
+          "tokenId": 190142
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "skn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Governor of the city”."
+                }
+              ],
+              "created": "2026-12-24T16:20:58+00:00"
+            }
+          ],
+          "gloss": "governor, prefect",
+          "id": "9c9c4e88-3341-4d91-997b-099988048425",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03067"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:58+00:00"
+      },
+      "id": "98fee6fa-4b2d-5504-9664-86de2ad8bcb8",
+      "target": {
+        "end": {
+          "line": "KTU 9.455 3",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "skn . ",
+        "prefix": "[…]xy\n[… ] x\n[…   ] ",
+        "start": {
+          "line": "KTU 9.455 3",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "q[rt]\n[…]bd . skn\n[…   ]"
+      },
+      "words": [
+        {
+          "signSpan": "skn . ",
+          "surface": "skn",
+          "tokenId": 190146
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "qr(t(I)/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Partly restored: Bordreuil, Pardee and Roche-Hawley 2019, p. 267."
+                }
+              ],
+              "created": "2026-12-24T16:20:58+00:00"
+            }
+          ],
+          "gloss": "city",
+          "id": "5504ed56-cf68-423e-810d-e1b22179f3a3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02913"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:58+00:00"
+      },
+      "id": "e94d65c0-06fd-552a-9e15-08af1c7ad29a",
+      "target": {
+        "end": {
+          "line": "KTU 9.455 3",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "q[rt]",
+        "prefix": "]xy\n[… ] x\n[…   ] skn . ",
+        "start": {
+          "line": "KTU 9.455 3",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "\n[…]bd . skn\n[…   ] x[…]"
+      },
+      "words": [
+        {
+          "signSpan": "q[rt]",
+          "surface": "qrt",
+          "tokenId": 190147
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bd(IV)",
+          "comments": [],
+          "gloss": "in the hands of",
+          "id": "10e34106-a986-4ebb-b27c-5a60ff0e9cfd",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01019"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:58+00:00"
+      },
+      "id": "a711f7e9-a244-5082-8bda-ac0e8c55577f",
+      "target": {
+        "end": {
+          "line": "KTU 9.455 4",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "[…]bd . ",
+        "prefix": " ] x\n[…   ] skn . q[rt]\n",
+        "start": {
+          "line": "KTU 9.455 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "skn\n[…   ] x[…]"
+      },
+      "words": [
+        {
+          "signSpan": "[…]bd   ",
+          "surface": "bd",
+          "tokenId": 190148
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "skn(I)/",
+          "comments": [],
+          "gloss": "governor, prefect",
+          "id": "e140a876-b062-4c2f-abf2-7832bc762f52",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03067"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. state? case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:58+00:00"
+      },
+      "id": "bf41b2a5-58ba-5f11-832e-77075453047f",
+      "target": {
+        "end": {
+          "line": "KTU 9.455 4",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "skn",
+        "prefix": "  ] skn . q[rt]\n[…]bd . ",
+        "start": {
+          "line": "KTU 9.455 4",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\n[…   ] x[…]"
+      },
+      "words": [
+        {
+          "signSpan": "skn",
+          "surface": "skn",
+          "tokenId": 190149
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "d5d52ec5d1e43029416c219b28e9545355a7ad5a9ab0526aa1938a0edbfbf59e",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 9.455"
+}

@@ -198,6 +198,11 @@ def test_the_upgrade_renews_links_to_merged_lexemes_and_labels_the_lexicon_has_s
     assert outdated_lexemes(renewed) == []
 
 
+def test_an_analysis_without_a_label_stays_valid_when_it_is_looked_up_again():
+    """An empty list of references is refused by the schema, and the tablet could not be opened."""
+    assert LEXICON.refreshed([{"unresolved": "not-found"}], "vb G impv. m. sg.", "to scatter") == [{"unresolved": "not-found"}]
+
+
 @pytest.mark.parametrize("item, message", [
     ({"id": "ULR-404"}, "The lexicon has no lexeme ULR-404"),
     ({"id": "ULR-3", "sense": "ULR-5-1"}, "Lexeme ULR-3 has no sense ULR-5-1"),

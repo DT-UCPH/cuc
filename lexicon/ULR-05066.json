@@ -1,49 +1,30 @@
 {
-  "homonym": "I",
   "id": "ULR-05066",
   "language": "ugaritic",
   "lemma": "hnk",
-  "pos": "pronoun",
+  "pos": "functor",
   "senses": [
     {
-      "by": "claude-preliminary",
+      "by": "claude-review",
       "decided": "auto",
-      "evidence": "GlOS, Huehnergard and LUPT: a demonstrative or an adverb",
       "gloss": {
-        "de": "jener; dort",
-        "en": "that; there",
-        "he": "ההוא; שם",
-        "ru": "тот; там",
-        "uk": "той; там"
+        "de": "dort",
+        "en": "there",
+        "he": "שם",
+        "ru": "там",
+        "uk": "там"
       },
       "id": "ULR-05066-1",
-      "pos": "pronoun",
-      "uncertain": [
-        "pos"
-      ]
+      "pos": "adverb"
     }
   ],
   "sources": [
     {
       "confidence": 3.0,
       "decided": "auto",
-      "evidence": "scored 3.00 vs 1.00",
-      "key": "1:|h-n-n|#5",
-      "source": "glos"
-    },
-    {
-      "confidence": 3.0,
-      "decided": "auto",
       "evidence": "scored 3.00 vs -1.00",
       "key": "hnk",
       "source": "huehnergard"
-    },
-    {
-      "confidence": 3.0,
-      "decided": "auto",
-      "evidence": "scored 3.00 vs 1.00",
-      "key": "hnk-I",
-      "source": "lupt"
     },
     {
       "confidence": 3.0,
@@ -61,8 +42,5 @@
       "page": "42",
       "source": "kwu"
     }
-  ],
-  "uncertain": [
-    "pos"
   ]
 }

@@ -1,44 +1,5 @@
 {
-  "homonym": "II",
   "id": "ULR-01909",
-  "language": "ugaritic",
-  "lemma": "ksm",
-  "pos": "noun",
-  "senses": [
-    {
-      "decided": "auto",
-      "gender": [
-        "m"
-      ],
-      "gloss": {
-        "de": "Schreibvariante von ks/śm(n), Emmer",
-        "en": "variant spelling of ks/śm(n), emmer wheat",
-        "he": "כתיב חלופי של ks/śm(n), חיטת אמר",
-        "ru": "вариант написания ks/śm(n), пшеница-двузернянка",
-        "uk": "варіант написання ks/śm(n), пшениця-двозернянка"
-      },
-      "id": "ULR-01909-1",
-      "pos": "noun"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "anchor source",
-      "key": "2377",
-      "label": "ksm (II)",
-      "page": "457–458",
-      "source": "dulat"
-    },
-    {
-      "by": "claude-preliminary",
-      "decided": "review",
-      "key": "139:1",
-      "label": "ksm",
-      "note": "The article is about this word in syllabic spelling.",
-      "page": "139",
-      "source": "huehnergard-syllabic"
-    }
-  ]
+  "mergedInto": "ULR-01900",
+  "note": "The headword of the other lexeme covers this spelling too"
 }

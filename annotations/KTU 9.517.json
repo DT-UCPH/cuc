@@ -1,0 +1,68 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A small fragment with a few signs: Bordreuil, Pardee and Roche-Hawley 2019, p. 276. Broken: too few signs are left to recognise the word."
+                }
+              ],
+              "created": "2026-12-24T16:20:42+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "9284fe2c-5e11-4686-bc97-1429e99d2366",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:42+00:00"
+      },
+      "id": "f1a81650-9f34-599c-b3be-350078c29aeb",
+      "target": {
+        "end": {
+          "line": "KTU 9.517 1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "[…]db[…]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 9.517 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[…]x[…]"
+      },
+      "words": [
+        {
+          "signSpan": "[…]db[…]",
+          "surface": "db",
+          "tokenId": 190192
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "3b246594b697bd0e6a764c0dd5107edfeece8df0c9fa633c1f0a1cb1e87b563b",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 9.517"
+}

@@ -1,56 +1,5 @@
 {
   "id": "ULR-04086",
-  "language": "ugaritic",
-  "lemma": "ʕbs",
-  "pos": "noun",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "DULAT refers to ʕp/bs; LUPT to ˁps",
-      "gloss": {
-        "de": "ungeklärtes Wort",
-        "en": "unexplained word",
-        "he": "מילה לא מבוארת",
-        "ru": "неясное слово",
-        "uk": "незрозуміле слово"
-      },
-      "id": "ULR-04086-1",
-      "pos": "noun",
-      "uncertain": [
-        "gloss",
-        "pos"
-      ]
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "anchor source",
-      "key": "852",
-      "label": "ʕbs",
-      "page": "142",
-      "source": "dulat"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "ˁbs",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "review",
-      "evidence": "same spelling only",
-      "key": "15:6",
-      "label": "ʿbs",
-      "page": "15",
-      "source": "kwu"
-    }
-  ],
-  "uncertain": [
-    "pos"
-  ]
+  "mergedInto": "ULR-04195",
+  "note": "The headword of the other lexeme covers this spelling too"
 }

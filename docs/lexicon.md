@@ -32,6 +32,28 @@ treat it.
 - Each spelling is its own lexeme. The spellings of one word name each other in
   `variants`.
 
+## How a lemma is written
+
+A Ugaritic lemma is written the same way whichever dictionary the word comes
+from.
+
+- The lemma of a verb is its root, with the consonants between slashes and
+  hyphens: `/y-t-n/`. A root with a middle *w* or *y* that the tablets never
+  write has two consonants, as in DULAT: `/q-m/`.
+- A consonant that can be missing stands in brackets, `/m-r(-r)/`. Consonants
+  that vary are set apart by a slash or a colon, `/l-ʔ-y/w/`.
+- An asterisk marks a root known only from words made from it: `*/n-ḏ-r/`.
+- Where the root of a verb is unknown, the lemma is the form on the tablet, and
+  `uncertain` names `lemma`.
+- Every other word is written in the signs of the tablets, without vowels. Alef
+  is `ả`, `ỉ` or `ủ` in a word and `ʔ` in a root.
+- A lemma that covers two spellings, such as `ks/śm(n)`, is one lexeme. The
+  spellings it covers need no lexeme of their own.
+- The spelling of the dictionary itself, such as `√ytn` or a form with vowels,
+  is the `label` of the link.
+
+Hurrian and other foreign words keep the spelling of their dictionary.
+
 ## Meanings and dictionary links
 
 - Every lexeme has at least one sense. The glosses are the project's own

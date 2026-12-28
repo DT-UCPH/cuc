@@ -1,0 +1,68 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "ksp/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A small fragment of a record; “silver” is probable: Bordreuil, Pardee and Roche-Hawley 2019, p. 171."
+                }
+              ],
+              "created": "2026-12-24T16:20:42+00:00"
+            }
+          ],
+          "gloss": "silver",
+          "id": "1f7fd242-a2ef-4b0f-b459-81fa69fddf95",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01912"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. state? case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:42+00:00"
+      },
+      "id": "e332cbd8-2e40-5565-8027-77b0a1022971",
+      "target": {
+        "end": {
+          "line": "KTU 9.499 1",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "[…]ksp[…]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 9.499 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[…]xx[…]"
+      },
+      "words": [
+        {
+          "signSpan": "[…]ksp[…]",
+          "surface": "ksp",
+          "tokenId": 189984
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "dccc2984806b9483e7f4177fc78b37f921d529bd60273ddc9059e2e1b4283f54",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 9.499"
+}

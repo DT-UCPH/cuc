@@ -1,0 +1,2671 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The text is too broken for a translation, and only single words can be recognised. Here only the end of the word is left."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "6b026e79-4b78-4920-baa4-e494dc2717e2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "db280542-939f-5ffc-8380-29ebea3ba808",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 1",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "[              ]xkd",
+        "prefix": "",
+        "start": {
+          "line": "KTU 1.151 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[            ]lxxxmḥy\n["
+      },
+      "words": [
+        {
+          "signSpan": "[              ]xkd",
+          "surface": "xkd",
+          "tokenId": 212571
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mḥy[:pass",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, in the passive; the beginning of the token belongs to another word that is lost."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "to be wiped, erased",
+          "id": "9db7fe86-751c-415f-b486-4267802d81df",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00181"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Gpass suffc. 3 m. sg.",
+          "reading": "mḥy",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "636fec82-3370-5aac-be1f-974e121b6919",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 2",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "exact": "[            ]lxxxmḥy",
+        "prefix": "[              ]xkd\n",
+        "start": {
+          "line": "KTU 1.151 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[        ] . xṭrd ksat\n"
+      },
+      "words": [
+        {
+          "signSpan": "[            ]lxxxmḥy",
+          "surface": "lxxxmḥy",
+          "tokenId": 212572
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṭrd[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, with “seats” as the object. The sign before ṭ could be a prefix or the end of another word. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "smith-ii",
+                    "page": "290"
+                  },
+                  "source": "smith",
+                  "text": "Smith & Pitard II, p. 290"
+                },
+                {
+                  "kind": "text",
+                  "text": " names this as one of the few other places with the verb of KTU 1.3 III:47."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "to drive away",
+          "id": "f0959652-449b-4998-9040-c17f2ba2daa6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00565"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. sg.",
+          "reading": "ṭrd",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "27c902b4-60cb-5b47-aacf-69cdf4eed16f",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 3",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "xṭrd ",
+        "prefix": "  ]lxxxmḥy\n[        ] . ",
+        "start": {
+          "line": "KTU 1.151 3",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "ksat\n[ ]xx[    ]nm . yḥr"
+      },
+      "words": [
+        {
+          "signSpan": "xṭrd ",
+          "surface": "xṭrd",
+          "tokenId": 212574
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ks(u&a/t=",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A plural: DULAT; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "46"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 46"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "seat, throne",
+          "id": "e56896a8-3b2c-4eee-a19c-225b8817e434",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01901"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. pl. abs. acc.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "22ae63b4-1af9-5946-947f-8ae95002a93c",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 3",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "exact": "ksat",
+        "prefix": "xxmḥy\n[        ] . xṭrd ",
+        "start": {
+          "line": "KTU 1.151 3",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "suffix": "\n[ ]xx[    ]nm . yḥr . x"
+      },
+      "words": [
+        {
+          "signSpan": "ksat",
+          "surface": "ksat",
+          "tokenId": 212575
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a word in -nm."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "49ce467d-b8b2-4d14-a7bb-f5814ac85e89",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ydd(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT cites the word at the end of a gap in this line."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "loved, beloved",
+          "id": "ea2b71ae-dfa9-4bf7-afe4-8aff6fd5a76d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03554"
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. m. sg. state? case?",
+          "reading": "ydd",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "51c6f42c-21fb-5909-88f5-67dccc2530b2",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 4",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "[ ]xx[    ]nm . ",
+        "prefix": "\n[        ] . xṭrd ksat\n",
+        "start": {
+          "line": "KTU 1.151 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "yḥr . xx\nštm[      ]x . "
+      },
+      "words": [
+        {
+          "signSpan": "[ ]xx[    ]nm   ",
+          "surface": "xxnm",
+          "tokenId": 212576
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!ḥr(r[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "673"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 673"
+                },
+                {
+                  "kind": "text",
+                  "text": ", with a question mark."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "to be hot, burn",
+          "id": "58ab41b1-a709-4ee4-80c5-eb63aade75b0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00511",
+              "sense": "ULR-00511-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. pret./long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "41d4482c-a43e-55c2-8607-f1e26a1773ba",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 4",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "exact": "yḥr . ",
+        "prefix": "rd ksat\n[ ]xx[    ]nm . ",
+        "start": {
+          "line": "KTU 1.151 4",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "suffix": "xx\nštm[      ]x . dt . š"
+      },
+      "words": [
+        {
+          "signSpan": "yḥr . ",
+          "surface": "yḥr",
+          "tokenId": 212577
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "št[~m:pass",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT has the verb “to set” in the passive here and in line 8. The end of the word is broken, so that the form is not certain."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "to be placed, set",
+          "id": "1b99dfe2-12a7-4abb-942f-366e47517520",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00419"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Gpass suffc. 3 m. sg. + encl. -m",
+          "reading": "štm",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "c243c77b-d8d6-5627-9f99-dc07186c07a1",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 5",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "štm[      ]x . ",
+        "prefix": " ]xx[    ]nm . yḥr . xx\n",
+        "start": {
+          "line": "KTU 1.151 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "dt . š[         ]xx\ndtx["
+      },
+      "words": [
+        {
+          "signSpan": "štm[      ]x   ",
+          "surface": "štmx",
+          "tokenId": 212579
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "dt",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Probably the relative word; the context is broken."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "who, which, that",
+          "id": "b4466b97-1bf6-4a8e-b4b0-3cd2aad3fd74",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01288"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. gender? number? case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "3449f845-f8be-56c7-9a9e-7c5b4ac02cec",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 5",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "dt . ",
+        "prefix": "yḥr . xx\nštm[      ]x . ",
+        "start": {
+          "line": "KTU 1.151 5",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "suffix": "š[         ]xx\ndtx[   ]n"
+      },
+      "words": [
+        {
+          "signSpan": "dt . ",
+          "surface": "dt",
+          "tokenId": 212580
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken word."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "ef78ca61-de4e-4c61-a9ea-7b41211fe758",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "fd23aa1e-1cae-561d-8657-f2208779cde8",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 5",
+          "occurrence": 1,
+          "offset": 34
+        },
+        "exact": "š[         ]xx",
+        "prefix": " xx\nštm[      ]x . dt . ",
+        "start": {
+          "line": "KTU 1.151 5",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "suffix": "\ndtx[   ]n xxx ks(?)t(?)"
+      },
+      "words": [
+        {
+          "signSpan": "š[         ]xx",
+          "surface": "šxx",
+          "tokenId": 212581
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The beginning may be the word dt “who, which” again; the rest is broken."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "9bb9e110-ac11-4444-bf43-2fc5cecb4a19",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "d3bd0b82-ead8-5a3d-9af8-8b2f05916cbf",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 6",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "dtx[   ]n ",
+        "prefix": "x . dt . š[         ]xx\n",
+        "start": {
+          "line": "KTU 1.151 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "xxx ks(?)t(?)\nrq[  ]w[  "
+      },
+      "words": [
+        {
+          "signSpan": "dtx[   ]n  ",
+          "surface": "dtxn",
+          "tokenId": 212582
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ks(t/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT compares this word, but two of the letters are uncertain."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "cloak, garment",
+          "id": "2ff61015-07cb-4849-b556-d11922a83adc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01914"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "276740a8-53ef-5de6-a3b1-3c8584064114",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 6",
+          "occurrence": 1,
+          "offset": 23
+        },
+        "exact": "ks(?)t(?)",
+        "prefix": "      ]xx\ndtx[   ]n xxx ",
+        "start": {
+          "line": "KTU 1.151 6",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "\nrq[  ]w[   ]ḥg . [     "
+      },
+      "words": [
+        {
+          "signSpan": "ks(?)t(?)",
+          "surface": "kst",
+          "tokenId": 212584
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken word."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "c079f62e-19cb-4dc0-a9dc-c750914c650e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "77bdddbc-a26d-5551-892a-56109cdcaf2a",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 7",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "rq[  ]w[   ]ḥg . ",
+        "prefix": "dtx[   ]n xxx ks(?)t(?)\n",
+        "start": {
+          "line": "KTU 1.151 7",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[      ]m\nštmn[         "
+      },
+      "words": [
+        {
+          "signSpan": "rq[  ]w[   ]ḥg   ",
+          "surface": "rqwḥg",
+          "tokenId": 212585
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken word."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "7db69de6-d033-43ea-8406-960314aad53d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "5344e58c-dcf5-5bb0-b800-c73f2efe8f23",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 7",
+          "occurrence": 1,
+          "offset": 26
+        },
+        "exact": "[      ]m",
+        "prefix": "?)t(?)\nrq[  ]w[   ]ḥg . ",
+        "start": {
+          "line": "KTU 1.151 7",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "suffix": "\nštmn[         ]sp . [  "
+      },
+      "words": [
+        {
+          "signSpan": "[      ]m",
+          "surface": "m",
+          "tokenId": 212586
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "št[~m:pass",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, as in line 5. The n after štm begins another word or belongs to the ending."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "to be placed, set",
+          "id": "b7612375-8d7e-41ed-bb24-30507793fe05",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00419"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Gpass suffc. 3 m. sg. + encl. -m",
+          "reading": "štm",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of the token, …sp, belongs to a second word."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "e1129249-2013-4faf-90ad-369e40d22fb5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "82bca71c-c4d0-5485-81e3-26ec86394d62",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 8",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "štmn[         ]sp . ",
+        "prefix": "  ]w[   ]ḥg . [      ]m\n",
+        "start": {
+          "line": "KTU 1.151 8",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[  ]ʿd(?)xm\nym . ḫr[    "
+      },
+      "words": [
+        {
+          "signSpan": "štmn[         ]sp   ",
+          "surface": "štmnsp",
+          "tokenId": 212587
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken word."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "730e7812-f42d-4ded-83f1-20c26959d333",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "85e04ab7-d309-5ec7-9e90-8efe562b357f",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 8",
+          "occurrence": 1,
+          "offset": 31
+        },
+        "exact": "[  ]ʿd(?)xm",
+        "prefix": " ]m\nštmn[         ]sp . ",
+        "start": {
+          "line": "KTU 1.151 8",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "suffix": "\nym . ḫr[     ]z(?) . kš"
+      },
+      "words": [
+        {
+          "signSpan": "[  ]ʿd(?)xm",
+          "surface": "ˤdxm",
+          "tokenId": 212588
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ym(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The context does not help to choose between “day” and “sea”."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "day",
+          "id": "00f3ff89-2dbf-4197-b807-f9e06442a765",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03590"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ym(II)/",
+          "comments": [],
+          "gloss": "sea",
+          "id": "e643ce8c-892f-4852-9ece-629bb510f960",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03591"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "d4d0ce22-fc29-5b24-8191-d115a5677c06",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 9",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "ym . ",
+        "prefix": "      ]sp . [  ]ʿd(?)xm\n",
+        "start": {
+          "line": "KTU 1.151 9",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ḫr[     ]z(?) . kš\nšr . "
+      },
+      "words": [
+        {
+          "signSpan": "ym . ",
+          "surface": "ym",
+          "tokenId": 212589
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken word."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "afd8672f-8691-4fd7-9e71-24457463feec",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "b5bc75a6-29fb-567d-9141-c49fcd7c0951",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 9",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "exact": "ḫr[     ]z(?) . ",
+        "prefix": " ]sp . [  ]ʿd(?)xm\nym . ",
+        "start": {
+          "line": "KTU 1.151 9",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "kš\nšr . lx[  ]w [.] ḥl ."
+      },
+      "words": [
+        {
+          "signSpan": "ḫr[     ]z(?)   ",
+          "surface": "ḫrz",
+          "tokenId": 212590
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "kš/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A fruit, in a broken context: DULAT."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "date (fruit)",
+          "id": "b4c684ac-d7db-4c35-940d-fba363332a04",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01952"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "kš/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "107"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 107"
+                },
+                {
+                  "kind": "text",
+                  "text": ", with a question mark for this place."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "cucumber",
+          "id": "8f56fc60-4dc1-4bde-9be3-73f7b5c90870",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01952"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "2a041699-6fed-5651-a3e7-79aaa3b56fac",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 9",
+          "occurrence": 1,
+          "offset": 23
+        },
+        "exact": "kš",
+        "prefix": "xm\nym . ḫr[     ]z(?) . ",
+        "start": {
+          "line": "KTU 1.151 9",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "suffix": "\nšr . lx[  ]w [.] ḥl . l"
+      },
+      "words": [
+        {
+          "signSpan": "kš",
+          "surface": "kš",
+          "tokenId": 212591
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šr(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Song”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "189"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 189"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "song",
+          "id": "ba147c05-186f-4258-8012-76ce86a1f2a3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03984"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "šr(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Singer”, as DULAT has it in lines 11–12."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "singer, musician",
+          "id": "b11a81fc-dd05-4291-bad2-bda03d02eb1d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03985"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "99d231a3-9c4c-5a1d-9458-375bdaa1dff8",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 10",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "šr . ",
+        "prefix": "ym . ḫr[     ]z(?) . kš\n",
+        "start": {
+          "line": "KTU 1.151 10",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "lx[  ]w [.] ḥl . l bʿl\nd"
+      },
+      "words": [
+        {
+          "signSpan": "šr . ",
+          "surface": "šr",
+          "tokenId": 212592
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken word."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "cfbddc47-4a46-4184-b42c-e8158094f36a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "b5f6cf68-d44e-53cf-bec9-0f4b6ed43a34",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 10",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "lx[  ]w [.] ",
+        "prefix": "ḫr[     ]z(?) . kš\nšr . ",
+        "start": {
+          "line": "KTU 1.151 10",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "ḥl . l bʿl\ndt[ ] . l il "
+      },
+      "words": [
+        {
+          "signSpan": "lx[  ]w   ",
+          "surface": "lxw",
+          "tokenId": 212593
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḥl(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "One of the known words with this spelling. The context is broken and does not show which one is meant."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "strength, fortress",
+          "id": "b2ff94eb-9b4f-4a00-8037-4c7ace98d6e5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04361"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "f65b9ef2-f9d4-566b-a375-fa49d23f2f9e",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 10",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "exact": "ḥl . ",
+        "prefix": ") . kš\nšr . lx[  ]w [.] ",
+        "start": {
+          "line": "KTU 1.151 10",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "suffix": "l bʿl\ndt[ ] . l il [.] w"
+      },
+      "words": [
+        {
+          "signSpan": "ḥl . ",
+          "surface": "ḥl",
+          "tokenId": 212594
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“For Baal”; the same phrase comes again in lines 11 and 13."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "to, for",
+          "id": "e7112b9a-d08e-46c4-a7fe-50ac25f05835",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "cb55a2f7-e8c7-5a28-b521-b6d852af8558",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 10",
+          "occurrence": 1,
+          "offset": 24
+        },
+        "exact": "l ",
+        "prefix": "š\nšr . lx[  ]w [.] ḥl . ",
+        "start": {
+          "line": "KTU 1.151 10",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "suffix": "bʿl\ndt[ ] . l il [.] w l"
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 212595
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bˤl(II)/",
+          "comments": [],
+          "gloss": "Baʿlu/Baal",
+          "id": "e2722ade-d823-4f8f-8e54-867be4aba134",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-br780e"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "e30c98a9-f3f7-58ac-96fb-9855c699c331",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 10",
+          "occurrence": 1,
+          "offset": 27
+        },
+        "exact": "bʿl",
+        "prefix": "šr . lx[  ]w [.] ḥl . l ",
+        "start": {
+          "line": "KTU 1.151 10",
+          "occurrence": 1,
+          "offset": 24
+        },
+        "suffix": "\ndt[ ] . l il [.] w l bʿ"
+      },
+      "words": [
+        {
+          "signSpan": "bʿl",
+          "surface": "bˤl",
+          "tokenId": 212596
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "dt",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Probably the relative word; the end is damaged."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "who, which, that",
+          "id": "1c52e0e4-31b5-4f3f-a56e-aefbae9aa367",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01288"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. gender? number? case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "69051987-feeb-5515-abae-8a2552df6df0",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 11",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "dt[ ] . ",
+        "prefix": " lx[  ]w [.] ḥl . l bʿl\n",
+        "start": {
+          "line": "KTU 1.151 11",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "l il [.] w l bʿl ql\nšr ."
+      },
+      "words": [
+        {
+          "signSpan": "dt[ ]   ",
+          "surface": "dt",
+          "tokenId": 212597
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [],
+          "gloss": "to, for",
+          "id": "e3de5eed-22e9-4b67-a183-81d0626e8fe6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "fe63f633-c6b8-5281-a657-760219561ddb",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 11",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "l ",
+        "prefix": " [.] ḥl . l bʿl\ndt[ ] . ",
+        "start": {
+          "line": "KTU 1.151 11",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "il [.] w l bʿl ql\nšr . l"
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 212598
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "il(I)/",
+          "comments": [],
+          "gloss": "ʾIlu/Ilu/El",
+          "id": "4bd62b65-b953-4e2a-a4f8-5fd78f7a5f44",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-pby3d7"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "ccad2717-9d3b-5c56-b776-b23b00f93b25",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 11",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "il [.] ",
+        "prefix": ".] ḥl . l bʿl\ndt[ ] . l ",
+        "start": {
+          "line": "KTU 1.151 11",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "w l bʿl ql\nšr . l . ʿnt "
+      },
+      "words": [
+        {
+          "signSpan": "il   ",
+          "surface": "il",
+          "tokenId": 212599
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "b16992b7-f53d-4de0-9d11-f5073704b38b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "48884379-b7be-5d98-8d8a-89f78ddfd174",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 11",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "w ",
+        "prefix": " l bʿl\ndt[ ] . l il [.] ",
+        "start": {
+          "line": "KTU 1.151 11",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "suffix": "l bʿl ql\nšr . l . ʿnt . "
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 212600
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [],
+          "gloss": "to, for",
+          "id": "034af6dc-7d2a-40b0-95a6-bd58b4237179",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "f3840309-9fc5-5061-80f8-b234fe214e02",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 11",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "exact": "l ",
+        "prefix": " bʿl\ndt[ ] . l il [.] w ",
+        "start": {
+          "line": "KTU 1.151 11",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "suffix": "bʿl ql\nšr . l . ʿnt . td"
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 212601
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bˤl(II)/",
+          "comments": [],
+          "gloss": "Baʿlu/Baal",
+          "id": "76edeefd-2c04-448c-8888-b3383c4eea63",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-br780e"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "32ae4414-c318-55b9-a3ee-79d7dd7685a2",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 11",
+          "occurrence": 1,
+          "offset": 25
+        },
+        "exact": "bʿl ",
+        "prefix": "ʿl\ndt[ ] . l il [.] w l ",
+        "start": {
+          "line": "KTU 1.151 11",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "suffix": "ql\nšr . l . ʿnt . tdd . "
+      },
+      "words": [
+        {
+          "signSpan": "bʿl ",
+          "surface": "bˤl",
+          "tokenId": 212602
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ql(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The voice of the singer”: DULAT, ql šr, over the end of the line."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "voice",
+          "id": "99878838-b654-482f-ad2a-a58093267140",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02865"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "3625645f-77e9-50c3-87b4-6a2f3c4ab2b8",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 11",
+          "occurrence": 1,
+          "offset": 27
+        },
+        "exact": "ql",
+        "prefix": "t[ ] . l il [.] w l bʿl ",
+        "start": {
+          "line": "KTU 1.151 11",
+          "occurrence": 1,
+          "offset": 25
+        },
+        "suffix": "\nšr . l . ʿnt . tdd . bʿ"
+      },
+      "words": [
+        {
+          "signSpan": "ql",
+          "surface": "ql",
+          "tokenId": 212603
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šr(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The voice of the singer”: DULAT."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "singer, musician",
+          "id": "7863fbf6-c135-4743-8eba-b081dd29bb25",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03985"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "šr(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Song”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "189"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 189"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "song",
+          "id": "0df4dff1-8281-46b0-8bea-85a24178d9f8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03984"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "68428007-ae57-54f2-a738-0e3998dce794",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 12",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "šr . ",
+        "prefix": "] . l il [.] w l bʿl ql\n",
+        "start": {
+          "line": "KTU 1.151 12",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "l . ʿnt . tdd . bʿl\n[b]ʿ"
+      },
+      "words": [
+        {
+          "signSpan": "šr . ",
+          "surface": "šr",
+          "tokenId": 212604
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [],
+          "gloss": "to, for",
+          "id": "e9274646-9658-4591-bb13-1c869b5ed9ad",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "de10788f-1957-5dcb-b33a-5a45eef10e56",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 12",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "l . ",
+        "prefix": " il [.] w l bʿl ql\nšr . ",
+        "start": {
+          "line": "KTU 1.151 12",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "ʿnt . tdd . bʿl\n[b]ʿl . "
+      },
+      "words": [
+        {
+          "signSpan": "l . ",
+          "surface": "l",
+          "tokenId": 212605
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤnt(I)/",
+          "comments": [],
+          "gloss": "ʿAnatu/Anat",
+          "id": "ead3d88e-1ffd-45b6-a794-1e2c122ff89a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04191"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "223a899c-fef5-5924-a492-cc8e5f841899",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 12",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "ʿnt . ",
+        "prefix": "[.] w l bʿl ql\nšr . l . ",
+        "start": {
+          "line": "KTU 1.151 12",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "tdd . bʿl\n[b]ʿl . l bʿl "
+      },
+      "words": [
+        {
+          "signSpan": "ʿnt . ",
+          "surface": "ˤnt",
+          "tokenId": 212606
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t!(ndd[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, in an unclear context."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "to go, move",
+          "id": "5360aca3-2540-447c-a668-27a505d38e66",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00193",
+              "sense": "ULR-00193-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. pret./long 3 f. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "tdd/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Anat, the beloved of Baal”, a noun from the root “to love”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "626"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 626"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "270"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 270"
+                },
+                {
+                  "kind": "text",
+                  "text": ", with a question mark."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "love, beloved",
+          "id": "762298a2-4a0c-4ce9-bd2a-b0f64849d3a8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. gender? sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "68200c9d-9812-57e5-9abe-61925726715c",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 12",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "exact": "tdd . ",
+        "prefix": "l bʿl ql\nšr . l . ʿnt . ",
+        "start": {
+          "line": "KTU 1.151 12",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "suffix": "bʿl\n[b]ʿl . l bʿl . yrdm"
+      },
+      "words": [
+        {
+          "signSpan": "tdd . ",
+          "surface": "tdd",
+          "tokenId": 212607
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bˤl(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The beloved of Baal”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "626"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 626"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The case depends on the word before it."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "Baʿlu/Baal",
+          "id": "47327dbd-0196-4a62-aa17-696125b1114b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-br780e"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. nom./gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "0d8bd1b4-2336-55d6-8db4-a9a044cd7ab8",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 12",
+          "occurrence": 1,
+          "offset": 24
+        },
+        "exact": "bʿl",
+        "prefix": "ql\nšr . l . ʿnt . tdd . ",
+        "start": {
+          "line": "KTU 1.151 12",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "suffix": "\n[b]ʿl . l bʿl . yrdm\n[b"
+      },
+      "words": [
+        {
+          "signSpan": "bʿl",
+          "surface": "bˤl",
+          "tokenId": 212608
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bˤl(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The first letter is restored in the corpus."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "Baʿlu/Baal",
+          "id": "466188a8-8929-4aab-b0b4-8d3678b971c3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-br780e"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "7194b683-a5fa-5ca0-b2a0-ed3553bc6e01",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 13",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "[b]ʿl . ",
+        "prefix": "r . l . ʿnt . tdd . bʿl\n",
+        "start": {
+          "line": "KTU 1.151 13",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "l bʿl . yrdm\n[b ] [ʿ]mq "
+      },
+      "words": [
+        {
+          "signSpan": "[b]ʿl   ",
+          "surface": "bˤl",
+          "tokenId": 212609
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [],
+          "gloss": "to, for",
+          "id": "4d41bbe2-f737-4dff-8a7e-6a0a3a0562fa",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "9a51c6e1-fc78-5181-893e-36302ce11178",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 13",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "l ",
+        "prefix": "ʿnt . tdd . bʿl\n[b]ʿl . ",
+        "start": {
+          "line": "KTU 1.151 13",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "bʿl . yrdm\n[b ] [ʿ]mq . "
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 212610
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bˤl(II)/",
+          "comments": [],
+          "gloss": "Baʿlu/Baal",
+          "id": "46e5ad8e-aed2-4f91-9201-d9bf0dbec931",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-br780e"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "a99a2677-4169-574d-98d5-192036664885",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 13",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "bʿl . ",
+        "prefix": "t . tdd . bʿl\n[b]ʿl . l ",
+        "start": {
+          "line": "KTU 1.151 13",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "yrdm\n[b ] [ʿ]mq . w xx ."
+      },
+      "words": [
+        {
+          "signSpan": "bʿl . ",
+          "surface": "bˤl",
+          "tokenId": 212611
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yrd[/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Those who go down to the valley”: DULAT, with a question mark."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "to go down, descend",
+          "id": "3883bc29-729a-4b35-bfdc-afba36ded2da",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00345"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G act. ptcpl. m. pl. abs. case?",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "yrd[/~m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“For Baal, who goes down to the valley”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "830"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 830"
+                },
+                {
+                  "kind": "text",
+                  "text": ", who prefers a participle."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "to go down, descend",
+          "id": "67d87ed4-00d5-43ce-abf4-e44ab0cb50b0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00345"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G act. ptcpl. m. sg. abs. gen. + encl. -m",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "yrd[~m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "640"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 640"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "830"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 830"
+                },
+                {
+                  "kind": "text",
+                  "text": ", as another possibility."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "to go down, descend",
+          "id": "2f76efb1-0349-47cf-837e-f958c0e0cf62",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00345"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. sg. + encl. -m",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "5f2e60b1-da4f-5a2b-8175-2d49b8b88915",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 13",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "yrdm",
+        "prefix": "d . bʿl\n[b]ʿl . l bʿl . ",
+        "start": {
+          "line": "KTU 1.151 13",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "suffix": "\n[b ] [ʿ]mq . w xx . [xx"
+      },
+      "words": [
+        {
+          "signSpan": "yrdm",
+          "surface": "yrdm",
+          "tokenId": 212612
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Restored in the corpus and in DULAT."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "to, in",
+          "id": "d044a345-95c9-46c6-9c93-8b943a1f6d0f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "f84ca24f-d256-5eee-9d53-b90b268cac9d",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 14",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "[b ]",
+        "prefix": "ʿl\n[b]ʿl . l bʿl . yrdm\n",
+        "start": {
+          "line": "KTU 1.151 14",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " [ʿ]mq . w xx . [xx] . x"
+      },
+      "words": [
+        {
+          "signSpan": "[b ] ",
+          "surface": "b",
+          "tokenId": 212613
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤmq(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "830"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 830"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The first letter is restored."
+                }
+              ],
+              "created": "2026-12-24T06:47:14+00:00"
+            }
+          ],
+          "gloss": "valley",
+          "id": "639878f3-9c40-46e4-9d5b-9044dc33abde",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04160"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "3a4131f9-6feb-5b51-abbd-4e42ee21ef54",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 14",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "[ʿ]mq . ",
+        "prefix": "]ʿl . l bʿl . yrdm\n[b ] ",
+        "start": {
+          "line": "KTU 1.151 14",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "w xx . [xx] . x[   ]\n[  "
+      },
+      "words": [
+        {
+          "signSpan": "[ʿ]mq   ",
+          "surface": "ˤmq",
+          "tokenId": 212614
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "0b7477f3-7216-49a3-8bd9-b680984ea12a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:47:14+00:00"
+      },
+      "id": "7ef05dd0-e10b-518a-9440-7b7202f46d65",
+      "target": {
+        "end": {
+          "line": "KTU 1.151 14",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "w ",
+        "prefix": "bʿl . yrdm\n[b ] [ʿ]mq . ",
+        "start": {
+          "line": "KTU 1.151 14",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "xx . [xx] . x[   ]\n[    "
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 212615
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "2ab5aab47fdbed8ee6eb2fd1cd8916249c432a79ecb4ab35ffb54daebed32fde",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 1.151"
+}

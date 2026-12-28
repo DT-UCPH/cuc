@@ -535,7 +535,8 @@ def followed(part: dict, before: dict) -> str:
 def problems(part: dict) -> list[tuple[str, str]]:
     """Severity and text of what is wrong with the POS of one word."""
     text = part["pos"].strip()
-    if not text:
+    # A number in figures has a category of its own. The linter checks that no other word has it.
+    if text in ("", "numeric"):
         return []
     word = word_of(part)
     if word["unread"]:

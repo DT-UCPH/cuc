@@ -71,6 +71,32 @@
       "key": "npk",
       "note": "the article refers to nbk, a spring",
       "source": "lupt"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "anchor source",
+      "key": "3136",
+      "label": "npk",
+      "page": "626",
+      "source": "dulat"
+    },
+    {
+      "by": "claude-preliminary",
+      "decided": "review",
+      "key": "151:1",
+      "label": "nbk",
+      "note": "The article is about this word in syllabic spelling.",
+      "page": "151",
+      "source": "huehnergard-syllabic"
+    },
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "key": "88:17",
+      "label": "npk",
+      "page": "88",
+      "source": "kwu"
     }
   ]
 }

@@ -35,6 +35,39 @@
       "evidence": "only candidate for this lemma",
       "key": "1:|x-r-r| (3)#1",
       "source": "glos"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫwr",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-preliminary",
+      "confidence": 1.0,
+      "decided": "review",
+      "evidence": "only candidate for this lemma",
+      "key": "ḫrr",
+      "note": "LUPT refers ḫrr to the root ḫwr",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "54:9",
+      "label": "√ḫwr",
+      "page": "54",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "key": "53:16",
+      "label": "√ḫrr",
+      "page": "53",
+      "source": "kwu"
     }
   ]
 }

@@ -1,0 +1,125 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Perhaps ksp, “silver”. A small fragment of a record: Bordreuil, Pardee and Roche-Hawley 2019, p. 171."
+                }
+              ],
+              "created": "2026-12-24T16:20:42+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "ac2fc84f-a6be-4939-98c4-3db27c2505ad",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:42+00:00"
+      },
+      "id": "c9b3a442-36ad-5442-9f5c-dc61da246809",
+      "target": {
+        "end": {
+          "line": "KTU 9.526 1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "[…]xs[…]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 9.526 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[…]mx[…]"
+      },
+      "words": [
+        {
+          "signSpan": "[…]xs[…]",
+          "surface": "xs",
+          "tokenId": 189986
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2026-12-24T16:20:42+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "2cd73c33-079a-4206-ba88-0d5c3ec08214",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:42+00:00"
+      },
+      "id": "53723d40-77e7-597d-bd84-6364de9ad261",
+      "target": {
+        "end": {
+          "line": "KTU 9.526 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "[…]mx[…]",
+        "prefix": "[…]xs[…]\n",
+        "start": {
+          "line": "KTU 9.526 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[…]mx[…]",
+          "surface": "mx",
+          "tokenId": 189987
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "59cd82700185bbbcb0bbadd5e22e08115d3f9c8223168746dbb5295f629f73fa",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 9.526"
+}

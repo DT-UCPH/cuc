@@ -1,0 +1,550 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A fragment of a list of trades: Bordreuil, Pardee and Roche-Hawley 2019, pp. 50–51. The first sign is damaged; the word may be broken at both ends: Bordreuil, Pardee and Roche-Hawley 2019, p. 50."
+                }
+              ],
+              "created": "2026-12-24T16:20:25+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "b80d8d38-21e1-4b65-a38d-5f98888d1ba0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:25+00:00"
+      },
+      "id": "8b070868-c0aa-57e2-b71c-78d28cd03aa9",
+      "target": {
+        "end": {
+          "line": "KTU 9.493 1",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "rkb[   ]",
+        "prefix": "[…     ] ",
+        "start": {
+          "line": "KTU 9.493 1",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\n[…]\n[…]xm . bt . yṣḥm\n["
+      },
+      "words": [
+        {
+          "signSpan": "rkb[   ]   ",
+          "surface": "rkb",
+          "tokenId": 189104
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2026-12-24T16:20:25+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "cb8d11ef-1227-4310-987b-1b604294ad6c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:25+00:00"
+      },
+      "id": "2a9ad145-769a-57ac-aa83-094c4c663886",
+      "target": {
+        "end": {
+          "line": "KTU 9.493 3",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "[…]xm . ",
+        "prefix": "[…     ] rkb[   ]\n[…]\n",
+        "start": {
+          "line": "KTU 9.493 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "bt . yṣḥm\n[…]\n[…]ḥrš . m"
+      },
+      "words": [
+        {
+          "signSpan": "[…]xm   ",
+          "surface": "xm",
+          "tokenId": 189106
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bt(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The house of the yṣḥ-men”: Bordreuil, Pardee and Roche-Hawley 2019, pp. 50–51."
+                }
+              ],
+              "created": "2026-12-24T16:20:25+00:00"
+            }
+          ],
+          "gloss": "house",
+          "id": "bdf78e88-f7ad-4cfb-88b8-29f484ba410b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01139"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:25+00:00"
+      },
+      "id": "631ad7aa-9e55-5cd3-a839-ce2bbec6a3b7",
+      "target": {
+        "end": {
+          "line": "KTU 9.493 3",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "bt . ",
+        "prefix": " ] rkb[   ]\n[…]\n[…]xm . ",
+        "start": {
+          "line": "KTU 9.493 3",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "yṣḥm\n[…]\n[…]ḥrš . mrkbt\n"
+      },
+      "words": [
+        {
+          "signSpan": "bt . ",
+          "surface": "bt",
+          "tokenId": 189107
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yṣḥ/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A trade that cannot yet be defined exactly; “tanner” is preferred at present: Bordreuil, Pardee and Roche-Hawley 2019, p. 50. DULAT thinks of a worker in textiles."
+                }
+              ],
+              "created": "2026-12-24T16:20:25+00:00"
+            }
+          ],
+          "gloss": "textile worker",
+          "id": "20f46c13-b01c-4a52-8350-6b0323e90f0f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03737"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:25+00:00"
+      },
+      "id": "066e945d-ec20-5c23-b74c-4f00c2c97266",
+      "target": {
+        "end": {
+          "line": "KTU 9.493 3",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "yṣḥm",
+        "prefix": "b[   ]\n[…]\n[…]xm . bt . ",
+        "start": {
+          "line": "KTU 9.493 3",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "\n[…]\n[…]ḥrš . mrkbt\n[…]y"
+      },
+      "words": [
+        {
+          "signSpan": "yṣḥm",
+          "surface": "yṣḥm",
+          "tokenId": 189108
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḥrš(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Makers of chariots”: Bordreuil, Pardee and Roche-Hawley 2019, p. 50."
+                }
+              ],
+              "created": "2026-12-24T16:20:25+00:00"
+            }
+          ],
+          "gloss": "craftsman, artisan",
+          "id": "754fc920-fcfd-4d88-b884-5c6a40c248f2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04413"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. cstr. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:25+00:00"
+      },
+      "id": "ef83f7f6-dfaa-56ba-964f-978b9df65a84",
+      "target": {
+        "end": {
+          "line": "KTU 9.493 5",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "[…]ḥrš . ",
+        "prefix": "]\n[…]xm . bt . yṣḥm\n[…]\n",
+        "start": {
+          "line": "KTU 9.493 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "mrkbt\n[…]yṣḥm . xx\n[… ] "
+      },
+      "words": [
+        {
+          "signSpan": "[…]ḥrš   ",
+          "surface": "ḥrš",
+          "tokenId": 189110
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mrkb(t/t=",
+          "comments": [],
+          "gloss": "chariot",
+          "id": "d2025fdb-01fe-450d-85e2-64ce8dd086ab",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02266",
+              "sense": "ULR-02266-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. pl. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "984fe300-3b69-556c-82a9-4b01aa441270",
+      "target": {
+        "end": {
+          "line": "KTU 9.493 5",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "mrkbt",
+        "prefix": " bt . yṣḥm\n[…]\n[…]ḥrš . ",
+        "start": {
+          "line": "KTU 9.493 5",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\n[…]yṣḥm . xx\n[… ] [ḥr]š"
+      },
+      "words": [
+        {
+          "signSpan": "mrkbt",
+          "surface": "mrkbt",
+          "tokenId": 189111
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yṣḥ/m",
+          "comments": [],
+          "gloss": "textile worker",
+          "id": "7155280f-b6a6-4867-aa69-27a106ef14bb",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03737"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:25+00:00"
+      },
+      "id": "ad1ef780-6e6f-50ab-b8ca-fed81daadc6b",
+      "target": {
+        "end": {
+          "line": "KTU 9.493 6",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "[…]yṣḥm . ",
+        "prefix": "yṣḥm\n[…]\n[…]ḥrš . mrkbt\n",
+        "start": {
+          "line": "KTU 9.493 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "xx\n[… ] [ḥr]š . mrkbt\n[ "
+      },
+      "words": [
+        {
+          "signSpan": "[…]yṣḥm   ",
+          "surface": "yṣḥm",
+          "tokenId": 189112
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḥrš(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Partly restored: Bordreuil, Pardee and Roche-Hawley 2019, p. 50."
+                }
+              ],
+              "created": "2026-12-24T16:20:25+00:00"
+            }
+          ],
+          "gloss": "craftsman, artisan",
+          "id": "d05d37ee-b4bd-488f-accb-11c0c5f2927f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04413"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. cstr. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:25+00:00"
+      },
+      "id": "48c36bb2-7091-5a9e-b1ce-bf725268849b",
+      "target": {
+        "end": {
+          "line": "KTU 9.493 7",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "[ḥr]š . ",
+        "prefix": "mrkbt\n[…]yṣḥm . xx\n[… ] ",
+        "start": {
+          "line": "KTU 9.493 7",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "mrkbt\n[                 "
+      },
+      "words": [
+        {
+          "signSpan": "[ḥr]š   ",
+          "surface": "ḥrš",
+          "tokenId": 189115
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mrkb(t/t=",
+          "comments": [],
+          "gloss": "chariot",
+          "id": "78aaef56-3366-4bc0-a9cd-4f90f0f2cf1f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02266",
+              "sense": "ULR-02266-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. pl. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "34d0d394-8943-5bd8-b8c9-dc008d5f3bf7",
+      "target": {
+        "end": {
+          "line": "KTU 9.493 7",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "mrkbt",
+        "prefix": "]yṣḥm . xx\n[… ] [ḥr]š . ",
+        "start": {
+          "line": "KTU 9.493 7",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "\n[                      "
+      },
+      "words": [
+        {
+          "signSpan": "mrkbt",
+          "surface": "mrkbt",
+          "tokenId": 189116
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Broken: the word may have been longer."
+                }
+              ],
+              "created": "2026-12-24T16:20:25+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "330a4960-f4df-4958-9ea8-c212ef050c6d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:20:25+00:00"
+      },
+      "id": "2e2b6fe8-4a12-59fa-8e51-7149afc61086",
+      "target": {
+        "end": {
+          "line": "KTU 9.493 8",
+          "occurrence": 1,
+          "offset": 26
+        },
+        "exact": "[                       ]m",
+        "prefix": ". xx\n[… ] [ḥr]š . mrkbt\n",
+        "start": {
+          "line": "KTU 9.493 8",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[…]"
+      },
+      "words": [
+        {
+          "signSpan": "[                       ]m",
+          "surface": "m",
+          "tokenId": 189117
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "50b9c6d03e0994de990522c7ff037c43069c31988c8a345fa717b3cb7ec4d2ac",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 9.493"
+}

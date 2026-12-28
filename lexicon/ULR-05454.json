@@ -1,41 +1,5 @@
 {
   "id": "ULR-05454",
-  "language": "ugaritic",
-  "lemma": "ʕšt",
-  "pos": "numeral",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "variant of ULR-04272; gloss: KWU, Halayqa, LUPT",
-      "gloss": {
-        "de": "eins",
-        "en": "one",
-        "he": "אחד",
-        "ru": "один",
-        "uk": "один"
-      },
-      "id": "ULR-05454-1",
-      "pos": "numeral"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 3.0,
-      "decided": "auto",
-      "evidence": "scored 3.00 vs 1.00",
-      "key": "ʿšt",
-      "source": "huehnergard"
-    },
-    {
-      "confidence": 3.0,
-      "decided": "auto",
-      "evidence": "scored 3.00 vs 1.00",
-      "key": "ˁšt",
-      "source": "lupt"
-    }
-  ],
-  "variants": [
-    "ULR-04272"
-  ]
+  "mergedInto": "ULR-04272",
+  "note": "The headword of the other lexeme covers this spelling too"
 }

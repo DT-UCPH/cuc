@@ -1,25 +1,21 @@
 {
   "id": "ULR-00014",
   "language": "ugaritic",
-  "lemma": "*/t-m(-m)/",
+  "lemma": "/t-m(-m)/",
   "pos": "verb",
   "senses": [
     {
-      "by": "claude-preliminary",
+      "by": "claude-review",
       "decided": "auto",
-      "evidence": "the lemma is a verbal root; gloss: DULAT",
       "gloss": {
-        "de": "ungeklärtes Wort",
-        "en": "unexplained word",
-        "he": "מילה לא מבוארת",
-        "ru": "неясное слово",
-        "uk": "незрозуміле слово"
+        "de": "vollständig sein, vollkommen machen",
+        "en": "to be complete, make perfect",
+        "he": "להיות שלם, להשלים",
+        "ru": "быть полным, доводить до совершенства",
+        "uk": "бути повним, доводити до досконалості"
       },
       "id": "ULR-00014-1",
-      "pos": "root",
-      "uncertain": [
-        "gloss"
-      ]
+      "pos": "root"
     }
   ],
   "sources": [
@@ -40,6 +36,22 @@
       "label": "tmm",
       "page": "338",
       "source": "halayqa"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "tmm",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "127:16",
+      "label": "√tmm",
+      "page": "127",
+      "source": "kwu"
     }
   ]
 }

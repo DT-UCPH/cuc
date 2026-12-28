@@ -1,7 +1,7 @@
 {
   "id": "ULR-05275",
   "language": "ugaritic",
-  "lemma": "rṯm",
+  "lemma": "/r-ṯ-m/",
   "pos": "verb",
   "senses": [
     {
@@ -37,6 +37,22 @@
       "key": "108:7",
       "label": "√rṯm",
       "page": "108",
+      "source": "kwu"
+    },
+    {
+      "confidence": 1.0,
+      "decided": "auto",
+      "evidence": "only candidate for this lemma",
+      "key": "arṯm",
+      "source": "lupt"
+    },
+    {
+      "by": "link-books",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "7:9",
+      "label": "arṯm",
+      "page": "7",
       "source": "kwu"
     }
   ]

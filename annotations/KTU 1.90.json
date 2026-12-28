@@ -1,0 +1,2654 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "id",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“When the king looks upon the god”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "796"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 796"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "223"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 223"
+                },
+                {
+                  "kind": "text",
+                  "text": "; DULAT."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "when",
+          "id": "6f447e61-1423-4989-8cf9-3dbd3794187b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01531"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "id",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“At that time, the king must look upon the god”: Pardee 2002, p. 74."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "then, at that time",
+          "id": "f64577ad-ba34-420a-9284-4c77f28d802d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01531"
+            }
+          ],
+          "parallels": [],
+          "pos": "adv.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "671e76ff-074d-583c-8406-bb2471ea89ab",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 1",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "id . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 1.90 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "yph . mlk\nršp . ḥgb . ap"
+      },
+      "words": [
+        {
+          "signSpan": "id . ",
+          "surface": "id",
+          "tokenId": 208044
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!ph(y[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "662"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 662"
+                },
+                {
+                  "kind": "text",
+                  "text": "; Pardee 2002, p. 74. The same rite is found in KTU 1.168. “When the king visits the god”: DULAT."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "to see",
+          "id": "feb5ee72-3787-4f50-86d5-f9098b0dcd22",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00240",
+              "sense": "ULR-00240-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "de349bb0-2b13-578b-922c-922f7e02c1ec",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 1",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "yph . ",
+        "prefix": "id . ",
+        "start": {
+          "line": "KTU 1.90 1",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "mlk\nršp . ḥgb . ap\nw [.]"
+      },
+      "words": [
+        {
+          "signSpan": "yph . ",
+          "surface": "yph",
+          "tokenId": 208045
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mlk(I)/",
+          "comments": [],
+          "gloss": "king",
+          "id": "1868f990-5829-4cc6-bada-131364ee8744",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05771"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "b3acdbe6-7442-5d78-b1b6-eae8a672eea8",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "mlk",
+        "prefix": "id . yph . ",
+        "start": {
+          "line": "KTU 1.90 1",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "\nršp . ḥgb . ap\nw [.] np"
+      },
+      "words": [
+        {
+          "signSpan": "mlk",
+          "surface": "mlk",
+          "tokenId": 208046
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ršp/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Rašap-Ḥagab”, one form of the god: Pardee 2002, p. 74; DULAT."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "Rašap/Resheph",
+          "id": "166da6dc-ee88-48fd-90e0-75c6c1b964ad",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03029"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. cstr. acc.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "ee792ca5-7ef3-58ca-ab64-f93ab66cc9ad",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ršp . ",
+        "prefix": "id . yph . mlk\n",
+        "start": {
+          "line": "KTU 1.90 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ḥgb . ap\nw [.] npš . ksp"
+      },
+      "words": [
+        {
+          "signSpan": "ršp . ",
+          "surface": "ršp",
+          "tokenId": 208047
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḥgb/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Resheph of the locust”: DULAT, with a question mark. Kept as a name in Pardee 2002, p. 74."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "locust",
+          "id": "ea665bbc-6b3d-4780-bf0e-755cfc3e47bd",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04352"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ḥgb/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The first of the offerings, not part of the name: del Olmo Lete, cited in DULAT."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "an offering",
+          "id": "332f70bf-99b1-49f4-81c2-8e83885d971c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04352"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "de10375e-e419-55c4-a07a-4c2e469f6f64",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 2",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "ḥgb . ",
+        "prefix": "id . yph . mlk\nršp . ",
+        "start": {
+          "line": "KTU 1.90 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "ap\nw [.] npš . ksp\nw . ḫ"
+      },
+      "words": [
+        {
+          "signSpan": "ḥgb . ",
+          "surface": "ḥgb",
+          "tokenId": 208048
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ap(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“A snout and a neck, a shekel of silver and a shekel of gold”: Pardee 2002, p. 74."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "nose, muzzle",
+          "id": "d3cfbbf4-ac66-411d-970a-4d2477f4e760",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00828",
+              "sense": "ULR-00828-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "ee4e0e1b-2829-5165-a18d-7b8b67df843e",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 2",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "ap",
+        "prefix": ". yph . mlk\nršp . ḥgb . ",
+        "start": {
+          "line": "KTU 1.90 2",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "\nw [.] npš . ksp\nw . ḫrṣ"
+      },
+      "words": [
+        {
+          "signSpan": "ap",
+          "surface": "ap",
+          "tokenId": 208049
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "3ef59671-87bc-4cee-80eb-5bfdba215e2d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "03877bec-f97f-545f-b53a-ea8ec37142ae",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "w [.] ",
+        "prefix": "ph . mlk\nršp . ḥgb . ap\n",
+        "start": {
+          "line": "KTU 1.90 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "npš . ksp\nw . ḫrṣ . kmm\n"
+      },
+      "words": [
+        {
+          "signSpan": "w   ",
+          "surface": "w",
+          "tokenId": 208050
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "npš(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“A piece of offal”: DULAT."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "throat",
+          "id": "3281e940-ed9b-4f81-8988-964c79f5a69f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02562",
+              "sense": "ULR-02562-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "e3542a26-113b-5629-ba5f-5986bcb35fcf",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 3",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "npš . ",
+        "prefix": "lk\nršp . ḥgb . ap\nw [.] ",
+        "start": {
+          "line": "KTU 1.90 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "ksp\nw . ḫrṣ . kmm\nw . ḥẓ"
+      },
+      "words": [
+        {
+          "signSpan": "npš . ",
+          "surface": "npš",
+          "tokenId": 208051
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ksp/",
+          "comments": [],
+          "gloss": "silver",
+          "id": "48e1a86a-ea07-4f50-90ab-9719a81ada82",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01912"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "d11d4c22-723a-583d-98ef-e0adbafd9481",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 3",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "ksp",
+        "prefix": " . ḥgb . ap\nw [.] npš . ",
+        "start": {
+          "line": "KTU 1.90 3",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "\nw . ḫrṣ . kmm\nw . ḥẓ [."
+      },
+      "words": [
+        {
+          "signSpan": "ksp",
+          "surface": "ksp",
+          "tokenId": 208052
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "77ade4c6-bbe8-4cce-9d8c-f7e88a6e1e0b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "de1134f2-1a58-59aa-be25-3cf16b4a13a6",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 4",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "w . ",
+        "prefix": "gb . ap\nw [.] npš . ksp\n",
+        "start": {
+          "line": "KTU 1.90 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ḫrṣ . kmm\nw . ḥẓ [.] alp"
+      },
+      "words": [
+        {
+          "signSpan": "w . ",
+          "surface": "w",
+          "tokenId": 208053
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḫrṣ/",
+          "comments": [],
+          "gloss": "gold",
+          "id": "c8b27aa3-7534-4e1c-beb8-827496bc2f68",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04593",
+              "sense": "ULR-04593-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "f9a0bd3e-7f7c-56b0-9633-55846ef70caa",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 4",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "ḫrṣ . ",
+        "prefix": " ap\nw [.] npš . ksp\nw . ",
+        "start": {
+          "line": "KTU 1.90 4",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "kmm\nw . ḥẓ [.] alp\nw [.]"
+      },
+      "words": [
+        {
+          "signSpan": "ḫrṣ . ",
+          "surface": "ḫrṣ",
+          "tokenId": 208054
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "kmm",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The same, plus an arrow”: Pardee 2002, p. 74. “Likewise silver and gold”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "748"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 748"
+                },
+                {
+                  "kind": "text",
+                  "text": ". “Ditto”: DULAT."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "likewise, ditto",
+          "id": "320521ce-f758-4e37-907e-1d5b231c7ab4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01822"
+            }
+          ],
+          "parallels": [],
+          "pos": "adv.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "07199773-6fcb-52dd-933d-e9db4dfb8944",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 4",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "kmm",
+        "prefix": "[.] npš . ksp\nw . ḫrṣ . ",
+        "start": {
+          "line": "KTU 1.90 4",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "\nw . ḥẓ [.] alp\nw [.] š "
+      },
+      "words": [
+        {
+          "signSpan": "kmm",
+          "surface": "kmm",
+          "tokenId": 208055
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "afb15995-2a12-4750-af85-ef3825d2aef4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "0e0aea25-4b0e-5f3e-9652-cf48126a854f",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 5",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "w . ",
+        "prefix": "npš . ksp\nw . ḫrṣ . kmm\n",
+        "start": {
+          "line": "KTU 1.90 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ḥẓ [.] alp\nw [.] š l l[l"
+      },
+      "words": [
+        {
+          "signSpan": "w . ",
+          "surface": "w",
+          "tokenId": 208056
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḥẓ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“An arrow, a bull and a ram”: Pardee 2002, p. 74."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "arrow",
+          "id": "8b5f4ecb-901c-44d2-a688-ed00b151c1d0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04465"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "4c5e59c9-b737-58d3-9b89-52e007ffa431",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 5",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "ḥẓ [.] ",
+        "prefix": ". ksp\nw . ḫrṣ . kmm\nw . ",
+        "start": {
+          "line": "KTU 1.90 5",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "alp\nw [.] š l l[l .] alp"
+      },
+      "words": [
+        {
+          "signSpan": "ḥẓ   ",
+          "surface": "ḥẓ",
+          "tokenId": 208057
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "alp(I)/",
+          "comments": [],
+          "gloss": "ox, head of cattle",
+          "id": "eb813d93-153a-471a-bcc5-9ef228b0f424",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00743"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "8ee20f8f-7bc9-5052-80e8-fce20ff23e0c",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 5",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "alp",
+        "prefix": " . ḫrṣ . kmm\nw . ḥẓ [.] ",
+        "start": {
+          "line": "KTU 1.90 5",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "\nw [.] š l l[l .] alp\nw "
+      },
+      "words": [
+        {
+          "signSpan": "alp",
+          "surface": "alp",
+          "tokenId": 208058
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "05e457f0-a9ea-4bf2-9612-c1a457560c80",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "37d96fef-119d-5ec3-be7f-be6f8de10751",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 6",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "w [.] ",
+        "prefix": "rṣ . kmm\nw . ḥẓ [.] alp\n",
+        "start": {
+          "line": "KTU 1.90 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "š l l[l .] alp\nw [. ] [x"
+      },
+      "words": [
+        {
+          "signSpan": "w   ",
+          "surface": "w",
+          "tokenId": 208059
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "š/",
+          "comments": [],
+          "gloss": "ram",
+          "id": "d8fd895a-3095-48d9-b6cb-c6e0663817d6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03850"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "b5e64720-c1b3-5d7a-a4f9-880e25b9db70",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 6",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "š ",
+        "prefix": "mm\nw . ḥẓ [.] alp\nw [.] ",
+        "start": {
+          "line": "KTU 1.90 6",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "l l[l .] alp\nw [. ] [xxx"
+      },
+      "words": [
+        {
+          "signSpan": "š ",
+          "surface": "š",
+          "tokenId": 208060
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [],
+          "gloss": "to, for",
+          "id": "bd7fd68c-c508-413e-aff2-f612303cd64c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "8a484e6a-c5d2-5872-8e4c-e5995919cae8",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 6",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "l ",
+        "prefix": "\nw . ḥẓ [.] alp\nw [.] š ",
+        "start": {
+          "line": "KTU 1.90 6",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "l[l .] alp\nw [. ] [xxxx "
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 208061
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The reading is not certain. Here stood the name of a form of the god Rašap: Pardee 2002, p. 74, with note 99 on p. 109."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "f5765b3e-099a-465a-953a-7eca1c0b0446",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "d66398bd-d005-548c-82bf-4caa2e5732c8",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 6",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "l[l .] ",
+        "prefix": " . ḥẓ [.] alp\nw [.] š l ",
+        "start": {
+          "line": "KTU 1.90 6",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "alp\nw [. ] [xxxx . ] l i"
+      },
+      "words": [
+        {
+          "signSpan": "l[l ]  ",
+          "surface": "ll",
+          "tokenId": 208062
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The edition reads alp, “ox”. The signs are damaged, and Pardee 2002, p. 73 does not read a word here."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "cc1a8493-870e-45b6-aacb-00c5fb2b3214",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "67be1004-36d7-5742-b863-3f2d1c7d845a",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 6",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "alp",
+        "prefix": ".] alp\nw [.] š l l[l .] ",
+        "start": {
+          "line": "KTU 1.90 6",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "suffix": "\nw [. ] [xxxx . ] l inš "
+      },
+      "words": [
+        {
+          "signSpan": "alp",
+          "surface": "alp",
+          "tokenId": 208063
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "3b785c2e-b93c-4178-b15d-8bfbf8a48c75",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "ab2a70bf-1de4-5cf9-a14e-b3f83b10eb95",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 7",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "w [. ]",
+        "prefix": "lp\nw [.] š l l[l .] alp\n",
+        "start": {
+          "line": "KTU 1.90 7",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " [xxxx . ] l inš .\ni[lm]"
+      },
+      "words": [
+        {
+          "signSpan": "w [ ] ",
+          "surface": "w",
+          "tokenId": 208064
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [],
+          "gloss": "to, for",
+          "id": "fa6132e2-cb24-4581-a0cf-04965df35c46",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "37fc2379-c6bb-5f3d-9999-b53106d55dc4",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 7",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "l ",
+        "prefix": ".] alp\nw [. ] [xxxx . ] ",
+        "start": {
+          "line": "KTU 1.90 7",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "suffix": "inš .\ni[lm] [           "
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 208066
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "inš/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The divine people”, a group of gods, perhaps the dead ancestors: DULAT; Pardee 2002, p. 74."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "people",
+          "id": "44aa0f50-c528-4b53-811a-e1e6a6c4aa21",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01632"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "26418fd8-bc92-5e20-8b60-f0a873ff701a",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 7",
+          "occurrence": 1,
+          "offset": 24
+        },
+        "exact": "inš .",
+        "prefix": " alp\nw [. ] [xxxx . ] l ",
+        "start": {
+          "line": "KTU 1.90 7",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "suffix": "\ni[lm] [                "
+      },
+      "words": [
+        {
+          "signSpan": "inš .",
+          "surface": "inš",
+          "tokenId": 208067
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "il(I)/m",
+          "comments": [],
+          "gloss": "god",
+          "id": "50433534-70f5-4c9f-8c24-2f9a7e7d0676",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01551"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "5f659df1-f8d7-5960-866c-02c08a7b8bed",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 8",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "i[lm]",
+        "prefix": " [. ] [xxxx . ] l inš .\n",
+        "start": {
+          "line": "KTU 1.90 8",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " [                 ]\nw[ "
+      },
+      "words": [
+        {
+          "signSpan": "i[lm]",
+          "surface": "ilm",
+          "tokenId": 208068
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "7a6e3fe9-f7a7-4a6b-9f38-a77d3519c97a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "da6c7b71-e5f3-516f-9e89-32cbe62d4fea",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 9",
+          "occurrence": 1,
+          "offset": 23
+        },
+        "exact": "w[                    ]",
+        "prefix": "lm] [                 ]\n",
+        "start": {
+          "line": "KTU 1.90 9",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nk[                     "
+      },
+      "words": [
+        {
+          "signSpan": "w[                    ]                    ",
+          "surface": "w",
+          "tokenId": 208070
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The line is broken off here."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "0fcf9cb8-4787-4ab9-95ea-01cf664ad350",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "7a564f86-f16a-501e-8296-3947b8c21f7f",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 10",
+          "occurrence": 1,
+          "offset": 24
+        },
+        "exact": "k[                     ]",
+        "prefix": "w[                    ]\n",
+        "start": {
+          "line": "KTU 1.90 10",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nṯql .[                 "
+      },
+      "words": [
+        {
+          "signSpan": "k[                     ]                     ",
+          "surface": "k",
+          "tokenId": 208071
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯql/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“A shekel”: Pardee 2002, p. 74; DULAT."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "shekel",
+          "id": "78efcc1f-4b02-4f1f-992b-5a435881d128",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04894"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. state? nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "9e6c674a-b70a-505d-a535-775e1ea5db9e",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 11",
+          "occurrence": 1,
+          "offset": 24
+        },
+        "exact": "ṯql .[                 ]",
+        "prefix": "[                     ]\n",
+        "start": {
+          "line": "KTU 1.90 11",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nw[                    ]"
+      },
+      "words": [
+        {
+          "signSpan": "ṯql [                 ]                 ",
+          "surface": "ṯql",
+          "tokenId": 208072
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "da861e3b-58c5-4572-a0b8-e463de9b5054",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "1f8dabc4-624f-54e3-9e05-ba0e9f46a235",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 12",
+          "occurrence": 1,
+          "offset": 23
+        },
+        "exact": "w[                    ]",
+        "prefix": "ql .[                 ]\n",
+        "start": {
+          "line": "KTU 1.90 12",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nw[                    ]"
+      },
+      "words": [
+        {
+          "signSpan": "w[                    ]                    ",
+          "surface": "w",
+          "tokenId": 208073
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "41f53d27-9c2d-4890-936c-645121db76d0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "b888c73b-b129-5271-a00c-5de754105ac0",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 13",
+          "occurrence": 1,
+          "offset": 23
+        },
+        "exact": "w[                    ]",
+        "prefix": "w[                    ]\n",
+        "start": {
+          "line": "KTU 1.90 13",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nw[                    ]"
+      },
+      "words": [
+        {
+          "signSpan": "w[                    ]                    ",
+          "surface": "w",
+          "tokenId": 208074
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "10f07186-cce0-4ab4-abc0-56d3c9929161",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "43bfb91c-84a4-56ee-b558-b93c7e543ec2",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 14",
+          "occurrence": 1,
+          "offset": 24
+        },
+        "exact": "w[                    ] ",
+        "prefix": "w[                    ]\n",
+        "start": {
+          "line": "KTU 1.90 14",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\na[lp] [                "
+      },
+      "words": [
+        {
+          "signSpan": "w[                    ]                      ",
+          "surface": "w",
+          "tokenId": 208075
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "alp(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The line is broken off after this word."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "ox, head of cattle",
+          "id": "0fd8c2ff-0f8d-4f48-9035-498053e6db91",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00743"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "fa1becb3-6f0b-5c93-a327-e82432d60d99",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 15",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "a[lp]",
+        "prefix": "[                    ] \n",
+        "start": {
+          "line": "KTU 1.90 15",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " [                  ]\nx["
+      },
+      "words": [
+        {
+          "signSpan": "a[lp]",
+          "surface": "alp",
+          "tokenId": 208076
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "4c692252-e1a7-4dde-9469-9acc6f8fb2b4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "07f9cfc3-71cf-5c7a-8c4b-1fd364c64936",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 17",
+          "occurrence": 1,
+          "offset": 23
+        },
+        "exact": "w[                    ]",
+        "prefix": "[                     ]\n",
+        "start": {
+          "line": "KTU 1.90 17",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nxxxḫ šlm\n[xx]x š . l al"
+      },
+      "words": [
+        {
+          "signSpan": "w[                    ]                    ",
+          "surface": "w",
+          "tokenId": 208079
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The beginning of the line is broken off."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "c1455c25-0c52-4dcf-abdd-443a08136891",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "447bc634-3721-5146-9cc7-d01c252dc43b",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 18",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "xxxḫ ",
+        "prefix": "w[                    ]\n",
+        "start": {
+          "line": "KTU 1.90 18",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "šlm\n[xx]x š . l alit\nx[x"
+      },
+      "words": [
+        {
+          "signSpan": "xxxḫ ",
+          "surface": "xxxḫ",
+          "tokenId": 208080
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šlm(IV)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The god: Pardee 2002, p. 74; DULAT."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "Šalimu/Shalim",
+          "id": "d5f0ecbc-9219-4443-ab43-2057b3a88200",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03907"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "5b733d32-2afe-55df-a6ec-135fe10a4ef2",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 18",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "šlm",
+        "prefix": "                 ]\nxxxḫ ",
+        "start": {
+          "line": "KTU 1.90 18",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "\n[xx]x š . l alit\nx[xx] "
+      },
+      "words": [
+        {
+          "signSpan": "šlm",
+          "surface": "šlm",
+          "tokenId": 208081
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "š/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“A ram for ʾAlʾit”: DULAT; Pardee 2002, p. 74."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "ram",
+          "id": "cd28c4de-68fd-4d84-bec6-8c119fe64b9f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03850"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "92e7e5ed-e9c7-5eba-9957-ce8a40e61e68",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 19",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "š . ",
+        "prefix": "       ]\nxxxḫ šlm\n[xx]x ",
+        "start": {
+          "line": "KTU 1.90 19",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "l alit\nx[xx] . ršp . š ."
+      },
+      "words": [
+        {
+          "signSpan": "š . ",
+          "surface": "š",
+          "tokenId": 208083
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [],
+          "gloss": "to, for",
+          "id": "d872c666-d018-4e32-a6dc-692fa7e374a9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "32ddc6dd-f846-5ec3-a384-ddbdc1f2450f",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 19",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "l ",
+        "prefix": "   ]\nxxxḫ šlm\n[xx]x š . ",
+        "start": {
+          "line": "KTU 1.90 19",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "alit\nx[xx] . ršp . š .\nl"
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 208084
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ali(t/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The Most Powerful”, the feminine of the name Aliy: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "189"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 189"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "265"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 265"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "the Mightiest, a goddess",
+          "id": "3ff3d52d-4e66-4fe6-b928-6cbdbcd22f90",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00730"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "4b921037-3e1a-54d9-b075-ba8afd165665",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 19",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "alit",
+        "prefix": " ]\nxxxḫ šlm\n[xx]x š . l ",
+        "start": {
+          "line": "KTU 1.90 19",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "\nx[xx] . ršp . š .\nl . š"
+      },
+      "words": [
+        {
+          "signSpan": "alit",
+          "surface": "alit",
+          "tokenId": 208085
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ršp/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“A ram for Rašap”, with a lost l before the name: Pardee 2002, p. 74."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "Rašap/Resheph",
+          "id": "05b82ab8-1a50-42d0-b350-c1e0c92935e9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03029"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "f36e6c50-2801-5b89-8ae9-858bf97d558e",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 20",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "ršp . ",
+        "prefix": "xx]x š . l alit\nx[xx] . ",
+        "start": {
+          "line": "KTU 1.90 20",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "š .\nl . šlm . w mlk\nynṣl"
+      },
+      "words": [
+        {
+          "signSpan": "ršp . ",
+          "surface": "ršp",
+          "tokenId": 208087
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "š/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“A ram for Šalimu”: DULAT; Pardee 2002, p. 74."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "ram",
+          "id": "91613e8c-12af-40b7-84e9-33e564e80f79",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03850"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "93475867-8849-5e46-882f-059ba4886c69",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 20",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "š .",
+        "prefix": " . l alit\nx[xx] . ršp . ",
+        "start": {
+          "line": "KTU 1.90 20",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "\nl . šlm . w mlk\nynṣl . "
+      },
+      "words": [
+        {
+          "signSpan": "š .",
+          "surface": "š",
+          "tokenId": 208088
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [],
+          "gloss": "to, for",
+          "id": "22857fa3-181d-4f0a-98b6-c9233446e100",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "2ca5a9d5-e353-52b9-a3b9-cbdcdabf8905",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 21",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "l . ",
+        "prefix": " alit\nx[xx] . ršp . š .\n",
+        "start": {
+          "line": "KTU 1.90 21",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "šlm . w mlk\nynṣl . l ṯʿy"
+      },
+      "words": [
+        {
+          "signSpan": "l . ",
+          "surface": "l",
+          "tokenId": 208089
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šlm(IV)/",
+          "comments": [],
+          "gloss": "Šalimu/Shalim",
+          "id": "10278190-1961-43c2-a8b7-2f63c8e422ba",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03907"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "69a78660-6020-5a38-81da-8544e4d0b1c6",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 21",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "šlm . ",
+        "prefix": "t\nx[xx] . ršp . š .\nl . ",
+        "start": {
+          "line": "KTU 1.90 21",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "w mlk\nynṣl . l ṯʿy ."
+      },
+      "words": [
+        {
+          "signSpan": "šlm . ",
+          "surface": "šlm",
+          "tokenId": 208090
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "115b0559-091d-41b3-bb5d-0c5d973c5aad",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "502c5922-9a58-5ddc-8eb9-51620a7395ba",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 21",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "w ",
+        "prefix": "] . ršp . š .\nl . šlm . ",
+        "start": {
+          "line": "KTU 1.90 21",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "mlk\nynṣl . l ṯʿy ."
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 208091
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mlk(I)/",
+          "comments": [],
+          "gloss": "king",
+          "id": "4283b939-a4b5-4166-a94e-f034f8528dfb",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05771"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "1d537477-5cc2-5e59-bc7f-565f22efba9f",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 21",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "mlk",
+        "prefix": ". ršp . š .\nl . šlm . w ",
+        "start": {
+          "line": "KTU 1.90 21",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "\nynṣl . l ṯʿy ."
+      },
+      "words": [
+        {
+          "signSpan": "mlk",
+          "surface": "mlk",
+          "tokenId": 208092
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!(]n]nṣl[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The king will move away to perform the sacrifice”: Pardee 2002, p. 74, with note 100 on p. 109. “The king withdraws”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "537"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 537"
+                },
+                {
+                  "kind": "text",
+                  "text": ". “The king ceases”: DULAT."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "to withdraw, cease",
+          "id": "7c80fc31-207d-4d1e-9062-59b294acaa67",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00233"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb N prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y!nṣl[:d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The king will get gifts”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "145"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 145"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "196"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 196"
+                },
+                {
+                  "kind": "text",
+                  "text": ". “He should give”: Freilich, cited in DULAT."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "to get, receive",
+          "id": "32df4185-3d50-4d48-bed0-436cb7c89bbc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00233"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb D prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "c3b8f646-8fb8-51e4-b3e3-cec87eb29eec",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 22",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ynṣl . ",
+        "prefix": "p . š .\nl . šlm . w mlk\n",
+        "start": {
+          "line": "KTU 1.90 22",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "l ṯʿy ."
+      },
+      "words": [
+        {
+          "signSpan": "ynṣl . ",
+          "surface": "ynṣl",
+          "tokenId": 208093
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“To perform”: Pardee 2002, p. 74. “From” or “for” the sacrifice: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "537"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 537"
+                },
+                {
+                  "kind": "text",
+                  "text": ". “As”: DULAT. “From”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "196"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 196"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "to, for",
+          "id": "e1c4844d-5f93-401d-b512-2ac05bf86d0a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T02:52:40+00:00"
+      },
+      "id": "dd173901-311d-5cfe-aa30-b74f467e6100",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 22",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "l ",
+        "prefix": "\nl . šlm . w mlk\nynṣl . ",
+        "start": {
+          "line": "KTU 1.90 22",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "ṯʿy ."
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 208094
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!!ṯˤy[/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“To perform the ṯʿ-sacrifice”: Pardee 2002, p. 74. A noun for this sacrifice: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "537"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 537"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "to offer, sacrifice",
+          "id": "09d0030e-2474-412a-9f01-c945e3f1ddb9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00592",
+              "sense": "ULR-00592-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G inf. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ṯˤy(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“As an officiant”: DULAT. A name, “gifts from Ṯʿy”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "196"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 196"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T02:52:40+00:00"
+            }
+          ],
+          "gloss": "officiant, sacrificing priest",
+          "id": "5217425c-ddc1-4104-8f81-013a57eca0fd",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04959"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "5d2116d4-9050-5977-b873-bab2c4418020",
+      "target": {
+        "end": {
+          "line": "KTU 1.90 22",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "ṯʿy .",
+        "prefix": " . šlm . w mlk\nynṣl . l ",
+        "start": {
+          "line": "KTU 1.90 22",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ṯʿy .",
+          "surface": "ṯˤy",
+          "tokenId": 208095
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "126ce33c46aa4351a38a5f8ea6976cd9e334355e0645a69da6827f9fab7001cc",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 1.90"
+}

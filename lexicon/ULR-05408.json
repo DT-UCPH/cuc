@@ -1,7 +1,7 @@
 {
   "id": "ULR-05408",
   "language": "ugaritic",
-  "lemma": "ʔgr",
+  "lemma": "/ʔ-g-r/",
   "pos": "verb",
   "senses": [
     {
@@ -42,6 +42,15 @@
       "key": "agr",
       "note": "the article is about the verb, as a participle",
       "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "3:11",
+      "label": "agr*",
+      "note": "LUPT has this article under the same word",
+      "page": "3",
+      "source": "kwu"
     }
   ]
 }

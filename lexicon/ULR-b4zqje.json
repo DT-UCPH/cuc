@@ -41,21 +41,21 @@
     },
     {
       "by": "link-books",
-      "decided": "review",
-      "evidence": "2 KTU lines in common with DULAT; kwu 99:2 fits better",
-      "key": "99:4",
-      "label": "qdš₃",
-      "page": "99",
-      "source": "kwu"
-    },
-    {
-      "by": "link-books",
       "decided": "auto",
       "evidence": "cites DUL 697, the page of the DULAT article; 2 KTU lines in common with DULAT; same gloss",
       "key": "266:1",
       "label": "qdš",
       "page": "266",
       "source": "halayqa"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "99:4",
+      "label": "qdš₃",
+      "note": "The member of the temple staff, as in LUPT",
+      "page": "99",
+      "source": "kwu"
     }
   ]
 }

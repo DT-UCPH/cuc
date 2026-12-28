@@ -158,11 +158,11 @@
           "$ref": "#/$defs/category"
         },
         "uncertain": {
-          "description": "Fields of this lexeme that are a guess. The field still holds the best answer.",
+          "description": "Fields of this lexeme that are a guess. The field still holds the best answer. A verb whose root is unknown has its attested form as an uncertain lemma.",
           "type": "array",
           "minItems": 1,
           "uniqueItems": true,
-          "items": {"enum": ["pos"]}
+          "items": {"enum": ["lemma", "pos"]}
         },
         "senses": {"type": "array", "items": {"$ref": "#/$defs/sense"}},
         "variants": {

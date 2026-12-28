@@ -1,7 +1,7 @@
 {
   "id": "ULR-01886",
   "language": "ugaritic",
-  "lemma": "krs/śu",
+  "lemma": "krs/śủ",
   "pos": "noun",
   "senses": [
     {
@@ -55,9 +55,21 @@
       "label": "krsu",
       "page": "530",
       "source": "richter"
+    },
+    {
+      "confidence": 3.0,
+      "decided": "auto",
+      "evidence": "scored 3.00 vs 1.00",
+      "key": "krsu",
+      "source": "lupt"
+    },
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "key": "59:17",
+      "label": "krs/s̀u",
+      "page": "59",
+      "source": "kwu"
     }
-  ],
-  "variants": [
-    "ULR-05088"
   ]
 }

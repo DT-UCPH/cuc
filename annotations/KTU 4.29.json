@@ -1,0 +1,495 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "khn(I)/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A list of trades and what they receive or deliver: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 257. “Priests: nine men and a donkey”: DULAT."
+                }
+              ],
+              "created": "2026-12-24T16:13:45+00:00"
+            }
+          ],
+          "gloss": "priest",
+          "id": "0dc2bfe8-800d-4d88-9dc8-d1bef9748c0d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01782"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:13:45+00:00"
+      },
+      "id": "9b6502c3-cae0-5b1a-9a5c-1a485d0f113d",
+      "target": {
+        "end": {
+          "line": "KTU 4.29 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "khnm . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.29 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "tšʿ\nbnšm . w . ḥmr\nqdšm "
+      },
+      "words": [
+        {
+          "signSpan": "khnm . ",
+          "surface": "khnm",
+          "tokenId": 220864
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "tšˤ/",
+          "comments": [],
+          "gloss": "nine",
+          "id": "331b9eec-8841-4494-8758-09a5f9f46132",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03364"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:13:45+00:00"
+      },
+      "id": "1fb5a940-f2ac-522a-9bdc-c2a89ea8a23a",
+      "target": {
+        "end": {
+          "line": "KTU 4.29 1",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "tšʿ",
+        "prefix": "khnm . ",
+        "start": {
+          "line": "KTU 4.29 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\nbnšm . w . ḥmr\nqdšm . t"
+      },
+      "words": [
+        {
+          "signSpan": "tšʿ",
+          "surface": "tšˤ",
+          "tokenId": 220865
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bnš/m",
+          "comments": [],
+          "gloss": "man, employee",
+          "id": "ead6dc1f-92c8-47af-8d83-d4cda340ca79",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01097"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:13:45+00:00"
+      },
+      "id": "5c5dcd33-6990-5f06-9324-fbe838388c1d",
+      "target": {
+        "end": {
+          "line": "KTU 4.29 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "bnšm . ",
+        "prefix": "khnm . tšʿ\n",
+        "start": {
+          "line": "KTU 4.29 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "w . ḥmr\nqdšm . tšʿ\nbnšm "
+      },
+      "words": [
+        {
+          "signSpan": "bnšm . ",
+          "surface": "bnšm",
+          "tokenId": 220866
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "a3a0c4a3-dc65-4a64-8cac-38080b645dfb",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:13:45+00:00"
+      },
+      "id": "7f888e10-a6a9-56e6-95c6-335317735fea",
+      "target": {
+        "end": {
+          "line": "KTU 4.29 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "w . ",
+        "prefix": "khnm . tšʿ\nbnšm . ",
+        "start": {
+          "line": "KTU 4.29 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "ḥmr\nqdšm . tšʿ\nbnšm . w "
+      },
+      "words": [
+        {
+          "signSpan": "w . ",
+          "surface": "w",
+          "tokenId": 220867
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḥmr(I)/",
+          "comments": [],
+          "gloss": "donkey",
+          "id": "edd4ad59-e11f-4d60-bfad-f9251e6a10d6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04378",
+              "sense": "ULR-04378-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "7affe416-c307-5034-8290-bad57785d396",
+      "target": {
+        "end": {
+          "line": "KTU 4.29 2",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "ḥmr",
+        "prefix": "khnm . tšʿ\nbnšm . w . ",
+        "start": {
+          "line": "KTU 4.29 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "\nqdšm . tšʿ\nbnšm . w . ḥ"
+      },
+      "words": [
+        {
+          "signSpan": "ḥmr",
+          "surface": "ḥmr",
+          "tokenId": 220868
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "qdš(I)/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A class of temple staff beside the priests: DULAT."
+                }
+              ],
+              "created": "2026-12-24T16:13:45+00:00"
+            }
+          ],
+          "gloss": "cult functionary, “holy one”",
+          "id": "5082efcf-09a2-46b3-97e5-00f0a28ae9f2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02857"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:13:45+00:00"
+      },
+      "id": "fade1226-1521-5e3f-b782-2f339b2d6636",
+      "target": {
+        "end": {
+          "line": "KTU 4.29 3",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "qdšm . ",
+        "prefix": "nm . tšʿ\nbnšm . w . ḥmr\n",
+        "start": {
+          "line": "KTU 4.29 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "tšʿ\nbnšm . w . ḥmr"
+      },
+      "words": [
+        {
+          "signSpan": "qdšm . ",
+          "surface": "qdšm",
+          "tokenId": 220869
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "tšˤ/",
+          "comments": [],
+          "gloss": "nine",
+          "id": "f8d4064a-f631-455b-9ef4-74308b98b60c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03364"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:13:45+00:00"
+      },
+      "id": "d861b090-fe55-5c37-b7f8-5d6d7c8e1b74",
+      "target": {
+        "end": {
+          "line": "KTU 4.29 3",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "tšʿ",
+        "prefix": "ʿ\nbnšm . w . ḥmr\nqdšm . ",
+        "start": {
+          "line": "KTU 4.29 3",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\nbnšm . w . ḥmr"
+      },
+      "words": [
+        {
+          "signSpan": "tšʿ",
+          "surface": "tšˤ",
+          "tokenId": 220870
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bnš/m",
+          "comments": [],
+          "gloss": "man, employee",
+          "id": "8b7a2de3-ca53-4d4b-9867-fa4daf342134",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01097"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:13:45+00:00"
+      },
+      "id": "5b0b4f18-f454-5b87-8ee9-885f90e749f0",
+      "target": {
+        "end": {
+          "line": "KTU 4.29 4",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "bnšm . ",
+        "prefix": "šm . w . ḥmr\nqdšm . tšʿ\n",
+        "start": {
+          "line": "KTU 4.29 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "w . ḥmr"
+      },
+      "words": [
+        {
+          "signSpan": "bnšm . ",
+          "surface": "bnšm",
+          "tokenId": 220871
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "d3a46db8-51f2-44b7-b07a-50dadf39270e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:13:45+00:00"
+      },
+      "id": "9db98bb3-1435-5d20-9efc-5a408b6a8c0c",
+      "target": {
+        "end": {
+          "line": "KTU 4.29 4",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "w . ",
+        "prefix": ". ḥmr\nqdšm . tšʿ\nbnšm . ",
+        "start": {
+          "line": "KTU 4.29 4",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "ḥmr"
+      },
+      "words": [
+        {
+          "signSpan": "w . ",
+          "surface": "w",
+          "tokenId": 220872
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḥmr(I)/",
+          "comments": [],
+          "gloss": "donkey",
+          "id": "210577be-97a1-4fc1-a1c0-4b95aa0b837a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04378",
+              "sense": "ULR-04378-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "0952c2b2-99da-52b3-98bd-e2cbaad22683",
+      "target": {
+        "end": {
+          "line": "KTU 4.29 4",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "ḥmr",
+        "prefix": "r\nqdšm . tšʿ\nbnšm . w . ",
+        "start": {
+          "line": "KTU 4.29 4",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ḥmr",
+          "surface": "ḥmr",
+          "tokenId": 220873
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "bc13dc6bb1de2a2e172f5ed4b5bd3e53e429c730660cc4bcc3df6005f7993025",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.29"
+}

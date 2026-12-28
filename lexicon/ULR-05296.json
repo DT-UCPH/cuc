@@ -1,40 +1,5 @@
 {
   "id": "ULR-05296",
-  "language": "ugaritic",
-  "lemma": "tmm",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "LUPT",
-      "gloss": {
-        "de": "vollkommen machen",
-        "en": "to make perfect",
-        "he": "להשלים",
-        "ru": "совершенствовать",
-        "uk": "довершувати"
-      },
-      "id": "ULR-05296-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "tmm",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "auto",
-      "evidence": "same gloss",
-      "key": "127:16",
-      "label": "√tmm",
-      "page": "127",
-      "source": "kwu"
-    }
-  ]
+  "mergedInto": "ULR-00014",
+  "note": "The same verb, under the root the other dictionaries give"
 }

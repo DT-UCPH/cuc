@@ -1,0 +1,43 @@
+{
+  "homonym": "II",
+  "id": "ULR-zqk5ty",
+  "language": "ugaritic",
+  "lemma": "gmr",
+  "pos": "noun",
+  "senses": [
+    {
+      "by": "claude-review",
+      "decided": "auto",
+      "gloss": {
+        "de": "eine Tierart (unbestimmt)",
+        "en": "an animal (species unknown)",
+        "he": "בעל חיים (המין אינו ידוע)",
+        "ru": "животное (вид неизвестен)",
+        "uk": "тварина (вид невідомий)"
+      },
+      "id": "ULR-zqk5ty-1",
+      "pos": "noun",
+      "uncertain": [
+        "gloss"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "35:7",
+      "label": "gmr₂*",
+      "note": "KWU and LUPT take gmrm in 1.6 VI 16 as the name of an animal",
+      "page": "35",
+      "source": "kwu"
+    },
+    {
+      "by": "claude-review",
+      "decided": "reviewed",
+      "key": "gmr-II",
+      "note": "KWU and LUPT take gmrm in 1.6 VI 16 as the name of an animal",
+      "source": "lupt"
+    }
+  ]
+}

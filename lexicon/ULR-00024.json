@@ -1,36 +1,5 @@
 {
   "id": "ULR-00024",
-  "language": "ugaritic",
-  "lemma": "*pršủ",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "DULAT refers to /p-r-š/: ULR-00252; gloss: DULAT",
-      "gloss": {
-        "de": "ausbreiten",
-        "en": "to spread out",
-        "he": "לפרוש",
-        "ru": "расстилать",
-        "uk": "розстеляти"
-      },
-      "id": "ULR-00024-1",
-      "pos": "verb"
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "anchor source",
-      "key": "3389",
-      "label": "*pršủ",
-      "page": "673",
-      "source": "dulat"
-    }
-  ],
-  "variants": [
-    "ULR-00252"
-  ]
+  "mergedInto": "ULR-00252",
+  "note": "DULAT only refers from this form to the root"
 }

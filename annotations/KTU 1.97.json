@@ -1,0 +1,3630 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A small piece of a fourth copy of the text of KTU 1.85. The lost words are restored from there: Pardee 1985, p. 36."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "and",
+          "id": "d337b5ec-fbb6-4332-a0db-243224ee93ad",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "2d220b92-27ed-55cb-9538-e47408d26142",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "[w . ]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 1.97 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " [yṣq . ] b [.] a[ph]\nk "
+      },
+      "words": [
+        {
+          "signSpan": "[w  ] ",
+          "surface": "w",
+          "tokenId": 208530
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!(yṣq[:pass",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“It should be poured into its nose”: DULAT; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "512"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 512"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "127"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 127"
+                },
+                {
+                  "kind": "text",
+                  "text": "; Cohen 1997 (COS 1), p. 362."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "to be poured",
+          "id": "a5798f11-1ba7-4cd5-b487-50a2a1fd2373",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00354",
+              "sense": "ULR-00354-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Gpass prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y!(yṣq[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Active, “one should pour it through its nostrils”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "224"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 224"
+                },
+                {
+                  "kind": "text",
+                  "text": " (note on p. 225); Pardee 1985, p. 51."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "to pour",
+          "id": "079d9ca3-b64c-4636-b307-85e8f20a1dd8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00354",
+              "sense": "ULR-00354-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y!(yṣq[:w",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Active plural, “they should pour”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "127"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 127"
+                },
+                {
+                  "kind": "text",
+                  "text": ", as another possibility."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "to pour",
+          "id": "c15a21b1-6196-4509-9866-be6e55f14e6a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00354",
+              "sense": "ULR-00354-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. pl.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "77f0bdee-5a72-56a6-984d-2250583ce71e",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 1",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "[yṣq . ]",
+        "prefix": "[w . ] ",
+        "start": {
+          "line": "KTU 1.97 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": " b [.] a[ph]\nk yiḫd . ak"
+      },
+      "words": [
+        {
+          "signSpan": "[yṣq  ] ",
+          "surface": "yṣq",
+          "tokenId": 208531
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comments": [],
+          "gloss": "in",
+          "id": "1e14f23e-c37c-4acc-8587-63c3e676492d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "aa5891c6-ae12-5f1a-9294-dd4ea3044d9b",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 1",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "exact": "b [.] ",
+        "prefix": "[w . ] [yṣq . ] ",
+        "start": {
+          "line": "KTU 1.97 1",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "suffix": "a[ph]\nk yiḫd . akl . śś["
+      },
+      "words": [
+        {
+          "signSpan": "b   ",
+          "surface": "b",
+          "tokenId": 208532
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ap(II)/+h",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The medicine is poured through the nostrils of the horse: Pardee 1985, pp. 50–51."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "nose",
+          "id": "7928ff29-f116-4587-aa8f-9c1b8ae5394a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00828",
+              "sense": "ULR-00828-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen. + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "72c3c53a-fdfe-5856-8ac5-4980346fbb25",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 1",
+          "occurrence": 1,
+          "offset": 27
+        },
+        "exact": "a[ph]",
+        "prefix": "[w . ] [yṣq . ] b [.] ",
+        "start": {
+          "line": "KTU 1.97 1",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "suffix": "\nk yiḫd . akl . śś[w . ]"
+      },
+      "words": [
+        {
+          "signSpan": "a[ph]",
+          "surface": "aph",
+          "tokenId": 208533
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "k(III)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Opens each section, “if the horse …”: DULAT; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "802"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 802"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "when, if",
+          "id": "451094ea-5fde-4560-af00-2b8ff3f7f892",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01734"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "2f76c200-b92c-5f2b-9672-607671bcbc6f",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 2",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "k ",
+        "prefix": " ] [yṣq . ] b [.] a[ph]\n",
+        "start": {
+          "line": "KTU 1.97 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "yiḫd . akl . śś[w . ] [x"
+      },
+      "words": [
+        {
+          "signSpan": "k ",
+          "surface": "k",
+          "tokenId": 208534
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!(ʔ&iḫd[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“If the horse seizes the food”, that is, eats too greedily: Pardee 1985, pp. 57–58; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "224"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 224"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "802"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 802"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "to seize, grasp",
+          "id": "0de6a77c-990b-4c91-b298-dc092210b445",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00447",
+              "sense": "ULR-00447-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y!(ʔ&iḫd[:pass",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“If the horse is seized” by an illness: Cohen 1997 (COS 1), p. 362; “bloated with barley”: DULAT."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "to be seized",
+          "id": "58818d0f-05bd-441d-b1ae-b3dae9f14935",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00447",
+              "sense": "ULR-00447-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Gpass prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "b289edea-2eda-5f44-900f-7489a8a7d9b6",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 2",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "yiḫd . ",
+        "prefix": " [yṣq . ] b [.] a[ph]\nk ",
+        "start": {
+          "line": "KTU 1.97 2",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "akl . śś[w . ] [xxxxx]\nw"
+      },
+      "words": [
+        {
+          "signSpan": "yiḫd . ",
+          "surface": "yiḫd",
+          "tokenId": 208535
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "akl(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The object: Pardee 1985, p. 58, “food” in general and not “grain”; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "802"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 802"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "189"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 189"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "food, fodder",
+          "id": "41988134-2652-4e3a-aeb5-b7fe38932c60",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00713"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. acc.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "akl/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The subject, “if the akl-disease seizes a horse”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "437"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 437"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The same grammar has “the horse seizes the food” in other places."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "a disease",
+          "id": "9c51b982-7f1a-4a08-bfdf-a5cd9da0eded",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "akl/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“If a horse is seized with pain”: Cohen 1997 (COS 1), p. 362."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "pain",
+          "id": "d1ea0650-209a-4593-ad20-c467190b0f29",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "ea574480-7ae7-562a-8e52-b2f980f27f33",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 2",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "akl . ",
+        "prefix": " ] b [.] a[ph]\nk yiḫd . ",
+        "start": {
+          "line": "KTU 1.97 2",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "śś[w . ] [xxxxx]\nw . št "
+      },
+      "words": [
+        {
+          "signSpan": "akl . ",
+          "surface": "akl",
+          "tokenId": 208536
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "śśw/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The subject, if akl is “food”."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "horse",
+          "id": "828ea855-6ad2-4ffa-91da-951fd27a3289",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03070"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "śśw/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The object, if akl is a disease: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "437"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 437"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "horse",
+          "id": "eaa2592d-53b1-4870-a8ff-bc50c128068d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03070"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. acc.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "790498f1-5e0b-55c3-98d1-44ca33202a79",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 2",
+          "occurrence": 1,
+          "offset": 23
+        },
+        "exact": "śś[w . ]",
+        "prefix": ".] a[ph]\nk yiḫd . akl . ",
+        "start": {
+          "line": "KTU 1.97 2",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "suffix": " [xxxxx]\nw . št . mkšr ."
+      },
+      "words": [
+        {
+          "signSpan": "śś[w  ] ",
+          "surface": "śśw",
+          "tokenId": 208537
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "9be23886-56d4-4b0d-a7a6-a857ef0feaf6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "4dbab520-2e3c-5715-932c-b2f8283a8358",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 3",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "w . ",
+        "prefix": " akl . śś[w . ] [xxxxx]\n",
+        "start": {
+          "line": "KTU 1.97 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "št . mkšr . g[rn . ] [xx"
+      },
+      "words": [
+        {
+          "signSpan": "w . ",
+          "surface": "w",
+          "tokenId": 208539
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "št(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A measure, compared with Akkadian sūtu: DULAT; Pardee 1985, pp. 46–47, with older views, among them “dose” and a form of the verb “to put”. The verb of the instructions is taken here as a passive, so that the ingredients are in the nominative; if it is active, they are in the accusative."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "a measure of capacity",
+          "id": "ec96e6ad-ca5a-453d-a440-3e9d34cad4fb",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04006"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "32673fb7-4bb2-5625-8d9c-bbe7e2d71b83",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 3",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "št . ",
+        "prefix": " . śś[w . ] [xxxxx]\nw . ",
+        "start": {
+          "line": "KTU 1.97 3",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "mkšr . g[rn . ] [xxx]\nar"
+      },
+      "words": [
+        {
+          "signSpan": "št . ",
+          "surface": "št",
+          "tokenId": 208540
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mkšr/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "224"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 224"
+                },
+                {
+                  "kind": "text",
+                  "text": "; Pardee 1985, pp. 58–59. Left untranslated by Cohen in COS 1, p. 362."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "groats, chopped grain",
+          "id": "2915d328-222c-4849-97ab-73dadf705e99",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02151"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "73433cbe-8b86-52ce-8c15-2a711f61e7f0",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 3",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "mkšr . ",
+        "prefix": "[w . ] [xxxxx]\nw . št . ",
+        "start": {
+          "line": "KTU 1.97 3",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "g[rn . ] [xxx]\narġn . ḥm"
+      },
+      "words": [
+        {
+          "signSpan": "mkšr . ",
+          "surface": "mkšr",
+          "tokenId": 208541
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "grn(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, with a question mark; Cohen 1997 (COS 1), p. 362."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "of average quality",
+          "id": "954c51b3-0b06-468d-8e99-f6581025c0fd",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01411"
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "grn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Chopped grain from the threshing floor”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "224"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 224"
+                },
+                {
+                  "kind": "text",
+                  "text": "; Pardee 1985, pp. 58–59."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "threshing floor",
+          "id": "b103c83e-beea-4443-8d4d-79110c1cf1b8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01410"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "1d8aa737-d499-5f8c-bf38-922cc5ab55b7",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 3",
+          "occurrence": 1,
+          "offset": 24
+        },
+        "exact": "g[rn . ]",
+        "prefix": "[xxxxx]\nw . št . mkšr . ",
+        "start": {
+          "line": "KTU 1.97 3",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "suffix": " [xxx]\narġn . ḥmr . td[k"
+      },
+      "words": [
+        {
+          "signSpan": "g[rn  ] ",
+          "surface": "grn",
+          "tokenId": 208542
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "arġn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT; Cohen 1997 (COS 1), p. 362, compared with an Akkadian plant name; “fennel”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "224"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 224"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "a medicinal plant",
+          "id": "09d35e3a-d1ff-4cf4-9d43-c9d44b72caf8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00603"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "arġn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Red dates”: Pardee 1985, pp. 61–62, as a hypothesis."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "date (fruit)",
+          "id": "af819b6e-65cd-4ab6-8177-c3c9f592458c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00603"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "4cc10098-483b-5045-b432-78e349cfa1b6",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 4",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "arġn . ",
+        "prefix": ". mkšr . g[rn . ] [xxx]\n",
+        "start": {
+          "line": "KTU 1.97 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ḥmr . td[k . ] [xxxx]\nw "
+      },
+      "words": [
+        {
+          "signSpan": "arġn . ",
+          "surface": "arġn",
+          "tokenId": 208544
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḥmr(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT; Pardee 1985, pp. 61–62, as a hypothesis. A kind or quality of the plant: Cohen 1997 (COS 1), p. 362; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "224"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 224"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "red, reddish",
+          "id": "ba164611-e83a-4ff9-8c18-b32ad135fa41",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04379"
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ḥmr(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“irġn of the donkey”: Virolleaud, cited in Pardee 1985, pp. 60–61."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "donkey",
+          "id": "049ec735-a56a-4dba-bf50-cb21d9aca2cf",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04378",
+              "sense": "ULR-04378-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "3ab1a679-1608-5343-9fd2-c3e324b01508",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 4",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "ḥmr . ",
+        "prefix": ". g[rn . ] [xxx]\narġn . ",
+        "start": {
+          "line": "KTU 1.97 4",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "td[k . ] [xxxx]\nw . yṣq "
+      },
+      "words": [
+        {
+          "signSpan": "ḥmr . ",
+          "surface": "ḥmr",
+          "tokenId": 208545
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!t!dk[n:pass",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end is lost. The plural is restored from KTU 1.72:39; Pardee 1985, p. 36 leaves the singular open. “They should be pounded together”, in the plural after several ingredients: DULAT; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "511"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 511"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "to be pounded, ground",
+          "id": "d740fabb-da42-4403-812d-9732831c2845",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01201"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Gpass prefc. long 3 m. pl.",
+          "reading": "tdkn",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!t!dk[n",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Active, “they should pound”: a possibility if ydk is active; see Pardee 1985, p. 48."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "to pound, grind",
+          "id": "f7aaf0a5-5dbc-4c04-b05e-15b449a20bf5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01201"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. pl.",
+          "reading": "tdkn",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "26b22644-7cea-5295-80b4-0159e0995e6b",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 4",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "exact": "td[k . ]",
+        "prefix": " . ] [xxx]\narġn . ḥmr . ",
+        "start": {
+          "line": "KTU 1.97 4",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": " [xxxx]\nw . yṣq . b . ap"
+      },
+      "words": [
+        {
+          "signSpan": "td[k  ] ",
+          "surface": "tdk",
+          "tokenId": 208546
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "c2f2ae68-b490-4e71-a904-8c73cff8c068",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "18b51d56-fa85-51a4-9ec3-eecd80b7fdca",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 5",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "w . ",
+        "prefix": ". ḥmr . td[k . ] [xxxx]\n",
+        "start": {
+          "line": "KTU 1.97 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "yṣq . b . aph\nk . yraš ."
+      },
+      "words": [
+        {
+          "signSpan": "w . ",
+          "surface": "w",
+          "tokenId": 208548
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!(yṣq[:pass",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "See line 1."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "to be poured",
+          "id": "6ad10e6c-bda5-4f29-b583-1c5ad24ef0ed",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00354",
+              "sense": "ULR-00354-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Gpass prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y!(yṣq[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "See line 1."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "to pour",
+          "id": "d3fb84b3-dc49-4249-b411-2b262f9baf14",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00354",
+              "sense": "ULR-00354-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y!(yṣq[:w",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "See line 1."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "to pour",
+          "id": "cb3e466b-58f4-4e6b-b9d0-1b4970cf1055",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00354",
+              "sense": "ULR-00354-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. pl.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "8868fc8c-f735-500c-b797-ff5d13fc10a9",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 5",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "yṣq . ",
+        "prefix": "r . td[k . ] [xxxx]\nw . ",
+        "start": {
+          "line": "KTU 1.97 5",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "b . aph\nk . yraš . śśw[ "
+      },
+      "words": [
+        {
+          "signSpan": "yṣq . ",
+          "surface": "yṣq",
+          "tokenId": 208549
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comments": [],
+          "gloss": "in",
+          "id": "6f58a136-a557-4297-b938-81306dd06992",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "694b9c7c-f304-535d-b9b8-e8c55514171a",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 5",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "b . ",
+        "prefix": "[k . ] [xxxx]\nw . yṣq . ",
+        "start": {
+          "line": "KTU 1.97 5",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "aph\nk . yraš . śśw[ . ] "
+      },
+      "words": [
+        {
+          "signSpan": "b . ",
+          "surface": "b",
+          "tokenId": 208550
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ap(II)/+h",
+          "comments": [],
+          "gloss": "nose",
+          "id": "6f8125c0-c9b0-4637-a212-8e1f71f77f85",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00828",
+              "sense": "ULR-00828-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen. + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "65ef2766-8db2-5a68-810d-fe1a527fb37c",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 5",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "aph",
+        "prefix": " ] [xxxx]\nw . yṣq . b . ",
+        "start": {
+          "line": "KTU 1.97 5",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "\nk . yraš . śśw[ . ] [xx"
+      },
+      "words": [
+        {
+          "signSpan": "aph",
+          "surface": "aph",
+          "tokenId": 208551
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "k(III)",
+          "comments": [],
+          "gloss": "when, if",
+          "id": "9e76f982-0f46-424d-960d-75aeea0fc7e7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01734"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "388eec95-76b4-578c-a6d6-3b5c66faec0a",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 6",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "k . ",
+        "prefix": "xxxx]\nw . yṣq . b . aph\n",
+        "start": {
+          "line": "KTU 1.97 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "yraš . śśw[ . ] [xxxxxxx"
+      },
+      "words": [
+        {
+          "signSpan": "k . ",
+          "surface": "k",
+          "tokenId": 208552
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!r(ʔ&aš[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "to toss the head",
+          "id": "0fbdbed8-9a12-4631-b2ad-8f9eb194d0e6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00301"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y!r(ʔ&aš[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 1985, pp. 62–63; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "224"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 224"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "117"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 117"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "to have a headache",
+          "id": "00fcda9d-1ac8-4efc-a655-3bd9a589d918",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00301"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y!r(ʔ&aš[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "448"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 448"
+                },
+                {
+                  "kind": "text",
+                  "text": ", with a question mark; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "616"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 616"
+                },
+                {
+                  "kind": "text",
+                  "text": " leaves the meaning open."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "to be mangy",
+          "id": "7aef6b92-7e37-4f0a-b15f-e2a55caa4d32",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00301"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "fd3e2b6b-bd08-579d-993e-60ddbb20d739",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 6",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "yraš . ",
+        "prefix": "]\nw . yṣq . b . aph\nk . ",
+        "start": {
+          "line": "KTU 1.97 6",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "śśw[ . ] [xxxxxxx]\nydk ."
+      },
+      "words": [
+        {
+          "signSpan": "yraš . ",
+          "surface": "yraš",
+          "tokenId": 208553
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "śśw/",
+          "comments": [],
+          "gloss": "horse",
+          "id": "5b6bb2aa-2e0a-4817-861b-4b2c6ddf7877",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03070"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "3edfb763-eada-580b-b261-4ae2c5bd5445",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 6",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "śśw[ . ]",
+        "prefix": "ṣq . b . aph\nk . yraš . ",
+        "start": {
+          "line": "KTU 1.97 6",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": " [xxxxxxx]\nydk . yṣq . b"
+      },
+      "words": [
+        {
+          "signSpan": "śśw[  ] ",
+          "surface": "śśw",
+          "tokenId": 208554
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!dk[:pass",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“It should be pulverised”: DULAT; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "511"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 511"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "158"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 158"
+                },
+                {
+                  "kind": "text",
+                  "text": ". The verb stays in the singular after several ingredients: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "437"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 437"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "to be pounded, ground",
+          "id": "150cf58c-8778-42fc-ba5c-29aa8a90ba60",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01201"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Gpass prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y!dk[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Active, “one should bray”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "224"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 224"
+                },
+                {
+                  "kind": "text",
+                  "text": "; Fronzaroli, cited in Pardee 1985, p. 48."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "to pound, grind",
+          "id": "71c6ad1a-d5f3-4538-bfda-564384098925",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01201"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y!dk[:w",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Active plural, “they should pound”: Pardee 1985, p. 48, as a possibility."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "to pound, grind",
+          "id": "3302bd7f-4971-470c-9e5c-ea051d735db7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01201"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. pl.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "573ad42d-4e26-5afd-9a9e-34fc9fc8ac7b",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 7",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ydk . ",
+        "prefix": "aš . śśw[ . ] [xxxxxxx]\n",
+        "start": {
+          "line": "KTU 1.97 7",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "yṣq . b a[ph]\n[xxx]kṣ . "
+      },
+      "words": [
+        {
+          "signSpan": "ydk . ",
+          "surface": "ydk",
+          "tokenId": 208556
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!(yṣq[:pass",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "See line 1."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "to be poured",
+          "id": "1f978c31-04b4-4c1d-ab52-f471713ce7bc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00354",
+              "sense": "ULR-00354-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Gpass prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y!(yṣq[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "See line 1."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "to pour",
+          "id": "757cb6d4-301f-48c0-952a-f97b871d4316",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00354",
+              "sense": "ULR-00354-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y!(yṣq[:w",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "See line 1."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "to pour",
+          "id": "471b24a5-d8a1-4fd4-8bdd-6851ad650481",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00354",
+              "sense": "ULR-00354-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. pl.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "5dfd9698-4791-5e7f-b1d5-10c84a95fa1d",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 7",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "yṣq . ",
+        "prefix": "św[ . ] [xxxxxxx]\nydk . ",
+        "start": {
+          "line": "KTU 1.97 7",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "b a[ph]\n[xxx]kṣ . śś[w ."
+      },
+      "words": [
+        {
+          "signSpan": "yṣq . ",
+          "surface": "yṣq",
+          "tokenId": 208557
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comments": [],
+          "gloss": "in",
+          "id": "016195bd-9562-4f16-8089-b07d314aa359",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "ee35d6d3-7319-5fe3-a61a-dd1fc691356a",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 7",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "b ",
+        "prefix": "] [xxxxxxx]\nydk . yṣq . ",
+        "start": {
+          "line": "KTU 1.97 7",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "a[ph]\n[xxx]kṣ . śś[w . ]"
+      },
+      "words": [
+        {
+          "signSpan": "b ",
+          "surface": "b",
+          "tokenId": 208558
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ap(II)/+h",
+          "comments": [],
+          "gloss": "nose",
+          "id": "38c309a2-dd42-4b99-b853-9719cb0c7576",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00828",
+              "sense": "ULR-00828-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen. + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "2ada8e2a-0754-5a03-a0e0-c5b235589122",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 7",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "a[ph]",
+        "prefix": "[xxxxxxx]\nydk . yṣq . b ",
+        "start": {
+          "line": "KTU 1.97 7",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "\n[xxx]kṣ . śś[w . ] [xxx"
+      },
+      "words": [
+        {
+          "signSpan": "a[ph]",
+          "surface": "aph",
+          "tokenId": 208559
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name of the illness. The word is not the same as in KTU 1.85:20: Pardee 1985, p. 64. Pardee 1985, p. 36 reads ś before “horse” and finds the letters of the text edition doubtful."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "8d987dc0-c559-4b01-ac7a-f8632e961085",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "9b7b588e-08bf-504e-b2e4-553065297855",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 8",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "[xxx]kṣ . ",
+        "prefix": "xx]\nydk . yṣq . b a[ph]\n",
+        "start": {
+          "line": "KTU 1.97 8",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "śś[w . ] [xxxxx]\n[xxxx]x"
+      },
+      "words": [
+        {
+          "signSpan": "[xxx]kṣ   ",
+          "surface": "xxxkṣ",
+          "tokenId": 208560
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "śśw/",
+          "comments": [],
+          "gloss": "horse",
+          "id": "a5dac66a-f69b-43b6-a78b-c2078e4fed8b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03070"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "9d81bb03-c255-55e6-8b38-af80c8b4fec0",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 8",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "śś[w . ]",
+        "prefix": "yṣq . b a[ph]\n[xxx]kṣ . ",
+        "start": {
+          "line": "KTU 1.97 8",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": " [xxxxx]\n[xxxx]x . x[xxx"
+      },
+      "words": [
+        {
+          "signSpan": "śś[w  ] ",
+          "surface": "śśw",
+          "tokenId": 208561
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "k(III)",
+          "comments": [],
+          "gloss": "when, if",
+          "id": "f526ac3e-f6b9-41a4-841a-b627f4e7cbe6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01734"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "29259cae-716b-5e6e-ab33-e41507b0bf92",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 11",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "[k ]",
+        "prefix": "    ]xx[              ]\n",
+        "start": {
+          "line": "KTU 1.97 11",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " [ygʿ]r . śśw[ . ] [    "
+      },
+      "words": [
+        {
+          "signSpan": "[k ] ",
+          "surface": "k",
+          "tokenId": 208566
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!gˤr[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“If the horse roars”: Cohen 1997 (COS 1), p. 361; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "880"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 880"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "to roar",
+          "id": "0ec5a44d-e8d1-4812-9531-f5931d8336d1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00109",
+              "sense": "ULR-00109-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y!gˤr[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“If the horse has a bad cough”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "224"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 224"
+                },
+                {
+                  "kind": "text",
+                  "text": "; Pardee 1985, pp. 43–47, because of the medicine that is poured through the nose."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "to cough",
+          "id": "b7f597e5-863e-47fe-abf5-4366318f5c34",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00109",
+              "sense": "ULR-00109-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "!y!gˤr[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "to puff and blow",
+          "id": "401c1323-1dbf-43d2-8e97-03068290a0f5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00109",
+              "sense": "ULR-00109-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "c3a6c82a-4bec-57ce-91e3-007ee6afca9d",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 11",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "[ygʿ]r . ",
+        "prefix": "xx[              ]\n[k ] ",
+        "start": {
+          "line": "KTU 1.97 11",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "śśw[ . ] [      ]\n[p]r ."
+      },
+      "words": [
+        {
+          "signSpan": "[ygʿ]r   ",
+          "surface": "ygˤr",
+          "tokenId": 208567
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "śśw/",
+          "comments": [],
+          "gloss": "horse",
+          "id": "38f35359-8b78-4695-9c9b-d827b4a204ba",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03070"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "87593d75-a857-5c85-9a21-ef0e132e7675",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 11",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "exact": "śśw[ . ]",
+        "prefix": "        ]\n[k ] [ygʿ]r . ",
+        "start": {
+          "line": "KTU 1.97 11",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": " [      ]\n[p]r . ʿṯrb . "
+      },
+      "words": [
+        {
+          "signSpan": "śśw[  ] ",
+          "surface": "śśw",
+          "tokenId": 208568
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "pr(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "sivan",
+                    "page": "40"
+                  },
+                  "source": "sivan",
+                  "text": "Sivan, p. 40"
+                },
+                {
+                  "kind": "text",
+                  "text": ". Perhaps the seeds of the plant: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "224"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 224"
+                },
+                {
+                  "kind": "text",
+                  "text": " (note on p. 225)."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "fruit",
+          "id": "44544588-07d2-487a-a0cc-159169baaab6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02738"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "8e2370c4-ae28-585d-8ad3-24d1fea934d7",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 12",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "[p]r . ",
+        "prefix": "ʿ]r . śśw[ . ] [      ]\n",
+        "start": {
+          "line": "KTU 1.97 12",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ʿṯrb . dr[ʿ . ] [xxxxxx]"
+      },
+      "words": [
+        {
+          "signSpan": "[p]r   ",
+          "surface": "pr",
+          "tokenId": 208570
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤṯrb/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT; Pardee 1985, p. 65; Cohen 1997 (COS 1), p. 362."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "a medicinal shrub",
+          "id": "9003037f-b6e8-409d-bb2a-ac29e69c84c6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04289"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "b8f27920-adb6-5974-a795-7f63bb1b742d",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 12",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "ʿṯrb . ",
+        "prefix": "św[ . ] [      ]\n[p]r . ",
+        "start": {
+          "line": "KTU 1.97 12",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "dr[ʿ . ] [xxxxxx]\n[w . ]"
+      },
+      "words": [
+        {
+          "signSpan": "ʿṯrb . ",
+          "surface": "ˤṯrb",
+          "tokenId": 208571
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "drˤ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“That is, its seeds”, an explanation of “fruit of ʿṯrb”: Pardee 1985, p. 66; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "224"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 224"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "seed",
+          "id": "c3332571-73e4-4cc1-b21a-6e4cdb86c69a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01202"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "drˤ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The seed of the bitter almond”: Cohen 1997 (COS 1), p. 362. DULAT also has a construct, “seeds of …”."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "seed",
+          "id": "ce6ab064-e8af-4b54-bc56-92a7ffece184",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01202"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "ae760778-ce44-5457-9f90-3254e9e42c1e",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 12",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "exact": "dr[ʿ . ]",
+        "prefix": " [      ]\n[p]r . ʿṯrb . ",
+        "start": {
+          "line": "KTU 1.97 12",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": " [xxxxxx]\n[w . ] tmṯl . "
+      },
+      "words": [
+        {
+          "signSpan": "dr[ʿ  ] ",
+          "surface": "drˤ",
+          "tokenId": 208572
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "cde960e5-b483-4ba6-9946-d6d8257abeb5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "d80f75b5-2cf4-5f48-bc1a-062da8ad78d9",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 13",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "[w . ]",
+        "prefix": "ṯrb . dr[ʿ . ] [xxxxxx]\n",
+        "start": {
+          "line": "KTU 1.97 13",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " tmṯl . ld . x[xxxxxxxxx"
+      },
+      "words": [
+        {
+          "signSpan": "[w  ] ",
+          "surface": "w",
+          "tokenId": 208574
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "tmṯl/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, “just as much”."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "equal amount",
+          "id": "a29ee91a-3131-4a99-b83f-4e1d4c8492dd",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03280"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "tmṯl/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 1985, p. 66; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "224"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 224"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "a vessel or measure",
+          "id": "1cf33041-c602-4514-992d-d9c2f28f23b5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03280"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "tmṯl/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Similar to coriander”: Cohen 1997 (COS 1), p. 362."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "likeness",
+          "id": "83901b53-ff66-49a8-be0b-2bda32a928f8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03280"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "e30917d7-40d9-56e9-865c-48a0037dc471",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 13",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "tmṯl . ",
+        "prefix": "r[ʿ . ] [xxxxxx]\n[w . ] ",
+        "start": {
+          "line": "KTU 1.97 13",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "ld . x[xxxxxxxxx]\n[mġmġ "
+      },
+      "words": [
+        {
+          "signSpan": "tmṯl . ",
+          "surface": "tmṯl",
+          "tokenId": 208575
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "gd(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The text edition has ld. Pardee 1985, p. 36 reads gd “coriander”, as in KTU 1.85:25."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "coriander",
+          "id": "ef422f6b-1b9a-440c-8178-16270a64309b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01322"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "reading": "gd",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "313ba6db-3250-50f5-aefc-63b7d4b2bd53",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 13",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "ld . ",
+        "prefix": " [xxxxxx]\n[w . ] tmṯl . ",
+        "start": {
+          "line": "KTU 1.97 13",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "x[xxxxxxxxx]\n[mġmġ . ] w"
+      },
+      "words": [
+        {
+          "signSpan": "ld . ",
+          "surface": "ld",
+          "tokenId": 208576
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mġmġ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT; Cohen 1997 (COS 1), p. 362, compared with an Akkadian plant name; Pardee 1985, p. 52. Not a verb “mix”."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "a medicinal plant",
+          "id": "6845808b-76e6-4c6a-a444-8c68a463061b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02347"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "46ad7b96-8f2f-5914-83ef-c9132724872c",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 14",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "[mġmġ . ]",
+        "prefix": "mṯl . ld . x[xxxxxxxxx]\n",
+        "start": {
+          "line": "KTU 1.97 14",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " w št . n[ni . \\xxxxxxxx"
+      },
+      "words": [
+        {
+          "signSpan": "[mġmġ  ] ",
+          "surface": "mġmġ",
+          "tokenId": 208578
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "7bf56df1-e2b7-4a9f-8f09-3586a38dbcfa",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "030e8d16-fe27-5250-b964-237fcfd751e2",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 14",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "w ",
+        "prefix": " x[xxxxxxxxx]\n[mġmġ . ] ",
+        "start": {
+          "line": "KTU 1.97 14",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "št . n[ni . \\xxxxxxxx]\n["
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 208579
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "št(II)/",
+          "comments": [],
+          "gloss": "a measure of capacity",
+          "id": "b0d0c256-34ba-4428-900c-c7b06c0b9a4d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04006"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "7371cbff-aeaf-50c4-b9e6-92552b80469f",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 14",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "št . ",
+        "prefix": "[xxxxxxxxx]\n[mġmġ . ] w ",
+        "start": {
+          "line": "KTU 1.97 14",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "n[ni . \\xxxxxxxx]\n[ʿqrb "
+      },
+      "words": [
+        {
+          "signSpan": "št . ",
+          "surface": "št",
+          "tokenId": 208580
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nn(u&i(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Restored after KTU 1.85:26, and then w pr ʿbk w št: Pardee 1985, p. 36. A medicinal plant: DULAT; Pardee 1985, p. 60; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "224"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 224"
+                },
+                {
+                  "kind": "text",
+                  "text": "; Cohen 1997 (COS 1), p. 362."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "ammi",
+          "id": "f16215a8-8aa0-4c71-84f7-2c0472360228",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02546"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "reading": "nni",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "7d30d2bf-7655-5e4b-af17-14e8f73ecd25",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 14",
+          "occurrence": 1,
+          "offset": 34
+        },
+        "exact": "n[ni . \\xxxxxxxx]",
+        "prefix": "xxxxx]\n[mġmġ . ] w št . ",
+        "start": {
+          "line": "KTU 1.97 14",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "suffix": "\n[ʿqrb . ] [w . ] [mġm]ġ"
+      },
+      "words": [
+        {
+          "signSpan": "n[ni . xxxxxxxx]",
+          "surface": "nnixxxxxxxx",
+          "tokenId": 208581
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤqrb/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Perhaps a heliotrope, or the scorpion itself: Pardee 1985, p. 67; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "224"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 224"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "scorpion, a plant with this name",
+          "id": "4803a3ee-807f-4ccb-b976-b66ccc26f7f5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04213"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ˤqrb(n/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "As a mistake for ʿqrbn, the plant of KTU 1.85:2: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "manual",
+                    "page": "224"
+                  },
+                  "source": "manual",
+                  "text": "Bordreuil & Pardee, p. 224"
+                },
+                {
+                  "kind": "text",
+                  "text": " (note on p. 225), as a possibility; Cohen 1997 (COS 1), p. 362."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "scorpion plant",
+          "id": "57a7b15d-47c1-4cc4-9f87-1506892b9fb9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04214"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "57075e09-9962-5aae-8d50-cd2970e6ecab",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 15",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "[ʿqrb . ]",
+        "prefix": " št . n[ni . \\xxxxxxxx]\n",
+        "start": {
+          "line": "KTU 1.97 15",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " [w . ] [mġm]ġ . pr[ . \\"
+      },
+      "words": [
+        {
+          "signSpan": "[ʿqrb  ] ",
+          "surface": "ˤqrb",
+          "tokenId": 208582
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "db607c48-cafe-4c30-a7af-4d2d8bdf41c5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "ecdfc843-0cc8-5372-80e6-7e6d0f568891",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 15",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "[w . ]",
+        "prefix": " . \\xxxxxxxx]\n[ʿqrb . ] ",
+        "start": {
+          "line": "KTU 1.97 15",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": " [mġm]ġ . pr[ . \\xxxxxx]"
+      },
+      "words": [
+        {
+          "signSpan": "[w  ] ",
+          "surface": "w",
+          "tokenId": 208583
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mġmġ/",
+          "comments": [],
+          "gloss": "a medicinal plant",
+          "id": "6ef4501e-e06c-4cb1-a464-8811ec166da6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02347"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "9877f25f-9871-526c-8704-32a96341b8b7",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 15",
+          "occurrence": 1,
+          "offset": 26
+        },
+        "exact": "[mġm]ġ . ",
+        "prefix": "xxxxx]\n[ʿqrb . ] [w . ] ",
+        "start": {
+          "line": "KTU 1.97 15",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "suffix": "pr[ . \\xxxxxx] [ ]\n[xxx "
+      },
+      "words": [
+        {
+          "signSpan": "[mġm]ġ   ",
+          "surface": "mġmġ",
+          "tokenId": 208584
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "pr(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The fruit of ḥḏrt” is restored after KTU 1.85:27: Pardee 1985, p. 36."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "fruit",
+          "id": "5092b903-46eb-4f07-a4d1-0e8db710414d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02738"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "reading": "pr",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "3cc5b53b-5492-52fe-b1df-e47f87e93fba",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 15",
+          "occurrence": 1,
+          "offset": 40
+        },
+        "exact": "pr[ . \\xxxxxx]",
+        "prefix": "qrb . ] [w . ] [mġm]ġ . ",
+        "start": {
+          "line": "KTU 1.97 15",
+          "occurrence": 1,
+          "offset": 26
+        },
+        "suffix": " [ ]\n[xxx . ] [arġn . ] "
+      },
+      "words": [
+        {
+          "signSpan": "pr[ . xxxxxx]",
+          "surface": "prxxxxxx",
+          "tokenId": 208585
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "arġn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "See line 4."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "a medicinal plant",
+          "id": "b6d596ae-ec78-4e12-b9c4-71f4e340b38e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00603"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "arġn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "See line 4."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "date (fruit)",
+          "id": "0db76565-0122-4d4c-88ca-56d8f0bda3c8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00603"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T06:56:13+00:00"
+      },
+      "id": "ab9e9cd4-f565-595b-ae20-0dd7150d32f1",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 16",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "[arġn . ]",
+        "prefix": ". \\xxxxxx] [ ]\n[xxx . ] ",
+        "start": {
+          "line": "KTU 1.97 16",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": " [ḥm]r [. \\xxxxxxxx]\n[  "
+      },
+      "words": [
+        {
+          "signSpan": "[arġn  ] ",
+          "surface": "arġn",
+          "tokenId": 208588
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḥmr(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Restored after KTU 1.85:28: Pardee 1985, p. 36. See line 4."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "red, reddish",
+          "id": "de7f22a1-c495-41ca-9165-9a860e84849f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04379"
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. m. sg. abs. gen.",
+          "reading": "ḥmr",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ḥmr(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "See line 4."
+                }
+              ],
+              "created": "2026-12-24T06:56:13+00:00"
+            }
+          ],
+          "gloss": "donkey",
+          "id": "56400b9e-ceff-4e27-9dcd-8c51fd0ef632",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04378",
+              "sense": "ULR-04378-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "reading": "ḥmr",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "f90d41db-9be3-599c-82f9-4397a30d0ce1",
+      "target": {
+        "end": {
+          "line": "KTU 1.97 16",
+          "occurrence": 1,
+          "offset": 38
+        },
+        "exact": "[ḥm]r [. \\xxxxxxxx]",
+        "prefix": " [ ]\n[xxx . ] [arġn . ] ",
+        "start": {
+          "line": "KTU 1.97 16",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "suffix": "\n[           ]x[        "
+      },
+      "words": [
+        {
+          "signSpan": "[ḥm]r [. xxxxxxxx]",
+          "surface": "ḥmrxxxxxxxx",
+          "tokenId": 208589
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "a06b39d471fc9d523d1e19ec3ab82417b1894b37b71154ab1896c51837cf1d07",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 1.97"
+}

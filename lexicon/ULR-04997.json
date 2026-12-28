@@ -1,47 +1,5 @@
 {
   "id": "ULR-04997",
-  "language": "ugaritic",
-  "lemma": "arṯm",
-  "pos": "verb",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "LUPT refers to the roots rṯm and yrṯ",
-      "gloss": {
-        "de": "erben",
-        "en": "to inherit",
-        "he": "לרשת",
-        "ru": "наследовать",
-        "uk": "успадковувати"
-      },
-      "id": "ULR-04997-1",
-      "pos": "verb",
-      "uncertain": [
-        "gloss",
-        "pos"
-      ]
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "arṯm",
-      "source": "lupt"
-    },
-    {
-      "by": "link-books",
-      "decided": "review",
-      "evidence": "same spelling only",
-      "key": "7:9",
-      "label": "arṯm",
-      "page": "7",
-      "source": "kwu"
-    }
-  ],
-  "uncertain": [
-    "pos"
-  ]
+  "mergedInto": "ULR-05275",
+  "note": "The same verb, under the root the other dictionaries give"
 }

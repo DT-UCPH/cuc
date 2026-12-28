@@ -6,15 +6,14 @@
   "pos": "morpheme",
   "senses": [
     {
-      "by": "claude-preliminary",
+      "by": "claude-review",
       "decided": "auto",
-      "evidence": "LUPT: suffixes, the energic ending and an enclitic particle",
       "gloss": {
-        "de": "mich, uns (Suffix -n); Energikus -n",
-        "en": "me, us (suffix -n); energic -n",
-        "he": "אותי, אותנו (סיומת ־נ)",
-        "ru": "меня, нас (суффикс -n); энергическое -n",
-        "uk": "мене, нас (суфікс -n); енергійне -n"
+        "de": "Energikusendung des Verbs",
+        "en": "energic ending of the verb",
+        "he": "סיומת אנרגית של הפועל",
+        "ru": "энергическое окончание глагола",
+        "uk": "енергійне закінчення дієслова"
       },
       "id": "ULR-05163-1",
       "pos": "morpheme"
@@ -25,29 +24,16 @@
       "confidence": 1.0,
       "decided": "auto",
       "evidence": "only candidate for this lemma",
-      "key": "n-I",
-      "source": "lupt"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "n-II",
-      "source": "lupt"
-    },
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
       "key": "n-III",
       "source": "lupt"
     },
     {
-      "confidence": 1.0,
+      "by": "claude-review",
       "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "n-IV",
-      "source": "lupt"
+      "key": "84:10",
+      "label": "-n₃",
+      "page": "84",
+      "source": "kwu"
     }
   ]
 }

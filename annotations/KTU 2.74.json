@@ -1,0 +1,182 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "This splinter belongs to the long letter from Puduḫepa (KTU 2.36, 2.73, 2.37); only one letter can be read in each line: Cunchillos 1989 (TO II), p. 421 (note 242)."
+                }
+              ],
+              "created": "2026-12-24T13:03:01+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "7fa1dfae-97cd-433a-a30b-15846e63bab1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:03:01+00:00"
+      },
+      "id": "7935b4c7-46fb-5cc7-9ac1-e8b0d0a9c116",
+      "target": {
+        "end": {
+          "line": "KTU 2.74 1",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "exact": "[                  ]b",
+        "prefix": "",
+        "start": {
+          "line": "KTU 2.74 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[                  ]xr\n"
+      },
+      "words": [
+        {
+          "signSpan": "[                  ]b",
+          "surface": "b",
+          "tokenId": 217136
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Broken."
+                }
+              ],
+              "created": "2026-12-24T13:03:01+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "b57b8823-54e5-4073-97aa-cb89b16d3873",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:03:01+00:00"
+      },
+      "id": "f224dbc0-e83c-599d-9166-0f375df314f8",
+      "target": {
+        "end": {
+          "line": "KTU 2.74 2",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "exact": "[                  ]xr",
+        "prefix": "[                  ]b\n",
+        "start": {
+          "line": "KTU 2.74 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[                  ]xm\n"
+      },
+      "words": [
+        {
+          "signSpan": "[                  ]xr",
+          "surface": "xr",
+          "tokenId": 217137
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Broken."
+                }
+              ],
+              "created": "2026-12-24T13:03:01+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "5dea9b9e-9030-42ea-8ddf-dfab916eb18c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:03:01+00:00"
+      },
+      "id": "991df94a-f062-5ecb-8270-762e68ac7c3e",
+      "target": {
+        "end": {
+          "line": "KTU 2.74 3",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "exact": "[                  ]xm",
+        "prefix": "\n[                  ]xr\n",
+        "start": {
+          "line": "KTU 2.74 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[                  ]x ."
+      },
+      "words": [
+        {
+          "signSpan": "[                  ]xm",
+          "surface": "xm",
+          "tokenId": 217138
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "c71d48ecac3ad3d365158fb4a56353927967427f9fc6fb2a5dd7d9887a0623dc",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 2.74"
+}

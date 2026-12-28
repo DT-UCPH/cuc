@@ -1,38 +1,5 @@
 {
   "id": "ULR-05897",
-  "language": "ugaritic",
-  "lemma": "tamm",
-  "pos": "adjective",
-  "senses": [
-    {
-      "by": "claude-preliminary",
-      "decided": "auto",
-      "evidence": "GlOS: uncertain, known from personal names",
-      "gloss": {
-        "de": "vollständig",
-        "en": "complete, full",
-        "he": "תם, שלם",
-        "ru": "целый, полный",
-        "uk": "цілий, повний"
-      },
-      "id": "ULR-05897-1",
-      "pos": "adjective",
-      "uncertain": [
-        "gloss",
-        "pos"
-      ]
-    }
-  ],
-  "sources": [
-    {
-      "confidence": 1.0,
-      "decided": "auto",
-      "evidence": "only candidate for this lemma",
-      "key": "2:|t-m-m|#2",
-      "source": "glos"
-    }
-  ],
-  "uncertain": [
-    "pos"
-  ]
+  "mergedInto": "ULR-03266",
+  "note": "GlOS gives the word in its vocalised form"
 }

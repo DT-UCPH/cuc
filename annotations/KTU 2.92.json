@@ -1,0 +1,209 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Broken."
+                }
+              ],
+              "created": "2026-12-24T13:10:41+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "f35630ba-8024-4843-b5c2-d835f85b6e63",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:10:41+00:00"
+      },
+      "id": "19464429-0b35-5f3b-a420-bbc3438e1e5c",
+      "target": {
+        "end": {
+          "line": "KTU 2.92 1",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "[    ]klt . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 2.92 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "rgm[         ]\n[    ]. w"
+      },
+      "words": [
+        {
+          "signSpan": "[    ]klt   ",
+          "surface": "klt",
+          "tokenId": 218035
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "rgm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The context is broken."
+                }
+              ],
+              "created": "2026-12-24T13:10:41+00:00"
+            }
+          ],
+          "gloss": "word, matter",
+          "id": "e4525cbd-74d5-41ed-b5a0-308141039578",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02978"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. state? case?",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "rgm[:pass",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT lists the word under a passive form of the verb."
+                }
+              ],
+              "created": "2026-12-24T13:10:41+00:00"
+            }
+          ],
+          "gloss": "to say",
+          "id": "5b0124cd-b857-4b52-b871-c8c5faf256df",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00284",
+              "sense": "ULR-00284-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb Gpass suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "8f6be1af-4217-5a0b-acbb-3913eba98b23",
+      "target": {
+        "end": {
+          "line": "KTU 2.92 1",
+          "occurrence": 1,
+          "offset": 26
+        },
+        "exact": "rgm[         ]",
+        "prefix": "[    ]klt . ",
+        "start": {
+          "line": "KTU 2.92 1",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "\n[    ]. w[             "
+      },
+      "words": [
+        {
+          "signSpan": "rgm[         ]         ",
+          "surface": "rgm",
+          "tokenId": 218036
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The context is broken."
+                }
+              ],
+              "created": "2026-12-24T13:10:41+00:00"
+            }
+          ],
+          "gloss": "and",
+          "id": "9bcd5405-e6d0-4ee6-a854-a94474efe559",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:10:41+00:00"
+      },
+      "id": "f0536dd5-f29c-5ad3-a8b7-77d7babd2be0",
+      "target": {
+        "end": {
+          "line": "KTU 2.92 2",
+          "occurrence": 1,
+          "offset": 29
+        },
+        "exact": "w[                  ]",
+        "prefix": " rgm[         ]\n[    ]. ",
+        "start": {
+          "line": "KTU 2.92 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "w[                  ]                  ",
+          "surface": "w",
+          "tokenId": 218038
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "0e66260ee456bc14bc57986603310d6b735bf4698d7057d0df4d005d5e5c234a",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 2.92"
+}

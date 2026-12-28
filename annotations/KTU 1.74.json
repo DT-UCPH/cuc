@@ -1,0 +1,182 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "ilib(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“ʾIluʾibi of ʾIlu” or two gods, one beside the other: DULAT."
+                }
+              ],
+              "created": "2026-12-24T13:37:25+00:00"
+            }
+          ],
+          "gloss": "Ilʾibu",
+          "id": "1b363fe0-73d2-4bcf-85df-27c0908ef7f6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01567"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. cstr. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:37:25+00:00"
+      },
+      "id": "6f04efae-0d33-5db2-aa0a-fe88064285e1",
+      "target": {
+        "end": {
+          "line": "KTU 1.74 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ilib . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 1.74 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "il .\n[     ]xb/s\n[      "
+      },
+      "words": [
+        {
+          "signSpan": "ilib . ",
+          "surface": "ilib",
+          "tokenId": 206614
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "il(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“ʾIluʾibi of ʾIlu” or two gods, one beside the other: DULAT."
+                }
+              ],
+              "created": "2026-12-24T13:37:25+00:00"
+            }
+          ],
+          "gloss": "ʾIlu/El",
+          "id": "ed4cfc7e-0ecb-49f8-83d2-6e004643cc6c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-pby3d7"
+            }
+          ],
+          "parallels": [],
+          "pos": "DN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:37:25+00:00"
+      },
+      "id": "9edef946-f7fd-5a82-98df-d55d704c09bc",
+      "target": {
+        "end": {
+          "line": "KTU 1.74 1",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "il .",
+        "prefix": "ilib . ",
+        "start": {
+          "line": "KTU 1.74 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\n[     ]xb/s\n[          "
+      },
+      "words": [
+        {
+          "signSpan": "il .",
+          "surface": "il",
+          "tokenId": 206615
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The context is broken."
+                }
+              ],
+              "created": "2026-12-24T13:37:25+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "eed605a4-5f58-48cf-aeb7-ea647d390b29",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T13:37:25+00:00"
+      },
+      "id": "366bffdc-fec6-5ded-adde-ec12c5792447",
+      "target": {
+        "end": {
+          "line": "KTU 1.74 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "[     ]xb/s",
+        "prefix": "ilib . il .\n",
+        "start": {
+          "line": "KTU 1.74 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[           ]\n[        "
+      },
+      "words": [
+        {
+          "signSpan": "[     ]xb",
+          "surface": "xb",
+          "tokenId": 206616
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "d43b355ffeaadfddcfb3175240e0c16aedfc431410efe69f3688255a2fc0a9bd",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 1.74"
+}

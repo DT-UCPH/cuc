@@ -1,0 +1,348 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken word."
+                }
+              ],
+              "created": "2026-12-24T07:06:17+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "566140f9-a489-4d2e-b63e-75863da4b126",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:06:17+00:00"
+      },
+      "id": "33fbae6b-a5c0-515e-995b-d9256d6e3b36",
+      "target": {
+        "end": {
+          "line": "KTU 1.144 1",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "[     ]xl",
+        "prefix": "",
+        "start": {
+          "line": "KTU 1.144 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nd ybnmlk\nl ḫpṯ"
+      },
+      "words": [
+        {
+          "signSpan": "[     ]xl",
+          "surface": "xl",
+          "tokenId": 212192
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Of Yabnimilku”: Pardee 2002, p. 129; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "694"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 694"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:06:17+00:00"
+            }
+          ],
+          "gloss": "of",
+          "id": "2f214c04-b21f-4672-97a1-8cdc8aea1a7d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. m. sg. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:06:17+00:00"
+      },
+      "id": "54663af6-498b-5a2b-8f1b-c82bb8280f7c",
+      "target": {
+        "end": {
+          "line": "KTU 1.144 2",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "d ",
+        "prefix": "[     ]xl\n",
+        "start": {
+          "line": "KTU 1.144 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ybnmlk\nl ḫpṯ"
+      },
+      "words": [
+        {
+          "signSpan": "d ",
+          "surface": "d",
+          "tokenId": 212193
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ybnmlk/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Pardee 2002, p. 129; Pardee 2000, p. 776; DULAT."
+                }
+              ],
+              "created": "2026-12-24T07:06:17+00:00"
+            }
+          ],
+          "gloss": "Yabnimilku",
+          "id": "015ee99c-946f-44f7-8ee8-e7efe1173694",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03541"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:06:17+00:00"
+      },
+      "id": "807fff8c-2e86-5baf-828b-92c46809716e",
+      "target": {
+        "end": {
+          "line": "KTU 1.144 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ybnmlk",
+        "prefix": "[     ]xl\nd ",
+        "start": {
+          "line": "KTU 1.144 2",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "\nl ḫpṯ"
+      },
+      "words": [
+        {
+          "signSpan": "ybnmlk",
+          "surface": "ybnmlk",
+          "tokenId": 212194
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“With regard to”, the subject of the consultation: Pardee 2002, p. 129; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "694"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 694"
+                },
+                {
+                  "kind": "text",
+                  "text": "; DULAT."
+                }
+              ],
+              "created": "2026-12-24T07:06:17+00:00"
+            }
+          ],
+          "gloss": "with regard to",
+          "id": "2ff792a1-bfed-4b33-b0c9-573a06f9ae7c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:06:17+00:00"
+      },
+      "id": "7216b5fe-5633-59c6-9407-86d77a26ea5a",
+      "target": {
+        "end": {
+          "line": "KTU 1.144 3",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "l ",
+        "prefix": "[     ]xl\nd ybnmlk\n",
+        "start": {
+          "line": "KTU 1.144 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ḫpṯ"
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 212195
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḫpṯ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, “the fugitive”; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "137"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 137"
+                },
+                {
+                  "kind": "text",
+                  "text": "; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "694"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 694"
+                },
+                {
+                  "kind": "text",
+                  "text": ", a person of this class or “release”. Pardee 2002, p. 129 leaves the word untranslated."
+                }
+              ],
+              "created": "2026-12-24T07:06:17+00:00"
+            }
+          ],
+          "gloss": "fugitive, a kind of dependent man",
+          "id": "c7874313-dcc0-49ab-926b-036c9447a4cb",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04564"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:06:17+00:00"
+      },
+      "id": "8f834929-8c4a-5e8c-b67b-a2a830c34b78",
+      "target": {
+        "end": {
+          "line": "KTU 1.144 3",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "ḫpṯ",
+        "prefix": "[     ]xl\nd ybnmlk\nl ",
+        "start": {
+          "line": "KTU 1.144 3",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ḫpṯ",
+          "surface": "ḫpṯ",
+          "tokenId": 212196
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "8d753de377abbf9d7c2027b304a03025792514db962856dd5117ccf2f8ab9137",
+    "tfVersion": "0.4.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 1.144"
+}
