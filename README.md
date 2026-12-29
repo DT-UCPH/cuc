@@ -26,7 +26,7 @@ The dataset contains 1,284 texts. `source_edition` says where a text comes from.
 - KTU 6 (29): 6.3-6.4, 6.11-6.12, 6.16, 6.18-6.22, 6.24-6.29, 6.61, 6.64, 6.73, 6.76, 6.96-6.103, 6.105
 - KTU 7 (1): 7.191
 
-803 of these tablets (`ORACC aemw/ugarit`: 769 of KTU 4, 29 of KTU 6 and 5 of KTU 2) were converted from the [Ugarit project of ORACC](http://oracc.org/aemw/ugarit) (CC0). They follow ORACC's text and were not proofread one by one. The other 376 were transcribed for this corpus.
+803 of these tablets (`ORACC aemw/ugarit`: 769 of KTU 4, 29 of KTU 6 and 5 of KTU 2) were converted from the [Ugarit project of ORACC](http://oracc.org/aemw/ugarit) (CC0). They follow ORACC's text, corrected in 30 lines after KTU³, and were not proofread one by one. The other 376 were transcribed for this corpus.
 
 Some old numbers are not separate tablets in KTU³. KTU 1.8, for example, is now KTU 1.3 VI 1-17, and KTU 2.19 is KTU 3.12. The corpus keeps 38 such numbers as references to the texts they now belong to.
 
@@ -62,6 +62,18 @@ The texts are annotated with the following features:
 - alt: alternative reading
 - boundary: breaks and scribal rulings between lines
 - stroke: lines drawn inside a line of text
+
+511 tablets have analyses, with these features among others:
+
+- lex, lex_id, gloss: the lexeme of a word and its meaning
+- sp: word class
+- vs, vt, mood: stem, form and kind of prefix conjugation of a verb
+- ps, gn, nu, st, case: person, gender, number, state and case
+- prs_ps, prs_gn, prs_nu: person, gender and number of a suffix
+- analysis, pos: the analysis as its author wrote it
+- reviewer: who made or checked it
+
+A word has the values of its first analysis. Other analyses, notes and lexemes are nodes of the types `analysis`, `comment` and `lex`; the [notes on 0.6.0](docs/release-0.6.0.md) explain them. The analyses are based on the scholarly literature. Most of them were compiled with AI from DULAT, Tropper's grammar (2012), KTU³, EUPT, and studies and translations of the single texts. Where a word is discussed or a reading is not obvious, a note names the work, usually with the page. Most of them still await review by a specialist.
 
 The text can be printed in the notation of KTU, UDB, EUPT, DULAT or D. Pardee with the text formats `text-trans-ktu`, `text-trans-udb`, `text-trans-eupt`, `text-trans-dulat` and `text-trans-pardee`. Only the notation changes, not the readings.
 

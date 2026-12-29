@@ -67,7 +67,7 @@
         {
           "signSpan": "l ",
           "surface": "l",
-          "tokenId": 212167
+          "tokenId": 348836
         }
       ]
     },
@@ -124,7 +124,7 @@
         {
           "signSpan": "agpṯr ",
           "surface": "agpṯr",
-          "tokenId": 212168
+          "tokenId": 348837
         }
       ]
     },
@@ -207,7 +207,7 @@
         {
           "signSpan": "k ",
           "surface": "k",
-          "tokenId": 212169
+          "tokenId": 348838
         }
       ]
     },
@@ -291,7 +291,7 @@
         {
           "signSpan": "yqny ",
           "surface": "yqny",
-          "tokenId": 212170
+          "tokenId": 348839
         }
       ]
     },
@@ -389,7 +389,7 @@
         {
           "signSpan": "ġzr ",
           "surface": "ġzr",
-          "tokenId": 212171
+          "tokenId": 348840
         }
       ]
     },
@@ -486,7 +486,7 @@
         {
           "signSpan": "b ",
           "surface": "b",
-          "tokenId": 212172
+          "tokenId": 348841
         }
       ]
     },
@@ -500,7 +500,7 @@
               "content": [
                 {
                   "kind": "text",
-                  "text": "Written with t in the text edition; the other editions read alṯyy: "
+                  "text": "KTU³ has t; the other editions read alṯyy: "
                 },
                 {
                   "kind": "citation",
@@ -517,6 +517,16 @@
                 }
               ],
               "created": "2026-12-24T07:06:17+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The photograph shows ṯ: note in the corpus."
+                }
+              ],
+              "created": "2026-12-27T14:00:00+00:00"
             }
           ],
           "gloss": "Alashian, Cypriot",
@@ -535,7 +545,7 @@
       ],
       "attribution": {
         "reviewer": "Claude",
-        "updated": "2026-12-24T07:06:17+00:00"
+        "updated": "2026-12-27T12:00:00+00:00"
       },
       "id": "a9f1bbaf-79b7-56ee-a476-ce65e5bb6a31",
       "target": {
@@ -557,14 +567,14 @@
         {
           "signSpan": "altyy",
           "surface": "altyy",
-          "tokenId": 212173
+          "tokenId": 348842
         }
       ]
     }
   ],
   "corpus": {
-    "sha256": "e04c8206b9e239dbbd1633a1e9f80d7ed6dc429a512787308fbdde3ee5ec73fd",
-    "tfVersion": "0.4.0",
+    "sha256": "9213090831b3d8e615a269f7270ebe7fbcdbfe6b66b7ba9cbad5d75b3c8ef4a9",
+    "tfVersion": "0.6.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
   "schemaVersion": 4,

@@ -1,0 +1,78 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A small fragment: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 269."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken word."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "7a327f84-dac9-5218-86c1-d4c1921c536b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "f6375714-eb4c-5926-8aa6-e61abbac62b9",
+      "target": {
+        "end": {
+          "line": "RIH 83/20B 4",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "[…]l .",
+        "prefix": "[…] .\n[…]\n[…] .\n",
+        "start": {
+          "line": "RIH 83/20B 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[…]l ",
+          "surface": "l",
+          "tokenId": 326733
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "d1c9f9f19c7e367c675f95493480820d2c3b2435f7d7ecc544de02e9e33697ae",
+    "tfVersion": "0.6.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "RIH 83_20B"
+}

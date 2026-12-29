@@ -67,7 +67,7 @@
         {
           "signSpan": "yš[lm  ] ",
           "surface": "yšlm",
-          "tokenId": 215976
+          "tokenId": 352663
         }
       ]
     },
@@ -113,7 +113,7 @@
         {
           "signSpan": "[lk  ] ",
           "surface": "lk",
-          "tokenId": 215977
+          "tokenId": 352664
         }
       ]
     },
@@ -159,7 +159,7 @@
         {
           "signSpan": "[ilm]",
           "surface": "ilm",
-          "tokenId": 215978
+          "tokenId": 352665
         }
       ]
     },
@@ -206,7 +206,7 @@
         {
           "signSpan": "tġ[rk  ] ",
           "surface": "tġrk",
-          "tokenId": 215979
+          "tokenId": 352666
         }
       ]
     },
@@ -253,7 +253,7 @@
         {
           "signSpan": "[tšlm]k",
           "surface": "tšlmk",
-          "tokenId": 215980
+          "tokenId": 352667
         }
       ]
     },
@@ -310,7 +310,7 @@
         {
           "signSpan": "ʿbd[ ] ",
           "surface": "ˤbd",
-          "tokenId": 215981
+          "tokenId": 352668
         }
       ]
     },
@@ -367,7 +367,7 @@
         {
           "signSpan": "[xxxxx]ty",
           "surface": "xxxxxty",
-          "tokenId": 215982
+          "tokenId": 352669
         }
       ]
     },
@@ -425,7 +425,7 @@
         {
           "signSpan": "ʿmy[ ] ",
           "surface": "ˤmy",
-          "tokenId": 215983
+          "tokenId": 352670
         }
       ]
     },
@@ -482,7 +482,7 @@
         {
           "signSpan": "[xxxxxx]xy",
           "surface": "xxxxxxxy",
-          "tokenId": 215984
+          "tokenId": 352671
         }
       ]
     },
@@ -539,7 +539,7 @@
         {
           "signSpan": "šk[xxxxxx]kll",
           "surface": "škxxxxxxkll",
-          "tokenId": 215985
+          "tokenId": 352672
         }
       ]
     },
@@ -596,7 +596,7 @@
         {
           "signSpan": "šk[xxxx]y[xx]hm",
           "surface": "škxxxxyxxhm",
-          "tokenId": 215986
+          "tokenId": 352673
         }
       ]
     },
@@ -642,7 +642,7 @@
         {
           "signSpan": "w . ",
           "surface": "w",
-          "tokenId": 215987
+          "tokenId": 352674
         }
       ]
     },
@@ -699,7 +699,7 @@
         {
           "signSpan": "kbx[xxxx]",
           "surface": "kbxxxxx",
-          "tokenId": 215988
+          "tokenId": 352675
         }
       ]
     },
@@ -756,7 +756,7 @@
         {
           "signSpan": "ʿb[xxxxx]mid",
           "surface": "ˤbxxxxxmid",
-          "tokenId": 215989
+          "tokenId": 352676
         }
       ]
     },
@@ -813,7 +813,7 @@
         {
           "signSpan": "x[xxx]x[xxx]m",
           "surface": "xxxxxxxxm",
-          "tokenId": 215990
+          "tokenId": 352677
         }
       ]
     },
@@ -870,7 +870,7 @@
         {
           "signSpan": "[x]t[    ]    ",
           "surface": "xt",
-          "tokenId": 215992
+          "tokenId": 352679
         }
       ]
     },
@@ -921,13 +921,13 @@
           "occurrence": 1,
           "offset": 0
         },
-        "suffix": "\n[x]rš[xxx]my\nhnm .ʿbdk "
+        "suffix": "\n[x]rš[xxx]my\nhnm . ʿbdk"
       },
       "words": [
         {
           "signSpan": "[x]š[    ]    ",
           "surface": "xš",
-          "tokenId": 215993
+          "tokenId": 352680
         }
       ]
     },
@@ -978,19 +978,20 @@
           "occurrence": 1,
           "offset": 0
         },
-        "suffix": "\nhnm .ʿbdk . hwt\nyrš .ʿm"
+        "suffix": "\nhnm . ʿbdk . hwt\nyrš . "
       },
       "words": [
         {
           "signSpan": "[x]rš[xxx]my",
           "surface": "xršxxxmy",
-          "tokenId": 215994
+          "tokenId": 352681
         }
       ]
     },
     {
       "alternatives": [
         {
+          "analysis": "hnm",
           "comments": [
             {
               "author": "Claude",
@@ -1029,32 +1030,16 @@
               "created": "2026-12-24T07:52:11+00:00"
             }
           ],
-          "id": "3a9c6a9d-2f06-4043-b638-79f422531b4e",
+          "gloss": "behold, now",
+          "id": "035b7cb8-108b-50e6-a8bf-6edce9044cde",
           "language": "ugaritic",
-          "parallels": [],
-          "parts": [
+          "lexemes": [
             {
-              "analysis": "hnm",
-              "gloss": "behold, now",
-              "lexemes": [
-                {
-                  "id": "ULR-01476"
-                }
-              ],
-              "pos": "deict."
-            },
-            {
-              "analysis": "ˤbd(I)/+k",
-              "gloss": "your servant",
-              "lexemes": [
-                {
-                  "id": "ULR-04047"
-                }
-              ],
-              "pos": "n. m. sg. cstr. nom. + 2 m. sg. suff."
+              "id": "ULR-01476"
             }
           ],
-          "reading": "hnm ˤbdk",
+          "parallels": [],
+          "pos": "deict.",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1062,27 +1047,73 @@
         "reviewer": "Claude",
         "updated": "2026-12-24T07:52:11+00:00"
       },
-      "id": "90b1eb25-6685-5a62-b1d6-2d6cab866051",
+      "id": "1934968a-1a7d-537c-8f6f-70d3efe24e7f",
       "target": {
         "end": {
           "line": "KTU 2.41 14",
           "occurrence": 1,
-          "offset": 12
+          "offset": 5
         },
-        "exact": "hnm .ʿbdk . ",
+        "exact": "hnm .",
         "prefix": "[x]š[    ]\n[x]rš[xxx]my\n",
         "start": {
           "line": "KTU 2.41 14",
           "occurrence": 1,
           "offset": 0
         },
-        "suffix": "hwt\nyrš .ʿmy\nmnm . irštk"
+        "suffix": " ʿbdk . hwt\nyrš . ʿmy\nmn"
       },
       "words": [
         {
-          "signSpan": "hnm .ʿbdk . ",
-          "surface": "hnmˤbdk",
-          "tokenId": 215995
+          "signSpan": "hnm .",
+          "surface": "hnm",
+          "tokenId": 352682
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤbd(I)/+k",
+          "comments": [],
+          "gloss": "your servant",
+          "id": "af1429e5-e258-544e-82d8-27430c4c33a2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04047"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom. + 2 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T07:52:11+00:00"
+      },
+      "id": "893c95e7-8cb7-5f54-9820-fa40611b24e7",
+      "target": {
+        "end": {
+          "line": "KTU 2.41 14",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "ʿbdk . ",
+        "prefix": "   ]\n[x]rš[xxx]my\nhnm . ",
+        "start": {
+          "line": "KTU 2.41 14",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "hwt\nyrš . ʿmy\nmnm . iršt"
+      },
+      "words": [
+        {
+          "signSpan": "ʿbdk . ",
+          "surface": "ˤbdk",
+          "tokenId": 352683
         }
       ]
     },
@@ -1137,28 +1168,29 @@
         "end": {
           "line": "KTU 2.41 14",
           "occurrence": 1,
-          "offset": 15
+          "offset": 16
         },
         "exact": "hwt",
-        "prefix": "x]rš[xxx]my\nhnm .ʿbdk . ",
+        "prefix": "]rš[xxx]my\nhnm . ʿbdk . ",
         "start": {
           "line": "KTU 2.41 14",
           "occurrence": 1,
-          "offset": 12
+          "offset": 13
         },
-        "suffix": "\nyrš .ʿmy\nmnm . irštk\nd "
+        "suffix": "\nyrš . ʿmy\nmnm . irštk\nd"
       },
       "words": [
         {
           "signSpan": "hwt",
           "surface": "hwt",
-          "tokenId": 215996
+          "tokenId": 352684
         }
       ]
     },
     {
       "alternatives": [
         {
+          "analysis": "!y!rš(y[",
           "comments": [
             {
               "author": "Claude",
@@ -1184,35 +1216,20 @@
               "created": "2026-12-24T07:52:11+00:00"
             }
           ],
-          "id": "988f338e-3554-42dd-9f3c-21acd5cbccc8",
+          "gloss": "to receive, have",
+          "id": "c5e89227-fc07-57d8-be66-d5d56674ee3b",
           "language": "ugaritic",
-          "parallels": [],
-          "parts": [
+          "lexemes": [
             {
-              "analysis": "!y!rš(y[",
-              "gloss": "to receive, have",
-              "lexemes": [
-                {
-                  "id": "ULR-00299"
-                }
-              ],
-              "pos": "vb G prefc. juss. 3 m. sg."
-            },
-            {
-              "analysis": "ˤm(I)+y",
-              "gloss": "to me",
-              "lexemes": [
-                {
-                  "id": "ULR-04150"
-                }
-              ],
-              "pos": "prep. + 1 c. sg. suff."
+              "id": "ULR-00299"
             }
           ],
-          "reading": "yrš ˤmy",
+          "parallels": [],
+          "pos": "vb G prefc. juss. 3 m. sg.",
           "writingSystem": "alphabetic"
         },
         {
+          "analysis": "!!(ʔ&irš[",
           "comments": [
             {
               "author": "Claude",
@@ -1251,33 +1268,18 @@
               "created": "2026-12-24T07:52:11+00:00"
             }
           ],
-          "id": "167caa0c-e423-439d-b796-32e28a735e40",
+          "gloss": "to request, wish",
+          "id": "7ff05fe5-ac55-514c-9e16-f74847f2c99b",
           "language": "ugaritic",
-          "parallels": [],
-          "parts": [
+          "lexemes": [
             {
-              "analysis": "!!(ʔ&irš[",
-              "gloss": "to request, wish",
-              "lexemes": [
-                {
-                  "id": "ULR-00440",
-                  "sense": "ULR-00440-1"
-                }
-              ],
-              "pos": "vb G impv. m. sg."
-            },
-            {
-              "analysis": "ˤm(I)+y",
-              "gloss": "from me",
-              "lexemes": [
-                {
-                  "id": "ULR-04150"
-                }
-              ],
-              "pos": "prep. + 1 c. sg. suff."
+              "id": "ULR-00440",
+              "sense": "ULR-00440-1"
             }
           ],
-          "reading": "irš ˤmy",
+          "parallels": [],
+          "pos": "vb G impv. m. sg.",
+          "reading": "irš",
           "writingSystem": "alphabetic"
         }
       ],
@@ -1285,27 +1287,149 @@
         "reviewer": "Claude",
         "updated": "2026-12-24T16:57:35+00:00"
       },
-      "id": "1ab01948-b311-5ba9-933c-913b2ab9d7ed",
+      "id": "945e0c7a-537a-5fef-a818-69525e789f27",
       "target": {
         "end": {
           "line": "KTU 2.41 15",
           "occurrence": 1,
-          "offset": 8
+          "offset": 5
         },
-        "exact": "yrš .ʿmy",
-        "prefix": "[xxx]my\nhnm .ʿbdk . hwt\n",
+        "exact": "yrš .",
+        "prefix": "xxx]my\nhnm . ʿbdk . hwt\n",
         "start": {
           "line": "KTU 2.41 15",
           "occurrence": 1,
           "offset": 0
         },
+        "suffix": " ʿmy\nmnm . irštk\nd [.] ḫ"
+      },
+      "words": [
+        {
+          "signSpan": "yrš .",
+          "surface": "yrš",
+          "tokenId": 352685
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤm(I)+y",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Let him be empowered to speak (for you) to me”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tcs-iii",
+                    "page": "98"
+                  },
+                  "source": "tcs",
+                  "text": "COS III, p. 98"
+                },
+                {
+                  "kind": "text",
+                  "text": ". DULAT takes the verb as “your servant has a cause for complaint” and joins ʕmy to the next words, “on my account (will go) any wish of yours”."
+                }
+              ],
+              "created": "2026-12-24T07:52:11+00:00"
+            }
+          ],
+          "gloss": "to me",
+          "id": "eec637b5-9025-5d5c-8024-5c4c937db67b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04150"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep. + 1 c. sg. suff.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ˤm(I)+y",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Ask me for whatever is your wish”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "720"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 720"
+                },
+                {
+                  "kind": "text",
+                  "text": ", with a different reading of the first sign. The reading is uncertain: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "425"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 425"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-24T07:52:11+00:00"
+            }
+          ],
+          "gloss": "from me",
+          "id": "ca1785f3-8cff-5b3b-8275-2272735ef8a7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04150"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep. + 1 c. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-24T16:57:35+00:00"
+      },
+      "id": "ba124020-21db-5fc6-9172-e5cd941d82e8",
+      "target": {
+        "end": {
+          "line": "KTU 2.41 15",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "ʿmy",
+        "prefix": "\nhnm . ʿbdk . hwt\nyrš . ",
+        "start": {
+          "line": "KTU 2.41 15",
+          "occurrence": 1,
+          "offset": 6
+        },
         "suffix": "\nmnm . irštk\nd [.] ḫsrt "
       },
       "words": [
         {
-          "signSpan": "yrš .ʿmy",
-          "surface": "yršˤmy",
-          "tokenId": 215997
+          "signSpan": "ʿmy",
+          "surface": "ˤmy",
+          "tokenId": 352686
         }
       ]
     },
@@ -1377,7 +1501,7 @@
           "offset": 6
         },
         "exact": "mnm . ",
-        "prefix": "nm .ʿbdk . hwt\nyrš .ʿmy\n",
+        "prefix": " . ʿbdk . hwt\nyrš . ʿmy\n",
         "start": {
           "line": "KTU 2.41 16",
           "occurrence": 1,
@@ -1389,7 +1513,7 @@
         {
           "signSpan": "mnm . ",
           "surface": "mnm",
-          "tokenId": 215998
+          "tokenId": 352687
         }
       ]
     },
@@ -1423,7 +1547,7 @@
           "offset": 11
         },
         "exact": "irštk",
-        "prefix": "dk . hwt\nyrš .ʿmy\nmnm . ",
+        "prefix": "k . hwt\nyrš . ʿmy\nmnm . ",
         "start": {
           "line": "KTU 2.41 16",
           "occurrence": 1,
@@ -1435,7 +1559,7 @@
         {
           "signSpan": "irštk",
           "surface": "irštk",
-          "tokenId": 215999
+          "tokenId": 352688
         }
       ]
     },
@@ -1493,7 +1617,7 @@
           "offset": 6
         },
         "exact": "d [.] ",
-        "prefix": "wt\nyrš .ʿmy\nmnm . irštk\n",
+        "prefix": "t\nyrš . ʿmy\nmnm . irštk\n",
         "start": {
           "line": "KTU 2.41 17",
           "occurrence": 1,
@@ -1505,7 +1629,7 @@
         {
           "signSpan": "d   ",
           "surface": "d",
-          "tokenId": 216000
+          "tokenId": 352689
         }
       ]
     },
@@ -1563,7 +1687,7 @@
           "offset": 13
         },
         "exact": "ḫsrt . ",
-        "prefix": " .ʿmy\nmnm . irštk\nd [.] ",
+        "prefix": ". ʿmy\nmnm . irštk\nd [.] ",
         "start": {
           "line": "KTU 2.41 17",
           "occurrence": 1,
@@ -1575,7 +1699,7 @@
         {
           "signSpan": "ḫsrt . ",
           "surface": "ḫsrt",
-          "tokenId": 216001
+          "tokenId": 352690
         }
       ]
     },
@@ -1621,7 +1745,7 @@
         {
           "signSpan": "w . ",
           "surface": "w",
-          "tokenId": 216002
+          "tokenId": 352691
         }
       ]
     },
@@ -1667,7 +1791,7 @@
         {
           "signSpan": "ank",
           "surface": "ank",
-          "tokenId": 216003
+          "tokenId": 352692
         }
       ]
     },
@@ -1777,7 +1901,7 @@
         {
           "signSpan": "aštn    ",
           "surface": "aštn",
-          "tokenId": 216004
+          "tokenId": 352693
         }
       ]
     },
@@ -1823,7 +1947,7 @@
         {
           "signSpan": "l . ",
           "surface": "l",
-          "tokenId": 216005
+          "tokenId": 352694
         }
       ]
     },
@@ -1893,7 +2017,7 @@
         {
           "signSpan": "iḫy",
           "surface": "iḫy",
-          "tokenId": 216006
+          "tokenId": 352695
         }
       ]
     },
@@ -1939,7 +2063,7 @@
         {
           "signSpan": "w . ",
           "surface": "w",
-          "tokenId": 216007
+          "tokenId": 352696
         }
       ]
     },
@@ -1986,7 +2110,7 @@
         {
           "signSpan": "ap . ",
           "surface": "ap",
-          "tokenId": 216008
+          "tokenId": 352697
         }
       ]
     },
@@ -2032,7 +2156,7 @@
         {
           "signSpan": "ank . ",
           "surface": "ank",
-          "tokenId": 216009
+          "tokenId": 352698
         }
       ]
     },
@@ -2103,7 +2227,7 @@
         {
           "signSpan": "mnm",
           "surface": "mnm",
-          "tokenId": 216010
+          "tokenId": 352699
         }
       ]
     },
@@ -2182,7 +2306,7 @@
         {
           "signSpan": "ḫsrt . ",
           "surface": "ḫsrt",
-          "tokenId": 216011
+          "tokenId": 352700
         }
       ]
     },
@@ -2252,7 +2376,7 @@
         {
           "signSpan": "w . ",
           "surface": "w",
-          "tokenId": 216012
+          "tokenId": 352701
         }
       ]
     },
@@ -2322,7 +2446,7 @@
         {
           "signSpan": "uḫy",
           "surface": "uḫy",
-          "tokenId": 216013
+          "tokenId": 352702
         }
       ]
     },
@@ -2431,7 +2555,7 @@
         {
           "signSpan": "yʿmsn . ",
           "surface": "yˤmsn",
-          "tokenId": 216014
+          "tokenId": 352703
         }
       ]
     },
@@ -2501,7 +2625,7 @@
         {
           "signSpan": "ṯmn",
           "surface": "ṯmn",
-          "tokenId": 216015
+          "tokenId": 352704
         }
       ]
     },
@@ -2547,7 +2671,7 @@
         {
           "signSpan": "w . ",
           "surface": "w",
-          "tokenId": 216016
+          "tokenId": 352705
         }
       ]
     },
@@ -2613,7 +2737,7 @@
         {
           "signSpan": "[u]ḫy   ",
           "surface": "uḫy",
-          "tokenId": 216017
+          "tokenId": 352706
         }
       ]
     },
@@ -2659,7 +2783,7 @@
         {
           "signSpan": "al . ",
           "surface": "al",
-          "tokenId": 216018
+          "tokenId": 352707
         }
       ]
     },
@@ -2782,14 +2906,14 @@
         {
           "signSpan": "ybʿrn",
           "surface": "ybˤrn",
-          "tokenId": 216019
+          "tokenId": 352708
         }
       ]
     }
   ],
   "corpus": {
-    "sha256": "354972e6cc85172eeb59faba3361f2b26ce3cb0c51705b4ae9773c5bbd4b1130",
-    "tfVersion": "0.4.0",
+    "sha256": "2d584ccc9334bca1dde79a3c2f46d8710199a025720e901013ae1a3124e5f77c",
+    "tfVersion": "0.6.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
   "schemaVersion": 4,

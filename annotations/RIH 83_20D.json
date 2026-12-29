@@ -1,0 +1,135 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A small fragment: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 269."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Part of a broken word."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "53d0db51-78fd-5486-ac41-c682b4426f8f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "315d49e9-1354-5089-a235-a3f996e7770b",
+      "target": {
+        "end": {
+          "line": "RIH 83/20D 1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "[…]gl[…]",
+        "prefix": "",
+        "start": {
+          "line": "RIH 83/20D 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[…]xnx[…]"
+      },
+      "words": [
+        {
+          "signSpan": "[…]gl[…]",
+          "surface": "gl",
+          "tokenId": 326734
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "dbb6439a-b3d6-5ff4-9476-fb5b63d9aa35",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "e794d874-4d9f-5ecb-8df4-01c6888fcf2c",
+      "target": {
+        "end": {
+          "line": "RIH 83/20D 2",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "[…]xnx[…]",
+        "prefix": "[…]gl[…]\n",
+        "start": {
+          "line": "RIH 83/20D 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[…]xnx[…]",
+          "surface": "xnx",
+          "tokenId": 326735
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "594bfd3f970f2a78ace38caf24cb1622244c21cc5cd95837b2d9320eecf09cc4",
+    "tfVersion": "0.6.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "RIH 83_20D"
+}

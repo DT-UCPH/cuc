@@ -53,7 +53,7 @@
         {
           "signSpan": "[          ]šm",
           "surface": "šm",
-          "tokenId": 220759
+          "tokenId": 357923
         }
       ]
     },
@@ -104,33 +104,22 @@
           "occurrence": 1,
           "offset": 15
         },
-        "suffix": "\nbʿlsn . bnš\nmlkt\nʿšrm\n["
+        "suffix": "\nbʿlṣn . bnš\nmlkt\nʿšrm\n["
       },
       "words": [
         {
           "signSpan": "[a]rbʿm",
           "surface": "arbˤm",
-          "tokenId": 220761
+          "tokenId": 357925
         }
       ]
     },
     {
       "alternatives": [
         {
-          "analysis": "bˤlsn/",
-          "comments": [
-            {
-              "author": "Claude",
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "DULAT lists the name as bʿlṣn."
-                }
-              ],
-              "created": "2026-12-24T15:46:30+00:00"
-            }
-          ],
-          "gloss": "Bʿlsn",
+          "analysis": "bˤlṣn/",
+          "comments": [],
+          "gloss": "Bʿlṣn",
           "id": "f631cd09-6f6a-4ba1-b981-f12d5d04f8b0",
           "language": "ugaritic",
           "lexemes": [
@@ -145,7 +134,7 @@
       ],
       "attribution": {
         "reviewer": "Claude",
-        "updated": "2026-12-24T15:46:30+00:00"
+        "updated": "2026-12-27T12:00:00+00:00"
       },
       "id": "47faa5ca-9a84-50d7-ac42-95950065369e",
       "target": {
@@ -154,7 +143,7 @@
           "occurrence": 1,
           "offset": 8
         },
-        "exact": "bʿlsn . ",
+        "exact": "bʿlṣn . ",
         "prefix": "\n[            ] [a]rbʿm\n",
         "start": {
           "line": "KTU 4.22 3",
@@ -165,9 +154,9 @@
       },
       "words": [
         {
-          "signSpan": "bʿlsn . ",
-          "surface": "bˤlsn",
-          "tokenId": 220762
+          "signSpan": "bʿlṣn . ",
+          "surface": "bˤlṣn",
+          "tokenId": 357926
         }
       ]
     },
@@ -212,7 +201,7 @@
           "offset": 11
         },
         "exact": "bnš",
-        "prefix": "      ] [a]rbʿm\nbʿlsn . ",
+        "prefix": "      ] [a]rbʿm\nbʿlṣn . ",
         "start": {
           "line": "KTU 4.22 3",
           "occurrence": 1,
@@ -224,7 +213,7 @@
         {
           "signSpan": "bnš",
           "surface": "bnš",
-          "tokenId": 220763
+          "tokenId": 357927
         }
       ]
     },
@@ -270,7 +259,7 @@
           "offset": 4
         },
         "exact": "mlkt",
-        "prefix": "  ] [a]rbʿm\nbʿlsn . bnš\n",
+        "prefix": "  ] [a]rbʿm\nbʿlṣn . bnš\n",
         "start": {
           "line": "KTU 4.22 4",
           "occurrence": 1,
@@ -282,7 +271,7 @@
         {
           "signSpan": "mlkt",
           "surface": "mlkt",
-          "tokenId": 220764
+          "tokenId": 357928
         }
       ]
     },
@@ -316,7 +305,7 @@
           "offset": 4
         },
         "exact": "ʿšrm",
-        "prefix": "a]rbʿm\nbʿlsn . bnš\nmlkt\n",
+        "prefix": "a]rbʿm\nbʿlṣn . bnš\nmlkt\n",
         "start": {
           "line": "KTU 4.22 5",
           "occurrence": 1,
@@ -328,7 +317,7 @@
         {
           "signSpan": "ʿšrm",
           "surface": "ˤšrm",
-          "tokenId": 220765
+          "tokenId": 357929
         }
       ]
     },
@@ -373,7 +362,7 @@
           "offset": 10
         },
         "exact": "[xxxx]h/it",
-        "prefix": "m\nbʿlsn . bnš\nmlkt\nʿšrm\n",
+        "prefix": "m\nbʿlṣn . bnš\nmlkt\nʿšrm\n",
         "start": {
           "line": "KTU 4.22 6",
           "occurrence": 1,
@@ -385,14 +374,14 @@
         {
           "signSpan": "[xxxx]ht",
           "surface": "xxxxht",
-          "tokenId": 220766
+          "tokenId": 357930
         }
       ]
     }
   ],
   "corpus": {
-    "sha256": "bfa0988eca8223bf607008cfcb2e20881748b6c2f41895ab2a759b1e4173b992",
-    "tfVersion": "0.4.0",
+    "sha256": "947be63e863a50d983b4715752e8a1406bc338d09a0234080d091b9facfe2052",
+    "tfVersion": "0.6.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
   "schemaVersion": 4,

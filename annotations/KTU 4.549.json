@@ -1,0 +1,182 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Either the preposition bd “in the hands of” or the end of a broken word."
+                }
+              ],
+              "created": "2026-12-27T12:35:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "ad0e40e7-5eb0-5412-91ab-21a44abe9a40",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T12:35:00+00:00"
+      },
+      "id": "a9d92b16-cbca-58a7-bd69-10ca3767285f",
+      "target": {
+        "end": {
+          "line": "KTU 4.549 1",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "[        ]bd ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.549 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "rqn ṯ[lṯ] [   ]"
+      },
+      "words": [
+        {
+          "signSpan": "[        ]bd  ",
+          "surface": "bd",
+          "tokenId": 375931
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "rqn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT. The context is broken."
+                }
+              ],
+              "created": "2026-12-27T12:35:00+00:00"
+            }
+          ],
+          "gloss": "Rqn",
+          "id": "3407330c-2b3a-5349-af5b-333a5a82e7d7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03019"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T12:35:00+00:00"
+      },
+      "id": "48935eec-f2c4-58bb-9d57-0c451480634d",
+      "target": {
+        "end": {
+          "line": "KTU 4.549 1",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "rqn ",
+        "prefix": "[        ]bd ",
+        "start": {
+          "line": "KTU 4.549 1",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "ṯ[lṯ] [   ]"
+      },
+      "words": [
+        {
+          "signSpan": "rqn ",
+          "surface": "rqn",
+          "tokenId": 375932
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯlṯ(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Partly restored: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 471."
+                }
+              ],
+              "created": "2026-12-27T12:35:00+00:00"
+            }
+          ],
+          "gloss": "three",
+          "id": "a1c60b6f-dc1d-567f-95e1-1fc67535811d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04824"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. state? case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T12:35:00+00:00"
+      },
+      "id": "1ace52cc-f403-5b64-a686-121355cdd483",
+      "target": {
+        "end": {
+          "line": "KTU 4.549 1",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "exact": "ṯ[lṯ]",
+        "prefix": "[        ]bd rqn ",
+        "start": {
+          "line": "KTU 4.549 1",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "suffix": " [   ]"
+      },
+      "words": [
+        {
+          "signSpan": "ṯ[lṯ]",
+          "surface": "ṯlṯ",
+          "tokenId": 375933
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "8e174a2e750be10714889caea332a1cece7ae6e8ab2e51191e8d0652a980c3ad",
+    "tfVersion": "0.6.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.549"
+}

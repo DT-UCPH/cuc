@@ -53,7 +53,7 @@
         {
           "signSpan": "[  ]r   ",
           "surface": "r",
-          "tokenId": 208394
+          "tokenId": 345033
         }
       ]
     },
@@ -110,7 +110,7 @@
         {
           "signSpan": "š . ",
           "surface": "š",
-          "tokenId": 208395
+          "tokenId": 345034
         }
       ]
     },
@@ -206,7 +206,7 @@
         {
           "signSpan": "ybšr . ",
           "surface": "ybšr",
-          "tokenId": 208396
+          "tokenId": 345035
         }
       ]
     },
@@ -264,7 +264,7 @@
         {
           "signSpan": "q[dš]",
           "surface": "qdš",
-          "tokenId": 208397
+          "tokenId": 345036
         }
       ]
     },
@@ -321,7 +321,7 @@
         {
           "signSpan": "[                ]th",
           "surface": "th",
-          "tokenId": 208413
+          "tokenId": 345052
         }
       ]
     },
@@ -378,7 +378,7 @@
         {
           "signSpan": "x[              ]r",
           "surface": "xr",
-          "tokenId": 208416
+          "tokenId": 345055
         }
       ]
     },
@@ -435,7 +435,7 @@
         {
           "signSpan": "bx[                   ]n",
           "surface": "bxn",
-          "tokenId": 208417
+          "tokenId": 345056
         }
       ]
     },
@@ -481,7 +481,7 @@
         {
           "signSpan": "w ",
           "surface": "w",
-          "tokenId": 208418
+          "tokenId": 345057
         }
       ]
     },
@@ -538,7 +538,7 @@
         {
           "signSpan": "ntmx[                  ]xt",
           "surface": "ntmxxt",
-          "tokenId": 208419
+          "tokenId": 345058
         }
       ]
     },
@@ -634,7 +634,7 @@
         {
           "signSpan": "ybšr . ",
           "surface": "ybšr",
-          "tokenId": 208421
+          "tokenId": 345060
         }
       ]
     },
@@ -691,7 +691,7 @@
         {
           "signSpan": "qdš ",
           "surface": "qdš",
-          "tokenId": 208422
+          "tokenId": 345061
         }
       ]
     },
@@ -748,7 +748,7 @@
         {
           "signSpan": "[   ]t  ",
           "surface": "t",
-          "tokenId": 208424
+          "tokenId": 345063
         }
       ]
     },
@@ -844,7 +844,7 @@
         {
           "signSpan": "btm . ",
           "surface": "btm",
-          "tokenId": 208425
+          "tokenId": 345064
         }
       ]
     },
@@ -901,7 +901,7 @@
         {
           "signSpan": "qdš . ",
           "surface": "qdš",
-          "tokenId": 208426
+          "tokenId": 345065
         }
       ]
     },
@@ -952,13 +952,13 @@
           "occurrence": 1,
           "offset": 19
         },
-        "suffix": "\n[     ] [b]n . qdš .kb["
+        "suffix": "\n[     ] [b]n . qdš . kb"
       },
       "words": [
         {
           "signSpan": "il[   ]   ",
           "surface": "il",
-          "tokenId": 208427
+          "tokenId": 345066
         }
       ]
     },
@@ -1009,13 +1009,13 @@
           "occurrence": 1,
           "offset": 8
         },
-        "suffix": "qdš .kb[    ]\n[     ]ʿsb"
+        "suffix": "qdš . kb[    ]\n[     ]ʿs"
       },
       "words": [
         {
           "signSpan": "[b]n   ",
           "surface": "bn",
-          "tokenId": 208429
+          "tokenId": 345068
         }
       ]
     },
@@ -1023,18 +1023,7 @@
       "alternatives": [
         {
           "analysis": "qdš(III)/",
-          "comments": [
-            {
-              "author": "Claude",
-              "content": [
-                {
-                  "kind": "text",
-                  "text": "The letters kb after the word divider begin another word, which is lost."
-                }
-              ],
-              "created": "2026-12-24T07:30:59+00:00"
-            }
-          ],
+          "comments": [],
           "gloss": "the Holy One",
           "id": "fb086ece-3d5e-4e07-965f-55d6f7ecfe48",
           "language": "ugaritic",
@@ -1046,35 +1035,91 @@
           ],
           "parallels": [],
           "pos": "DN m. sg. abs. gen.",
-          "reading": "qdš",
           "writingSystem": "alphabetic"
         }
       ],
       "attribution": {
         "reviewer": "Claude",
-        "updated": "2026-12-24T16:57:35+00:00"
+        "updated": "2026-12-27T12:00:00+00:00"
       },
       "id": "70d3c2f3-1385-5a7f-a43e-e37ade13d156",
       "target": {
         "end": {
           "line": "KTU 1.94 25",
           "occurrence": 1,
-          "offset": 28
+          "offset": 20
         },
-        "exact": "qdš .kb[    ]",
+        "exact": "qdš .",
         "prefix": " il[   ]\n[     ] [b]n . ",
         "start": {
           "line": "KTU 1.94 25",
           "occurrence": 1,
           "offset": 15
         },
+        "suffix": " kb[    ]\n[     ]ʿsb xxḥ"
+      },
+      "words": [
+        {
+          "signSpan": "qdš .",
+          "surface": "qdš",
+          "tokenId": 345069
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The beginning of a word; the rest is lost."
+                }
+              ],
+              "created": "2026-12-27T12:00:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "775c278f-20cd-5374-a1f0-416a1a3fac74",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T12:00:00+00:00"
+      },
+      "id": "74184d38-1d7a-511c-995e-5dc4383a3e5c",
+      "target": {
+        "end": {
+          "line": "KTU 1.94 25",
+          "occurrence": 1,
+          "offset": 29
+        },
+        "exact": "kb[    ]",
+        "prefix": " ]\n[     ] [b]n . qdš . ",
+        "start": {
+          "line": "KTU 1.94 25",
+          "occurrence": 1,
+          "offset": 21
+        },
         "suffix": "\n[     ]ʿsb xxḥ[        "
       },
       "words": [
         {
-          "signSpan": "qdš .kb[    ]    ",
-          "surface": "qdškb",
-          "tokenId": 208430
+          "signSpan": "kb[    ]    ",
+          "surface": "kb",
+          "tokenId": 345070
         }
       ]
     },
@@ -1119,7 +1164,7 @@
           "offset": 11
         },
         "exact": "[     ]ʿsb ",
-        "prefix": " ] [b]n . qdš .kb[    ]\n",
+        "prefix": "] [b]n . qdš . kb[    ]\n",
         "start": {
           "line": "KTU 1.94 26",
           "occurrence": 1,
@@ -1131,7 +1176,7 @@
         {
           "signSpan": "[     ]ʿsb  ",
           "surface": "ˤsb",
-          "tokenId": 208431
+          "tokenId": 345071
         }
       ]
     },
@@ -1176,7 +1221,7 @@
           "offset": 27
         },
         "exact": "xxḥ[           ]",
-        "prefix": "dš .kb[    ]\n[     ]ʿsb ",
+        "prefix": "š . kb[    ]\n[     ]ʿsb ",
         "start": {
           "line": "KTU 1.94 26",
           "occurrence": 1,
@@ -1188,7 +1233,7 @@
         {
           "signSpan": "xxḥ[           ]           ",
           "surface": "xxḥ",
-          "tokenId": 208432
+          "tokenId": 345072
         }
       ]
     },
@@ -1245,7 +1290,7 @@
         {
           "signSpan": "[     ]b   ",
           "surface": "b",
-          "tokenId": 208433
+          "tokenId": 345073
         }
       ]
     },
@@ -1302,7 +1347,7 @@
         {
           "signSpan": "yṯʿk . ",
           "surface": "yṯˤk",
-          "tokenId": 208434
+          "tokenId": 345074
         }
       ]
     },
@@ -1359,7 +1404,7 @@
         {
           "signSpan": "[     ]k   ",
           "surface": "k",
-          "tokenId": 208436
+          "tokenId": 345076
         }
       ]
     },
@@ -1405,7 +1450,7 @@
         {
           "signSpan": "w ",
           "surface": "w",
-          "tokenId": 208437
+          "tokenId": 345077
         }
       ]
     },
@@ -1476,7 +1521,7 @@
         {
           "signSpan": "tmtn[       ]       ",
           "surface": "tmtn",
-          "tokenId": 208438
+          "tokenId": 345078
         }
       ]
     },
@@ -1533,7 +1578,7 @@
         {
           "signSpan": "[   ]xẓk   ",
           "surface": "xẓk",
-          "tokenId": 208439
+          "tokenId": 345079
         }
       ]
     },
@@ -1579,7 +1624,7 @@
         {
           "signSpan": "w ",
           "surface": "w",
-          "tokenId": 208440
+          "tokenId": 345080
         }
       ]
     },
@@ -1636,7 +1681,7 @@
         {
           "signSpan": "aṯt[         ]         ",
           "surface": "aṯt",
-          "tokenId": 208441
+          "tokenId": 345081
         }
       ]
     },
@@ -1693,7 +1738,7 @@
         {
           "signSpan": "[    ]xk   ",
           "surface": "xk",
-          "tokenId": 208442
+          "tokenId": 345082
         }
       ]
     },
@@ -1739,7 +1784,7 @@
         {
           "signSpan": "w ",
           "surface": "w",
-          "tokenId": 208443
+          "tokenId": 345083
         }
       ]
     },
@@ -1796,7 +1841,7 @@
         {
           "signSpan": "šnx[        ]        ",
           "surface": "šnx",
-          "tokenId": 208444
+          "tokenId": 345084
         }
       ]
     },
@@ -1853,7 +1898,7 @@
         {
           "signSpan": "[    ]rġrm   ",
           "surface": "rġrm",
-          "tokenId": 208445
+          "tokenId": 345085
         }
       ]
     },
@@ -1899,7 +1944,7 @@
         {
           "signSpan": "l ",
           "surface": "l",
-          "tokenId": 208446
+          "tokenId": 345086
         }
       ]
     },
@@ -1956,7 +2001,7 @@
         {
           "signSpan": "pṯ[        ]        ",
           "surface": "pṯ",
-          "tokenId": 208447
+          "tokenId": 345087
         }
       ]
     },
@@ -2013,7 +2058,7 @@
         {
           "signSpan": "[    ]l  ",
           "surface": "l",
-          "tokenId": 208448
+          "tokenId": 345088
         }
       ]
     },
@@ -2070,7 +2115,7 @@
         {
           "signSpan": "šd(?)r   ",
           "surface": "šdr",
-          "tokenId": 208449
+          "tokenId": 345089
         }
       ]
     },
@@ -2127,7 +2172,7 @@
         {
           "signSpan": "ṣ(?)gx[ ] ",
           "surface": "ṣgx",
-          "tokenId": 208450
+          "tokenId": 345090
         }
       ]
     },
@@ -2184,7 +2229,7 @@
         {
           "signSpan": "[    ]w  ",
           "surface": "w",
-          "tokenId": 208451
+          "tokenId": 345091
         }
       ]
     },
@@ -2241,7 +2286,7 @@
         {
           "signSpan": "txbk . ",
           "surface": "txbk",
-          "tokenId": 208452
+          "tokenId": 345092
         }
       ]
     },
@@ -2287,7 +2332,7 @@
         {
           "signSpan": "w ",
           "surface": "w",
-          "tokenId": 208453
+          "tokenId": 345093
         }
       ]
     },
@@ -2344,7 +2389,7 @@
         {
           "signSpan": "[       ]xṯ   ",
           "surface": "xṯ",
-          "tokenId": 208455
+          "tokenId": 345095
         }
       ]
     },
@@ -2401,7 +2446,7 @@
         {
           "signSpan": "kx[            ]            ",
           "surface": "kx",
-          "tokenId": 208456
+          "tokenId": 345096
         }
       ]
     },
@@ -2458,7 +2503,7 @@
         {
           "signSpan": "[       ]ṯtm   ",
           "surface": "ṯtm",
-          "tokenId": 208457
+          "tokenId": 345097
         }
       ]
     },
@@ -2515,7 +2560,7 @@
         {
           "signSpan": "n[            ]            ",
           "surface": "n",
-          "tokenId": 208458
+          "tokenId": 345098
         }
       ]
     },
@@ -2586,7 +2631,7 @@
         {
           "signSpan": "[       ]km   ",
           "surface": "km",
-          "tokenId": 208459
+          "tokenId": 345099
         }
       ]
     },
@@ -2671,14 +2716,14 @@
         {
           "signSpan": "tʿrb[        ]        ",
           "surface": "tˤrb",
-          "tokenId": 208460
+          "tokenId": 345100
         }
       ]
     }
   ],
   "corpus": {
-    "sha256": "ed941a8aaee0a2d9077fa8d078996743287716a0230391752d5ac36de491f593",
-    "tfVersion": "0.4.0",
+    "sha256": "ea09d9f1e526ca39c0fee7c4cde530cbc20aadbf762210865646e85416a85dea",
+    "tfVersion": "0.6.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
   "schemaVersion": 4,

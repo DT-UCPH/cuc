@@ -1,0 +1,239 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯlḥny(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A list of towns with numbers. The tablet is badly worn, and only these two names can be partly read: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 567."
+                }
+              ],
+              "created": "2026-12-27T12:35:00+00:00"
+            }
+          ],
+          "gloss": "Ṯlḥny",
+          "id": "e1c3f0ef-b86e-5179-928d-5d26f821ef18",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04818"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T12:35:00+00:00"
+      },
+      "id": "12d7e941-1b07-55b3-bd95-0e6e0315a79a",
+      "target": {
+        "end": {
+          "line": "KTU 4.801 1",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "ṯlḥn[y]     ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.801 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "10\nqrt     30"
+      },
+      "words": [
+        {
+          "signSpan": "ṯlḥn[y]          ",
+          "surface": "ṯlḥny",
+          "tokenId": 383651
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "10",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2026-12-27T12:35:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "67f9bb77-af79-5a51-8339-9e135e79739c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T12:35:00+00:00"
+      },
+      "id": "d7164a14-5048-50f7-9864-e84036100742",
+      "target": {
+        "end": {
+          "line": "KTU 4.801 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "10",
+        "prefix": "ṯlḥn[y]     ",
+        "start": {
+          "line": "KTU 4.801 1",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "\nqrt     30"
+      },
+      "words": [
+        {
+          "signSpan": "10",
+          "surface": "10",
+          "tokenId": 383652
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "qrt(III)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A place-name: DULAT."
+                }
+              ],
+              "created": "2026-12-27T12:35:00+00:00"
+            }
+          ],
+          "gloss": "Qrt",
+          "id": "046c6a18-a64a-5890-b835-85097f3fa856",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02915"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T12:35:00+00:00"
+      },
+      "id": "5c2071cb-8f82-50cc-92c7-fc2bd96c8e07",
+      "target": {
+        "end": {
+          "line": "KTU 4.801 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "qrt     ",
+        "prefix": "ṯlḥn[y]     10\n",
+        "start": {
+          "line": "KTU 4.801 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "30"
+      },
+      "words": [
+        {
+          "signSpan": "qrt     ",
+          "surface": "qrt",
+          "tokenId": 383653
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "30",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2026-12-27T12:35:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "b96d4950-4db8-550a-9635-cdf3e4302cc7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T12:35:00+00:00"
+      },
+      "id": "ae6bee5d-cfd6-59ca-b106-cc6aae937aaf",
+      "target": {
+        "end": {
+          "line": "KTU 4.801 2",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "30",
+        "prefix": "ṯlḥn[y]     10\nqrt     ",
+        "start": {
+          "line": "KTU 4.801 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "30",
+          "surface": "30",
+          "tokenId": 383654
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "908f97d7432618a13ded45650bb70be8b410aa124eb0ee40742ae8c74dbead69",
+    "tfVersion": "0.6.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.801"
+}

@@ -522,3 +522,21 @@ def test_a_table_is_linted_again_only_after_a_change():
     changed = next(row for item in document["annotations"] for row in item["alternatives"] if row["analysis"].endswith("["))
     changed["pos"] = "vb G suffc. 2 f. pl."
     assert any(issue.get("alternative") == changed["id"] for issue in lint_morphology(document))
+
+
+@pytest.mark.parametrize("name", ["RIH 83_20C", "RIH 84_14[A]", "RIH 84_[30B]", "RIH 97_01 + 97_02"])
+def test_a_tablet_without_a_ktu_number_goes_by_its_excavation_number(name):
+    label = name.replace("_", "/")
+    source = TabletSource(name, "0.5.0", f"#--- {label} II:3\n10\til\til\til\n")
+    legacy = f"# {label} II:3\n" + row(10, "il", "il", "il/", extra=("", ""))
+    document, issues = import_tablet(legacy, source)
+    assert issues == validate_document(document, source) == []
+    assert document["tablet"] == name
+    assert document["annotations"][0]["target"]["start"]["line"] == f"{label} II:3"
+
+
+@pytest.mark.parametrize("name", ["RIH 83/20C", "RIH ../x", "RIH 83", "1.5"])
+def test_other_tablet_names_are_refused(name):
+    document = {"schemaVersion": 4, "tablet": name, "annotations": [],
+                "corpus": {"tfVersion": "0.5.0", "transcription": "cuc-sign-span-v1", "sha256": "0" * 64}}
+    assert validate_document(document)

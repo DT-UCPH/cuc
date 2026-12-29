@@ -1,0 +1,219 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A small fragment: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 172."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken word."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "6391be9a-52dd-5d3b-86cf-7128d40747c7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "400ae5a2-daa9-5ac9-af33-bf6989abec06",
+      "target": {
+        "end": {
+          "line": "RIH 86/02 1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "[…]ṯr . ",
+        "prefix": "",
+        "start": {
+          "line": "RIH 86/02 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "yn[…]\n[…]. šmn[…]"
+      },
+      "words": [
+        {
+          "signSpan": "[…]ṯr   ",
+          "surface": "ṯr",
+          "tokenId": 326561
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Wine”, or the beginning of a personal name: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 173."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "wine",
+          "id": "04be37b5-afb2-5e32-9b89-89265b596f16",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03607"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. state? case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "9f6e0df3-a40f-54bb-82af-cd3d1bb13b51",
+      "target": {
+        "end": {
+          "line": "RIH 86/02 1",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "yn[…]",
+        "prefix": "[…]ṯr . ",
+        "start": {
+          "line": "RIH 86/02 1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\n[…]. šmn[…]"
+      },
+      "words": [
+        {
+          "signSpan": "yn[…]",
+          "surface": "yn",
+          "tokenId": 326562
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šmn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Oil” or a personal name: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 173."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "oil",
+          "id": "8b001742-05a9-55ec-b144-d044078c9ec8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03934",
+              "sense": "ULR-03934-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. state? case?",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "šmn(IV)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Oil” or a personal name: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 173."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "Shamunu",
+          "id": "1b43f1b5-bc55-5530-b09c-28ecb7146669",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03937"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "fa7a0b7b-902a-56e6-baeb-c98d86a24746",
+      "target": {
+        "end": {
+          "line": "RIH 86/02 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "šmn[…]",
+        "prefix": "[…]ṯr . yn[…]\n[…]. ",
+        "start": {
+          "line": "RIH 86/02 2",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "šmn[…]",
+          "surface": "šmn",
+          "tokenId": 326564
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "ddd352393ad892dafd59e4cb1fe69868d108fbb63ca8e3ebebb439423064dd9a",
+    "tfVersion": "0.6.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "RIH 86_02"
+}

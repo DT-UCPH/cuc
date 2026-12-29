@@ -1,0 +1,776 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A fragment, probably a record of debts: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 124."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Either the preposition l or the end of ʿl “owed by”."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "2ff6fc32-636f-5b73-9381-9b4305825621",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "ea128cd4-032b-5542-ae42-6eedaa61faa0",
+      "target": {
+        "end": {
+          "line": "RIH 89/01 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "[…]l . ",
+        "prefix": "",
+        "start": {
+          "line": "RIH 89/01 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ynḥm\n[…]lṯ [.?] mat [.?]"
+      },
+      "words": [
+        {
+          "signSpan": "[…]l   ",
+          "surface": "l",
+          "tokenId": 326236
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ynḥm/",
+          "comments": [],
+          "gloss": "Yanḥammu",
+          "id": "5287c151-73ca-589d-b186-c7d2748ae3c9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03612"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "3e6290c2-45fe-5988-a270-dbfa3eb6d0a2",
+      "target": {
+        "end": {
+          "line": "RIH 89/01 1",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "ynḥm",
+        "prefix": "[…]l . ",
+        "start": {
+          "line": "RIH 89/01 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\n[…]lṯ [.?] mat [.?] w\n["
+      },
+      "words": [
+        {
+          "signSpan": "ynḥm",
+          "surface": "ynḥm",
+          "tokenId": 326237
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken word. Before “hundred” it is perhaps the numeral ṯlṯ “three”."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "f11314eb-a302-528d-ae23-aa05fe667cc1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "ff0cfc6c-8896-5af9-aefb-f28cbf6e864c",
+      "target": {
+        "end": {
+          "line": "RIH 89/01 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "[…]lṯ [.?] ",
+        "prefix": "[…]l . ynḥm\n",
+        "start": {
+          "line": "RIH 89/01 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "mat [.?] w\n[…   ] m\n[…]x"
+      },
+      "words": [
+        {
+          "signSpan": "[…]lṯ [.?]  ",
+          "surface": "lṯ",
+          "tokenId": 326238
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "m(i&at/",
+          "comments": [],
+          "gloss": "hundred",
+          "id": "722bd14e-614e-52a3-8fc5-8a384717b074",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02137"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. f. pl. state? case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "adc1e162-6cfd-5622-962a-71e3e091838d",
+      "target": {
+        "end": {
+          "line": "RIH 89/01 2",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "mat [.?] ",
+        "prefix": "[…]l . ynḥm\n[…]lṯ [.?] ",
+        "start": {
+          "line": "RIH 89/01 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "w\n[…   ] m\n[…]x[.?] dt\n["
+      },
+      "words": [
+        {
+          "signSpan": "mat [.?]  ",
+          "surface": "mat",
+          "tokenId": 326239
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "13045bcf-2357-561e-a1e2-8c16fa9704c9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "99dae13c-71d1-53e1-b534-35f50fb08f51",
+      "target": {
+        "end": {
+          "line": "RIH 89/01 2",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "exact": "w",
+        "prefix": "nḥm\n[…]lṯ [.?] mat [.?] ",
+        "start": {
+          "line": "RIH 89/01 2",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "suffix": "\n[…   ] m\n[…]x[.?] dt\n[…"
+      },
+      "words": [
+        {
+          "signSpan": "w",
+          "surface": "w",
+          "tokenId": 326240
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A single sign or word in a broken context."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "6f21956b-efed-5f38-9a6a-09baedcffe93",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "5a01526c-f369-53dd-8042-74e427a52b82",
+      "target": {
+        "end": {
+          "line": "RIH 89/01 3",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "m",
+        "prefix": " [.?] mat [.?] w\n[…   ] ",
+        "start": {
+          "line": "RIH 89/01 3",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\n[…]x[.?] dt\n[…         "
+      },
+      "words": [
+        {
+          "signSpan": "m",
+          "surface": "m",
+          "tokenId": 326242
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "601070b9-b792-525a-990a-51ba34fc2298",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "053448d1-95d8-58e1-9262-ab033861b119",
+      "target": {
+        "end": {
+          "line": "RIH 89/01 4",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "[…]x[.?] ",
+        "prefix": ".?] mat [.?] w\n[…   ] m\n",
+        "start": {
+          "line": "RIH 89/01 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "dt\n[…             ]\n[… ]"
+      },
+      "words": [
+        {
+          "signSpan": "[…]x[.?]  ",
+          "surface": "x",
+          "tokenId": 326243
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A single sign or word in a broken context."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "e8cea923-5d3c-5c5e-aa6f-e55014323347",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "f2383873-ec7c-502e-92c3-5c0ab431cb82",
+      "target": {
+        "end": {
+          "line": "RIH 89/01 4",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "dt",
+        "prefix": ".?] w\n[…   ] m\n[…]x[.?] ",
+        "start": {
+          "line": "RIH 89/01 4",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\n[…             ]\n[… ] x"
+      },
+      "words": [
+        {
+          "signSpan": "dt",
+          "surface": "dt",
+          "tokenId": 326244
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "73d1afcb-379d-5204-aa00-ab89ae15b3dc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "15e9955e-2617-5c48-8fda-e5d90858a885",
+      "target": {
+        "end": {
+          "line": "RIH 89/01 6",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "x[ ]",
+        "prefix": "t\n[…             ]\n[… ] ",
+        "start": {
+          "line": "RIH 89/01 6",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "\n[…]šm\n[… ] p\n[…]. ʿl . "
+      },
+      "words": [
+        {
+          "signSpan": "x[ ] ",
+          "surface": "x",
+          "tokenId": 326247
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken word."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "94d61751-fb5d-58f9-aa2b-8e7c2726c250",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "29e8a40b-5529-52af-9cfb-95073d57cea1",
+      "target": {
+        "end": {
+          "line": "RIH 89/01 7",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "[…]šm",
+        "prefix": "            ]\n[… ] x[ ]\n",
+        "start": {
+          "line": "RIH 89/01 7",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[… ] p\n[…]. ʿl . ṯbil\n["
+      },
+      "words": [
+        {
+          "signSpan": "[…]šm",
+          "surface": "šm",
+          "tokenId": 326248
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A single sign or word in a broken context."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "5d2a6bd6-212f-59f0-8191-16783f630136",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "decff45f-a7d5-565f-8765-3ff99d9494cd",
+      "target": {
+        "end": {
+          "line": "RIH 89/01 8",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "p",
+        "prefix": " ]\n[… ] x[ ]\n[…]šm\n[… ] ",
+        "start": {
+          "line": "RIH 89/01 8",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "\n[…]. ʿl . ṯbil\n[…]xdy"
+      },
+      "words": [
+        {
+          "signSpan": "p",
+          "surface": "p",
+          "tokenId": 326250
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤl(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Owed by Ṯbil”: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 124."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "owed by",
+          "id": "5d1a9b42-3196-5db2-a1a3-5132606cd9bc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04129",
+              "sense": "ULR-04129-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "5f7d35af-f5d9-5702-9766-3ceb4b7f4c3a",
+      "target": {
+        "end": {
+          "line": "RIH 89/01 9",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "ʿl . ",
+        "prefix": " x[ ]\n[…]šm\n[… ] p\n[…]. ",
+        "start": {
+          "line": "RIH 89/01 9",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "ṯbil\n[…]xdy"
+      },
+      "words": [
+        {
+          "signSpan": "ʿl . ",
+          "surface": "ˤl",
+          "tokenId": 326252
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯbil(I)/",
+          "comments": [],
+          "gloss": "Ṯbil",
+          "id": "046e6d5d-93a2-5f33-ba26-709cdf18b591",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04758"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "78e93367-8d5d-576a-a5d2-c0270c2d9525",
+      "target": {
+        "end": {
+          "line": "RIH 89/01 9",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "ṯbil",
+        "prefix": "\n[…]šm\n[… ] p\n[…]. ʿl . ",
+        "start": {
+          "line": "RIH 89/01 9",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "\n[…]xdy"
+      },
+      "words": [
+        {
+          "signSpan": "ṯbil",
+          "surface": "ṯbil",
+          "tokenId": 326253
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2026-12-27T13:20:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "e88650ea-e3a6-5234-af80-abd59c5212df",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T13:20:00+00:00"
+      },
+      "id": "6847c9cf-6ef7-5539-9788-ae1e455d8a76",
+      "target": {
+        "end": {
+          "line": "RIH 89/01 10",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "[…]xdy",
+        "prefix": "m\n[… ] p\n[…]. ʿl . ṯbil\n",
+        "start": {
+          "line": "RIH 89/01 10",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[…]xdy",
+          "surface": "xdy",
+          "tokenId": 326254
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "17efe120af0c2d6ef0da373254b16529f4924b47898bb10662a7c3a9f51928b5",
+    "tfVersion": "0.6.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "RIH 89_01"
+}

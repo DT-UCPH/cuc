@@ -53,7 +53,7 @@
         {
           "signSpan": "[xxxxxx]ṭx[xx]",
           "surface": "xxxxxxṭxxx",
-          "tokenId": 214184
+          "tokenId": 350857
         }
       ]
     },
@@ -110,7 +110,7 @@
         {
           "signSpan": "[xxxxx]xmt",
           "surface": "xxxxxxmt",
-          "tokenId": 214185
+          "tokenId": 350858
         }
       ]
     },
@@ -167,7 +167,7 @@
         {
           "signSpan": "bk[xxx]t   ",
           "surface": "bkxxxt",
-          "tokenId": 214186
+          "tokenId": 350859
         }
       ]
     },
@@ -237,7 +237,7 @@
         {
           "signSpan": "yqḥ[      ]      ",
           "surface": "yqḥ",
-          "tokenId": 214187
+          "tokenId": 350860
         }
       ]
     },
@@ -294,7 +294,7 @@
         {
           "signSpan": "w ",
           "surface": "w",
-          "tokenId": 214188
+          "tokenId": 350861
         }
       ]
     },
@@ -351,7 +351,7 @@
         {
           "signSpan": "ʿ[xxx]x   ",
           "surface": "ˤxxxx",
-          "tokenId": 214189
+          "tokenId": 350862
         }
       ]
     },
@@ -408,7 +408,7 @@
         {
           "signSpan": "rkb[    ]    ",
           "surface": "rkb",
-          "tokenId": 214190
+          "tokenId": 350863
         }
       ]
     },
@@ -465,7 +465,7 @@
         {
           "signSpan": "d[       ]       ",
           "surface": "d",
-          "tokenId": 214192
+          "tokenId": 350865
         }
       ]
     },
@@ -516,13 +516,13 @@
           "occurrence": 1,
           "offset": 0
         },
-        "suffix": "\nw tšt . qdnt . š[. ] [ "
+        "suffix": "\nw tšt . qdnt . š[     ]"
       },
       "words": [
         {
           "signSpan": "bql[xx]xxk",
           "surface": "bqlxxxxk",
-          "tokenId": 214193
+          "tokenId": 350866
         }
       ]
     },
@@ -573,13 +573,13 @@
           "occurrence": 1,
           "offset": 0
         },
-        "suffix": "tšt . qdnt . š[. ] [    "
+        "suffix": "tšt . qdnt . š[     ]\nhm"
       },
       "words": [
         {
           "signSpan": "w ",
           "surface": "w",
-          "tokenId": 214194
+          "tokenId": 350867
         }
       ]
     },
@@ -643,13 +643,13 @@
           "occurrence": 1,
           "offset": 2
         },
-        "suffix": "qdnt . š[. ] [    ]\nhm\nw"
+        "suffix": "qdnt . š[     ]\nhm\nw yḥ "
       },
       "words": [
         {
           "signSpan": "tšt . ",
           "surface": "tšt",
-          "tokenId": 214195
+          "tokenId": 350868
         }
       ]
     },
@@ -700,13 +700,13 @@
           "occurrence": 1,
           "offset": 8
         },
-        "suffix": "š[. ] [    ]\nhm\nw yḥ . m"
+        "suffix": "š[     ]\nhm\nw yḥ . mlk\nw"
       },
       "words": [
         {
           "signSpan": "qdnt . ",
           "surface": "qdnt",
-          "tokenId": 214196
+          "tokenId": 350869
         }
       ]
     },
@@ -748,22 +748,22 @@
         "end": {
           "line": "KTU 2.7 7",
           "occurrence": 1,
-          "offset": 20
+          "offset": 23
         },
-        "exact": "š[. ]",
+        "exact": "š[     ]",
         "prefix": "l[xx]xxk\nw tšt . qdnt . ",
         "start": {
           "line": "KTU 2.7 7",
           "occurrence": 1,
           "offset": 15
         },
-        "suffix": " [    ]\nhm\nw yḥ . mlk\nw "
+        "suffix": "\nhm\nw yḥ . mlk\nw ikm . k"
       },
       "words": [
         {
-          "signSpan": "š[ ] ",
+          "signSpan": "š[     ]     ",
           "surface": "š",
-          "tokenId": 214197
+          "tokenId": 350870
         }
       ]
     },
@@ -809,7 +809,7 @@
           "offset": 2
         },
         "exact": "hm",
-        "prefix": "t . qdnt . š[. ] [    ]\n",
+        "prefix": "w tšt . qdnt . š[     ]\n",
         "start": {
           "line": "KTU 2.7 8",
           "occurrence": 1,
@@ -821,7 +821,7 @@
         {
           "signSpan": "hm",
           "surface": "hm",
-          "tokenId": 214199
+          "tokenId": 350871
         }
       ]
     },
@@ -855,7 +855,7 @@
           "offset": 2
         },
         "exact": "w ",
-        "prefix": " qdnt . š[. ] [    ]\nhm\n",
+        "prefix": "št . qdnt . š[     ]\nhm\n",
         "start": {
           "line": "KTU 2.7 9",
           "occurrence": 1,
@@ -867,7 +867,7 @@
         {
           "signSpan": "w ",
           "surface": "w",
-          "tokenId": 214200
+          "tokenId": 350872
         }
       ]
     },
@@ -926,7 +926,7 @@
           "offset": 7
         },
         "exact": "yḥ . ",
-        "prefix": "dnt . š[. ] [    ]\nhm\nw ",
+        "prefix": " . qdnt . š[     ]\nhm\nw ",
         "start": {
           "line": "KTU 2.7 9",
           "occurrence": 1,
@@ -938,7 +938,7 @@
         {
           "signSpan": "yḥ . ",
           "surface": "yḥ",
-          "tokenId": 214201
+          "tokenId": 350873
         }
       ]
     },
@@ -996,7 +996,7 @@
           "offset": 10
         },
         "exact": "mlk",
-        "prefix": " š[. ] [    ]\nhm\nw yḥ . ",
+        "prefix": "nt . š[     ]\nhm\nw yḥ . ",
         "start": {
           "line": "KTU 2.7 9",
           "occurrence": 1,
@@ -1008,7 +1008,7 @@
         {
           "signSpan": "mlk",
           "surface": "mlk",
-          "tokenId": 214202
+          "tokenId": 350874
         }
       ]
     },
@@ -1042,7 +1042,7 @@
           "offset": 2
         },
         "exact": "w ",
-        "prefix": " ] [    ]\nhm\nw yḥ . mlk\n",
+        "prefix": " š[     ]\nhm\nw yḥ . mlk\n",
         "start": {
           "line": "KTU 2.7 10",
           "occurrence": 1,
@@ -1054,7 +1054,7 @@
         {
           "signSpan": "w ",
           "surface": "w",
-          "tokenId": 214203
+          "tokenId": 350875
         }
       ]
     },
@@ -1112,7 +1112,7 @@
           "offset": 8
         },
         "exact": "ikm . ",
-        "prefix": " [    ]\nhm\nw yḥ . mlk\nw ",
+        "prefix": "[     ]\nhm\nw yḥ . mlk\nw ",
         "start": {
           "line": "KTU 2.7 10",
           "occurrence": 1,
@@ -1124,7 +1124,7 @@
         {
           "signSpan": "ikm . ",
           "surface": "ikm",
-          "tokenId": 214204
+          "tokenId": 350876
         }
       ]
     },
@@ -1217,7 +1217,7 @@
         {
           "signSpan": "kn . ",
           "surface": "kn",
-          "tokenId": 214205
+          "tokenId": 350877
         }
       ]
     },
@@ -1263,7 +1263,7 @@
         {
           "signSpan": "w ",
           "surface": "w",
-          "tokenId": 214206
+          "tokenId": 350878
         }
       ]
     },
@@ -1372,7 +1372,7 @@
         {
           "signSpan": "ʿbd . ",
           "surface": "ˤbd",
-          "tokenId": 214207
+          "tokenId": 350879
         }
       ]
     },
@@ -1438,7 +1438,7 @@
         {
           "signSpan": "ilm[   ]   ",
           "surface": "ilm",
-          "tokenId": 214208
+          "tokenId": 350880
         }
       ]
     },
@@ -1536,14 +1536,14 @@
         {
           "signSpan": "tšknnnn",
           "surface": "tšknnnn",
-          "tokenId": 214209
+          "tokenId": 350881
         }
       ]
     }
   ],
   "corpus": {
-    "sha256": "0c783c113bbf43256e5c003342fd36318a95935c732dadec2e8623eb35c140ec",
-    "tfVersion": "0.4.0",
+    "sha256": "d5d4b650dc178fc0f2adf39a65b45c72f14ad4283214368a63b75c032cc5e6cc",
+    "tfVersion": "0.6.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
   "schemaVersion": 4,

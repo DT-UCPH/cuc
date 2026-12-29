@@ -59,6 +59,8 @@ class TabletSource:
         languages: dict | None = None,
     ):
         self.tablet = tablet
+        # File names have _ for the slash of an excavation number: RIH 83_20C has the lines of RIH 83/20C.
+        name = tablet.replace("_", "/")
         # Word languages from TF, keyed by token. Words TF labels Ugaritic are
         # omitted; None means the export predates word languages. They are
         # kept out of the corpus fingerprint so existing files stay valid.
@@ -85,7 +87,7 @@ class TabletSource:
             if raw.startswith("#"):
                 absolute_offset += finish_line()
                 line = raw.split("\t", 1)[0].partition(" ")[2]
-                if line != tablet and not line.startswith(tablet + " "):
+                if line != name and not line.startswith(name + " "):
                     raise ValueError(f"Unexpected source line {line!r} for {tablet}")
                 occurrences[line] += 1
                 fingerprint.append(line)

@@ -54,7 +54,7 @@
         {
           "signSpan": "tḥm ",
           "surface": "tḥm",
-          "tokenId": 218702
+          "tokenId": 355734
         }
       ]
     },
@@ -111,7 +111,7 @@
         {
           "signSpan": "l . ",
           "surface": "l",
-          "tokenId": 218704
+          "tokenId": 355736
         }
       ]
     },
@@ -169,7 +169,7 @@
         {
           "signSpan": "r[gm]",
           "surface": "rgm",
-          "tokenId": 218706
+          "tokenId": 355738
         }
       ]
     },
@@ -226,7 +226,7 @@
         {
           "signSpan": "ax[    ]    ",
           "surface": "ax",
-          "tokenId": 218710
+          "tokenId": 355742
         }
       ]
     },
@@ -277,13 +277,13 @@
           "occurrence": 1,
           "offset": 0
         },
-        "suffix": "ḥtṯ\nw . kbl . xbr\nbd . y"
+        "suffix": "ḥtṯ\nw . kbl . xbr[?]\nbd "
       },
       "words": [
         {
           "signSpan": "ḫpn . ",
           "surface": "ḫpn",
-          "tokenId": 218711
+          "tokenId": 355743
         }
       ]
     },
@@ -334,13 +334,13 @@
           "occurrence": 1,
           "offset": 6
         },
-        "suffix": "\nw . kbl . xbr\nbd . yšn "
+        "suffix": "\nw . kbl . xbr[?]\nbd . y"
       },
       "words": [
         {
           "signSpan": "ḥtṯ",
           "surface": "ḥtṯ",
-          "tokenId": 218712
+          "tokenId": 355744
         }
       ]
     },
@@ -380,13 +380,13 @@
           "occurrence": 1,
           "offset": 0
         },
-        "suffix": "kbl . xbr\nbd . yšn . štn"
+        "suffix": "kbl . xbr[?]\nbd . yšn . "
       },
       "words": [
         {
           "signSpan": "w . ",
           "surface": "w",
-          "tokenId": 218713
+          "tokenId": 355745
         }
       ]
     },
@@ -437,13 +437,13 @@
           "occurrence": 1,
           "offset": 4
         },
-        "suffix": "xbr\nbd . yšn . štn"
+        "suffix": "xbr[?]\nbd . yšn . štn"
       },
       "words": [
         {
           "signSpan": "kbl . ",
           "surface": "kbl",
-          "tokenId": 218714
+          "tokenId": 355746
         }
       ]
     },
@@ -485,9 +485,9 @@
         "end": {
           "line": "KTU 2.109 7",
           "occurrence": 1,
-          "offset": 13
+          "offset": 16
         },
-        "exact": "xbr",
+        "exact": "xbr[?]",
         "prefix": "  ]\nḫpn . ḥtṯ\nw . kbl . ",
         "start": {
           "line": "KTU 2.109 7",
@@ -498,9 +498,9 @@
       },
       "words": [
         {
-          "signSpan": "xbr",
+          "signSpan": "xbr[?]",
           "surface": "xbr",
-          "tokenId": 218715
+          "tokenId": 355747
         }
       ]
     },
@@ -545,7 +545,7 @@
           "offset": 5
         },
         "exact": "bd . ",
-        "prefix": "ḫpn . ḥtṯ\nw . kbl . xbr\n",
+        "prefix": " . ḥtṯ\nw . kbl . xbr[?]\n",
         "start": {
           "line": "KTU 2.109 8",
           "occurrence": 1,
@@ -557,7 +557,7 @@
         {
           "signSpan": "bd . ",
           "surface": "bd",
-          "tokenId": 218716
+          "tokenId": 355748
         }
       ]
     },
@@ -602,7 +602,7 @@
           "offset": 11
         },
         "exact": "yšn . ",
-        "prefix": " ḥtṯ\nw . kbl . xbr\nbd . ",
+        "prefix": "ṯ\nw . kbl . xbr[?]\nbd . ",
         "start": {
           "line": "KTU 2.109 8",
           "occurrence": 1,
@@ -614,7 +614,7 @@
         {
           "signSpan": "yšn . ",
           "surface": "yšn",
-          "tokenId": 218717
+          "tokenId": 355749
         }
       ]
     },
@@ -669,7 +669,7 @@
           "offset": 14
         },
         "exact": "štn",
-        "prefix": " . kbl . xbr\nbd . yšn . ",
+        "prefix": "kbl . xbr[?]\nbd . yšn . ",
         "start": {
           "line": "KTU 2.109 8",
           "occurrence": 1,
@@ -681,14 +681,14 @@
         {
           "signSpan": "štn",
           "surface": "štn",
-          "tokenId": 218718
+          "tokenId": 355750
         }
       ]
     }
   ],
   "corpus": {
-    "sha256": "947f94a179b933ef7eaf4f4d9f8ee88597c1de0f2686642d508ccbfad7bd457a",
-    "tfVersion": "0.4.0",
+    "sha256": "addc973b28451a136f84e97ca290c8559c9559d29baaa1ccf4f86480924145e0",
+    "tfVersion": "0.6.0",
     "transcription": "cuc-reviewer-reading-v1"
   },
   "schemaVersion": 4,

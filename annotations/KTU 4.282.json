@@ -1,0 +1,3015 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "arbˤ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A record of fields and vineyards that belong to certain persons: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 371–372."
+                }
+              ],
+              "created": "2026-12-27T22:04:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“14 (measures) of land”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "399"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 399"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-27T22:04:00+00:00"
+            }
+          ],
+          "gloss": "four",
+          "id": "c99b1aa7-3a69-5e41-aced-87c81a60e364",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00851"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "883a1007-8d56-56a5-a9e8-3081c061af4e",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "arbʿ . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.282 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ʿšrh . šd[[m]]\nw . kmsk "
+      },
+      "words": [
+        {
+          "signSpan": "arbʿ . ",
+          "surface": "arbˤ",
+          "tokenId": 368783
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤšrh/",
+          "comments": [],
+          "gloss": "-teen",
+          "id": "b6641cb5-7400-5625-8014-35739deb02b3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05453"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "94838f21-e5e0-59b8-9a4c-681f402f646f",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "ʿšrh . ",
+        "prefix": "arbʿ . ",
+        "start": {
+          "line": "KTU 4.282 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "šd[[m]]\nw . kmsk . d . i"
+      },
+      "words": [
+        {
+          "signSpan": "ʿšrh . ",
+          "surface": "ˤšrh",
+          "tokenId": 368784
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šd(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The scribe wrote šdm and erased the last letter: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 371. DULAT, p. 797–798, sees here a measure, “strip”; Tropper sees “field”, with the measure šir left out: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "414"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 414"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-27T22:04:00+00:00"
+            }
+          ],
+          "gloss": "strip of land, a measure of area",
+          "id": "b6913616-d454-5f4b-b8d6-402eeb263b5d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03875"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "reading": "šd",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "95927047-c07e-5831-89bb-4e2a7a3d8b85",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 1",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "exact": "šd[[m]]",
+        "prefix": "arbʿ . ʿšrh . ",
+        "start": {
+          "line": "KTU 4.282 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "\nw . kmsk . d . iwrkl\nṯl"
+      },
+      "words": [
+        {
+          "signSpan": "šd[[m]]",
+          "surface": "šdm",
+          "tokenId": 368785
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "4c084dd6-d6a1-5068-86a8-4e13524d5826",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "31307aaa-8489-5410-bc55-5d1c2685780b",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 2",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "w . ",
+        "prefix": "arbʿ . ʿšrh . šd[[m]]\n",
+        "start": {
+          "line": "KTU 4.282 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "kmsk . d . iwrkl\nṯlṯ . š"
+      },
+      "words": [
+        {
+          "signSpan": "w . ",
+          "surface": "w",
+          "tokenId": 368786
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "kmsk/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Two thirds (of a šir)”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "376"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 376"
+                },
+                {
+                  "kind": "text",
+                  "text": "; a small measure: DULAT, p. 441–442."
+                }
+              ],
+              "created": "2026-12-27T22:04:00+00:00"
+            }
+          ],
+          "gloss": "a part, probably two thirds",
+          "id": "74f7d931-f15a-5cbf-ab8c-b9ec788126b5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01830"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "1d7b32d7-9036-5958-a5da-d9acbccc6167",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "kmsk . ",
+        "prefix": "bʿ . ʿšrh . šd[[m]]\nw . ",
+        "start": {
+          "line": "KTU 4.282 2",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "d . iwrkl\nṯlṯ . šd . d ."
+      },
+      "words": [
+        {
+          "signSpan": "kmsk . ",
+          "surface": "kmsk",
+          "tokenId": 368787
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comments": [],
+          "gloss": "(the one) of, belonging to",
+          "id": "9831a28b-cb6b-5920-99e5-7e73f4f9b252",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. m. sg. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "c8fc6ed1-c69f-5976-9ecf-b1edec2313a5",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 2",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "d . ",
+        "prefix": "rh . šd[[m]]\nw . kmsk . ",
+        "start": {
+          "line": "KTU 4.282 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "iwrkl\nṯlṯ . šd . d . bn "
+      },
+      "words": [
+        {
+          "signSpan": "d . ",
+          "surface": "d",
+          "tokenId": 368788
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "iwrkl/",
+          "comments": [],
+          "gloss": "Iwrkl",
+          "id": "23dde878-ccca-585e-87d2-ae3de40581d6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01671"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "817053b4-3b7c-5785-a294-12d46ce7438b",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 2",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "iwrkl",
+        "prefix": " šd[[m]]\nw . kmsk . d . ",
+        "start": {
+          "line": "KTU 4.282 2",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "suffix": "\nṯlṯ . šd . d . bn . mlk"
+      },
+      "words": [
+        {
+          "signSpan": "iwrkl",
+          "surface": "iwrkl",
+          "tokenId": 368789
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯlṯ(I)/",
+          "comments": [],
+          "gloss": "three",
+          "id": "355c8546-9ddb-53ee-aa58-ec363f11df8f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04824"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "554d18ca-ce9e-5129-b7a9-2ee94c62ec00",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ṯlṯ . ",
+        "prefix": "]]\nw . kmsk . d . iwrkl\n",
+        "start": {
+          "line": "KTU 4.282 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "šd . d . bn . mlkyy\nkmsk"
+      },
+      "words": [
+        {
+          "signSpan": "ṯlṯ . ",
+          "surface": "ṯlṯ",
+          "tokenId": 368790
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šd(II)/",
+          "comments": [],
+          "gloss": "strip of land, a measure of area",
+          "id": "0de2468b-4cdc-585b-8142-3a18d66074c5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03875"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "326b6ad5-080a-51fb-8ded-3a49afede4a4",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 3",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "šd . ",
+        "prefix": " kmsk . d . iwrkl\nṯlṯ . ",
+        "start": {
+          "line": "KTU 4.282 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "d . bn . mlkyy\nkmsk . šd"
+      },
+      "words": [
+        {
+          "signSpan": "šd . ",
+          "surface": "šd",
+          "tokenId": 368791
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comments": [],
+          "gloss": "(the one) of, belonging to",
+          "id": "37a59462-ad59-5132-88e8-93ab3548f6d9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. m. sg. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "ea90703b-ebe2-5ad0-a00e-298b74a8f67e",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 3",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "d . ",
+        "prefix": " . d . iwrkl\nṯlṯ . šd . ",
+        "start": {
+          "line": "KTU 4.282 3",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "bn . mlkyy\nkmsk . šd . i"
+      },
+      "words": [
+        {
+          "signSpan": "d . ",
+          "surface": "d",
+          "tokenId": 368792
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [],
+          "gloss": "son",
+          "id": "98992ddc-1aba-5a30-b65f-7d4b0c3b34d5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "8ad51cff-f453-5698-84e5-d7d4bd6f12b0",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 3",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "bn . ",
+        "prefix": " . iwrkl\nṯlṯ . šd . d . ",
+        "start": {
+          "line": "KTU 4.282 3",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "suffix": "mlkyy\nkmsk . šd . iḫmn\nš"
+      },
+      "words": [
+        {
+          "signSpan": "bn . ",
+          "surface": "bn",
+          "tokenId": 368793
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mlkyy/",
+          "comments": [],
+          "gloss": "Mlkyy",
+          "id": "de43f87f-08ef-5b88-810f-a7d6d75c3f99",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02180"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "7205680c-8c2d-5bd3-9bdb-f965cc9c4a7e",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 3",
+          "occurrence": 1,
+          "offset": 25
+        },
+        "exact": "mlkyy",
+        "prefix": "rkl\nṯlṯ . šd . d . bn . ",
+        "start": {
+          "line": "KTU 4.282 3",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "suffix": "\nkmsk . šd . iḫmn\nširm ."
+      },
+      "words": [
+        {
+          "signSpan": "mlkyy",
+          "surface": "mlkyy",
+          "tokenId": 368794
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "kmsk/",
+          "comments": [],
+          "gloss": "a part, probably two thirds",
+          "id": "3331ccb5-b769-5110-abfa-ca4c52e889b7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01830"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "5f53775e-7b61-5c89-9b23-301e514adc86",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 4",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "kmsk . ",
+        "prefix": "ṯ . šd . d . bn . mlkyy\n",
+        "start": {
+          "line": "KTU 4.282 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "šd . iḫmn\nširm . šd . kh"
+      },
+      "words": [
+        {
+          "signSpan": "kmsk . ",
+          "surface": "kmsk",
+          "tokenId": 368795
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šd(II)/",
+          "comments": [],
+          "gloss": "strip of land, a measure of area",
+          "id": "52a81a00-f487-5ab5-910c-256089e8bbdd",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03875"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "08229887-38b1-5591-a72d-95676b3e78e0",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 4",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "šd . ",
+        "prefix": ". d . bn . mlkyy\nkmsk . ",
+        "start": {
+          "line": "KTU 4.282 4",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "iḫmn\nširm . šd . khn\nṯlṯ"
+      },
+      "words": [
+        {
+          "signSpan": "šd . ",
+          "surface": "šd",
+          "tokenId": 368796
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "iḫmn/",
+          "comments": [],
+          "gloss": "ʾḫmn",
+          "id": "86abcb9a-e1dc-5edc-8ba8-e257d985ce02",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00609"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "a7681015-9855-5040-856e-d7543b35b458",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 4",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "iḫmn",
+        "prefix": " bn . mlkyy\nkmsk . šd . ",
+        "start": {
+          "line": "KTU 4.282 4",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "\nširm . šd . khn\nṯlṯ . š"
+      },
+      "words": [
+        {
+          "signSpan": "iḫmn",
+          "surface": "iḫmn",
+          "tokenId": 368797
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šir(II)/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Two šir of land”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "409"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 409"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-27T22:04:00+00:00"
+            }
+          ],
+          "gloss": "a measure of area",
+          "id": "9b91c820-e7fa-5733-a421-860f138afbf1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03891"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. du. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "0ba37aef-5ef0-5489-940f-3845b9b5ef76",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 5",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "širm . ",
+        "prefix": " mlkyy\nkmsk . šd . iḫmn\n",
+        "start": {
+          "line": "KTU 4.282 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "šd . khn\nṯlṯ . šd . w . "
+      },
+      "words": [
+        {
+          "signSpan": "širm . ",
+          "surface": "širm",
+          "tokenId": 368798
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šd(II)/",
+          "comments": [],
+          "gloss": "strip of land, a measure of area",
+          "id": "fd3af2a5-5c7d-543a-8b11-92a189f6a5c1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03875"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "2fa1c3f9-7b1d-555f-baac-5d8d28d1c344",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 5",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "šd . ",
+        "prefix": "kmsk . šd . iḫmn\nširm . ",
+        "start": {
+          "line": "KTU 4.282 5",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "khn\nṯlṯ . šd . w . krm ."
+      },
+      "words": [
+        {
+          "signSpan": "šd . ",
+          "surface": "šd",
+          "tokenId": 368799
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "khn(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 429 and 797."
+                }
+              ],
+              "created": "2026-12-27T22:04:00+00:00"
+            }
+          ],
+          "gloss": "Khn",
+          "id": "4e1110c4-3be3-5ec4-bfaf-5d72e5ee759a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01783"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "khn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The priest” is the usual meaning of the word; all the other owners in this list are named."
+                }
+              ],
+              "created": "2026-12-27T22:04:00+00:00"
+            }
+          ],
+          "gloss": "priest",
+          "id": "127ed61c-1bf3-5d18-9998-2edd6df92f1e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01782"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "19e78d0f-515a-502d-9635-8e022b2e3b5e",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 5",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "khn",
+        "prefix": ". šd . iḫmn\nširm . šd . ",
+        "start": {
+          "line": "KTU 4.282 5",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "\nṯlṯ . šd . w . krm . ši"
+      },
+      "words": [
+        {
+          "signSpan": "khn",
+          "surface": "khn",
+          "tokenId": 368800
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯlṯ(I)/",
+          "comments": [],
+          "gloss": "three",
+          "id": "f6af0fbe-9411-54a2-b597-91fe3b4e3594",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04824"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "e0435633-5287-5724-96d1-69432f38f33f",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 6",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ṯlṯ . ",
+        "prefix": " . iḫmn\nširm . šd . khn\n",
+        "start": {
+          "line": "KTU 4.282 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "šd . w . krm . šir . d ."
+      },
+      "words": [
+        {
+          "signSpan": "ṯlṯ . ",
+          "surface": "ṯlṯ",
+          "tokenId": 368801
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šd(II)/",
+          "comments": [],
+          "gloss": "strip of land, a measure of area",
+          "id": "13c1a520-436a-5bca-ab4d-4fda4c6c570a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03875"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "fb6dfbe4-d482-5c37-933e-a0365eb888dd",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 6",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "šd . ",
+        "prefix": "n\nširm . šd . khn\nṯlṯ . ",
+        "start": {
+          "line": "KTU 4.282 6",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "w . krm . šir . d . ḫli\n"
+      },
+      "words": [
+        {
+          "signSpan": "šd . ",
+          "surface": "šd",
+          "tokenId": 368802
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "bef368b6-6434-5369-86a4-aa04dc784bf8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "fad8c7ab-b970-5765-8934-39c6247af1a9",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 6",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "w . ",
+        "prefix": "m . šd . khn\nṯlṯ . šd . ",
+        "start": {
+          "line": "KTU 4.282 6",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "krm . šir . d . ḫli\nširm"
+      },
+      "words": [
+        {
+          "signSpan": "w . ",
+          "surface": "w",
+          "tokenId": 368803
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "krm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“A vineyard of one šir”: DULAT, p. 451–452."
+                }
+              ],
+              "created": "2026-12-27T22:04:00+00:00"
+            }
+          ],
+          "gloss": "vineyard",
+          "id": "19ef88d2-3dbd-5554-b4b8-a9cb73e38cdc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01875"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "df9d2254-2a2f-568d-8e28-5e4dea215b67",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 6",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "exact": "krm . ",
+        "prefix": "šd . khn\nṯlṯ . šd . w . ",
+        "start": {
+          "line": "KTU 4.282 6",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "suffix": "šir . d . ḫli\nširm . šd "
+      },
+      "words": [
+        {
+          "signSpan": "krm . ",
+          "surface": "krm",
+          "tokenId": 368804
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šir(II)/",
+          "comments": [],
+          "gloss": "a measure of area",
+          "id": "57b6516b-fcab-52a3-94b0-51d52972200b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03891"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "ad4f0de1-a36a-550c-a419-e0e8a3780f9b",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 6",
+          "occurrence": 1,
+          "offset": 27
+        },
+        "exact": "šir . ",
+        "prefix": "hn\nṯlṯ . šd . w . krm . ",
+        "start": {
+          "line": "KTU 4.282 6",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "suffix": "d . ḫli\nširm . šd . šd ."
+      },
+      "words": [
+        {
+          "signSpan": "šir . ",
+          "surface": "šir",
+          "tokenId": 368805
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comments": [],
+          "gloss": "(the one) of, belonging to",
+          "id": "0a991282-ba47-5731-a6b8-89618464ac0d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. m. sg. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "91a63fb6-3688-50fb-b733-b3a655fb6cb7",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 6",
+          "occurrence": 1,
+          "offset": 31
+        },
+        "exact": "d . ",
+        "prefix": " . šd . w . krm . šir . ",
+        "start": {
+          "line": "KTU 4.282 6",
+          "occurrence": 1,
+          "offset": 27
+        },
+        "suffix": "ḫli\nširm . šd . šd . ʿšy"
+      },
+      "words": [
+        {
+          "signSpan": "d . ",
+          "surface": "d",
+          "tokenId": 368806
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḫli/",
+          "comments": [],
+          "gloss": "Ḫli",
+          "id": "32017afd-d0ae-5273-a660-087415a054f8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04510"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "9797fd9b-c1fa-5a13-8875-525b3f4f574b",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 6",
+          "occurrence": 1,
+          "offset": 34
+        },
+        "exact": "ḫli",
+        "prefix": "d . w . krm . šir . d . ",
+        "start": {
+          "line": "KTU 4.282 6",
+          "occurrence": 1,
+          "offset": 31
+        },
+        "suffix": "\nširm . šd . šd . ʿšy\nw "
+      },
+      "words": [
+        {
+          "signSpan": "ḫli",
+          "surface": "ḫli",
+          "tokenId": 368807
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šir(II)/m",
+          "comments": [],
+          "gloss": "a measure of area",
+          "id": "5211f347-0ef6-51ea-a139-f85f7b8d931a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03891"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. du. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "db9acf82-0715-50e4-bc6d-c644caf9e572",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 7",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "širm . ",
+        "prefix": "w . krm . šir . d . ḫli\n",
+        "start": {
+          "line": "KTU 4.282 7",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "šd . šd . ʿšy\nw . šir . "
+      },
+      "words": [
+        {
+          "signSpan": "širm . ",
+          "surface": "širm",
+          "tokenId": 368808
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šd(II)/",
+          "comments": [],
+          "gloss": "strip of land, a measure of area",
+          "id": "5e556a07-5df3-508e-9f78-e9974494d51c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03875"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "a03cbafe-da4d-53cb-8cc0-8dbd7dc18f90",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 7",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "šd . ",
+        "prefix": " . šir . d . ḫli\nširm . ",
+        "start": {
+          "line": "KTU 4.282 7",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "šd . ʿšy\nw . šir . šd . "
+      },
+      "words": [
+        {
+          "signSpan": "šd . ",
+          "surface": "šd",
+          "tokenId": 368809
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šd(I)/",
+          "comments": [],
+          "gloss": "field",
+          "id": "b2ecdd2e-cf8d-517c-82e3-f62f1f5554e7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03874"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "153db9e5-9218-5b22-ac77-d27996e9730b",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 7",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "šd . ",
+        "prefix": "r . d . ḫli\nširm . šd . ",
+        "start": {
+          "line": "KTU 4.282 7",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "ʿšy\nw . šir . šd . krm\nd"
+      },
+      "words": [
+        {
+          "signSpan": "šd . ",
+          "surface": "šd",
+          "tokenId": 368810
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤšy[/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Cultivated field”: DULAT, p. 187–188; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "475"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 475"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-27T22:04:00+00:00"
+            }
+          ],
+          "gloss": "worked, cultivated",
+          "id": "d1e7a463-e220-527d-b79a-2ddb85148f2c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00493"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G pass. ptcpl. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "d5e79dcb-8b61-5c16-81e2-92933bc29d17",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 7",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "ʿšy",
+        "prefix": " . ḫli\nširm . šd . šd . ",
+        "start": {
+          "line": "KTU 4.282 7",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "suffix": "\nw . šir . šd . krm\nd . "
+      },
+      "words": [
+        {
+          "signSpan": "ʿšy",
+          "surface": "ˤšy",
+          "tokenId": 368811
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "6a159d31-355f-5ed9-b807-6dc0e28be26d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "e1b2fd95-6327-596f-a0dc-ca35dcc176d8",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 8",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "w . ",
+        "prefix": "li\nširm . šd . šd . ʿšy\n",
+        "start": {
+          "line": "KTU 4.282 8",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "šir . šd . krm\nd . krwn\n"
+      },
+      "words": [
+        {
+          "signSpan": "w . ",
+          "surface": "w",
+          "tokenId": 368812
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šir(II)/",
+          "comments": [],
+          "gloss": "a measure of area",
+          "id": "5394897c-50f6-5bfb-92fb-3e1cac2e3548",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03891"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "bffc61b8-3a2b-5a5c-ab4f-a52593ea78e3",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 8",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "šir . ",
+        "prefix": "irm . šd . šd . ʿšy\nw . ",
+        "start": {
+          "line": "KTU 4.282 8",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "šd . krm\nd . krwn\nšir . "
+      },
+      "words": [
+        {
+          "signSpan": "šir . ",
+          "surface": "šir",
+          "tokenId": 368813
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šd(II)/",
+          "comments": [],
+          "gloss": "strip of land, a measure of area",
+          "id": "34c1c7ab-ffcf-52fd-b80a-8c4c1f399db3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03875"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "1008e09c-2e87-5682-b729-54e17d188959",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 8",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "šd . ",
+        "prefix": "šd . šd . ʿšy\nw . šir . ",
+        "start": {
+          "line": "KTU 4.282 8",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "krm\nd . krwn\nšir . šd . "
+      },
+      "words": [
+        {
+          "signSpan": "šd . ",
+          "surface": "šd",
+          "tokenId": 368814
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "krm/",
+          "comments": [],
+          "gloss": "vineyard",
+          "id": "6a8e1947-590a-5d06-b341-f27e36e0728f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01875"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "17715d5d-b376-5f73-a73b-7d65d6ceee32",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 8",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "krm",
+        "prefix": "šd . ʿšy\nw . šir . šd . ",
+        "start": {
+          "line": "KTU 4.282 8",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "suffix": "\nd . krwn\nšir . šd . šd "
+      },
+      "words": [
+        {
+          "signSpan": "krm",
+          "surface": "krm",
+          "tokenId": 368815
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comments": [],
+          "gloss": "(the one) of, belonging to",
+          "id": "352d6d0d-e709-5040-8bdb-038dc8121ea5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. m. sg. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "24aaada2-d7f5-564d-8959-72d3905ede3f",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 9",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "d . ",
+        "prefix": " ʿšy\nw . šir . šd . krm\n",
+        "start": {
+          "line": "KTU 4.282 9",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "krwn\nšir . šd . šd . ʿšy"
+      },
+      "words": [
+        {
+          "signSpan": "d . ",
+          "surface": "d",
+          "tokenId": 368816
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "krwn/",
+          "comments": [],
+          "gloss": "Kurwanu",
+          "id": "24d73e24-5e6c-5826-ab5f-06e6b1461447",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01890"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "ed26c275-2c34-554a-b79f-33e66d09451f",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 9",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "krwn",
+        "prefix": "\nw . šir . šd . krm\nd . ",
+        "start": {
+          "line": "KTU 4.282 9",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "\nšir . šd . šd . ʿšy .\nd"
+      },
+      "words": [
+        {
+          "signSpan": "krwn",
+          "surface": "krwn",
+          "tokenId": 368817
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šir(II)/",
+          "comments": [],
+          "gloss": "a measure of area",
+          "id": "d9e81197-3fb2-5e3e-9131-89d9f2f066de",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03891"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "9e89193f-6c1b-59b8-81ca-fc7272abe877",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 10",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "šir . ",
+        "prefix": "šir . šd . krm\nd . krwn\n",
+        "start": {
+          "line": "KTU 4.282 10",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "šd . šd . ʿšy .\nd . abmn"
+      },
+      "words": [
+        {
+          "signSpan": "šir . ",
+          "surface": "šir",
+          "tokenId": 368818
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šd(II)/",
+          "comments": [],
+          "gloss": "strip of land, a measure of area",
+          "id": "386a3b12-2e84-51bc-b196-3eb5b9f03f89",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03875"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "d0915a04-6d05-566a-801d-b65972932b49",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 10",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "šd . ",
+        "prefix": "šd . krm\nd . krwn\nšir . ",
+        "start": {
+          "line": "KTU 4.282 10",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "šd . ʿšy .\nd . abmn\nšir "
+      },
+      "words": [
+        {
+          "signSpan": "šd . ",
+          "surface": "šd",
+          "tokenId": 368819
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šd(I)/",
+          "comments": [],
+          "gloss": "field",
+          "id": "d797a2e9-32b9-516e-902f-c772878ac718",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03874"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "b37955ed-2761-5b72-a62b-36c57d8c6e32",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 10",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "šd . ",
+        "prefix": "krm\nd . krwn\nšir . šd . ",
+        "start": {
+          "line": "KTU 4.282 10",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "ʿšy .\nd . abmn\nšir . šd "
+      },
+      "words": [
+        {
+          "signSpan": "šd . ",
+          "surface": "šd",
+          "tokenId": 368820
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤšy[/",
+          "comments": [],
+          "gloss": "worked, cultivated",
+          "id": "6ba04cd5-7520-50d5-ab63-78c0a1dc4a5b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00493"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G pass. ptcpl. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "988b16c7-f562-56c7-aa6f-b3d2948d14a9",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 10",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "exact": "ʿšy .",
+        "prefix": " . krwn\nšir . šd . šd . ",
+        "start": {
+          "line": "KTU 4.282 10",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "suffix": "\nd . abmn\nšir . šd . krm"
+      },
+      "words": [
+        {
+          "signSpan": "ʿšy .",
+          "surface": "ˤšy",
+          "tokenId": 368821
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comments": [],
+          "gloss": "(the one) of, belonging to",
+          "id": "2dba2f14-40ca-5d79-9e9a-1a7b0776fcb7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. m. sg. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "3388df1a-3e30-5d96-b2bd-6bdfcc15fa10",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 11",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "d . ",
+        "prefix": "n\nšir . šd . šd . ʿšy .\n",
+        "start": {
+          "line": "KTU 4.282 11",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "abmn\nšir . šd . krm\nd . "
+      },
+      "words": [
+        {
+          "signSpan": "d . ",
+          "surface": "d",
+          "tokenId": 368822
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "abmn/",
+          "comments": [],
+          "gloss": "Abimanu",
+          "id": "90dbfd33-1186-5cee-8309-0fb83176d67e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00635"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "1a1c2466-707b-5cbf-8822-9b96b20dc986",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 11",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "abmn",
+        "prefix": "r . šd . šd . ʿšy .\nd . ",
+        "start": {
+          "line": "KTU 4.282 11",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "\nšir . šd . krm\nd . yrmn"
+      },
+      "words": [
+        {
+          "signSpan": "abmn",
+          "surface": "abmn",
+          "tokenId": 368823
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šir(II)/",
+          "comments": [],
+          "gloss": "a measure of area",
+          "id": "711f1e29-2162-51bd-a1c6-9abe4e9d8180",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03891"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "2ce7094e-5548-583c-97d6-81d8ba50fa7c",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 12",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "šir . ",
+        "prefix": "d . šd . ʿšy .\nd . abmn\n",
+        "start": {
+          "line": "KTU 4.282 12",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "šd . krm\nd . yrmn\nšir . "
+      },
+      "words": [
+        {
+          "signSpan": "šir . ",
+          "surface": "šir",
+          "tokenId": 368824
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šd(II)/",
+          "comments": [],
+          "gloss": "strip of land, a measure of area",
+          "id": "7f32ffde-0c88-50f2-b201-54f0591bc9c7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03875"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "7b958810-1f1e-5331-883c-6f77b2ab3e35",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 12",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "šd . ",
+        "prefix": " . ʿšy .\nd . abmn\nšir . ",
+        "start": {
+          "line": "KTU 4.282 12",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "krm\nd . yrmn\nšir . šd . "
+      },
+      "words": [
+        {
+          "signSpan": "šd . ",
+          "surface": "šd",
+          "tokenId": 368825
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "krm/",
+          "comments": [],
+          "gloss": "vineyard",
+          "id": "64eb1a4a-30f2-5e5f-9a2f-aa2965dacdad",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01875"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "a8254596-7483-52d1-b131-cc0859cebe55",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 12",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "krm",
+        "prefix": "y .\nd . abmn\nšir . šd . ",
+        "start": {
+          "line": "KTU 4.282 12",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "\nd . yrmn\nšir . šd . mlt"
+      },
+      "words": [
+        {
+          "signSpan": "krm",
+          "surface": "krm",
+          "tokenId": 368826
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comments": [],
+          "gloss": "(the one) of, belonging to",
+          "id": "83b45256-1c4d-5c46-8023-8b16c1fa8af4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. m. sg. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "e2035ffd-656c-57bc-90cd-232409f887a2",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 13",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "d . ",
+        "prefix": "d . abmn\nšir . šd . krm\n",
+        "start": {
+          "line": "KTU 4.282 13",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "yrmn\nšir . šd . mltḥ . š"
+      },
+      "words": [
+        {
+          "signSpan": "d . ",
+          "surface": "d",
+          "tokenId": 368827
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yrmn/",
+          "comments": [],
+          "gloss": "Yrmn",
+          "id": "9fb693c9-8b3e-5a5e-a2ec-e0ff480a07c5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03652"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "8293288a-f345-50ed-a208-3add09b38c70",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 13",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "yrmn",
+        "prefix": "abmn\nšir . šd . krm\nd . ",
+        "start": {
+          "line": "KTU 4.282 13",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "\nšir . šd . mltḥ . šd . "
+      },
+      "words": [
+        {
+          "signSpan": "yrmn",
+          "surface": "yrmn",
+          "tokenId": 368828
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šir(II)/",
+          "comments": [],
+          "gloss": "a measure of area",
+          "id": "3651a1bb-7bd7-5654-9c80-808414fc08ac",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03891"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "26f482cb-cb5c-574f-85fc-c3d913959e60",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 14",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "šir . ",
+        "prefix": "šir . šd . krm\nd . yrmn\n",
+        "start": {
+          "line": "KTU 4.282 14",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "šd . mltḥ . šd . ʿšy\nd ."
+      },
+      "words": [
+        {
+          "signSpan": "šir . ",
+          "surface": "šir",
+          "tokenId": 368829
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šd(II)/",
+          "comments": [],
+          "gloss": "strip of land, a measure of area",
+          "id": "f812a90f-4949-52da-bf90-f9451195d76f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03875"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "d9fa6916-6370-57e3-adef-fa988fed9c89",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 14",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "šd . ",
+        "prefix": "šd . krm\nd . yrmn\nšir . ",
+        "start": {
+          "line": "KTU 4.282 14",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "mltḥ . šd . ʿšy\nd . ynḥm"
+      },
+      "words": [
+        {
+          "signSpan": "šd . ",
+          "surface": "šd",
+          "tokenId": 368830
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mltḥ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“A šir of land; half of the land is cultivated”, with question marks: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "372"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 372"
+                },
+                {
+                  "kind": "text",
+                  "text": "; “a šir and a mltḥ of cultivated land”: DULAT, p. 552."
+                }
+              ],
+              "created": "2026-12-27T22:04:00+00:00"
+            }
+          ],
+          "gloss": "a measure, perhaps a half",
+          "id": "90168de3-3696-56d4-b2f6-032ca60d8a84",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02185"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "8197bbc4-46b0-59ee-b600-a44ac0f3289e",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 14",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "mltḥ . ",
+        "prefix": "krm\nd . yrmn\nšir . šd . ",
+        "start": {
+          "line": "KTU 4.282 14",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "šd . ʿšy\nd . ynḥm\ntgmr ."
+      },
+      "words": [
+        {
+          "signSpan": "mltḥ . ",
+          "surface": "mltḥ",
+          "tokenId": 368831
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šd(I)/",
+          "comments": [],
+          "gloss": "field",
+          "id": "24f465e9-f33b-53e1-9d96-8f50182f2802",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03874"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "e710cfc6-4d9e-5121-b441-deaed7e805fa",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 14",
+          "occurrence": 1,
+          "offset": 23
+        },
+        "exact": "šd . ",
+        "prefix": " yrmn\nšir . šd . mltḥ . ",
+        "start": {
+          "line": "KTU 4.282 14",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "suffix": "ʿšy\nd . ynḥm\ntgmr . šd ."
+      },
+      "words": [
+        {
+          "signSpan": "šd . ",
+          "surface": "šd",
+          "tokenId": 368832
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤšy[/",
+          "comments": [],
+          "gloss": "worked, cultivated",
+          "id": "6ca88505-53f0-50f6-a01f-e92b0a5f66e7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00493"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G pass. ptcpl. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "34e48cf8-3ca8-59f4-a6b2-c909e8c6f990",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 14",
+          "occurrence": 1,
+          "offset": 26
+        },
+        "exact": "ʿšy",
+        "prefix": "\nšir . šd . mltḥ . šd . ",
+        "start": {
+          "line": "KTU 4.282 14",
+          "occurrence": 1,
+          "offset": 23
+        },
+        "suffix": "\nd . ynḥm\ntgmr . šd . [["
+      },
+      "words": [
+        {
+          "signSpan": "ʿšy",
+          "surface": "ˤšy",
+          "tokenId": 368833
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comments": [],
+          "gloss": "(the one) of, belonging to",
+          "id": "6605e91c-25c4-5c12-b99f-cc87d5210f6c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. m. sg. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "9d726c2b-6f98-57fc-a47f-b912218051a3",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 15",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "d . ",
+        "prefix": " . šd . mltḥ . šd . ʿšy\n",
+        "start": {
+          "line": "KTU 4.282 15",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ynḥm\ntgmr . šd . [[š]]ṯl"
+      },
+      "words": [
+        {
+          "signSpan": "d . ",
+          "surface": "d",
+          "tokenId": 368834
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ynḥm/",
+          "comments": [],
+          "gloss": "Yanḥammu",
+          "id": "765a9124-dcd0-53a2-a214-eacbe009e482",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03612"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "1ba3a295-2f4f-5236-9f73-e880d7982e19",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 15",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ynḥm",
+        "prefix": "d . mltḥ . šd . ʿšy\nd . ",
+        "start": {
+          "line": "KTU 4.282 15",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "\ntgmr . šd . [[š]]ṯlṯm ."
+      },
+      "words": [
+        {
+          "signSpan": "ynḥm",
+          "surface": "ynḥm",
+          "tokenId": 368835
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "tgmr/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Total of the land: 30 (measures) and a third”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "373"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 373"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-27T22:04:00+00:00"
+            }
+          ],
+          "gloss": "total",
+          "id": "7fb79b05-d68d-5ca2-8f8f-86e9afacdac6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03217"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "14f7d529-e0ca-591d-b320-e683619b10fd",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 16",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "tgmr . ",
+        "prefix": "ltḥ . šd . ʿšy\nd . ynḥm\n",
+        "start": {
+          "line": "KTU 4.282 16",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "šd . [[š]]ṯlṯm . šd\nw . "
+      },
+      "words": [
+        {
+          "signSpan": "tgmr . ",
+          "surface": "tgmr",
+          "tokenId": 368836
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šd(I)/",
+          "comments": [],
+          "gloss": "field",
+          "id": "eca93555-33f0-5bd5-8ad3-a098b20d0e16",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03874"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "878c457f-43be-53de-b91e-653e18e5c1af",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 16",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "šd . ",
+        "prefix": "d . ʿšy\nd . ynḥm\ntgmr . ",
+        "start": {
+          "line": "KTU 4.282 16",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "[[š]]ṯlṯm . šd\nw . tr[x]"
+      },
+      "words": [
+        {
+          "signSpan": "šd . ",
+          "surface": "šd",
+          "tokenId": 368837
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯlṯm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The scribe wrote š before the word and erased it: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 372."
+                }
+              ],
+              "created": "2026-12-27T22:04:00+00:00"
+            }
+          ],
+          "gloss": "thirty",
+          "id": "0621fa11-cbd5-5cd6-9323-8000419c075b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04830"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. pl. abs. nom.",
+          "reading": "ṯlṯm",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "fef4428f-6f74-51f5-b59a-4a528dfc355e",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 16",
+          "occurrence": 1,
+          "offset": 24
+        },
+        "exact": "[[š]]ṯlṯm . ",
+        "prefix": "šy\nd . ynḥm\ntgmr . šd . ",
+        "start": {
+          "line": "KTU 4.282 16",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "šd\nw . tr[x]"
+      },
+      "words": [
+        {
+          "signSpan": "[[š]]ṯlṯm   ",
+          "surface": "šṯlṯm",
+          "tokenId": 368838
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šd(II)/",
+          "comments": [],
+          "gloss": "strip of land, a measure of area",
+          "id": "11d2acaa-8cfc-5543-bf12-99d9d386e41b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03875"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "1ede1894-6618-59f5-a218-8322f13311a1",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 16",
+          "occurrence": 1,
+          "offset": 26
+        },
+        "exact": "šd",
+        "prefix": "tgmr . šd . [[š]]ṯlṯm . ",
+        "start": {
+          "line": "KTU 4.282 16",
+          "occurrence": 1,
+          "offset": 24
+        },
+        "suffix": "\nw . tr[x]"
+      },
+      "words": [
+        {
+          "signSpan": "šd",
+          "surface": "šd",
+          "tokenId": 368839
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "bfc4479f-1fe9-5728-b3de-a6f84372eef7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "c11fc207-f1fa-5ee0-8cfd-f494f502a708",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 17",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "w . ",
+        "prefix": "r . šd . [[š]]ṯlṯm . šd\n",
+        "start": {
+          "line": "KTU 4.282 17",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "tr[x]"
+      },
+      "words": [
+        {
+          "signSpan": "w . ",
+          "surface": "w",
+          "tokenId": 368840
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "trṣ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper reads trṣ, after a new collation by Pardee, and thinks of a third of a šir: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "373"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 373"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2026-12-27T22:04:00+00:00"
+            }
+          ],
+          "gloss": "a third, or a measure of area",
+          "id": "df186de8-ca64-56bd-8115-0b2609fe049a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-s83hfx"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. gender? sg. abs. nom.",
+          "reading": "trṣ",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ reads tr[x], with a last letter that is lost."
+                }
+              ],
+              "created": "2026-12-27T22:04:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "60f79968-8490-5d45-83c0-b3a3bb5dfecf",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2026-12-27T22:04:00+00:00"
+      },
+      "id": "72fa25c0-7246-5575-bf99-e6a0d1742909",
+      "target": {
+        "end": {
+          "line": "KTU 4.282 17",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "tr[x]",
+        "prefix": "šd . [[š]]ṯlṯm . šd\nw . ",
+        "start": {
+          "line": "KTU 4.282 17",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "tr[x]",
+          "surface": "trx",
+          "tokenId": 368841
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "52e953271f882316db62994486fa652770dbc28bdc18b2982fabf45c136b46ff",
+    "tfVersion": "0.6.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.282"
+}
