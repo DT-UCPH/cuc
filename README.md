@@ -5,7 +5,23 @@
 
 # Copenhagen Ugaritic Corpus
 
-This repo contains a text fabric dataset of the Ugaritic text corpus. It is work in progress.
+The Copenhagen Ugaritic Corpus (CUC) brings together 1,284 texts from Ugarit and Ras Ibn Hani. You can read the tablets in transliteration or cuneiform and search 35,016 words across 511 tablets by lexeme, meaning or grammatical form.
+
+### Getting started
+
+Install [Text-Fabric](https://pypi.org/project/text-fabric/) with `python -m pip install text-fabric`. To read a line in KTU notation and see the English glosses alongside it, run
+
+```python
+from tf.app import use
+
+A = use("DT-UCPH/cuc", version="0.5.0")
+T = A.api.T
+line = T.nodeFromSection(("KTU 1.1", "III", "19"))
+print(T.text(line, fmt="text-trans-ktu"))
+print(T.text(line, fmt="lex-gloss"))
+```
+
+[CUC 0.5.0](docs/release-0.5.0.md) adds 828 texts and brings the analyses into Text-Fabric. If you saved node numbers from 0.4.0, look up the words again by tablet, line and reading.
 
 ### The CACCHT project: Creating Annotated Corpora of Classical Hebrew Texts
 This dataset is developed as part of the [CACCHT project](https://github.com/CACCHT), which is a collaboration of Christian Canu Højgaard, Martijn Naaijer, Martin Ehrensvärd, Robert Rezetko, Oliver Glanz, and Willem van Peursen. The goal of CACCHT is to prepare and publish ancient Semitic texts digitally, that can be used for research.
@@ -26,7 +42,7 @@ The dataset contains 1,284 texts. `source_edition` says where a text comes from.
 - KTU 6 (29): 6.3-6.4, 6.11-6.12, 6.16, 6.18-6.22, 6.24-6.29, 6.61, 6.64, 6.73, 6.76, 6.96-6.103, 6.105
 - KTU 7 (1): 7.191
 
-803 of these tablets (`ORACC aemw/ugarit`: 769 of KTU 4, 29 of KTU 6 and 5 of KTU 2) were converted from the [Ugarit project of ORACC](http://oracc.org/aemw/ugarit) (CC0). They follow ORACC's text, corrected in 30 lines after KTU³, and were not proofread one by one. The other 376 were transcribed for this corpus.
+803 of these tablets (`ORACC aemw/ugarit`: 769 of KTU 4, 29 of KTU 6 and 5 of KTU 2) were converted from the [Ugarit project of ORACC](https://oracc.museum.upenn.edu/aemw/ugarit/) (CC0). They follow ORACC's text, corrected in 30 lines after KTU³, and were not proofread one by one. The other 376 were transcribed for this corpus.
 
 Some old numbers are not separate tablets in KTU³. KTU 1.8, for example, is now KTU 1.3 VI 1-17, and KTU 2.19 is KTU 3.12. The corpus keeps 38 such numbers as references to the texts they now belong to.
 
@@ -73,8 +89,10 @@ The texts are annotated with the following features:
 - analysis, pos: the analysis as its author wrote it
 - reviewer: who made or checked it
 
-A word has the values of its first analysis. Other analyses, notes and lexemes are nodes of the types `analysis`, `comment` and `lex`; the [notes on 0.6.0](docs/release-0.6.0.md) explain them. The analyses are based on the scholarly literature. Most of them were compiled with AI from DULAT, Tropper's grammar (2012), KTU³, EUPT, and studies and translations of the single texts. Where a word is discussed or a reading is not obvious, a note names the work, usually with the page. Most of them still await review by a specialist.
+A word has the values of its first analysis. Other analyses, notes and lexemes are nodes of the types `analysis`, `comment` and `lex`; the [guide to the analyses](docs/release-0.5.0.md#the-analyses) explains how to use them. The analyses are based on the scholarly literature. Most of them were compiled with AI from DULAT, Tropper's grammar (2012), KTU³, EUPT, and studies and translations of the single texts. Where a word is discussed or a reading is not obvious, a note names the work, usually with the page. Most of them still await review by a specialist.
 
 The text can be printed in the notation of KTU, UDB, EUPT, DULAT or D. Pardee with the text formats `text-trans-ktu`, `text-trans-udb`, `text-trans-eupt`, `text-trans-dulat` and `text-trans-pardee`. Only the notation changes, not the readings.
 
-Notes on each release are in the [docs](docs/) folder.
+### Release notes
+
+[0.5.0](docs/release-0.5.0.md) · [0.4.0](docs/release-0.4.0.md) · [0.3.0](docs/release-0.3.0.md)

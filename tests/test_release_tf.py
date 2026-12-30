@@ -1,5 +1,6 @@
 """Read the published TF through its normal API and validate its new semantics."""
 
+import json
 from collections import Counter
 from pathlib import Path
 
@@ -20,7 +21,7 @@ def load(version):
     return _LOADED[version]
 
 
-@pytest.fixture(scope="module", params=["0.3.0", "0.4.0", "0.5.0", "0.6.0"])
+@pytest.fixture(scope="module", params=["0.3.0", "0.4.0", "0.5.0"])
 def api(request):
     """Checks every release since 0.3.0 must pass."""
     return load(request.param)
@@ -39,11 +40,6 @@ def api040():
 @pytest.fixture(scope="module")
 def api050():
     return load("0.5.0")
-
-
-@pytest.fixture(scope="module")
-def api060():
-    return load("0.6.0")
 
 
 def test_every_non_slot_node_is_reachable_and_anchors_have_no_visible_text(api):
@@ -437,9 +433,10 @@ def test_050_keeps_every_040_tablet_and_adds_828_texts(api040, api050):
         expected = "Pardee 2020" if name == "KTU 1.7" else api040.F.source_edition.v(old[name])
         assert F.source_edition.v(new[name]) == expected
     counts = {kind: len(F.otype.s(kind)) for kind in F.otype.all}
-    assert counts == {"sign": 297999, "word": 61872, "line": 20252, "column": 1451,
-                      "tablet": 1284, "boundary": 3976, "alias": 38, "stroke": 8}
-    assert len(F.synthetic.s("True")) == 3977
+    assert counts == {"sign": 298016, "word": 61880, "line": 20252, "column": 1451,
+                      "tablet": 1284, "boundary": 3975, "alias": 38, "stroke": 8,
+                      "analysis": 39174, "comment": 24339, "lex": 3787}
+    assert len(F.synthetic.s("True")) == 3976
 
 
 def test_mixed_hurrian_and_ugaritic_texts_have_word_languages_since_050(api040, api050):
@@ -480,43 +477,46 @@ def test_050_has_ktu3s_text_and_the_correction_beside_it(api050):
     assert F.erratum.v(line) == "Müller / Steinberger 2021, 167"
 
 
-# --- 0.6.0 ---------------------------------------------------------------
-
-def _line(api, *section):
-    return api.T.text(api.T.nodeFromSection(section), fmt="text-trans-ktu").strip()
-
-
-def test_060_has_the_tablets_of_050_and_the_analyses(api050, api060):
-    F = api060.F
-    assert list(_tablets(api050)) == list(_tablets(api060))
-    counts = {kind: len(F.otype.s(kind)) for kind in F.otype.all}
-    assert counts == {"sign": 298016, "word": 61880, "line": 20252, "column": 1451,
-                      "tablet": 1284, "boundary": 3975, "alias": 38, "stroke": 8,
-                      "analysis": 39174, "comment": 24339, "lex": 3787}
-
-
-def test_060_changes_the_text_of_sixteen_tablets_only(api050, api060):
-    def lines(api):
-        T, L = api.T, api.L
-        return {name: [T.text(line, fmt="text-trans-ktu") for line in L.d(node, "line")]
-                for name, node in _tablets(api).items()}
-
-    old, new = lines(api050), lines(api060)
-    assert {name for name in old if old[name] != new[name]} == {"KTU 4." + number for number in (
-        "68 69 102 110 141 149 158 165 232 269 282 348 365 750 780 793").split()}
-    changed = {name: sum(a != b for a, b in zip(old[name], new[name])) for name in old if name != "KTU 4.149"}
-    assert sum(changed.values()) == 28
-
-
 @pytest.mark.parametrize("section, printed", [
-    (("KTU 4.149", "I", "1"), "kd . bt ilm"), (("KTU 4.149", "I", "14"), "ḫmš yn . b d"),
-    (("KTU 4.69", "III", "7"), "bn . ṣqn 5"), (("KTU 4.793", "I", "12"), "uškn arbʿ")])
-def test_060_prints_lines_of_oracc_as_ktu3_has_them(api060, section, printed):
-    assert _line(api060, *section) == printed
+    (("KTU 4.149", "I", "1"), "kd . bt ilm"),  # order of the two sides
+    (("KTU 4.68", "I", "33"), "snr[ … ]"),
+    (("KTU 4.69", "II", "10"), "w [.] nḥlh 4"),
+    (("KTU 4.69", "III", "2"), "bn . atyn 2"),
+    (("KTU 4.69", "III", "7"), "bn . ṣqn 5"),
+    (("KTU 4.69", "III", "8"), "bn . šyn 5"),
+    (("KTU 4.69", "III", "9"), "bn . prʿn 2"),
+    (("KTU 4.69", "III", "10"), "bn . ypr 2"),
+    (("KTU 4.102", "I", "30"), "[aṯt .] w . pġt . aḥt . b . bt . š[ … ]"),
+    (("KTU 4.110", "I", "13"), "[šd .] bn . xxl . gt . prn"),
+    (("KTU 4.141", "II", "24"), "ḫmšm . ṯmn . kbd"),
+    (("KTU 4.141", "III", "8"), "d . tbʿln . b . ugrt"),
+    (("KTU 4.149", "I", "13"), "kdm . ġb išḫry"),
+    (("KTU 4.149", "I", "14"), "ḫmš yn . b d"),
+    (("KTU 4.158", "I", "10"), "ḫmš . kkrm . ṣml[[l]]"),
+    (("KTU 4.165", "I", "8"), "ʿmmḏl . ʿšrm"),
+    (("KTU 4.165", "I", "16"), "3 TÚG.ME GAL"),
+    (("KTU 4.232", "I", "6"), "bn . bʿl{.}ṣdq 3 bn . [ … ]"),
+    (("KTU 4.269", "I", "7"), "ʿbd{.}pdr"),
+    (("KTU 4.269", "I", "30"), "tgmr . kśmm . b yrḫ . iṯtbnm"),
+    (("KTU 4.282", "I", "1"), "arbʿ . ʿšrh . šd[[m]]"),
+    (("KTU 4.282", "I", "16"), "tgmr . šd . [[š]]ṯlṯm . šd"),
+    (("KTU 4.282", "I", "17"), "w . tr[x]"),
+    (("KTU 4.348", "I", "9"), "mḏr"),
+    (("KTU 4.365", "I", "12"), "ḫlb rpš [x]"),
+    (("KTU 4.365", "I", "17"), "ḫlb krd 1"),
+    (("KTU 4.365", "I", "33"), "mʿr ḥr[r] [x]"),
+    (("KTU 4.750", "I", "3"), "annmn . ugrty"),
+    (("KTU 4.780", "I", "2"), "ṯt . ipdm . ʿl iḫ<h>"),
+    (("KTU 4.780", "I", "12"), "ʿšr . šmn . ššr"),
+    (("KTU 4.793", "I", "12"), "uškn arbʿ"),
+])
+def test_050_prints_lines_of_oracc_as_ktu3_has_them(api050, section, printed):
+    line = api050.T.nodeFromSection(section)
+    assert api050.T.text(line, fmt="text-trans-ktu").strip() == printed
 
 
-def test_060_gives_a_word_the_values_of_its_first_analysis(api060):
-    F, E = api060.F, api060.E
+def test_050_gives_a_word_the_values_of_its_first_analysis(api050):
+    F, E = api050.F, api050.E
     words = [word for word in F.otype.s("word") if E.analyses_word.t(word)]
     assert len(words) == 35016
     for word in words:
@@ -530,15 +530,20 @@ def test_060_gives_a_word_the_values_of_its_first_analysis(api060):
             assert set(E.oslots.s(word)) <= set(E.oslots.s(analysis))
 
 
-def test_060_has_the_analyses_of_every_file(api060):
-    F, L = api060.F, api060.L
+def test_050_has_the_analyses_of_every_file(api050):
+    F, L = api050.F, api050.L
     root = Path(__file__).resolve().parents[1] / "annotations"
-    files = {path.stem.replace("_", "/") for path in root.glob("*.json")}
+    files = set()
+    for path in root.glob("*.json"):
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        assert doc["corpus"]["tfVersion"] == "0.5.0", path
+        assert doc["tablet"] == path.stem, path
+        files.add(path.stem.replace("_", "/"))
     assert len(files) == 511
     assert {F.tablet.v(L.u(node, "tablet")[0]) for node in F.otype.s("analysis")} == files
 
 
-def test_060_says_what_the_analyses_rest_on_and_that_most_await_review(api060):
+def test_050_says_what_the_analyses_rest_on_and_that_most_await_review(api050):
     for feature in ("analysis", "gloss", "comment", "sp"):
-        status = api060.TF.features[feature].metaData["status"]
+        status = api050.TF.features[feature].metaData["status"]
         assert "from the scholarly literature" in status and "await review" in status

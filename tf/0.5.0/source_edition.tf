@@ -7,9 +7,9 @@
 @valueType=str
 @version=0.5.0
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-27T21:16:13+00:00Z
+@dateWritten=2026-12-28T16:59:48+00:00Z
 
-323725	RIH II
+323741	RIH II
 RIH II
 RIH II
 RIH II
@@ -114,14 +114,14 @@ RIH II
 RIH II
 RIH II
 RIH II
-323836	Pardee 2020
-324019	ORACC aemw/ugarit
+323852	Pardee 2020
+324035	ORACC aemw/ugarit
 ORACC aemw/ugarit
-324036	ORACC aemw/ugarit
-324067	ORACC aemw/ugarit
-324072	ORACC aemw/ugarit
-324153	ORACC aemw/ugarit
-324202	ORACC aemw/ugarit
+324052	ORACC aemw/ugarit
+324083	ORACC aemw/ugarit
+324088	ORACC aemw/ugarit
+324169	ORACC aemw/ugarit
+324218	ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
@@ -166,7 +166,7 @@ ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
-324248	ORACC aemw/ugarit
+324264	ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
@@ -195,7 +195,7 @@ ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
-324278	ORACC aemw/ugarit
+324294	ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
@@ -238,7 +238,7 @@ ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
-324322	ORACC aemw/ugarit
+324338	ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
@@ -474,7 +474,7 @@ ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
-324559	ORACC aemw/ugarit
+324575	ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
@@ -586,7 +586,7 @@ ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
-324672	ORACC aemw/ugarit
+324688	ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
@@ -757,7 +757,7 @@ ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
-324844	ORACC aemw/ugarit
+324860	ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
@@ -821,7 +821,7 @@ ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
-324909	ORACC aemw/ugarit
+324925	ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
@@ -889,7 +889,7 @@ ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
-324979	ORACC aemw/ugarit
+324995	ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
 ORACC aemw/ugarit
