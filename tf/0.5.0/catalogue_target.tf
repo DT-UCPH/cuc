@@ -7,9 +7,9 @@
 @valueType=str
 @version=0.5.0
 @writtenBy=Text-Fabric
-@dateWritten=2026-12-27T21:16:09+00:00Z
+@dateWritten=2026-12-28T16:59:46+00:00Z
 
-298000	KTU 4.781
+298017	KTU 4.781
 KTU 9.468
 KTU 1.3 VI 1-17
 KTU 1.26 fragm. b

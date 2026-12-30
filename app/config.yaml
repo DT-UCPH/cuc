@@ -12,13 +12,14 @@ dataDisplay:
     text-orig-unicode:
       style: orig
 docs:
-  docPage: about
-  featureBase: '{docBase}/transcription.md'
-  featurePage: transcription
+  docPage: release-0.5.0
+  featureBase: '{docBase}/release-0.5.0.md'
+  featurePage: release-0.5.0
 interfaceDefaults: {}
 provenanceSpec:
   corpus: Copenhagen Ugarit Corpus
-  version: '0.6.0'
+  branch: main
+  version: '0.5.0'
 writing: uga
 typeDisplay:
   line:
