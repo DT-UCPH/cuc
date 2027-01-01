@@ -1,0 +1,216 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯlṯ(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A record; what was counted is lost: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 305."
+                }
+              ],
+              "created": "2027-01-01T12:09:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Three hundred and eight”."
+                }
+              ],
+              "created": "2027-01-01T12:09:00+00:00"
+            }
+          ],
+          "gloss": "three",
+          "id": "34b17454-076f-58e2-9355-cf7accf31458",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04824"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:09:00+00:00"
+      },
+      "id": "8ae2644d-1622-5312-bf51-1e4a86127c2b",
+      "target": {
+        "end": {
+          "line": "KTU 4.121 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ṯlṯ . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.121 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "mat [ … ]\nṯmnt . k[bd … "
+      },
+      "words": [
+        {
+          "signSpan": "ṯlṯ . ",
+          "surface": "ṯlṯ",
+          "tokenId": 363129
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "m(i&at/",
+          "comments": [],
+          "gloss": "hundred",
+          "id": "c24acb01-33fd-5aba-a6dc-6aa60080fc97",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02137"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. f. pl. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:09:00+00:00"
+      },
+      "id": "f4059ccb-367d-5a58-a7ce-3b16ddb688f3",
+      "target": {
+        "end": {
+          "line": "KTU 4.121 1",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "mat ",
+        "prefix": "ṯlṯ . ",
+        "start": {
+          "line": "KTU 4.121 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "[ … ]\nṯmnt . k[bd … ]"
+      },
+      "words": [
+        {
+          "signSpan": "mat ",
+          "surface": "mat",
+          "tokenId": 363130
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯmn(I)/t",
+          "comments": [],
+          "gloss": "eight",
+          "id": "d5fb134f-e32e-58e8-88e4-ed5bf6652122",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04841"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:09:00+00:00"
+      },
+      "id": "66da0fa2-3415-5019-ab9a-bdf5aa97db8f",
+      "target": {
+        "end": {
+          "line": "KTU 4.121 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ṯmnt . ",
+        "prefix": "ṯlṯ . mat [ … ]\n",
+        "start": {
+          "line": "KTU 4.121 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "k[bd … ]"
+      },
+      "words": [
+        {
+          "signSpan": "ṯmnt . ",
+          "surface": "ṯmnt",
+          "tokenId": 363132
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "kbd(II)/",
+          "comments": [],
+          "gloss": "plus, in addition",
+          "id": "d1b75fab-1339-5b65-831e-028efbcb2bdf",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01744"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:09:00+00:00"
+      },
+      "id": "2565120d-cc70-5f3b-8d91-d540759d7466",
+      "target": {
+        "end": {
+          "line": "KTU 4.121 2",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "k[bd … ]",
+        "prefix": "ṯlṯ . mat [ … ]\nṯmnt . ",
+        "start": {
+          "line": "KTU 4.121 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "k[bd … ] ",
+          "surface": "kbd",
+          "tokenId": 363133
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "6e1d0e4ab5df5ef54b5d7b967ee1bf01d330b75578652fbc99d5a1656f06d9fc",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.121"
+}
