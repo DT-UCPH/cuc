@@ -1,0 +1,399 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "npṣ/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A label for a delivery: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 291."
+                }
+              ],
+              "created": "2027-01-01T11:56:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Garments in the hands of the officials of the governor: twenty-five”: DULAT, p. 564, 627; Tropper and Vita 2023, p. 189."
+                }
+              ],
+              "created": "2027-01-01T11:56:00+00:00"
+            }
+          ],
+          "gloss": "garment, outfit",
+          "id": "251ad4e5-92d3-5a39-a7d4-75ae374787a1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02565",
+              "sense": "ULR-02565-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T11:56:00+00:00"
+      },
+      "id": "5a7a09da-1633-5db6-9f50-fc8527f1697e",
+      "target": {
+        "end": {
+          "line": "KTU 4.92 1",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "npṣm",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.92 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nbd . mri\nskn\nʿšrm\nḫmš\nk"
+      },
+      "words": [
+        {
+          "signSpan": "npṣm",
+          "surface": "npṣm",
+          "tokenId": 361543
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bd(IV)",
+          "comments": [],
+          "gloss": "in the hands of",
+          "id": "296faf63-01b4-5995-a78b-bc3458f37b5f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01019"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T11:56:00+00:00"
+      },
+      "id": "3532424b-6066-5288-88ff-8910346f02ee",
+      "target": {
+        "end": {
+          "line": "KTU 4.92 2",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "bd . ",
+        "prefix": "npṣm\n",
+        "start": {
+          "line": "KTU 4.92 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "mri\nskn\nʿšrm\nḫmš\nkbd"
+      },
+      "words": [
+        {
+          "signSpan": "bd . ",
+          "surface": "bd",
+          "tokenId": 361544
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mr(u&i(III)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "293"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 293"
+                },
+                {
+                  "kind": "text",
+                  "text": ", 309."
+                }
+              ],
+              "created": "2027-01-01T11:56:00+00:00"
+            }
+          ],
+          "gloss": "member of a class of officials",
+          "id": "543375f2-1d89-548d-8a00-c6ceb9d9a77d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02278"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg./pl. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T11:56:00+00:00"
+      },
+      "id": "8c3d81cf-9a48-5b39-8db6-7535c6d04a20",
+      "target": {
+        "end": {
+          "line": "KTU 4.92 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "mri",
+        "prefix": "npṣm\nbd . ",
+        "start": {
+          "line": "KTU 4.92 2",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "\nskn\nʿšrm\nḫmš\nkbd"
+      },
+      "words": [
+        {
+          "signSpan": "mri",
+          "surface": "mri",
+          "tokenId": 361545
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "skn(I)/",
+          "comments": [],
+          "gloss": "prefect, governor",
+          "id": "7e4343e9-413b-55b2-a8b7-f6286677e3e6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03067"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T11:56:00+00:00"
+      },
+      "id": "087f4792-8193-5c78-a7b6-3fa4012763a4",
+      "target": {
+        "end": {
+          "line": "KTU 4.92 3",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "skn",
+        "prefix": "npṣm\nbd . mri\n",
+        "start": {
+          "line": "KTU 4.92 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nʿšrm\nḫmš\nkbd"
+      },
+      "words": [
+        {
+          "signSpan": "skn",
+          "surface": "skn",
+          "tokenId": 361546
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤšrm/",
+          "comments": [],
+          "gloss": "twenty",
+          "id": "a2f928d0-39e4-54e9-9e6c-220c3e423715",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04269"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T11:56:00+00:00"
+      },
+      "id": "4f847695-ab41-5745-96af-056ea5dc0015",
+      "target": {
+        "end": {
+          "line": "KTU 4.92 4",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "ʿšrm",
+        "prefix": "npṣm\nbd . mri\nskn\n",
+        "start": {
+          "line": "KTU 4.92 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nḫmš\nkbd"
+      },
+      "words": [
+        {
+          "signSpan": "ʿšrm",
+          "surface": "ˤšrm",
+          "tokenId": 361547
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḫmš(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Twenty-five”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "356"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 356"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2027-01-01T11:56:00+00:00"
+            }
+          ],
+          "gloss": "five",
+          "id": "ee5ce7ad-3643-5bdb-9472-1720dabd9b43",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04538"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T11:56:00+00:00"
+      },
+      "id": "00abb02e-a676-5967-9e11-3811cccc9483",
+      "target": {
+        "end": {
+          "line": "KTU 4.92 5",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "ḫmš",
+        "prefix": "npṣm\nbd . mri\nskn\nʿšrm\n",
+        "start": {
+          "line": "KTU 4.92 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nkbd"
+      },
+      "words": [
+        {
+          "signSpan": "ḫmš",
+          "surface": "ḫmš",
+          "tokenId": 361548
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "kbd(II)/",
+          "comments": [],
+          "gloss": "plus, in addition",
+          "id": "724e35f1-de1b-51ff-b4c5-753f52c533af",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01744"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T11:56:00+00:00"
+      },
+      "id": "e270b3f4-fbbb-5c20-892d-0e01713b760d",
+      "target": {
+        "end": {
+          "line": "KTU 4.92 6",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "kbd",
+        "prefix": "m\nbd . mri\nskn\nʿšrm\nḫmš\n",
+        "start": {
+          "line": "KTU 4.92 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "kbd",
+          "surface": "kbd",
+          "tokenId": 361549
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "e3ed86c3b524a8ca507302e84ca428c84aa35f382880813cc2ddb773eafd51de",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.92"
+}

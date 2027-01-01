@@ -1,0 +1,422 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "ilštmˤy/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A list of persons of the town Ilštmʿ: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 286."
+                }
+              ],
+              "created": "2027-01-01T11:56:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“People of Ilštmʿ”, the heading. KTU³ restores the end of the word."
+                }
+              ],
+              "created": "2027-01-01T11:56:00+00:00"
+            }
+          ],
+          "gloss": "man of Ilštmʿ",
+          "id": "c5215dcc-a12d-5687-aeba-c322bcc8c571",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01611"
+            }
+          ],
+          "parallels": [],
+          "pos": "GN m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T11:56:00+00:00"
+      },
+      "id": "d418de34-8615-56b9-8693-064f0d65b227",
+      "target": {
+        "end": {
+          "line": "KTU 4.79 1",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "ilšt[mʿy](m)[ … ]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.79 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nyddt . [ … ]\nilšn . [ …"
+      },
+      "words": [
+        {
+          "signSpan": "ilšt[mʿy](m)[ … ] ",
+          "surface": "ilštmˤym",
+          "tokenId": 361167
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yddt/",
+          "comments": [],
+          "gloss": "Yddt",
+          "id": "d7f29fa4-7e95-56ec-9617-acfe55816f8f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03557"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T11:56:00+00:00"
+      },
+      "id": "a731b4d3-7220-575e-8ed9-61f347219599",
+      "target": {
+        "end": {
+          "line": "KTU 4.79 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "yddt . ",
+        "prefix": "ilšt[mʿy](m)[ … ]\n",
+        "start": {
+          "line": "KTU 4.79 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ … ]\nilšn . [ … ]\nṣdqn "
+      },
+      "words": [
+        {
+          "signSpan": "yddt . ",
+          "surface": "yddt",
+          "tokenId": 361168
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ilšn/",
+          "comments": [],
+          "gloss": "Ilšn",
+          "id": "f7fe76dd-499a-5ab4-83af-da2f55898a7f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01608"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T11:56:00+00:00"
+      },
+      "id": "570e550f-1f88-5298-9543-319942626f8a",
+      "target": {
+        "end": {
+          "line": "KTU 4.79 3",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ilšn . ",
+        "prefix": "y](m)[ … ]\nyddt . [ … ]\n",
+        "start": {
+          "line": "KTU 4.79 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ … ]\nṣdqn . [ … ]\npndḏn"
+      },
+      "words": [
+        {
+          "signSpan": "ilšn . ",
+          "surface": "ilšn",
+          "tokenId": 361170
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṣdqn/",
+          "comments": [],
+          "gloss": "Ṣidqunu",
+          "id": "3beaacf1-8f1e-53ec-ba25-2c6031218437",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04667"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T11:56:00+00:00"
+      },
+      "id": "b900794f-fffd-5df8-af2c-774f7c6c4fb0",
+      "target": {
+        "end": {
+          "line": "KTU 4.79 4",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ṣdqn . ",
+        "prefix": "dt . [ … ]\nilšn . [ … ]\n",
+        "start": {
+          "line": "KTU 4.79 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ … ]\npndḏn . b[n … ]\nay"
+      },
+      "words": [
+        {
+          "signSpan": "ṣdqn . ",
+          "surface": "ṣdqn",
+          "tokenId": 361172
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "pndḏn/",
+          "comments": [],
+          "gloss": "Pndḏn",
+          "id": "33c6add1-99b9-56cb-a9e6-6c7582aae6bd",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02725"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T11:56:00+00:00"
+      },
+      "id": "48cfad05-c75d-5a8d-aff5-5d4a98e5bfb6",
+      "target": {
+        "end": {
+          "line": "KTU 4.79 5",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "pndḏn . ",
+        "prefix": "šn . [ … ]\nṣdqn . [ … ]\n",
+        "start": {
+          "line": "KTU 4.79 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "b[n … ]\nayaḫ . b[n … ]"
+      },
+      "words": [
+        {
+          "signSpan": "pndḏn . ",
+          "surface": "pndḏn",
+          "tokenId": 361174
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name of the father is lost."
+                }
+              ],
+              "created": "2027-01-01T11:56:00+00:00"
+            }
+          ],
+          "gloss": "son",
+          "id": "2c16bc6e-e667-5548-8d32-0d4d812b2991",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T11:56:00+00:00"
+      },
+      "id": "a36c1ac4-1592-59da-a366-1223cb66842b",
+      "target": {
+        "end": {
+          "line": "KTU 4.79 5",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "b[n … ]",
+        "prefix": " ]\nṣdqn . [ … ]\npndḏn . ",
+        "start": {
+          "line": "KTU 4.79 5",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\nayaḫ . b[n … ]"
+      },
+      "words": [
+        {
+          "signSpan": "b[n … ] ",
+          "surface": "bn",
+          "tokenId": 361175
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ayaḫ/",
+          "comments": [],
+          "gloss": "Ayaḫ",
+          "id": "358c37e8-fce1-5004-9b83-a8b60c4a39d9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00936"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T11:56:00+00:00"
+      },
+      "id": "34ffc163-6c2a-5fba-ad01-5843ad57f7ca",
+      "target": {
+        "end": {
+          "line": "KTU 4.79 6",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ayaḫ . ",
+        "prefix": ". [ … ]\npndḏn . b[n … ]\n",
+        "start": {
+          "line": "KTU 4.79 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "b[n … ]"
+      },
+      "words": [
+        {
+          "signSpan": "ayaḫ . ",
+          "surface": "ayaḫ",
+          "tokenId": 361176
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name of the father is lost."
+                }
+              ],
+              "created": "2027-01-01T11:56:00+00:00"
+            }
+          ],
+          "gloss": "son",
+          "id": "7372e8b6-3a98-5000-b369-eea8fa1764e9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T11:56:00+00:00"
+      },
+      "id": "8e34c48c-705a-575f-b2e2-73151d8cbaa0",
+      "target": {
+        "end": {
+          "line": "KTU 4.79 6",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "b[n … ]",
+        "prefix": "\npndḏn . b[n … ]\nayaḫ . ",
+        "start": {
+          "line": "KTU 4.79 6",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "b[n … ] ",
+          "surface": "bn",
+          "tokenId": 361177
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "8cb412eddad5999752d0c62ff2fdeefdadd4840e761a2162a63cad8396ec2f77",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.79"
+}
