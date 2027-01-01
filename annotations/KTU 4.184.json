@@ -1,0 +1,367 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A record of tools: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 331."
+                }
+              ],
+              "created": "2027-01-01T12:42:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken word."
+                }
+              ],
+              "created": "2027-01-01T12:42:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "968746ed-d343-5eed-83f9-c21f452e1e22",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "e7ba8fde-94d8-5e55-854f-15437ef9b0f1",
+      "target": {
+        "end": {
+          "line": "KTU 4.184 1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "[xxxxx]m",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.184 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[x]xxx[x]\nṯt krkm\nbd . "
+      },
+      "words": [
+        {
+          "signSpan": "[xxxxx]m",
+          "surface": "xxxxxm",
+          "tokenId": 365277
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2027-01-01T12:42:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "d332bac3-bc6c-58b2-9201-f2450769d31b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "6cad81f5-bc80-57a7-80cd-cb368db59a3f",
+      "target": {
+        "end": {
+          "line": "KTU 4.184 2",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "[x]xxx[x]",
+        "prefix": "[xxxxx]m\n",
+        "start": {
+          "line": "KTU 4.184 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nṯt krkm\nbd . skn"
+      },
+      "words": [
+        {
+          "signSpan": "[x]xxx[x]",
+          "surface": "xxxxx",
+          "tokenId": 365278
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯt(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Two picks (or shovels)”: DULAT, p. 450; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "293"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 293"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2027-01-01T12:42:00+00:00"
+            }
+          ],
+          "gloss": "two",
+          "id": "e16c0794-f59d-5047-9ff4-04acfa4b10af",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04855"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. f. du. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "8581d077-9ab9-5265-a92a-98dd30163da5",
+      "target": {
+        "end": {
+          "line": "KTU 4.184 3",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "ṯt ",
+        "prefix": "[xxxxx]m\n[x]xxx[x]\n",
+        "start": {
+          "line": "KTU 4.184 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "krkm\nbd . skn"
+      },
+      "words": [
+        {
+          "signSpan": "ṯt ",
+          "surface": "ṯt",
+          "tokenId": 365279
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "krk(I)/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A bronze tool, also known from Akkadian texts of Ugarit: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "274"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 274"
+                },
+                {
+                  "kind": "text",
+                  "text": ", 287."
+                }
+              ],
+              "created": "2027-01-01T12:42:00+00:00"
+            }
+          ],
+          "gloss": "pick, mattock, hoe",
+          "id": "5ea167e3-af43-590d-9c96-6e103e7badb3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01871"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. du. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "6907f7ed-f17e-51d0-8fd5-407134c8607a",
+      "target": {
+        "end": {
+          "line": "KTU 4.184 3",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "krkm",
+        "prefix": "[xxxxx]m\n[x]xxx[x]\nṯt ",
+        "start": {
+          "line": "KTU 4.184 3",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "suffix": "\nbd . skn"
+      },
+      "words": [
+        {
+          "signSpan": "krkm",
+          "surface": "krkm",
+          "tokenId": 365280
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bd(IV)",
+          "comments": [],
+          "gloss": "in the hands of",
+          "id": "d789e796-46e8-5ef4-81cd-56ec5d302589",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01019"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "49291458-1fa3-5898-acb7-5f0873ac9bf6",
+      "target": {
+        "end": {
+          "line": "KTU 4.184 4",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "bd . ",
+        "prefix": "xxx]m\n[x]xxx[x]\nṯt krkm\n",
+        "start": {
+          "line": "KTU 4.184 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "skn"
+      },
+      "words": [
+        {
+          "signSpan": "bd . ",
+          "surface": "bd",
+          "tokenId": 365281
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "skn(I)/",
+          "comments": [],
+          "gloss": "prefect, governor",
+          "id": "b7ee6faf-c1cc-5663-ae94-e800f36e14fe",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03067"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "19fcf357-fc6b-5439-9957-5589ddd2b149",
+      "target": {
+        "end": {
+          "line": "KTU 4.184 4",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "skn",
+        "prefix": "\n[x]xxx[x]\nṯt krkm\nbd . ",
+        "start": {
+          "line": "KTU 4.184 4",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "skn",
+          "surface": "skn",
+          "tokenId": 365282
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "114113e51fb206deab566e95a5836b16389f463fbc0924538e54c4b1518ea9bf",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.184"
+}
