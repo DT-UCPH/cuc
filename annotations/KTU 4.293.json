@@ -1,0 +1,135 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A list of persons: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 375."
+                }
+              ],
+              "created": "2027-01-01T13:08:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2027-01-01T13:08:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "56b8b8d3-6ffe-5785-9cc1-f6d217f9cdc4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T13:08:00+00:00"
+      },
+      "id": "41be589c-397a-5a38-a6eb-f05ecd8491c3",
+      "target": {
+        "end": {
+          "line": "KTU 4.293 1",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "xlx",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.293 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\nbʿlšlm"
+      },
+      "words": [
+        {
+          "signSpan": "xlx",
+          "surface": "xlx",
+          "tokenId": 369019
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bˤlšlm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 208."
+                }
+              ],
+              "created": "2027-01-01T13:08:00+00:00"
+            }
+          ],
+          "gloss": "Bʿlšlm",
+          "id": "76492fff-c9f8-5069-b776-c71ff25fc088",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01180"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T13:08:00+00:00"
+      },
+      "id": "caea285e-5a95-5136-835c-d5b516b7c256",
+      "target": {
+        "end": {
+          "line": "KTU 4.293 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "bʿlšlm",
+        "prefix": "[ … ] xlx\n",
+        "start": {
+          "line": "KTU 4.293 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "bʿlšlm",
+          "surface": "bˤlšlm",
+          "tokenId": 369020
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "8be0222e335acc69fad3fc74cdc25984cb5125bcce738d0bfb3e5c344216f725",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.293"
+}

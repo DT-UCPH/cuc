@@ -1,0 +1,135 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "krm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A record of vineyards: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 375."
+                }
+              ],
+              "created": "2027-01-01T13:08:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The vineyard of Annḏr”: DULAT, p. 78, 451–452."
+                }
+              ],
+              "created": "2027-01-01T13:08:00+00:00"
+            }
+          ],
+          "gloss": "vineyard",
+          "id": "65a7c24f-38da-5a27-be37-3c5667ae110a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01875"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T13:08:00+00:00"
+      },
+      "id": "19a6d758-a682-53ba-9683-5e927f331314",
+      "target": {
+        "end": {
+          "line": "KTU 4.292 1",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "krm ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.292 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ann[ḏ]r"
+      },
+      "words": [
+        {
+          "signSpan": "krm ",
+          "surface": "krm",
+          "tokenId": 369016
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "annḏr/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the fourth letter."
+                }
+              ],
+              "created": "2027-01-01T13:08:00+00:00"
+            }
+          ],
+          "gloss": "Annḏr",
+          "id": "3a70d28a-b065-5fc3-9a83-cfdf7512cb51",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00808"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T13:08:00+00:00"
+      },
+      "id": "e4bd4c65-447d-5806-ace2-ed11279ba185",
+      "target": {
+        "end": {
+          "line": "KTU 4.292 1",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "ann[ḏ]r",
+        "prefix": "krm ",
+        "start": {
+          "line": "KTU 4.292 1",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ann[ḏ]r",
+          "surface": "annḏr",
+          "tokenId": 369017
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "5532880b033de145e63e30ededafceb2ee652ca4279c8abb05ce665659aae63b",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.292"
+}
