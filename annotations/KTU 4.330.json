@@ -1,0 +1,78 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "tlmyn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A small piece with one name: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 388."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break at the beginning of the line. DULAT, p. 857."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "Talmiyanu",
+          "id": "4450add6-3fb4-561a-830b-a14668fb9f33",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03256"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "352caf6c-1a94-50aa-b19f-b406a52d4718",
+      "target": {
+        "end": {
+          "line": "KTU 4.330 1",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "tlmyn",
+        "prefix": "[ … ]  ",
+        "start": {
+          "line": "KTU 4.330 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "tlmyn",
+          "surface": "tlmyn",
+          "tokenId": 369984
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "b2bf65affac291085af98ebcabbce5ee75aa04cec43e1c9d72d1e50c97e6628b",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.330"
+}
