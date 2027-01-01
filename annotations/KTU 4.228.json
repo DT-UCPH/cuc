@@ -1,0 +1,797 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "npš(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A record that counts persons: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 349."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The number is lost: DULAT, p. 627–629."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "person, individual",
+          "id": "4d4f0e53-ad94-5363-b41b-5232bc56303b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02562",
+              "sense": "ULR-02562-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "729ec52d-4481-575b-b0cf-599af4bb5830",
+      "target": {
+        "end": {
+          "line": "KTU 4.228 1",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "npš",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.228 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ] [ar]bʿ . npš\n[ … "
+      },
+      "words": [
+        {
+          "signSpan": "npš",
+          "surface": "npš",
+          "tokenId": 366844
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "arbˤ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first two letters."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "four",
+          "id": "269ccd25-a558-5c54-93c6-e0e157504124",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00851"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "d7bfb3b0-8b84-5a1c-9322-bab047cd20b7",
+      "target": {
+        "end": {
+          "line": "KTU 4.228 2",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "[ar]bʿ . ",
+        "prefix": "[ … ] npš\n[ … ] ",
+        "start": {
+          "line": "KTU 4.228 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "npš\n[ … ] [a]rbʿ . npš\n["
+      },
+      "words": [
+        {
+          "signSpan": "[ar]bʿ   ",
+          "surface": "arbˤ",
+          "tokenId": 366846
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "npš(I)/",
+          "comments": [],
+          "gloss": "person, individual",
+          "id": "a230fa24-1550-522b-89b7-e382c3946dc3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02562",
+              "sense": "ULR-02562-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "65e7baac-717b-5470-8cbb-c42dd20ca906",
+      "target": {
+        "end": {
+          "line": "KTU 4.228 2",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "npš",
+        "prefix": " … ] npš\n[ … ] [ar]bʿ . ",
+        "start": {
+          "line": "KTU 4.228 2",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "suffix": "\n[ … ] [a]rbʿ . npš\n[ … "
+      },
+      "words": [
+        {
+          "signSpan": "npš",
+          "surface": "npš",
+          "tokenId": 366847
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "arbˤ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Four persons”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "278"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 278"
+                },
+                {
+                  "kind": "text",
+                  "text": "; DULAT, p. 92–94."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "four",
+          "id": "55bdaf8c-baa4-5f66-a96b-d32631829d2c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00851"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "1f2cf20f-cac2-5269-bb73-39b75653075f",
+      "target": {
+        "end": {
+          "line": "KTU 4.228 3",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "[a]rbʿ . ",
+        "prefix": " … ] [ar]bʿ . npš\n[ … ] ",
+        "start": {
+          "line": "KTU 4.228 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "npš\n[ … ] ʿ . npš\n[ … ] "
+      },
+      "words": [
+        {
+          "signSpan": "[a]rbʿ   ",
+          "surface": "arbˤ",
+          "tokenId": 366849
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "npš(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The word always stands in the singular in such counts: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "278"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 278"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "person, individual",
+          "id": "249f6083-4b61-51aa-a4f4-b6b075332666",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02562",
+              "sense": "ULR-02562-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "97a41190-be15-52c3-8710-d8ec2eac94d1",
+      "target": {
+        "end": {
+          "line": "KTU 4.228 3",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "npš",
+        "prefix": "bʿ . npš\n[ … ] [a]rbʿ . ",
+        "start": {
+          "line": "KTU 4.228 3",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "suffix": "\n[ … ] ʿ . npš\n[ … ] [ḫm"
+      },
+      "words": [
+        {
+          "signSpan": "npš",
+          "surface": "npš",
+          "tokenId": 366850
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken number."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "c627e27f-9f5a-5839-b28f-2adc59a58e03",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "3059fc22-840b-5af5-8429-20608d75a6e0",
+      "target": {
+        "end": {
+          "line": "KTU 4.228 4",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "ʿ . ",
+        "prefix": " … ] [a]rbʿ . npš\n[ … ] ",
+        "start": {
+          "line": "KTU 4.228 4",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "npš\n[ … ] [ḫm]š . npš\n[ "
+      },
+      "words": [
+        {
+          "signSpan": "ʿ . ",
+          "surface": "ˤ",
+          "tokenId": 366852
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "npš(I)/",
+          "comments": [],
+          "gloss": "person, individual",
+          "id": "9348a9b0-4a52-55f6-83a5-ef396d82d84f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02562",
+              "sense": "ULR-02562-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "7e8d02b5-843e-5c8b-8046-decfdb4a7c97",
+      "target": {
+        "end": {
+          "line": "KTU 4.228 4",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "npš",
+        "prefix": " [a]rbʿ . npš\n[ … ] ʿ . ",
+        "start": {
+          "line": "KTU 4.228 4",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "\n[ … ] [ḫm]š . npš\n[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "npš",
+          "surface": "npš",
+          "tokenId": 366853
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḫmš(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first two letters."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "five",
+          "id": "507676d8-70c3-5aa2-a3f5-a7caf98d4d09",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04538"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "22aa8d51-1ce5-53a3-a414-af5672274feb",
+      "target": {
+        "end": {
+          "line": "KTU 4.228 5",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "[ḫm]š . ",
+        "prefix": "npš\n[ … ] ʿ . npš\n[ … ] ",
+        "start": {
+          "line": "KTU 4.228 5",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "npš\n[ … ] ṯ . npš\n[ … ] "
+      },
+      "words": [
+        {
+          "signSpan": "[ḫm]š   ",
+          "surface": "ḫmš",
+          "tokenId": 366855
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "npš(I)/",
+          "comments": [],
+          "gloss": "person, individual",
+          "id": "73fdafea-14e8-5205-96b5-b2882e937521",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02562",
+              "sense": "ULR-02562-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "fa0752dc-c9e0-52ce-ba45-4cb005b1c996",
+      "target": {
+        "end": {
+          "line": "KTU 4.228 5",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "npš",
+        "prefix": "] ʿ . npš\n[ … ] [ḫm]š . ",
+        "start": {
+          "line": "KTU 4.228 5",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "\n[ … ] ṯ . npš\n[ … ] ṯ ."
+      },
+      "words": [
+        {
+          "signSpan": "npš",
+          "surface": "npš",
+          "tokenId": 366856
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken number."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "7cc6ef88-bcb3-5ffd-b552-437fb8709296",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "59cc373b-7697-5741-8b9f-a79309a21c78",
+      "target": {
+        "end": {
+          "line": "KTU 4.228 6",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "ṯ . ",
+        "prefix": "[ … ] [ḫm]š . npš\n[ … ] ",
+        "start": {
+          "line": "KTU 4.228 6",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "npš\n[ … ] ṯ . npš\n[ … ] "
+      },
+      "words": [
+        {
+          "signSpan": "ṯ . ",
+          "surface": "ṯ",
+          "tokenId": 366858
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "npš(I)/",
+          "comments": [],
+          "gloss": "person, individual",
+          "id": "2f063a47-32a1-5c5d-a783-2de3e853fa63",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02562",
+              "sense": "ULR-02562-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "2b3de26d-2257-5dfe-94da-579a2c4428c8",
+      "target": {
+        "end": {
+          "line": "KTU 4.228 6",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "npš",
+        "prefix": "] [ḫm]š . npš\n[ … ] ṯ . ",
+        "start": {
+          "line": "KTU 4.228 6",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "\n[ … ] ṯ . npš\n[ … ] [a]"
+      },
+      "words": [
+        {
+          "signSpan": "npš",
+          "surface": "npš",
+          "tokenId": 366859
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken number."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "3f6a888e-a448-5d04-a9c7-3e896feb5098",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "bfda5ef3-c9d1-5bb8-8cf1-747fb661d551",
+      "target": {
+        "end": {
+          "line": "KTU 4.228 7",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "ṯ . ",
+        "prefix": "npš\n[ … ] ṯ . npš\n[ … ] ",
+        "start": {
+          "line": "KTU 4.228 7",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "npš\n[ … ] [a]ḥd"
+      },
+      "words": [
+        {
+          "signSpan": "ṯ . ",
+          "surface": "ṯ",
+          "tokenId": 366861
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "npš(I)/",
+          "comments": [],
+          "gloss": "person, individual",
+          "id": "e284f00b-9c8c-52db-a1fe-a3318ce90f4a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02562",
+              "sense": "ULR-02562-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "3f218d6b-212b-5ddb-b1af-44a1ca209614",
+      "target": {
+        "end": {
+          "line": "KTU 4.228 7",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "npš",
+        "prefix": "[ … ] ṯ . npš\n[ … ] ṯ . ",
+        "start": {
+          "line": "KTU 4.228 7",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "\n[ … ] [a]ḥd"
+      },
+      "words": [
+        {
+          "signSpan": "npš",
+          "surface": "npš",
+          "tokenId": 366862
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "aḥd/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first letter."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "one",
+          "id": "79a3eb6a-425d-5b2d-bcf5-887e02d633b4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00975"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "e6598077-a3b0-5257-b2b6-3a07b9457658",
+      "target": {
+        "end": {
+          "line": "KTU 4.228 8",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "[a]ḥd",
+        "prefix": "npš\n[ … ] ṯ . npš\n[ … ] ",
+        "start": {
+          "line": "KTU 4.228 8",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[a]ḥd",
+          "surface": "aḥd",
+          "tokenId": 366864
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "28942cad75727aaf1ea639c7eaaffc15220486f587410f9b26cd44a3aba4906b",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.228"
+}

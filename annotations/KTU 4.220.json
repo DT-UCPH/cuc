@@ -1,0 +1,619 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A record of wine delivered month by month. The fragment belongs to the same tablet as KTU 4.219: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 345."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "75539ec1-063c-505f-bcf1-11ba74b1508c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "30a19760-4bdb-55fa-8da1-f531044140ee",
+      "target": {
+        "end": {
+          "line": "KTU 4.220 1",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "x[ … ]",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.220 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ] bd [ … ]\n[ … ] yr"
+      },
+      "words": [
+        {
+          "signSpan": "x[ … ] ",
+          "surface": "x",
+          "tokenId": 366531
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after these letters."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "669180b0-389f-5ccb-8b17-e06d0fe8ffad",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "62bd57ec-ef54-53f0-93df-8d05becb3125",
+      "target": {
+        "end": {
+          "line": "KTU 4.220 2",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "bd ",
+        "prefix": "[ … ] x[ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.220 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "[ … ]\n[ … ] yrḫ . ḫyr [ "
+      },
+      "words": [
+        {
+          "signSpan": "bd ",
+          "surface": "bd",
+          "tokenId": 366533
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yrḫ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The beginning of the line is lost; compare “in the month of …” in KTU 4.219."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "month",
+          "id": "f8063e6a-fe2f-59a3-b9fd-e6ffe4514c59",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03662",
+              "sense": "ULR-03662-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "a2f3fd6e-4b96-5bfa-9d37-4908b86fa731",
+      "target": {
+        "end": {
+          "line": "KTU 4.220 3",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "yrḫ . ",
+        "prefix": " ]\n[ … ] bd [ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.220 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "ḫyr [ … ]\n[ … ] x . yrḫ "
+      },
+      "words": [
+        {
+          "signSpan": "yrḫ . ",
+          "surface": "yrḫ",
+          "tokenId": 366536
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḫyr/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 411–412."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "Ḫiyyāru (month)",
+          "id": "bdbe6d9b-3e73-574f-bb83-8930f4d68e44",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04619"
+            }
+          ],
+          "parallels": [],
+          "pos": "MN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "87056585-0f70-52e5-bb2f-5a7d4e8c24e2",
+      "target": {
+        "end": {
+          "line": "KTU 4.220 3",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "ḫyr ",
+        "prefix": " ] bd [ … ]\n[ … ] yrḫ . ",
+        "start": {
+          "line": "KTU 4.220 3",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "[ … ]\n[ … ] x . yrḫ . ḥl"
+      },
+      "words": [
+        {
+          "signSpan": "ḫyr ",
+          "surface": "ḫyr",
+          "tokenId": 366537
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "ce65ca17-b395-5bf4-877c-ae351edb71dd",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "f6be9fc3-bc88-5666-8156-b2f2d92802a0",
+      "target": {
+        "end": {
+          "line": "KTU 4.220 4",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "x . ",
+        "prefix": "] yrḫ . ḫyr [ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.220 4",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "yrḫ . ḥlt [ … ]\n[ … ]  ."
+      },
+      "words": [
+        {
+          "signSpan": "x . ",
+          "surface": "x",
+          "tokenId": 366540
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yrḫ/",
+          "comments": [],
+          "gloss": "month",
+          "id": "33c5e5cb-eaff-5f51-abb6-6a7bdb54498d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03662",
+              "sense": "ULR-03662-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "2be772cb-04ae-58cf-b891-0c7ab5537f7d",
+      "target": {
+        "end": {
+          "line": "KTU 4.220 4",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "yrḫ . ",
+        "prefix": "ḫ . ḫyr [ … ]\n[ … ] x . ",
+        "start": {
+          "line": "KTU 4.220 4",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "ḥlt [ … ]\n[ … ]  . yrḫ ."
+      },
+      "words": [
+        {
+          "signSpan": "yrḫ . ",
+          "surface": "yrḫ",
+          "tokenId": 366541
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḥlt(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 356–357."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "Ḥlt (month)",
+          "id": "649da0a8-85a9-5b8e-88fa-b45036ecb7cf",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04371"
+            }
+          ],
+          "parallels": [],
+          "pos": "MN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "846945a2-e803-5040-a382-864c5e015859",
+      "target": {
+        "end": {
+          "line": "KTU 4.220 4",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "ḥlt ",
+        "prefix": "r [ … ]\n[ … ] x . yrḫ . ",
+        "start": {
+          "line": "KTU 4.220 4",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "suffix": "[ … ]\n[ … ]  . yrḫ . gn["
+      },
+      "words": [
+        {
+          "signSpan": "ḥlt ",
+          "surface": "ḥlt",
+          "tokenId": 366542
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yrḫ/",
+          "comments": [],
+          "gloss": "month",
+          "id": "99c1f894-fbd1-5a96-bd2e-2c438eeb6206",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03662",
+              "sense": "ULR-03662-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "9a91d421-a190-589d-a790-9d6b82a6d680",
+      "target": {
+        "end": {
+          "line": "KTU 4.220 5",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "yrḫ . ",
+        "prefix": "rḫ . ḥlt [ … ]\n[ … ]  . ",
+        "start": {
+          "line": "KTU 4.220 5",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "gn[ … ]\n[ … ] yrḫ . iṯb["
+      },
+      "words": [
+        {
+          "signSpan": "yrḫ . ",
+          "surface": "yrḫ",
+          "tokenId": 366546
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "gn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the word. DULAT, p. 299."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "Gannu, “garden” (month)",
+          "id": "3c3456c2-40ba-59d6-88ad-458858ffe022",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-pga3pc"
+            }
+          ],
+          "parallels": [],
+          "pos": "MN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "04720e5f-d12c-5023-9c38-e28bbe42ae05",
+      "target": {
+        "end": {
+          "line": "KTU 4.220 5",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "exact": "gn[ … ]",
+        "prefix": "lt [ … ]\n[ … ]  . yrḫ . ",
+        "start": {
+          "line": "KTU 4.220 5",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "suffix": "\n[ … ] yrḫ . iṯb[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "gn[ … ] ",
+          "surface": "gn",
+          "tokenId": 366547
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yrḫ/",
+          "comments": [],
+          "gloss": "month",
+          "id": "3df10139-fd09-5701-bff7-9f4b3bdcce23",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03662",
+              "sense": "ULR-03662-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "3c3e7515-e46c-59fa-a47e-888909f585d7",
+      "target": {
+        "end": {
+          "line": "KTU 4.220 6",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "yrḫ . ",
+        "prefix": "  . yrḫ . gn[ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.220 6",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "iṯb[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "yrḫ . ",
+          "surface": "yrḫ",
+          "tokenId": 366549
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "iṯb/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the word. DULAT, p. 121."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "Iṯb (month)",
+          "id": "8ce4465d-ea27-51b6-94db-f0cdda4760c9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01722"
+            }
+          ],
+          "parallels": [],
+          "pos": "MN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "37cddfc7-d816-5895-b1bc-2b654e4f7b39",
+      "target": {
+        "end": {
+          "line": "KTU 4.220 6",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "iṯb[ … ]",
+        "prefix": "ḫ . gn[ … ]\n[ … ] yrḫ . ",
+        "start": {
+          "line": "KTU 4.220 6",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "iṯb[ … ] ",
+          "surface": "iṯb",
+          "tokenId": 366550
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "9e4b6de97dafaf53885829d8c7bcd8783a0d6988f66ffb42487e4503bd98fab8",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.220"
+}
