@@ -1,0 +1,450 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "bˤldˤ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A list of persons and prices: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 409."
+                }
+              ],
+              "created": "2027-01-01T20:09:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Baʿlu knows”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "162"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 162"
+                },
+                {
+                  "kind": "text",
+                  "text": "; DULAT, p. 207."
+                }
+              ],
+              "created": "2027-01-01T20:09:00+00:00"
+            }
+          ],
+          "gloss": "Bʿldʿ",
+          "id": "a89da160-28e7-56f1-8623-a5206f3829ea",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01166"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T20:09:00+00:00"
+      },
+      "id": "3674cf4e-7db1-59e8-969d-77bd140d0d05",
+      "target": {
+        "end": {
+          "line": "KTU 4.376 1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "bʿldʿ . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.376 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "yb/d[ … ]  ʿšrt . ksph\nl"
+      },
+      "words": [
+        {
+          "signSpan": "bʿldʿ . ",
+          "surface": "bˤldˤ",
+          "tokenId": 372057
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The second letter is b or d. The word is broken; it began with these letters."
+                }
+              ],
+              "created": "2027-01-01T20:09:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "902e1b1b-40fa-5fcb-b085-32954672b6ac",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T20:09:00+00:00"
+      },
+      "id": "f587afd9-af4d-543e-b097-f28b509298ad",
+      "target": {
+        "end": {
+          "line": "KTU 4.376 1",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "yb/d[ … ]",
+        "prefix": "bʿldʿ . ",
+        "start": {
+          "line": "KTU 4.376 1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "  ʿšrt . ksph\nlbiy . pdy"
+      },
+      "words": [
+        {
+          "signSpan": "yb[ … ] ",
+          "surface": "yb",
+          "tokenId": 372058
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤšr(I)/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before the word. “Ten (shekels) is his (or its) price”."
+                }
+              ],
+              "created": "2027-01-01T20:09:00+00:00"
+            }
+          ],
+          "gloss": "ten",
+          "id": "5134f01c-2524-56ee-9fcb-40f664784ec6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04265"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T20:09:00+00:00"
+      },
+      "id": "ce623809-74da-5d2d-8f12-13bb667207be",
+      "target": {
+        "end": {
+          "line": "KTU 4.376 1",
+          "occurrence": 1,
+          "offset": 26
+        },
+        "exact": "ʿšrt . ",
+        "prefix": "bʿldʿ . yb/d[ … ]  ",
+        "start": {
+          "line": "KTU 4.376 1",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "suffix": "ksph\nlbiy . pdy [ … ]  k"
+      },
+      "words": [
+        {
+          "signSpan": "ʿšrt . ",
+          "surface": "ˤšrt",
+          "tokenId": 372060
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ksp/+h",
+          "comments": [],
+          "gloss": "its price in silver",
+          "id": "c8865875-953b-5267-babb-fb125c360da4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01912"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom. + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T20:09:00+00:00"
+      },
+      "id": "6c7d7595-2ee1-5e09-a20c-a730bcd5ae16",
+      "target": {
+        "end": {
+          "line": "KTU 4.376 1",
+          "occurrence": 1,
+          "offset": 30
+        },
+        "exact": "ksph",
+        "prefix": "ldʿ . yb/d[ … ]  ʿšrt . ",
+        "start": {
+          "line": "KTU 4.376 1",
+          "occurrence": 1,
+          "offset": 26
+        },
+        "suffix": "\nlbiy . pdy [ … ]  ksph"
+      },
+      "words": [
+        {
+          "signSpan": "ksph",
+          "surface": "ksph",
+          "tokenId": 372061
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "lbiy/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 486."
+                }
+              ],
+              "created": "2027-01-01T20:09:00+00:00"
+            }
+          ],
+          "gloss": "Lbiy",
+          "id": "daf62aa8-9fe6-50d8-b5a4-239b308c0dbf",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01991"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T20:09:00+00:00"
+      },
+      "id": "f401fdb3-660a-5f1e-9513-749a4bb8a2f4",
+      "target": {
+        "end": {
+          "line": "KTU 4.376 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "lbiy . ",
+        "prefix": " yb/d[ … ]  ʿšrt . ksph\n",
+        "start": {
+          "line": "KTU 4.376 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "pdy [ … ]  ksph"
+      },
+      "words": [
+        {
+          "signSpan": "lbiy . ",
+          "surface": "lbiy",
+          "tokenId": 372062
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "pdy(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the word, so its end may be lost. DULAT lists the line under the name of origin and, with reserve, under the personal name Pdy: DULAT, p. 653–654."
+                }
+              ],
+              "created": "2027-01-01T20:09:00+00:00"
+            }
+          ],
+          "gloss": "man of Pd",
+          "id": "f4af4eae-1d3a-566d-9bf1-87f714639a4f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02680"
+            }
+          ],
+          "parallels": [],
+          "pos": "GN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "pdy[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The verb, with reserve: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "665"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 665"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2027-01-01T20:09:00+00:00"
+            }
+          ],
+          "gloss": "to redeem, ransom",
+          "id": "534456fc-20e9-5987-afa5-209d619c562a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00239"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T20:09:00+00:00"
+      },
+      "id": "c4dda384-1ac8-59c2-81af-612fd6e06498",
+      "target": {
+        "end": {
+          "line": "KTU 4.376 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "pdy ",
+        "prefix": "… ]  ʿšrt . ksph\nlbiy . ",
+        "start": {
+          "line": "KTU 4.376 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "[ … ]  ksph"
+      },
+      "words": [
+        {
+          "signSpan": "pdy ",
+          "surface": "pdy",
+          "tokenId": 372063
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ksp/+h",
+          "comments": [],
+          "gloss": "its price in silver",
+          "id": "46903ce7-9e92-533f-b1a4-410af5a71080",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01912"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom. + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T20:09:00+00:00"
+      },
+      "id": "f71a57c0-fda7-5c0f-bf2f-7da5f4f149e2",
+      "target": {
+        "end": {
+          "line": "KTU 4.376 2",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "exact": "ksph",
+        "prefix": " ksph\nlbiy . pdy [ … ]  ",
+        "start": {
+          "line": "KTU 4.376 2",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ksph",
+          "surface": "ksph",
+          "tokenId": 372066
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "0c42b8671abed6ba1895b4f0a90b7cd30bf3df994d7a6cdd3d099bbec34aa7f4",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.376"
+}

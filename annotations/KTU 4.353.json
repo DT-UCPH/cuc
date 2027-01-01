@@ -1,0 +1,426 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤšrm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A short record of weight: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 399."
+                }
+              ],
+              "created": "2027-01-01T20:09:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Twenty-two talents and one thousand six hundred (shekels)”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "400"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 400"
+                },
+                {
+                  "kind": "text",
+                  "text": ", 411, 413; DULAT, p. 430–431."
+                }
+              ],
+              "created": "2027-01-01T20:09:00+00:00"
+            }
+          ],
+          "gloss": "twenty",
+          "id": "49c4df5e-62ab-5459-9010-77af2babd4fb",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04269"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T20:09:00+00:00"
+      },
+      "id": "ce0fda6f-5e16-540a-aced-ca2828237398",
+      "target": {
+        "end": {
+          "line": "KTU 4.353 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ʿšrm . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.353 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "kkr . kkrm\nalp . ṯṯ . ma"
+      },
+      "words": [
+        {
+          "signSpan": "ʿšrm . ",
+          "surface": "ˤšrm",
+          "tokenId": 371002
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "kkr/",
+          "comments": [],
+          "gloss": "talent",
+          "id": "b5570f1c-4008-58c8-92e5-9d969adc9fe0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01791"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T20:09:00+00:00"
+      },
+      "id": "0b73507b-c595-5a7a-b5b4-f81fcb6976f1",
+      "target": {
+        "end": {
+          "line": "KTU 4.353 1",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "kkr . ",
+        "prefix": "ʿšrm . ",
+        "start": {
+          "line": "KTU 4.353 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "kkrm\nalp . ṯṯ . mat . kb"
+      },
+      "words": [
+        {
+          "signSpan": "kkr . ",
+          "surface": "kkr",
+          "tokenId": 371003
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "kkr/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Two talents”, added to the twenty: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "411"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 411"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2027-01-01T20:09:00+00:00"
+            }
+          ],
+          "gloss": "talent",
+          "id": "3e71352b-17a7-5ca7-9737-7bcd74e144bd",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01791"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. du. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T20:09:00+00:00"
+      },
+      "id": "278f7fd4-af19-56c4-a3b4-aaa88f260fa1",
+      "target": {
+        "end": {
+          "line": "KTU 4.353 1",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "kkrm",
+        "prefix": "ʿšrm . kkr . ",
+        "start": {
+          "line": "KTU 4.353 1",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "\nalp . ṯṯ . mat . kbd"
+      },
+      "words": [
+        {
+          "signSpan": "kkrm",
+          "surface": "kkrm",
+          "tokenId": 371004
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "alp(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 59–61; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "361"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 361"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2027-01-01T20:09:00+00:00"
+            }
+          ],
+          "gloss": "thousand",
+          "id": "9450ead9-74f6-5f45-a9a0-a0e921f67867",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00744"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T20:09:00+00:00"
+      },
+      "id": "57c8bd02-571c-52d7-b193-7c0ccbd0b84d",
+      "target": {
+        "end": {
+          "line": "KTU 4.353 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "alp . ",
+        "prefix": "ʿšrm . kkr . kkrm\n",
+        "start": {
+          "line": "KTU 4.353 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ṯṯ . mat . kbd"
+      },
+      "words": [
+        {
+          "signSpan": "alp . ",
+          "surface": "alp",
+          "tokenId": 371005
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯṯ/",
+          "comments": [],
+          "gloss": "six",
+          "id": "0d3f60a2-0d31-5333-82b7-55121167102a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04965"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T20:09:00+00:00"
+      },
+      "id": "c57b66da-e927-5446-a353-868af413e242",
+      "target": {
+        "end": {
+          "line": "KTU 4.353 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "ṯṯ . ",
+        "prefix": "ʿšrm . kkr . kkrm\nalp . ",
+        "start": {
+          "line": "KTU 4.353 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "mat . kbd"
+      },
+      "words": [
+        {
+          "signSpan": "ṯṯ . ",
+          "surface": "ṯṯ",
+          "tokenId": 371006
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "m(i&at/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 509–513."
+                }
+              ],
+              "created": "2027-01-01T20:09:00+00:00"
+            }
+          ],
+          "gloss": "hundred",
+          "id": "0c0e1c2f-8bdb-5e40-b499-c5e9032ad6d2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02137"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. f. pl. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T20:09:00+00:00"
+      },
+      "id": "cbebe4f6-efa5-5f58-a68f-d00f4ae6709b",
+      "target": {
+        "end": {
+          "line": "KTU 4.353 2",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "mat . ",
+        "prefix": ". kkr . kkrm\nalp . ṯṯ . ",
+        "start": {
+          "line": "KTU 4.353 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "kbd"
+      },
+      "words": [
+        {
+          "signSpan": "mat . ",
+          "surface": "mat",
+          "tokenId": 371007
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "kbd(II)/",
+          "comments": [],
+          "gloss": "plus, in addition",
+          "id": "05bc480a-3073-58bb-9544-49a1d0ec0e74",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01744"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T20:09:00+00:00"
+      },
+      "id": "21ac0c1a-6907-5e97-be89-a31c6dab473e",
+      "target": {
+        "end": {
+          "line": "KTU 4.353 2",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "kbd",
+        "prefix": ". kkrm\nalp . ṯṯ . mat . ",
+        "start": {
+          "line": "KTU 4.353 2",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "kbd",
+          "surface": "kbd",
+          "tokenId": 371008
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "c5b103cb840b285a0d5daa9bc43318a95079b503d396e1a862001c993424653d",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.353"
+}
