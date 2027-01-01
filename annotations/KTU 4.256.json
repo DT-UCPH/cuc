@@ -1,0 +1,181 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken tablet; its content is uncertain: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 361."
+                }
+              ],
+              "created": "2027-01-01T12:58:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The word is broken; it began with these letters."
+                }
+              ],
+              "created": "2027-01-01T12:58:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "046d0246-c2bd-532b-b40b-102d90638fd5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:58:00+00:00"
+      },
+      "id": "376a3b4b-c3b2-5361-a221-b3dab3863aae",
+      "target": {
+        "end": {
+          "line": "KTU 4.256 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "l[ … ]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.256 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nl . b/d[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "l[ … ] ",
+          "surface": "l",
+          "tokenId": 367933
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [],
+          "gloss": "to, for",
+          "id": "6e5dd7ff-71be-53dc-b058-0d2fe1161683",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:58:00+00:00"
+      },
+      "id": "d069c61a-68f0-5130-b7fa-74ed7dfc98f0",
+      "target": {
+        "end": {
+          "line": "KTU 4.256 2",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "l . ",
+        "prefix": "l[ … ]\n",
+        "start": {
+          "line": "KTU 4.256 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "b/d[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "l . ",
+          "surface": "l",
+          "tokenId": 367934
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The word is broken. The first letter is b or d."
+                }
+              ],
+              "created": "2027-01-01T12:58:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "8b4c49be-7f8f-5e75-8867-5bb3f1bb6f64",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:58:00+00:00"
+      },
+      "id": "5d834dcf-90f7-5119-ab24-4c61495e1443",
+      "target": {
+        "end": {
+          "line": "KTU 4.256 2",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "b/d[ … ]",
+        "prefix": "l[ … ]\nl . ",
+        "start": {
+          "line": "KTU 4.256 2",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "b[ … ] ",
+          "surface": "b",
+          "tokenId": 367935
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "fe452dae9deb57936e65f1d8e75d0e5fef0239eace97147f303695ea9f479f58",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.256"
+}
