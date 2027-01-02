@@ -91,6 +91,10 @@ def _merge(documents, identifier, into, note):
     for link in document["sources"]:
         if (link["source"], link["key"]) not in known:
             target["sources"].append({field: value for field, value in link.items() if field != "sense"})
+    categories = target.get("categories", []) + document.get("categories", [])
+    if categories:
+        target["categories"] = [item for index, item in enumerate(categories) if not any(
+            all(item[field] == other[field] for field in ("source", "number", "entry")) for other in categories[:index])]
     for other in documents.values():
         if other.get("mergedInto") == identifier:
             other["mergedInto"] = into

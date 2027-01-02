@@ -43,7 +43,7 @@
     "stem": {"enum": ["G", "Gt", "Gp", "D", "Dt", "Dp", "tD", "Š", "Št", "Šp", "N", "R", "L", "Lt"]},
     "source": {
       "description": "A dictionary or word list whose entries link to lexemes.",
-      "enum": ["dulat", "glos", "richter", "lupt", "huehnergard", "kwu", "halayqa", "dnwsi", "ddd", "eda", "huehnergard-syllabic"]
+      "enum": ["dulat", "glos", "richter", "lupt", "huehnergard", "kwu", "halayqa", "dnwsi", "ddd", "eda", "huehnergard-syllabic", "cartu"]
     },
     "decision": {
       "description": "auto: a program or a preliminary pass decided and nobody has confirmed it. review: a person must look at it, because a program found too little evidence or a later change put the decision in doubt. reviewed: a person decided.",
@@ -131,6 +131,20 @@
         "note": {"$ref": "#/$defs/text"}
       }
     },
+    "semanticCategory": {
+      "description": "A category of a semantic glossary in which the lexeme stands. semantic-categories.json names the categories.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source", "number", "entry", "decided"],
+      "properties": {
+        "source": {"enum": ["cartu"]},
+        "number": {"type": "integer", "minimum": 1},
+        "entry": {"description": "The key of the dictionary entry whose word the glossary puts there.", "$ref": "#/$defs/text"},
+        "decided": {"$ref": "#/$defs/decision"},
+        "by": {"$ref": "#/$defs/text"},
+        "note": {"description": "Why a person must look at it.", "$ref": "#/$defs/text"}
+      }
+    },
     "comment": {
       "type": "object",
       "additionalProperties": false,
@@ -173,6 +187,7 @@
         },
         "sources": {"type": "array", "items": {"$ref": "#/$defs/link"}},
         "checked": {"type": "array", "items": {"$ref": "#/$defs/check"}},
+        "categories": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/semanticCategory"}},
         "comments": {"type": "array", "items": {"$ref": "#/$defs/comment"}}
       }
     },

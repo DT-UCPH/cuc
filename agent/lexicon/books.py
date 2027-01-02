@@ -379,7 +379,7 @@ class _Matcher:
         if common:
             found.score += min(common, 4) + 1
             found.evidence.append(f"{common} KTU line{'s' if common > 1 else ''} in common with DULAT")
-        english = self.dulat[group.dulat].glosses if article.source == "halayqa" and group.dulat in self.dulat else ()
+        english = self.dulat[group.dulat].glosses if article.source != "kwu" and group.dulat in self.dulat else ()
         if self._glossed(group.lexemes, article, *english):
             found.score += 2
             found.evidence.append("same gloss")

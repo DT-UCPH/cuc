@@ -10,6 +10,7 @@ import tempfile
 
 from .additions import add_words
 from .books import BOOKS, link_articles, read_articles, read_dulat_entries, report as books_report
+from .cartu import DECISIONS, analysed_lines, link_glossary, read_glossary
 from .evidence import read_dulat, read_eupt
 from .model import UNLINKED, check_lexicon, format_lexeme, load_json, read_lexicon
 from .moves import apply_moves
@@ -47,6 +48,24 @@ def link_books(arguments) -> int:
         arguments.report.write_text(books_report(result, documents), encoding="utf-8")
     for source, counts in result.counts.items():
         print(f"{source}: " + ", ".join(f"{count} {outcome}" for outcome, count in counts.items()))
+    return print_issues(check_lexicon(arguments.directory))
+
+
+def link_cartu(arguments) -> int:
+    issues = check_lexicon(arguments.directory)
+    if issues:
+        return print_issues(issues)
+    documents = read_lexicon(arguments.directory)
+    before = {identifier: format_lexeme(document) for identifier, document in documents.items()}
+    path = arguments.directory / UNLINKED
+    unlinked = load_json(path.read_text(encoding="utf-8")) if path.is_file() else {}
+    result = link_glossary(documents, unlinked, read_glossary(arguments.glossary), read_dulat_entries(arguments.dulat_cache),
+                           analysed_lines(arguments.corpus), load_json(DECISIONS.read_text(encoding="utf-8")))
+    write_changes(arguments.directory, documents, before)
+    path.write_bytes(format_lexeme(unlinked).encode("utf-8"))
+    if arguments.report:
+        arguments.report.write_text("\n".join(result.lines) + "\n", encoding="utf-8")
+    print(", ".join(f"{count} {outcome}" for outcome, count in result.counts.items()))
     return print_issues(check_lexicon(arguments.directory))
 
 
@@ -116,6 +135,12 @@ def main(argv=None) -> int:
         books.add_argument(f"--{source}", type=Path, nargs=2, metavar=("INDEX", "TEXT"),
                            help="an index of the dictionary's articles, and its text")
     books.add_argument("--report", type=Path, help="write the counts and what a person has to look at here")
+    cartu = commands.add_parser("link-cartu", help="link the lexicon to the glossary of CARTU, and give its semantic categories")
+    cartu.add_argument("glossary", type=Path, help="an index of the glossary (cartu-glossary.json)")
+    cartu.add_argument("directory", type=Path, nargs="?", default=DEFAULT)
+    cartu.add_argument("--corpus", type=Path, default=Path("."), help="the directory with annotations/ and auto_parsing/")
+    cartu.add_argument("--dulat-cache", type=Path, required=True, help="DULAT's article cache (SQLite)")
+    cartu.add_argument("--report", type=Path, help="write what a person has to look at here")
     add = commands.add_parser("add-words", help="add the words of another dictionary from a list (additions.py describes it)")
     add.add_argument("words", type=Path, help="the list (JSON)")
     add.add_argument("directory", type=Path, nargs="?", default=DEFAULT)
@@ -141,6 +166,8 @@ def main(argv=None) -> int:
         return add_list(arguments)
     if arguments.command == "move-links":
         return move_links(arguments)
+    if arguments.command == "link-cartu":
+        return link_cartu(arguments)
     if arguments.command == "link-books":
         return link_books(arguments)
     if bool(arguments.lupt_glossary) != bool(arguments.eupt_philology):
