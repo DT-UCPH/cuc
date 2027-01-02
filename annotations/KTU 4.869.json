@@ -1,0 +1,259 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A small fragment with the name of a town and a number: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 599; Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 167–168."
+                }
+              ],
+              "created": "2027-01-02T06:15:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after these letters. The edition of 2019 finds the first of them only probable: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 168."
+                }
+              ],
+              "created": "2027-01-02T06:15:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "e56ef832-bc6a-581d-af23-18fba1dba8df",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:15:00+00:00"
+      },
+      "id": "f3423343-42dd-5813-8e9b-a2368650ab39",
+      "target": {
+        "end": {
+          "line": "KTU 4.869 1",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "št[ … ]",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.869 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ]  . šmgy [ … ]\n[ …"
+      },
+      "words": [
+        {
+          "signSpan": "št[ … ] ",
+          "surface": "št",
+          "tokenId": 386671
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šmgy/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after the word; the edition of 2019 reads the same: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 168."
+                }
+              ],
+              "created": "2027-01-02T06:15:00+00:00"
+            }
+          ],
+          "gloss": "Šmgy",
+          "id": "b51b83e5-9572-52c6-8f99-7474ca2b8f9e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03921"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:15:00+00:00"
+      },
+      "id": "62d0dd8d-60b2-5060-bb36-4d2206e9fb56",
+      "target": {
+        "end": {
+          "line": "KTU 4.869 2",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "šmgy ",
+        "prefix": "[ … ] št[ … ]\n[ … ]  . ",
+        "start": {
+          "line": "KTU 4.869 2",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "[ … ]\n[ … ]  . ḫmšt x[ …"
+      },
+      "words": [
+        {
+          "signSpan": "šmgy ",
+          "surface": "šmgy",
+          "tokenId": 386674
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḫmš(I)/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before the word."
+                }
+              ],
+              "created": "2027-01-02T06:15:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The edition of 2019 takes the unclear sign after it as part of the same word and thinks of ḫmštm, perhaps “two groups of five”: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 168."
+                }
+              ],
+              "created": "2027-01-02T06:15:00+00:00"
+            }
+          ],
+          "gloss": "five",
+          "id": "ecee5c02-3bfd-57d9-834f-48ba0ec80561",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04538"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. f. sg. state? case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:15:00+00:00"
+      },
+      "id": "4bc10149-5888-5efa-a459-a0db229a85bf",
+      "target": {
+        "end": {
+          "line": "KTU 4.869 3",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "ḫmšt ",
+        "prefix": "  . šmgy [ … ]\n[ … ]  . ",
+        "start": {
+          "line": "KTU 4.869 3",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "x[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "ḫmšt ",
+          "surface": "ḫmšt",
+          "tokenId": 386678
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Only traces of the word are left."
+                }
+              ],
+              "created": "2027-01-02T06:15:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "887ccea9-cf09-500b-a617-4e43c89ae49d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:15:00+00:00"
+      },
+      "id": "5d00ee08-120c-5053-bde8-599ac8de5e81",
+      "target": {
+        "end": {
+          "line": "KTU 4.869 3",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "x[ … ]",
+        "prefix": "mgy [ … ]\n[ … ]  . ḫmšt ",
+        "start": {
+          "line": "KTU 4.869 3",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "x[ … ] ",
+          "surface": "x",
+          "tokenId": 386679
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "bb8924f08a9456a71d2fc322e089452fd0b6bbc5d5bac8b1cd84b933e04fada4",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.869"
+}

@@ -1,0 +1,430 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "nˤmn(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A fragment of a list of persons: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 600; Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 161–162."
+                }
+              ],
+              "created": "2027-01-02T06:15:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the name: it may have been longer."
+                }
+              ],
+              "created": "2027-01-02T06:15:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 606."
+                }
+              ],
+              "created": "2027-01-02T06:15:00+00:00"
+            }
+          ],
+          "gloss": "Nʿmn",
+          "id": "41dae22a-f591-512a-9c3f-3e8a945ef23c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02620"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:15:00+00:00"
+      },
+      "id": "3d87d45f-a22f-5c9d-8a50-bd310a439249",
+      "target": {
+        "end": {
+          "line": "KTU 4.870 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "n[ʿ]mn ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.870 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ … ]\nadn . ʿ[x … ]\nḫnzr"
+      },
+      "words": [
+        {
+          "signSpan": "n[ʿ]mn  ",
+          "surface": "nˤmn",
+          "tokenId": 386680
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "adn(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The edition of 2019 takes the word as a personal name: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 162."
+                }
+              ],
+              "created": "2027-01-02T06:15:00+00:00"
+            }
+          ],
+          "gloss": "Adn",
+          "id": "bc22f282-93eb-581d-bbd6-c150a7815416",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00666"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:15:00+00:00"
+      },
+      "id": "10109610-5b2d-5c64-9fc5-2452fa35fbd3",
+      "target": {
+        "end": {
+          "line": "KTU 4.870 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "adn . ",
+        "prefix": "n[ʿ]mn [ … ]\n",
+        "start": {
+          "line": "KTU 4.870 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ʿ[x … ]\nḫnzr [ … ]\nʿnmx "
+      },
+      "words": [
+        {
+          "signSpan": "adn . ",
+          "surface": "adn",
+          "tokenId": 386682
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The word is broken; it began with ʿ. Perhaps a gentilic: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 162."
+                }
+              ],
+              "created": "2027-01-02T06:15:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "4b68b8b4-f50c-54c0-a89f-e64756aae2e4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:15:00+00:00"
+      },
+      "id": "a2b4c516-3d5e-57a4-9742-2aea55d48dea",
+      "target": {
+        "end": {
+          "line": "KTU 4.870 2",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "ʿ[x … ]",
+        "prefix": "n[ʿ]mn [ … ]\nadn . ",
+        "start": {
+          "line": "KTU 4.870 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\nḫnzr [ … ]\nʿnmx [ … ]\nt"
+      },
+      "words": [
+        {
+          "signSpan": "ʿ[x … ] ",
+          "surface": "ˤx",
+          "tokenId": 386683
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḫnzr(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the name: it may have been longer."
+                }
+              ],
+              "created": "2027-01-02T06:15:00+00:00"
+            }
+          ],
+          "gloss": "Ḫnzr",
+          "id": "bf7ff614-85ec-5512-b4ea-c49e36c6b425",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04552"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:15:00+00:00"
+      },
+      "id": "a3dd07e1-ec47-515b-a78e-a0fbcba5f0f6",
+      "target": {
+        "end": {
+          "line": "KTU 4.870 3",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "ḫnzr ",
+        "prefix": "]mn [ … ]\nadn . ʿ[x … ]\n",
+        "start": {
+          "line": "KTU 4.870 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ … ]\nʿnmx [ … ]\ntgyn [ "
+      },
+      "words": [
+        {
+          "signSpan": "ḫnzr ",
+          "surface": "ḫnzr",
+          "tokenId": 386684
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The word is broken; it began with ʿnm. Perhaps the town ʿnmk or ʿnmky, or its gentilic: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 162."
+                }
+              ],
+              "created": "2027-01-02T06:15:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "fdc5c185-e212-50fa-9a32-f24a6f5483ff",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:15:00+00:00"
+      },
+      "id": "6684acc3-9ed3-5fca-97e0-1d20c0cfecd0",
+      "target": {
+        "end": {
+          "line": "KTU 4.870 4",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "ʿnmx ",
+        "prefix": "dn . ʿ[x … ]\nḫnzr [ … ]\n",
+        "start": {
+          "line": "KTU 4.870 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ … ]\ntgyn [ … ]\nil [ … "
+      },
+      "words": [
+        {
+          "signSpan": "ʿnmx ",
+          "surface": "ˤnmx",
+          "tokenId": 386686
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "tgyn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ reads tgyx, with a break after it; the edition of 2019 finds tgyn possible: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 162."
+                }
+              ],
+              "created": "2027-01-02T06:15:00+00:00"
+            }
+          ],
+          "gloss": "Tagiyanu",
+          "id": "db43cc67-110f-5b60-bcea-7842fe64aecf",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03224"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:15:00+00:00"
+      },
+      "id": "19387817-1e77-5003-aeb1-669e51311a50",
+      "target": {
+        "end": {
+          "line": "KTU 4.870 5",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "tgyn ",
+        "prefix": "]\nḫnzr [ … ]\nʿnmx [ … ]\n",
+        "start": {
+          "line": "KTU 4.870 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ … ]\nil [ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "tgyn ",
+          "surface": "tgyn",
+          "tokenId": 386688
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name is broken. The edition of 2019 finds neither of the two letters certain: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 162."
+                }
+              ],
+              "created": "2027-01-02T06:15:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "9ce5462b-9da2-5251-b731-05f782d0a496",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:15:00+00:00"
+      },
+      "id": "56e9d268-d833-53e6-9a9a-7dcdca28b7de",
+      "target": {
+        "end": {
+          "line": "KTU 4.870 6",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "il ",
+        "prefix": "]\nʿnmx [ … ]\ntgyn [ … ]\n",
+        "start": {
+          "line": "KTU 4.870 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "il ",
+          "surface": "il",
+          "tokenId": 386690
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "0ded93ba876b80b391bb8055b4471352b7f4ab71353be6e9cfb1e66adc435c36",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.870"
+}
