@@ -1,4 +1,22 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "entry": "139:39",
+      "note": "CARTU gives the word another meaning",
+      "number": 10,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "entry": "139:39",
+      "note": "CARTU gives the word another meaning",
+      "number": 48,
+      "source": "cartu"
+    }
+  ],
   "checked": [
     {
       "by": "claude-review",
@@ -33,7 +51,17 @@
       ]
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "139:39",
+      "label": "ḫlpn",
+      "page": "139",
+      "source": "cartu"
+    }
+  ],
   "uncertain": [
     "lemma"
   ]

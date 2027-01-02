@@ -75,6 +75,13 @@ def load_json(text: str):
     return json.loads(text, parse_constant=_no_constant)
 
 
+@lru_cache(maxsize=None)
+def semantic_categories(source: str) -> dict[int, str]:
+    """The categories of a semantic glossary: their titles by number."""
+    schemes = json.loads(Path(__file__).with_name("semantic-categories.json").read_text(encoding="utf-8"))
+    return {item["number"]: item["title"] for item in schemes[source]["categories"]}
+
+
 def _question_marks(value, path=()):
     if isinstance(value, str):
         if value.strip() and set(value.strip()) <= {"?", "？"}:
@@ -155,6 +162,16 @@ def _lexeme_issues(document, lexemes, named_by):
         links.add((link["source"], link["key"]))
         if "sense" in link and link["sense"] not in senses:
             issues.append(f"{name} names sense {link['sense']}, which this lexeme does not have")
+    given = set()
+    for item in document.get("categories", []):
+        name = f"Category {item['number']} of {item['source']}"
+        if item["number"] not in semantic_categories(item["source"]):
+            issues.append(f"{name} does not exist")
+        if (item["source"], item["entry"]) not in links:
+            issues.append(f"{name} names the entry {item['entry']}, to which this lexeme has no link")
+        if (item["source"], item["number"], item["entry"]) in given:
+            issues.append(f"{name} is given twice for the entry {item['entry']}")
+        given.add((item["source"], item["number"], item["entry"]))
     for variant in document.get("variants", []):
         if variant == identifier:
             issues.append("A lexeme is not a variant of itself")

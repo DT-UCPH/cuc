@@ -1,4 +1,28 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "entry": "167:24",
+      "note": "the entry may be about another lexeme",
+      "number": 8,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "167:25",
+      "number": 8,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "167:25",
+      "number": 21,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-02901",
   "language": "ugaritic",
   "lemma": "qrb",
@@ -67,6 +91,24 @@
       "label": "qrb",
       "page": "101",
       "source": "kwu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "167:24",
+      "label": "qrb₂",
+      "page": "167",
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common; same gloss",
+      "key": "167:25",
+      "label": "qrb₃",
+      "page": "167",
+      "source": "cartu"
     }
   ]
 }

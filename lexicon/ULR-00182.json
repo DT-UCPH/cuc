@@ -1,4 +1,20 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "150:15",
+      "number": 5,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "150:15",
+      "number": 60,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-00182",
   "language": "ugaritic",
   "lemma": "/m-ḫ-š/",
@@ -35,6 +51,15 @@
       "evidence": "states /m-ḫ-š/",
       "key": "2:|m-x-ṣ́|#4",
       "source": "glos"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common",
+      "key": "150:15",
+      "label": "mḫš",
+      "page": "150",
+      "source": "cartu"
     }
   ]
 }

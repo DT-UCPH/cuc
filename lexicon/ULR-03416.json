@@ -1,4 +1,28 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "128:22",
+      "number": 47,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "128:22",
+      "number": 54,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "entry": "129:15",
+      "note": "the entry may be about another lexeme",
+      "number": 54,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-03416",
   "language": "ugaritic",
   "lemma": "ủl",
@@ -70,6 +94,24 @@
       "label": "ʾ(u)l",
       "page": "68",
       "source": "halayqa"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "128:22",
+      "label": "ʾul",
+      "page": "128",
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "evidence": "same gloss",
+      "key": "129:15",
+      "label": "ʾl",
+      "page": "129",
+      "source": "cartu"
     }
   ]
 }

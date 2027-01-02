@@ -61,7 +61,7 @@ Hurrian and other foreign words keep the spelling of their dictionary.
 - `sources` names the dictionary entries for the lexeme, with the page where it
   is known. An entry can lead to several lexemes.
 - Each language has its own dictionaries. Ugaritic lexemes cite DULAT, GlOS,
-  LUPT, Huehnergard's glossary, KWU, Halayqa and DNWSI. Names of gods, people and
+  LUPT, Huehnergard's glossary, KWU, Halayqa, DNWSI and CARTU. Names of gods, people and
   places, and words that are used as divine titles, also cite the *Dictionary of
   Deities and Demons in the Bible* (DDD). Words that Akkadian texts from Ugarit
   spell out in syllables cite J. Huehnergard, *Ugaritic Vocabulary in Syllabic
@@ -79,6 +79,28 @@ Hurrian and other foreign words keep the spelling of their dictionary.
 - `uncertain` names the fields that are a guess, for example `gloss`.
 - `checked` records that the lexeme was looked up in a dictionary and is not
   there.
+
+## Semantic categories
+
+`categories` says in which categories of a semantic glossary a lexeme stands. The
+only such glossary so far is that of J. C. de Moor and K. Spronk, *A Cuneiform
+Anthology of Religious Texts from Ugarit* (CARTU, 1987), pp. 178–192. It arranges
+the words of the religious texts in 77 numbered categories, such as 15
+"Hydrology" or 52 "Social relations – family";
+`agent/lexicon/semantic-categories.json` names them all.
+
+- A word can stand in several categories. `entry` is the entry of CARTU's
+  alphabetical glossary that the category belongs to, one of the `sources`.
+- The categories follow the meaning that CARTU gives the word. Where that is not
+  the meaning in this lexicon, or where it is not sure which homonym a category
+  means, `decided` is `review` and `note` gives the reason.
+- A lexeme without categories is not in CARTU, which covers 34 texts, or could
+  not be found there.
+
+`python -m agent.lexicon link-cartu GLOSSARY.json --dulat-cache CACHE.sqlite`
+makes the links and the categories again. The glossary is copyrighted, so the
+index that the command reads is not in this repository.
+`agent/lexicon/cartu-decisions.json` settles the entries that the program cannot.
 
 ## Changing the lexicon
 

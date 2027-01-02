@@ -1,4 +1,28 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "157:20",
+      "number": 27,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "157:20",
+      "number": 33,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "entry": "157:16",
+      "note": "the entry may be about another lexeme",
+      "number": 63,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-03121",
   "language": "ugaritic",
   "lemma": "smm",
@@ -56,6 +80,24 @@
       "label": "sm*",
       "page": "110",
       "source": "kwu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "evidence": "a headword of LUPT or Huehnergard only",
+      "key": "157:16",
+      "label": "sm₁",
+      "page": "157",
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "157:20",
+      "label": "smm",
+      "page": "157",
+      "source": "cartu"
     }
   ]
 }

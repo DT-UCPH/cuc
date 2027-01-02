@@ -1,4 +1,27 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "153:27",
+      "number": 5,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "153:27",
+      "number": 10,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "153:27",
+      "number": 39,
+      "source": "cartu"
+    }
+  ],
   "checked": [
     {
       "by": "claude-review",
@@ -31,5 +54,15 @@
       ]
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "153:27",
+      "label": "mtr",
+      "page": "153",
+      "source": "cartu"
+    }
+  ]
 }

@@ -1,4 +1,21 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "entry": "160:17",
+      "note": "the entry may be about another lexeme",
+      "number": 5,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "160:18",
+      "number": 18,
+      "source": "cartu"
+    }
+  ],
   "homonym": "I",
   "id": "ULR-04194",
   "language": "ugaritic",
@@ -45,6 +62,24 @@
       "note": "'bird' states the unnumbered target ʕp, which is DULAT ʕp (I), the registry's only ʕp lexeme",
       "sense": "ULR-04194-1",
       "source": "glos"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "160:17",
+      "label": "ʿp₂",
+      "page": "160",
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "160:18",
+      "label": "ʿp₃",
+      "page": "160",
+      "source": "cartu"
     }
   ]
 }

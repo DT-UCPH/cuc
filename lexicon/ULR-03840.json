@@ -1,4 +1,20 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "162:24",
+      "number": 12,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "162:24",
+      "number": 13,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-03840",
   "language": "ugaritic",
   "lemma": "ġṣr",
@@ -45,6 +61,15 @@
       "evidence": "only candidate for this lemma",
       "key": "ġṣr-II",
       "source": "lupt"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "162:24",
+      "label": "ġṣr",
+      "page": "162",
+      "source": "cartu"
     }
   ]
 }

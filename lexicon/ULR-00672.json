@@ -1,4 +1,28 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "124:12",
+      "number": 3,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "124:12",
+      "number": 54,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "entry": "129:6",
+      "note": "the entry may be about another lexeme",
+      "number": 54,
+      "source": "cartu"
+    }
+  ],
   "homonym": "I",
   "id": "ULR-00672",
   "language": "ugaritic",
@@ -84,6 +108,24 @@
       "note": "The article is about this word in syllabic spelling.",
       "page": "104",
       "source": "huehnergard-syllabic"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "chosen by the gloss and the line cited",
+      "key": "124:12",
+      "label": "ʾadr₁",
+      "page": "124",
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "evidence": "1 KTU line in common",
+      "key": "129:6",
+      "label": "ʾdr",
+      "page": "129",
+      "source": "cartu"
     }
   ]
 }

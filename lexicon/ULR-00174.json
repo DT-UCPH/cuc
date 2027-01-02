@@ -1,4 +1,28 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "153:14",
+      "number": 1,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "153:14",
+      "number": 64,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "entry": "153:30",
+      "note": "the entry may be about another lexeme",
+      "number": 64,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-00174",
   "language": "ugaritic",
   "lemma": "/m-t/",
@@ -112,6 +136,24 @@
       "note": "The article is about a word of this root in syllabic spelling.",
       "page": "146",
       "source": "huehnergard-syllabic"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common",
+      "key": "153:14",
+      "label": "mt₁",
+      "page": "153",
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "evidence": "1 KTU line in common",
+      "key": "153:30",
+      "label": "mtt₂",
+      "page": "153",
+      "source": "cartu"
     }
   ]
 }

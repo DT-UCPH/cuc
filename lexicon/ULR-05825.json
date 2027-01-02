@@ -1,4 +1,20 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "169:35",
+      "number": 5,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "169:35",
+      "number": 50,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-05825",
   "language": "ugaritic",
   "lemma": "/r-q-d/",
@@ -26,6 +42,15 @@
       "evidence": "only candidate for this lemma",
       "key": "2:|r-ḳ-d|#1",
       "source": "glos"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "169:35",
+      "label": "rqd",
+      "page": "169",
+      "source": "cartu"
     }
   ]
 }

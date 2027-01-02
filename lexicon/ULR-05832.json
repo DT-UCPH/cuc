@@ -1,4 +1,20 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "158:4",
+      "number": 9,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "158:4",
+      "number": 49,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-05832",
   "language": "ugaritic",
   "lemma": "/s-t-r/",
@@ -26,6 +42,15 @@
       "evidence": "only candidate for this lemma",
       "key": "2:|s-t-r| (1)#1",
       "source": "glos"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "158:4",
+      "label": "str",
+      "page": "158",
+      "source": "cartu"
     }
   ]
 }

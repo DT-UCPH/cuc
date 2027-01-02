@@ -1,4 +1,37 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "170:1",
+      "number": 9,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "entry": "170:2",
+      "note": "the entry may be about another lexeme",
+      "number": 9,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "entry": "170:1",
+      "note": "the category may mean another homonym",
+      "number": 21,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "entry": "170:1",
+      "note": "the category may mean another homonym",
+      "number": 51,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-00295",
   "language": "ugaritic",
   "lemma": "/r-t-q/",
@@ -56,6 +89,24 @@
       "label": "√rtq",
       "page": "108",
       "source": "kwu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common",
+      "key": "170:1",
+      "label": "rtq₁",
+      "page": "170",
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "evidence": "1 KTU line in common",
+      "key": "170:2",
+      "label": "rtq₂",
+      "page": "170",
+      "source": "cartu"
     }
   ]
 }

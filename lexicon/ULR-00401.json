@@ -1,4 +1,35 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "172:15",
+      "number": 5,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "172:15",
+      "number": 15,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "entry": "172:16",
+      "note": "the entry may be about another lexeme",
+      "number": 15,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "172:15",
+      "number": 31,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-00401",
   "language": "ugaritic",
   "lemma": "/š-p-k/",
@@ -62,6 +93,24 @@
       "label": "špk",
       "page": "330",
       "source": "halayqa"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "172:15",
+      "label": "špk₁",
+      "page": "172",
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "172:16",
+      "label": "špk₂",
+      "page": "172",
+      "source": "cartu"
     }
   ]
 }

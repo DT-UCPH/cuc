@@ -1,4 +1,13 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "135:32",
+      "number": 65,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-01444",
   "language": "ugaritic",
   "lemma": "hd(d)",
@@ -59,6 +68,15 @@
       "evidence": "scored 3.00 vs 2.00",
       "key": "hd",
       "source": "lupt"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "135:32",
+      "label": "hd",
+      "page": "135",
+      "source": "cartu"
     }
   ]
 }

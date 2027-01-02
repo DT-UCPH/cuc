@@ -1,4 +1,20 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "137:38",
+      "number": 16,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "137:38",
+      "number": 44,
+      "source": "cartu"
+    }
+  ],
   "checked": [
     {
       "by": "claude-review",
@@ -28,5 +44,15 @@
       "stem": "G"
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "137:38",
+      "label": "ḥṭb",
+      "page": "137",
+      "source": "cartu"
+    }
+  ]
 }

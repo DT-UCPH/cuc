@@ -1,4 +1,20 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "168:18",
+      "number": 2,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "168:24",
+      "number": 2,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-02965",
   "language": "ugaritic",
   "lemma": "rb(b)t",
@@ -99,6 +115,24 @@
       "evidence": "scored 3.00 vs 1.00",
       "key": "rbbt",
       "source": "lupt"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "168:18",
+      "label": "rbbt",
+      "page": "168",
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "168:24",
+      "label": "rbt₂",
+      "page": "168",
+      "source": "cartu"
     }
   ]
 }
