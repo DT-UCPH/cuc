@@ -1,0 +1,135 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯlṯ(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken record of an amount of silver: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 484."
+                }
+              ],
+              "created": "2027-01-02T01:03:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before the word, so its beginning may be lost. “Three (or thirteen …) … of silver”. DULAT, p. 894–897."
+                }
+              ],
+              "created": "2027-01-02T01:03:00+00:00"
+            }
+          ],
+          "gloss": "three",
+          "id": "86ec6605-110a-5803-815f-2f1add2d36ef",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04824"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:03:00+00:00"
+      },
+      "id": "f379eb3a-8f75-5835-a302-c4961cf578b2",
+      "target": {
+        "end": {
+          "line": "KTU 4.598 1",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "ṯlṯ . ",
+        "prefix": "[ … ]  ",
+        "start": {
+          "line": "KTU 4.598 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "ks[p … ]"
+      },
+      "words": [
+        {
+          "signSpan": "ṯlṯ . ",
+          "surface": "ṯlṯ",
+          "tokenId": 376607
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ksp/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last letter."
+                }
+              ],
+              "created": "2027-01-02T01:03:00+00:00"
+            }
+          ],
+          "gloss": "silver",
+          "id": "8a032534-99a9-53b6-80f3-91a037f1ff86",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01912"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:03:00+00:00"
+      },
+      "id": "2cac6513-763f-56c1-ad56-b7bc010965c1",
+      "target": {
+        "end": {
+          "line": "KTU 4.598 1",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "exact": "ks[p … ]",
+        "prefix": "[ … ]  ṯlṯ . ",
+        "start": {
+          "line": "KTU 4.598 1",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ks[p … ] ",
+          "surface": "ksp",
+          "tokenId": 376608
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "133a0711d5d371bba8e890699ebfbeca0c94ad2125779883b21624796bf1455a",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.598"
+}

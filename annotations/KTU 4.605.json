@@ -1,0 +1,333 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken list of persons, some with their heirs: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 485."
+                }
+              ],
+              "created": "2027-01-02T01:03:00+00:00"
+            }
+          ],
+          "gloss": "and",
+          "id": "3c1bd243-77a1-546d-a03d-bc982d3486e9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:03:00+00:00"
+      },
+      "id": "e7c739e9-a881-5584-8661-442f6458e309",
+      "target": {
+        "end": {
+          "line": "KTU 4.605 1",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "w . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.605 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "n[ḥlh … ]\nbn . t[ … ]\nw "
+      },
+      "words": [
+        {
+          "signSpan": "w . ",
+          "surface": "w",
+          "tokenId": 376649
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nḥl/+h",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last three letters."
+                }
+              ],
+              "created": "2027-01-02T01:03:00+00:00"
+            }
+          ],
+          "gloss": "his feudatory, sharecropper",
+          "id": "4cacd925-f444-5723-b7cc-1fc236aed8fc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02635",
+              "sense": "ULR-02635-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom. + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:03:00+00:00"
+      },
+      "id": "cbcce297-79c6-551b-ae44-723d241a33f6",
+      "target": {
+        "end": {
+          "line": "KTU 4.605 1",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "n[ḥlh … ]",
+        "prefix": "w . ",
+        "start": {
+          "line": "KTU 4.605 1",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "\nbn . t[ … ]\nw . n[ḥlh …"
+      },
+      "words": [
+        {
+          "signSpan": "n[ḥlh … ] ",
+          "surface": "nḥlh",
+          "tokenId": 376650
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [],
+          "gloss": "son",
+          "id": "f23f4b7f-27ff-5da0-a497-99e28c64e81a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:03:00+00:00"
+      },
+      "id": "7bfc5fae-389d-5933-8a78-19235e89e43d",
+      "target": {
+        "end": {
+          "line": "KTU 4.605 2",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "bn . ",
+        "prefix": "w . n[ḥlh … ]\n",
+        "start": {
+          "line": "KTU 4.605 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "t[ … ]\nw . n[ḥlh … ]"
+      },
+      "words": [
+        {
+          "signSpan": "bn . ",
+          "surface": "bn",
+          "tokenId": 376651
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name is broken; it began with these letters."
+                }
+              ],
+              "created": "2027-01-02T01:03:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "8c0a7215-48a4-543b-8d6f-77ec5ffda6a4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:03:00+00:00"
+      },
+      "id": "cfbe15ec-c952-5243-b86a-49a32554e563",
+      "target": {
+        "end": {
+          "line": "KTU 4.605 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "t[ … ]",
+        "prefix": "w . n[ḥlh … ]\nbn . ",
+        "start": {
+          "line": "KTU 4.605 2",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "\nw . n[ḥlh … ]"
+      },
+      "words": [
+        {
+          "signSpan": "t[ … ] ",
+          "surface": "t",
+          "tokenId": 376652
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "fe5e4163-96a7-5c80-b40e-2b309d3dffea",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:03:00+00:00"
+      },
+      "id": "c7eb1af4-2178-5875-93ab-d6acab636cba",
+      "target": {
+        "end": {
+          "line": "KTU 4.605 3",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "w . ",
+        "prefix": ". n[ḥlh … ]\nbn . t[ … ]\n",
+        "start": {
+          "line": "KTU 4.605 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "n[ḥlh … ]"
+      },
+      "words": [
+        {
+          "signSpan": "w . ",
+          "surface": "w",
+          "tokenId": 376653
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nḥl/+h",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last three letters."
+                }
+              ],
+              "created": "2027-01-02T01:03:00+00:00"
+            }
+          ],
+          "gloss": "his feudatory, sharecropper",
+          "id": "30a105dc-abf2-5aef-aa18-3ec27d07bd84",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02635",
+              "sense": "ULR-02635-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom. + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:03:00+00:00"
+      },
+      "id": "62b8d7a0-4d29-57af-a70a-ec734484c904",
+      "target": {
+        "end": {
+          "line": "KTU 4.605 3",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "n[ḥlh … ]",
+        "prefix": "ḥlh … ]\nbn . t[ … ]\nw . ",
+        "start": {
+          "line": "KTU 4.605 3",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "n[ḥlh … ] ",
+          "surface": "nḥlh",
+          "tokenId": 376654
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "44b2121ab7d83f6c1c21a2e8f90f67747b37df1a77a79b2e96f4a3d5fe6c27e4",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.605"
+}
