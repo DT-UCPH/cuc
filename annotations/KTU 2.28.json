@@ -1,0 +1,188 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A small fragment: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 182."
+                }
+              ],
+              "created": "2027-01-02T06:41:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after these letters."
+                }
+              ],
+              "created": "2027-01-02T06:41:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "65717be0-a7d6-58b1-8e71-46c0501f3797",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:41:00+00:00"
+      },
+      "id": "66c59bfe-7b3b-583f-ae0a-0277ae75212d",
+      "target": {
+        "end": {
+          "line": "KTU 2.28 1",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "mlkn[ … ]",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 2.28 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ] ilšp[š … ]"
+      },
+      "words": [
+        {
+          "signSpan": "mlkn[ … ] ",
+          "surface": "mlkn",
+          "tokenId": 351590
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ilšpš/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ reads ilšp[š, and asks if l špš can be read."
+                }
+              ],
+              "created": "2027-01-02T06:41:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name: DULAT, p. 63."
+                }
+              ],
+              "created": "2027-01-02T06:41:00+00:00"
+            }
+          ],
+          "gloss": "Ilšpš",
+          "id": "39c0ae3c-fd7b-5307-9d9b-16da0c040fb1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01609"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. case?",
+          "reading": "ilšp[š]",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“To the Sun”, after a letter i: the other reading that KTU³ asks about, p. 182."
+                }
+              ],
+              "created": "2027-01-02T06:41:00+00:00"
+            }
+          ],
+          "id": "8ef5fcfb-a36d-523e-b89e-c968ec807a6e",
+          "language": "ugaritic",
+          "parallels": [],
+          "parts": [
+            {
+              "analysis": "l(I)",
+              "gloss": "to",
+              "lexemes": [
+                {
+                  "id": "ULR-01983"
+                }
+              ],
+              "pos": "prep."
+            },
+            {
+              "analysis": "špš/",
+              "gloss": "Sun (royal title)",
+              "lexemes": [
+                {
+                  "id": "ULR-03972",
+                  "sense": "ULR-03972-3"
+                }
+              ],
+              "pos": "n. f. sg. abs. gen."
+            }
+          ],
+          "reading": "l šp[š]",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:41:00+00:00"
+      },
+      "id": "60f2ade3-715c-56f5-88dd-8e36291f3650",
+      "target": {
+        "end": {
+          "line": "KTU 2.28 2",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "ilšp[š … ]",
+        "prefix": "[ … ] mlkn[ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 2.28 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ilšp[š … ] ",
+          "surface": "ilšpš",
+          "tokenId": 351592
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "15db24b8a75f38655385dddce5a0c3e9dd67f5f411df864fad8ab6d5e76084ef",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 2.28"
+}
