@@ -1,0 +1,135 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "qmḥ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A fragment; the edition gives only these two words: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 562."
+                }
+              ],
+              "created": "2027-01-02T02:23:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 692–693."
+                }
+              ],
+              "created": "2027-01-02T02:23:00+00:00"
+            }
+          ],
+          "gloss": "flour",
+          "id": "c657fc4c-2e2b-59e8-a07e-51668c07c2b4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02883"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T02:23:00+00:00"
+      },
+      "id": "7b304409-51e3-5a52-846e-c94006fb2a13",
+      "target": {
+        "end": {
+          "line": "KTU 4.789 1",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "qmḥ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.789 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nprś"
+      },
+      "words": [
+        {
+          "signSpan": "qmḥ",
+          "surface": "qmḥ",
+          "tokenId": 383167
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "prś/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 671–672."
+                }
+              ],
+              "created": "2027-01-02T02:23:00+00:00"
+            }
+          ],
+          "gloss": "dry measure (half-kor)",
+          "id": "9cc9bfd5-6e0d-54fd-a800-e86c91de7590",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02772"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T02:23:00+00:00"
+      },
+      "id": "28ccb260-e86d-5e50-a2bd-21c1a9b331db",
+      "target": {
+        "end": {
+          "line": "KTU 4.789 2",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "prś",
+        "prefix": "qmḥ\n",
+        "start": {
+          "line": "KTU 4.789 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "prś",
+          "surface": "prś",
+          "tokenId": 383168
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "eb04a0634096e40b0fda6880a46e091b3c6bf681f46aeea4eab6cdeabb0b8c5f",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.789"
+}
