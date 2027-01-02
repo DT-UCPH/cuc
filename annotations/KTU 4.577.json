@@ -1,0 +1,192 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken record: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 478."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after these letters."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "e30ab4fd-87d6-5008-aa73-4c248e2cf607",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "e716b6d2-8592-5552-854e-8c80dbbbf974",
+      "target": {
+        "end": {
+          "line": "KTU 4.577 1",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "x[ … ]",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.577 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ] ḥrṣ\n[ … ] ḥrṣ"
+      },
+      "words": [
+        {
+          "signSpan": "x[ … ] ",
+          "surface": "x",
+          "tokenId": 376300
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḥrṣ(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before the word, so its beginning may be lost. DULAT lists the word under “spare (animal or item)”: DULAT, p. 365. KTU³ asks whether the record is about gold (ḫrṣ)."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "spare item, reserve",
+          "id": "dd7548aa-4180-5840-ad17-bc2781a1dcca",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04417"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "9b8a5ecf-bd86-5a7c-a2dc-c39f42653259",
+      "target": {
+        "end": {
+          "line": "KTU 4.577 2",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "ḥrṣ",
+        "prefix": "[ … ] x[ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.577 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ] ḥrṣ"
+      },
+      "words": [
+        {
+          "signSpan": "ḥrṣ",
+          "surface": "ḥrṣ",
+          "tokenId": 376302
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḥrṣ(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before the word, so its beginning may be lost."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "spare item, reserve",
+          "id": "b85670ab-680f-5dd0-86ec-b561ec32297f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04417"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "91fad5ec-0ced-550e-8a88-d26240e6c818",
+      "target": {
+        "end": {
+          "line": "KTU 4.577 3",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "ḥrṣ",
+        "prefix": " x[ … ]\n[ … ] ḥrṣ\n[ … ] ",
+        "start": {
+          "line": "KTU 4.577 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ḥrṣ",
+          "surface": "ḥrṣ",
+          "tokenId": 376304
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "d7a72c8e53692f50b5873cfdea2529093398d7139bfdf37e698e48f07cd8c7d5",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.577"
+}

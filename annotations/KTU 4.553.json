@@ -1,0 +1,618 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "ẓrn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken list of towns: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 472."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first two letters. It marks the restoration as uncertain. DULAT, p. 988."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "Ẓrn",
+          "id": "6cc5a9c0-8d27-519b-a1b3-0767b6d14e33",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04987"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "02e577c7-45a8-53c4-af6e-303651c3fe8c",
+      "target": {
+        "end": {
+          "line": "KTU 4.553 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "[ẓr]n ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.553 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ … ]\n[ṯl]rb [ … ]\n[qm]n"
+      },
+      "words": [
+        {
+          "signSpan": "[ẓr]n  ",
+          "surface": "ẓrn",
+          "tokenId": 375988
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯlrb(y(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first two letters. Elsewhere the name is spelled ṯlrby."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "Ṯlrb",
+          "id": "f803220e-a767-5531-80b4-b583c335b174",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04812"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "irab/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT lists the line under the town Irab: DULAT, p. 92."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "Irab",
+          "id": "30dbe90d-db64-5978-b3b8-b1951cc15bbb",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01642"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "reading": "irab",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "2db94e90-8be9-5464-878d-7b7bbaeabb43",
+      "target": {
+        "end": {
+          "line": "KTU 4.553 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "[ṯl]rb ",
+        "prefix": "[ẓr]n [ … ]\n",
+        "start": {
+          "line": "KTU 4.553 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ … ]\n[qm]nz [ … ]\n[š]lm"
+      },
+      "words": [
+        {
+          "signSpan": "[ṯl]rb  ",
+          "surface": "ṯlrb",
+          "tokenId": 375990
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "qmnz/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first two letters. DULAT, p. 693."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "Qmnz",
+          "id": "b8249002-f9b9-5e14-a44e-8002ccbeab02",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02880"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "d1ebe2ed-2bcf-586a-9187-a62c8e0bbe30",
+      "target": {
+        "end": {
+          "line": "KTU 4.553 3",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "[qm]nz ",
+        "prefix": "ẓr]n [ … ]\n[ṯl]rb [ … ]\n",
+        "start": {
+          "line": "KTU 4.553 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ … ]\n[š]lmy [ … ]\n[a]ġt"
+      },
+      "words": [
+        {
+          "signSpan": "[qm]nz  ",
+          "surface": "qmnz",
+          "tokenId": 375992
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šlmy(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first letter. DULAT, p. 809–810."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "Šlmy",
+          "id": "d44b0834-b867-5c05-a678-713d174b737e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03912"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "46350004-7827-5370-9bbd-300675cf2b77",
+      "target": {
+        "end": {
+          "line": "KTU 4.553 4",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "[š]lmy ",
+        "prefix": "l]rb [ … ]\n[qm]nz [ … ]\n",
+        "start": {
+          "line": "KTU 4.553 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ … ]\n[a]ġt [ … ]\n[d]mt "
+      },
+      "words": [
+        {
+          "signSpan": "[š]lmy  ",
+          "surface": "šlmy",
+          "tokenId": 375994
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "aġt/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first letter. DULAT, p. 30."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "Aġt",
+          "id": "a9c0a9cc-8712-5e05-a4c0-1cbf0d168a1b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00959"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "6b64cc09-34c2-522e-ab95-93dd3323e970",
+      "target": {
+        "end": {
+          "line": "KTU 4.553 5",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "[a]ġt ",
+        "prefix": "m]nz [ … ]\n[š]lmy [ … ]\n",
+        "start": {
+          "line": "KTU 4.553 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ … ]\n[d]mt [ … ]\n[q]rt "
+      },
+      "words": [
+        {
+          "signSpan": "[a]ġt  ",
+          "surface": "aġt",
+          "tokenId": 375996
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "dmt(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first letter."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "Dmt",
+          "id": "446e7616-7e3d-5c6b-acaf-12492a45b9f3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01255"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "881d5cf4-d723-5166-98d6-6674a04d262a",
+      "target": {
+        "end": {
+          "line": "KTU 4.553 6",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "[d]mt ",
+        "prefix": "š]lmy [ … ]\n[a]ġt [ … ]\n",
+        "start": {
+          "line": "KTU 4.553 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ … ]\n[q]rt [ … ]\n[ṯ]mr "
+      },
+      "words": [
+        {
+          "signSpan": "[d]mt  ",
+          "surface": "dmt",
+          "tokenId": 375998
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "qrt(III)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first letter. DULAT, p. 703."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "Qrt",
+          "id": "425eb03a-1fe0-52ef-b360-95f3c3e27afa",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02915"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "631b423c-648d-5a4d-a472-e85df924cfa4",
+      "target": {
+        "end": {
+          "line": "KTU 4.553 7",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "[q]rt ",
+        "prefix": "[a]ġt [ … ]\n[d]mt [ … ]\n",
+        "start": {
+          "line": "KTU 4.553 7",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ … ]\n[ṯ]mr [ … ]\n[a]ry "
+      },
+      "words": [
+        {
+          "signSpan": "[q]rt  ",
+          "surface": "qrt",
+          "tokenId": 376000
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯmr/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first letter. DULAT, p. 904–905."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "Ṯmr",
+          "id": "42109cfa-b823-5923-b29e-c9c78fc50bc0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04849"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "4517de70-dbe8-56e6-9812-c39fc85ea386",
+      "target": {
+        "end": {
+          "line": "KTU 4.553 8",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "[ṯ]mr ",
+        "prefix": "[d]mt [ … ]\n[q]rt [ … ]\n",
+        "start": {
+          "line": "KTU 4.553 8",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ … ]\n[a]ry [ … ]\n[yk]nʿ"
+      },
+      "words": [
+        {
+          "signSpan": "[ṯ]mr  ",
+          "surface": "ṯmr",
+          "tokenId": 376002
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ary(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first letter. DULAT, p. 108."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "Ary",
+          "id": "38b1f9cc-297b-53a7-9ea8-f029cec1ee3c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00894"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "3d00e3db-fc59-55ed-9ea7-9538e0d00c72",
+      "target": {
+        "end": {
+          "line": "KTU 4.553 9",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "[a]ry ",
+        "prefix": "[q]rt [ … ]\n[ṯ]mr [ … ]\n",
+        "start": {
+          "line": "KTU 4.553 9",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ … ]\n[yk]nʿm[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "[a]ry  ",
+          "surface": "ary",
+          "tokenId": 376004
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yknˤm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first two letters. DULAT, p. 948."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "Yknʿm",
+          "id": "b81bdbb8-a1d9-50f7-aad4-2e4863312ab1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03582"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "12f8c0ca-b9c9-5d18-bd17-5f8c750b3b9a",
+      "target": {
+        "end": {
+          "line": "KTU 4.553 10",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "[yk]nʿm[ … ]",
+        "prefix": "[ṯ]mr [ … ]\n[a]ry [ … ]\n",
+        "start": {
+          "line": "KTU 4.553 10",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[yk]nʿm[ … ] ",
+          "surface": "yknˤm",
+          "tokenId": 376006
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "39067aa88b6cd0fde138fa15606d8439a5428c95959273865f85dd19a5640ba9",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.553"
+}

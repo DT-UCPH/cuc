@@ -1,0 +1,480 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "dt",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken list of persons by place of residence: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 473."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first letter. “… who live in Ḥqr”: DULAT, p. 978–980."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "which, who",
+          "id": "d8c1e036-e13e-5b27-a5ac-3e2f364976e8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. m. pl. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "993ddf42-83b4-579d-ad8b-54495cba9ce5",
+      "target": {
+        "end": {
+          "line": "KTU 4.557 1",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "[ …d]t [.] ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.557 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "yṯb . b . ḥqr\n[ … ] l . "
+      },
+      "words": [
+        {
+          "signSpan": "[ …d]t   ",
+          "surface": "dt",
+          "tokenId": 376029
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yṯb[:w",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper and Vita 2023, p. 219, 223; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "636"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 636"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "to live, dwell",
+          "id": "1e449a22-1283-5299-baba-6ebb2a03d285",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00356",
+              "sense": "ULR-00356-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. pl.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "7c4ed369-0ba8-5a20-9429-150e893789ce",
+      "target": {
+        "end": {
+          "line": "KTU 4.557 1",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "yṯb . ",
+        "prefix": "[ …d]t [.] ",
+        "start": {
+          "line": "KTU 4.557 1",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "b . ḥqr\n[ … ] l . mnth\n["
+      },
+      "words": [
+        {
+          "signSpan": "yṯb . ",
+          "surface": "yṯb",
+          "tokenId": 376030
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comments": [],
+          "gloss": "in",
+          "id": "498770f8-8196-51d8-a953-e2c1fb11ebda",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "43984b1f-1254-5adf-8b50-501eba3209b9",
+      "target": {
+        "end": {
+          "line": "KTU 4.557 1",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "exact": "b . ",
+        "prefix": "[ …d]t [.] yṯb . ",
+        "start": {
+          "line": "KTU 4.557 1",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "suffix": "ḥqr\n[ … ] l . mnth\n[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "b . ",
+          "surface": "b",
+          "tokenId": 376031
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḥqr/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 362."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "Ḥqr",
+          "id": "2fb24cf2-bee3-5f48-81bd-9472802f6516",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04399"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "8979c385-7375-5a51-b5b8-3e00b754ae18",
+      "target": {
+        "end": {
+          "line": "KTU 4.557 1",
+          "occurrence": 1,
+          "offset": 24
+        },
+        "exact": "ḥqr",
+        "prefix": "[ …d]t [.] yṯb . b . ",
+        "start": {
+          "line": "KTU 4.557 1",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "suffix": "\n[ … ] l . mnth\n[ … ] xn"
+      },
+      "words": [
+        {
+          "signSpan": "ḥqr",
+          "surface": "ḥqr",
+          "tokenId": 376032
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken word."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "0ae8c23a-2282-526b-90da-956c03cf0f4e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "13961d42-bdbc-56b3-98ff-c17fd74558c3",
+      "target": {
+        "end": {
+          "line": "KTU 4.557 2",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "l . ",
+        "prefix": "[.] yṯb . b . ḥqr\n[ … ] ",
+        "start": {
+          "line": "KTU 4.557 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "mnth\n[ … ] xnʿt\n[ … ] th"
+      },
+      "words": [
+        {
+          "signSpan": "l . ",
+          "surface": "l",
+          "tokenId": 376034
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The context is broken. “His portion” (mnt) is possible, but DULAT does not list the line."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "0610e378-194f-509a-808a-8a2ffac1f8db",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "54f975d7-2a06-599e-9c30-1779d3d799c3",
+      "target": {
+        "end": {
+          "line": "KTU 4.557 2",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "mnth",
+        "prefix": "yṯb . b . ḥqr\n[ … ] l . ",
+        "start": {
+          "line": "KTU 4.557 2",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "\n[ … ] xnʿt\n[ … ] th"
+      },
+      "words": [
+        {
+          "signSpan": "mnth",
+          "surface": "mnth",
+          "tokenId": 376035
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken word."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "f7693691-8677-5386-8922-f4585753d728",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "56c92a68-3da1-50ab-a098-fb6fab1919a6",
+      "target": {
+        "end": {
+          "line": "KTU 4.557 3",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "xnʿt",
+        "prefix": "qr\n[ … ] l . mnth\n[ … ] ",
+        "start": {
+          "line": "KTU 4.557 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ] th"
+      },
+      "words": [
+        {
+          "signSpan": "xnʿt",
+          "surface": "xnˤt",
+          "tokenId": 376037
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken word."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "1d592de3-1855-5fdd-a0f2-39c76b01d8d3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "5dc7f09c-bf86-51ce-9c6b-9e068aabaf46",
+      "target": {
+        "end": {
+          "line": "KTU 4.557 4",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "th",
+        "prefix": ". mnth\n[ … ] xnʿt\n[ … ] ",
+        "start": {
+          "line": "KTU 4.557 4",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "th",
+          "surface": "th",
+          "tokenId": 376039
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "12866c7a07d1d21f2c643edea6f6e5d1fe303283b82f53662a3305515e383e7b",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.557"
+}

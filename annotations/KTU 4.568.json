@@ -1,0 +1,192 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken tablet of uncertain content: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 476."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken word."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "54e16580-06d1-55cb-add4-221568d97325",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "939e864f-c01c-577d-a655-868b72529c1d",
+      "target": {
+        "end": {
+          "line": "KTU 4.568 1",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "nʿm",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.568 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ] mm\n[ … ] ḥ/ṭ"
+      },
+      "words": [
+        {
+          "signSpan": "nʿm",
+          "surface": "nˤm",
+          "tokenId": 376175
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken word."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "2e1cf497-6091-59bd-b9d4-6e4ca1ba74ad",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "e9210485-d411-565b-ad01-02effca3170e",
+      "target": {
+        "end": {
+          "line": "KTU 4.568 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "mm",
+        "prefix": "[ … ] nʿm\n[ … ] ",
+        "start": {
+          "line": "KTU 4.568 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ] ḥ/ṭ"
+      },
+      "words": [
+        {
+          "signSpan": "mm",
+          "surface": "mm",
+          "tokenId": 376177
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken word. KTU³ leaves open whether the letter is ḥ or ṭ."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "cac64f04-3076-5513-9219-5f565dd9ea01",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "2453c055-6b20-51ea-b155-a5958f1dbdc1",
+      "target": {
+        "end": {
+          "line": "KTU 4.568 3",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "ḥ/ṭ",
+        "prefix": " … ] nʿm\n[ … ] mm\n[ … ] ",
+        "start": {
+          "line": "KTU 4.568 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ḥ",
+          "surface": "ḥ",
+          "tokenId": 376179
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "2c329b8f4d13ec59c1d32ff2543fcdef26ea0871fbcc7c40a3acca2810ee5d2b",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.568"
+}

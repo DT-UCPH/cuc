@@ -1,0 +1,181 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken tablet of uncertain content: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 470."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken word."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "ddca0beb-4ea8-541c-888d-abe0e58ecf47",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "ece1321a-9be3-5acb-8e84-8fbc8474789a",
+      "target": {
+        "end": {
+          "line": "KTU 4.546 1",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "m . ",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.546 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "b . hry"
+      },
+      "words": [
+        {
+          "signSpan": "m . ",
+          "surface": "m",
+          "tokenId": 375898
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comments": [],
+          "gloss": "in",
+          "id": "e7ca49c2-dd10-5890-92d3-826a0106353b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "571beaed-77e0-5a1b-a157-a40a25d944b1",
+      "target": {
+        "end": {
+          "line": "KTU 4.546 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "b . ",
+        "prefix": "[ … ] m . ",
+        "start": {
+          "line": "KTU 4.546 1",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "hry"
+      },
+      "words": [
+        {
+          "signSpan": "b . ",
+          "surface": "b",
+          "tokenId": 375899
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "hry(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 342–343."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "Hry",
+          "id": "0c6887f6-d6ee-506e-92ce-cc82aaea2334",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01487"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "95d3b6b0-3114-5522-ac6a-eb51b118e172",
+      "target": {
+        "end": {
+          "line": "KTU 4.546 1",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "hry",
+        "prefix": "[ … ] m . b . ",
+        "start": {
+          "line": "KTU 4.546 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "hry",
+          "surface": "hry",
+          "tokenId": 375900
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "3df3e50a6c711369c1cd18fca84c8f43de235229aaa1eee05a2d11f524262a9d",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.546"
+}

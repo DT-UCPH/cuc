@@ -1,0 +1,135 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "ḫmš(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken record of gold: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 471."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Five hundred (and) fifty-three … gold for …”. Lines 2–3 are not in the Text-Fabric edition; KTU³ reads there “ḫmšm . ṯl[ṯ … ] | ḫrṣ . l . [ … ]”."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "five",
+          "id": "65a73724-2485-5708-8405-fce0ed706e41",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04538"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "97c40c0b-065a-5e90-9cc7-52d142c3401c",
+      "target": {
+        "end": {
+          "line": "KTU 4.550 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ḫmš . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.550 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ma[t … ]"
+      },
+      "words": [
+        {
+          "signSpan": "ḫmš . ",
+          "surface": "ḫmš",
+          "tokenId": 375935
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "m(i&at/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last letter."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "hundred",
+          "id": "68f6510a-5d74-5f55-beff-79ffd5dab31f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02137"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. f. pl. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "aafe1e28-5ae8-5223-b798-afefd4ef1d28",
+      "target": {
+        "end": {
+          "line": "KTU 4.550 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "ma[t … ]",
+        "prefix": "ḫmš . ",
+        "start": {
+          "line": "KTU 4.550 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ma[t … ] ",
+          "surface": "mat",
+          "tokenId": 375936
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "749ae1fba093c06fff4c234d77245546847a7377898d1ce78d46aad037411423",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.550"
+}
