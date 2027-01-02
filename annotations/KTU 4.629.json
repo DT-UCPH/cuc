@@ -1,0 +1,1459 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A list of towns: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 502."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A town name that began with ub. KTU³ refers to the towns Ubrʿ and Ubś, with reserve: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 502."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "812bd21f-7799-5d30-9194-4751c926c897",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "c8797bfe-e8e7-5fbd-aa94-89a173976da9",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 I:1",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "ub ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.629 I:1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ … ]\nhz[p]\nḫr[ṣbʿ]\nuḫn["
+      },
+      "words": [
+        {
+          "signSpan": "ub ",
+          "surface": "ub",
+          "tokenId": 378311
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "hzp/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last letter."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 346."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "Hzp",
+          "id": "6b5ccacd-3ed7-5b86-8787-a2b1937c8ab1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01501"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "1bd25890-77ac-5ea3-980c-5bbcf0f4d102",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 I:2",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "hz[p]",
+        "prefix": "ub [ … ]\n",
+        "start": {
+          "line": "KTU 4.629 I:2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nḫr[ṣbʿ]\nuḫn[p]\nbir\nšrš\n"
+      },
+      "words": [
+        {
+          "signSpan": "hz[p]",
+          "surface": "hzp",
+          "tokenId": 378313
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḫrṣbˤ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last three letters."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 402."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "Ḫrṣbʿ",
+          "id": "569e038d-dfcc-58fc-8062-b88130c89294",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04595"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "c9c0740b-2c30-54b1-bd75-c268bcfca08a",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 I:3",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ḫr[ṣbʿ]",
+        "prefix": "ub [ … ]\nhz[p]\n",
+        "start": {
+          "line": "KTU 4.629 I:3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nuḫn[p]\nbir\nšrš\nšlmy\ntbq"
+      },
+      "words": [
+        {
+          "signSpan": "ḫr[ṣbʿ]",
+          "surface": "ḫrṣbˤ",
+          "tokenId": 378314
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "uḫnp/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last letter."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 38."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "Uḫnp",
+          "id": "aaf7bbdf-74f9-5219-8ddb-9c338815090f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03506"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "98d284a7-6f1b-5d15-a651-7a3eeceeb298",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 I:4",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "uḫn[p]",
+        "prefix": "ub [ … ]\nhz[p]\nḫr[ṣbʿ]\n",
+        "start": {
+          "line": "KTU 4.629 I:4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nbir\nšrš\nšlmy\ntbq\nšbn\nil"
+      },
+      "words": [
+        {
+          "signSpan": "uḫn[p]",
+          "surface": "uḫnp",
+          "tokenId": 378315
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bir/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 201."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "Bir",
+          "id": "06e456d7-3da6-5902-bc17-6fff67a07afe",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-5c0amk"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "b8a93c66-e2dd-5617-b38e-dae6e2eb7e23",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 I:5",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "bir",
+        "prefix": " ]\nhz[p]\nḫr[ṣbʿ]\nuḫn[p]\n",
+        "start": {
+          "line": "KTU 4.629 I:5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nšrš\nšlmy\ntbq\nšbn\nilštmʿ"
+      },
+      "words": [
+        {
+          "signSpan": "bir",
+          "surface": "bir",
+          "tokenId": 378316
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šrš(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 832–833."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "Šrš",
+          "id": "cd9681d5-a058-58f8-9784-093af87784df",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04000"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "9020c1da-6c58-51e9-b5b4-daa9a8120357",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 I:6",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "šrš",
+        "prefix": "z[p]\nḫr[ṣbʿ]\nuḫn[p]\nbir\n",
+        "start": {
+          "line": "KTU 4.629 I:6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nšlmy\ntbq\nšbn\nilštmʿ\nmʿr"
+      },
+      "words": [
+        {
+          "signSpan": "šrš",
+          "surface": "šrš",
+          "tokenId": 378317
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šlmy(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 809–810."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "Šlmy",
+          "id": "eccbf6e2-ac30-578d-b668-6cdbbd1b39a5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03912"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "126f8c72-06a6-5c22-87a5-4d23ca5cef2f",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 I:7",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "šlmy",
+        "prefix": "\nḫr[ṣbʿ]\nuḫn[p]\nbir\nšrš\n",
+        "start": {
+          "line": "KTU 4.629 I:7",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\ntbq\nšbn\nilštmʿ\nmʿr\nart\n"
+      },
+      "words": [
+        {
+          "signSpan": "šlmy",
+          "surface": "šlmy",
+          "tokenId": 378318
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "(ṭ&tbq/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The usual spelling is ṭbq: DULAT, p. 874–875."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "Ṭbq",
+          "id": "b8e3603f-7433-5b00-acad-dacaad020c08",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04733"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "3d2f93e7-cbed-519f-a620-639963481f90",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 I:8",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "tbq",
+        "prefix": "bʿ]\nuḫn[p]\nbir\nšrš\nšlmy\n",
+        "start": {
+          "line": "KTU 4.629 I:8",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nšbn\nilštmʿ\nmʿr\nart\nẓrn\n"
+      },
+      "words": [
+        {
+          "signSpan": "tbq",
+          "surface": "tbq",
+          "tokenId": 378319
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šbn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 794."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "Šbn",
+          "id": "f97e36aa-79f6-54de-bc1f-acc81b8730d6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03858"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "f31d084a-844d-5d02-a642-1a727fa1cb11",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 I:9",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "šbn",
+        "prefix": "uḫn[p]\nbir\nšrš\nšlmy\ntbq\n",
+        "start": {
+          "line": "KTU 4.629 I:9",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nilštmʿ\nmʿr\nart\nẓrn\nmʿqb"
+      },
+      "words": [
+        {
+          "signSpan": "šbn",
+          "surface": "šbn",
+          "tokenId": 378320
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ilštmˤ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 63."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "Ilštmʿ",
+          "id": "f4ffeaa1-703f-59cb-b161-f7c218143e7e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01610"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "466f2c1a-a5cc-5cd8-b569-a0c355810114",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 I:10",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ilštmʿ",
+        "prefix": "p]\nbir\nšrš\nšlmy\ntbq\nšbn\n",
+        "start": {
+          "line": "KTU 4.629 I:10",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nmʿr\nart\nẓrn\nmʿqb\nypr\nṯl"
+      },
+      "words": [
+        {
+          "signSpan": "ilštmʿ",
+          "surface": "ilštmˤ",
+          "tokenId": 378321
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mˤr(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 516."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "Mʿr",
+          "id": "85b4b6e7-62cc-51af-8886-dc48770cd690",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02399"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "43077874-ad7f-5598-85e0-b601c9665053",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 I:11",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "mʿr",
+        "prefix": "šrš\nšlmy\ntbq\nšbn\nilštmʿ\n",
+        "start": {
+          "line": "KTU 4.629 I:11",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nart\nẓrn\nmʿqb\nypr\nṯlḥny\n"
+      },
+      "words": [
+        {
+          "signSpan": "mʿr",
+          "surface": "mˤr",
+          "tokenId": 378322
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "art(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 106."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "Art",
+          "id": "98b2c271-8380-5736-b1db-b1fe3528b9e0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00884"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "1d9b0eee-d32e-5099-898d-8c381ecfa8ce",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 I:12",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "art",
+        "prefix": "šlmy\ntbq\nšbn\nilštmʿ\nmʿr\n",
+        "start": {
+          "line": "KTU 4.629 I:12",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nẓrn\nmʿqb\nypr\nṯlḥny\nn/a/"
+      },
+      "words": [
+        {
+          "signSpan": "art",
+          "surface": "art",
+          "tokenId": 378323
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ẓrn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 988."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "Ẓrn",
+          "id": "20f446b6-05d1-5c3a-96ab-207924df9217",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04987"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "c4921f20-5571-5a96-9a4a-070f4c225a67",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 I:13",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "ẓrn",
+        "prefix": "\ntbq\nšbn\nilštmʿ\nmʿr\nart\n",
+        "start": {
+          "line": "KTU 4.629 I:13",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nmʿqb\nypr\nṯlḥny\nn/a/t[ …"
+      },
+      "words": [
+        {
+          "signSpan": "ẓrn",
+          "surface": "ẓrn",
+          "tokenId": 378324
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mˤqb(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 515–516."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "Mʿqb",
+          "id": "3ffe7a55-110b-5d7f-baaa-afd135a0e340",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02396"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "d8302e9a-f57e-5c18-af5b-43cee0a9d9fd",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 I:14",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "mʿqb",
+        "prefix": "\nšbn\nilštmʿ\nmʿr\nart\nẓrn\n",
+        "start": {
+          "line": "KTU 4.629 I:14",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nypr\nṯlḥny\nn/a/t[ … ]\nṯn"
+      },
+      "words": [
+        {
+          "signSpan": "mʿqb",
+          "surface": "mˤqb",
+          "tokenId": 378325
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ypr(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 960."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "Ypr",
+          "id": "4b9bcf59-1878-56a7-a223-8aafefdc9e22",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03619"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "ea5b25e2-3047-5147-868b-5b323d555048",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 I:15",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "ypr",
+        "prefix": "ilštmʿ\nmʿr\nart\nẓrn\nmʿqb\n",
+        "start": {
+          "line": "KTU 4.629 I:15",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nṯlḥny\nn/a/t[ … ]\nṯn[q]\n"
+      },
+      "words": [
+        {
+          "signSpan": "ypr",
+          "surface": "ypr",
+          "tokenId": 378326
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯlḥny(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 893."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "Ṯlḥny",
+          "id": "aa0a3d1f-b121-5afc-bce9-e5b565dd940f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04818"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "0f86a2f8-011d-5a25-a07c-682fcd750ef6",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 I:16",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "ṯlḥny",
+        "prefix": "mʿ\nmʿr\nart\nẓrn\nmʿqb\nypr\n",
+        "start": {
+          "line": "KTU 4.629 I:16",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nn/a/t[ … ]\nṯn[q]\nš[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "ṯlḥny",
+          "surface": "ṯlḥny",
+          "tokenId": 378327
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken town name. KTU³ leaves open whether the first letter is n, a or t."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "355388ea-c676-5991-b2ba-9e490dfdb415",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "ceff0709-f589-558a-bdc4-5b79e10a9cc5",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 I:17",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "n/a/t[ … ]",
+        "prefix": "\nart\nẓrn\nmʿqb\nypr\nṯlḥny\n",
+        "start": {
+          "line": "KTU 4.629 I:17",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nṯn[q]\nš[ … ]\nṯl[rby]\nʿr"
+      },
+      "words": [
+        {
+          "signSpan": "n[ … ] ",
+          "surface": "n",
+          "tokenId": 378328
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯnq/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last letter."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 910."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "Ṯnq",
+          "id": "4a611f19-2fbf-53f2-9315-87300f37c773",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04864"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "dc1dd0c9-f14a-5248-9b63-7347dc23aa83",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 I:18",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "ṯn[q]",
+        "prefix": "qb\nypr\nṯlḥny\nn/a/t[ … ]\n",
+        "start": {
+          "line": "KTU 4.629 I:18",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nš[ … ]\nṯl[rby]\nʿr [ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "ṯn[q]",
+          "surface": "ṯnq",
+          "tokenId": 378329
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A town name that began with š. DULAT mentions the restoration šlmy: DULAT, p. 809–810."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "e3fd84cf-54c2-5a98-959d-2705473a9e8f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "6c68fde9-f5cd-5a56-9de7-c41ac32a1422",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 I:19",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "š[ … ]",
+        "prefix": "\nṯlḥny\nn/a/t[ … ]\nṯn[q]\n",
+        "start": {
+          "line": "KTU 4.629 I:19",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nṯl[rby]\nʿr [ … ]\nxxx[ …"
+      },
+      "words": [
+        {
+          "signSpan": "š[ … ] ",
+          "surface": "š",
+          "tokenId": 378330
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯlrby(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last three letters."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 893–894."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "Ṯlrby",
+          "id": "fe6e2e15-618c-54b7-b7ab-b651b7e9d4a6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04812"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "562f0eaf-c422-542c-ad38-94c4826ec819",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 I:20",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ṯl[rby]",
+        "prefix": "n/a/t[ … ]\nṯn[q]\nš[ … ]\n",
+        "start": {
+          "line": "KTU 4.629 I:20",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nʿr [ … ]\nxxx[ … ]\nrqd[ "
+      },
+      "words": [
+        {
+          "signSpan": "ṯl[rby]",
+          "surface": "ṯlrby",
+          "tokenId": 378331
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the word and refers to the town ʿrgz, with reserve: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 502."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "5572a957-9f52-5bab-96dc-deebaacae343",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "9b36dd9e-0fa0-55a8-b3b3-5e8d98552419",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 I:21",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "ʿr ",
+        "prefix": " ]\nṯn[q]\nš[ … ]\nṯl[rby]\n",
+        "start": {
+          "line": "KTU 4.629 I:21",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ … ]\nxxx[ … ]\nrqd[ … ]\n"
+      },
+      "words": [
+        {
+          "signSpan": "ʿr ",
+          "surface": "ˤr",
+          "tokenId": 378332
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Of the name only an unreadable beginning is left."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "40cf557d-3caf-51f7-bc7d-9e3190ca04e2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "ce3a65e4-ea58-52eb-ac15-1e6046bceca0",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 II:1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "xxx[ … ]",
+        "prefix": "š[ … ]\nṯl[rby]\nʿr [ … ]\n",
+        "start": {
+          "line": "KTU 4.629 II:1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nrqd[ … ]\nušk[n]"
+      },
+      "words": [
+        {
+          "signSpan": "xxx[ … ] ",
+          "surface": "xxx",
+          "tokenId": 378334
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "rqd/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the word."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 734."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "Rqd",
+          "id": "d397cf7e-2ffe-52f9-9281-a716288e4c9f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03015"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "0c7f91ee-3bdc-57c9-b64b-7f518f031416",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 II:2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "rqd[ … ]",
+        "prefix": "[rby]\nʿr [ … ]\nxxx[ … ]\n",
+        "start": {
+          "line": "KTU 4.629 II:2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nušk[n]"
+      },
+      "words": [
+        {
+          "signSpan": "rqd[ … ] ",
+          "surface": "rqd",
+          "tokenId": 378335
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "uškn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last letter."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 113–114."
+                }
+              ],
+              "created": "2027-01-02T01:22:00+00:00"
+            }
+          ],
+          "gloss": "Uškn",
+          "id": "b4a65802-4021-55bf-8cef-25fc37e96328",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03490"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:22:00+00:00"
+      },
+      "id": "f852d00e-a572-561d-a0c4-37ea8001b85c",
+      "target": {
+        "end": {
+          "line": "KTU 4.629 II:3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ušk[n]",
+        "prefix": "[ … ]\nxxx[ … ]\nrqd[ … ]\n",
+        "start": {
+          "line": "KTU 4.629 II:3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ušk[n]",
+          "surface": "uškn",
+          "tokenId": 378336
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "3f48ca4de3426e7dfc203154ee27e4dbf496dc8eb7bd313bcb29c23f5b92b9c1",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.629"
+}
