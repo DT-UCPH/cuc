@@ -1,0 +1,192 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken tablet of uncertain content, with personal names: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 445."
+                }
+              ],
+              "created": "2027-01-02T00:33:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after these letters."
+                }
+              ],
+              "created": "2027-01-02T00:33:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "b0c5b53c-50ef-57e3-a5fe-525009a5d9c7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:33:00+00:00"
+      },
+      "id": "a33cf5ae-a058-5822-834f-c1b74c3cba7d",
+      "target": {
+        "end": {
+          "line": "KTU 4.450 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "xlk[ … ]",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.450 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ] ślgy[n … ]\n[ … ] "
+      },
+      "words": [
+        {
+          "signSpan": "xlk[ … ] ",
+          "surface": "xlk",
+          "tokenId": 374991
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ślgyn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before the word, so its beginning may be lost. KTU³ restores the last letter. DULAT, p. 749."
+                }
+              ],
+              "created": "2027-01-02T00:33:00+00:00"
+            }
+          ],
+          "gloss": "Ślgyn",
+          "id": "3d29b6af-f14d-5254-98ae-a97ddb867289",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03069"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:33:00+00:00"
+      },
+      "id": "d1ef0f42-96b4-56be-8559-68460738a9bd",
+      "target": {
+        "end": {
+          "line": "KTU 4.450 2",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "ślgy[n … ]",
+        "prefix": "[ … ] xlk[ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.450 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ] ṯbl[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "ślgy[n … ] ",
+          "surface": "ślgyn",
+          "tokenId": 374993
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after these letters. DULAT compares the name Ṯbln: DULAT, p. 884."
+                }
+              ],
+              "created": "2027-01-02T00:33:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "aa075614-775f-55e3-aca9-0198425181a9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:33:00+00:00"
+      },
+      "id": "32b56bb2-14ad-5bbd-a135-d0a183418819",
+      "target": {
+        "end": {
+          "line": "KTU 4.450 3",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "ṯbl[ … ]",
+        "prefix": "\n[ … ] ślgy[n … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.450 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ṯbl[ … ] ",
+          "surface": "ṯbl",
+          "tokenId": 374995
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "0f0cac3f555a416e2afd10abd00912e6f4e5100d3d14f65ab48282731b9ec9b3",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.450"
+}
