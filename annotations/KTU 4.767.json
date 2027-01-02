@@ -1,0 +1,443 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "kkb(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A short text from Taanach in the short alphabet, explained as a medical prescription; KTU³ also names another explanation, a note about a payment: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 551."
+                }
+              ],
+              "created": "2027-01-02T02:13:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 429."
+                }
+              ],
+              "created": "2027-01-02T02:13:00+00:00"
+            }
+          ],
+          "gloss": "Kkb",
+          "id": "a6d6c4ed-1cfa-5e1a-bf88-2edc56b33e3f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01786"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T02:13:00+00:00"
+      },
+      "id": "8b5343f3-b699-5491-9b32-88f811987d7b",
+      "target": {
+        "end": {
+          "line": "KTU 4.767 1",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "kkb ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.767 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ʾs̱p . ʿs̱\nkprt . yʾkl\nd"
+      },
+      "words": [
+        {
+          "signSpan": "kkb ",
+          "surface": "kkb",
+          "tokenId": 382215
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "(ʔ&ʾsp[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Kkb has gathered henna plants”: DULAT, p. 110–111; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "76"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 76"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2027-01-02T02:13:00+00:00"
+            }
+          ],
+          "gloss": "to gather, pick up, collect",
+          "id": "7765d740-8ce9-5f8f-a765-3a999a47b912",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00442",
+              "sense": "ULR-00442-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ʾlp(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper doubts that the second letter is the same as the last one of the line, and mentions the reading ʾlp, “a thousand henna shrubs”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "76"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 76"
+                },
+                {
+                  "kind": "text",
+                  "text": "–77."
+                }
+              ],
+              "created": "2027-01-02T02:13:00+00:00"
+            }
+          ],
+          "gloss": "thousand",
+          "id": "880b5243-910b-5f8b-a66e-9e1447e922d7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00744"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. cstr. nom.",
+          "reading": "ʾlp",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T02:13:00+00:00"
+      },
+      "id": "fbb08834-ea08-5427-adea-252b624a4cab",
+      "target": {
+        "end": {
+          "line": "KTU 4.767 1",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "ʾs̱p . ",
+        "prefix": "kkb ",
+        "start": {
+          "line": "KTU 4.767 1",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "ʿs̱\nkprt . yʾkl\ndw"
+      },
+      "words": [
+        {
+          "signSpan": "ʾsp . ",
+          "surface": "ʾsp",
+          "tokenId": 382216
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤ(ṣ&s/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Another spelling of ʿṣ: DULAT, p. 182–183; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "76"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 76"
+                },
+                {
+                  "kind": "text",
+                  "text": "–77."
+                }
+              ],
+              "created": "2027-01-02T02:13:00+00:00"
+            }
+          ],
+          "gloss": "tree, plant, wood",
+          "id": "70a80d3d-5a56-59bc-8439-7c605e997067",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04277"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. number? cstr. acc.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T02:13:00+00:00"
+      },
+      "id": "0a2d065a-e34d-5ff2-b767-372a9b46291c",
+      "target": {
+        "end": {
+          "line": "KTU 4.767 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "ʿs̱",
+        "prefix": "kkb ʾs̱p . ",
+        "start": {
+          "line": "KTU 4.767 1",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "\nkprt . yʾkl\ndw"
+      },
+      "words": [
+        {
+          "signSpan": "ʿs",
+          "surface": "ˤs",
+          "tokenId": 382217
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "kpr(t/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 448."
+                }
+              ],
+              "created": "2027-01-02T02:13:00+00:00"
+            }
+          ],
+          "gloss": "henna",
+          "id": "6f34269a-3813-5047-8010-2672772dad30",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01859"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. number? abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T02:13:00+00:00"
+      },
+      "id": "fd104028-3309-58a9-8104-25cd177fa7be",
+      "target": {
+        "end": {
+          "line": "KTU 4.767 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "kprt . ",
+        "prefix": "kkb ʾs̱p . ʿs̱\n",
+        "start": {
+          "line": "KTU 4.767 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "yʾkl\ndw"
+      },
+      "words": [
+        {
+          "signSpan": "kprt . ",
+          "surface": "kprt",
+          "tokenId": 382218
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!(ʔ&ʾkl[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The sick one shall eat (it)”, or “the sick one will make use (of it)”: DULAT, p. 41–42; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "76"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 76"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2027-01-02T02:13:00+00:00"
+            }
+          ],
+          "gloss": "to eat, consume, make use of",
+          "id": "20af2249-f31b-5584-9ec7-72c558952b91",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00433"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. juss./long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T02:13:00+00:00"
+      },
+      "id": "d003f064-7d3e-5bcc-bf26-e66ce248f79a",
+      "target": {
+        "end": {
+          "line": "KTU 4.767 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "yʾkl",
+        "prefix": "kkb ʾs̱p . ʿs̱\nkprt . ",
+        "start": {
+          "line": "KTU 4.767 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\ndw"
+      },
+      "words": [
+        {
+          "signSpan": "yʾkl",
+          "surface": "yʾkl",
+          "tokenId": 382219
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "dw/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The sick one”: DULAT, p. 281."
+                }
+              ],
+              "created": "2027-01-02T02:13:00+00:00"
+            }
+          ],
+          "gloss": "sick",
+          "id": "95587629-6be4-5337-acc5-6fa472dc96da",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01292"
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T02:13:00+00:00"
+      },
+      "id": "54f17304-697c-5dc2-9bec-567b35376485",
+      "target": {
+        "end": {
+          "line": "KTU 4.767 3",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "dw",
+        "prefix": " ʾs̱p . ʿs̱\nkprt . yʾkl\n",
+        "start": {
+          "line": "KTU 4.767 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "dw",
+          "surface": "dw",
+          "tokenId": 382220
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "203dd9fe4a7e67fe349ca38200fe31e314f086870783d860c65f64e02e95a801",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.767"
+}

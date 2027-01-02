@@ -1,0 +1,810 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A record of garments that were delivered: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 333."
+                }
+              ],
+              "created": "2027-01-01T12:42:00+00:00"
+            }
+          ],
+          "gloss": "in",
+          "id": "b0a43f12-a849-54d0-8279-dadc5c9d7987",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "804528cf-cbc8-5fbc-bc5a-6e9195f5836e",
+      "target": {
+        "end": {
+          "line": "KTU 4.193 1",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "b ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.193 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "yr[ḫ]\npgr[m]\nyṣa[x]\nmš[l"
+      },
+      "words": [
+        {
+          "signSpan": "b ",
+          "surface": "b",
+          "tokenId": 365450
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yrḫ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“In the month of Pgrm”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "851"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 851"
+                },
+                {
+                  "kind": "text",
+                  "text": ". KTU³ restores the last letter."
+                }
+              ],
+              "created": "2027-01-01T12:42:00+00:00"
+            }
+          ],
+          "gloss": "month",
+          "id": "eb8bd88a-e634-507f-b69e-5e38b4534513",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03662",
+              "sense": "ULR-03662-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "d26c45af-4ecb-58a0-aab2-785042a605fe",
+      "target": {
+        "end": {
+          "line": "KTU 4.193 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "yr[ḫ]",
+        "prefix": "b ",
+        "start": {
+          "line": "KTU 4.193 1",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "\npgr[m]\nyṣa[x]\nmš[lt]\nbd"
+      },
+      "words": [
+        {
+          "signSpan": "yr[ḫ]",
+          "surface": "yrḫ",
+          "tokenId": 365451
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "pgrm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last letter."
+                }
+              ],
+              "created": "2027-01-01T12:42:00+00:00"
+            }
+          ],
+          "gloss": "Pagrūma (month)",
+          "id": "d910dab4-ccdc-57d7-8062-3b2c49d4bcdd",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05583"
+            }
+          ],
+          "parallels": [],
+          "pos": "MN m. pl. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "b6a67015-c7a0-5e97-86bc-86da5a6f4457",
+      "target": {
+        "end": {
+          "line": "KTU 4.193 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "pgr[m]",
+        "prefix": "b yr[ḫ]\n",
+        "start": {
+          "line": "KTU 4.193 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nyṣa[x]\nmš[lt]\nbd . m[ …"
+      },
+      "words": [
+        {
+          "signSpan": "pgr[m]",
+          "surface": "pgrm",
+          "tokenId": 365452
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yṣ(ʔ&a[t===",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The last letter is restored to agree with the feminine word in the next line: Tropper and Vita 2023, p. 211."
+                }
+              ],
+              "created": "2027-01-01T12:42:00+00:00"
+            }
+          ],
+          "gloss": "to go out, be delivered",
+          "id": "5d364011-23f8-5670-ae12-fde61dcd4a9f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00355",
+              "sense": "ULR-00355-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 f. sg.",
+          "reading": "yṣa[t]",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "yṣ(ʔ&a[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "622"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 622"
+                },
+                {
+                  "kind": "text",
+                  "text": ", takes the word as yṣa."
+                }
+              ],
+              "created": "2027-01-01T12:42:00+00:00"
+            }
+          ],
+          "gloss": "to go out, be delivered",
+          "id": "b94ceef0-a1ae-523d-9385-fc97595771d7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00355",
+              "sense": "ULR-00355-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. sg.",
+          "reading": "yṣa",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "af7670d5-9140-5f79-8520-ebd03a002af4",
+      "target": {
+        "end": {
+          "line": "KTU 4.193 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "yṣa[x]",
+        "prefix": "b yr[ḫ]\npgr[m]\n",
+        "start": {
+          "line": "KTU 4.193 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nmš[lt]\nbd . m[ … ]\nb yr"
+      },
+      "words": [
+        {
+          "signSpan": "yṣa[x]",
+          "surface": "yṣax",
+          "tokenId": 365453
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mšl(t(I)/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the end of the word. DULAT, p. 584."
+                }
+              ],
+              "created": "2027-01-01T12:42:00+00:00"
+            }
+          ],
+          "gloss": "a garment",
+          "id": "688db4d7-a849-52f5-aa3d-17f53a70f1fb",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02358"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "ad1945c6-3833-5569-a397-578ab2c29057",
+      "target": {
+        "end": {
+          "line": "KTU 4.193 4",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "mš[lt]",
+        "prefix": "b yr[ḫ]\npgr[m]\nyṣa[x]\n",
+        "start": {
+          "line": "KTU 4.193 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nbd . m[ … ]\nb yr[ḫ]\npgr"
+      },
+      "words": [
+        {
+          "signSpan": "mš[lt]",
+          "surface": "mšlt",
+          "tokenId": 365454
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bd(IV)",
+          "comments": [],
+          "gloss": "in the hands of",
+          "id": "f24f9755-3857-52eb-a30f-38a65293e28e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01019"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "5165e8f0-4b2d-54de-83e4-0da5fd75147b",
+      "target": {
+        "end": {
+          "line": "KTU 4.193 5",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "bd . ",
+        "prefix": "ḫ]\npgr[m]\nyṣa[x]\nmš[lt]\n",
+        "start": {
+          "line": "KTU 4.193 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "m[ … ]\nb yr[ḫ]\npgrm\nyṣa\n"
+      },
+      "words": [
+        {
+          "signSpan": "bd . ",
+          "surface": "bd",
+          "tokenId": 365455
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The word is broken; it began with these letters."
+                }
+              ],
+              "created": "2027-01-01T12:42:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "57f19208-d427-5a6a-87d0-8d4c2371ce1b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "a4da834c-622f-5ac0-a7a9-7e5444d2a227",
+      "target": {
+        "end": {
+          "line": "KTU 4.193 5",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "m[ … ]",
+        "prefix": "r[m]\nyṣa[x]\nmš[lt]\nbd . ",
+        "start": {
+          "line": "KTU 4.193 5",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "\nb yr[ḫ]\npgrm\nyṣa\nlbš\nbd"
+      },
+      "words": [
+        {
+          "signSpan": "m[ … ] ",
+          "surface": "m",
+          "tokenId": 365456
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comments": [],
+          "gloss": "in",
+          "id": "2dadb684-2f1d-5afd-9647-98787877d969",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "9877abf7-8fb8-59c3-9be6-57b787d03973",
+      "target": {
+        "end": {
+          "line": "KTU 4.193 6",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "b ",
+        "prefix": "a[x]\nmš[lt]\nbd . m[ … ]\n",
+        "start": {
+          "line": "KTU 4.193 6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "yr[ḫ]\npgrm\nyṣa\nlbš\nbd . "
+      },
+      "words": [
+        {
+          "signSpan": "b ",
+          "surface": "b",
+          "tokenId": 365457
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yrḫ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last letter."
+                }
+              ],
+              "created": "2027-01-01T12:42:00+00:00"
+            }
+          ],
+          "gloss": "month",
+          "id": "ad913002-020e-5516-862e-d9ef873b32f4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03662",
+              "sense": "ULR-03662-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "6ddf3c3c-98b5-5dd2-b012-28fa634c7785",
+      "target": {
+        "end": {
+          "line": "KTU 4.193 6",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "yr[ḫ]",
+        "prefix": "x]\nmš[lt]\nbd . m[ … ]\nb ",
+        "start": {
+          "line": "KTU 4.193 6",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "\npgrm\nyṣa\nlbš\nbd . m[ … "
+      },
+      "words": [
+        {
+          "signSpan": "yr[ḫ]",
+          "surface": "yrḫ",
+          "tokenId": 365458
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "pgrm/",
+          "comments": [],
+          "gloss": "Pagrūma (month)",
+          "id": "8db9beba-b5b5-5899-9ce8-7260508db60e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05583"
+            }
+          ],
+          "parallels": [],
+          "pos": "MN m. pl. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "083cf4b4-8189-5842-923c-b5e334130f81",
+      "target": {
+        "end": {
+          "line": "KTU 4.193 7",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "pgrm",
+        "prefix": "lt]\nbd . m[ … ]\nb yr[ḫ]\n",
+        "start": {
+          "line": "KTU 4.193 7",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nyṣa\nlbš\nbd . m[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "pgrm",
+          "surface": "pgrm",
+          "tokenId": 365459
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yṣ(ʔ&a[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“In the month of Pgrm a garment was delivered”: Tropper and Vita 2023, p. 210."
+                }
+              ],
+              "created": "2027-01-01T12:42:00+00:00"
+            }
+          ],
+          "gloss": "to go out, be delivered",
+          "id": "12cfecd8-8626-57e5-9347-16ca60a84fe1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00355",
+              "sense": "ULR-00355-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "da957c7b-8ea5-517f-b5f4-713e70feb693",
+      "target": {
+        "end": {
+          "line": "KTU 4.193 8",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "yṣa",
+        "prefix": "d . m[ … ]\nb yr[ḫ]\npgrm\n",
+        "start": {
+          "line": "KTU 4.193 8",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nlbš\nbd . m[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "yṣa",
+          "surface": "yṣa",
+          "tokenId": 365460
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "lbš/",
+          "comments": [],
+          "gloss": "clothing, garment",
+          "id": "848e0b1a-b87f-5523-b642-93f672f60099",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02004",
+              "sense": "ULR-02004-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "39e042dc-043b-5678-b4c7-63fb5fa04e93",
+      "target": {
+        "end": {
+          "line": "KTU 4.193 9",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "lbš",
+        "prefix": "m[ … ]\nb yr[ḫ]\npgrm\nyṣa\n",
+        "start": {
+          "line": "KTU 4.193 9",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nbd . m[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "lbš",
+          "surface": "lbš",
+          "tokenId": 365461
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bd(IV)",
+          "comments": [],
+          "gloss": "in the hands of",
+          "id": "9cb72144-eab7-5d5f-b183-965debf1de7d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01019"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "f80314d5-f567-5a1a-871f-032ec32b8cca",
+      "target": {
+        "end": {
+          "line": "KTU 4.193 10",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "bd . ",
+        "prefix": " ]\nb yr[ḫ]\npgrm\nyṣa\nlbš\n",
+        "start": {
+          "line": "KTU 4.193 10",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "m[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "bd . ",
+          "surface": "bd",
+          "tokenId": 365462
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The word is broken; it began with these letters."
+                }
+              ],
+              "created": "2027-01-01T12:42:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "66508fa4-ecfe-5355-a724-bdd12a63e2e3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "47b39fa1-96e5-54c0-a87d-9aa01199e663",
+      "target": {
+        "end": {
+          "line": "KTU 4.193 10",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "m[ … ]",
+        "prefix": "yr[ḫ]\npgrm\nyṣa\nlbš\nbd . ",
+        "start": {
+          "line": "KTU 4.193 10",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "m[ … ] ",
+          "surface": "m",
+          "tokenId": 365463
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "464bb2839202c661ad908c6faf550724b40bac1abbb162a062d3e46138d0599c",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.193"
+}

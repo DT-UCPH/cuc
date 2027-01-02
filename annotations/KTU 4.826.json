@@ -1,0 +1,1226 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A list of persons with numbers; it is probably a part of 4.825: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 580–581."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            }
+          ],
+          "gloss": "son",
+          "id": "27118bc9-3429-5b7f-9eb6-cfa7884b3c66",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T05:46:00+00:00"
+      },
+      "id": "40dcf468-20d3-5622-aa89-c66cafa4aac7",
+      "target": {
+        "end": {
+          "line": "KTU 4.826 IV:1",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "bn . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.826 IV:1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "alyy . [ … ]\nilysk . 1+["
+      },
+      "words": [
+        {
+          "signSpan": "bn . ",
+          "surface": "bn",
+          "tokenId": 384781
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "alyy/",
+          "comments": [],
+          "gloss": "ʾAlyy",
+          "id": "a398b125-4a8a-5c62-9a21-3c44116b4fe4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00753"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T05:46:00+00:00"
+      },
+      "id": "99cea6c7-e51b-51b5-89c1-19b1293bf8f1",
+      "target": {
+        "end": {
+          "line": "KTU 4.826 IV:1",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "alyy . ",
+        "prefix": "bn . ",
+        "start": {
+          "line": "KTU 4.826 IV:1",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "[ … ]\nilysk . 1+[x]\n[b]n"
+      },
+      "words": [
+        {
+          "signSpan": "alyy . ",
+          "surface": "alyy",
+          "tokenId": 384782
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ilysk/",
+          "comments": [],
+          "gloss": "Ilysk",
+          "id": "a2c417eb-be33-5c17-b586-3d612b621223",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01601"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T05:46:00+00:00"
+      },
+      "id": "5b06f434-cd76-55c1-9aab-4b1788325bb9",
+      "target": {
+        "end": {
+          "line": "KTU 4.826 IV:2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ilysk . ",
+        "prefix": "bn . alyy . [ … ]\n",
+        "start": {
+          "line": "KTU 4.826 IV:2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "1+[x]\n[b]n . ydy 1\n[x](x"
+      },
+      "words": [
+        {
+          "signSpan": "ilysk . ",
+          "surface": "ilysk",
+          "tokenId": 384784
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "1",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the number: it may have been higher."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "7a5d0fc0-95be-5ee1-b2d7-4d3f52faa1b3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T05:46:00+00:00"
+      },
+      "id": "d8fdf417-2316-5bbe-aa4f-9c093c9e5a0b",
+      "target": {
+        "end": {
+          "line": "KTU 4.826 IV:2",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "1+[x]",
+        "prefix": " . alyy . [ … ]\nilysk . ",
+        "start": {
+          "line": "KTU 4.826 IV:2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\n[b]n . ydy 1\n[x](x)xrdn"
+      },
+      "words": [
+        {
+          "signSpan": "1[x]",
+          "surface": "1",
+          "tokenId": 384785
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first letter."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            }
+          ],
+          "gloss": "son",
+          "id": "2d361afb-463f-5aca-968e-e2601e50a7b3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T05:46:00+00:00"
+      },
+      "id": "62b6e83f-2257-5f9a-bdf8-56c070d70586",
+      "target": {
+        "end": {
+          "line": "KTU 4.826 IV:3",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "[b]n . ",
+        "prefix": "y . [ … ]\nilysk . 1+[x]\n",
+        "start": {
+          "line": "KTU 4.826 IV:3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ydy 1\n[x](x)xrdn 2\n[x](x"
+      },
+      "words": [
+        {
+          "signSpan": "[b]n   ",
+          "surface": "bn",
+          "tokenId": 384786
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ydy(III)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 945."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            }
+          ],
+          "gloss": "Ydy",
+          "id": "06125c07-e27f-5950-8f56-a6babdaa76d7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03568"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T05:46:00+00:00"
+      },
+      "id": "6b9ba411-c3e4-5801-aff6-367873defe6e",
+      "target": {
+        "end": {
+          "line": "KTU 4.826 IV:3",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "ydy ",
+        "prefix": " ]\nilysk . 1+[x]\n[b]n . ",
+        "start": {
+          "line": "KTU 4.826 IV:3",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "1\n[x](x)xrdn 2\n[x](x)xtṯ"
+      },
+      "words": [
+        {
+          "signSpan": "ydy ",
+          "surface": "ydy",
+          "tokenId": 384787
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "1",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "29ec9808-b504-5808-9803-f309883c873b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T05:46:00+00:00"
+      },
+      "id": "86d7c4b6-d825-5f32-b69a-aaa17ff70d03",
+      "target": {
+        "end": {
+          "line": "KTU 4.826 IV:3",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "1",
+        "prefix": "lysk . 1+[x]\n[b]n . ydy ",
+        "start": {
+          "line": "KTU 4.826 IV:3",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "\n[x](x)xrdn 2\n[x](x)xtṯb"
+      },
+      "words": [
+        {
+          "signSpan": "1",
+          "surface": "1",
+          "tokenId": 384788
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name is broken: only its end can be read."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "8ed61a16-4abe-5510-b826-ea03d78afa4c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T05:46:00+00:00"
+      },
+      "id": "4c8b269c-ab8f-5ae8-93c9-530ba08a6f50",
+      "target": {
+        "end": {
+          "line": "KTU 4.826 IV:4",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "[x](x)xrdn ",
+        "prefix": "sk . 1+[x]\n[b]n . ydy 1\n",
+        "start": {
+          "line": "KTU 4.826 IV:4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "2\n[x](x)xtṯb 10\n[x](xx)x"
+      },
+      "words": [
+        {
+          "signSpan": "[x](x)xrdn  ",
+          "surface": "xxxrdn",
+          "tokenId": 384789
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "2",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "88f4be47-adbe-5343-bf65-e08d8e826fe0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T05:46:00+00:00"
+      },
+      "id": "977df435-8869-559e-935e-93db6b4d6208",
+      "target": {
+        "end": {
+          "line": "KTU 4.826 IV:4",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "2",
+        "prefix": "[b]n . ydy 1\n[x](x)xrdn ",
+        "start": {
+          "line": "KTU 4.826 IV:4",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "\n[x](x)xtṯb 10\n[x](xx)xd"
+      },
+      "words": [
+        {
+          "signSpan": "2",
+          "surface": "2",
+          "tokenId": 384790
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name is broken: only its end can be read."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "86851a6a-c9cf-5863-934c-a41e36862d40",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T05:46:00+00:00"
+      },
+      "id": "46e70245-a489-5462-8ecd-cbd32ab5614f",
+      "target": {
+        "end": {
+          "line": "KTU 4.826 IV:5",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "[x](x)xtṯb ",
+        "prefix": "]n . ydy 1\n[x](x)xrdn 2\n",
+        "start": {
+          "line": "KTU 4.826 IV:5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "10\n[x](xx)xdn . 8\n[ … ] "
+      },
+      "words": [
+        {
+          "signSpan": "[x](x)xtṯb  ",
+          "surface": "xxxtṯb",
+          "tokenId": 384791
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "10",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "fff5e873-b66d-5651-8a4e-9dbcedc7f7b4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T05:46:00+00:00"
+      },
+      "id": "29914bd1-411b-55db-a050-25805f94f663",
+      "target": {
+        "end": {
+          "line": "KTU 4.826 IV:5",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "10",
+        "prefix": "[x](x)xrdn 2\n[x](x)xtṯb ",
+        "start": {
+          "line": "KTU 4.826 IV:5",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "\n[x](xx)xdn . 8\n[ … ] xy"
+      },
+      "words": [
+        {
+          "signSpan": "10",
+          "surface": "10",
+          "tokenId": 384792
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name is broken: only its end can be read."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "387505bb-5d2d-5fec-8ccf-f06401d6e65c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T05:46:00+00:00"
+      },
+      "id": "6eafcf2a-7c67-5e59-948e-e0b44782ff2d",
+      "target": {
+        "end": {
+          "line": "KTU 4.826 IV:6",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "[x](xx)xdn . ",
+        "prefix": "(x)xrdn 2\n[x](x)xtṯb 10\n",
+        "start": {
+          "line": "KTU 4.826 IV:6",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "8\n[ … ] xy 3\n[ … ]  3+[x"
+      },
+      "words": [
+        {
+          "signSpan": "[x](xx)xdn   ",
+          "surface": "xxxxdn",
+          "tokenId": 384793
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "8",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "14aff815-b971-5d45-9c08-2333a386bc3a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T05:46:00+00:00"
+      },
+      "id": "79f3688c-d4a5-5c68-bc52-0df921b21ab3",
+      "target": {
+        "end": {
+          "line": "KTU 4.826 IV:6",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "8",
+        "prefix": "(x)xtṯb 10\n[x](xx)xdn . ",
+        "start": {
+          "line": "KTU 4.826 IV:6",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "\n[ … ] xy 3\n[ … ]  3+[x]"
+      },
+      "words": [
+        {
+          "signSpan": "8",
+          "surface": "8",
+          "tokenId": 384794
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name is broken: only its end can be read."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "03f52e56-9cc8-5f64-a492-8b5cc23ca996",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T05:46:00+00:00"
+      },
+      "id": "a7ca0fe8-f48f-55b0-acca-bedf45bd2322",
+      "target": {
+        "end": {
+          "line": "KTU 4.826 IV:7",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "xy ",
+        "prefix": "10\n[x](xx)xdn . 8\n[ … ] ",
+        "start": {
+          "line": "KTU 4.826 IV:7",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "3\n[ … ]  3+[x]\n[ … ] xb "
+      },
+      "words": [
+        {
+          "signSpan": "xy ",
+          "surface": "xy",
+          "tokenId": 384796
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "3",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "3f2c6127-01a7-51a9-9ad7-26ac964aa955",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T05:46:00+00:00"
+      },
+      "id": "018d1e60-f846-511d-bcb1-5963e675e1ec",
+      "target": {
+        "end": {
+          "line": "KTU 4.826 IV:7",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "3",
+        "prefix": "[x](xx)xdn . 8\n[ … ] xy ",
+        "start": {
+          "line": "KTU 4.826 IV:7",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\n[ … ]  3+[x]\n[ … ] xb 1"
+      },
+      "words": [
+        {
+          "signSpan": "3",
+          "surface": "3",
+          "tokenId": 384797
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "3",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name before the number is lost."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the number: it may have been higher."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "ff7e9277-87a1-5e9d-922c-8eca64fb5c02",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T05:46:00+00:00"
+      },
+      "id": "05e93d03-f404-5f65-8e8d-aa24cb8ccda3",
+      "target": {
+        "end": {
+          "line": "KTU 4.826 IV:8",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "3+[x]",
+        "prefix": "n . 8\n[ … ] xy 3\n[ … ]  ",
+        "start": {
+          "line": "KTU 4.826 IV:8",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\n[ … ] xb 1+[x]\n[ … ] bn"
+      },
+      "words": [
+        {
+          "signSpan": "3[x]",
+          "surface": "3",
+          "tokenId": 384800
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name is broken: only its end can be read."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "e7f10b1e-24a7-5752-a6c4-502c294f14cd",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T05:46:00+00:00"
+      },
+      "id": "0d294c87-8f55-5bab-842e-97a46edfa381",
+      "target": {
+        "end": {
+          "line": "KTU 4.826 IV:9",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "xb ",
+        "prefix": "xy 3\n[ … ]  3+[x]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.826 IV:9",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "1+[x]\n[ … ] bn . [ … ]\n["
+      },
+      "words": [
+        {
+          "signSpan": "xb ",
+          "surface": "xb",
+          "tokenId": 384802
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "1",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the number: it may have been higher."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "4a66146e-0dff-5aa7-acc7-6db7e2e76065",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T05:46:00+00:00"
+      },
+      "id": "cdaec5ab-f810-59df-a8de-8671ce1e95d8",
+      "target": {
+        "end": {
+          "line": "KTU 4.826 IV:9",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "1+[x]",
+        "prefix": "3\n[ … ]  3+[x]\n[ … ] xb ",
+        "start": {
+          "line": "KTU 4.826 IV:9",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\n[ … ] bn . [ … ]\n[ … ] "
+      },
+      "words": [
+        {
+          "signSpan": "1[x]",
+          "surface": "1",
+          "tokenId": 384803
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name is broken: only its end can be read."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "5b8440b2-164f-5457-8e95-06ef0658b0c7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T05:46:00+00:00"
+      },
+      "id": "d1725c1c-1042-5d60-b1fc-aa0f20094286",
+      "target": {
+        "end": {
+          "line": "KTU 4.826 IV:10",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "bn . ",
+        "prefix": "x]\n[ … ] xb 1+[x]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.826 IV:10",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "[ … ]\n[ … ] xrn [ … ]\n[ "
+      },
+      "words": [
+        {
+          "signSpan": "bn . ",
+          "surface": "bn",
+          "tokenId": 384805
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name is broken: only its end can be read."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "edcb9bfe-31d4-5c27-a260-caf8e81bd4c3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T05:46:00+00:00"
+      },
+      "id": "b232de03-bcf4-5ebb-a35e-00881776460d",
+      "target": {
+        "end": {
+          "line": "KTU 4.826 IV:11",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "xrn ",
+        "prefix": "\n[ … ] bn . [ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.826 IV:11",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "[ … ]\n[ … ] m . [ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "xrn ",
+          "surface": "xrn",
+          "tokenId": 384808
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name is broken: only its end can be read."
+                }
+              ],
+              "created": "2027-01-02T05:46:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "51fe541c-6cd5-5990-8d41-bbcb2bfacc04",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T05:46:00+00:00"
+      },
+      "id": "db08c9b9-b155-5748-931b-b5d2e3c2e9ae",
+      "target": {
+        "end": {
+          "line": "KTU 4.826 IV:12",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "m . ",
+        "prefix": "]\n[ … ] xrn [ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.826 IV:12",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "m . ",
+          "surface": "m",
+          "tokenId": 384811
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "21b2dfb1f89834cd89b3b8880dd214784a52309df45495f0fc8fee5c89ec2eca",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.826"
+}

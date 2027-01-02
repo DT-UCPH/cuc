@@ -1,0 +1,192 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken record of amounts of silver: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 337."
+                }
+              ],
+              "created": "2027-01-01T12:42:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken word."
+                }
+              ],
+              "created": "2027-01-01T12:42:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "3ee918ce-cb3c-5859-9739-3af6798a4a6b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "19875434-7a1c-5ac7-9a89-2498d33f1fd1",
+      "target": {
+        "end": {
+          "line": "KTU 4.202 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ṭ",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.202 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ]  . alp\n[ … ]  . ṯ"
+      },
+      "words": [
+        {
+          "signSpan": "ṭ",
+          "surface": "ṭ",
+          "tokenId": 365785
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "alp(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The beginning of the line is lost."
+                }
+              ],
+              "created": "2027-01-01T12:42:00+00:00"
+            }
+          ],
+          "gloss": "thousand",
+          "id": "af6c81d6-905d-579c-9477-a29dc8ecde13",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00744"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "aa524756-b6ce-558b-89f5-1f639b89b7d6",
+      "target": {
+        "end": {
+          "line": "KTU 4.202 2",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "alp",
+        "prefix": "[ … ] ṭ\n[ … ]  . ",
+        "start": {
+          "line": "KTU 4.202 2",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\n[ … ]  . ṯqlm"
+      },
+      "words": [
+        {
+          "signSpan": "alp",
+          "surface": "alp",
+          "tokenId": 365788
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯql/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The beginning of the line is lost."
+                }
+              ],
+              "created": "2027-01-01T12:42:00+00:00"
+            }
+          ],
+          "gloss": "shekel",
+          "id": "1b46def6-0cc3-5b70-8581-18b60ae0a755",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04894"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. du. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:42:00+00:00"
+      },
+      "id": "97807434-2f95-58c5-aa87-cc50b7362921",
+      "target": {
+        "end": {
+          "line": "KTU 4.202 3",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "ṯqlm",
+        "prefix": "ṭ\n[ … ]  . alp\n[ … ]  . ",
+        "start": {
+          "line": "KTU 4.202 3",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ṯqlm",
+          "surface": "ṯqlm",
+          "tokenId": 365791
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "4d54688d40708e2e85873fc8ad3f1348c0ce6ff5f49177ca1838c9e01c016a50",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.202"
+}

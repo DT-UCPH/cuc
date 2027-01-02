@@ -1,0 +1,246 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "spr(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An inscription on a label: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 621–622."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Document concerning the water carriers of the sanctuary”: DULAT, p. 784."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "document, record",
+          "id": "9f1e27cb-34cb-5de2-9181-f37a8fb52d5f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03141"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "4fc6f42b-4bf6-5cad-b186-6abd2c2cd1f7",
+      "target": {
+        "end": {
+          "line": "KTU 6.25 1",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "spr",
+        "prefix": "",
+        "start": {
+          "line": "KTU 6.25 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nšal[m]\nmʿr[by]m"
+      },
+      "words": [
+        {
+          "signSpan": "spr",
+          "surface": "spr",
+          "tokenId": 386827
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šab/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "So DULAT, p. 784. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "263"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 263"
+                },
+                {
+                  "kind": "text",
+                  "text": ", calls the reading uncertain. KTU³ reads šal[m], a word it does not explain."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "water carrier",
+          "id": "5a021889-31c7-58eb-a8e8-d6d128a6c547",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03852"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. cstr. gen.",
+          "reading": "šab",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "85f7439b-8710-5a48-bd80-1d7833a4faad",
+      "target": {
+        "end": {
+          "line": "KTU 6.25 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "šal[m]",
+        "prefix": "spr\n",
+        "start": {
+          "line": "KTU 6.25 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nmʿr[by]m"
+      },
+      "words": [
+        {
+          "signSpan": "šal[m]",
+          "surface": "šalm",
+          "tokenId": 386828
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mqdš(t/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "So DULAT, p. 560, and "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "267"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 267"
+                },
+                {
+                  "kind": "text",
+                  "text": ". KTU³ compares KTU 4.609:15, where water carriers of the sanctuary are named."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "service of the sanctuary",
+          "id": "6a6eee49-9884-5e4b-ab20-eb6c4f4d49e4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02242"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. gen.",
+          "reading": "mq[dšt]",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "mˤrby/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The reading of KTU³, mʿr[by]m: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 622. The name: DULAT, p. 517."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "man of Mʿrb",
+          "id": "d609a182-c0ae-5410-95d9-836318aeb400",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02403"
+            }
+          ],
+          "parallels": [],
+          "pos": "GN m. pl. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "8def5363-e55d-5ecf-9006-63b0e8e2931d",
+      "target": {
+        "end": {
+          "line": "KTU 6.25 3",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "mʿr[by]m",
+        "prefix": "spr\nšal[m]\n",
+        "start": {
+          "line": "KTU 6.25 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "mʿr[by]m",
+          "surface": "mˤrbym",
+          "tokenId": 386829
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "2a63e33e2160f2764c14182946b3357e4095617946a252586e3f83a9882ef506",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 6.25"
+}

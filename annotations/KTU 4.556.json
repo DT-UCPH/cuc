@@ -1,0 +1,288 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯnn(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken list, perhaps of personal names: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 473."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the last letter, so the end of the name may be lost. DULAT, p. 909–910."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "Ṯnn",
+          "id": "8928179f-bded-5636-8980-8c870e82107f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04863"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ṯnn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT lists the line under this word too: DULAT, p. 909."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "archer",
+          "id": "cae48557-bcab-5693-8fe9-51e69bd6653e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04862"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. number? state? nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "073e189b-3f1b-50d9-8957-af4f57e006fd",
+      "target": {
+        "end": {
+          "line": "KTU 4.556 1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ṯnn[ … ]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.556 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\niṯt[l … ]\nḫḏm[ … ]\ntkw["
+      },
+      "words": [
+        {
+          "signSpan": "ṯnn[ … ] ",
+          "surface": "ṯnn",
+          "tokenId": 376025
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "iṯtl/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last letter. DULAT, p. 128."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "Iṯtl",
+          "id": "e6d32344-d704-5640-9016-01ef2bf1f0f5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00616"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "ad91822e-1720-578a-8435-b005a928b881",
+      "target": {
+        "end": {
+          "line": "KTU 4.556 2",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "iṯt[l … ]",
+        "prefix": "ṯnn[ … ]\n",
+        "start": {
+          "line": "KTU 4.556 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nḫḏm[ … ]\ntkw[n … ]"
+      },
+      "words": [
+        {
+          "signSpan": "iṯt[l … ] ",
+          "surface": "iṯtl",
+          "tokenId": 376026
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name is broken; it began with these letters. DULAT compares the name Ḫḏmḏr: DULAT, p. 383. On the reading: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "23"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 23"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "b5d1fc45-159e-5592-87ef-052c0477b076",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "3bb227d1-da6f-5dfc-a2f2-aaf0991e192a",
+      "target": {
+        "end": {
+          "line": "KTU 4.556 3",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ḫḏm[ … ]",
+        "prefix": "ṯnn[ … ]\niṯt[l … ]\n",
+        "start": {
+          "line": "KTU 4.556 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\ntkw[n … ]"
+      },
+      "words": [
+        {
+          "signSpan": "ḫḏm[ … ] ",
+          "surface": "ḫḏm",
+          "tokenId": 376027
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "tkwn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last letter. DULAT, p. 855."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "Tkwn",
+          "id": "a3c68ef2-f45e-52f8-ad61-8ef0f236dcec",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03241"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "e7911c73-0dfa-5937-abde-bf5a80d01e33",
+      "target": {
+        "end": {
+          "line": "KTU 4.556 4",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "tkw[n … ]",
+        "prefix": " … ]\niṯt[l … ]\nḫḏm[ … ]\n",
+        "start": {
+          "line": "KTU 4.556 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "tkw[n … ] ",
+          "surface": "tkwn",
+          "tokenId": 376028
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "46b9f4a6bd7ab84493d26e5ee107f60aa5637d3be50cbc397ad30eb5352a646d",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.556"
+}

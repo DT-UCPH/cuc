@@ -1,0 +1,860 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "bnš/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken list of persons with numbers: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 513."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The men who …”, a heading: DULAT, p. 227–229, 252–257."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "man, employee",
+          "id": "69054194-6d68-53c0-b358-fb31ae55ab36",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01097"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "99821dd0-d84a-51f9-871c-4014cbabbb02",
+      "target": {
+        "end": {
+          "line": "KTU 4.655 I:1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "bnšm . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.655 I:1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "dt . [ … ]\nkrws . 3\nypʿ "
+      },
+      "words": [
+        {
+          "signSpan": "bnšm . ",
+          "surface": "bnšm",
+          "tokenId": 379255
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "dt",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The words after it are lost."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "which, who",
+          "id": "f00217f9-26e1-5296-8550-8aa02c413050",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. m. pl. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "94a1cf3e-b3bb-5c4c-b976-08aac91a6140",
+      "target": {
+        "end": {
+          "line": "KTU 4.655 I:1",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "dt . ",
+        "prefix": "bnšm . ",
+        "start": {
+          "line": "KTU 4.655 I:1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "[ … ]\nkrws . 3\nypʿ . 2\nš"
+      },
+      "words": [
+        {
+          "signSpan": "dt . ",
+          "surface": "dt",
+          "tokenId": 379256
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "krws/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 454."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "Krws",
+          "id": "3bde13c2-cb4c-5d93-86b6-b350a345067e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01891"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "863271c7-b9a2-5b56-a6b6-0d7115eb78e8",
+      "target": {
+        "end": {
+          "line": "KTU 4.655 I:2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "krws . ",
+        "prefix": "bnšm . dt . [ … ]\n",
+        "start": {
+          "line": "KTU 4.655 I:2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "3\nypʿ . 2\nšmrm[ … ]\n[ … "
+      },
+      "words": [
+        {
+          "signSpan": "krws . ",
+          "surface": "krws",
+          "tokenId": 379258
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "3",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "89d853ab-96c6-5aca-8634-3914b1d57074",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "eb957602-b6fe-529b-8089-684f62ab8d81",
+      "target": {
+        "end": {
+          "line": "KTU 4.655 I:2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "3",
+        "prefix": "nšm . dt . [ … ]\nkrws . ",
+        "start": {
+          "line": "KTU 4.655 I:2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\nypʿ . 2\nšmrm[ … ]\n[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "3",
+          "surface": "3",
+          "tokenId": 379259
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ypˤ(I)/",
+          "comments": [],
+          "gloss": "Ypʿ",
+          "id": "26bb65f1-d4f0-5351-b308-b35d20ee4a53",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03628"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "9b644983-84f6-57dd-af04-f0e79c903041",
+      "target": {
+        "end": {
+          "line": "KTU 4.655 I:3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ypʿ . ",
+        "prefix": "m . dt . [ … ]\nkrws . 3\n",
+        "start": {
+          "line": "KTU 4.655 I:3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "2\nšmrm[ … ]\n[ … ] x[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "ypʿ . ",
+          "surface": "ypˤ",
+          "tokenId": 379260
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "2",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "e2d02027-ae64-5387-abb1-a84f4a3fc946",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "75eca79c-77a0-58d4-94cd-6954a5544500",
+      "target": {
+        "end": {
+          "line": "KTU 4.655 I:3",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "2",
+        "prefix": " . [ … ]\nkrws . 3\nypʿ . ",
+        "start": {
+          "line": "KTU 4.655 I:3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\nšmrm[ … ]\n[ … ] x[ … ]\n"
+      },
+      "words": [
+        {
+          "signSpan": "2",
+          "surface": "2",
+          "tokenId": 379261
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šmrm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the last letter, so the end of the name may be lost. DULAT, p. 818."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "Šmrm",
+          "id": "063c1b61-f3f9-52f5-9131-fc47c94825c9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03940"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "5c8b15bc-4459-5548-8c58-21cb8faab9f7",
+      "target": {
+        "end": {
+          "line": "KTU 4.655 I:4",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "šmrm[ … ]",
+        "prefix": " [ … ]\nkrws . 3\nypʿ . 2\n",
+        "start": {
+          "line": "KTU 4.655 I:4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[ … ] x[ … ]\ny[ … ]\n[ …"
+      },
+      "words": [
+        {
+          "signSpan": "šmrm[ … ] ",
+          "surface": "šmrm",
+          "tokenId": 379262
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "48abce40-da7f-53c1-b8bd-65fb2256529e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "4e19965b-c6ab-5b47-b08f-fac1b23c6713",
+      "target": {
+        "end": {
+          "line": "KTU 4.655 I:5",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "x[ … ]",
+        "prefix": "ypʿ . 2\nšmrm[ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.655 I:5",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\ny[ … ]\n[ … ]\nx[ … ]\nbn "
+      },
+      "words": [
+        {
+          "signSpan": "x[ … ] ",
+          "surface": "x",
+          "tokenId": 379264
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name is broken; it began with these letters."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "236f4cbe-600a-5dc9-bf57-10b0da4dc745",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "ca703ccb-1e86-53aa-bcf2-1f48aaac5f12",
+      "target": {
+        "end": {
+          "line": "KTU 4.655 II:1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "y[ … ]",
+        "prefix": "\nšmrm[ … ]\n[ … ] x[ … ]\n",
+        "start": {
+          "line": "KTU 4.655 II:1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[ … ]\nx[ … ]\nbn . gr [ "
+      },
+      "words": [
+        {
+          "signSpan": "y[ … ] ",
+          "surface": "y",
+          "tokenId": 379265
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Of the name only an unreadable letter is left."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "7fe1a678-08d7-549a-a9fa-354c5e784a15",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "3ec1ddea-67a2-5f3d-97d6-deb1495ffb35",
+      "target": {
+        "end": {
+          "line": "KTU 4.655 III:1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "x[ … ]",
+        "prefix": "… ] x[ … ]\ny[ … ]\n[ … ]\n",
+        "start": {
+          "line": "KTU 4.655 III:1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nbn . gr [ … ]\nḏmry[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "x[ … ] ",
+          "surface": "x",
+          "tokenId": 379267
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [],
+          "gloss": "son",
+          "id": "4a41a05f-890f-590a-88be-1751156e89c8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "7e8f059c-9c5e-5953-a029-844287a77f44",
+      "target": {
+        "end": {
+          "line": "KTU 4.655 IV:1",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "bn . ",
+        "prefix": "… ]\ny[ … ]\n[ … ]\nx[ … ]\n",
+        "start": {
+          "line": "KTU 4.655 IV:1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "gr [ … ]\nḏmry[ … ]\nbn . "
+      },
+      "words": [
+        {
+          "signSpan": "bn . ",
+          "surface": "bn",
+          "tokenId": 379268
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "gr(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the last letter, so the end of the name may be lost. DULAT, p. 303."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "Gr",
+          "id": "73f89051-b18c-5c78-825f-806e67ec8d87",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01399"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "497e9a07-8645-5c85-b44a-1255781c4442",
+      "target": {
+        "end": {
+          "line": "KTU 4.655 IV:1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "gr ",
+        "prefix": "[ … ]\n[ … ]\nx[ … ]\nbn . ",
+        "start": {
+          "line": "KTU 4.655 IV:1",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "[ … ]\nḏmry[ … ]\nbn . pdr"
+      },
+      "words": [
+        {
+          "signSpan": "gr ",
+          "surface": "gr",
+          "tokenId": 379269
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḏmry/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the last letter, so the end of the name may be lost. DULAT, p. 285."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "Ḏmry",
+          "id": "846b62f2-d419-5628-a57a-d8fba248b469",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04322"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "387de823-fa35-5be8-867a-06fcdb625f8e",
+      "target": {
+        "end": {
+          "line": "KTU 4.655 IV:2",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "ḏmry[ … ]",
+        "prefix": " ]\nx[ … ]\nbn . gr [ … ]\n",
+        "start": {
+          "line": "KTU 4.655 IV:2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nbn . pdr . 3"
+      },
+      "words": [
+        {
+          "signSpan": "ḏmry[ … ] ",
+          "surface": "ḏmry",
+          "tokenId": 379271
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bnpdr/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT takes the two words as one name: DULAT, p. 227."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "Bnpdr",
+          "id": "ddb88753-ac0e-560d-b6ff-cc091f6cfe95",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01085"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "reading": "bnpdr",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "4ed01e52-4f59-5993-a06d-976cee87f6b0",
+      "target": {
+        "end": {
+          "line": "KTU 4.655 IV:3",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "bn . pdr . ",
+        "prefix": "bn . gr [ … ]\nḏmry[ … ]\n",
+        "start": {
+          "line": "KTU 4.655 IV:3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "3"
+      },
+      "words": [
+        {
+          "signSpan": "bn . ",
+          "surface": "bn",
+          "tokenId": 379272
+        },
+        {
+          "signSpan": "pdr . ",
+          "surface": "pdr",
+          "tokenId": 379273
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "3",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "019c1196-72e5-5aa6-a74d-231565ab53fc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "d2455763-7e9b-5315-84b6-a1758c32b8ef",
+      "target": {
+        "end": {
+          "line": "KTU 4.655 IV:3",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "3",
+        "prefix": " ]\nḏmry[ … ]\nbn . pdr . ",
+        "start": {
+          "line": "KTU 4.655 IV:3",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "3",
+          "surface": "3",
+          "tokenId": 379274
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "394619291bee6e72dd597ccf53a351c78e9ec9269e49acd966e2b765bff7cd77",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.655"
+}

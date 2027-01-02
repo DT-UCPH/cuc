@@ -1,0 +1,135 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken tablet of uncertain content, with personal names: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 493."
+                }
+              ],
+              "created": "2027-01-02T01:09:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken word."
+                }
+              ],
+              "created": "2027-01-02T01:09:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "6ac3d99a-bb85-5488-bd13-b6322c03e004",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:09:00+00:00"
+      },
+      "id": "9e7f3cdc-a573-5c40-a4cb-2c6ed846afbf",
+      "target": {
+        "end": {
+          "line": "KTU 4.614 1",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "x . ",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.614 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "artn[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "x . ",
+          "surface": "x",
+          "tokenId": 377496
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "artn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the last letter, so the end of the name may be lost. DULAT, p. 107."
+                }
+              ],
+              "created": "2027-01-02T01:09:00+00:00"
+            }
+          ],
+          "gloss": "Artn",
+          "id": "994bc14f-d4dc-5782-b862-66bfc8b43bd9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00885"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:09:00+00:00"
+      },
+      "id": "4e4f5d9b-f264-5aea-8cb8-080c4d6309b5",
+      "target": {
+        "end": {
+          "line": "KTU 4.614 1",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "artn[ … ]",
+        "prefix": "[ … ] x . ",
+        "start": {
+          "line": "KTU 4.614 1",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "artn[ … ] ",
+          "surface": "artn",
+          "tokenId": 377497
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "661e62b8c85d103ba969c5791018f6591b8c643287d3fca4eec7b16aa1564209",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.614"
+}

@@ -1,0 +1,212 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken tablet of uncertain content: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 451."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after these letters."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "9deb3f4a-97ef-51f9-bb14-e648c8051bf9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "c9a0058b-2056-5992-9be6-863667ffe12b",
+      "target": {
+        "end": {
+          "line": "KTU 4.472 1",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "x[ … ]",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.472 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ]  2+[x … ]\n[ … ]  "
+      },
+      "words": [
+        {
+          "signSpan": "x[ … ] ",
+          "surface": "x",
+          "tokenId": 375191
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "2",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ writes “2 + x”: the number was higher, its end is lost."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "e9fd0482-85d8-5343-989d-f402e65d13d3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "9d9f7739-1907-540c-bcb9-643e9a6932b1",
+      "target": {
+        "end": {
+          "line": "KTU 4.472 2",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "2+[x … ]",
+        "prefix": "[ … ] x[ … ]\n[ … ]  ",
+        "start": {
+          "line": "KTU 4.472 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\n[ … ]  2+[x … ]"
+      },
+      "words": [
+        {
+          "signSpan": "2[x … ] ",
+          "surface": "2",
+          "tokenId": 375194
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "2",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ writes “2 + x”: the number was higher, its end is lost."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "a97df77b-0855-5652-98de-cd19d4575b5b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "f66d8a5d-cf86-5521-bf42-aa248aa4c95c",
+      "target": {
+        "end": {
+          "line": "KTU 4.472 3",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "2+[x … ]",
+        "prefix": "\n[ … ]  2+[x … ]\n[ … ]  ",
+        "start": {
+          "line": "KTU 4.472 3",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "2[x … ] ",
+          "surface": "2",
+          "tokenId": 375197
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "9658c8d982da0b474db86c02f47e587213ab42fd708ad1d9d3905ef887b8449a",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.472"
+}

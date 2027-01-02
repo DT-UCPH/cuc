@@ -1,0 +1,239 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An inscription on a label: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 632."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "son",
+          "id": "7d669b18-0c29-5539-9a8c-b0eeaf19aabe",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "dca82b4b-1154-50ce-b8aa-d602ecbf6155",
+      "target": {
+        "end": {
+          "line": "KTU 6.61 1",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "bn ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 6.61 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "mtn\ndd ḥṭ[m]"
+      },
+      "words": [
+        {
+          "signSpan": "bn ",
+          "surface": "bn",
+          "tokenId": 386853
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mtn(III)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 592."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "Mtn",
+          "id": "3fce44b9-e9c1-5a44-9175-df0706536732",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02320"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "3a1f575d-833e-5600-b0e8-6e1a09febc79",
+      "target": {
+        "end": {
+          "line": "KTU 6.61 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "mtn",
+        "prefix": "bn ",
+        "start": {
+          "line": "KTU 6.61 1",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "suffix": "\ndd ḥṭ[m]"
+      },
+      "words": [
+        {
+          "signSpan": "mtn",
+          "surface": "mtn",
+          "tokenId": 386854
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "dd(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“One d.-measure of wheat”: DULAT, p. 262–263."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "cauldron, dry measure",
+          "id": "6c495905-4602-5e40-9e36-6ab74ed085c8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01215"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "b7fb7a42-140b-5657-b4c8-e5c3a6bef6be",
+      "target": {
+        "end": {
+          "line": "KTU 6.61 2",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "dd ",
+        "prefix": "bn mtn\n",
+        "start": {
+          "line": "KTU 6.61 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ḥṭ[m]"
+      },
+      "words": [
+        {
+          "signSpan": "dd ",
+          "surface": "dd",
+          "tokenId": 386855
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḥṭ(t/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last letter."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "wheat",
+          "id": "5a778691-8bb0-5714-93aa-1f23ee5ba88a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04460"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. pl. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "2c7dd1e8-e72c-5022-b228-2b062fc069d2",
+      "target": {
+        "end": {
+          "line": "KTU 6.61 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ḥṭ[m]",
+        "prefix": "bn mtn\ndd ",
+        "start": {
+          "line": "KTU 6.61 2",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ḥṭ[m]",
+          "surface": "ḥṭm",
+          "tokenId": 386856
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "70b10b80083b1defe40bb8487817307678799b792ac6d32a7a16213fb7c28223",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 6.61"
+}

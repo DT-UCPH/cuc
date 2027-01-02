@@ -1,0 +1,391 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯġr(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken tablet of uncertain content, with personal names: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 517."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after the word. DULAT, p. 888–889."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "gatekeeper",
+          "id": "3d5db5c0-2e94-5efa-bd2e-fe16068abab0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04947"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. state? case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "a345a68f-71b7-567b-be2a-65458076bdbc",
+      "target": {
+        "end": {
+          "line": "KTU 4.669 1",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "ṯġr . ",
+        "prefix": "[ … ]  . ",
+        "start": {
+          "line": "KTU 4.669 1",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "[ … ]\n[ … ]  bn . ṯġr [ "
+      },
+      "words": [
+        {
+          "signSpan": "ṯġr . ",
+          "surface": "ṯġr",
+          "tokenId": 379705
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [],
+          "gloss": "son",
+          "id": "6d20681e-6a5c-5521-9d6c-980e6279dcaa",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "5cf60aa6-ffad-5928-87a8-140684cdf681",
+      "target": {
+        "end": {
+          "line": "KTU 4.669 2",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "bn . ",
+        "prefix": "]  . ṯġr . [ … ]\n[ … ]  ",
+        "start": {
+          "line": "KTU 4.669 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "ṯġr [ … ]\n[ … ]  . kb[[d"
+      },
+      "words": [
+        {
+          "signSpan": "bn . ",
+          "surface": "bn",
+          "tokenId": 379709
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯġr(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the word. DULAT, p. 888–889."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "gatekeeper",
+          "id": "0512419f-8ee2-5604-81e5-0f82f33f8845",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04947"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. state? gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "ṯġr(III)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Tropper allows a personal name: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "839"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 839"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "Ṯġr",
+          "id": "4b9d9eca-0bd6-57b9-abb5-ff860e9e1ded",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04948"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "ff5920a1-0b43-5056-80a8-d9b7becba0e4",
+      "target": {
+        "end": {
+          "line": "KTU 4.669 2",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "ṯġr ",
+        "prefix": "ṯġr . [ … ]\n[ … ]  bn . ",
+        "start": {
+          "line": "KTU 4.669 2",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "[ … ]\n[ … ]  . kb[[dx]]l"
+      },
+      "words": [
+        {
+          "signSpan": "ṯġr ",
+          "surface": "ṯġr",
+          "tokenId": 379710
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after these letters. The scribe erased two letters in the middle. DULAT compares the name Kbl: DULAT, p. 423."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "53d89884-1017-56f6-8955-042332765c9a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "1c5d58ab-201c-58e0-96b3-b727b7bdb099",
+      "target": {
+        "end": {
+          "line": "KTU 4.669 3",
+          "occurrence": 1,
+          "offset": 24
+        },
+        "exact": "kb[[dx]]lx[ … ]",
+        "prefix": "bn . ṯġr [ … ]\n[ … ]  . ",
+        "start": {
+          "line": "KTU 4.669 3",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\n[ … ] d . ntn[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "kb[[dx]]lx[ … ] ",
+          "surface": "kbdxlx",
+          "tokenId": 379714
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken word."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "e0a334d3-4ad6-54c3-aca9-72ee25edc14c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "69b56c54-7d9b-5914-977f-d22734a1eb46",
+      "target": {
+        "end": {
+          "line": "KTU 4.669 4",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "d . ",
+        "prefix": ". kb[[dx]]lx[ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.669 4",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "ntn[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "d . ",
+          "surface": "d",
+          "tokenId": 379716
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The word is broken; it began with these letters."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "5f50e1f4-274d-5392-a964-ee17d79774ba",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "b9d3c648-bb8b-5a5b-bbca-f908077776ee",
+      "target": {
+        "end": {
+          "line": "KTU 4.669 4",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "ntn[ … ]",
+        "prefix": "[[dx]]lx[ … ]\n[ … ] d . ",
+        "start": {
+          "line": "KTU 4.669 4",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ntn[ … ] ",
+          "surface": "ntn",
+          "tokenId": 379717
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "2352e3d437690187077dafca21e5d91273a94034a9180c014779c04476d79870",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.669"
+}

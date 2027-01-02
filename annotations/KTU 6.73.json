@@ -1,0 +1,135 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Perhaps the impression of a seal: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 635."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ doubts that these impressions are cuneiform signs. It allows t or ʿ here."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "644560ff-5f28-5062-9fa9-23f7c0bb8d9b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "c05ee33c-d733-5427-86b5-386107221ed8",
+      "target": {
+        "end": {
+          "line": "KTU 6.73 1",
+          "occurrence": 1,
+          "offset": 1
+        },
+        "exact": "t",
+        "prefix": "",
+        "start": {
+          "line": "KTU 6.73 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\na"
+      },
+      "words": [
+        {
+          "signSpan": "t",
+          "surface": "t",
+          "tokenId": 386859
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ puts a question mark after the letter."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "7a235c09-7b3f-5a64-92b0-4ec4fe093263",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "44d85860-7a64-5b61-834d-19faa8e322e2",
+      "target": {
+        "end": {
+          "line": "KTU 6.73 2",
+          "occurrence": 1,
+          "offset": 1
+        },
+        "exact": "a",
+        "prefix": "t\n",
+        "start": {
+          "line": "KTU 6.73 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "a",
+          "surface": "a",
+          "tokenId": 386860
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "2c8d03b3c6c92f6f0800d2385e498c508750aedf9111fbf7c20e6af624c07f21",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 6.73"
+}

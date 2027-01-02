@@ -1,0 +1,866 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken record of amounts paid: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 517."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first letter."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "son",
+          "id": "ee41a3e1-c532-5c56-9a4d-47fe9e65cd78",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "77c5623b-1a9e-50e1-820f-5ddfc1cab658",
+      "target": {
+        "end": {
+          "line": "KTU 4.667 1",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "[b]n . ",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.667 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "šty[ … ]\n[ … ]  15 šlm ["
+      },
+      "words": [
+        {
+          "signSpan": "[b]n   ",
+          "surface": "bn",
+          "tokenId": 379669
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šty(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the last letter, so the end of the name may be lost. DULAT, p. 840."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "Šty",
+          "id": "6aeed883-a75c-5cf1-a13c-5d6997d18b76",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04014"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "67e51a9e-1ccf-5cdc-abba-f0b01a8778db",
+      "target": {
+        "end": {
+          "line": "KTU 4.667 1",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "exact": "šty[ … ]",
+        "prefix": "[ … ] [b]n . ",
+        "start": {
+          "line": "KTU 4.667 1",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "\n[ … ]  15 šlm [10]\n[ … "
+      },
+      "words": [
+        {
+          "signSpan": "šty[ … ] ",
+          "surface": "šty",
+          "tokenId": 379670
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "15",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "a72fb675-e21c-54a6-88f9-abbc5dd588c6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "a8875608-8dde-5683-b679-9e45479e4fa1",
+      "target": {
+        "end": {
+          "line": "KTU 4.667 2",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "15 ",
+        "prefix": " [b]n . šty[ … ]\n[ … ]  ",
+        "start": {
+          "line": "KTU 4.667 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "šlm [10]\n[ … ]  10 šlm 1"
+      },
+      "words": [
+        {
+          "signSpan": "15 ",
+          "surface": "15",
+          "tokenId": 379673
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šlm(VII)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“So-and-so, fifteen, has paid ten”: DULAT, p. 806–807. Tropper takes the word as a verbal adjective: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "476"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 476"
+                },
+                {
+                  "kind": "text",
+                  "text": "; so also Tropper and Vita 2023, p. 200."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "paid in full, discharged",
+          "id": "fd1df7f3-321f-5d89-a1fe-de2aaa290cd1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05776"
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "412087f7-4a30-5831-9482-590c39b4b733",
+      "target": {
+        "end": {
+          "line": "KTU 4.667 2",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "šlm ",
+        "prefix": "]n . šty[ … ]\n[ … ]  15 ",
+        "start": {
+          "line": "KTU 4.667 2",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "[10]\n[ … ]  10 šlm 10\n[ "
+      },
+      "words": [
+        {
+          "signSpan": "šlm ",
+          "surface": "šlm",
+          "tokenId": 379674
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "10",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The number is restored."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "b6834b8d-808e-5c06-aa5d-ba060a6c7b3d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "37a35f5c-27e9-5207-8478-96526f2e561f",
+      "target": {
+        "end": {
+          "line": "KTU 4.667 2",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "[10]",
+        "prefix": " šty[ … ]\n[ … ]  15 šlm ",
+        "start": {
+          "line": "KTU 4.667 2",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "\n[ … ]  10 šlm 10\n[ … ] "
+      },
+      "words": [
+        {
+          "signSpan": "[10]",
+          "surface": "10",
+          "tokenId": 379675
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "10",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "e42ca8b1-eb0b-5446-ac9b-f6f0252d786b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "ffefb78d-2606-5dfe-9a45-8deeef490577",
+      "target": {
+        "end": {
+          "line": "KTU 4.667 3",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "10 ",
+        "prefix": "… ]  15 šlm [10]\n[ … ]  ",
+        "start": {
+          "line": "KTU 4.667 3",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "šlm 10\n[ … ]  15 šlm 10\n"
+      },
+      "words": [
+        {
+          "signSpan": "10 ",
+          "surface": "10",
+          "tokenId": 379678
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šlm(VII)/",
+          "comments": [],
+          "gloss": "paid in full, discharged",
+          "id": "1fb92b49-d738-5499-bd57-a6b7dcfacf42",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05776"
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "c3d782c7-fde1-5008-85f0-21f6328ddd55",
+      "target": {
+        "end": {
+          "line": "KTU 4.667 3",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "šlm ",
+        "prefix": "  15 šlm [10]\n[ … ]  10 ",
+        "start": {
+          "line": "KTU 4.667 3",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "10\n[ … ]  15 šlm 10\n[ … "
+      },
+      "words": [
+        {
+          "signSpan": "šlm ",
+          "surface": "šlm",
+          "tokenId": 379679
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "10",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "0c88ffff-d12d-5703-8c6e-518912f4e6b7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "c84a301a-4627-59e3-96d7-107f0bb3ceaf",
+      "target": {
+        "end": {
+          "line": "KTU 4.667 3",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "10",
+        "prefix": " šlm [10]\n[ … ]  10 šlm ",
+        "start": {
+          "line": "KTU 4.667 3",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "\n[ … ]  15 šlm 10\n[ … … "
+      },
+      "words": [
+        {
+          "signSpan": "10",
+          "surface": "10",
+          "tokenId": 379680
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "15",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "8630744c-fb10-59b2-9b37-d8d8203a3db2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "d729d3ca-39d3-5f9d-b3db-4321015f3775",
+      "target": {
+        "end": {
+          "line": "KTU 4.667 4",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "15 ",
+        "prefix": "[ … ]  10 šlm 10\n[ … ]  ",
+        "start": {
+          "line": "KTU 4.667 4",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "šlm 10\n[ … … ]  šlm 10\n["
+      },
+      "words": [
+        {
+          "signSpan": "15 ",
+          "surface": "15",
+          "tokenId": 379683
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šlm(VII)/",
+          "comments": [],
+          "gloss": "paid in full, discharged",
+          "id": "66c44515-9521-5d7f-b080-ec82b5092bc5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05776"
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "2f0be961-a2dd-5ed5-a2fd-9509dba2f8cd",
+      "target": {
+        "end": {
+          "line": "KTU 4.667 4",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "šlm ",
+        "prefix": " ]  10 šlm 10\n[ … ]  15 ",
+        "start": {
+          "line": "KTU 4.667 4",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "10\n[ … … ]  šlm 10\n[ … …"
+      },
+      "words": [
+        {
+          "signSpan": "šlm ",
+          "surface": "šlm",
+          "tokenId": 379684
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "10",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "e76c18b5-7b6e-55e5-92b4-ed6744b7f350",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "62dbb990-fc59-556c-b615-970aa7585449",
+      "target": {
+        "end": {
+          "line": "KTU 4.667 4",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "10",
+        "prefix": "10 šlm 10\n[ … ]  15 šlm ",
+        "start": {
+          "line": "KTU 4.667 4",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "\n[ … … ]  šlm 10\n[ … … ]"
+      },
+      "words": [
+        {
+          "signSpan": "10",
+          "surface": "10",
+          "tokenId": 379685
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šlm(VII)/",
+          "comments": [],
+          "gloss": "paid in full, discharged",
+          "id": "0484a859-9299-57ba-91b3-1dc027425bba",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05776"
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "2a5c2dbf-f7a7-5f9a-88d6-873d497beb19",
+      "target": {
+        "end": {
+          "line": "KTU 4.667 5",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "šlm ",
+        "prefix": "… ]  15 šlm 10\n[ … … ]  ",
+        "start": {
+          "line": "KTU 4.667 5",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "10\n[ … … ] [š]lm 10"
+      },
+      "words": [
+        {
+          "signSpan": "šlm ",
+          "surface": "šlm",
+          "tokenId": 379688
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "10",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "79a73651-9c26-5aaf-b469-a1768a2ce693",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "250b9224-5392-5673-90b1-2faa034d6454",
+      "target": {
+        "end": {
+          "line": "KTU 4.667 5",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "10",
+        "prefix": " 15 šlm 10\n[ … … ]  šlm ",
+        "start": {
+          "line": "KTU 4.667 5",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "\n[ … … ] [š]lm 10"
+      },
+      "words": [
+        {
+          "signSpan": "10",
+          "surface": "10",
+          "tokenId": 379689
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šlm(VII)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first letter."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "paid in full, discharged",
+          "id": "444f2087-79a1-59ad-85b6-1cebe3f17d7f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-05776"
+            }
+          ],
+          "parallels": [],
+          "pos": "adj. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "02eb3b00-b3a8-5080-b74c-65587b90b40d",
+      "target": {
+        "end": {
+          "line": "KTU 4.667 6",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "[š]lm ",
+        "prefix": "[ … … ]  šlm 10\n[ … … ] ",
+        "start": {
+          "line": "KTU 4.667 6",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "10"
+      },
+      "words": [
+        {
+          "signSpan": "[š]lm  ",
+          "surface": "šlm",
+          "tokenId": 379691
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "10",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "573ef317-16eb-58e8-9013-806f70b1f079",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "88cd1cb9-43bd-5c8a-93cd-5619e4776f22",
+      "target": {
+        "end": {
+          "line": "KTU 4.667 6",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "10",
+        "prefix": "]  šlm 10\n[ … … ] [š]lm ",
+        "start": {
+          "line": "KTU 4.667 6",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "10",
+          "surface": "10",
+          "tokenId": 379692
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "79f02c6bd58d974c2a467c7360858332942035f6363bbece5821cbd8e272059a",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.667"
+}

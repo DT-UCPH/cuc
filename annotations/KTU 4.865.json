@@ -1,0 +1,282 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "gdl(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A small fragment of a list of barley or flour: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 598."
+                }
+              ],
+              "created": "2027-01-02T06:15:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ reads only the last two letters, after a break; DULAT reads gdl: DULAT, p. 291."
+                }
+              ],
+              "created": "2027-01-02T06:15:00+00:00"
+            }
+          ],
+          "gloss": "a type of grain or flour",
+          "id": "7801b013-ce08-553c-bf7b-b4334b5d8f5d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01326"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:15:00+00:00"
+      },
+      "id": "99dcd78d-ad4e-5228-bfb5-445f5f245e74",
+      "target": {
+        "end": {
+          "line": "KTU 4.865 1",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "gdl",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.865 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ]  . aḥd\n[ … ] [p]r"
+      },
+      "words": [
+        {
+          "signSpan": "gdl",
+          "surface": "gdl",
+          "tokenId": 386552
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "aḥd/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before the word."
+                }
+              ],
+              "created": "2027-01-02T06:15:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 31–32."
+                }
+              ],
+              "created": "2027-01-02T06:15:00+00:00"
+            }
+          ],
+          "gloss": "one",
+          "id": "fb54832f-ff7b-549e-a87b-3278e07a2b5e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00975"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:15:00+00:00"
+      },
+      "id": "aa9ecbf8-8b54-53d4-a5f8-3ebfb3ebb6bb",
+      "target": {
+        "end": {
+          "line": "KTU 4.865 2",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "aḥd",
+        "prefix": "[ … ] gdl\n[ … ]  . ",
+        "start": {
+          "line": "KTU 4.865 2",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\n[ … ] [p]rś . šʿrm"
+      },
+      "words": [
+        {
+          "signSpan": "aḥd",
+          "surface": "aḥd",
+          "tokenId": 386555
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "prś/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first letter."
+                }
+              ],
+              "created": "2027-01-02T06:15:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 671–672; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "47"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 47"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2027-01-02T06:15:00+00:00"
+            }
+          ],
+          "gloss": "dry measure (half-kor)",
+          "id": "8772fb1d-0e32-5b15-8479-ee4ca904dd04",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02772"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:15:00+00:00"
+      },
+      "id": "8e4c9aa5-c084-5e4b-850a-383146d9ff70",
+      "target": {
+        "end": {
+          "line": "KTU 4.865 3",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "[p]rś . ",
+        "prefix": " gdl\n[ … ]  . aḥd\n[ … ] ",
+        "start": {
+          "line": "KTU 4.865 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "šʿrm"
+      },
+      "words": [
+        {
+          "signSpan": "[p]rś   ",
+          "surface": "prś",
+          "tokenId": 386557
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šˤr(m/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 787–788."
+                }
+              ],
+              "created": "2027-01-02T06:15:00+00:00"
+            }
+          ],
+          "gloss": "barley",
+          "id": "c24c3f18-1d3c-58aa-a4a1-9c5313cc4afe",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04028"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. tant. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:15:00+00:00"
+      },
+      "id": "33a62486-797f-5d18-954f-a7b2a9072658",
+      "target": {
+        "end": {
+          "line": "KTU 4.865 3",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "šʿrm",
+        "prefix": " ]  . aḥd\n[ … ] [p]rś . ",
+        "start": {
+          "line": "KTU 4.865 3",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "šʿrm",
+          "surface": "šˤrm",
+          "tokenId": 386558
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "99ae793917002e1c807c59fefb9c4aae396a55b12c1ae1c3f2c6a0e5cf3384f0",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.865"
+}

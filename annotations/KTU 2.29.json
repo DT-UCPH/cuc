@@ -1,0 +1,192 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "arbˤ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A small fragment, perhaps of a letter: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 182–183."
+                }
+              ],
+              "created": "2027-01-02T06:41:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after the word."
+                }
+              ],
+              "created": "2027-01-02T06:41:00+00:00"
+            }
+          ],
+          "gloss": "four",
+          "id": "28b169c7-364d-542e-bfd4-ad11d453a5e2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00851"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. state? case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:41:00+00:00"
+      },
+      "id": "c41fd406-dfdd-5369-a36a-657ecac74520",
+      "target": {
+        "end": {
+          "line": "KTU 2.29 1",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "arbʿ . ",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 2.29 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "[ … ]\n[ … ] p iln[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "arbʿ . ",
+          "surface": "arbˤ",
+          "tokenId": 351594
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before this letter: the end of a broken word."
+                }
+              ],
+              "created": "2027-01-02T06:41:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "94ce4153-f6c6-505d-8cf4-8403b948d4e1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:41:00+00:00"
+      },
+      "id": "34a6a8be-26aa-5769-b60e-3843cce6cf4e",
+      "target": {
+        "end": {
+          "line": "KTU 2.29 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "p ",
+        "prefix": " … ] arbʿ . [ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 2.29 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "iln[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "p ",
+          "surface": "p",
+          "tokenId": 351597
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The word is broken; it began with these letters."
+                }
+              ],
+              "created": "2027-01-02T06:41:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "60090393-3116-56da-8673-0335f3b9eb95",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:41:00+00:00"
+      },
+      "id": "78727a09-29b5-57d4-a5c5-1f28d0a52876",
+      "target": {
+        "end": {
+          "line": "KTU 2.29 2",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "iln[ … ]",
+        "prefix": " ] arbʿ . [ … ]\n[ … ] p ",
+        "start": {
+          "line": "KTU 2.29 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "iln[ … ] ",
+          "surface": "iln",
+          "tokenId": 351598
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "b347f434eff37ac7e46fccd85530a9046e0e7616587d97c0e45dd7a85babefe8",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 2.29"
+}

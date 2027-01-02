@@ -1,0 +1,125 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken tablet of uncertain content; one name is left: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 432."
+                }
+              ],
+              "created": "2027-01-02T00:33:00+00:00"
+            }
+          ],
+          "gloss": "son",
+          "id": "3cb4a3e6-ed2b-5eaf-b84a-6676c31a7c66",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:33:00+00:00"
+      },
+      "id": "cc8c4109-8b07-57b2-812d-f3e9313022df",
+      "target": {
+        "end": {
+          "line": "KTU 4.418 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "bn . ",
+        "prefix": "[ … ]  . ",
+        "start": {
+          "line": "KTU 4.418 1",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "anġn"
+      },
+      "words": [
+        {
+          "signSpan": "bn . ",
+          "surface": "bn",
+          "tokenId": 374006
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "anġn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 76."
+                }
+              ],
+              "created": "2027-01-02T00:33:00+00:00"
+            }
+          ],
+          "gloss": "Anġn",
+          "id": "d869df6b-7203-5f6a-9429-c51bd0659e90",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00820"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:33:00+00:00"
+      },
+      "id": "00fda9fc-aabd-5fd3-84c2-a4263fc0f538",
+      "target": {
+        "end": {
+          "line": "KTU 4.418 1",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "anġn",
+        "prefix": "[ … ]  . bn . ",
+        "start": {
+          "line": "KTU 4.418 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "anġn",
+          "surface": "anġn",
+          "tokenId": 374007
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "52252414050473a01d88fe30ed06f2242213cd5421de66c87d2fa8e5feac4ebd",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.418"
+}

@@ -1,0 +1,298 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤšrm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A record of silver that a person owes: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 310."
+                }
+              ],
+              "created": "2027-01-01T12:09:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Twenty (shekels of) silver owed by Śknt of Syn”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "47"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 47"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2027-01-01T12:09:00+00:00"
+            }
+          ],
+          "gloss": "twenty",
+          "id": "20860c5e-e39b-551a-8fa6-1fd6d7f6f400",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04269"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:09:00+00:00"
+      },
+      "id": "8930e587-fba5-5666-8286-130024dd3285",
+      "target": {
+        "end": {
+          "line": "KTU 4.135 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ʿšrm . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.135 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ksp\nʿl . śknt . syny"
+      },
+      "words": [
+        {
+          "signSpan": "ʿšrm . ",
+          "surface": "ˤšrm",
+          "tokenId": 363569
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ksp/",
+          "comments": [],
+          "gloss": "silver",
+          "id": "ea70406e-d001-5f8a-b040-8bc9fd009580",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01912"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:09:00+00:00"
+      },
+      "id": "a44e4870-d086-56c8-a722-a97d1805d723",
+      "target": {
+        "end": {
+          "line": "KTU 4.135 1",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "ksp",
+        "prefix": "ʿšrm . ",
+        "start": {
+          "line": "KTU 4.135 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\nʿl . śknt . syny"
+      },
+      "words": [
+        {
+          "signSpan": "ksp",
+          "surface": "ksp",
+          "tokenId": 363570
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤl(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 151–153."
+                }
+              ],
+              "created": "2027-01-01T12:09:00+00:00"
+            }
+          ],
+          "gloss": "owed by",
+          "id": "149409b5-c84a-5c95-b601-9ae2765fdc9b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04129",
+              "sense": "ULR-04129-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:09:00+00:00"
+      },
+      "id": "0f5534ed-687a-55a6-9091-73a0234ceda6",
+      "target": {
+        "end": {
+          "line": "KTU 4.135 2",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "ʿl . ",
+        "prefix": "ʿšrm . ksp\n",
+        "start": {
+          "line": "KTU 4.135 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "śknt . syny"
+      },
+      "words": [
+        {
+          "signSpan": "ʿl . ",
+          "surface": "ˤl",
+          "tokenId": 363571
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "śknt/",
+          "comments": [],
+          "gloss": "Śknt",
+          "id": "a5d6d68c-a2c0-5a8e-b116-f395f5650ab0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03845"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:09:00+00:00"
+      },
+      "id": "c6ff8665-89fe-594a-8dbf-9d25f8258c33",
+      "target": {
+        "end": {
+          "line": "KTU 4.135 2",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "śknt . ",
+        "prefix": "ʿšrm . ksp\nʿl . ",
+        "start": {
+          "line": "KTU 4.135 2",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "syny"
+      },
+      "words": [
+        {
+          "signSpan": "śknt . ",
+          "surface": "śknt",
+          "tokenId": 363572
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "syny/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 763."
+                }
+              ],
+              "created": "2027-01-01T12:09:00+00:00"
+            }
+          ],
+          "gloss": "man of Syn",
+          "id": "3533a726-33ad-57e6-86f9-0c1df94bf552",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03172"
+            }
+          ],
+          "parallels": [],
+          "pos": "GN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:09:00+00:00"
+      },
+      "id": "e422f1df-7907-58d6-9a21-c0db23ca59c6",
+      "target": {
+        "end": {
+          "line": "KTU 4.135 2",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "syny",
+        "prefix": "ʿšrm . ksp\nʿl . śknt . ",
+        "start": {
+          "line": "KTU 4.135 2",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "syny",
+          "surface": "syny",
+          "tokenId": 363573
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "14d55ab9ae2797edff4328592f134cb5a2fe89cbd33facf503db1c80f52b854e",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.135"
+}

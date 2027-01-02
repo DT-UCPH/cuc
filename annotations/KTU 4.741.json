@@ -1,0 +1,135 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken list of personal names: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 541."
+                }
+              ],
+              "created": "2027-01-02T01:56:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name is broken: only two letters of it can be read."
+                }
+              ],
+              "created": "2027-01-02T01:56:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "395dcc4a-8cf3-5fd1-803b-266fbd78ea7b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:56:00+00:00"
+      },
+      "id": "60393fba-4e7f-574a-95ef-9139ee6c2238",
+      "target": {
+        "end": {
+          "line": "KTU 4.741 1",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "[xx]x[xx]kr[ … ]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.741 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[š]pšyn"
+      },
+      "words": [
+        {
+          "signSpan": "[xx]x[xx]kr[ … ] ",
+          "surface": "xxxxxkr",
+          "tokenId": 381455
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "špšyn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first letter."
+                }
+              ],
+              "created": "2027-01-02T01:56:00+00:00"
+            }
+          ],
+          "gloss": "Šapšiyanu",
+          "id": "ecf07154-710b-56cf-afe6-77c6483242ff",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03977"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:56:00+00:00"
+      },
+      "id": "70cd1a26-1cc3-5dfb-9aaf-59bf1fdcf89a",
+      "target": {
+        "end": {
+          "line": "KTU 4.741 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "[š]pšyn",
+        "prefix": "[xx]x[xx]kr[ … ]\n",
+        "start": {
+          "line": "KTU 4.741 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[š]pšyn",
+          "surface": "špšyn",
+          "tokenId": 381456
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "daf9d5a78dde9c24b40c3a62f6b8fcda10d7ae3c9b0140b106d0647a007b4216",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.741"
+}

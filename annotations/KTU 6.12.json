@@ -1,0 +1,293 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤšr(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An inscription on a label: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 618."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Ten flasks, fifteen logs”: DULAT, p. 466."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "ten",
+          "id": "8d4d9d20-3a96-5d63-b2c3-29a3fb317f81",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04265"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "c9711a1b-d3d6-5005-a2e0-79f3215afefc",
+      "target": {
+        "end": {
+          "line": "KTU 6.12 1",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "ʿšr",
+        "prefix": "",
+        "start": {
+          "line": "KTU 6.12 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nkṯt\nḫmš ʿšr\nlg"
+      },
+      "words": [
+        {
+          "signSpan": "ʿšr",
+          "surface": "ˤšr",
+          "tokenId": 386791
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "kṯ(I)/t=",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "287"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 287"
+                },
+                {
+                  "kind": "text",
+                  "text": ", DULAT, p. 466."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "flask, a small measure",
+          "id": "197dcbb1-a54f-5920-929d-ac290aa66364",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01963"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. pl. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "a905226b-888d-5e1e-be89-07d33316e6c2",
+      "target": {
+        "end": {
+          "line": "KTU 6.12 2",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "kṯt",
+        "prefix": "ʿšr\n",
+        "start": {
+          "line": "KTU 6.12 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nḫmš ʿšr\nlg"
+      },
+      "words": [
+        {
+          "signSpan": "kṯt",
+          "surface": "kṯt",
+          "tokenId": 386792
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḫmš(I)/",
+          "comments": [],
+          "gloss": "five",
+          "id": "f7e145a6-9c62-54f3-9ed5-c47659f15c78",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04538"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "f7aa27af-e3cd-56c8-aeb8-98bf77313c43",
+      "target": {
+        "end": {
+          "line": "KTU 6.12 3",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "ḫmš ",
+        "prefix": "ʿšr\nkṯt\n",
+        "start": {
+          "line": "KTU 6.12 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ʿšr\nlg"
+      },
+      "words": [
+        {
+          "signSpan": "ḫmš ",
+          "surface": "ḫmš",
+          "tokenId": 386793
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤšr(I)/",
+          "comments": [],
+          "gloss": "-teen",
+          "id": "cf78b805-6092-505f-b5b4-7c18ba373d0e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04265"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "f8e9c839-6a10-566a-b94d-2258f44e245d",
+      "target": {
+        "end": {
+          "line": "KTU 6.12 3",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ʿšr",
+        "prefix": "ʿšr\nkṯt\nḫmš ",
+        "start": {
+          "line": "KTU 6.12 3",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "\nlg"
+      },
+      "words": [
+        {
+          "signSpan": "ʿšr",
+          "surface": "ˤšr",
+          "tokenId": 386794
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "lg(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 489–490."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "log, a small liquid measure",
+          "id": "7b9dd951-0f4c-5818-a490-9398ac84cebf",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02007"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "7f47995c-3ca1-52f9-bf03-d84f6fca8f21",
+      "target": {
+        "end": {
+          "line": "KTU 6.12 4",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "lg",
+        "prefix": "ʿšr\nkṯt\nḫmš ʿšr\n",
+        "start": {
+          "line": "KTU 6.12 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "lg",
+          "surface": "lg",
+          "tokenId": 386795
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "64e34ee7ccc5bf8fd9d01b3f1a3e371bf9f9c89457ea15926121e8dc8610fb62",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 6.12"
+}

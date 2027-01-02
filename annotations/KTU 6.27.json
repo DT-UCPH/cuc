@@ -1,0 +1,378 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "mṣm(t/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An inscription on a label: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 622."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Treaty about the boundary stones (?) of Arr of the towns”: DULAT, p. 579. KTU³ thinks that this label and KTU 6.29 belonged to versions of the same treaty."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "treaty, agreement",
+          "id": "c7e48ba5-ece4-5e9b-a241-05600facaceb",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02446"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "8f10b618-bef9-50b8-aaa9-7e8afed831bb",
+      "target": {
+        "end": {
+          "line": "KTU 6.27 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "mṣmt . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 6.27 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ʿbs\narr . d . qr<ht>\nht"
+      },
+      "words": [
+        {
+          "signSpan": "mṣmt . ",
+          "surface": "mṣmt",
+          "tokenId": 386836
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤbs/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Another spelling of ʿps: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "139"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 139"
+                },
+                {
+                  "kind": "text",
+                  "text": ", who allows both numbers, DULAT, p. 172."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "boundary stone, boundary",
+          "id": "1c1bccbe-da0d-53db-bcef-1dc6e3d24245",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04195"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg./pl. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "a723e97d-1812-518a-89ff-9393dfa492c2",
+      "target": {
+        "end": {
+          "line": "KTU 6.27 1",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "ʿbs",
+        "prefix": "mṣmt . ",
+        "start": {
+          "line": "KTU 6.27 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\narr . d . qr<ht>\nht"
+      },
+      "words": [
+        {
+          "signSpan": "ʿbs",
+          "surface": "ˤbs",
+          "tokenId": 386837
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "arr/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 102."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "Arr",
+          "id": "5562a667-6a89-5c96-a852-53f4631c425e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00880"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "342e9091-4635-5cee-be76-0e5cf4cb77a7",
+      "target": {
+        "end": {
+          "line": "KTU 6.27 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "arr . ",
+        "prefix": "mṣmt . ʿbs\n",
+        "start": {
+          "line": "KTU 6.27 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "d . qr<ht>\nht"
+      },
+      "words": [
+        {
+          "signSpan": "arr . ",
+          "surface": "arr",
+          "tokenId": 386838
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comments": [],
+          "gloss": "of",
+          "id": "25dcc278-2434-517d-9dd5-f125d6c67532",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. gender? sg. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "87b5f2c4-d645-5418-97ab-6cddfd501889",
+      "target": {
+        "end": {
+          "line": "KTU 6.27 2",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "d . ",
+        "prefix": "mṣmt . ʿbs\narr . ",
+        "start": {
+          "line": "KTU 6.27 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "qr<ht>\nht"
+      },
+      "words": [
+        {
+          "signSpan": "d . ",
+          "surface": "d",
+          "tokenId": 386839
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "qr&h(t(I)/t=",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The word is divided between two lines: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "295"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 295"
+                },
+                {
+                  "kind": "text",
+                  "text": "–296, DULAT, p. 702."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "town, city",
+          "id": "43e7c486-b424-5815-bc0a-08135231b2b5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02913"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. pl. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "97dd0704-1c95-5f26-80bf-20125553daa6",
+      "target": {
+        "end": {
+          "line": "KTU 6.27 2",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "qr<ht>",
+        "prefix": "mṣmt . ʿbs\narr . d . ",
+        "start": {
+          "line": "KTU 6.27 2",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "\nht"
+      },
+      "words": [
+        {
+          "signSpan": "qr<ht>",
+          "surface": "qrht",
+          "tokenId": 386840
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of the word qrht, which begins in the line before."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "9e00e905-c395-5b95-aa40-ec1b9fb895b3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "dea2cfcd-1a3d-5062-aa98-af5098f6bc32",
+      "target": {
+        "end": {
+          "line": "KTU 6.27 3",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "ht",
+        "prefix": " . ʿbs\narr . d . qr<ht>\n",
+        "start": {
+          "line": "KTU 6.27 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ht",
+          "surface": "ht",
+          "tokenId": 386841
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "15892aa31a62ffaa9f174174c4edca4427e776aa63ee0ac90552715fa430c910",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 6.27"
+}

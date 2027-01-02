@@ -1,0 +1,389 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "skn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken tablet of uncertain content: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 472."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first two letters. “The governor of the city”: DULAT, p. 702, 746–747."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "prefect, governor",
+          "id": "4c3ef29e-bac4-5511-be6a-dbe10e86e87f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03067"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "06199df7-922f-5c7c-967c-55e08ef98383",
+      "target": {
+        "end": {
+          "line": "KTU 4.555 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "[sk]n . ",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.555 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "qrt\n[ … ] xm . l[ … ]\n[ "
+      },
+      "words": [
+        {
+          "signSpan": "[sk]n   ",
+          "surface": "skn",
+          "tokenId": 376016
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "qr(t(I)/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 702."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "city",
+          "id": "61cbb34b-b4c9-570b-a1ba-d8db08dc2048",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02913"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "qrt(III)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ mentions the town of this name as the other possibility: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 472."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "Qrt",
+          "id": "e46f9669-1885-5b37-93cb-819837959088",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02915"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "7a7ad7c5-c3b4-5c78-8d58-38831fd7316d",
+      "target": {
+        "end": {
+          "line": "KTU 4.555 1",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "qrt",
+        "prefix": "[ … ] [sk]n . ",
+        "start": {
+          "line": "KTU 4.555 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "\n[ … ] xm . l[ … ]\n[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "qrt",
+          "surface": "qrt",
+          "tokenId": 376017
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken word."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "b52f2584-4a56-56cd-953c-79a6de64b4d0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "82683a1f-f470-54fa-9c82-114f72ac986c",
+      "target": {
+        "end": {
+          "line": "KTU 4.555 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "xm . ",
+        "prefix": "[ … ] [sk]n . qrt\n[ … ] ",
+        "start": {
+          "line": "KTU 4.555 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "l[ … ]\n[ … ] t\n[ … ] t"
+      },
+      "words": [
+        {
+          "signSpan": "xm . ",
+          "surface": "xm",
+          "tokenId": 376019
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The word is broken; it began with these letters."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "7ba5f44b-870b-526d-bf6a-914954bbe006",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "5d38586b-2814-5627-804c-f1952fe99deb",
+      "target": {
+        "end": {
+          "line": "KTU 4.555 2",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "l[ … ]",
+        "prefix": " [sk]n . qrt\n[ … ] xm . ",
+        "start": {
+          "line": "KTU 4.555 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "\n[ … ] t\n[ … ] t"
+      },
+      "words": [
+        {
+          "signSpan": "l[ … ] ",
+          "surface": "l",
+          "tokenId": 376020
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken word."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "dcc18ec1-a457-5fcd-86b4-922ca8e99a48",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "fbbb43b1-c43e-5dad-b20c-7f4b1cb2396c",
+      "target": {
+        "end": {
+          "line": "KTU 4.555 3",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "t",
+        "prefix": "[ … ] xm . l[ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.555 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ] t"
+      },
+      "words": [
+        {
+          "signSpan": "t",
+          "surface": "t",
+          "tokenId": 376022
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken word."
+                }
+              ],
+              "created": "2027-01-02T00:50:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "228f45fe-30dd-5149-b394-d2acdc53b7f2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:50:00+00:00"
+      },
+      "id": "168e18d4-8f51-5f3d-901c-b8a1cb1595b8",
+      "target": {
+        "end": {
+          "line": "KTU 4.555 4",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "t",
+        "prefix": " . l[ … ]\n[ … ] t\n[ … ] ",
+        "start": {
+          "line": "KTU 4.555 4",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "t",
+          "surface": "t",
+          "tokenId": 376024
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "e5f093841c799e2a17fdd106e8fff12fa8ff9955da5d975847fef61619107e41",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.555"
+}

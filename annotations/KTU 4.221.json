@@ -1,0 +1,593 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "šbˤ(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A record of wine delivered month by month. The fragment belongs to the same tablet as KTU 4.219: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 346."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first letter."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "seven",
+          "id": "402c7201-4408-5352-acaa-a33df0af042a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03867"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "fe5b8cb6-4f3e-56f2-830f-cdf9efdd33c8",
+      "target": {
+        "end": {
+          "line": "KTU 4.221 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "[š]bʿ . ",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.221 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "x[ … ]\n[ … ]  . yrḫ . [ "
+      },
+      "words": [
+        {
+          "signSpan": "[š]bʿ   ",
+          "surface": "šbˤ",
+          "tokenId": 366552
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "42245dd4-7781-568d-a566-a7caf0fba500",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "a02b76db-5e72-5b9f-a746-4056f7c9547e",
+      "target": {
+        "end": {
+          "line": "KTU 4.221 1",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "x[ … ]",
+        "prefix": "[ … ] [š]bʿ . ",
+        "start": {
+          "line": "KTU 4.221 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "suffix": "\n[ … ]  . yrḫ . [ … ]\n[ "
+      },
+      "words": [
+        {
+          "signSpan": "x[ … ] ",
+          "surface": "x",
+          "tokenId": 366553
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yrḫ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The beginning of the line is lost; compare “in the month of …” in KTU 4.219."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name of the month is lost."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "month",
+          "id": "0462f3fc-0b06-576c-ad39-b4635c87d002",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03662",
+              "sense": "ULR-03662-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "f6f0517a-d62f-5472-b4cb-603cc74fa970",
+      "target": {
+        "end": {
+          "line": "KTU 4.221 2",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "yrḫ . ",
+        "prefix": "[š]bʿ . x[ … ]\n[ … ]  . ",
+        "start": {
+          "line": "KTU 4.221 2",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "[ … ]\n[ … ]  . yrḫ . [ …"
+      },
+      "words": [
+        {
+          "signSpan": "yrḫ . ",
+          "surface": "yrḫ",
+          "tokenId": 366556
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yrḫ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name of the month is lost."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "month",
+          "id": "19923bcf-b2f1-5dc5-a0f8-e830ca1160e4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03662",
+              "sense": "ULR-03662-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "50be7035-cdc5-5fe1-be05-b78562e30a66",
+      "target": {
+        "end": {
+          "line": "KTU 4.221 3",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "yrḫ . ",
+        "prefix": " . yrḫ . [ … ]\n[ … ]  . ",
+        "start": {
+          "line": "KTU 4.221 3",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "[ … ]\n[ … ]  . yrḫ . [ …"
+      },
+      "words": [
+        {
+          "signSpan": "yrḫ . ",
+          "surface": "yrḫ",
+          "tokenId": 366560
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yrḫ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name of the month is lost."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "month",
+          "id": "1d13f4a4-ac71-5499-9b72-54dc2dbdfd82",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03662",
+              "sense": "ULR-03662-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "31b98368-b131-5b0d-b1df-2b34af3507a3",
+      "target": {
+        "end": {
+          "line": "KTU 4.221 4",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "yrḫ . ",
+        "prefix": " . yrḫ . [ … ]\n[ … ]  . ",
+        "start": {
+          "line": "KTU 4.221 4",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "[ … ]\n[ … ] kd . yn . x["
+      },
+      "words": [
+        {
+          "signSpan": "yrḫ . ",
+          "surface": "yrḫ",
+          "tokenId": 366564
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "kd(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“A jar of wine”: DULAT, p. 424–425."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "jar, amphora",
+          "id": "bc08b6da-0e51-5313-969c-64db9d707f88",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01759"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "d238c682-8b13-5fcf-aa50-d1725f77db22",
+      "target": {
+        "end": {
+          "line": "KTU 4.221 5",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "kd . ",
+        "prefix": " ]  . yrḫ . [ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.221 5",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "yn . x[ … ]\n[ … ] x . yn"
+      },
+      "words": [
+        {
+          "signSpan": "kd . ",
+          "surface": "kd",
+          "tokenId": 366567
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yn/",
+          "comments": [],
+          "gloss": "wine",
+          "id": "dc05dc9e-bf90-5824-832a-9017ff84dd0e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03607"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "d6962955-3320-56f0-b2f1-1468d7b2a10f",
+      "target": {
+        "end": {
+          "line": "KTU 4.221 5",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "yn . ",
+        "prefix": " yrḫ . [ … ]\n[ … ] kd . ",
+        "start": {
+          "line": "KTU 4.221 5",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "x[ … ]\n[ … ] x . yn[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "yn . ",
+          "surface": "yn",
+          "tokenId": 366568
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "c73f92ae-f439-5ea5-bf6f-56cd0b98f463",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "0d7eca4c-035b-52f2-87d3-b7c28d99a7a3",
+      "target": {
+        "end": {
+          "line": "KTU 4.221 5",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "exact": "x[ … ]",
+        "prefix": ". [ … ]\n[ … ] kd . yn . ",
+        "start": {
+          "line": "KTU 4.221 5",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "suffix": "\n[ … ] x . yn[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "x[ … ] ",
+          "surface": "x",
+          "tokenId": 366569
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The letters cannot all be read."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "0d497aae-e70e-5c9a-9225-4c1dee5c43b1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "f020a681-3ab4-5a30-bca5-429610b1ebed",
+      "target": {
+        "end": {
+          "line": "KTU 4.221 6",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "x . ",
+        "prefix": " kd . yn . x[ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.221 6",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "yn[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "x . ",
+          "surface": "x",
+          "tokenId": 366571
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The context is broken: DULAT, p. 954–956."
+                }
+              ],
+              "created": "2027-01-01T12:49:00+00:00"
+            }
+          ],
+          "gloss": "wine",
+          "id": "aa6acffe-376f-5fb0-853a-edb60e1b5119",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03607"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T12:49:00+00:00"
+      },
+      "id": "3a98a4e0-c7d7-5e67-9d1c-1471d4cbbfb0",
+      "target": {
+        "end": {
+          "line": "KTU 4.221 6",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "yn[ … ]",
+        "prefix": ". yn . x[ … ]\n[ … ] x . ",
+        "start": {
+          "line": "KTU 4.221 6",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "yn[ … ] ",
+          "surface": "yn",
+          "tokenId": 366572
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "68f9875ff43369fb56172221a5be762935f0d85a0396cb6c41caac3a2bf8a006",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.221"
+}

@@ -1,0 +1,265 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken tablet of uncertain content: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 512."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after these letters."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "31e6e016-964b-5c54-8f91-bd913b047e4a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "d39a5493-3bc3-52bc-9dec-24baecd01549",
+      "target": {
+        "end": {
+          "line": "KTU 4.652 1",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "xxxx[ … ]",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.652 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ] anan[ … ]\n[ … ] d"
+      },
+      "words": [
+        {
+          "signSpan": "xxxx[ … ] ",
+          "surface": "xxxx",
+          "tokenId": 379227
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "anan/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after the word."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 75."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "Anan",
+          "id": "e7089ae3-25ee-5d0c-87e3-6d465596402b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00790"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "4d247f3f-08a9-5daa-a909-a71b808062ec",
+      "target": {
+        "end": {
+          "line": "KTU 4.652 2",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "anan[ … ]",
+        "prefix": "[ … ] xxxx[ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.652 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ] dmt q[dš … ]\n[ … "
+      },
+      "words": [
+        {
+          "signSpan": "anan[ … ] ",
+          "surface": "anan",
+          "tokenId": 379229
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "dmtqdš/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last two letters. “Tower of the Sanctuary”, one name in two words: DULAT, p. 272."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "Dmt-qdš",
+          "id": "006185b5-3960-5e3f-bd43-464c9fe8e595",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01257"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. case?",
+          "reading": "dmtqdš",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "65c7d779-8973-5c81-a99b-6c187ecb0c93",
+      "target": {
+        "end": {
+          "line": "KTU 4.652 3",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "dmt q[dš … ]",
+        "prefix": "]\n[ … ] anan[ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.652 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ] xmx[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "dmt ",
+          "surface": "dmt",
+          "tokenId": 379231
+        },
+        {
+          "signSpan": "q[dš … ] ",
+          "surface": "qdš",
+          "tokenId": 379232
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after these letters."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "087b8bc2-59ed-58b9-881e-fc698c2557b7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "7e62cfeb-dd12-505d-82c6-87013f2ea0d7",
+      "target": {
+        "end": {
+          "line": "KTU 4.652 4",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "xmx[ … ]",
+        "prefix": " … ] dmt q[dš … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.652 4",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "xmx[ … ] ",
+          "surface": "xmx",
+          "tokenId": 379234
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "e5574a24c9d840fb4b7b5385160226e6b78a17387de5adaf33e9e1ec64c818d4",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.652"
+}

@@ -1,0 +1,308 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "nsk/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An inscription on a label: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 620."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Silversmith” or “silversmiths”: DULAT, p. 635–636."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "metal caster, smith",
+          "id": "600b4ac9-3173-574e-a551-2fa4e247b99d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02585"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg./pl. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "5cb79f8f-dfdf-5977-8c13-0d23ac4162a8",
+      "target": {
+        "end": {
+          "line": "KTU 6.20 1",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "nsk ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 6.20 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ks[p]\nʿšrt\nw nṣp"
+      },
+      "words": [
+        {
+          "signSpan": "nsk ",
+          "surface": "nsk",
+          "tokenId": 386811
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ksp/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last letter."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "silver",
+          "id": "a2e55ba7-4aae-572d-a4a5-31f57a856c23",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01912"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "0adf061d-96cc-5876-93d6-7e858daee8dd",
+      "target": {
+        "end": {
+          "line": "KTU 6.20 1",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "ks[p]",
+        "prefix": "nsk ",
+        "start": {
+          "line": "KTU 6.20 1",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "\nʿšrt\nw nṣp"
+      },
+      "words": [
+        {
+          "signSpan": "ks[p]",
+          "surface": "ksp",
+          "tokenId": 386812
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤšr(I)/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Ten and a half (shekels)”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "373"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 373"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "ten",
+          "id": "9084b50d-1617-5cfe-a727-cf9a399086c8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04265"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "1c440d1c-4f9f-5611-9962-9079bb0cf443",
+      "target": {
+        "end": {
+          "line": "KTU 6.20 2",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "ʿšrt",
+        "prefix": "nsk ks[p]\n",
+        "start": {
+          "line": "KTU 6.20 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nw nṣp"
+      },
+      "words": [
+        {
+          "signSpan": "ʿšrt",
+          "surface": "ˤšrt",
+          "tokenId": 386813
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "9a15c35c-73d2-5da1-822f-07ee434ced31",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "003843ab-ccf7-5b1c-ab8a-0cf3de6b0f38",
+      "target": {
+        "end": {
+          "line": "KTU 6.20 3",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "w ",
+        "prefix": "nsk ks[p]\nʿšrt\n",
+        "start": {
+          "line": "KTU 6.20 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "nṣp"
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 386814
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nṣp/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 638."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "half shekel",
+          "id": "bc81e5a3-8b10-53f2-9afe-1ef40d4da459",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02650"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "5d8659b8-1d0b-53b2-bfd1-da65f494022c",
+      "target": {
+        "end": {
+          "line": "KTU 6.20 3",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "nṣp",
+        "prefix": "nsk ks[p]\nʿšrt\nw ",
+        "start": {
+          "line": "KTU 6.20 3",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "nṣp",
+          "surface": "nṣp",
+          "tokenId": 386815
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "8ea8e5cb58e8f601b91649260f18ce9cf5ee596246958140c09fb94fb3f794f8",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 6.20"
+}

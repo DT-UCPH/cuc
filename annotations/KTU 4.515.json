@@ -1,0 +1,135 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "spr(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken tablet of uncertain content: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 462."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last letter. DULAT, p. 756–757."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "list, record",
+          "id": "e69d90dd-898f-59a7-9888-fde7da61d015",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03141"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. state? nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "a9536e80-ae83-5709-a46c-4665a3bbadcd",
+      "target": {
+        "end": {
+          "line": "KTU 4.515 1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "sp[r … ]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.515 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nḥ/ṭ[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "sp[r … ] ",
+          "surface": "spr",
+          "tokenId": 375557
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The word is broken; it began with these letters. KTU³ leaves open whether the letter is ḥ or ṭ."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "66f40837-a2f7-5583-89d0-6d9f4a494ce0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "13f4ba20-944d-5126-a377-c52df3d459c9",
+      "target": {
+        "end": {
+          "line": "KTU 4.515 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ḥ/ṭ[ … ]",
+        "prefix": "sp[r … ]\n",
+        "start": {
+          "line": "KTU 4.515 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ḥ[ … ] ",
+          "surface": "ḥ",
+          "tokenId": 375558
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "f298acfd51e9267030ad16fc6aabacb7fdce7ece185f561bcbab7b0e7d43870c",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.515"
+}

@@ -1,0 +1,266 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "iryn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken list of persons, some with their heirs: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 461–462."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the last letter, so the end of the name may be lost. DULAT, p. 109."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "Iryn",
+          "id": "ec51933c-2b26-52ea-b462-b5f2e4510ecf",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01661"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "190c4b45-11ea-5f56-88b3-77e58085a6c4",
+      "target": {
+        "end": {
+          "line": "KTU 4.512 1",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "iryn ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.512 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ … ]\nwlšn[ … ]\nilt[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "iryn ",
+          "surface": "iryn",
+          "tokenId": 375543
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "wlšn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A name that has no article in DULAT. So KTU³. KTU³ marks a break after the last letter, so the end of the name may be lost."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "Wlšn",
+          "id": "642fb27c-bd61-5d29-95f1-8e719e136a85",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-46hevz"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "tlšn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT reads the first letter as t: DULAT, p. 858."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "Tlšn",
+          "id": "ab00f78f-9ffc-5de4-abc1-bcb12f0356b4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03263"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "reading": "tlšn",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "34aa08df-799b-5059-badb-7a47364333c0",
+      "target": {
+        "end": {
+          "line": "KTU 4.512 2",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "wlšn[ … ]",
+        "prefix": "iryn [ … ]\n",
+        "start": {
+          "line": "KTU 4.512 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nilt[ … ]\nnḥlh[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "wlšn[ … ] ",
+          "surface": "wlšn",
+          "tokenId": 375545
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ilt(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the last letter, so the end of the name may be lost. DULAT lists the line under Ilt and compares Iltḥm: DULAT, p. 64."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "Ilt",
+          "id": "bcae68d2-b32f-513b-a81f-f2df274394d1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01593"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "a07cb184-5b5e-53ea-8fc8-f1a279aff8b8",
+      "target": {
+        "end": {
+          "line": "KTU 4.512 3",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ilt[ … ]",
+        "prefix": "iryn [ … ]\nwlšn[ … ]\n",
+        "start": {
+          "line": "KTU 4.512 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nnḥlh[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "ilt[ … ] ",
+          "surface": "ilt",
+          "tokenId": 375546
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nḥl/+h",
+          "comments": [],
+          "gloss": "his feudatory, sharecropper",
+          "id": "3c432ef0-4543-5c7b-8c05-611528e7361e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02635",
+              "sense": "ULR-02635-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom. + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "296ee7b3-8627-51ea-a5fc-d67f14040692",
+      "target": {
+        "end": {
+          "line": "KTU 4.512 4",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "nḥlh[ … ]",
+        "prefix": " … ]\nwlšn[ … ]\nilt[ … ]\n",
+        "start": {
+          "line": "KTU 4.512 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "nḥlh[ … ] ",
+          "surface": "nḥlh",
+          "tokenId": 375547
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "f93fae04ac6714abe1abd07c1dc79c678e5d79b80b5b792af9e62ceaaa5f5642",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.512"
+}

@@ -1,0 +1,78 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤšr(I)/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An inscription on a weight: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 620–621."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The value of the weight."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "ten",
+          "id": "22f5a173-9dd1-526c-871f-b8ade39ca487",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04265"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. f. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "6a8d6158-a481-5e23-a4e6-379e64e383be",
+      "target": {
+        "end": {
+          "line": "KTU 6.22 1",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "ʿšrt",
+        "prefix": "",
+        "start": {
+          "line": "KTU 6.22 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ʿšrt",
+          "surface": "ˤšrt",
+          "tokenId": 386821
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "a217b5e7cca4baee89c90e1fd4355fb21888a6a487b7dcf6a8eba4de8adb1686",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 6.22"
+}

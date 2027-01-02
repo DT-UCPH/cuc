@@ -1,0 +1,1569 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A record of amounts of flour: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 387."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken word. The letter is n or a."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "676d12c9-e59a-509b-a84a-8f8d56bc20a0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "9df1f554-34f5-5ee0-9e48-16d21ab6be5d",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 1",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "n/a . ",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.328 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "prś . qm ḥ . d . nšlm\n[ "
+      },
+      "words": [
+        {
+          "signSpan": "n . ",
+          "surface": "n",
+          "tokenId": 369938
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "prś/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A measure for grain: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "41"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 41"
+                },
+                {
+                  "kind": "text",
+                  "text": ", 47; DULAT, p. 671–672."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "dry measure (half-kor)",
+          "id": "05b62d16-babf-5629-80a5-85fc09bda1b6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02772"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "b864d00c-3206-5c54-99bd-9f63f28b7d19",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 1",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "prś . ",
+        "prefix": "[ … ] n/a . ",
+        "start": {
+          "line": "KTU 4.328 1",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "qm ḥ . d . nšlm\n[ … ]  p"
+      },
+      "words": [
+        {
+          "signSpan": "prś . ",
+          "surface": "prś",
+          "tokenId": 369939
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "qmḥ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "One word in KTU³; the Text-Fabric edition divides it. DULAT, p. 692–693."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "flour, wheat flour",
+          "id": "fa65db6a-45b6-5c2e-895a-8a790d31b6f4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02883"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "reading": "qmḥ",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "0f30111b-a39c-52c1-a2f2-e10db0fb7c2f",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 1",
+          "occurrence": 1,
+          "offset": 25
+        },
+        "exact": "qm ḥ . ",
+        "prefix": "[ … ] n/a . prś . ",
+        "start": {
+          "line": "KTU 4.328 1",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "suffix": "d . nšlm\n[ … ]  prś . d "
+      },
+      "words": [
+        {
+          "signSpan": "qm ",
+          "surface": "qm",
+          "tokenId": 369940
+        },
+        {
+          "signSpan": "ḥ . ",
+          "surface": "ḥ",
+          "tokenId": 369941
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comments": [],
+          "gloss": "which, who",
+          "id": "740f5348-c087-53bd-923b-3291d6e59cbe",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. m. sg. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "b6294312-63df-5bd1-9156-37d058e7a832",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 1",
+          "occurrence": 1,
+          "offset": 29
+        },
+        "exact": "d . ",
+        "prefix": " … ] n/a . prś . qm ḥ . ",
+        "start": {
+          "line": "KTU 4.328 1",
+          "occurrence": 1,
+          "offset": 25
+        },
+        "suffix": "nšlm\n[ … ]  prś . d . nš"
+      },
+      "words": [
+        {
+          "signSpan": "d . ",
+          "surface": "d",
+          "tokenId": 369942
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nšlm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“(Flour) as guarantee”: DULAT, p. 252–257, 640, 671–672."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "pledge, guarantee",
+          "id": "40907c35-184c-5f2b-a1e0-970abd000336",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02610"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "]n]šlm[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“That remained complete”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "535"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 535"
+                },
+                {
+                  "kind": "text",
+                  "text": "; “that he received in full (?)”: Tropper and Vita 2023, p. 201–202."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "to be preserved, be received in full",
+          "id": "5f1b7da1-3350-593d-b611-c44f5d8011a4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00391"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb N suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "ebbafd63-e822-5d81-9e95-3dcb1c6c9b5d",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 1",
+          "occurrence": 1,
+          "offset": 33
+        },
+        "exact": "nšlm",
+        "prefix": " n/a . prś . qm ḥ . d . ",
+        "start": {
+          "line": "KTU 4.328 1",
+          "occurrence": 1,
+          "offset": 29
+        },
+        "suffix": "\n[ … ]  prś . d . nšlm\n["
+      },
+      "words": [
+        {
+          "signSpan": "nšlm",
+          "surface": "nšlm",
+          "tokenId": 369943
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "prś/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break at the beginning of the line."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "dry measure (half-kor)",
+          "id": "347ac8bd-3f2b-5e38-acd1-d58e02e203a6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02772"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "53048c33-3223-51cc-9c67-ddbb8ce268b3",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 2",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "prś . ",
+        "prefix": " qm ḥ . d . nšlm\n[ … ]  ",
+        "start": {
+          "line": "KTU 4.328 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "d . nšlm\n[ … ] [d . ] [n"
+      },
+      "words": [
+        {
+          "signSpan": "prś . ",
+          "surface": "prś",
+          "tokenId": 369946
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comments": [],
+          "gloss": "which, who",
+          "id": "110c75f1-f04e-5477-8219-097950026cfe",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. m. sg. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "d4c99f00-7e3f-501a-848c-be4e521417da",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 2",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "exact": "d . ",
+        "prefix": ". d . nšlm\n[ … ]  prś . ",
+        "start": {
+          "line": "KTU 4.328 2",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "nšlm\n[ … ] [d . ] [n]šlm"
+      },
+      "words": [
+        {
+          "signSpan": "d . ",
+          "surface": "d",
+          "tokenId": 369947
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nšlm/",
+          "comments": [],
+          "gloss": "pledge, guarantee",
+          "id": "786146b5-9de6-5ee2-bc8b-ca956b1aa2b1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02610"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "]n]šlm[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "535"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 535"
+                },
+                {
+                  "kind": "text",
+                  "text": "; Tropper and Vita 2023, p. 201."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "to be preserved, be received in full",
+          "id": "cfb66be8-8038-56d1-8b17-8229e03bc4d4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00391"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb N suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "a93de968-a894-5e5d-a9c9-63de02901781",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 2",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "exact": "nšlm",
+        "prefix": ". nšlm\n[ … ]  prś . d . ",
+        "start": {
+          "line": "KTU 4.328 2",
+          "occurrence": 1,
+          "offset": 17
+        },
+        "suffix": "\n[ … ] [d . ] [n]šlm\n[ …"
+      },
+      "words": [
+        {
+          "signSpan": "nšlm",
+          "surface": "nšlm",
+          "tokenId": 369948
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the word."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "which, who",
+          "id": "768a3a7d-439c-56c6-9517-6d93b8bfcbc5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. m. sg. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "f419c452-4120-5192-8f61-793b5129fbdb",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 3",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "[d . ]",
+        "prefix": "]  prś . d . nšlm\n[ … ] ",
+        "start": {
+          "line": "KTU 4.328 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": " [n]šlm\n[ … ] [d . ] [n]"
+      },
+      "words": [
+        {
+          "signSpan": "[d  ] ",
+          "surface": "d",
+          "tokenId": 369950
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nšlm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first letter."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "pledge, guarantee",
+          "id": "f5671f4e-6516-5847-991c-576b2a99c777",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02610"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "]n]šlm[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "535"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 535"
+                },
+                {
+                  "kind": "text",
+                  "text": "; Tropper and Vita 2023, p. 201."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "to be preserved, be received in full",
+          "id": "852ef6a1-3802-5165-9b8a-aa67cc2c858f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00391"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb N suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "520ca573-7497-5c16-b8ed-246551ca4fbc",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 3",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "[n]šlm",
+        "prefix": ". d . nšlm\n[ … ] [d . ] ",
+        "start": {
+          "line": "KTU 4.328 3",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "\n[ … ] [d . ] [n]šlm\n[ …"
+      },
+      "words": [
+        {
+          "signSpan": "[n]šlm",
+          "surface": "nšlm",
+          "tokenId": 369951
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the word."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "which, who",
+          "id": "8c32ec78-8af8-561b-b1a8-511742d3e5d9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. m. sg. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "3df50bdb-8084-5dd1-aefb-efefb2b4eeb5",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 4",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "[d . ]",
+        "prefix": "… ] [d . ] [n]šlm\n[ … ] ",
+        "start": {
+          "line": "KTU 4.328 4",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": " [n]šlm\n[ … ] [d . ] [n]"
+      },
+      "words": [
+        {
+          "signSpan": "[d  ] ",
+          "surface": "d",
+          "tokenId": 369953
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nšlm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first letter."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "pledge, guarantee",
+          "id": "88404fe0-3f7e-57c5-b1d0-77e645928cdf",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02610"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "]n]šlm[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "535"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 535"
+                },
+                {
+                  "kind": "text",
+                  "text": "; Tropper and Vita 2023, p. 201."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "to be preserved, be received in full",
+          "id": "d4b57a9a-b0df-51db-939c-64cfe017b19a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00391"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb N suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "7de951e0-7b8c-5fee-80ce-4e8f015946ff",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 4",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "[n]šlm",
+        "prefix": ". ] [n]šlm\n[ … ] [d . ] ",
+        "start": {
+          "line": "KTU 4.328 4",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "\n[ … ] [d . ] [n]šlm\n[ …"
+      },
+      "words": [
+        {
+          "signSpan": "[n]šlm",
+          "surface": "nšlm",
+          "tokenId": 369954
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the word."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "which, who",
+          "id": "6237d453-3356-52e9-86c5-6433a9443fcf",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. m. sg. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "b36d75e0-d4d8-5368-a5cb-c93adc1452c1",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 5",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "[d . ]",
+        "prefix": "… ] [d . ] [n]šlm\n[ … ] ",
+        "start": {
+          "line": "KTU 4.328 5",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": " [n]šlm\n[ … ] [d . ] [n]"
+      },
+      "words": [
+        {
+          "signSpan": "[d  ] ",
+          "surface": "d",
+          "tokenId": 369956
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nšlm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first letter."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "pledge, guarantee",
+          "id": "8a231cbd-6c80-5570-be2b-32763e5be4cc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02610"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "]n]šlm[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "535"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 535"
+                },
+                {
+                  "kind": "text",
+                  "text": "; Tropper and Vita 2023, p. 201."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "to be preserved, be received in full",
+          "id": "b6766eb2-f6bf-547a-a986-88f6398e1bf4",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00391"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb N suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "ae661c49-b02e-5514-ba57-1bbbac3f5b12",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 5",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "[n]šlm",
+        "prefix": ". ] [n]šlm\n[ … ] [d . ] ",
+        "start": {
+          "line": "KTU 4.328 5",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "\n[ … ] [d . ] [n]šlm\n[ …"
+      },
+      "words": [
+        {
+          "signSpan": "[n]šlm",
+          "surface": "nšlm",
+          "tokenId": 369957
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the word."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "which, who",
+          "id": "129defa1-acbf-59b3-b46f-30a24e5aad88",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. m. sg. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "c5e332d5-b494-5f56-9f76-fe71cf5e8453",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 6",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "[d . ]",
+        "prefix": "… ] [d . ] [n]šlm\n[ … ] ",
+        "start": {
+          "line": "KTU 4.328 6",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": " [n]šlm\n[ … ]\n[ … ]\nš[ …"
+      },
+      "words": [
+        {
+          "signSpan": "[d  ] ",
+          "surface": "d",
+          "tokenId": 369959
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nšlm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first letter."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "pledge, guarantee",
+          "id": "87b12f57-6e6c-574d-b993-4c32a4aa53c2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02610"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "]n]šlm[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "535"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 535"
+                },
+                {
+                  "kind": "text",
+                  "text": "; Tropper and Vita 2023, p. 201."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "to be preserved, be received in full",
+          "id": "464fd2bc-e54f-5d5d-9f5d-0a8a5dac75f0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00391"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb N suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "d508aa1b-5aad-59b3-9c0d-fc8dfb2001f3",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 6",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "[n]šlm",
+        "prefix": ". ] [n]šlm\n[ … ] [d . ] ",
+        "start": {
+          "line": "KTU 4.328 6",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "\n[ … ]\n[ … ]\nš[ … ] [pr]"
+      },
+      "words": [
+        {
+          "signSpan": "[n]šlm",
+          "surface": "nšlm",
+          "tokenId": 369960
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name is broken; it began with these letters."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "047c9724-60da-531a-a299-f46afeadb52e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "0a4827cd-e18b-5b32-9ce7-21f2883302fd",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 9",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "š[ … ]",
+        "prefix": " . ] [n]šlm\n[ … ]\n[ … ]\n",
+        "start": {
+          "line": "KTU 4.328 9",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " [pr]ś . d . nšlm\nk[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "š[ … ] ",
+          "surface": "š",
+          "tokenId": 369963
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "prś/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first two letters."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "dry measure (half-kor)",
+          "id": "91cb065d-a198-5a18-87b0-6c73ba9cfbc1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02772"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "fc9ca639-7e96-524d-8de3-ceb75337b786",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 9",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "[pr]ś . ",
+        "prefix": "]šlm\n[ … ]\n[ … ]\nš[ … ] ",
+        "start": {
+          "line": "KTU 4.328 9",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "d . nšlm\nk[ … ] d . nšlm"
+      },
+      "words": [
+        {
+          "signSpan": "[pr]ś   ",
+          "surface": "prś",
+          "tokenId": 369964
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comments": [],
+          "gloss": "which, who",
+          "id": "d54fd91c-e2e3-532f-a1c1-618130b416da",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. m. sg. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "c0978c36-ec3b-572a-a5bd-fa1f3e1a0e93",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 9",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "d . ",
+        "prefix": " ]\n[ … ]\nš[ … ] [pr]ś . ",
+        "start": {
+          "line": "KTU 4.328 9",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "suffix": "nšlm\nk[ … ] d . nšlm"
+      },
+      "words": [
+        {
+          "signSpan": "d . ",
+          "surface": "d",
+          "tokenId": 369965
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nšlm/",
+          "comments": [],
+          "gloss": "pledge, guarantee",
+          "id": "e2e974d7-d7da-5a91-96f8-5033abf69c16",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02610"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "]n]šlm[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "535"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 535"
+                },
+                {
+                  "kind": "text",
+                  "text": "; Tropper and Vita 2023, p. 201."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "to be preserved, be received in full",
+          "id": "ec9b885e-246f-5a06-a183-2b5f6dbc16d6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00391"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb N suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "0f3626bb-ce43-5c2f-9a9b-d78691974bc0",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 9",
+          "occurrence": 1,
+          "offset": 23
+        },
+        "exact": "nšlm",
+        "prefix": " … ]\nš[ … ] [pr]ś . d . ",
+        "start": {
+          "line": "KTU 4.328 9",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "suffix": "\nk[ … ] d . nšlm"
+      },
+      "words": [
+        {
+          "signSpan": "nšlm",
+          "surface": "nšlm",
+          "tokenId": 369966
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name is broken; it began with these letters."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "39a0443c-41de-57b9-b382-bd499194a9b0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "49bf63a7-c10a-5ef1-832b-4d87c2d2f12f",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 10",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "k[ … ]",
+        "prefix": "š[ … ] [pr]ś . d . nšlm\n",
+        "start": {
+          "line": "KTU 4.328 10",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " d . nšlm"
+      },
+      "words": [
+        {
+          "signSpan": "k[ … ] ",
+          "surface": "k",
+          "tokenId": 369967
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "d",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before the word, so its beginning may be lost."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "which, who",
+          "id": "2fa26073-cac8-5855-89fe-acfc72589833",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01200"
+            }
+          ],
+          "parallels": [],
+          "pos": "rel. pn. m. sg. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "89dc5439-da4a-56e7-9e68-fc4976693373",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 10",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "d . ",
+        "prefix": "[pr]ś . d . nšlm\nk[ … ] ",
+        "start": {
+          "line": "KTU 4.328 10",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "nšlm"
+      },
+      "words": [
+        {
+          "signSpan": "d . ",
+          "surface": "d",
+          "tokenId": 369968
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nšlm/",
+          "comments": [],
+          "gloss": "pledge, guarantee",
+          "id": "19bdb03b-934f-50e2-87e5-95cab7053ce2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02610"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "]n]šlm[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "535"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 535"
+                },
+                {
+                  "kind": "text",
+                  "text": "; Tropper and Vita 2023, p. 201."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "to be preserved, be received in full",
+          "id": "94c93330-2c26-56ef-913b-2d38a585a03e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00391"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb N suffc. 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "bdb26719-1e09-5452-8a74-6eaed89e5478",
+      "target": {
+        "end": {
+          "line": "KTU 4.328 10",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "nšlm",
+        "prefix": "ś . d . nšlm\nk[ … ] d . ",
+        "start": {
+          "line": "KTU 4.328 10",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "nšlm",
+          "surface": "nšlm",
+          "tokenId": 369969
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "fd8cb21a324ddbd06e79e8d1a6a6633c3c34763f5181206a240b8d4c06a97418",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.328"
+}

@@ -1,0 +1,135 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An inscription on a sherd: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 642."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before the word."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "son",
+          "id": "00a45fcd-71bf-5759-88aa-d6e1ec9f37c8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "f65c5d48-8d71-5d6f-83c3-8db2c20f0454",
+      "target": {
+        "end": {
+          "line": "KTU 6.103 1",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "bn . ",
+        "prefix": "[ … ]  ",
+        "start": {
+          "line": "KTU 6.103 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "ḥd [ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "bn . ",
+          "surface": "bn",
+          "tokenId": 386876
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The beginning of a name. KTU³ quotes three proposals: ḥdn, ḥdṯ and ḥdṯn."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "8c313d8c-8593-586b-8b03-2a86ac6d926c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "883132e7-d878-50db-a80d-e139bd80b2d1",
+      "target": {
+        "end": {
+          "line": "KTU 6.103 1",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "ḥd ",
+        "prefix": "[ … ]  bn . ",
+        "start": {
+          "line": "KTU 6.103 1",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "ḥd ",
+          "surface": "ḥd",
+          "tokenId": 386877
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "58d358373e5ab214615dff3106fc2621fb8c36506e0ab814f3e46cbab2cc3ee6",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 6.103"
+}

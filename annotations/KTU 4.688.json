@@ -1,0 +1,702 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A record of monthly grain rations: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 524."
+                }
+              ],
+              "created": "2027-01-02T01:45:00+00:00"
+            }
+          ],
+          "gloss": "in",
+          "id": "9108105e-e924-5d4d-a3c2-99ba60bcb6ed",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:45:00+00:00"
+      },
+      "id": "5d29aa61-38be-5109-9422-25d1c6fbe71a",
+      "target": {
+        "end": {
+          "line": "KTU 4.688 1",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "b ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.688 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "yrḫ . ḫyr\nṯmn . ʿšr . ak"
+      },
+      "words": [
+        {
+          "signSpan": "b ",
+          "surface": "b",
+          "tokenId": 380064
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yrḫ/",
+          "comments": [],
+          "gloss": "month",
+          "id": "c69ba8a4-8525-5bd3-a98b-a8ce87711ab2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03662",
+              "sense": "ULR-03662-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:45:00+00:00"
+      },
+      "id": "d944ebb5-4608-5c83-9898-4e40a9980e6e",
+      "target": {
+        "end": {
+          "line": "KTU 4.688 1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "yrḫ . ",
+        "prefix": "b ",
+        "start": {
+          "line": "KTU 4.688 1",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "ḫyr\nṯmn . ʿšr . akl\nḥpr "
+      },
+      "words": [
+        {
+          "signSpan": "yrḫ . ",
+          "surface": "yrḫ",
+          "tokenId": 380065
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḫyr/",
+          "comments": [],
+          "gloss": "Ḫiyyāru (month)",
+          "id": "fc37e29f-46b2-52b2-8983-f939a13da673",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04619"
+            }
+          ],
+          "parallels": [],
+          "pos": "MN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:45:00+00:00"
+      },
+      "id": "5a00fdf5-9da9-555f-b290-44f60dbbd0e7",
+      "target": {
+        "end": {
+          "line": "KTU 4.688 1",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "ḫyr",
+        "prefix": "b yrḫ . ",
+        "start": {
+          "line": "KTU 4.688 1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\nṯmn . ʿšr . akl\nḥpr . b"
+      },
+      "words": [
+        {
+          "signSpan": "ḫyr",
+          "surface": "ḫyr",
+          "tokenId": 380066
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯmn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Eighteen (dd-measures) of grain”; the measure is left out: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "413"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 413"
+                },
+                {
+                  "kind": "text",
+                  "text": "; DULAT, p. 901–903."
+                }
+              ],
+              "created": "2027-01-02T01:45:00+00:00"
+            }
+          ],
+          "gloss": "eight",
+          "id": "f27a1d20-e8b4-54a2-9b22-40aff9b1f848",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04841"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:45:00+00:00"
+      },
+      "id": "a319929e-0f88-556d-8ccb-62af93e680d8",
+      "target": {
+        "end": {
+          "line": "KTU 4.688 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ṯmn . ",
+        "prefix": "b yrḫ . ḫyr\n",
+        "start": {
+          "line": "KTU 4.688 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ʿšr . akl\nḥpr . bt .\nw ."
+      },
+      "words": [
+        {
+          "signSpan": "ṯmn . ",
+          "surface": "ṯmn",
+          "tokenId": 380067
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤšr(I)/",
+          "comments": [],
+          "gloss": "ten",
+          "id": "6adb481a-cf0b-580d-ba85-2a7d4a32bad7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04265"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:45:00+00:00"
+      },
+      "id": "1aaa955a-ac8e-5d90-a743-1f39445f20d0",
+      "target": {
+        "end": {
+          "line": "KTU 4.688 2",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "ʿšr . ",
+        "prefix": "b yrḫ . ḫyr\nṯmn . ",
+        "start": {
+          "line": "KTU 4.688 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "akl\nḥpr . bt .\nw . ddm ."
+      },
+      "words": [
+        {
+          "signSpan": "ʿšr . ",
+          "surface": "ˤšr",
+          "tokenId": 380068
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "akl(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 42–43."
+                }
+              ],
+              "created": "2027-01-02T01:45:00+00:00"
+            }
+          ],
+          "gloss": "grain, food",
+          "id": "ee755585-cd20-555f-9fc4-79c887015cbf",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00713"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:45:00+00:00"
+      },
+      "id": "c25ec4ea-579f-581d-9f60-db148c57c5a5",
+      "target": {
+        "end": {
+          "line": "KTU 4.688 2",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "akl",
+        "prefix": "b yrḫ . ḫyr\nṯmn . ʿšr . ",
+        "start": {
+          "line": "KTU 4.688 2",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "\nḥpr . bt .\nw . ddm . ak"
+      },
+      "words": [
+        {
+          "signSpan": "akl",
+          "surface": "akl",
+          "tokenId": 380069
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḥpr/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Grain of the palace rations”: DULAT, p. 42–43, 362."
+                }
+              ],
+              "created": "2027-01-02T01:45:00+00:00"
+            }
+          ],
+          "gloss": "grain ration, provisions",
+          "id": "e397027d-be31-56fb-9365-54f28b6b5f50",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04395"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:45:00+00:00"
+      },
+      "id": "3801fdcf-5213-52aa-b92d-c643950ed8ea",
+      "target": {
+        "end": {
+          "line": "KTU 4.688 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "ḥpr . ",
+        "prefix": "ḫ . ḫyr\nṯmn . ʿšr . akl\n",
+        "start": {
+          "line": "KTU 4.688 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "bt .\nw . ddm . akl\nl . d"
+      },
+      "words": [
+        {
+          "signSpan": "ḥpr . ",
+          "surface": "ḥpr",
+          "tokenId": 380070
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bt(II)/",
+          "comments": [],
+          "gloss": "house, palace",
+          "id": "98533735-802a-5ce0-be9f-222e45f7e40c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01139"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:45:00+00:00"
+      },
+      "id": "394e96fa-0dae-5cf3-becd-3cb22eebc3a0",
+      "target": {
+        "end": {
+          "line": "KTU 4.688 3",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "bt .",
+        "prefix": "r\nṯmn . ʿšr . akl\nḥpr . ",
+        "start": {
+          "line": "KTU 4.688 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\nw . ddm . akl\nl . drkm"
+      },
+      "words": [
+        {
+          "signSpan": "bt .",
+          "surface": "bt",
+          "tokenId": 380071
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "ec7bce69-76a8-57c4-b5b1-1be767a23c4c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:45:00+00:00"
+      },
+      "id": "609ba39f-596a-567f-beee-2531a562f5cf",
+      "target": {
+        "end": {
+          "line": "KTU 4.688 4",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "w . ",
+        "prefix": " . ʿšr . akl\nḥpr . bt .\n",
+        "start": {
+          "line": "KTU 4.688 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ddm . akl\nl . drkm"
+      },
+      "words": [
+        {
+          "signSpan": "w . ",
+          "surface": "w",
+          "tokenId": 380072
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "dd(II)/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Two dd-measures of grain”: DULAT, p. 262–263."
+                }
+              ],
+              "created": "2027-01-02T01:45:00+00:00"
+            }
+          ],
+          "gloss": "cauldron, dry measure",
+          "id": "2ac7414f-e4b7-584c-9c0d-902d37cbbd91",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01215"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. du. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:45:00+00:00"
+      },
+      "id": "3356357e-3597-53a6-b4ee-d02ba0a88809",
+      "target": {
+        "end": {
+          "line": "KTU 4.688 4",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "ddm . ",
+        "prefix": "šr . akl\nḥpr . bt .\nw . ",
+        "start": {
+          "line": "KTU 4.688 4",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "akl\nl . drkm"
+      },
+      "words": [
+        {
+          "signSpan": "ddm . ",
+          "surface": "ddm",
+          "tokenId": 380073
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "akl(II)/",
+          "comments": [],
+          "gloss": "grain",
+          "id": "f6c30cd7-511b-5a8b-9942-c7daab6790ff",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00713"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:45:00+00:00"
+      },
+      "id": "2b8c87f2-9c34-5499-8546-ac5416a548db",
+      "target": {
+        "end": {
+          "line": "KTU 4.688 4",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "akl",
+        "prefix": "kl\nḥpr . bt .\nw . ddm . ",
+        "start": {
+          "line": "KTU 4.688 4",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "\nl . drkm"
+      },
+      "words": [
+        {
+          "signSpan": "akl",
+          "surface": "akl",
+          "tokenId": 380074
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [],
+          "gloss": "for",
+          "id": "83174c13-44c2-530f-992d-9bb700144588",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:45:00+00:00"
+      },
+      "id": "0515dbd7-f6fc-5469-9ef9-f1f8f5ba8d21",
+      "target": {
+        "end": {
+          "line": "KTU 4.688 5",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "l . ",
+        "prefix": "pr . bt .\nw . ddm . akl\n",
+        "start": {
+          "line": "KTU 4.688 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "drkm"
+      },
+      "words": [
+        {
+          "signSpan": "l . ",
+          "surface": "l",
+          "tokenId": 380075
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "drk/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The meaning is uncertain: “traders” or those who press fruit by treading it: DULAT, p. 279. Tropper takes it as the name of an occupation: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "120"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 120"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2027-01-02T01:45:00+00:00"
+            }
+          ],
+          "gloss": "trader",
+          "id": "7741c20e-36ac-5904-b3f4-39ad9f465e09",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01282"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:45:00+00:00"
+      },
+      "id": "b76e3cad-659c-5eaa-a080-ccfbc6d66ac4",
+      "target": {
+        "end": {
+          "line": "KTU 4.688 5",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "drkm",
+        "prefix": " bt .\nw . ddm . akl\nl . ",
+        "start": {
+          "line": "KTU 4.688 5",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "drkm",
+          "surface": "drkm",
+          "tokenId": 380076
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "fe0647a2be4402c498a12c86608d03cecf6aebbe5f154c8e72a6c7d1437e9259",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.688"
+}

@@ -1,0 +1,773 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "1",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken list of persons with numbers, some with their heirs: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 441–442."
+                }
+              ],
+              "created": "2027-01-02T00:33:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T00:33:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "a7fcb0e8-7fa6-5d1c-a570-2188061f3bc8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:33:00+00:00"
+      },
+      "id": "9b429ab3-a084-5985-9e0f-2456fd627c78",
+      "target": {
+        "end": {
+          "line": "KTU 4.437 1",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "1 ",
+        "prefix": "[ … ]  ",
+        "start": {
+          "line": "KTU 4.437 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "[ … ]\n[ … ]  1 [ … ]\n[ …"
+      },
+      "words": [
+        {
+          "signSpan": "1 ",
+          "surface": "1",
+          "tokenId": 374826
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "1",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T00:33:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "8eebb1e5-f5fc-5b1f-8e65-ee5045b4401f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:33:00+00:00"
+      },
+      "id": "983cdcfb-0493-5464-a880-ad49553d4afc",
+      "target": {
+        "end": {
+          "line": "KTU 4.437 2",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "1 ",
+        "prefix": "[ … ]  1 [ … ]\n[ … ]  ",
+        "start": {
+          "line": "KTU 4.437 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "[ … ]\n[ … ] [w . ] [nḥl]"
+      },
+      "words": [
+        {
+          "signSpan": "1 ",
+          "surface": "1",
+          "tokenId": 374830
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the word."
+                }
+              ],
+              "created": "2027-01-02T00:33:00+00:00"
+            }
+          ],
+          "gloss": "and",
+          "id": "a6e69640-064e-5f58-bb31-f2628d73e136",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:33:00+00:00"
+      },
+      "id": "83800ea1-81b3-57e9-8569-4e840756de1a",
+      "target": {
+        "end": {
+          "line": "KTU 4.437 3",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "[w . ]",
+        "prefix": " ]\n[ … ]  1 [ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.437 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": " [nḥl]h 1 b[n . … ]\nw [."
+      },
+      "words": [
+        {
+          "signSpan": "[w  ] ",
+          "surface": "w",
+          "tokenId": 374833
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nḥl/+h",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores all letters but the last one."
+                }
+              ],
+              "created": "2027-01-02T00:33:00+00:00"
+            }
+          ],
+          "gloss": "his feudatory, sharecropper",
+          "id": "c0166233-ac03-568b-a366-3702a48f896d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02635",
+              "sense": "ULR-02635-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom. + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:33:00+00:00"
+      },
+      "id": "bae6586f-8435-5eba-8db5-df20249b61e6",
+      "target": {
+        "end": {
+          "line": "KTU 4.437 3",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "[nḥl]h ",
+        "prefix": "]  1 [ … ]\n[ … ] [w . ] ",
+        "start": {
+          "line": "KTU 4.437 3",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "1 b[n . … ]\nw [. ] [nḥlh"
+      },
+      "words": [
+        {
+          "signSpan": "[nḥl]h  ",
+          "surface": "nḥlh",
+          "tokenId": 374834
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "1",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T00:33:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "dc8295e5-86bd-5398-b3ca-bd4396806c6d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:33:00+00:00"
+      },
+      "id": "5ece4dda-c593-566a-957b-0f8e6ee8fa73",
+      "target": {
+        "end": {
+          "line": "KTU 4.437 3",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "exact": "1 ",
+        "prefix": "… ]\n[ … ] [w . ] [nḥl]h ",
+        "start": {
+          "line": "KTU 4.437 3",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "suffix": "b[n . … ]\nw [. ] [nḥlh]\n"
+      },
+      "words": [
+        {
+          "signSpan": "1 ",
+          "surface": "1",
+          "tokenId": 374835
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name of the father is lost."
+                }
+              ],
+              "created": "2027-01-02T00:33:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last letter."
+                }
+              ],
+              "created": "2027-01-02T00:33:00+00:00"
+            }
+          ],
+          "gloss": "son",
+          "id": "d6960c20-4f03-5357-adf9-10bd9b437e35",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:33:00+00:00"
+      },
+      "id": "56832805-c130-503b-9964-ae2e6f00a309",
+      "target": {
+        "end": {
+          "line": "KTU 4.437 3",
+          "occurrence": 1,
+          "offset": 31
+        },
+        "exact": "b[n . … ]",
+        "prefix": "]\n[ … ] [w . ] [nḥl]h 1 ",
+        "start": {
+          "line": "KTU 4.437 3",
+          "occurrence": 1,
+          "offset": 22
+        },
+        "suffix": "\nw [. ] [nḥlh]\n[ … ]  1 "
+      },
+      "words": [
+        {
+          "signSpan": "b[n . … ] ",
+          "surface": "bn",
+          "tokenId": 374836
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "49bc74ae-16a0-5358-b809-0c17436c966c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:33:00+00:00"
+      },
+      "id": "d43f82e0-4f6a-5f3d-81c1-dc1604f42ddb",
+      "target": {
+        "end": {
+          "line": "KTU 4.437 4",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "w [. ]",
+        "prefix": " . ] [nḥl]h 1 b[n . … ]\n",
+        "start": {
+          "line": "KTU 4.437 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": " [nḥlh]\n[ … ]  1 b[n . …"
+      },
+      "words": [
+        {
+          "signSpan": "w [ ] ",
+          "surface": "w",
+          "tokenId": 374837
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "nḥl/+h",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the word."
+                }
+              ],
+              "created": "2027-01-02T00:33:00+00:00"
+            }
+          ],
+          "gloss": "his feudatory, sharecropper",
+          "id": "658b4830-5cd4-5292-a53c-e5e8d1608140",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02635",
+              "sense": "ULR-02635-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom. + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:33:00+00:00"
+      },
+      "id": "de75ab35-5b1e-5b5e-9645-c13a586960b6",
+      "target": {
+        "end": {
+          "line": "KTU 4.437 4",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "[nḥlh]",
+        "prefix": "ḥl]h 1 b[n . … ]\nw [. ] ",
+        "start": {
+          "line": "KTU 4.437 4",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\n[ … ]  1 b[n . … ]\n[ … "
+      },
+      "words": [
+        {
+          "signSpan": "[nḥlh]",
+          "surface": "nḥlh",
+          "tokenId": 374838
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "1",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T00:33:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "eeef92f2-f5b4-5805-ac54-b8e94ddc03d0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:33:00+00:00"
+      },
+      "id": "979386f2-ef74-5c2c-9c65-34aecdba846d",
+      "target": {
+        "end": {
+          "line": "KTU 4.437 5",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "1 ",
+        "prefix": " ]\nw [. ] [nḥlh]\n[ … ]  ",
+        "start": {
+          "line": "KTU 4.437 5",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "b[n . … ]\n[ … ]  1 x[ … "
+      },
+      "words": [
+        {
+          "signSpan": "1 ",
+          "surface": "1",
+          "tokenId": 374841
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name of the father is lost."
+                }
+              ],
+              "created": "2027-01-02T00:33:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last letter."
+                }
+              ],
+              "created": "2027-01-02T00:33:00+00:00"
+            }
+          ],
+          "gloss": "son",
+          "id": "ed3f2d43-d4e4-50cd-81a3-97747df42c58",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:33:00+00:00"
+      },
+      "id": "2744c702-ea3b-59c5-bbd8-7defa231c597",
+      "target": {
+        "end": {
+          "line": "KTU 4.437 5",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "b[n . … ]",
+        "prefix": "\nw [. ] [nḥlh]\n[ … ]  1 ",
+        "start": {
+          "line": "KTU 4.437 5",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\n[ … ]  1 x[ … ]\n[ … ]  "
+      },
+      "words": [
+        {
+          "signSpan": "b[n . … ] ",
+          "surface": "bn",
+          "tokenId": 374842
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "1",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T00:33:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "45f9a400-29a1-5d6f-b2d0-0f1f4f8e3554",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:33:00+00:00"
+      },
+      "id": "24f4ae98-921d-59fe-95d8-a254cc2bc6c3",
+      "target": {
+        "end": {
+          "line": "KTU 4.437 6",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "1 ",
+        "prefix": "… ]  1 b[n . … ]\n[ … ]  ",
+        "start": {
+          "line": "KTU 4.437 6",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "x[ … ]\n[ … ]  1 [ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "1 ",
+          "surface": "1",
+          "tokenId": 374845
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Of the name only an unreadable letter is left."
+                }
+              ],
+              "created": "2027-01-02T00:33:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "6317dcd3-5e24-5b1d-87c5-a2b6bee6faf8",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:33:00+00:00"
+      },
+      "id": "fa105c9b-d36f-553d-8390-e0dde515e8e3",
+      "target": {
+        "end": {
+          "line": "KTU 4.437 6",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "x[ … ]",
+        "prefix": "]  1 b[n . … ]\n[ … ]  1 ",
+        "start": {
+          "line": "KTU 4.437 6",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "suffix": "\n[ … ]  1 [ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "x[ … ] ",
+          "surface": "x",
+          "tokenId": 374846
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "1",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T00:33:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "1e0a9bd0-4219-51a6-a550-4bbfd35054c7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:33:00+00:00"
+      },
+      "id": "459f92bd-32fb-5ad9-9a65-84aa75345c94",
+      "target": {
+        "end": {
+          "line": "KTU 4.437 7",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "1 ",
+        "prefix": "\n[ … ]  1 x[ … ]\n[ … ]  ",
+        "start": {
+          "line": "KTU 4.437 7",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "1 ",
+          "surface": "1",
+          "tokenId": 374849
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "0d1375a2d1bdf820af29a078d7e30b145ee997247f944b491ceea0f103a2ade9",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.437"
+}

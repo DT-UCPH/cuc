@@ -1,0 +1,273 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯmny/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An inscription on a label: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 620."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Eighty d.-measures of barley from Ṯydr”: DULAT, p. 787–788."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "eighty",
+          "id": "0e47e024-85e0-5e5f-b442-d9838ef9b3e9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04845"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. pl. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "5690c560-e5f9-57b0-815d-75985e8e147f",
+      "target": {
+        "end": {
+          "line": "KTU 6.21 1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ṯmnym . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 6.21 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "dd\nšʿrm . b . ṯydr"
+      },
+      "words": [
+        {
+          "signSpan": "ṯmnym . ",
+          "surface": "ṯmnym",
+          "tokenId": 386816
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "dd(II)/",
+          "comments": [],
+          "gloss": "cauldron, dry measure",
+          "id": "401b3b60-40d3-5ff9-b9e8-986c534723a0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01215"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "99ed8de0-d99c-5479-a06c-0e1946bfbf49",
+      "target": {
+        "end": {
+          "line": "KTU 6.21 1",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "dd",
+        "prefix": "ṯmnym . ",
+        "start": {
+          "line": "KTU 6.21 1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "suffix": "\nšʿrm . b . ṯydr"
+      },
+      "words": [
+        {
+          "signSpan": "dd",
+          "surface": "dd",
+          "tokenId": 386817
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "šˤr(m/m",
+          "comments": [],
+          "gloss": "barley",
+          "id": "1d6d3341-8403-56e3-8f9f-0cd888e37c1b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04028"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. tant. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "cc3789df-b961-5126-9482-44c9c7edb5c9",
+      "target": {
+        "end": {
+          "line": "KTU 6.21 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "šʿrm . ",
+        "prefix": "ṯmnym . dd\n",
+        "start": {
+          "line": "KTU 6.21 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "b . ṯydr"
+      },
+      "words": [
+        {
+          "signSpan": "šʿrm . ",
+          "surface": "šˤrm",
+          "tokenId": 386818
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comments": [],
+          "gloss": "from",
+          "id": "cee2dcfa-a6a5-54db-8585-912ccea66728",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "ce6164e5-886a-5318-b576-438a4049efaa",
+      "target": {
+        "end": {
+          "line": "KTU 6.21 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "b . ",
+        "prefix": "ṯmnym . dd\nšʿrm . ",
+        "start": {
+          "line": "KTU 6.21 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "ṯydr"
+      },
+      "words": [
+        {
+          "signSpan": "b . ",
+          "surface": "b",
+          "tokenId": 386819
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯydr/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 925."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "Ṯydr",
+          "id": "3cf258f9-719d-5708-8d61-1273bd92523d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04941"
+            }
+          ],
+          "parallels": [],
+          "pos": "TN f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "f9877709-816a-561f-ba45-cb4f474352f0",
+      "target": {
+        "end": {
+          "line": "KTU 6.21 2",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "ṯydr",
+        "prefix": "ṯmnym . dd\nšʿrm . b . ",
+        "start": {
+          "line": "KTU 6.21 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ṯydr",
+          "surface": "ṯydr",
+          "tokenId": 386820
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "832ea663181861dd5f7c3c7d33a1c991c48de4163bd62f559b4bb2e9629ab68e",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 6.21"
+}

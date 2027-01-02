@@ -1,0 +1,605 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A list of persons with numbers: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 388."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after these letters."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "06cb450b-e56f-5df3-b46a-f6b877fe7b8c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "f15c3258-b0ee-592f-adcb-abeacb4c0442",
+      "target": {
+        "end": {
+          "line": "KTU 4.331 1",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "x[ … ]",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.331 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ] wn[ … ]\n[ … ] mry"
+      },
+      "words": [
+        {
+          "signSpan": "x[ … ] ",
+          "surface": "x",
+          "tokenId": 369986
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after these letters."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "f56f5b0f-4d97-550f-ad0a-76282eab0907",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "7cceca19-201a-523c-b0c4-0faad3894dcb",
+      "target": {
+        "end": {
+          "line": "KTU 4.331 2",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "wn[ … ]",
+        "prefix": "[ … ] x[ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.331 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ] mrym 1 [ … ]\n[ … "
+      },
+      "words": [
+        {
+          "signSpan": "wn[ … ] ",
+          "surface": "wn",
+          "tokenId": 369988
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mryn(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break at the beginning of the line. KTU³ has mryn; the Text-Fabric edition has mrym. DULAT, p. 573."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "Mryn",
+          "id": "b5cc8ae4-7216-5740-bc6e-bfc7bcfa5664",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02283"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "reading": "mryn",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "66cec632-0072-5191-bff3-f176141accff",
+      "target": {
+        "end": {
+          "line": "KTU 4.331 3",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "mrym ",
+        "prefix": "… ]\n[ … ] wn[ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.331 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "1 [ … ]\n[ … ] ymn 1 [ … "
+      },
+      "words": [
+        {
+          "signSpan": "mrym ",
+          "surface": "mrym",
+          "tokenId": 369990
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "1",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "30b39472-b9d5-5856-a579-ef165516a0a0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "c82be39f-6827-54f4-9b9d-389c1c54034b",
+      "target": {
+        "end": {
+          "line": "KTU 4.331 3",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "1 ",
+        "prefix": " … ] wn[ … ]\n[ … ] mrym ",
+        "start": {
+          "line": "KTU 4.331 3",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "[ … ]\n[ … ] ymn 1 [ … ]\n"
+      },
+      "words": [
+        {
+          "signSpan": "1 ",
+          "surface": "1",
+          "tokenId": 369991
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ymn(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break at the beginning of the line. DULAT, p. 953."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "Ymn",
+          "id": "63de957f-18bc-543f-8887-418ed7991357",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03598"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "43c1d099-9b43-5115-a00c-a51e3f34e6a3",
+      "target": {
+        "end": {
+          "line": "KTU 4.331 4",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "ymn ",
+        "prefix": " … ] mrym 1 [ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.331 4",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "1 [ … ]\n[ … ] arśw 1 [ …"
+      },
+      "words": [
+        {
+          "signSpan": "ymn ",
+          "surface": "ymn",
+          "tokenId": 369994
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "1",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "5c5e090f-2c72-5544-b0db-79cac7bcf9bf",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "13c7198a-f0bc-5d68-b090-5a28afbbb507",
+      "target": {
+        "end": {
+          "line": "KTU 4.331 4",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "1 ",
+        "prefix": " mrym 1 [ … ]\n[ … ] ymn ",
+        "start": {
+          "line": "KTU 4.331 4",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "[ … ]\n[ … ] arśw 1 [ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "1 ",
+          "surface": "1",
+          "tokenId": 369995
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "arśw/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break at the beginning of the line. DULAT, p. 102; "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "41"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 41"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "Arśw",
+          "id": "8f5e463b-3cfb-582b-9708-9de1b5f22f66",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00881"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "3fe7d1f7-f30a-5e71-948d-e53fd734bba2",
+      "target": {
+        "end": {
+          "line": "KTU 4.331 5",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "arśw ",
+        "prefix": "[ … ] ymn 1 [ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.331 5",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "1 [ … ]\n[ … ] sḫr 1 [ … "
+      },
+      "words": [
+        {
+          "signSpan": "arśw ",
+          "surface": "arśw",
+          "tokenId": 369998
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "1",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "f4ccb2b4-371a-5238-b6ff-35a87bc0e1c7",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "aded9b4c-cf0b-5f8b-82ff-580a2497dec8",
+      "target": {
+        "end": {
+          "line": "KTU 4.331 5",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "1 ",
+        "prefix": " ymn 1 [ … ]\n[ … ] arśw ",
+        "start": {
+          "line": "KTU 4.331 5",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "[ … ]\n[ … ] sḫr 1 [ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "1 ",
+          "surface": "1",
+          "tokenId": 369999
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "sḫr/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break at the beginning of the line. DULAT, p. 745."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "Sḫr",
+          "id": "3fa712b0-35ac-5b5b-9d8e-ef02a52bdd10",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03177"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "9efad58f-6a2c-523f-9863-41f2cc179c25",
+      "target": {
+        "end": {
+          "line": "KTU 4.331 6",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "sḫr ",
+        "prefix": " … ] arśw 1 [ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.331 6",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "1 [ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "sḫr ",
+          "surface": "sḫr",
+          "tokenId": 370002
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "1",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-01T19:54:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "f4e2cf01-c6f1-52b9-af46-3bdd1bc16229",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-01T19:54:00+00:00"
+      },
+      "id": "514b91bd-b788-518c-b49a-e7a952d8a23c",
+      "target": {
+        "end": {
+          "line": "KTU 4.331 6",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "1 ",
+        "prefix": " arśw 1 [ … ]\n[ … ] sḫr ",
+        "start": {
+          "line": "KTU 4.331 6",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "1 ",
+          "surface": "1",
+          "tokenId": 370003
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "70dfa265819766e41544fca7d3fe0148f6a1a5595d274f4da1ecc7b3879395c5",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.331"
+}

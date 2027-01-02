@@ -1,0 +1,309 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "sbrdn/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An inscription on a label: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 622."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end is broken. DULAT restores sb[rdnm] with a question mark: DULAT, p. 741–742."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "bronzesmith",
+          "id": "425634c2-7f81-5434-945e-4b4dde502c11",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03074"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. nom.",
+          "reading": "sb[rdnm]",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "acc08d62-5ed8-57d8-852e-41382ddd06fa",
+      "target": {
+        "end": {
+          "line": "KTU 6.26 1",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "sbx ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 6.26 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ … ]\nyqḥ . mi[t]\nb . ḥw"
+      },
+      "words": [
+        {
+          "signSpan": "sbx ",
+          "surface": "sbx",
+          "tokenId": 386830
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "!y!(lqḥ[",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“(Who) takes one hundred from the land”: DULAT, p. 496–499. A word like “who” is lost before it. The form is singular: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "626"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 626"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "to take, receive",
+          "id": "b8ba4701-1779-5aeb-bb1f-e8383e0cc9f3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00144"
+            }
+          ],
+          "parallels": [],
+          "pos": "vb G prefc. pret./long 3 m. sg.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "7164ef40-d2c7-53bf-bd98-d98d43408eb0",
+      "target": {
+        "end": {
+          "line": "KTU 6.26 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "yqḥ . ",
+        "prefix": "sbx [ … ]\n",
+        "start": {
+          "line": "KTU 6.26 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "mi[t]\nb . ḥwt"
+      },
+      "words": [
+        {
+          "signSpan": "yqḥ . ",
+          "surface": "yqḥ",
+          "tokenId": 386832
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mi(t/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last letter."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "hundred",
+          "id": "058f5f56-350d-5166-8951-3e54ecccfa2c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02137"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. f. sg. abs. acc.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "a349702d-d9b5-571b-840a-dad7c8b70de3",
+      "target": {
+        "end": {
+          "line": "KTU 6.26 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "mi[t]",
+        "prefix": "sbx [ … ]\nyqḥ . ",
+        "start": {
+          "line": "KTU 6.26 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\nb . ḥwt"
+      },
+      "words": [
+        {
+          "signSpan": "mi[t]",
+          "surface": "mit",
+          "tokenId": 386833
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comments": [],
+          "gloss": "from",
+          "id": "be2206a6-8d9c-592a-b1a0-9872821bd8cf",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "423dfea8-5445-53ed-aab9-fd438eaa5c7a",
+      "target": {
+        "end": {
+          "line": "KTU 6.26 3",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "b . ",
+        "prefix": "sbx [ … ]\nyqḥ . mi[t]\n",
+        "start": {
+          "line": "KTU 6.26 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ḥwt"
+      },
+      "words": [
+        {
+          "signSpan": "b . ",
+          "surface": "b",
+          "tokenId": 386834
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḥw(t/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 373–374."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "land, country",
+          "id": "0497e0c6-2497-59e1-a831-0c30ce2063cc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04437"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "c8db8a16-9118-54f2-9b71-902ea96d6f80",
+      "target": {
+        "end": {
+          "line": "KTU 6.26 3",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "ḥwt",
+        "prefix": "x [ … ]\nyqḥ . mi[t]\nb . ",
+        "start": {
+          "line": "KTU 6.26 3",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ḥwt",
+          "surface": "ḥwt",
+          "tokenId": 386835
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "02feaede96f59e51f41bd8156d4166bdea17ecb5493a1577102cd9b935a383bc",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 6.26"
+}

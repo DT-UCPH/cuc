@@ -1,0 +1,250 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "bˤlmˤḏr/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An inscription on a label: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 619."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 207."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "Bʿlmʿḏr",
+          "id": "e15fe10e-2c0f-5000-a5dd-768531129e3d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01168"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "85594f3e-70b6-581a-b695-fe8793ca2ae8",
+      "target": {
+        "end": {
+          "line": "KTU 6.16 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "bʿlmʿḏr",
+        "prefix": "",
+        "start": {
+          "line": "KTU 6.16 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nbn . adn\nmkrm"
+      },
+      "words": [
+        {
+          "signSpan": "bʿlmʿḏr",
+          "surface": "bˤlmˤḏr",
+          "tokenId": 386796
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Bʿlmʿḏr (and) the son of Adn, two merchants”: DULAT, p. 537–538, with a question mark."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "son",
+          "id": "f07bffe1-ce34-57a4-bf96-7ceea26de2e0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "b45e4fee-8ac3-5cd2-ac03-c7ef3575cf96",
+      "target": {
+        "end": {
+          "line": "KTU 6.16 2",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "bn . ",
+        "prefix": "bʿlmʿḏr\n",
+        "start": {
+          "line": "KTU 6.16 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "adn\nmkrm"
+      },
+      "words": [
+        {
+          "signSpan": "bn . ",
+          "surface": "bn",
+          "tokenId": 386797
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "adn(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 20."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "Adn",
+          "id": "1cd8df16-fde9-5bbe-a468-dc646443782f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-00666"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "7b3fb6b1-c3fd-5ddc-85f8-9ff25dc34da3",
+      "target": {
+        "end": {
+          "line": "KTU 6.16 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "adn",
+        "prefix": "bʿlmʿḏr\nbn . ",
+        "start": {
+          "line": "KTU 6.16 2",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "\nmkrm"
+      },
+      "words": [
+        {
+          "signSpan": "adn",
+          "surface": "adn",
+          "tokenId": 386798
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "mkr/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 537–538."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "merchant",
+          "id": "70b08ccc-d294-5f27-81cb-159fad7d15a6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02148",
+              "sense": "ULR-02148-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. du. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "bfa7c494-28ae-552d-98ab-1a926dcaab57",
+      "target": {
+        "end": {
+          "line": "KTU 6.16 3",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "mkrm",
+        "prefix": "bʿlmʿḏr\nbn . adn\n",
+        "start": {
+          "line": "KTU 6.16 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "mkrm",
+          "surface": "mkrm",
+          "tokenId": 386799
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "ccb53586c5dd64d92c0bbe4fd8789529d2184edd2eff8d10b1d459bb61411412",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 6.16"
+}

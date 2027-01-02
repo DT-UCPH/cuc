@@ -1,0 +1,228 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "kd(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An inscription on a label with the impression of a cylinder seal: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 618."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“A jar of wine for Prṯ”: DULAT, p. 954–956."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "jar, a liquid measure",
+          "id": "98b4167a-a74e-5f64-9e31-47ca0e999e18",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01759",
+              "sense": "ULR-01759-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "e8cb8cf3-5203-5a8a-b3d9-a47b9c7bc1ac",
+      "target": {
+        "end": {
+          "line": "KTU 6.11 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "kd [.] ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 6.11 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "yn\nl prṯ"
+      },
+      "words": [
+        {
+          "signSpan": "kd   ",
+          "surface": "kd",
+          "tokenId": 386787
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "yn/",
+          "comments": [],
+          "gloss": "wine",
+          "id": "7bdc9302-9ac4-54a7-8d82-e3e0833f11e9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03607"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "c94df372-0c7b-5766-a5fc-e853a8a65388",
+      "target": {
+        "end": {
+          "line": "KTU 6.11 1",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "yn",
+        "prefix": "kd [.] ",
+        "start": {
+          "line": "KTU 6.11 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "\nl prṯ"
+      },
+      "words": [
+        {
+          "signSpan": "yn",
+          "surface": "yn",
+          "tokenId": 386788
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [],
+          "gloss": "for",
+          "id": "22efbc17-33bd-5326-bd66-96aaf0deb0ae",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "7be1d438-c976-5959-9f2f-b34a2a811122",
+      "target": {
+        "end": {
+          "line": "KTU 6.11 2",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "l ",
+        "prefix": "kd [.] yn\n",
+        "start": {
+          "line": "KTU 6.11 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "prṯ"
+      },
+      "words": [
+        {
+          "signSpan": "l ",
+          "surface": "l",
+          "tokenId": 386789
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "prṯ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 673–674."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "Prṯ",
+          "id": "e8054093-5715-513b-b3b9-ad6b5d870f26",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02781"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "4237514a-a274-5f65-b62b-17ce6964f65b",
+      "target": {
+        "end": {
+          "line": "KTU 6.11 2",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "prṯ",
+        "prefix": "kd [.] yn\nl ",
+        "start": {
+          "line": "KTU 6.11 2",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "prṯ",
+          "surface": "prṯ",
+          "tokenId": 386790
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "94e1482ed13d812ce22fcb96389414f6a4ba52bb63a8e777939690bffe9c89b6",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 6.11"
+}

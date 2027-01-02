@@ -1,0 +1,105 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "šmn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An inscription on a ball of dried clay: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 642."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 815–817."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "oil",
+          "id": "43997c8f-0938-5106-acea-ad82a8c29a83",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03934",
+              "sense": "ULR-03934-1"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "šmn(IV)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A personal name: the other possibility named in KTU³, p. 642."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "Šmn",
+          "id": "64e671dc-91e1-556c-b668-d6905a786c6c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03937"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "140657f9-264c-5e02-a926-4ec229708dc5",
+      "target": {
+        "end": {
+          "line": "KTU 6.102 1",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "šmn",
+        "prefix": "",
+        "start": {
+          "line": "KTU 6.102 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "šmn",
+          "surface": "šmn",
+          "tokenId": 386873
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "028f6ea19bf58e8a34efcf2a609212a95c32020a2e65641a8950860d3afc33e7",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 6.102"
+}
