@@ -1,0 +1,202 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken tablet of uncertain content: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 539–540."
+                }
+              ],
+              "created": "2027-01-02T01:56:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken word."
+                }
+              ],
+              "created": "2027-01-02T01:56:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "fbb22ba9-61e2-577d-998b-fceb769d7408",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:56:00+00:00"
+      },
+      "id": "12c55a95-41ca-53c5-88ac-10f385b1aaba",
+      "target": {
+        "end": {
+          "line": "KTU 4.735 1",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "x . ",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.735 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "[ … ]\n[ … ] [k]sp . [ … "
+      },
+      "words": [
+        {
+          "signSpan": "x . ",
+          "surface": "x",
+          "tokenId": 381380
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ksp/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first letter."
+                }
+              ],
+              "created": "2027-01-02T01:56:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the word."
+                }
+              ],
+              "created": "2027-01-02T01:56:00+00:00"
+            }
+          ],
+          "gloss": "silver",
+          "id": "8f9bec6c-9e5d-5344-b5b4-2fd63ac5d976",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01912"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:56:00+00:00"
+      },
+      "id": "6e2c6205-3cff-5b37-8efd-ca7ca9c9d3e6",
+      "target": {
+        "end": {
+          "line": "KTU 4.735 2",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "[k]sp . ",
+        "prefix": "[ … ] x . [ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.735 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "[ … ]\n[ … ] m . [ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "[k]sp   ",
+          "surface": "ksp",
+          "tokenId": 381383
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken word."
+                }
+              ],
+              "created": "2027-01-02T01:56:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "4784506e-ffd5-5e35-815a-e085d253aff3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:56:00+00:00"
+      },
+      "id": "bc160324-9d6d-5c30-868f-ef47a05a1992",
+      "target": {
+        "end": {
+          "line": "KTU 4.735 3",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "m . ",
+        "prefix": "… ] [k]sp . [ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.735 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "m . ",
+          "surface": "m",
+          "tokenId": 381386
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "831c5b71d421cdf7b4427e9b77004d934c48cf7927d73ca2c33f86b047a401a3",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.735"
+}
