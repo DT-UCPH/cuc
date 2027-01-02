@@ -1,0 +1,192 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken record: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 460."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after these letters."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "e27ba62a-670e-584a-8cd7-c19853647743",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "fa6ee8ba-0f0d-59a6-b907-53d3507cffe0",
+      "target": {
+        "end": {
+          "line": "KTU 4.507 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "xḏr[ … ]",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.507 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ṯ]ṯ . ʿš[r … ]"
+      },
+      "words": [
+        {
+          "signSpan": "xḏr[ … ] ",
+          "surface": "xḏr",
+          "tokenId": 375504
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯṯ/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first letter. “Sixteen”."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "six",
+          "id": "2487c8d8-101e-5aef-841f-ed192c7f2a1f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04965"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "a26ef633-526b-58f5-8c4a-976e3d52f9c1",
+      "target": {
+        "end": {
+          "line": "KTU 4.507 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "[ṯ]ṯ . ",
+        "prefix": "[ … ] xḏr[ … ]\n",
+        "start": {
+          "line": "KTU 4.507 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "ʿš[r … ]"
+      },
+      "words": [
+        {
+          "signSpan": "[ṯ]ṯ   ",
+          "surface": "ṯṯ",
+          "tokenId": 375505
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤšr(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last letter."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "ten",
+          "id": "d1395cff-1457-53fc-bcc9-15e61c9115d0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04265"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "8e874af5-330e-5085-9335-3419b219d812",
+      "target": {
+        "end": {
+          "line": "KTU 4.507 2",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "ʿš[r … ]",
+        "prefix": "[ … ] xḏr[ … ]\n[ṯ]ṯ . ",
+        "start": {
+          "line": "KTU 4.507 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ʿš[r … ] ",
+          "surface": "ˤšr",
+          "tokenId": 375506
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "a9dfdb57f00613c14ed1b44496b28ec91024c7a87ab10236b38897eeff25bee7",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.507"
+}

@@ -1,0 +1,582 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken census: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 463."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the word."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "and",
+          "id": "4e70bd3e-77c9-5b2d-bf30-ab75934e8f44",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "c735005e-e183-5cfb-a57e-d4ef6d1925a9",
+      "target": {
+        "end": {
+          "line": "KTU 4.519 1",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "[w] ",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.519 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "bth\n[ … ] aṯth w ṯn bnh\n"
+      },
+      "words": [
+        {
+          "signSpan": "[w]  ",
+          "surface": "w",
+          "tokenId": 375594
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b(t(I)/t+h",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“And his daughter”, as in line 4."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "daughter",
+          "id": "a12e1d11-c696-5428-9784-72b512340a5d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01138"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. cstr. nom. + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "1e68f6f2-0a4f-5b2c-9d9c-7f36d5193733",
+      "target": {
+        "end": {
+          "line": "KTU 4.519 1",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "bth",
+        "prefix": "[ … ] [w] ",
+        "start": {
+          "line": "KTU 4.519 1",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": "\n[ … ] aṯth w ṯn bnh\n[ …"
+      },
+      "words": [
+        {
+          "signSpan": "bth",
+          "surface": "bth",
+          "tokenId": 375595
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "aṯ(t/t+h",
+          "comments": [],
+          "gloss": "wife",
+          "id": "f10e1368-0264-5814-8723-aea7a00983ff",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01003"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. cstr. nom. + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "26c8dfa7-07aa-5ad9-acfa-7555d88893b4",
+      "target": {
+        "end": {
+          "line": "KTU 4.519 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "aṯth ",
+        "prefix": "[ … ] [w] bth\n[ … ] ",
+        "start": {
+          "line": "KTU 4.519 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "w ṯn bnh\n[ … ]\n[ … ] aṯt"
+      },
+      "words": [
+        {
+          "signSpan": "aṯth ",
+          "surface": "aṯth",
+          "tokenId": 375597
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "b672e1ce-05a8-5e3f-9d58-45113fdfee96",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "4b457a21-40dc-5304-a545-1ea7a345e538",
+      "target": {
+        "end": {
+          "line": "KTU 4.519 2",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "w ",
+        "prefix": " … ] [w] bth\n[ … ] aṯth ",
+        "start": {
+          "line": "KTU 4.519 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "ṯn bnh\n[ … ]\n[ … ] aṯth "
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 375598
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“His wife and his two sons”."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "two",
+          "id": "396c12a0-f048-5529-82e4-080e908cec94",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04855"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. du. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "a25e2b30-42f3-55ec-badc-fa028788838f",
+      "target": {
+        "end": {
+          "line": "KTU 4.519 2",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "exact": "ṯn ",
+        "prefix": " ] [w] bth\n[ … ] aṯth w ",
+        "start": {
+          "line": "KTU 4.519 2",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "bnh\n[ … ]\n[ … ] aṯth . w"
+      },
+      "words": [
+        {
+          "signSpan": "ṯn ",
+          "surface": "ṯn",
+          "tokenId": 375599
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "bn(I)/+h",
+          "comments": [],
+          "gloss": "son",
+          "id": "6eac7a48-ba14-5857-8b0f-c8b9e1d2dadf",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01068"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. du. cstr. nom. + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "6ccbb588-bf36-562d-9ed2-3bf2c229f830",
+      "target": {
+        "end": {
+          "line": "KTU 4.519 2",
+          "occurrence": 1,
+          "offset": 19
+        },
+        "exact": "bnh",
+        "prefix": "[w] bth\n[ … ] aṯth w ṯn ",
+        "start": {
+          "line": "KTU 4.519 2",
+          "occurrence": 1,
+          "offset": 16
+        },
+        "suffix": "\n[ … ]\n[ … ] aṯth . w bt"
+      },
+      "words": [
+        {
+          "signSpan": "bnh",
+          "surface": "bnh",
+          "tokenId": 375600
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "aṯ(t/t+h",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“His wife and his daughter”: DULAT, p. 241–243."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "wife",
+          "id": "e95959a0-2586-5902-bb4c-159a680326de",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01003"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. cstr. nom. + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "e64e5953-68c2-561a-814a-2a728eaa2715",
+      "target": {
+        "end": {
+          "line": "KTU 4.519 4",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "aṯth . ",
+        "prefix": "th w ṯn bnh\n[ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.519 4",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "w bth\n[ … ] [w] bth"
+      },
+      "words": [
+        {
+          "signSpan": "aṯth . ",
+          "surface": "aṯth",
+          "tokenId": 375603
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [],
+          "gloss": "and",
+          "id": "23442db4-7623-5107-a510-042a7c20ed17",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "a01e9885-470c-51d8-84ee-bc3fcee6ae16",
+      "target": {
+        "end": {
+          "line": "KTU 4.519 4",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "exact": "w ",
+        "prefix": " bnh\n[ … ]\n[ … ] aṯth . ",
+        "start": {
+          "line": "KTU 4.519 4",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": "bth\n[ … ] [w] bth"
+      },
+      "words": [
+        {
+          "signSpan": "w ",
+          "surface": "w",
+          "tokenId": 375604
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b(t(I)/t+h",
+          "comments": [],
+          "gloss": "daughter",
+          "id": "44d7956a-1e4f-53c9-a647-ef15cfcba2bd",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01138"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. cstr. nom. + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "1fe35052-4818-5435-80fd-ec128e547ff4",
+      "target": {
+        "end": {
+          "line": "KTU 4.519 4",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "bth",
+        "prefix": "nh\n[ … ]\n[ … ] aṯth . w ",
+        "start": {
+          "line": "KTU 4.519 4",
+          "occurrence": 1,
+          "offset": 15
+        },
+        "suffix": "\n[ … ] [w] bth"
+      },
+      "words": [
+        {
+          "signSpan": "bth",
+          "surface": "bth",
+          "tokenId": 375605
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "w",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the word."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "and",
+          "id": "981e6a17-46f3-580e-9d85-b95f917d41ae",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03519"
+            }
+          ],
+          "parallels": [],
+          "pos": "conj.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "31f88012-7154-5ff7-ba7a-ab2037715f41",
+      "target": {
+        "end": {
+          "line": "KTU 4.519 5",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "[w] ",
+        "prefix": " … ] aṯth . w bth\n[ … ] ",
+        "start": {
+          "line": "KTU 4.519 5",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "bth"
+      },
+      "words": [
+        {
+          "signSpan": "[w]  ",
+          "surface": "w",
+          "tokenId": 375607
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b(t(I)/t+h",
+          "comments": [],
+          "gloss": "daughter",
+          "id": "8aa3eaf3-3007-5ce5-b6e5-3325272324f3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01138"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. cstr. nom. + 3 m. sg. suff.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "4d9c8adc-7125-53da-a43c-7308e445cc2a",
+      "target": {
+        "end": {
+          "line": "KTU 4.519 5",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "bth",
+        "prefix": " aṯth . w bth\n[ … ] [w] ",
+        "start": {
+          "line": "KTU 4.519 5",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "bth",
+          "surface": "bth",
+          "tokenId": 375608
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "d537601616ea2245138a1b2b1b78df94c738aad9080af82a61e9ff295b111140",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.519"
+}

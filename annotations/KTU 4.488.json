@@ -1,0 +1,319 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken list of personal names: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 455."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name is broken; it began with these letters."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "a980401b-c263-53e9-852e-2361b3c55d16",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "83f100fc-5bda-5021-a39b-a527f4f3f194",
+      "target": {
+        "end": {
+          "line": "KTU 4.488 1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ksp[ … ]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.488 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nily[ … ]\nbyy[ … ]\nbr[n "
+      },
+      "words": [
+        {
+          "signSpan": "ksp[ … ] ",
+          "surface": "ksp",
+          "tokenId": 375336
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ily/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the last letter, so the end of the name may be lost. DULAT, p. 66."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "ʾIliya",
+          "id": "c514fc8e-5cdd-505c-93de-5df8a657f01f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01597"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "73d5318f-9f62-5002-9063-2aa072b7f455",
+      "target": {
+        "end": {
+          "line": "KTU 4.488 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ily[ … ]",
+        "prefix": "ksp[ … ]\n",
+        "start": {
+          "line": "KTU 4.488 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nbyy[ … ]\nbr[n … ]\n[x]y["
+      },
+      "words": [
+        {
+          "signSpan": "ily[ … ] ",
+          "surface": "ily",
+          "tokenId": 375337
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "byy/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the last letter, so the end of the name may be lost. "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "54"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 54"
+                },
+                {
+                  "kind": "text",
+                  "text": "; DULAT, p. 251."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "Byy",
+          "id": "17ca950f-584d-5b1e-ace0-4831842ce6f1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01155"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "780cb7ea-8790-5028-95ee-37152e55a08a",
+      "target": {
+        "end": {
+          "line": "KTU 4.488 3",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "byy[ … ]",
+        "prefix": "ksp[ … ]\nily[ … ]\n",
+        "start": {
+          "line": "KTU 4.488 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nbr[n … ]\n[x]y[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "byy[ … ] ",
+          "surface": "byy",
+          "tokenId": 375338
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "brn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last letter. DULAT, p. 236."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "Brn",
+          "id": "7beece60-8dd2-540c-b321-a4ef3cd8af06",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01120"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "e2c385a4-39f2-512f-9518-d146f5ffc055",
+      "target": {
+        "end": {
+          "line": "KTU 4.488 4",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "br[n … ]",
+        "prefix": "[ … ]\nily[ … ]\nbyy[ … ]\n",
+        "start": {
+          "line": "KTU 4.488 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\n[x]y[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "br[n … ] ",
+          "surface": "brn",
+          "tokenId": 375339
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after these letters."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "e0731c3e-26b2-5d11-87aa-a85686e868c5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "81140510-b0b0-5209-bbc2-189607929bb3",
+      "target": {
+        "end": {
+          "line": "KTU 4.488 5",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "[x]y[ … ]",
+        "prefix": "[ … ]\nbyy[ … ]\nbr[n … ]\n",
+        "start": {
+          "line": "KTU 4.488 5",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "[x]y[ … ] ",
+          "surface": "xy",
+          "tokenId": 375340
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "77ac75b5044bf3c7a319ac9eeb4f2bd9176d4e5a677374930600fee4f2f6f0df",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.488"
+}

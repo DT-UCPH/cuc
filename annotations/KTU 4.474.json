@@ -1,0 +1,192 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken tablet of uncertain content: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 451–452."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after these letters."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "a246ecec-afa8-5c5b-8356-a8e567e91057",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "298edf3b-a58a-53d0-829d-471a407f48f1",
+      "target": {
+        "end": {
+          "line": "KTU 4.474 1",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "xth[ … ]",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.474 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ] bʿl . x[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "xth[ … ] ",
+          "surface": "xth",
+          "tokenId": 375210
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before the word: “lord”, the name of the god or the end of a name are all possible."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "c1b7b6e3-6e86-5759-aab4-29147779e1b9",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "62041192-4246-5e51-83f3-e5029cbcbf9d",
+      "target": {
+        "end": {
+          "line": "KTU 4.474 2",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "bʿl . ",
+        "prefix": "[ … ] xth[ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.474 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "x[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "bʿl . ",
+          "surface": "bˤl",
+          "tokenId": 375212
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Of the word only an unreadable letter is left."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "bbb3def9-1273-56cb-ab8d-50b04cbb8b0f",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "feffec68-2fcf-5c2e-98e4-e3b618ec62f6",
+      "target": {
+        "end": {
+          "line": "KTU 4.474 2",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "x[ … ]",
+        "prefix": " ] xth[ … ]\n[ … ] bʿl . ",
+        "start": {
+          "line": "KTU 4.474 2",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "x[ … ] ",
+          "surface": "x",
+          "tokenId": 375213
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "561f462ad2fd43c5d89f3d5c1692baf81eee2f945be97e37ea9531b2ee2474eb",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.474"
+}

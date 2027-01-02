@@ -1,0 +1,249 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken list of personal names: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 460."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The name is broken; it began with these letters. DULAT compares the name Aġli: DULAT, p. 29."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "7d47129e-7d90-5615-b6f9-fc151a7dfacd",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "35fae2eb-c5e9-5df4-bc71-15e9c55283a7",
+      "target": {
+        "end": {
+          "line": "KTU 4.506 1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "aġl[ … ]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.506 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nydl[m/n … ]\nrpa[n … ]\nṯ"
+      },
+      "words": [
+        {
+          "signSpan": "aġl[ … ] ",
+          "surface": "aġl",
+          "tokenId": 375499
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ydlm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The last letter is lost; KTU³ offers m or n. DULAT, p. 943."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "Ydlm",
+          "id": "06f6a395-1ac5-5463-a66d-1864da8f4715",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03558"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "c062f7cd-7cd8-5523-9901-4c7a9bee4824",
+      "target": {
+        "end": {
+          "line": "KTU 4.506 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "ydl[m/n … ]",
+        "prefix": "aġl[ … ]\n",
+        "start": {
+          "line": "KTU 4.506 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nrpa[n … ]\nṯkn[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "ydl[m … ] ",
+          "surface": "ydlm",
+          "tokenId": 375500
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "rpan/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last letter. DULAT, p. 732."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "Rapanu",
+          "id": "1921f5a2-418b-525a-90e3-584844c600be",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03004"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "e6f8eddb-da22-5507-abb1-f2adf5382757",
+      "target": {
+        "end": {
+          "line": "KTU 4.506 3",
+          "occurrence": 1,
+          "offset": 9
+        },
+        "exact": "rpa[n … ]",
+        "prefix": "aġl[ … ]\nydl[m/n … ]\n",
+        "start": {
+          "line": "KTU 4.506 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nṯkn[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "rpa[n … ] ",
+          "surface": "rpan",
+          "tokenId": 375501
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯkn/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the last letter, so the end of the name may be lost. DULAT, p. 891."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "Ṯkn",
+          "id": "eabd345b-10a7-5a1e-ae71-faa9899e6cd5",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04802"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "d184d0e5-ddff-5539-ad79-d9bdd813a298",
+      "target": {
+        "end": {
+          "line": "KTU 4.506 4",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ṯkn[ … ]",
+        "prefix": "]\nydl[m/n … ]\nrpa[n … ]\n",
+        "start": {
+          "line": "KTU 4.506 4",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ṯkn[ … ] ",
+          "surface": "ṯkn",
+          "tokenId": 375502
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "4f62c5b60dbb859b96ce7ac0b1465e138d07659d8e6ba964e375c7f8dc295e9b",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.506"
+}

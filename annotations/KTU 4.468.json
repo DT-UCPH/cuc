@@ -1,0 +1,306 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken record: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 450."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after these letters."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "29704f4a-8274-5c41-9f65-047229ad4a19",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "a69df913-7f85-5de5-a407-8168dd5cba8c",
+      "target": {
+        "end": {
+          "line": "KTU 4.468 1",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "tn[ … ]",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.468 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ] ṯlṯ . qlm[ … ]\n[ "
+      },
+      "words": [
+        {
+          "signSpan": "tn[ … ] ",
+          "surface": "tn",
+          "tokenId": 375165
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯlṯ(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before the word, so its beginning may be lost. “Three couriers”: DULAT, p. 689, 894–897."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "three",
+          "id": "bf52c55a-e417-5c0c-a83e-22a689e3de4a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04824"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "caf34bc8-b1f1-5117-9df9-852ea7ff9a67",
+      "target": {
+        "end": {
+          "line": "KTU 4.468 2",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "exact": "ṯlṯ . ",
+        "prefix": "[ … ] tn[ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.468 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "qlm[ … ]\n[ … ] [ṯ]n . ql"
+      },
+      "words": [
+        {
+          "signSpan": "ṯlṯ . ",
+          "surface": "ṯlṯ",
+          "tokenId": 375167
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ql(II)/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the word, so its end may be lost. DULAT, p. 689."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "courier, messenger",
+          "id": "c472f22c-fdd0-57c1-8d69-b8a296e12ac1",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02866"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. pl. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "fd9e3138-db17-5e63-9378-4e8cbcf9a727",
+      "target": {
+        "end": {
+          "line": "KTU 4.468 2",
+          "occurrence": 1,
+          "offset": 20
+        },
+        "exact": "qlm[ … ]",
+        "prefix": "… ] tn[ … ]\n[ … ] ṯlṯ . ",
+        "start": {
+          "line": "KTU 4.468 2",
+          "occurrence": 1,
+          "offset": 12
+        },
+        "suffix": "\n[ … ] [ṯ]n . qlm[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "qlm[ … ] ",
+          "surface": "qlm",
+          "tokenId": 375168
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯn(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first letter. “Two couriers”."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "two",
+          "id": "18f3d128-0b49-5dc2-9be9-159aee5062b2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04855"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. du. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "99ce73ee-67e2-5c0e-8095-650e221eef64",
+      "target": {
+        "end": {
+          "line": "KTU 4.468 3",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "[ṯ]n . ",
+        "prefix": " ] ṯlṯ . qlm[ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.468 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "qlm[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "[ṯ]n   ",
+          "surface": "ṯn",
+          "tokenId": 375170
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ql(II)/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the word, so its end may be lost."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "courier, messenger",
+          "id": "9269b174-a947-50f1-927d-efdcfce4d03d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02866"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. du. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "01c36aed-b6a3-5411-84a2-3e062209397e",
+      "target": {
+        "end": {
+          "line": "KTU 4.468 3",
+          "occurrence": 1,
+          "offset": 21
+        },
+        "exact": "qlm[ … ]",
+        "prefix": ". qlm[ … ]\n[ … ] [ṯ]n . ",
+        "start": {
+          "line": "KTU 4.468 3",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "qlm[ … ] ",
+          "surface": "qlm",
+          "tokenId": 375171
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "5ac8df078869fe5f06ebe6b8c844214eac3b8edbd806bac97a3b795e71e85b31",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.468"
+}

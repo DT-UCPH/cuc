@@ -1,0 +1,135 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken tablet of uncertain content: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 453."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The end of a broken word."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "2c401b29-2809-5a9b-8d4a-eace4f02276b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "a65d28bd-d9fd-5923-beed-4a2001c42c08",
+      "target": {
+        "end": {
+          "line": "KTU 4.480 1",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "by . ",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.480 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "ṯn[ … ]\n[ … ]  [ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "by . ",
+          "surface": "by",
+          "tokenId": 375249
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The word is broken; it began with these letters."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "460ba0cb-9ba7-512f-8042-fdfd307349d2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "9c793f1c-b407-5318-b0d5-3ad24d2ea4e4",
+      "target": {
+        "end": {
+          "line": "KTU 4.480 1",
+          "occurrence": 1,
+          "offset": 18
+        },
+        "exact": "ṯn[ … ]",
+        "prefix": "[ … ] by . ",
+        "start": {
+          "line": "KTU 4.480 1",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": "\n[ … ]  [ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "ṯn[ … ] ",
+          "surface": "ṯn",
+          "tokenId": 375250
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "d129a6f10fae528ad89cab8c830e58cd43ef5ed65ed70a8d32fc4dc5ec2e304c",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.480"
+}

@@ -1,0 +1,192 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤšr(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken record: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 452–453."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last letter."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "ten",
+          "id": "0e34c88f-5fb9-59b3-9a78-3de5df9a10e2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04265"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "d51ab3ad-1fce-5094-9e8b-587c546c5035",
+      "target": {
+        "end": {
+          "line": "KTU 4.478 1",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ʿš[r … ]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 4.478 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nʿš[r … ]\nṯl[ṯ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "ʿš[r … ] ",
+          "surface": "ˤšr",
+          "tokenId": 375239
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ˤšr(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last letter."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "ten",
+          "id": "40e00900-1322-5cab-a360-66f7f3c7fa1b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04265"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "b0483812-37a4-5054-9d45-b326040200a6",
+      "target": {
+        "end": {
+          "line": "KTU 4.478 2",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ʿš[r … ]",
+        "prefix": "ʿš[r … ]\n",
+        "start": {
+          "line": "KTU 4.478 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nṯl[ṯ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "ʿš[r … ] ",
+          "surface": "ˤšr",
+          "tokenId": 375240
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ṯlṯ(I)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the last letter."
+                }
+              ],
+              "created": "2027-01-02T00:40:00+00:00"
+            }
+          ],
+          "gloss": "three",
+          "id": "e0c2d518-1c72-5332-ade6-135da2b97a0a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04824"
+            }
+          ],
+          "parallels": [],
+          "pos": "num. card. m. sg. abs./cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T00:40:00+00:00"
+      },
+      "id": "af1160fd-49b3-520f-8fd1-5119a33eb724",
+      "target": {
+        "end": {
+          "line": "KTU 4.478 3",
+          "occurrence": 1,
+          "offset": 8
+        },
+        "exact": "ṯl[ṯ … ]",
+        "prefix": "ʿš[r … ]\nʿš[r … ]\n",
+        "start": {
+          "line": "KTU 4.478 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ṯl[ṯ … ] ",
+          "surface": "ṯlṯ",
+          "tokenId": 375241
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "15af024ab814ac489a25bbd3c43c4ed39444ac76e197ab89567ae31668c2790e",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.478"
+}
