@@ -1,4 +1,20 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "150:9",
+      "number": 3,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "150:8",
+      "number": 21,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-02422",
   "language": "ugaritic",
   "lemma": "mḫ",
@@ -95,6 +111,24 @@
       "label": "mḫ/ḥ",
       "page": "213",
       "source": "halayqa"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "150:8",
+      "label": "mḫ₁",
+      "page": "150",
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "same gloss",
+      "key": "150:9",
+      "label": "mḫ₂",
+      "page": "150",
+      "source": "cartu"
     }
   ]
 }

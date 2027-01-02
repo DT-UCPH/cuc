@@ -1,4 +1,36 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "125:8",
+      "number": 40,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "entry": "127:15",
+      "note": "the entry may be about another lexeme",
+      "number": 40,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "125:8",
+      "number": 73,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "entry": "127:15",
+      "note": "the entry may be about another lexeme",
+      "number": 73,
+      "source": "cartu"
+    }
+  ],
   "homonym": "III",
   "id": "ULR-00724",
   "language": "ugaritic",
@@ -37,6 +69,24 @@
       "evidence": "states ảl (III)",
       "key": "1:|ʔ-y-l| (1)#3",
       "source": "glos"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common",
+      "key": "125:8",
+      "label": "ʾal₃",
+      "page": "125",
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "127:15",
+      "label": "ʾil₂",
+      "page": "127",
+      "source": "cartu"
     }
   ]
 }

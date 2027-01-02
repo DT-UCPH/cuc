@@ -1,4 +1,21 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "126:2",
+      "number": 4,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "entry": "126:1",
+      "note": "the entry may be about another lexeme",
+      "number": 29,
+      "source": "cartu"
+    }
+  ],
   "homonym": "I",
   "id": "ULR-00827",
   "language": "ugaritic",
@@ -70,6 +87,24 @@
       "label": "ap₁",
       "page": "6",
       "source": "kwu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "evidence": "chosen by the gloss and the line cited",
+      "key": "126:1",
+      "label": "ʾap₂",
+      "page": "126",
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "126:2",
+      "label": "ʾap₃",
+      "page": "126",
+      "source": "cartu"
     }
   ]
 }

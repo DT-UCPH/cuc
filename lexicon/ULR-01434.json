@@ -1,4 +1,21 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "133:14",
+      "number": 68,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "entry": "133:15",
+      "note": "the entry may be about another lexeme",
+      "number": 68,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-01434",
   "language": "ugaritic",
   "lemma": "gṯr",
@@ -65,6 +82,24 @@
       "note": "The article is about this name in syllabic spelling.",
       "page": "117",
       "source": "huehnergard-syllabic"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common",
+      "key": "133:14",
+      "label": "gṯr",
+      "page": "133",
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "evidence": "chosen by the gloss and the line cited",
+      "key": "133:15",
+      "label": "gṯrm",
+      "page": "133",
+      "source": "cartu"
     }
   ]
 }

@@ -1,4 +1,20 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "159:36",
+      "number": 5,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "159:36",
+      "number": 42,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-00469",
   "language": "ugaritic",
   "lemma": "/ʕ-m-s/",
@@ -83,6 +99,15 @@
       "evidence": "only candidate for this lemma",
       "key": "mʿms",
       "source": "huehnergard"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "2 KTU lines in common; same gloss",
+      "key": "159:36",
+      "label": "ʿms",
+      "page": "159",
+      "source": "cartu"
     }
   ]
 }

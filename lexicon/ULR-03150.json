@@ -1,4 +1,13 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "158:2",
+      "number": 54,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-03150",
   "language": "ugaritic",
   "lemma": "srn",
@@ -45,6 +54,15 @@
       "evidence": "scored 3.00 vs 1.00",
       "key": "srn",
       "source": "lupt"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common",
+      "key": "158:2",
+      "label": "srn",
+      "page": "158",
+      "source": "cartu"
     }
   ]
 }

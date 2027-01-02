@@ -1,4 +1,35 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "147:8",
+      "number": 19,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "147:8",
+      "number": 68,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "147:8",
+      "number": 75,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "entry": "147:9",
+      "note": "the entry may be about another lexeme",
+      "number": 75,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-01953",
   "language": "ugaritic",
   "lemma": "kšp",
@@ -62,6 +93,24 @@
       "label": "kšp*",
       "page": "61",
       "source": "kwu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "147:8",
+      "label": "kšp₁",
+      "page": "147",
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "147:9",
+      "label": "kšp₂",
+      "page": "147",
+      "source": "cartu"
     }
   ]
 }

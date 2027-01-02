@@ -1,4 +1,14 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "entry": "167:12",
+      "note": "CARTU gives the word another meaning",
+      "number": 17,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-02940",
   "language": "ugaritic",
   "lemma": "qṣm",
@@ -45,6 +55,15 @@
       "evidence": "only candidate for this lemma",
       "key": "qṣm",
       "source": "lupt"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common",
+      "key": "167:12",
+      "label": "qṣm",
+      "page": "167",
+      "source": "cartu"
     }
   ]
 }

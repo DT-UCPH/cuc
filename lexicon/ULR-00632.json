@@ -1,4 +1,13 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "124:4",
+      "number": 13,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-00632",
   "language": "ugaritic",
   "lemma": "ảblm",
@@ -35,6 +44,15 @@
       "evidence": "only candidate for this lemma",
       "key": "ablm",
       "source": "lupt"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "the only lexeme spelled so",
+      "key": "124:4",
+      "label": "ʾablm",
+      "page": "124",
+      "source": "cartu"
     }
   ]
 }

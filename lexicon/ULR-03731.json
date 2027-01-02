@@ -1,4 +1,13 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "144:8",
+      "number": 19,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-03731",
   "language": "ugaritic",
   "lemma": "yṣb",
@@ -35,6 +44,15 @@
       "evidence": "only candidate for this lemma",
       "key": "yṣb",
       "source": "lupt"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common",
+      "key": "144:8",
+      "label": "yṣb₂",
+      "page": "144",
+      "source": "cartu"
     }
   ]
 }

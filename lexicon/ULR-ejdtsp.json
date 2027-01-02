@@ -1,4 +1,27 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "149:12",
+      "number": 2,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "149:4",
+      "number": 2,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "149:6",
+      "number": 2,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-ejdtsp",
   "language": "ugaritic",
   "lemma": "mỉ/ủd",
@@ -81,6 +104,33 @@
       "evidence": "scored 3.00 vs 2.00",
       "key": "mỉd",
       "source": "huehnergard"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "the same word",
+      "key": "149:4",
+      "label": "mʾad",
+      "page": "149",
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "149:6",
+      "label": "mʾid",
+      "page": "149",
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "149:12",
+      "label": "mʾud",
+      "page": "149",
+      "source": "cartu"
     }
   ]
 }

@@ -1,4 +1,20 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "152:4",
+      "number": 31,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "152:4",
+      "number": 51,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-02460",
   "language": "ugaritic",
   "lemma": "mṣṣ",
@@ -38,6 +54,15 @@
       "evidence": "only candidate for this lemma",
       "key": "2:|m-ṣ-ṣ|#1",
       "source": "glos"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "chosen by the gloss and the line cited",
+      "key": "152:4",
+      "label": "mṣ",
+      "page": "152",
+      "source": "cartu"
     }
   ]
 }

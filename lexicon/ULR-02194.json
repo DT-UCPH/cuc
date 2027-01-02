@@ -1,4 +1,21 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "entry": "150:43",
+      "note": "CARTU gives the word another meaning",
+      "number": 30,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "150:42",
+      "number": 60,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-02194",
   "language": "ugaritic",
   "lemma": "mlḥmt",
@@ -56,6 +73,24 @@
       "label": "mlḥmt/h",
       "page": "204",
       "source": "halayqa"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "150:42",
+      "label": "mlḥmt₁",
+      "page": "150",
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common",
+      "key": "150:43",
+      "label": "mlḥmt₂",
+      "page": "150",
+      "source": "cartu"
     }
   ]
 }

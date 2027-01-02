@@ -1,4 +1,28 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "141:22",
+      "number": 14,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "entry": "141:23",
+      "note": "the entry may be about another lexeme",
+      "number": 14,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "141:22",
+      "number": 15,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-04742",
   "language": "ugaritic",
   "lemma": "ṭl",
@@ -61,6 +85,24 @@
       "key": "DEW",
       "note": "The article discusses this word.",
       "source": "ddd"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "141:22",
+      "label": "ṭl₁",
+      "page": "141",
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "141:23",
+      "label": "ṭl₂",
+      "page": "141",
+      "source": "cartu"
     }
   ]
 }

@@ -1,4 +1,36 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "entry": "173:29",
+      "note": "the entry may be about another lexeme",
+      "number": 2,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "173:30",
+      "number": 2,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "173:30",
+      "number": 3,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "entry": "173:29",
+      "note": "the entry may be about another lexeme",
+      "number": 9,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-03266",
   "language": "ugaritic",
   "lemma": "tm",
@@ -64,6 +96,24 @@
       "key": "2:|t-m-m|#2",
       "label": "tamm",
       "source": "glos"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "review",
+      "evidence": "same spelling only",
+      "key": "173:29",
+      "label": "tm₁",
+      "page": "173",
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "173:30",
+      "label": "tm₂",
+      "page": "173",
+      "source": "cartu"
     }
   ]
 }

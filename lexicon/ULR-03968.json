@@ -1,4 +1,13 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "172:12",
+      "number": 13,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-03968",
   "language": "ugaritic",
   "lemma": "šp",
@@ -45,6 +54,15 @@
       "evidence": "only candidate for this lemma",
       "key": "šp",
       "source": "lupt"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common",
+      "key": "172:12",
+      "label": "šp",
+      "page": "172",
+      "source": "cartu"
     }
   ]
 }

@@ -1,4 +1,20 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "143:10",
+      "number": 68,
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "143:9",
+      "number": 68,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-03739",
   "language": "ugaritic",
   "lemma": "yṭp(n)",
@@ -35,6 +51,24 @@
       "evidence": "scored 3.00 vs 1.00",
       "key": "yṭpn",
       "source": "lupt"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common",
+      "key": "143:9",
+      "label": "yṭp",
+      "page": "143",
+      "source": "cartu"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common",
+      "key": "143:10",
+      "label": "yṭpn",
+      "page": "143",
+      "source": "cartu"
     }
   ]
 }

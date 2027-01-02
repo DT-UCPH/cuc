@@ -1,4 +1,13 @@
 {
+  "categories": [
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "entry": "135:26",
+      "number": 21,
+      "source": "cartu"
+    }
+  ],
   "id": "ULR-04323",
   "language": "ugaritic",
   "lemma": "ḏnb(t)",
@@ -79,6 +88,15 @@
       "evidence": "scored 3.00 vs 1.00",
       "key": "ḏnbt",
       "source": "lupt"
+    },
+    {
+      "by": "link-cartu",
+      "decided": "auto",
+      "evidence": "1 KTU line in common; same gloss",
+      "key": "135:26",
+      "label": "ḏnb",
+      "page": "135",
+      "source": "cartu"
     }
   ]
 }
