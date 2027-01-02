@@ -1,0 +1,135 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "spr(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken tablet of uncertain content that mentions troops: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 513."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after the word. DULAT, p. 756–757."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "record, list",
+          "id": "cad64c77-4843-5ff3-bc89-58481d0a0d0a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03141"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. state? case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "79a00e07-a150-5fb9-969e-a1727b07a916",
+      "target": {
+        "end": {
+          "line": "KTU 4.656 1",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "spr ",
+        "prefix": "[ … ]  ",
+        "start": {
+          "line": "KTU 4.656 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "[ … ]\n[ … ]  ḫrd [ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "spr ",
+          "surface": "spr",
+          "tokenId": 379277
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "ḫrd/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after the word. DULAT, p. 399."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "guard, militia, troops",
+          "id": "b59efe83-b263-5b9d-b528-391c68901e07",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-04573"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. abs. case?",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "9c76776a-ac6c-53bb-9382-c9233d66b223",
+      "target": {
+        "end": {
+          "line": "KTU 4.656 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "ḫrd ",
+        "prefix": "[ … ]  spr [ … ]\n[ … ]  ",
+        "start": {
+          "line": "KTU 4.656 2",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "suffix": "[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "ḫrd ",
+          "surface": "ḫrd",
+          "tokenId": 379281
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "eb94b113dc937f661d1e45fb9af366cb5b0a605e357a4d4189ec78b95418dd6b",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.656"
+}

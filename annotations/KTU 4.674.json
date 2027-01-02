@@ -1,0 +1,145 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A broken tablet of uncertain content: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 519."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break before and after these letters."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "fed7b259-6860-5960-8b53-76a4a97723d2",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "136a8fe0-64f9-5cca-bb70-bd90b7fc5723",
+      "target": {
+        "end": {
+          "line": "KTU 4.674 1",
+          "occurrence": 1,
+          "offset": 13
+        },
+        "exact": "xx[ … ]",
+        "prefix": "[ … ] ",
+        "start": {
+          "line": "KTU 4.674 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\n[ … ]  [ … ]\n[ … ] [i]l"
+      },
+      "words": [
+        {
+          "signSpan": "xx[ … ] ",
+          "surface": "xx",
+          "tokenId": 379777
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "iltḥm/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ restores the first letter."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the word. DULAT, p. 64."
+                }
+              ],
+              "created": "2027-01-02T01:29:00+00:00"
+            }
+          ],
+          "gloss": "Iltḥm",
+          "id": "b10c1ec6-f3e1-5033-a69d-385f9a539d21",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01595"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN m. sg. abs. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T01:29:00+00:00"
+      },
+      "id": "13154be0-ba16-5ab0-8234-a4069b173256",
+      "target": {
+        "end": {
+          "line": "KTU 4.674 3",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "[i]ltḥm ",
+        "prefix": " … ]\n[ … ]  [ … ]\n[ … ] ",
+        "start": {
+          "line": "KTU 4.674 3",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "[ … ]\n[ … ]  [ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "[i]ltḥm  ",
+          "surface": "iltḥm",
+          "tokenId": 379782
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "72f6b69272b711036d5ac30be0319c05dbeb70abbec975842f8bee55a4f9f69f",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 4.674"
+}
