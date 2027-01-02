@@ -1,0 +1,144 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "spr(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An inscription on a label: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 622."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Document: the men of Syn”: DULAT, p. 763."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "document, record",
+          "id": "983ffd4a-b74f-5039-9837-f47ce1a539e0",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03141"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "34d0dc86-0618-57e4-a9a0-532d617f0b8f",
+      "target": {
+        "end": {
+          "line": "KTU 6.28 1",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "spr",
+        "prefix": "",
+        "start": {
+          "line": "KTU 6.28 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nsynym"
+      },
+      "words": [
+        {
+          "signSpan": "spr",
+          "surface": "spr",
+          "tokenId": 386842
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "syny/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "197"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 197"
+                },
+                {
+                  "kind": "text",
+                  "text": ", DULAT, p. 763."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "man of Syn",
+          "id": "defc1274-ee66-5c01-aac7-996b8b919ef3",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03172"
+            }
+          ],
+          "parallels": [],
+          "pos": "GN m. pl. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "1ed28cc1-48b5-5357-80b4-3e256dd81b53",
+      "target": {
+        "end": {
+          "line": "KTU 6.28 2",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "synym",
+        "prefix": "spr\n",
+        "start": {
+          "line": "KTU 6.28 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "synym",
+          "surface": "synym",
+          "tokenId": 386843
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "5c05297d2a5aa40202458ea18aac9379a01ba1c39d0f9f9253aefa02acbd4db8",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 6.28"
+}

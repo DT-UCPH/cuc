@@ -1,0 +1,192 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A small fragment with the first letters of three lines: Bordreuil, Pardee and Roche-Hawley 2019 (Ras Ibn Hani II), p. 273."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The first letter, t or m, of a lost word."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "ccbb85a3-3e5c-50c8-8dd3-9d3cddd09095",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "16599d82-080e-5327-9c4b-bbaa2fb123f9",
+      "target": {
+        "end": {
+          "line": "KTU 9.507 1",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "x[…]",
+        "prefix": "",
+        "start": {
+          "line": "KTU 9.507 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nx[…]\nʿ[…]"
+      },
+      "words": [
+        {
+          "signSpan": "x[…]",
+          "surface": "x",
+          "tokenId": 326749
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The first letter, k or w, of a lost word."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "fb21a164-67f8-50c9-bfb8-2e2a0ce2a9ca",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "a7ecb256-749e-51de-b634-6834ae6b2b57",
+      "target": {
+        "end": {
+          "line": "KTU 9.507 2",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "x[…]",
+        "prefix": "x[…]\n",
+        "start": {
+          "line": "KTU 9.507 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "\nʿ[…]"
+      },
+      "words": [
+        {
+          "signSpan": "x[…]",
+          "surface": "x",
+          "tokenId": 326750
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "The first letter of a lost word."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "f18778f6-667d-511f-8066-8d42a0354c63",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "c144da47-b006-5a3f-bcca-8daea23f0595",
+      "target": {
+        "end": {
+          "line": "KTU 9.507 3",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "ʿ[…]",
+        "prefix": "x[…]\nx[…]\n",
+        "start": {
+          "line": "KTU 9.507 3",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "ʿ[…]",
+          "surface": "ˤ",
+          "tokenId": 326751
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "8438c285733e47a06d5de0b336fea1ab8652d2848554f1f83c24fd62697e5630",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 9.507"
+}

@@ -1,0 +1,145 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "10",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Two signs on a bronze weight in the form of a bull: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 641."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Two signs for ten, together twenty: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 641."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "1fc2d21f-1c3b-533c-abff-6ce093eef5bc",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "3f0e8b2e-bbe0-5925-8cc2-6cb7b44e6a7b",
+      "target": {
+        "end": {
+          "line": "KTU 6.96 1",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "10 ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 6.96 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "10"
+      },
+      "words": [
+        {
+          "signSpan": "10 ",
+          "surface": "10",
+          "tokenId": 386865
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "10",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "c55d40e1-d86c-5efa-a600-4d2ce0d2278b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "1b7b90c2-28e9-5cc4-a566-3f62d53875cb",
+      "target": {
+        "end": {
+          "line": "KTU 6.96 1",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "10",
+        "prefix": "10 ",
+        "start": {
+          "line": "KTU 6.96 1",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "10",
+          "surface": "10",
+          "tokenId": 386866
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "8d55b913bf8d036647609286a36aa0ab1e8232eff1de86947fa09a8690c1db0f",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 6.96"
+}

@@ -1,0 +1,78 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A painted inscription on a sherd of Mycenaean pottery: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 632–633."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the letters. The word is not explained."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "4ef8bbff-3fba-5ef4-a15b-f291afbb326b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "35c30b87-e2f2-5792-ae70-b0c1f90c6738",
+      "target": {
+        "end": {
+          "line": "KTU 6.64 1",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "kr ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 6.64 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "kr ",
+          "surface": "kr",
+          "tokenId": 386857
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "d6aed7a7cacef288bfbff52e2b0bb4c4fb20cfaab8acdb7f1d9c1be7f2313ba1",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 6.64"
+}

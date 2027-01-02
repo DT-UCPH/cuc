@@ -1,0 +1,88 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "2",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An inscription on a weight: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 642."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Two Ugaritic shekels: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 642."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "ad4d1207-b68b-5c39-b11c-457986e7e676",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "6e8220d7-ab18-5b57-979e-35959b5e8e35",
+      "target": {
+        "end": {
+          "line": "KTU 6.100 1",
+          "occurrence": 1,
+          "offset": 1
+        },
+        "exact": "2",
+        "prefix": "",
+        "start": {
+          "line": "KTU 6.100 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "2",
+          "surface": "2",
+          "tokenId": 386870
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "ad54f03b56d2188009b760ad95d7a0ab6833ea3a922a7875040b032005ba791c",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 6.100"
+}

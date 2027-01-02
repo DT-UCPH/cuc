@@ -1,0 +1,214 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "l(I)",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An inscription on a label: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 616."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "758"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 758"
+                },
+                {
+                  "kind": "text",
+                  "text": "."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "belonging to",
+          "id": "126ff6f6-b774-5c7f-ad63-0f65a3983b91",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01983"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "a55f4d23-cd82-519e-ac73-0ccff92e71e5",
+      "target": {
+        "end": {
+          "line": "KTU 6.3 1",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "exact": "l . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 6.3 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "rb\nkṯkym"
+      },
+      "words": [
+        {
+          "signSpan": "l . ",
+          "surface": "l",
+          "tokenId": 386778
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "rb(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Of the chief of the Kaskaeans”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "758"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 758"
+                },
+                {
+                  "kind": "text",
+                  "text": ", with a question mark; DULAT, p. 717–718."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "chief",
+          "id": "6c609b5f-ced4-52c7-8b29-c49077a18c7b",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-02963"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "83684fb2-85d2-5b83-8bd7-97e87603a92a",
+      "target": {
+        "end": {
+          "line": "KTU 6.3 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "rb",
+        "prefix": "l . ",
+        "start": {
+          "line": "KTU 6.3 1",
+          "occurrence": 1,
+          "offset": 4
+        },
+        "suffix": "\nkṯkym"
+      },
+      "words": [
+        {
+          "signSpan": "rb",
+          "surface": "rb",
+          "tokenId": 386779
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "kṯky/m",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 466–467."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "Kaskaean",
+          "id": "b632a17e-1bb7-5c09-a871-4f6d271f3d14",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01967"
+            }
+          ],
+          "parallels": [],
+          "pos": "GN m. pl. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "34c2770d-8c9e-5eb9-8fd1-37fb8eec48c9",
+      "target": {
+        "end": {
+          "line": "KTU 6.3 2",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "kṯkym",
+        "prefix": "l . rb\n",
+        "start": {
+          "line": "KTU 6.3 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "kṯkym",
+          "surface": "kṯkym",
+          "tokenId": 386780
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "7180fee84570b017a6ecab90fde7aa95ef58499bd7bbee4d3ab38ca0f2631804",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 6.3"
+}

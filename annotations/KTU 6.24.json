@@ -1,0 +1,346 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "spr(II)/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An inscription on a label: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 621."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“Document on the examination (?) or the expropriation (?) of the bride, the daughter of the Sun”: DULAT, p. 845–846."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "document, record",
+          "id": "d1aee9f5-0f7a-5462-a220-48d7b983432c",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03141"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. nom.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "c9be6ec5-8e8a-5701-9f0d-1f519fe7da0b",
+      "target": {
+        "end": {
+          "line": "KTU 6.24 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "spr . ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 6.24 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "tbṣr\nklt . bt . špš"
+      },
+      "words": [
+        {
+          "signSpan": "spr . ",
+          "surface": "spr",
+          "tokenId": 386822
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "tbṣr/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT puts a question mark on both meanings: DULAT, p. 845–846."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "examination, expropriation",
+          "id": "ab4d567d-b269-5004-af17-489a13c6e3af",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03196"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. m. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        },
+        {
+          "analysis": "tbṣr/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A personal name, “document about Tbṣr, the bride”: "
+                },
+                {
+                  "kind": "citation",
+                  "locator": {
+                    "book": "tropper",
+                    "page": "432"
+                  },
+                  "source": "tropper",
+                  "text": "Tropper 2012, p. 432"
+                },
+                {
+                  "kind": "text",
+                  "text": "; so also van Soldt, as cited in DULAT, p. 845–846."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "Tbṣr",
+          "id": "19d545b5-c048-5f0f-90de-31ee1a64b422",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "PN f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "042e6dbe-a9f5-5cc5-9d92-85012b9c0f1b",
+      "target": {
+        "end": {
+          "line": "KTU 6.24 1",
+          "occurrence": 1,
+          "offset": 10
+        },
+        "exact": "tbṣr",
+        "prefix": "spr . ",
+        "start": {
+          "line": "KTU 6.24 1",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "\nklt . bt . špš"
+      },
+      "words": [
+        {
+          "signSpan": "tbṣr",
+          "surface": "tbṣr",
+          "tokenId": 386823
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "kl(t(I)/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 436."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "bride, daughter-in-law",
+          "id": "af5eb8d2-436e-5cf3-b6df-2c1c237e351e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01810"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "29c3852c-cb1b-50a5-aa78-c7677f1e30a5",
+      "target": {
+        "end": {
+          "line": "KTU 6.24 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "exact": "klt . ",
+        "prefix": "spr . tbṣr\n",
+        "start": {
+          "line": "KTU 6.24 2",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "bt . špš"
+      },
+      "words": [
+        {
+          "signSpan": "klt . ",
+          "surface": "klt",
+          "tokenId": 386824
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "b(t(I)/t",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "“The daughter of the Sun” is a daughter of the Hittite king: DULAT, p. 436."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "daughter",
+          "id": "e34983ff-ddfc-5cbc-9f71-1daaff56fd79",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01138"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. cstr. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "b3ed3543-f950-5035-8daa-5a77db861934",
+      "target": {
+        "end": {
+          "line": "KTU 6.24 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "exact": "bt . ",
+        "prefix": "spr . tbṣr\nklt . ",
+        "start": {
+          "line": "KTU 6.24 2",
+          "occurrence": 1,
+          "offset": 6
+        },
+        "suffix": "špš"
+      },
+      "words": [
+        {
+          "signSpan": "bt . ",
+          "surface": "bt",
+          "tokenId": 386825
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "špš/",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "DULAT, p. 824–825."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "Sun (royal title)",
+          "id": "5bf795bb-0d5f-506b-b4de-964b54e83bce",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-03972",
+              "sense": "ULR-03972-3"
+            }
+          ],
+          "parallels": [],
+          "pos": "n. f. sg. abs. gen.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "e29f9202-2eb8-517e-a770-85c89a65a58d",
+      "target": {
+        "end": {
+          "line": "KTU 6.24 2",
+          "occurrence": 1,
+          "offset": 14
+        },
+        "exact": "špš",
+        "prefix": "spr . tbṣr\nklt . bt . ",
+        "start": {
+          "line": "KTU 6.24 2",
+          "occurrence": 1,
+          "offset": 11
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "špš",
+          "surface": "špš",
+          "tokenId": 386826
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "3cf99b5bb0094e65b7e03b55fcf73e107d5f8666695e4809063425ec2be25c9a",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 6.24"
+}

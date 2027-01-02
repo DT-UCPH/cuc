@@ -1,0 +1,145 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "2",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An inscription on a weight: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 642."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "Twice two, together four Hittite shekels: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 642."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "a79fefd2-3e02-53d2-9145-b1309c1e0c5a",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "f4eb0f98-1d6f-5a0c-a00f-2c6edc897b84",
+      "target": {
+        "end": {
+          "line": "KTU 6.101 1",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "2 ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 6.101 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "2"
+      },
+      "words": [
+        {
+          "signSpan": "2 ",
+          "surface": "2",
+          "tokenId": 386871
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "2",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "25f0ae38-f47c-538b-a7f4-cab0a291363e",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "ff8766d7-c14b-59ad-84f1-236da12fbc60",
+      "target": {
+        "end": {
+          "line": "KTU 6.101 1",
+          "occurrence": 1,
+          "offset": 3
+        },
+        "exact": "2",
+        "prefix": "2 ",
+        "start": {
+          "line": "KTU 6.101 1",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": ""
+      },
+      "words": [
+        {
+          "signSpan": "2",
+          "surface": "2",
+          "tokenId": 386872
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "b43e62a5cecf840858d8bc35a3971713c2354b72ccac3c106d64e956ddab9acd",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 6.101"
+}

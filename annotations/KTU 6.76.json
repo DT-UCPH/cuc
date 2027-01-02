@@ -1,0 +1,203 @@
+{
+  "annotations": [
+    {
+      "alternatives": [
+        {
+          "analysis": "b",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "An inscription on a handle: Dietrich, Loretz and Sanmartín 2013 (KTU³), p. 635–636."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ quotes the translation “for 42 (?) shekels (?)”."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "for, at the price of",
+          "id": "ec5c2c3d-d4bd-5e04-909f-6bb61e6ec78d",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "id": "ULR-01009",
+              "sense": "ULR-01009-2"
+            }
+          ],
+          "parallels": [],
+          "pos": "prep.",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "dd6a94b1-d073-5096-b476-602970eba610",
+      "target": {
+        "end": {
+          "line": "KTU 6.76 1",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "exact": "b ",
+        "prefix": "",
+        "start": {
+          "line": "KTU 6.76 1",
+          "occurrence": 1,
+          "offset": 0
+        },
+        "suffix": "42 š [ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "b ",
+          "surface": "b",
+          "tokenId": 386861
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "42",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "A number written with signs, not with a word."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            },
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ puts a question mark after the number."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "9b24d8fc-3a82-5031-bc5d-b1814c54e4da",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "numeric",
+          "writingSystem": "logosyllabic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "500b8318-55e6-5346-aaa3-c94d5433e7ea",
+      "target": {
+        "end": {
+          "line": "KTU 6.76 1",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "exact": "42 ",
+        "prefix": "b ",
+        "start": {
+          "line": "KTU 6.76 1",
+          "occurrence": 1,
+          "offset": 2
+        },
+        "suffix": "š [ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "42 ",
+          "surface": "42",
+          "tokenId": 386862
+        }
+      ]
+    },
+    {
+      "alternatives": [
+        {
+          "analysis": "",
+          "comments": [
+            {
+              "author": "Claude",
+              "content": [
+                {
+                  "kind": "text",
+                  "text": "KTU³ marks a break after the letter and puts a question mark. Sanmartín, as quoted there, takes it as “shekels”, also with a question mark."
+                }
+              ],
+              "created": "2027-01-02T06:29:00+00:00"
+            }
+          ],
+          "gloss": "",
+          "id": "81360f72-75ef-59d4-9118-0dd14e8db7a6",
+          "language": "ugaritic",
+          "lexemes": [
+            {
+              "unresolved": "unidentified"
+            }
+          ],
+          "parallels": [],
+          "pos": "",
+          "writingSystem": "alphabetic"
+        }
+      ],
+      "attribution": {
+        "reviewer": "Claude",
+        "updated": "2027-01-02T06:29:00+00:00"
+      },
+      "id": "007de90d-af76-5813-b5ec-acab368f8660",
+      "target": {
+        "end": {
+          "line": "KTU 6.76 1",
+          "occurrence": 1,
+          "offset": 7
+        },
+        "exact": "š ",
+        "prefix": "b 42 ",
+        "start": {
+          "line": "KTU 6.76 1",
+          "occurrence": 1,
+          "offset": 5
+        },
+        "suffix": "[ … ]"
+      },
+      "words": [
+        {
+          "signSpan": "š ",
+          "surface": "š",
+          "tokenId": 386863
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "sha256": "487f25581b811805617ebba13c33deab0a49dc158b7828d99866ba7c952b6ae8",
+    "tfVersion": "0.5.0",
+    "transcription": "cuc-reviewer-reading-v1"
+  },
+  "schemaVersion": 4,
+  "tablet": "KTU 6.76"
+}
