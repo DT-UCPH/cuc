@@ -530,7 +530,7 @@ def test_050_gives_a_word_the_values_of_its_first_analysis(api050):
             assert set(E.oslots.s(word)) <= set(E.oslots.s(analysis))
 
 
-def test_050_has_the_analyses_of_every_file(api050):
+def test_050_has_an_annotation_file_for_every_analysed_tablet(api050):
     F, L = api050.F, api050.L
     root = Path(__file__).resolve().parents[1] / "annotations"
     files = set()
@@ -539,8 +539,10 @@ def test_050_has_the_analyses_of_every_file(api050):
         assert doc["corpus"]["tfVersion"] == "0.5.0", path
         assert doc["tablet"] == path.stem, path
         files.add(path.stem.replace("_", "/"))
-    assert len(files) == 511
-    assert {F.tablet.v(L.u(node, "tablet")[0]) for node in F.otype.s("analysis")} == files
+    # Tablets annotated after the release have a file but no analyses in 0.5.0 yet.
+    analysed = {F.tablet.v(L.u(node, "tablet")[0]) for node in F.otype.s("analysis")}
+    assert len(analysed) == 511
+    assert analysed <= files
 
 
 def test_050_says_what_the_analyses_rest_on_and_that_most_await_review(api050):
